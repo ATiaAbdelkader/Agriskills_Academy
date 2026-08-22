@@ -63,6 +63,19 @@ import { extraCourse63 } from "./extra_course_63";
 import { extraCourse64 } from "./extra_course_64";
 import { extraCourse65 } from "./extra_course_65";
 import { extraCourse66 } from "./extra_course_66";
+import { extraCourse67 } from "./extra_course_67";
+import { extraCourse68 } from "./extra_course_68";
+import { extraCourse69 } from "./extra_course_69";
+import { extraCourse70 } from "./extra_course_70";
+import { extraCourse71 } from "./extra_course_71";
+import { extraCourse72 } from "./extra_course_72";
+import { extraCourse73 } from "./extra_course_73";
+import { extraCourse74 } from "./extra_course_74";
+import { extraCourse75 } from "./extra_course_75";
+import { extraCourse76 } from "./extra_course_76";
+import { extraCourse77 } from "./extra_course_77";
+import { extraCourse78 } from "./extra_course_78";
+import { extraCourse79 } from "./extra_course_79";
 
 export const DAY_MS = 24 * 60 * 60 * 1000;
 
