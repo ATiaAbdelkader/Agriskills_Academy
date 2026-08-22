@@ -1,0 +1,326 @@
+================================================================================
+                    AGRISKILLS ACADEMY — PROJECT DETAILS
+================================================================================
+
+Project Name:    AgriSkills Academy
+Version:         0.2.1
+Description:     Agriculture training platform for students — courses,
+                 certificates, quizzes, live sessions, and AI-powered learning.
+
+================================================================================
+                          TECH STACK
+================================================================================
+
+Frontend:        React 19 + TypeScript + Vite
+Styling:         Tailwind CSS 4 + shadcn/ui components
+Backend/DB:      Convex (serverless backend + database)
+Auth:            Convex Auth (email OTP + anonymous guest)
+Animations:      Framer Motion
+Icons:           Lucide React
+Routing:         React Router
+State:           Convex reactive queries + React hooks
+Build:           Bun (package manager + runtime)
+Hosting:         Freebuff WebContainer
+
+================================================================================
+                          DESIGN THEME
+================================================================================
+
+Theme:           Light Terminal + Agricultural Earthy Palette
+Inspiration:     Norrig Farm HTML Template (earthy, nature-inspired)
+Typography:      Monospace (system mono font stack)
+Color Palette:
+  - Background:  Warm parchment off-white
+  - Primary:     Rich agricultural green
+  - Accents:     Leaf green, amber status indicators
+  - Borders:     Soft soil-toned borders
+  - Text:        Deep forest ink
+
+Brand Mark:      Leaf icon on green background
+
+Key CSS Tokens:
+  --term-green:  Agricultural green
+  --term-amber:  Warm amber for warnings/status
+  --term-soil:   Earth brown tones
+  --term-leaf:   Vibrant leaf green
+  --term-earth:  Soil/earth tones
+  --term-cream:  Warm off-white
+
+================================================================================
+                          COURSES (66+)
+================================================================================
+
+CORE AGRICULTURE COURSES:
+  01. Crop Production & Management
+  02. Soil Science & Health
+  03. Irrigation & Water Management
+  04. Pest & Disease Management
+  05. Organic Farming Practices
+  06. Farm Equipment & Machinery Basics
+
+NEW AGRICULTURE COURSES:
+  07. Garden Design & Layout
+  08. Plant Propagation & Nursery Management
+  09. Composting & Soil Amendments
+  10. Beekeeping & Pollination Services
+  11. Post-Harvest Handling & Storage
+  12. Water Harvesting & Irrigation Systems
+
+SPECIALIZED COURSES:
+  13. Black Soldier Fly Farming
+  14. Tilapia Aquaculture
+
+AI IN AGRICULTURE (10 COURSES):
+  15. AI-Powered Crop Monitoring
+  16. Drone-Based Pest Detection
+  17. Yield Prediction with Machine Learning
+  18. Smart Irrigation Automation
+  19. Soil Health Analysis with AI
+  20. AI for Greenhouse Management
+  21. Predictive Analytics for Farming
+  22. Computer Vision for Agriculture
+  23. AI-Driven Supply Chain Optimization
+  24. Natural Language Processing for Agri-Data
+
+ADDITIONAL COURSES:
+  Courses 25-66 cover expanded agriculture topics including:
+  - Livestock management
+  - Agricultural economics
+  - Sustainable practices
+  - Food processing
+  - Market analysis
+  - And more
+
+================================================================================
+                          FEATURES
+================================================================================
+
+LEARNING:
+  ✓ Course catalog with search & filter
+  ✓ Module-based course structure
+  ✓ Quizzes (multiple choice + written)
+  ✓ Module unlocking (pass quiz to progress)
+  ✓ Flashcards system
+  ✓ Study plans
+  ✓ Micro-learning lessons
+  ✓ Learning paths
+  ✓ Field journal
+  ✓ Knowledge base
+  ✓ Virtual labs
+
+GAMIFICATION:
+  ✓ Points system
+  ✓ Leaderboard
+  ✓ Streaks tracking
+  ✓ Achievement badges
+  ✓ Seasonal challenges
+  ✓ Community challenges
+  ✓ Competency passport
+
+CERTIFICATIONS:
+  ✓ Certificate on course completion
+  ✓ Certificate verification page
+  ✓ Employer credential verification
+  ✓ Skills transcript
+
+LIVE TRAINING:
+  ✓ Instructor-led sessions
+  ✓ Booking system with waitlists
+  ✓ Calendar export (.ics)
+  ✓ Payment via Stripe (paid courses)
+  ✓ Free course instant booking
+
+SOCIAL:
+  ✓ Study groups
+  ✓ Peer reviews
+  ✓ Peer teaching
+  ✓ Learning buddies
+  ✓ Showcase wall
+  ✓ Course comments
+  ✓ Course reviews with ratings
+
+FARM-SPECIFIC:
+  ✓ Farm dashboard
+  ✓ Farm simulator
+  ✓ Crop doctor (AI diagnosis)
+  ✓ Farm advisory
+  ✓ Farm progress tracking
+  ✓ Market prices
+  ✓ Farm tools directory
+
+AI TOOLS:
+  ✓ AI assistant (course-aware chatbot)
+  ✓ Knowledge gap analysis
+  ✓ Smart nudges (learning reminders)
+  ✓ Adaptive quizzes
+  ✓ AI-powered recommendations
+
+ADMIN:
+  ✓ Admin console
+  ✓ Instructor analytics
+  ✓ Revenue tracking
+  ✓ Metrics & exports
+  ✓ Module drop-off reports
+  ✓ Student profiles
+
+OTHER:
+  ✓ Course comparison
+  ✓ Learning reminders
+  ✓ Notifications system
+  ✓ Offline course saving
+  ✓ PDF exports
+  ✓ Case studies
+  ✓ AI assistant
+  ✓ Competencies tracking
+  ✓ Portfolio builder
+  ✓ Referral system
+  ✓ Coupon system
+  ✓ Course bundles
+  ✓ Waitlist management
+
+================================================================================
+                          FILE STRUCTURE (KEY FILES)
+================================================================================
+
+src/
+├── main.tsx                    # App entry, routing, providers
+├── index.css                   # Theme tokens, Tailwind config
+├── pages/
+│   ├── Landing.tsx             # Public landing page (redesigned)
+│   ├── Auth.tsx                # Sign in / sign up (redesigned)
+│   ├── Dashboard.tsx           # Student dashboard (redesigned)
+│   ├── Catalog.tsx             # Course catalog (redesigned)
+│   ├── Course.tsx              # Course detail + lessons
+│   ├── Certificates.tsx        # Certificate list (redesigned)
+│   ├── Certificate.tsx         # Single certificate view
+│   ├── CertificateDemo.tsx     # Demo certificate preview
+│   ├── Admin.tsx               # Admin console
+│   ├── Analytics.tsx           # Learning analytics
+│   ├── Settings.tsx            # User settings
+│   ├── NotFound.tsx            # 404 page (redesigned)
+│   └── ... (50+ more pages)
+├── components/
+│   ├── AppHeader.tsx           # Global nav header (redesigned)
+│   ├── AiAssistant.tsx         # AI chatbot widget
+│   ├── RequireAuth.tsx         # Auth guard wrapper
+│   ├── ThemeToggle.tsx         # Dark/light mode toggle
+│   └── ui/                     # shadcn/ui component library
+├── convex/
+│   ├── schema.ts               # Database schema
+│   ├── courses.ts              # Course CRUD + seeding
+│   ├── auth.ts                 # Authentication config
+│   ├── bookings.ts             # Session booking logic
+│   ├── certificates.ts         # Certificate generation
+│   ├── quizzes.ts              # Quiz submission & grading
+│   ├── progress.ts             # Learning progress tracking
+│   ├── gamification.ts         # Points, badges, leaderboard
+│   ├── ai.ts                   # AI features
+│   └── ... (50+ more modules)
+├── hooks/
+│   ├── use-auth.ts             # Auth hook
+│   └── use-catalog.ts          # Course catalog hook
+└── lib/
+    ├── badges.ts               # Badge definitions
+    ├── format.ts               # Formatting utilities
+    ├── ics.ts                  # Calendar export
+    ├── offline.ts              # Offline storage
+    └── utils.ts                # General utilities
+
+================================================================================
+                          REDESIGN CHANGES (v0.2.1)
+================================================================================
+
+Files modified for the new agricultural theme:
+
+  src/index.css
+    - Earthy agricultural color palette
+    - New tokens: term-soil, term-leaf, term-earth, term-cream
+    - .bg-leaf-pattern botanical backdrop
+    - .bg-soil-gradient warm soil gradient
+    - .animate-grow-in animation
+    - Stagger animation classes
+
+  src/pages/Landing.tsx
+    - Leaf icon brand mark
+    - "Grow your skills from the ground up" headline
+    - Features section with 6 cards
+    - Training tracks with Sprout icons
+    - 4-step how-it-works
+    - Agricultural testimonials
+    - FAQ section
+    - Full footer with links
+
+  src/components/AppHeader.tsx
+    - Leaf icon brand (green square → leaf on green bg)
+    - Removed version tag
+
+  src/pages/Auth.tsx
+    - Leaf pattern backdrop
+    - Leaf branding
+    - Updated copy for students
+
+  src/pages/Dashboard.tsx
+    - Sprout icon in header
+    - Renamed to "Dashboard"
+    - Updated description
+
+  src/pages/Catalog.tsx
+    - Sprout icon in header
+    - Updated description
+
+  src/pages/Course.tsx
+    - Added Leaf icon import
+
+  src/pages/Certificates.tsx
+    - Sprout icon in header
+
+  src/pages/NotFound.tsx
+    - Leaf icon
+    - "Browse catalog" CTA
+
+================================================================================
+                          SETUP INSTRUCTIONS
+================================================================================
+
+PREREQUISITES:
+  - Bun: curl -fsSL https://bun.sh/install | bash
+  - Git: https://git-scm.com
+  - Node.js 18+
+
+LOCAL SETUP:
+  1. git clone <repo-url>
+  2. cd agriskills-academy
+  3. bun install
+  4. Copy .env.local from Freebuff developer setup
+  5. Place in project root as .env
+  6. bun convex dev          (terminal 1 — backend)
+  7. bun dev                 (terminal 2 — frontend)
+  8. Open http://localhost:3000
+
+ENVIRONMENT VARIABLES:
+  VITE_CONVEX_URL=<your-convex-deployment-url>
+
+CONVEX:
+  - Database: Convex serverless
+  - Auth: Email OTP + Anonymous
+  - Backend runs in Convex cloud
+  - Schema: src/convex/schema.ts
+
+================================================================================
+                          DEPLOYMENT
+================================================================================
+
+Frontend:  Freebuff WebContainer (automatic)
+Backend:   Convex Cloud (automatic)
+Payments:  Stripe (hosted checkout)
+Email:     Via Convex actions (configurable)
+
+================================================================================
+                          PROJECT CONTACT
+================================================================================
+
+Platform:  AgriSkills Academy
+Built on:  Freebuff (freebuff.com)
+Backend:   Convex (convex.dev)
+
+================================================================================
