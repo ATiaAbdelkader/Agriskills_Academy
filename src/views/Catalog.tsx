@@ -22,6 +22,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
+import { getCourseImage } from "@/lib/course-images";
 
 export default function Catalog() {
   const courses = useCatalog();
@@ -284,8 +285,16 @@ export default function Catalog() {
                       href={`/courses/${course.slug}`}
                       className="card-hover group relative rounded-2xl border border-border/40 bg-card p-6 overflow-hidden"
                     >
-                      {/* Subtle corner glow */}
-                      <div className="pointer-events-none absolute -top-8 -right-8 size-24 rounded-full bg-agri-green/5 blur-2xl transition-all group-hover:bg-agri-green/10" />
+                      {/* Course image */}
+                      <div className="relative mb-4 -mx-6 -mt-6 overflow-hidden rounded-t-2xl">
+                        <img
+                          src={getCourseImage(course.slug, course.category)}
+                          alt={course.title}
+                          className="h-36 w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                          loading="lazy"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-card/90 via-card/30 to-transparent" />
+                      </div>
 
                       {/* Category badge + order number */}
                       <div className="relative mb-3 flex items-center justify-between">

@@ -41,6 +41,7 @@ import {
 import { useEffect, useRef, useState } from "react";
 import type { ContentBlock } from "@/convex/schema";
 import { toast } from "sonner";
+import { getCourseImage } from "@/lib/course-images";
 
 function WindowDots() {
   return (
@@ -957,6 +958,16 @@ export default function Course() {
                     </Button>
                     <WindowDots />
                   </span>
+                </div>
+
+                {/* Hero image */}
+                <div className="overflow-hidden">
+                  <img
+                    src={getCourseImage(course.slug, course.category)}
+                    alt={course.title}
+                    className="h-48 w-full object-cover sm:h-64"
+                    loading="lazy"
+                  />
                 </div>
 
                 <div className="px-4 py-6 sm:px-8 sm:py-8">
