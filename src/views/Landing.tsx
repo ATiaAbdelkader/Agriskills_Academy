@@ -21,6 +21,8 @@ import {
   X,
 } from "lucide-react";
 import { motion } from "framer-motion";
+import { useTranslation } from "@/lib/i18n/provider";
+import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 
 const fadeUp = {
   initial: { opacity: 0, y: 16 },
@@ -108,6 +110,7 @@ function FeatureCard({
 }
 
 export default function Landing() {
+  const { t } = useTranslation();
   const courses = useCatalog();
   const published = courses?.filter((c) => c.published) ?? [];
   const categories = Array.from(
@@ -170,6 +173,7 @@ export default function Landing() {
             </a>
           </nav>
           <div className="flex items-center gap-2">
+            <LanguageSwitcher />
             <button
               className="inline-flex items-center justify-center rounded p-2 text-muted-foreground transition-colors hover:bg-accent/60 hover:text-foreground md:hidden"
               onClick={() => setMobileOpen((v) => !v)}
@@ -204,27 +208,22 @@ export default function Landing() {
               <span>[ok] enrollment open — new season</span>
             </div>
             <h1 className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
-              Grow your skills
+              {t("landing.hero.h1a")}
               <br />
-              from the
-              <br />
-              <span className="text-term-green">ground up.</span>
+              <span className="text-term-green">{t("landing.hero.h1b")}</span>
             </h1>
             <p className="mt-6 max-w-md text-sm leading-6 text-muted-foreground">
-              AgriSkills Academy is a hands-on training platform for agriculture
-              professionals. Practical courses on modern farming, AI-powered
-              crop management, irrigation systems, and sustainable practices —
-              built for people who work the land.
+              {t("landing.hero.desc")}
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Button asChild size="lg" className="gap-2 text-sm">
                 <Link href="/courses">
-                  explore courses <ArrowRight className="size-4" />
+                  {t("landing.cta.courses")} <ArrowRight className="size-4" />
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="text-sm">
                 <Link href="/auth?returnTo=/courses">
-                  <span className="text-term-green">$</span> start learning
+                  <span className="text-term-green">$</span> {t("landing.cta.start")}
                 </Link>
               </Button>
             </div>
@@ -345,7 +344,7 @@ export default function Landing() {
           <div className="text-center">
             <p className="text-xs text-term-green">// why-agriskills</p>
             <h2 className="mt-3 text-2xl font-bold tracking-tight sm:text-3xl">
-              Everything you need to master modern agriculture.
+              {t("landing.features.heading")}
             </h2>
             <p className="mx-auto mt-3 max-w-lg text-sm text-muted-foreground">
               From foundational soil science to AI-powered precision farming —

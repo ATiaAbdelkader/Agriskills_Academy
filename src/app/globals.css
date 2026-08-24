@@ -330,3 +330,20 @@
   0% { background-position: -200% 0; }
   100% { background-position: 200% 0; }
 }
+
+/* ── RTL (Arabic) support ─────────────────────────────────── */
+[dir="rtl"] .rtl-flip {
+  transform: scaleX(-1);
+}
+/* Flip directional arrow icons inside buttons when RTL is active */
+[dir="rtl"] button svg.lucide-arrow-right,
+[dir="rtl"] a svg.lucide-arrow-right,
+[dir="rtl"] svg.lucide-arrow-left {
+  transform: scaleX(-1);
+}
+/* Keep terminal-style code blocks LTR even in RTL layouts */
+[dir="rtl"] pre,
+[dir="rtl"] code {
+  direction: ltr;
+  text-align: left;
+}

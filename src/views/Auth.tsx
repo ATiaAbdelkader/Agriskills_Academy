@@ -18,6 +18,7 @@ import {
 } from "@/components/ui/input-otp";
 
 import { useAuth } from "@/hooks/use-auth";
+import { useTranslation } from "@/lib/i18n/provider";
 import { ArrowRight, Leaf, Loader2, Mail, UserX, Sparkles } from "lucide-react";
 import { Suspense, useEffect, useState } from "react";
 
@@ -36,6 +37,7 @@ function resolveRedirectAfterAuth(
 }
 
 function Auth({ redirectAfterAuth }: AuthProps = {}) {
+  const { t } = useTranslation();
   const { isLoading: authLoading, isAuthenticated, signIn } = useAuth();
   const navigate = useRouter();
   const searchParams = useSearchParams() ?? new URLSearchParams();
@@ -151,7 +153,7 @@ function Auth({ redirectAfterAuth }: AuthProps = {}) {
                     <Mail className="size-6 text-agri-green" />
                   </div>
                   <CardTitle className="text-xl font-bold tracking-tight">
-                    Sign in to your account
+                    {t("auth.card.title")}
                   </CardTitle>
                   <CardDescription className="text-sm leading-relaxed">
                     We&apos;ll send a one-time verification code to your email.
@@ -165,7 +167,7 @@ function Auth({ redirectAfterAuth }: AuthProps = {}) {
                         htmlFor="email"
                         className="mb-1.5 block text-sm font-medium"
                       >
-                        Email address
+                        {t("auth.email.label")}
                       </label>
                       <div className="relative">
                         <Mail className="absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
@@ -191,7 +193,7 @@ function Auth({ redirectAfterAuth }: AuthProps = {}) {
                       ) : (
                         <ArrowRight className="mr-2 h-4 w-4" />
                       )}
-                      Continue with email
+                      {t("auth.continue")}
                     </Button>
 
                     {error && (

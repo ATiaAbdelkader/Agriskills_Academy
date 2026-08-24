@@ -23,8 +23,10 @@ import {
 } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { getCourseImage } from "@/lib/course-images";
+import { useTranslation } from "@/lib/i18n/provider";
 
 export default function Catalog() {
+  const { t } = useTranslation();
   const courses = useCatalog();
   const reviewSummaries = useQuery(api.reviews.summaries);
   const published = useMemo(
@@ -90,16 +92,14 @@ export default function Catalog() {
           <div className="mx-auto max-w-2xl">
             <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-agri-green/20 bg-agri-green/8 px-4 py-1.5 text-sm font-medium text-agri-green">
               <Sprout className="size-3.5" />
-              Course Catalog
+              {t("catalog.hero.badge")}
             </div>
             <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
-              Find the right course for your{" "}
-              <span className="text-gradient-green">farming goals.</span>
+              {t("catalog.hero.h1a")}{" "}
+              <span className="text-gradient-green">{t("catalog.hero.h1b")}</span>
             </h1>
             <p className="mt-4 text-base sm:text-lg text-muted-foreground leading-relaxed">
-              Practical, instructor-led courses for agriculture professionals.
-              Open a course to read the material, see the session schedule, and
-              book a seat.
+              {t("catalog.hero.desc")}
             </p>
           </div>
 
@@ -193,7 +193,7 @@ export default function Catalog() {
               <Input
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search courses or topics…"
+                placeholder={t("catalog.search")}
                 className="h-11 rounded-xl border-border/40 pl-10 text-sm bg-card/50 backdrop-blur-sm focus-visible:border-agri-green/40 transition-colors"
               />
             </div>

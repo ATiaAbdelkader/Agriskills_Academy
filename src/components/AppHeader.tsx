@@ -6,6 +6,7 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 import { useAuth } from "@/hooks/use-auth";
 import { useQuery } from "@/lib/convex-react-safe";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
+import { useTranslation } from "@/lib/i18n/provider";
 import {
   Bell,
   Leaf,
@@ -42,6 +43,7 @@ function MobileNav({
   isAdmin: boolean;
 }) {
   if (!open) return null;
+  const { t } = useTranslation();
   return (
     <>
       <div className="fixed inset-0 z-50 bg-black/40 backdrop-blur-sm md:hidden" onClick={onClose} />
@@ -53,15 +55,15 @@ function MobileNav({
           </button>
         </div>
         <nav className="flex flex-col p-3 gap-0.5">
-          <MobileLink href="/courses" onClick={onClose}>Catalog</MobileLink>
-          <MobileLink href="/instructors" onClick={onClose}>Instructors</MobileLink>
-          <MobileLink href="/bundles" onClick={onClose}>Bundles</MobileLink>
+          <MobileLink href="/courses" onClick={onClose}>{t("nav.catalog")}</MobileLink>
+          <MobileLink href="/instructors" onClick={onClose}>{t("nav.instructors")}</MobileLink>
+          <MobileLink href="/bundles" onClick={onClose}>{t("nav.bundles")}</MobileLink>
           <MobileLink href="/market" onClick={onClose}>Market Prices</MobileLink>
           {isAuthenticated && (
             <>
               <div className="my-2.5 h-px bg-border/40" />
               <div className="my-1.5 px-3 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Learning</div>
-              <MobileLink href="/dashboard" onClick={onClose}>Dashboard</MobileLink>
+              <MobileLink href="/dashboard" onClick={onClose}>{t("nav.dashboard")}</MobileLink>
               <MobileLink href="/study" onClick={onClose}>Study Plan</MobileLink>
               <MobileLink href="/learning-paths" onClick={onClose}>Learning Paths</MobileLink>
               <MobileLink href="/flashcards" onClick={onClose}>Flashcards</MobileLink>
@@ -101,6 +103,7 @@ function MobileLink({ href, children, onClick }: { href: string; children: React
 function MoreDropdown({ isAuthenticated, isAdmin }: { isAuthenticated: boolean; isAdmin: boolean }) {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
+  const { t } = useTranslation();
 
   useEffect(() => {
     function handleClick(e: MouseEvent) {
@@ -122,7 +125,7 @@ function MoreDropdown({ isAuthenticated, isAdmin }: { isAuthenticated: boolean; 
             : "text-muted-foreground hover:bg-accent hover:text-foreground"
         }`}
       >
-        More <ChevronDown className={`size-3.5 transition-transform duration-200 ${open ? "rotate-180" : ""}`} />
+        {t("nav.more")} <ChevronDown className={`size-3.5 transition-transform duration-200 ${open ? "rotate-180" : ""}`} />
       </button>
       {open && (
         <div className="absolute right-0 top-full z-50 mt-2 w-60 rounded-2xl glass-card p-2 shadow-xl shadow-black/[0.08] border border-border/30 animate-in fade-in slide-in-from-top-2 duration-200">
@@ -195,6 +198,7 @@ function DropdownLink({ href, children }: { href: string; children: React.ReactN
  */
 export function AppHeader({ path }: { path?: string }) {
   const { user, isAuthenticated, signOut } = useAuth();
+  const { t } = useTranslation();
   const notifications = useQuery(
     api.inapp.myNotifications,
     isAuthenticated ? {} : "skip",
@@ -225,23 +229,23 @@ export function AppHeader({ path }: { path?: string }) {
             <Link href="/courses"
               className="rounded-xl px-3 py-2 text-sm font-medium text-muted-foreground transition-all hover:bg-accent hover:text-foreground"
             >
-              Catalog
+              {t("nav.catalog")}
             </Link>
             <Link href="/instructors"
               className="rounded-xl px-3 py-2 text-sm font-medium text-muted-foreground transition-all hover:bg-accent hover:text-foreground"
             >
-              Instructors
+              {t("nav.instructors")}
             </Link>
             <Link href="/bundles"
               className="rounded-xl px-3 py-2 text-sm font-medium text-muted-foreground transition-all hover:bg-accent hover:text-foreground"
             >
-              Bundles
+              {t("nav.bundles")}
             </Link>
             {isAuthenticated && (
               <Link href="/dashboard"
                 className="rounded-xl px-3 py-2 text-sm font-medium text-muted-foreground transition-all hover:bg-accent hover:text-foreground"
               >
-                Dashboard
+                {t("nav.dashboard")}
               </Link>
             )}
             <MoreDropdown isAuthenticated={isAuthenticated} isAdmin={isAdmin} />
@@ -274,7 +278,7 @@ export function AppHeader({ path }: { path?: string }) {
                   onClick={handleSignOut}
                 >
                   <LogOut className="size-3.5" />
-                  <span className="hidden sm:inline">Sign Out</span>
+                  <span className="hidden sm:inline">{t("nav.signOut")}</span>
                 </Button>
               </>
             ) : (
@@ -282,10 +286,10 @@ export function AppHeader({ path }: { path?: string }) {
                 <LanguageSwitcher />
                 <ThemeToggle />
                 <Button asChild variant="ghost" size="sm" className="text-sm font-medium rounded-xl">
-                  <Link href="/auth">Sign In</Link>
+                  <Link href="/auth">{t("nav.signIn")}</Link>
                 </Button>
                 <Button asChild size="sm" className="text-sm font-medium shadow-md rounded-xl">
-                  <Link href="/courses">Get Started</Link>
+                  <Link href="/courses">{t("nav.signUp")}</Link>
                 </Button>
               </>
             )}

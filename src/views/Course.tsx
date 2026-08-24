@@ -18,6 +18,7 @@ import {
   saveCourseForOffline,
 } from "@/lib/offline";
 import { useAction, useMutation, useQuery } from "@/lib/convex-react-safe";
+import { useTranslation } from "@/lib/i18n/provider";
 import {
   ArrowLeft,
   Award,
@@ -519,6 +520,7 @@ function BlockView({
 }
 
 export default function Course() {
+  const { t } = useTranslation();
   const params = useParams<{ slug: string }>();
   const slug = params?.slug;
   const navigate = useRouter();
@@ -891,7 +893,7 @@ export default function Course() {
               such course in the catalog
             </p>
             <Button asChild variant="outline" size="sm" className="mt-5 text-xs">
-              <Link href="/courses">back to catalog</Link>
+              <Link href="/courses">{t("course.backToCatalog")}</Link>
             </Button>
           </div>
         )}

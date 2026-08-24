@@ -11,6 +11,7 @@ import { formatMoney, formatSession } from "@/lib/format";
 import { downloadIcs } from "@/lib/ics";
 import { useAction, useMutation, useQuery } from "@/lib/convex-react-safe";
 import { PwaInstallBanner } from "@/components/PwaInstallBanner";
+import { useTranslation } from "@/lib/i18n/provider";
 import {
   Award,
   Bell,
@@ -41,6 +42,7 @@ import { useState, type ReactNode } from "react";
 import { toast } from "sonner";
 
 export default function Dashboard() {
+  const { t } = useTranslation();
   const { user } = useAuth();
   const bookings = useQuery(api.bookings.myBookings);
   const progressQuery = useQuery(api.progress.myProgress);
@@ -149,21 +151,20 @@ export default function Dashboard() {
         <div className="flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <div className="flex items-center gap-2">
-              <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">Dashboard</h1>
+              <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">{t("dashboard.title")}</h1>
               {user?.email && (
                 <span className="rounded-full bg-agri-green/10 px-2.5 py-0.5 text-xs font-medium text-agri-green">
-                  Signed in
+                  {t("dashboard.signedIn")}
                 </span>
               )}
             </div>
             <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
-              Your courses, progress, bookings, and learning tools — all in one
-              place.
+              {t("dashboard.subtitle")}
             </p>
           </div>
           <div className="mt-3 flex flex-wrap items-center gap-2 sm:mt-0">
             <Button asChild size="sm" className="rounded-xl text-sm">
-              <Link href="/courses">Browse catalog</Link>
+              <Link href="/courses">{t("dashboard.browseCatalog")}</Link>
             </Button>
             <Button asChild variant="outline" size="sm" className="rounded-xl text-sm">
               <Link href="/farm-hub">Farm dashboard</Link>
