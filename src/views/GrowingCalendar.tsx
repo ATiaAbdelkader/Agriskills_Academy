@@ -1,4 +1,5 @@
 "use client";
+import { useTranslation } from "@/lib/i18n/provider";
 import { useState } from "react";
 import Link from "next/link";
 import { AppHeader } from "@/components/AppHeader";
@@ -160,6 +161,7 @@ function MonthBar({ months, label, color }: { months: number[]; label: string; c
 
 /* ── Main Component ─────────────────────────────────────────── */
 export default function GrowingCalendar() {
+  const { t } = useTranslation();
   const [selectedZone, setSelectedZone] = useState<Zone>("Temperate");
   const [selectedMonth, setSelectedMonth] = useState(new Date().getMonth());
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
@@ -193,7 +195,7 @@ export default function GrowingCalendar() {
             <div className="flex size-10 items-center justify-center rounded-xl bg-green-500/10">
               <CalendarDays className="size-5 text-green-600" />
             </div>
-            <h1 className="text-3xl font-bold tracking-tight">Growing Calendar</h1>
+            <h1 className="text-3xl font-bold tracking-tight">{t("page.calendar.title")}</h1>
           </div>
           <p className="text-muted-foreground max-w-2xl">
             Know exactly what to plant, when, and how. Plan your entire growing season with

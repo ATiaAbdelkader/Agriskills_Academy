@@ -1,4 +1,5 @@
 "use client";
+import { useTranslation } from "@/lib/i18n/provider";
 import Link from "next/link";
 import { api } from "@/convex/_generated/api";
 import type { Id } from "@/convex/_generated/dataModel";
@@ -30,6 +31,7 @@ import { useState } from "react";
 import { toast } from "sonner";
 
 export default function StudyPlan() {
+  const { t } = useTranslation();
   const plans = useQuery(api.studyplan.myPlans);
   const createPlan = useMutation(api.studyplan.createPlan);
   const courses = useCatalog();
@@ -78,7 +80,7 @@ export default function StudyPlan() {
         <p className="text-xs text-term-green">
           [ok] study scheduler — day by day, module by module
         </p>
-        <h1 className="mt-3 text-3xl font-bold tracking-tight">Study Plans</h1>
+        <h1 className="mt-3 text-3xl font-bold tracking-tight">{t("page.studyplan.title")}</h1>
         <p className="mt-2 text-sm text-muted-foreground">
           Pick a course and a start date — the academy schedules one lesson and
           one quiz per module, then a review day, so you finish with your

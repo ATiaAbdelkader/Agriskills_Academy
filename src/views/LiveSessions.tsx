@@ -1,4 +1,5 @@
 "use client";
+import { useTranslation } from "@/lib/i18n/provider";
 import Link from "next/link";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
@@ -6,6 +7,7 @@ import { useState } from "react";
 import { Calendar, Clock, Users, Video, ExternalLink } from "lucide-react";
 
 export default function LiveSessions() {
+  const { t } = useTranslation();
   const sessions = useQuery(api.liveSessions.list, {});
   const rsvp = useMutation(api.liveSessions.rsvp);
   const [filter, setFilter] = useState<"all" | "upcoming" | "past">("all");
@@ -21,7 +23,7 @@ export default function LiveSessions() {
       <div className="max-w-4xl mx-auto px-4 py-8">
         <div className="flex items-center justify-between mb-8">
           <div>
-            <h1 className="text-2xl font-bold">Live Sessions</h1>
+            <h1 className="text-2xl font-bold">{t("page.livesessions.title")}</h1>
             <p className="text-muted-foreground mt-1">Join live webinars and training sessions with instructors</p>
           </div>
           <div className="flex gap-2">

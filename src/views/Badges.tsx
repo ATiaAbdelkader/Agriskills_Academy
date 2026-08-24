@@ -1,3 +1,4 @@
+import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
@@ -21,6 +22,7 @@ const BADGE_ICONS: Record<string, string> = {
 };
 
 export default function Badges() {
+  const { t } = useTranslation();
   useAuth();
   const stats = useQuery(api.gamification.myStats);
 
@@ -32,7 +34,7 @@ export default function Badges() {
       <div className="max-w-5xl mx-auto px-4 py-8">
         <div className="flex items-center gap-3 mb-6">
           <Award className="w-6 h-6 text-[var(--color-primary,#16a34a)]" />
-          <h1 className="text-2xl font-bold tracking-tight">Skill Badges & Milestones</h1>
+          <h1 className="text-2xl font-bold tracking-tight">{t("page.badges.title")}</h1>
         </div>
 
         {/* Stats Summary */}

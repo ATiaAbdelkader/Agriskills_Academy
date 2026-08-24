@@ -1,3 +1,4 @@
+import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
@@ -8,6 +9,7 @@ const LEVEL_LABELS = ["", "Beginner", "Intermediate", "Advanced", "Expert", "Mas
 const LEVEL_COLORS = ["bg-muted", "bg-amber-500/20 text-amber-700", "bg-blue-500/20 text-blue-700", "bg-green-500/20 text-green-700", "bg-purple-500/20 text-purple-700", "bg-red-500/20 text-red-700"];
 
 export default function Competencies() {
+  const { t } = useTranslation();
   const { user } = useAuth();
   const userId = user?._id;
   const matrix = useQuery(api.competencies.myMatrix, userId ? { userId } : "skip");
@@ -29,7 +31,7 @@ export default function Competencies() {
       <div className="max-w-6xl mx-auto px-4 py-8">
         <div className="mb-6">
           <p className="text-xs text-term-green font-mono">[ok] competency skills matrix</p>
-          <h1 className="text-2xl font-bold mt-1">My Skills</h1>
+          <h1 className="text-2xl font-bold mt-1">{t("page.competencies.title")}</h1>
           <p className="text-muted-foreground font-mono text-sm">Track proficiency across all agriculture disciplines</p>
         </div>
 

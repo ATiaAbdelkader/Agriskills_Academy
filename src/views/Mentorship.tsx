@@ -1,3 +1,4 @@
+import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
@@ -5,6 +6,7 @@ import { useState } from "react";
 import { UserCheck, Star, Users, MessageCircle } from "lucide-react";
 
 export default function Mentorship() {
+  const { t } = useTranslation();
   const { user } = useAuth(); const userId = user?._id;
   const mentors = useQuery(api.mentorships.listMentors, {});
   const myData = useQuery(api.mentorships.myMentorships, userId ? { userId } : "skip");
@@ -14,7 +16,7 @@ export default function Mentorship() {
   return (
     <div className="min-h-screen bg-background">
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <h1 className="text-2xl font-bold mb-2">Mentorship</h1>
+        <h1 className="text-2xl font-bold mb-2">{t("page.mentorship.title")}</h1>
         <p className="text-muted-foreground font-mono text-sm mb-6">Connect with experienced mentors for guided learning</p>
 
         {/* My Mentorships */}

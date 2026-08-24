@@ -1,3 +1,4 @@
+import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
@@ -31,6 +32,7 @@ const MONTHS = ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep
 const SEASONS = ["", "Spring", "Summer", "Autumn", "Winter"];
 
 export default function FarmSimulator() {
+  const { t } = useTranslation();
   const { user } = useAuth();
   const userId = user?._id;
   const [tab, setTab] = useState<Tab>("overview");
@@ -84,7 +86,7 @@ export default function FarmSimulator() {
         <div className="max-w-4xl mx-auto px-4 py-8">
           <div className="mb-6">
             <p className="text-xs text-term-green font-mono">[system] virtual farm simulator</p>
-            <h1 className="text-2xl font-bold mt-1">Farm Simulator</h1>
+            <h1 className="text-2xl font-bold mt-1">{t("page.farmsimulator.title")}</h1>
             <p className="text-muted-foreground font-mono text-sm">Manage a realistic virtual farm through seasons</p>
           </div>
 

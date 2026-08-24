@@ -1,4 +1,5 @@
 "use client";
+import { useTranslation } from "@/lib/i18n/provider";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { api } from "@/convex/_generated/api";
@@ -9,6 +10,7 @@ import { useQuery } from "@/lib/convex-react-safe";
 import { ArrowLeft, ChevronRight, Package, Tag } from "lucide-react";
 
 export default function Bundles() {
+  const { t } = useTranslation();
   const params = useParams<{ slug: string }>();
   const slug = params?.slug;
   const bundles = useQuery(api.bundles.list);
@@ -23,7 +25,7 @@ export default function Bundles() {
 
       <div className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6">
         <p className="text-xs text-term-green">[ok] packs open — bundle pricing</p>
-        <h1 className="mt-3 text-3xl font-bold tracking-tight">Course Bundles</h1>
+        <h1 className="mt-3 text-3xl font-bold tracking-tight">{t("page.bundles.title")}</h1>
         <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
           Curated course packs at a bundled price. Booking any included course
           with the bundle's code applies the discount automatically — no

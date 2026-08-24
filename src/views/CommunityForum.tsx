@@ -1,4 +1,5 @@
 "use client";
+import { useTranslation } from "@/lib/i18n/provider";
 import { useState, useMemo } from "react";
 import Link from "next/link";
 import { AppHeader } from "@/components/AppHeader";
@@ -200,6 +201,7 @@ const SAMPLE_POSTS: ForumPost[] = [
 
 /* ── Component ──────────────────────────────────────────────── */
 export default function CommunityForum() {
+  const { t } = useTranslation();
   const { user } = useAuth();
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState("");
@@ -270,7 +272,7 @@ export default function CommunityForum() {
               <div className="flex size-10 items-center justify-center rounded-xl bg-green-500/10">
                 <MessageSquare className="size-5 text-green-600" />
               </div>
-              <h1 className="text-3xl font-bold tracking-tight">Community Forum</h1>
+              <h1 className="text-3xl font-bold tracking-tight">{t("page.community.title")}</h1>
             </div>
             <p className="text-muted-foreground max-w-xl">
               Ask questions, share knowledge, and connect with fellow farmers and agricultural learners.

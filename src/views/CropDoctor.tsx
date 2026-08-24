@@ -1,4 +1,5 @@
 "use client";
+import { useTranslation } from "@/lib/i18n/provider";
 import Link from "next/link";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
@@ -8,6 +9,7 @@ import { Camera, Search, AlertTriangle, CheckCircle, BookOpen, Stethoscope } fro
 import { toast } from "sonner";
 
 export default function CropDoctor() {
+  const { t } = useTranslation();
   const { user } = useAuth();
   const userId = user?._id;
   const [symptoms, setSymptoms] = useState("");
@@ -49,7 +51,7 @@ export default function CropDoctor() {
       <div className="max-w-4xl mx-auto px-4 py-8">
         <div className="mb-6">
           <p className="text-xs text-term-green font-mono">[ai] crop doctor</p>
-          <h1 className="text-2xl font-bold mt-1">AI Crop Doctor</h1>
+          <h1 className="text-2xl font-bold mt-1">{t("page.cropdoctor.title")}</h1>
           <p className="text-muted-foreground font-mono text-sm">Describe symptoms or upload a photo for instant diagnosis</p>
         </div>
 

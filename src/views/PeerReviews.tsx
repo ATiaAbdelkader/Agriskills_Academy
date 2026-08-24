@@ -1,3 +1,4 @@
+import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
@@ -5,6 +6,7 @@ import { useState } from "react";
 import { FileText, CheckCircle, Clock, Star } from "lucide-react";
 
 export default function PeerReviews() {
+  const { t } = useTranslation();
   const { user } = useAuth(); const userId = user?._id;
   const mySubmissions = useQuery(api.peerReviews.mySubmissions, userId ? { userId } : "skip");
   const pendingReviews = useQuery(api.peerReviews.pendingReviews, userId ? { reviewerId: userId } : "skip");
@@ -41,7 +43,7 @@ export default function PeerReviews() {
       <div className="max-w-4xl mx-auto px-4 py-8">
         <div className="flex items-center justify-between mb-6">
           <div>
-            <h1 className="text-2xl font-bold">Peer Reviews</h1>
+            <h1 className="text-2xl font-bold">{t("page.peerreviews.title")}</h1>
             <p className="text-muted-foreground font-mono text-sm">Submit work and review classmates' assignments</p>
           </div>
           <button onClick={() => setShowSubmit(!showSubmit)} className="px-3 py-1.5 bg-green-600 text-white rounded text-sm font-mono">Submit Work</button>

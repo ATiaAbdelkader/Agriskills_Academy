@@ -1,3 +1,4 @@
+import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
@@ -5,6 +6,7 @@ import { useState } from "react";
 import { ShoppingBag, Star, Lock, Check } from "lucide-react";
 
 export default function Store() {
+  const { t } = useTranslation();
   const { user } = useAuth(); const userId = user?._id;
   const items = useQuery(api.store.listItems, {});
   const purchases = useQuery(api.store.myPurchases, userId ? { userId } : "skip");
@@ -33,7 +35,7 @@ export default function Store() {
       <div className="max-w-4xl mx-auto px-4 py-8">
         <div className="flex items-center justify-between mb-6">
           <div>
-            <h1 className="text-2xl font-bold">Store</h1>
+            <h1 className="text-2xl font-bold">{t("page.store.title")}</h1>
             <p className="text-muted-foreground font-mono text-sm">Spend your earned points on rewards</p>
           </div>
           <div className="flex items-center gap-2 px-4 py-2 bg-amber-500/10 border border-amber-500/30 rounded-lg">

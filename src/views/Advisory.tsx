@@ -1,3 +1,4 @@
+import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
@@ -8,6 +9,7 @@ import { toast } from "sonner";
 const MONTHS = ["", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
 export default function Advisory() {
+  const { t } = useTranslation();
   const { user } = useAuth();
   const userId = user?._id;
   const [showSetup, setShowSetup] = useState(false);
@@ -39,7 +41,7 @@ export default function Advisory() {
       <div className="max-w-5xl mx-auto px-4 py-8">
         <div className="mb-6">
           <p className="text-xs text-term-green font-mono">[ai] hyperlocal advisory</p>
-          <h1 className="text-2xl font-bold mt-1">Farm Advisory</h1>
+          <h1 className="text-2xl font-bold mt-1">{t("page.advisory.title")}</h1>
           <p className="text-muted-foreground font-mono text-sm">Personalized advice based on your location and climate zone</p>
         </div>
 

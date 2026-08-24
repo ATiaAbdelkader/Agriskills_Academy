@@ -1,3 +1,4 @@
+import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
@@ -5,6 +6,7 @@ import { useState } from "react";
 import { Trophy, Zap, Target, CheckCircle, Gift } from "lucide-react";
 
 export default function Challenges() {
+  const { t } = useTranslation();
   const { user } = useAuth(); const userId = user?._id;
   const challenges = useQuery(api.challenges.activeChallenges, {});
   const myProgress = useQuery(api.challenges.myProgress, userId ? { userId } : "skip");
@@ -21,7 +23,7 @@ export default function Challenges() {
     <div className="min-h-screen bg-background">
       <div className="max-w-4xl mx-auto px-4 py-8">
         <div className="mb-6">
-          <h1 className="text-2xl font-bold">Weekly Challenges</h1>
+          <h1 className="text-2xl font-bold">{t("page.challenges.title")}</h1>
           <p className="text-muted-foreground font-mono text-sm">Complete challenges to earn points and badges</p>
         </div>
 

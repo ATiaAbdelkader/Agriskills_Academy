@@ -1,9 +1,11 @@
+import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery } from "@/lib/convex-react-safe";
 import { api } from "@/convex/_generated/api";
 import { AppHeader } from "@/components/AppHeader";
 import { Trophy, Medal, Flame, BookOpen, Award, Star } from "lucide-react";
 
 export default function Leaderboard() {
+  const { t } = useTranslation();
   const leaderboard = useQuery(api.leaderboard.global);
   const myRank = useQuery(api.leaderboard.myRank);
 
@@ -14,7 +16,7 @@ export default function Leaderboard() {
         <p className="text-xs text-term-green">
           [ok] leaderboard — student rankings & achievements
         </p>
-        <h1 className="mt-3 text-3xl font-bold tracking-tight">Leaderboard</h1>
+        <h1 className="mt-3 text-3xl font-bold tracking-tight">{t("page.leaderboard.title")}</h1>
         <p className="mt-2 text-sm text-muted-foreground">
           See how you rank among fellow students. Points are earned through
           course completion, quiz scores, and consistent study habits.

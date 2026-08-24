@@ -1,3 +1,4 @@
+import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
@@ -8,6 +9,7 @@ import { toast } from "sonner";
 type Tab = "plans" | "soil" | "roi";
 
 export default function FarmTools() {
+  const { t } = useTranslation();
   const { user } = useAuth();
   const userId = user?._id;
   const [tab, setTab] = useState<Tab>("plans");
@@ -53,7 +55,7 @@ export default function FarmTools() {
       <div className="max-w-4xl mx-auto px-4 py-8">
         <div className="mb-6">
           <p className="text-xs text-term-green font-mono">[ok] farm planning tools</p>
-          <h1 className="text-2xl font-bold mt-1">Farm Tools</h1>
+          <h1 className="text-2xl font-bold mt-1">{t("page.farmtools.title")}</h1>
           <p className="text-muted-foreground font-mono text-sm">Plan your operation, analyze soil, and calculate returns</p>
         </div>
 

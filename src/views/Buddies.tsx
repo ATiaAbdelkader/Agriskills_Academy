@@ -1,3 +1,4 @@
+import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
@@ -6,6 +7,7 @@ import { Users, UserPlus, MessageCircle, Send, CheckCircle, Clock } from "lucide
 import { toast } from "sonner";
 
 export default function Buddies() {
+  const { t } = useTranslation();
   const { user } = useAuth();
   const userId = user?._id;
   const buddies = useQuery(api.buddies.myBuddies);
@@ -44,7 +46,7 @@ export default function Buddies() {
       <div className="max-w-5xl mx-auto px-4 py-8">
         <div className="flex items-center gap-3 mb-6">
           <Users className="w-6 h-6 text-[var(--color-primary,#16a34a)]" />
-          <h1 className="text-2xl font-bold tracking-tight">Learning Buddies</h1>
+          <h1 className="text-2xl font-bold tracking-tight">{t("page.buddies.title")}</h1>
         </div>
 
         <button

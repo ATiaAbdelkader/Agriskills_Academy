@@ -1,4 +1,5 @@
 "use client";
+import { useTranslation } from "@/lib/i18n/provider";
 import Link from "next/link";
 import { api } from "@/convex/_generated/api";
 import { AppHeader } from "@/components/AppHeader";
@@ -8,6 +9,7 @@ import { useQuery_experimental } from "@/lib/convex-react-safe";
 import { BookOpen, Clock3, GraduationCap, TriangleAlert, UserRound } from "lucide-react";
 
 export default function Instructors() {
+  const { t } = useTranslation();
   // Non-throwing variant: a failed query renders an error state instead of
   // taking the whole app down through the error boundary.
   const query = useQuery_experimental({
@@ -31,7 +33,7 @@ export default function Instructors() {
         <p className="text-xs text-term-green">
           [ok] instructor directory — public
         </p>
-        <h1 className="mt-3 text-3xl font-bold tracking-tight">Instructors</h1>
+        <h1 className="mt-3 text-3xl font-bold tracking-tight">{t("page.instructors.title")}</h1>
         <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
           The people behind the material. Every course lists the instructor who
           wrote and teaches it — and every instructor's courses live under one

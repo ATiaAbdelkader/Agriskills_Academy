@@ -1,3 +1,4 @@
+import { useTranslation } from "@/lib/i18n/provider";
 import { useState } from "react";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "@/convex/_generated/api";
@@ -16,6 +17,7 @@ import {
 } from "lucide-react";
 
 export default function FieldJournal() {
+  const { t } = useTranslation();
   const entries = useQuery(api.fieldJournal.myEntries);
   const createEntry = useMutation(api.fieldJournal.create);
   const updateEntry = useMutation(api.fieldJournal.update);
@@ -161,7 +163,7 @@ export default function FieldJournal() {
         </p>
         <div className="mt-3 flex items-center justify-between">
           <div>
-            <h1 className="text-3xl font-bold tracking-tight">Field Journal</h1>
+            <h1 className="text-3xl font-bold tracking-tight">{t("page.fieldjournal.title")}</h1>
             <p className="mt-2 text-sm text-muted-foreground">
               Log soil readings, crop conditions, and field observations. Build
               a personal knowledge base from your practical experience.

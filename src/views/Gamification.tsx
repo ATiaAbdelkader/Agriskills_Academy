@@ -1,3 +1,4 @@
+import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
@@ -19,6 +20,7 @@ function getLevel(points: number) {
 }
 
 export default function Gamification() {
+  const { t } = useTranslation();
   const { user } = useAuth();
   const stats = useQuery(api.gamification.myStats);
   const leaderboard = useQuery(api.gamification.leaderboard);
@@ -35,7 +37,7 @@ export default function Gamification() {
       <div className="max-w-5xl mx-auto px-4 py-8">
         <div className="flex items-center gap-3 mb-6">
           <Trophy className="w-6 h-6 text-[var(--color-primary,#16a34a)]" />
-          <h1 className="text-2xl font-bold tracking-tight">Gamification Hub</h1>
+          <h1 className="text-2xl font-bold tracking-tight">{t("page.gamification.title")}</h1>
         </div>
 
         {/* Player Card */}

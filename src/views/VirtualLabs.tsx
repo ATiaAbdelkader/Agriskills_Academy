@@ -1,3 +1,4 @@
+import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
@@ -53,6 +54,7 @@ function calculateLab(type: string, inputs: Record<string, number | string | boo
 }
 
 export default function VirtualLabs() {
+  const { t } = useTranslation();
   const { user } = useAuth();
   const userId = user?._id;
   const labs = useQuery(api.virtualLabs.list, {});
@@ -89,7 +91,7 @@ export default function VirtualLabs() {
       <div className="max-w-4xl mx-auto px-4 py-8">
         <div className="mb-6">
           <p className="text-xs text-term-green font-mono">[ok] virtual lab simulations</p>
-          <h1 className="text-2xl font-bold mt-1">Interactive Labs</h1>
+          <h1 className="text-2xl font-bold mt-1">{t("page.virtuallabs.title")}</h1>
           <p className="text-muted-foreground font-mono text-sm">Practice real calculations with hands-on simulations</p>
         </div>
 

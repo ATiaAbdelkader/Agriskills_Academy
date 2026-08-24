@@ -1,4 +1,5 @@
 "use client";
+import { useTranslation } from "@/lib/i18n/provider";
 import Link from "next/link";
 import { api } from "@/convex/_generated/api";
 import { AppHeader } from "@/components/AppHeader";
@@ -75,6 +76,7 @@ function NameForm({ user }: { user: User }) {
 }
 
 export default function Settings() {
+  const { t } = useTranslation();
   const { user } = useAuth();
 
   return (
@@ -85,7 +87,7 @@ export default function Settings() {
         <p className="text-xs text-term-green">
           [ok] account — profile settings
         </p>
-        <h1 className="mt-3 text-3xl font-bold tracking-tight">Settings</h1>
+        <h1 className="mt-3 text-3xl font-bold tracking-tight">{t("page.settings.title")}</h1>
         <p className="mt-2 text-sm text-muted-foreground">
           Manage the name shown across the academy — on certificates, comments,
           and reviews.

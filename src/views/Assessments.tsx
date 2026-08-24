@@ -1,3 +1,4 @@
+import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
@@ -6,6 +7,7 @@ import { ClipboardCheck, Upload, CheckCircle2, Clock, Star, ArrowLeft } from "lu
 import { toast } from "sonner";
 
 export default function Assessments() {
+  const { t } = useTranslation();
   useAuth();
   const types = useQuery(api.assessments.listTypes);
   const mySubmissions = useQuery(api.assessments.mySubmissions);
@@ -41,7 +43,7 @@ export default function Assessments() {
       <div className="max-w-5xl mx-auto px-4 py-8">
         <div className="flex items-center gap-3 mb-6">
           <ClipboardCheck className="w-6 h-6 text-[var(--color-primary,#16a34a)]" />
-          <h1 className="text-2xl font-bold tracking-tight">Practical Skill Assessments</h1>
+          <h1 className="text-2xl font-bold tracking-tight">{t("page.assessments.title")}</h1>
         </div>
 
         {selectedType ? (

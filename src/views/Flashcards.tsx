@@ -1,4 +1,5 @@
 "use client";
+import { useTranslation } from "@/lib/i18n/provider";
 import Link from "next/link";
 import { api } from "@/convex/_generated/api";
 import { AppHeader } from "@/components/AppHeader";
@@ -38,6 +39,7 @@ type Card = {
 };
 
 export default function Flashcards() {
+  const { t } = useTranslation();
   const dueCards = useQuery(api.flashcards.dueCards);
   const stats = useQuery(api.flashcards.myStats);
   const courseCards = useQuery(api.flashcards.byCourse);
@@ -106,7 +108,7 @@ export default function Flashcards() {
           <span>spaced repetition engine — FSRS algorithm</span>
         </div>
 
-        <h1 className="mt-3 text-3xl font-bold tracking-tight">Flashcards</h1>
+        <h1 className="mt-3 text-3xl font-bold tracking-tight">{t("page.flashcards.title")}</h1>
         <p className="mt-2 text-sm text-muted-foreground">
           Review wrong quiz answers at optimal intervals. Cards you struggle
           with appear more often; mastered cards fade into the background.

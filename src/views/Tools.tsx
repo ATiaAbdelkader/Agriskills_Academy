@@ -1,3 +1,4 @@
+import { useTranslation } from "@/lib/i18n/provider";
 import { useState } from "react";
 import { Calculator, Calendar, Thermometer, Droplets, ArrowRightLeft, Beaker } from "lucide-react";
 
@@ -121,6 +122,7 @@ function UnitConverter() {
 }
 
 export default function Tools() {
+  const { t } = useTranslation();
   const [active, setActive] = useState<Tool>("ph");
   const tabs: { id: Tool; label: string; icon: React.ReactNode }[] = [
     { id: "ph", label: "Soil pH", icon: <Beaker className="w-4 h-4" /> },
@@ -131,7 +133,7 @@ export default function Tools() {
   return (
     <div className="min-h-screen bg-background">
       <div className="max-w-3xl mx-auto px-4 py-8">
-        <h1 className="text-2xl font-bold mb-2">Farm Tools</h1>
+        <h1 className="text-2xl font-bold mb-2">{t("page.farmtools.title")}</h1>
         <p className="text-muted-foreground mb-6 font-mono text-sm">Interactive calculators and references for agriculture</p>
         <div className="flex gap-2 mb-6 flex-wrap">
           {tabs.map((t) => (

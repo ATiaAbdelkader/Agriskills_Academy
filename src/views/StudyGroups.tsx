@@ -1,3 +1,4 @@
+import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
@@ -5,6 +6,7 @@ import { useState } from "react";
 import { Users, Plus, MessageCircle, Send } from "lucide-react";
 
 export default function StudyGroups() {
+  const { t } = useTranslation();
   const { user } = useAuth(); const userId = user?._id;
   const groups = useQuery(api.studyGroups.list, {});
   const myGroups = useQuery(api.studyGroups.myGroups, userId ? { userId } : "skip");
@@ -47,7 +49,7 @@ export default function StudyGroups() {
       <div className="max-w-6xl mx-auto px-4 py-8">
         <div className="flex items-center justify-between mb-6">
           <div>
-            <h1 className="text-2xl font-bold">Study Groups</h1>
+            <h1 className="text-2xl font-bold">{t("page.studygroups.title")}</h1>
             <p className="text-muted-foreground font-mono text-sm">Learn together with fellow students</p>
           </div>
           <button onClick={() => setShowCreate(!showCreate)} className="flex items-center gap-1.5 px-3 py-1.5 bg-green-600 text-white rounded text-sm font-mono">

@@ -1,4 +1,5 @@
 "use client";
+import { useTranslation } from "@/lib/i18n/provider";
 import Link from "next/link";
 import { useQuery } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
@@ -6,6 +7,7 @@ import { useAuth } from "@/hooks/use-auth";
 import { Award, BookOpen, Star, Flame } from "lucide-react";
 
 export default function Portfolio() {
+  const { t } = useTranslation();
   const { user } = useAuth(); const userId = user?._id;
   const stats = useQuery(api.gamification.myStats);
   const progress = useQuery(api.progress.myProgress);
@@ -19,7 +21,7 @@ export default function Portfolio() {
       <div className="max-w-4xl mx-auto px-4 py-8">
         <div className="text-center mb-10">
           <div className="w-20 h-20 bg-green-600 rounded-full flex items-center justify-center text-white text-3xl font-bold mx-auto mb-4">S</div>
-          <h1 className="text-2xl font-bold">My Learning Portfolio</h1>
+          <h1 className="text-2xl font-bold">{t("page.portfolio.title")}</h1>
           <p className="text-muted-foreground font-mono text-sm mt-1">Your achievements and progress at AgriSkills Academy</p>
         </div>
 

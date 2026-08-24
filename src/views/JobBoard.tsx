@@ -1,4 +1,5 @@
 "use client";
+import { useTranslation } from "@/lib/i18n/provider";
 import { useState, useMemo } from "react";
 import Link from "next/link";
 import { AppHeader } from "@/components/AppHeader";
@@ -257,6 +258,7 @@ const JOB_TYPES = [...new Set(JOBS.map((j) => j.type))];
 
 /* ── Component ──────────────────────────────────────────────── */
 export default function JobBoard() {
+  const { t } = useTranslation();
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [selectedType, setSelectedType] = useState<string | null>(null);
@@ -313,7 +315,7 @@ export default function JobBoard() {
             <div className="flex size-10 items-center justify-center rounded-xl bg-green-500/10">
               <Briefcase className="size-5 text-green-600" />
             </div>
-            <h1 className="text-3xl font-bold tracking-tight">AgriJobs Board</h1>
+            <h1 className="text-3xl font-bold tracking-tight">{t("page.jobs.title")}</h1>
           </div>
           <p className="text-muted-foreground max-w-2xl">
             Find career opportunities in agriculture. From farm management to AgTech,

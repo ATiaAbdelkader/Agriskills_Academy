@@ -1,4 +1,5 @@
 "use client";
+import { useTranslation } from "@/lib/i18n/provider";
 import { useState, useMemo } from "react";
 import Link from "next/link";
 import { AppHeader } from "@/components/AppHeader";
@@ -238,6 +239,7 @@ const STATUS_CONFIG = {
 
 /* ── Component ──────────────────────────────────────────────── */
 export default function GrantFinder() {
+  const { t } = useTranslation();
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [selectedRegion, setSelectedRegion] = useState<string | null>(null);
@@ -290,7 +292,7 @@ export default function GrantFinder() {
             <div className="flex size-10 items-center justify-center rounded-xl bg-green-500/10">
               <Landmark className="size-5 text-green-600" />
             </div>
-            <h1 className="text-3xl font-bold tracking-tight">Grants & Subsidies</h1>
+            <h1 className="text-3xl font-bold tracking-tight">{t("page.grants.title")}</h1>
           </div>
           <p className="text-muted-foreground max-w-2xl">
             Find funding opportunities for your farm. Browse grants, subsidies, and programs

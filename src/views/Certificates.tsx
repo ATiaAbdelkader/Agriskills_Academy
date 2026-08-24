@@ -1,4 +1,5 @@
 "use client";
+import { useTranslation } from "@/lib/i18n/provider";
 import Link from "next/link";
 import { api } from "@/convex/_generated/api";
 import { AppHeader } from "@/components/AppHeader";
@@ -22,6 +23,7 @@ function hasCourse<T extends { course: unknown }>(
 }
 
 export default function Certificates() {
+  const { t } = useTranslation();
   const { user } = useAuth();
   const progress = useQuery(api.progress.myProgress);
   const courses = useQuery(api.courses.list);
@@ -51,7 +53,7 @@ export default function Certificates() {
           <Sprout className="size-4 text-term-green" />
           <p className="text-xs text-term-green">[ok] certificates on file</p>
         </div>
-        <h1 className="mt-3 text-3xl font-bold tracking-tight">Certificates</h1>
+        <h1 className="mt-3 text-3xl font-bold tracking-tight">{t("page.certificates.title")}</h1>
         <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
           Every course you complete issues a certificate. Open one to view it
           or save it as a PDF — certificates stay attached to your account
