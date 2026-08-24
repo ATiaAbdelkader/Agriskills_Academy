@@ -31,6 +31,9 @@ import {
   Handshake,
   TrendingUp,
   Medal,
+  Briefcase,
+  Landmark,
+  MessageSquare,
 } from "lucide-react";
 import { useState, type ReactNode } from "react";
 import { toast } from "sonner";
@@ -187,6 +190,10 @@ export default function Dashboard() {
         {/* ── Quick Access to New Features */}
         <div className="mt-8 grid grid-cols-3 gap-3 sm:grid-cols-6">
           {[
+            { to: "/calendar", label: "Growing Calendar", icon: CalendarDays },
+            { to: "/community", label: "Community", icon: MessageSquare },
+            { to: "/grants", label: "Grants", icon: Landmark },
+            { to: "/jobs", label: "AgriJobs", icon: Briefcase },
             { to: "/nudges", label: "Nudges", icon: Bell },
             { to: "/assessments", label: "Assessments", icon: ClipboardList },
             { to: "/peer-teaching", label: "Peer Teach", icon: Handshake },
