@@ -35,6 +35,7 @@ import {
   Briefcase,
   Landmark,
   MessageSquare,
+  Target,
 } from "lucide-react";
 import { useState, type ReactNode } from "react";
 import { toast } from "sonner";
@@ -171,6 +172,9 @@ export default function Dashboard() {
               <Link href="/gamification">Gamification</Link>
             </Button>
             <Button asChild variant="outline" size="sm" className="rounded-xl text-sm">
+              <Link href="/competencies">Competency Passport</Link>
+            </Button>
+            <Button asChild variant="outline" size="sm" className="rounded-xl text-sm">
               <Link href="/ai-assistant">AI assistant</Link>
             </Button>
             {isAdmin && (
@@ -202,6 +206,7 @@ export default function Dashboard() {
             { to: "/farm-progress", label: "Farm Progress", icon: TrendingUp },
             { to: "/buddies", label: "Buddies", icon: Users },
             { to: "/badges", label: "Badges", icon: Medal },
+            { to: "/competencies", label: "Competencies", icon: Target },
           ].map((item) => (
             <Link
               key={item.to}
