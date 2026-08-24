@@ -61,6 +61,42 @@ export const extraCourse70: ExtraCourse = {
           { question: "What is the most common contamination in mushroom farming?", options: ["Bacteria", "Green mold (Trichoderma)", "Insects", "Viruses"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
+    },
+    {
+      title: "Growing Room Environment & Fruitification",
+      content: [
+        { type: "paragraph", text: "Fruiting begins when mycelium is fully colonized and triggered by fresh air exchange, light, and a temperature drop. Oyster mushrooms fruit best at 15-21°C with 85-95% humidity; shiitake prefers 16-20°C after a cold shock. CO2 above 800-1,000 ppm produces long stems and tiny caps — ventilation is your yield dial." },
+        { type: "paragraph", text: "Humidity without stagnation is the art: ultrasonic misters or wet walls maintain moisture while oscillating fans keep air moving. Pinhead mushrooms abort if humidity crashes for even a few hours — check evaporative rates twice daily in dry seasons." },
+        { type: "paragraph", text: "Light needs are modest but real: 500-1,000 lux for 8-12 hours daily orients pins and develops cap color. Simple LED strips suffice. Track each flush's weight per substrate block — blocks typically yield 25-40% of wet substrate weight across three flushes." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "High CO2 levels in the growing room cause:", options: ["Faster growth", "Long stems and small caps", "Blue coloring", "Nothing"], answerIndex: 1 },
+          { question: "What light level do fruiting mushrooms need?", options: ["Total darkness", "500-1,000 lux for 8-12 hours", "Direct sunlight all day", "UV lamps 24/7"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+    {
+      title: "Contamination & Pest Management",
+      content: [
+        { type: "paragraph", text: "Green mold (Trichoderma), black pin molds, and bacterial blotch destroy more mushroom farms than bad markets do. Defense happens in layers: sterile spawn, pasteurized substrate (60-65°C for 8 hours), clean inoculation spaces, and strict facility hygiene between cycles." },
+        { type: "paragraph", text: "Scout daily: green or black sporulation means isolate immediately — bag and remove contaminated blocks before spores spread through air handling. Bacterial blotch shows as brown slippery caps and signals overwatering or poor airflow rather than invasion." },
+        { type: "paragraph", text: "Fungus gnats and phorid flies vector mold spores between rooms. Sticky traps monitor pressure; screened inlets, door sweeps, and drying-out periods between breaks break their lifecycle. Never spray insecticides on fruiting bodies — biological control and sanitation only." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "Green mold contamination should be:", options: ["Ignored until harvest", "Bagged and removed immediately before spores spread", "Watered heavily", "Exposed to sunlight"], answerIndex: 1 },
+          { question: "Brown slimy caps usually indicate:", options: ["Good nutrition", "Overwatering and poor airflow (bacterial blotch)", "Too much light", "Old age"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+    {
+      title: "Post-Harvest, Value Addition & Markets",
+      content: [
+        { type: "paragraph", text: "Mushrooms keep respiring after harvest — they are living produce. Cool to 2-4°C immediately, store in breathable packaging (never sealed plastic), and expect oysters to hold 5-7 days refrigerated versus 2-3 days at room temperature. Sell within 48 hours whenever possible." },
+        { type: "paragraph", text: "Value addition transforms thin margins: dried mushrooms sell for 5-10x fresh weight pricing with a shelf life of years; powdered blends, mushroom jerky, tinctures (lion's mane, reishi), and grow-at-home kits all capture premium segments. Drying also absorbs gluts when restaurants cancel orders." },
+        { type: "paragraph", text: "Channel strategy: restaurants pay best for consistent weekly quality; farmers markets build brand and move cosmetically imperfect fruit; grocers want uniform punnets and steady volume. Spent substrate sells as compost or garden soil amendment — closing the loop adds revenue and reduces disposal costs." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "Why must mushrooms breathe after harvest?", options: ["They photosynthesize", "They are still alive and respiring", "To dry them out", "They do not need air"], answerIndex: 1 },
+          { question: "Dried mushrooms command roughly what price multiple vs fresh?", options: ["Same price", "5-10x fresh weight pricing", "Half the price", "One-quarter the price"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
     }
   ]
 };

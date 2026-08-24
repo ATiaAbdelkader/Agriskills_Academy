@@ -63,6 +63,42 @@ export const extraCourse78: ExtraCourse = {
           { question: "What are prescription maps used for?", options: ["Decoration", "Guiding variable-rate application of inputs by farm equipment", "Weather forecasting", "Social media posts"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
+    },
+    {
+      title: "Multispectral Imaging & NDVI Workflows",
+      content: [
+        { type: "paragraph", text: "Plants reflect near-infrared strongly when healthy and absorb red light for photosynthesis — NDVI (Normalized Difference Vegetation Index) exploits this gap to quantify vigor: (NIR - Red) / (NIR + Red). Values run 0.2 for bare soil to 0.9 for dense canopy. Declining NDVI zones flag stress before eyes catch yellowing." },
+        { type: "paragraph", text: "Beyond NDVI, advanced indices answer specific questions: NDRE uses red-edge bands to see through dense canopy (better nitrogen assessment late-season), thermal imaging maps stomatal closure for water stress, and RGB photogrammetry builds 3D canopy models estimating plant height and biomass volume." },
+        { type: "paragraph", text: "A production-grade workflow: plan flight at 70-75% image overlap, fly at consistent altitude/time-of-day, process with OpenDroneMap or Pix4D into orthomosaics and index maps, ground-truth anomalies with field scouting, then convert prescriptions into variable-rate application files. The drone is 20% of the system — the workflow is the product." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "What does an NDVI value near 0.9 indicate?", options: ["Bare soil", "Dense healthy canopy", "Dead vegetation", "Water"], answerIndex: 1 },
+          { question: "Why use NDRE instead of NDVI late in the season?", options: ["It is cheaper", "Red-edge penetrates dense canopy better for late nitrogen assessment", "It needs no calibration", "It works at night"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+    {
+      title: "Fleet Maintenance, Batteries & Safety Programs",
+      content: [
+        { type: "paragraph", text: "Fleet operations live or die on battery discipline: lithium packs degrade fastest stored fully charged or fully empty — keep them at 50-60% for storage, cycle-count them, retire packs after 300-500 cycles or when capacity drops below 80%. A structured battery log prevents mid-mission power failures and fire risks." },
+        { type: "paragraph", text: "Maintenance follows manufacturer hour-based schedules: propeller inspection every flight, gimbal calibration weekly, firmware updates staged (never fleet-wide on mission day), motor bearing checks monthly. One aircraft down is an inconvenience; a fleet grounded by a skipped recall is lost season data." },
+        { type: "paragraph", text: "Safety programs are regulatory requirements in most jurisdictions: written flight operations manual, incident reporting procedures, crew training records, insurance coverage verified per operation type, and pre-flight checklists enforced without exception. Drones over livestock need special care — animal-welfare distance rules apply alongside airspace rules." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "How should LiPo batteries be stored long-term?", options: ["Fully charged", "At 50-60% charge in cool conditions", "Fully drained", "In direct sunlight"], answerIndex: 1 },
+          { question: "When should fleet firmware updates be deployed?", options: ["All at once on mission day", "Staged gradually, never on critical flight days", "Never", "Only during flights"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+    {
+      title: "Regulations & Flight Operations Management",
+      content: [
+        { type: "paragraph", text: "Drone regulation clusters into weight classes: sub-250g craft face minimal requirements almost everywhere; commercial operations typically demand pilot certification (Part 107 in the US, EASA A2 in Europe), registration, and visual line-of-sight. BVLOS (beyond visual line of sight) requires waivers and often a remote ID broadcast." },
+        { type: "paragraph", text: "Operations management software turns compliance into routine: platforms like DroneDeploy and AirData track flight logs automatically, flag airspace restrictions (LAANC authorization near airports in minutes), monitor maintenance intervals, and generate the audit trail regulators increasingly request." },
+        { type: "paragraph", text: "Scaling from one drone to a fleet changes the job: define standard operating procedures so any certified pilot can execute missions consistently; standardize hardware within fleets to simplify spares and training; schedule missions around weather windows systematically rather than opportunistically; and centralize data processing so imagery becomes comparable across pilots, dates, and fields." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "What extra approval does beyond-visual-line-of-sight flying require?", options: ["None anywhere", "Special waivers plus usually Remote ID broadcast", "Just a phone app", "Only good weather"], answerIndex: 1 },
+          { question: "Why standardize hardware across a fleet?", options: ["Variety looks impressive", "Simplifies spare parts, training, and consistent data collection", "It is legally required everywhere", "Old drones are illegal"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
     }
   ]
 };

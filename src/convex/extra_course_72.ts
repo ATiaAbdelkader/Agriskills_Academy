@@ -61,6 +61,42 @@ export const extraCourse72: ExtraCourse = {
           { question: "What do smart barrels monitor?", options: ["Only temperature", "Temperature, humidity, oxygen, and wine volume", "Nothing — they are traditional", "Only barrel age"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
+    },
+    {
+      title: "Zone Management & Variable-Rate Application",
+      content: [
+        { type: "paragraph", text: "Vineyards are naturally heterogeneous — soil depth, drainage, and slope create vigor zones within a single block. Management zones are built by layering NDVI imagery, soil electrical conductivity maps, and historical yield data, then clustering into 3-5 distinct zones per block. Each zone gets its own prescription." },
+        { type: "paragraph", text: "Variable-rate application (VRA) puts inputs where they pay: high-vigor zones get more canopy thinning and less nitrogen; low-vigor zones receive targeted fertigation. Pruning weights calibrated by zone keep balance — over-vigorous vines shade grapes, delaying ripening and diluting flavor." },
+        { type: "paragraph", text: "The economics are proven: growers report 15-25% input savings on fertilizer and water with no quality loss, plus improved uniformity at harvest because fruit across the block reaches target Brix closer together — fewer passes, cleaner sorting." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "What data layers combine to define management zones?", options: ["Weather only", "NDVI, soil conductivity, and yield history", "Wine ratings", "Employee schedules"], answerIndex: 1 },
+          { question: "What happens in over-vigorous vine zones?", options: ["Grapes ripen faster", "Shading delays ripening and dilutes flavor", "Nothing changes", "Roots die"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+    {
+      title: "Water Stress & Irrigation Scheduling",
+      content: [
+        { type: "paragraph", text: "Controlled water stress is a quality tool in viticulture — mild deficit between veraison and harvest concentrates flavors, but crossing into real stress shuts down photosynthesis. The skill is holding the line, measured rather than guessed." },
+        { type: "paragraph", text: "Sensing options: midday stem water potential (pressure chamber, the gold standard), dendrometers tracking trunk shrinkage, sap flow sensors, and thermal imaging from drones where canopy temperature elevation flags stress zones. Combine one ground-truth method with spatial imagery for full-block coverage." },
+        { type: "paragraph", text: "Regulated Deficit Irrigation (RDI) schedules typically hold red varieties at 40-60% of crop evapotranspiration post-veraison in deep soils. White varieties generally avoid deficit before flowering — stress there costs yield and increases millerandage." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "Why is controlled water deficit used after veraison?", options: ["To save labor", "It concentrates flavors in red varieties", "It kills pests", "It speeds up harvest"], answerIndex: 1 },
+          { question: "What is the gold standard for measuring vine water status?", options: ["Guessing from leaf color", "Midday stem water potential via pressure chamber", "Rain gauge readings", "Soil color"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+    {
+      title: "Harvest Zoning & Block-Level Quality Mapping",
+      content: [
+        { type: "paragraph", text: "The payoff of precision viticulture lands at the weighbridge: yield monitors on harvesters map kilograms per vine row-by-row, and when paired with must analysis (Brix, pH, TA) per load, you build a quality map of every block." },
+        { type: "paragraph", text: "Selective harvesting follows: pick high-quality zones for reserve wines while lower-vigor or shaded sections go to entry-level lines — same vineyard, multiple price tiers. Machine harvesters with onboard sorting and zone-programmed routes execute this economically at scale." },
+        { type: "paragraph", text: "Multi-year maps reveal patterns single seasons miss: consistently underperforming corners justify replanting decisions, rootstock trials, or drainage investment. Wineries increasingly pay premiums for zone-separated deliveries — data-literate growers capture it." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "What does selective harvesting enable?", options: ["Faster tractors", "Same vineyard producing multiple quality tiers", "Fewer employees only", "Skipping fermentation"], answerIndex: 1 },
+          { question: "What do multi-year quality maps inform beyond harvest?", options: ["Label design", "Replanting, rootstock choice, and drainage investment", "Music playlists", "Nothing useful"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
     }
   ]
 };

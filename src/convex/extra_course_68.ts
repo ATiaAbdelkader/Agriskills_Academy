@@ -76,6 +76,30 @@ export const extraCourse68: ExtraCourse = {
           { question: "What is AMP Grazing?", options: ["Feeding animals in a barn", "Moving livestock frequently through small paddocks", "Grazing on open range", "Indoor animal farming"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
+    },
+    {
+      title: "Measuring Soil Carbon & MRV",
+      content: [
+        { type: "paragraph", text: "You cannot sell what you cannot measure. Soil organic carbon (SOC) is quantified by sampling at fixed depths (usually 0-30 cm), lab analysis by dry combustion, and bulk density correction to express results as tonnes of CO2-equivalent per hectare. Sampling design matters: stratify fields by zone and composite cores properly." },
+        { type: "paragraph", text: "Carbon programs require MRV — Measurement, Reporting, and Verification. Third-party verifiers audit your sampling protocol, practice-change evidence (planting records, tillage logs), and modeled sequestration rates. Typical verified rates run 0.3-1.0 tCO2e/ha/year for regenerative cropland." },
+        { type: "paragraph", text: "Emerging tools lower the cost barrier: remote sensing models estimate SOC from satellite reflectance, and spectral scanners estimate carbon on-the-go — but soil cores remain the ground truth that markets demand. Keep an unbroken chain-of-custody from field to lab." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "What does MRV stand for in carbon farming?", options: ["Maximum Return Value", "Measurement, Reporting, and Verification", "Minimum Required Volume", "Multi-Region Validation"], answerIndex: 1 },
+          { question: "What remains the ground-truth method for measuring soil carbon?", options: ["Satellite imagery alone", "Physical soil core sampling with lab analysis", "Drone photos", "Farmer estimates"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+    {
+      title: "Carbon Markets & Transition Economics",
+      content: [
+        { type: "paragraph", text: "Two market types exist: compliance markets (regulated caps, mostly forestry today) and voluntary carbon markets where farmers sell credits to corporations offsetting emissions. Voluntary agricultural credits currently price between $10-50/tCO2e depending on program rigor, co-benefits, and buyer demand." },
+        { type: "paragraph", text: "Read contract terms carefully: many programs take 20-40% fees, demand 10-25 year commitments, or claim reversal liability if tilled ground releases stored carbon. Aggregator platforms bundle small farms to reach transaction scale. Permanence buffers and additionality rules shape what qualifies." },
+        { type: "paragraph", text: "The honest economics: carbon payments alone rarely drive transition — $15-75/ha/year is helpful but modest. The bigger wins stack together: reduced input costs from less tillage and synthetic fertilizer, premium prices for regeneratively-labeled products, drought resilience, and yield stability in bad years." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "What should farmers scrutinize hardest in a carbon contract?", options: ["Logo colors", "Fees, commitment length, and reversal liability", "Number of pages", "Office location"], answerIndex: 1 },
+          { question: "What typically provides the biggest financial gain in regenerative transition?", options: ["Carbon credits alone", "Stacked savings: inputs, premiums, resilience", "Government penalties avoided", "Selling equipment"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
     }
   ]
 };

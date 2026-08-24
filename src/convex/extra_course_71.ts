@@ -64,6 +64,42 @@ export const extraCourse71: ExtraCourse = {
           { question: "How long do typical livestock sensor batteries last?", options: ["1-3 months", "6 months", "2-5 years", "10+ years"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
+    },
+    {
+      title: "Computer Vision for Behavior & Lameness Detection",
+      content: [
+        { type: "paragraph", text: "Cameras see what tired stockpeople miss at 3 AM. Overhead 3D cameras (Microsoft Kinect-class depth sensors) track gait symmetry, back posture, and step count — lameness scoring that traditionally required a trained veterinarian walking each cow through a chute. Systems like Nedap Cowlar and Ida report locomotion shifts 2-4 days before human-visible limping." },
+        { type: "paragraph", text: "Behavior classification extends to the herd level: feeding time deviations, lying bouts, mounting detection for estrus, and social isolation. A cow that suddenly lies down 3 hours more than her personal baseline is telling you something — models learn individual baselines, not just population averages." },
+        { type: "paragraph", text: "Poultry applications run at scale: broiler house cameras estimate flock weight distribution, detect hock burn, and flag activity drops that precede disease outbreaks by days. Processing plants use vision grading for welfare compliance audits." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "How early can vision systems flag lameness vs visible limping?", options: ["Months earlier", "2-4 days before humans notice", "After limping starts", "They cannot detect it"], answerIndex: 1 },
+          { question: "Why do AI models track individual animal baselines?", options: ["To sell more data", "A sudden change from her own normal signals illness sooner than population averages", "It looks impressive", "Population averages are illegal"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+    {
+      title: "Early Disease Prediction & Alert Systems",
+      content: [
+        { type: "paragraph", text: "Multimodal prediction beats any single sensor: rumination drop + elevated ear temperature + reduced feed bunk visits together predict mastitis or metritis with 85-90% sensitivity days before clinical signs. Models fuse wearable data with milking robot metrics and even milk-line sensors measuring conductivity and LDH enzymes." },
+        { type: "paragraph", text: "The alert design matters as much as the model: a system crying wolf daily gets ignored within weeks. Well-tuned platforms tier alerts — watch-list flags for mild deviation, action-required for compound signals — and route them with context: which pen, which animal, what changed, suggested protocol." },
+        { type: "paragraph", text: "Respiratory disease in feedlots is the killer application: bovine respiratory disease costs the industry more than $1 billion yearly, and current visual checks catch only about 60% of cases at feeding. Ear-tag temperature and activity analytics catch cases earlier, cutting treatment cost and mortality." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "What makes multimodal disease prediction stronger?", options: ["More colors on dashboards", "Combining multiple weak signals into a strong one", "Longer reports", "Fewer sensors"], answerIndex: 1 },
+          { question: "Why must livestock alert systems be carefully tuned?", options: ["Regulations require it", "False alarms cause farmers to ignore the whole system", "Alerts are expensive", "Cows dislike notifications"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+    {
+      title: "Edge Deployment, Connectivity & ROI",
+      content: [
+        { type: "paragraph", text: "Barns are connectivity deserts — steel roofing blocks cellular, and streaming video from hundreds of animals overwhelms rural broadband. The solution is edge computing: NVIDIA Jetson-class devices in the barn run inference locally and send only summaries (animal ID, event type, confidence) upstream." },
+        { type: "paragraph", text: "Practical architecture: LoRaWAN or barn Wi-Fi links wearables to a local gateway; the gateway runs lightweight models and buffers data during outages; cloud sync happens opportunistically for model retraining. Design for the internet being down weekly, not never." },
+        { type: "paragraph", text: "The ROI math for a 200-cow dairy: earlier mastitis detection saves $150-300 per case in discarded milk and treatment, estrus detection adds pregnancies worth $250+ each versus visual checking, and labor savings on health checks total 30-60 minutes daily. Payback typically lands in 18-30 months — build your own numbers before buying anything." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "Why run AI inference at the edge in barns?", options: ["Edge devices look modern", "Poor connectivity and bandwidth make local processing necessary", "Clouds melt near cows", "It avoids all software"], answerIndex: 1 },
+          { question: "What does realistic payback look like for dairy monitoring?", options: ["1 week", "18-30 months depending on herd size and baseline losses", "10 years minimum", "There is never payback"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
     }
   ]
 };

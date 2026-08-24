@@ -64,6 +64,42 @@ export const extraCourse74: ExtraCourse = {
           { question: "How accurate are optical sorting machines?", options: ["70%", "85%", "99%+", "50%"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
+    },
+    {
+      title: "Weeding, Seeding & Spraying Robots",
+      content: [
+        { type: "paragraph", text: "Weeding robots lead commercial adoption because weeds are the costliest manual task in vegetables. Camera-guided hoes (Garford, Steketee) distinguish crop rows and cultivate at 3-5 km/h, cutting hand-weeding labor 70-90%. Laser weeders (Carbon Robotics) vaporize individual weeds with CO2 lasers — no herbicide, no soil disturbance, working day or night." },
+        { type: "paragraph", text: "Seeding automation goes beyond precision: FarmBot's open-source gantry handles seed-by-seed placement with per-plant watering recipes in gardens; commercial vacuum belt seeders achieve single-seed accuracy at field speed. Robotic transplanters feed seedlings from trays at rates matching 10-15 human workers." },
+        { type: "paragraph", text: "Targeted spraying closes the loop: See & Spray systems detect weeds in real time and blast only those plants, cutting herbicide volume 60-80% while managing resistance by varying chemistry plant-to-plant. Integration with existing tractors keeps capital costs manageable." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "How much can camera-guided cultivation reduce hand-weeding?", options: ["5%", "70-90%", "It increases it", "Zero effect"], answerIndex: 1 },
+          { question: "What advantage do laser weeders have over chemical spraying?", options: ["They are slower", "No herbicide use and no soil disturbance", "They only work in daylight", "They cannot target weeds"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+    {
+      title: "Manipulation & Soft-Grip Harvesting",
+      content: [
+        { type: "paragraph", text: "Picking is harder than weeding — fruit hangs in cluttered foliage, varies endlessly in size and ripeness, and bruises under force. The enabling technologies are soft robotics (pneumatic grippers that conform to fruit without pressure points), force-torque sensing for gentle touch, and ripeness estimation from multispectral cameras." },
+        { type: "paragraph", text: "Field results show the state of the art: strawberry harvesters (Agrobot, Harvest CROO) pick alongside humans using 8-16 robotic arms; apple platforms use vacuum-assist picking aids today while full autonomy matures; sweet pepper harvesting robots reach ~85% success rates in greenhouses where structure simplifies vision." },
+        { type: "paragraph", text: "Design insight: successful systems restructure the environment rather than perfecting the robot. Greenhouse pepper growers train plants on high-wire trellises partly because single-layer canopies suit machine vision. Co-designing crop architecture with robotics beats forcing robots into century-old orchards." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "Why do harvest robots use soft grippers?", options: ["They look friendly", "To conform to fruit shape without bruising", "They are cheaper", "Grip strength does not matter"], answerIndex: 1 },
+          { question: "What design philosophy makes agricultural robots practical?", options: ["Perfecting robots for unchanged fields", "Adapting crop architecture to suit machines", "Removing all sensors", "Slowing everything down"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+    {
+      title: "Deployment Economics & Farm Integration",
+      content: [
+        { type: "paragraph", text: "Robotics pencils out where labor dominates costs: specialty crops spend $1,500-4,000 per acre on hand labor annually. A $150K laser weeder covering 100+ acres per season replaces roughly 300+ weeding hours — payback in 2-3 seasons for most vegetable operations." },
+        { type: "paragraph", text: "Robot-as-a-Service models remove the capital barrier: providers charge per acre ($50-150) including maintenance, software updates, and operator training. For smallholders, shared equipment cooperatives split costs across member farms — the same logic as historical threshing rings." },
+        { type: "paragraph", text: "Integration reality check: robots fail on farms that lack data discipline. GPS base stations, consistent row spacing, clean headlands, and digital record-keeping are prerequisites. Start with one task on one field, measure relentlessly against your manual baseline, then scale what works." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "What is Robot-as-a-Service?", options: ["Renting movies about robots", "Paying per-acre fees instead of buying equipment outright", "Free government robots", "Building robots yourself"], answerIndex: 1 },
+          { question: "What farm condition must exist before robots work well?", options: ["Perfect weather", "Data discipline: GPS, uniform rows, clean headlands", "Robots need nothing", "Organic certification"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
     }
   ]
 };

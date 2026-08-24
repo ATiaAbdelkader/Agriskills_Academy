@@ -60,6 +60,42 @@ export const extraCourse79: ExtraCourse = {
           { question: "What does EC measure in fertigation?", options: ["Temperature", "Electrical conductivity (nutrient concentration)", "CO2 levels", "Light intensity"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
+    },
+    {
+      title: "Climate Control Algorithms & Energy Management",
+      content: [
+        { type: "paragraph", text: "Smart climate control is rule-based automation with intelligence layered on: temperature setpoints shift day/night (DIF — a cooler night than day controls stem stretch), humidity tracks VPD (vapor pressure deficit) rather than raw RH, and CO2 dosing pauses when vents open so gas is not exhausted to the sky. Simple logic executed consistently beats fancy algorithms nobody maintains." },
+        { type: "paragraph", text: "Advanced systems add predictive control: models forecast tomorrow's solar gain and pre-vent instead of react, thermal screens deploy automatically by radiation level (closing at ~5 W/m² incoming light saves 20-40% of heating costs), and machine learning tunes setpoints against measured yield responses over seasons." },
+        { type: "paragraph", text: "Energy is the second-largest cost after labor in heated climates: insulate north walls, recover heat from dehumidification condensers, consider thermal screens your first investment (fastest payback of any equipment), and log energy per kg produced as your true efficiency metric — not just monthly bills." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "What is DIF in greenhouse climate control?", options: ["Digital irrigation frequency", "Day-night temperature difference used to control plant height", "A fertilizer ratio", "Direct injection fungicide"], answerIndex: 1 },
+          { question: "What typically offers the fastest payback for heating savings?", options: ["New boilers", "Thermal/shade screens", "Bigger fans", "More CO2"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+    {
+      title: "Crop Recipes & Production Scheduling",
+      content: [
+        { type: "paragraph", text: "A crop recipe is the complete environment program for one crop: germination temperature and duration, vegetative-phase light/temperature targets, generative triggers (slight water stress, temperature drop, or EC bump to push flowering), plus harvest timing. Documenting recipes converts personal skill into repeatable production." },
+        { type: "paragraph", text: "Scheduling is where greenhouses make or lose money: work backward from market dates. Tomatoes need 8-10 weeks from transplant; lettuce 4-6 weeks depending on season and light. Staggered sowing every week smooths labor demand and delivers steady supply — contracts reward consistency more than occasional gluts." },
+        { type: "paragraph", text: "Light-driven planning matters most in winter: knowing your daily light integral (DLI) tells you which crops are viable without supplementation. Below 10 mol/m²/day, tomatoes stall; leafy greens tolerate 12+ hours of modest light. Supplemental lighting economics improve every year but still demand honest math per crop." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "What does a documented crop recipe enable?", options: ["Better marketing only", "Repeatable, trainable production independent of one person's memory", "Fewer harvests", "Skipping quality checks"], answerIndex: 1 },
+          { question: "Why sow on a staggered weekly schedule?", options: ["Seeds expire otherwise", "It smooths labor needs and provides consistent supply that contracts reward", "Regulations require it", "Plants prefer odd weeks"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+    {
+      title: "Greenhouse Economics, ROI & Labor Optimization",
+      content: [
+        { type: "paragraph", text: "Structure the business case honestly: capital costs run $20-60 per square meter for polytunnels up to $200-400+ for glass with full automation. Revenue potential spans $15-50+/m² for commodity greens to $100-300/m² for premium tomatoes or flowers. Payback periods range from 3 years (well-run high-value) to never (poorly chosen crops)." },
+        { type: "paragraph", text: "Track cost per square meter per crop cycle as your master metric, then decompose it: structure amortization, energy, labor, inputs, packaging, and marketing. Most underperforming greenhouses discover labor is their largest controllable cost — automation decisions should follow measured bottlenecks, not gadget enthusiasm." },
+        { type: "paragraph", text: "Labor optimization sequence that works: first standardize tasks with written procedures (biggest cheap win), then automate transport (rolling benches, conveyors — reduces walking, the hidden time thief), then automate repetitive precision tasks (seeding, potting), and lastly invest in environmental automation if not already present. Each step funds the next." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "What is the recommended order for automation investment?", options: ["Most expensive gadgets first", "Standardize procedures → transport → repetitive precision tasks", "Buy everything simultaneously", "Never automate anything"], answerIndex: 1 },
+          { question: "What is often the largest controllable cost in underperforming greenhouses?", options: ["Water", "Labor", "CO2", "Labels"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
     }
   ]
 };

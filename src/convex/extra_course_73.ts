@@ -60,6 +60,42 @@ export const extraCourse73: ExtraCourse = {
           { question: "What is one revenue stream for urban farms beyond produce sales?", options: ["CSA subscriptions", "Mining", "Manufacturing cars", "None — urban farms only sell vegetables"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
+    },
+    {
+      title: "Site Assessment, Soil Safety & Regulations",
+      content: [
+        { type: "paragraph", text: "Urban soils carry industrial history: lead from old paint and gasoline, arsenic from pesticides, PAHs from coal and asphalt. Test before you plant — a standard heavy-metals panel ($30-80) per site. Above 400 ppm lead, grow in raised beds or containers with imported clean media, never in native ground." },
+        { type: "paragraph", text: "Site evaluation checklist: 6+ hours of direct sun for fruiting crops (4 hours sustains greens), water access with backflow prevention, vehicle access for deliveries, all-season drainage, and security. Map microclimates — brick walls radiate stored heat that extends shoulder seasons by weeks." },
+        { type: "paragraph", text: "Navigate the paperwork early: zoning codes increasingly include urban agriculture provisions, but composting rules, structure permits (greenhouses, hoophouses), water connection approvals, and business licensing vary wildly. Cities like Detroit and Chicago publish urban ag policy guides — read yours before signing any lease." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "Above what lead level should urban growers avoid native soil?", options: ["10 ppm", "400 ppm", "5,000 ppm", "Lead never matters"], answerIndex: 1 },
+          { question: "How much sun do fruiting crops need?", options: ["1 hour", "6+ hours daily", "24 hours of shade", "Sun is optional"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+    {
+      title: "Controlled Environment Growing in the City",
+    	content: [
+        { type: "paragraph", text: "Space-constrained urban sites favor intensity over acreage: vertical hydroponic towers produce 20-40 plants per square meter; container farms retrofit 40-ft shipping boxes into full climate-controlled growing rooms producing the equivalent of an acre of leafy greens." },
+        { type: "paragraph", text: "Indoor systems trade land for electricity — LED lighting at 16-18 hours/day becomes your biggest cost after rent. Toronto's vertical farm economics show leafy greens profitable at $0.10-0.15/kWh; energy auditing belongs in every site decision. Rooftop greenhouses split the difference using free sunlight plus supplemental HID/LED." },
+        { type: "paragraph", text: "Waste-stream synergies make urban CEA distinctive: restaurants provide coffee grounds for mushroom substrate, food scraps feed vermicompost systems, and captured rainwater offsets utility costs. The circular story also sells — customers pay premiums for closed-loop city-grown produce." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "What is typically the largest operating cost in indoor vertical farms?", options: ["Seeds", "Electricity for lighting", "Packaging", "Marketing"], answerIndex: 1 },
+          { question: "Why do rooftop greenhouses reduce lighting costs?", options: ["They use candles", "Free sunlight covers most light needs with only supplementation", "Plants glow themselves", "They skip lighting entirely always"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+    {
+      title: "Urban Farm Business Models & Revenue Stacking",
+      content: [
+        { type: "paragraph", text: "Land costs force urban farms to stack revenue streams rather than rely on one crop line: production sales (CSA shares, restaurant contracts, market stands), education (workshops, school partnerships, summer camps), agritourism events, value-added products, and space rental for community gatherings." },
+        { type: "paragraph", text: "Restaurant supply is the classic urban advantage: chef relationships built on hyper-fresh specialty crops (microgreens, unusual herbs, edible flowers) command 2-3x wholesale prices with zero food miles. A single strong restaurant account can anchor a small operation's cash flow." },
+        { type: "paragraph", text: "Mission-aligned models unlock capital that pure-market farms miss: food-justice nonprofits access grants and land trusts; social-enterprise structures blend revenue with workforce-training funding; community-supported models pre-sell shares to fund season startup. Brooklyn Grange runs ~2.5 acres across NYC roofs on exactly this stacked model." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "Why do urban farms stack multiple revenue streams?", options: ["It looks busy", "High land costs require diversified income", "Crops sell poorly otherwise", "Banks demand it universally"], answerIndex: 1 },
+          { question: "What premium do chefs typically pay for hyper-fresh specialty crops?", options: ["Half wholesale", "2-3x wholesale prices", "Exactly retail price", "Nothing extra"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
     }
   ]
 };

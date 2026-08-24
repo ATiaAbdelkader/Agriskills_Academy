@@ -60,6 +60,42 @@ export const extraCourse76: ExtraCourse = {
           { question: "What is the Open Source Seed Initiative?", options: ["A seed company", "A movement to keep improved seeds freely available for all farmers", "A government program", "A seed testing lab"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
+    },
+    {
+      title: "Seed Testing, Quality Standards & Certification",
+      content: [
+        { type: "paragraph", text: "Four laboratory tests define seed quality worldwide: purity (what percentage is actually the labeled species), germination percentage (standard 400-seed tests under controlled conditions), vigor (speed and uniformity of emergence under stress), and health (seed-borne pathogen screening). A lot can germinate 90% in the lab yet fail in cold field soil — that is what vigor testing catches." },
+        { type: "paragraph", text: "Certification systems create trust across borders: OECD and AOSCA schemes track generations from breeder seed through foundation, registered, and certified classes. Certified labels guarantee genetic identity and varietal purity — essential for export contracts and seed company royalties." },
+        { type: "paragraph", text: "Practical grower checks without a lab: ragdoll tests (roll seeds in moist paper towels, count germination at day 5-7), float tests for density, and simple tetrazolium staining showing living tissue. Always test stored seed before committing a season to it." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "What does seed vigor measure beyond germination?", options: ["Seed color", "Speed and uniformity of emergence, especially under stress", "Package weight", "Price"], answerIndex: 1 },
+          { question: "What does certified seed guarantee?", options: ["Highest yield forever", "Genetic identity and varietal purity through tracked generations", "Free shipping", "Organic status automatically"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+    {
+      title: "Hybrid Seed Production & Breeding Techniques",
+      content: [
+        { type: "paragraph", text: "F1 hybrids exploit heterosis — hybrid vigor producing 20-50% yield gains over open-pollinated parents. Production relies on controlled crossing: male sterility systems, hand emasculation in crops like tomato, or spatial/temporal isolation in wind-pollinated maize. The cost: farmers cannot save hybrid seed (F2 segregates unpredictably), creating annual repurchase." },
+        { type: "paragraph", text: "Modern breeding stacks techniques: marker-assisted selection (MAS) uses DNA markers to track genes without waiting for plant expression; doubled haploids deliver pure lines in one generation instead of six years of selfing; genomic selection predicts performance from genome-wide markers before field trials." },
+        { type: "paragraph", text: "CRISPR editing now creates targeted improvements — disease-susceptibility genes knocked out, quality traits tuned — often indistinguishable from natural variation and regulated differently from transgenic GMOs in many jurisdictions. Understanding these tools lets growers evaluate variety claims intelligently." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "Why can't farmers replant F1 hybrid seed?", options: ["It is illegal everywhere", "The F2 generation segregates unpredictably, losing uniformity and vigor", "Seeds expire", "They can always replant it"], answerIndex: 1 },
+          { question: "What advantage do doubled haploids offer breeders?", options: ["Bigger seeds", "Pure lines in one generation instead of ~6 years of selfing", "No field testing needed", "Automatic GMO status"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+    {
+      title: "Seed Storage, Germplasm & Supply Resilience",
+      content: [
+        { type: "paragraph", text: "Seed longevity follows a rule of thumb: every 1% drop in moisture content doubles life; every 5°C drop in temperature roughly doubles it too. Orthodox seeds (most crops) store best dry and cold — 5-7% moisture at -18°C lasts decades. Recalcitrant seeds (cocoa, mango) die when dried and demand different strategies." },
+        { type: "paragraph", text: "Gene banks safeguard diversity at scale: Svalbard Global Seed Vault holds over a million accessions as backup to national collections; CGIAR centers maintain crop-specific collections. Community seed banks add a local layer — preserving farmer varieties with their adaptation history intact." },
+        { type: "paragraph", text: "Supply resilience matters increasingly: four companies control roughly half the global proprietary seed market, and consolidation narrows variety choices for minor crops. Grower networks, participatory breeding programs, and on-farm conservation rebuild regional independence — skills worth cultivating alongside any commercial system." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "How does moisture affect orthodox seed storage life?", options: ["More moisture is better", "Each 1% reduction in moisture roughly doubles lifespan", "Moisture has no effect", "Wet seeds last longer than dry ones"], answerIndex: 1 },
+          { question: "Why are community seed banks valuable alongside gene banks?", options: ["They are cheaper to visit", "They preserve farmer varieties together with their local adaptation knowledge", "They sell fertilizer", "Gene banks require them by law"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
     }
   ]
 };

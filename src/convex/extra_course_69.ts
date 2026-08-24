@@ -66,6 +66,42 @@ export const extraCourse69: ExtraCourse = {
           { question: "How does blockchain help smallholder farmers?", options: ["It grows their crops faster", "It helps them reach premium markets with verified provenance", "It eliminates the need for farming", "It reduces their water usage"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
+    },
+    {
+      title: "Blockchain Platforms & Tools for Agriculture",
+      content: [
+        { type: "paragraph", text: "Public blockchains (Ethereum, Polygon) offer open access but cost per transaction; enterprise frameworks like Hyperledger Fabric give permissioned networks where only supply-chain partners validate — faster, cheaper, and privacy-preserving. IBM Food Trust (Walmart, Carrefour) runs on Fabric." },
+        { type: "paragraph", text: "Purpose-built agricultural platforms abstract the complexity away: OpenTeam Food System connects farmer cooperatives with regenerative verification; FarmOS can feed production records into traceability layers. Choose a platform your buyers actually recognize — adoption beats elegance." },
+        { type: "paragraph", text: "Evaluation criteria for any platform: transaction cost at your volume, integration with your existing record systems, who controls the data (you or the platform), offline capability for rural connectivity, and exit portability if you switch providers later." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "Why might a food cooperative choose Hyperledger Fabric over Ethereum?", options: ["It is older", "Permissioned network: cheaper, faster, private", "It has no features", "Public chains are illegal"], answerIndex: 1 },
+          { question: "What is the most important platform selection factor?", options: ["Newest technology", "Whether your buyers recognize and accept it", "Color of the logo", "Number of GitHub stars"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+    {
+      title: "IoT Oracles & Data Integrity at the Farm Edge",
+      content: [
+        { type: "paragraph", text: "Blockchain guarantees data cannot be changed after writing — it cannot guarantee the data was true going in. This is the oracle problem: bridging physical reality onto the chain. The strongest solution is automated capture: cold-chain temperature loggers that hash readings directly to the ledger leave no room for manual falsification." },
+        { type: "paragraph", text: "Practical architecture for a produce cooperative: QR-coded crates scanned at harvest (who, what field, when), IoT temperature/humidity sensors streaming through cellular gateways during transit, weighbridge captures at processing, and batch-split events at packing — each signed and chained." },
+        { type: "paragraph", text: "Garbage in, blockchain forever. Invest in sensor calibration, operator training, and exception handling workflows before scaling the ledger. A pilot on one product line teaches you more than any whitepaper." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "What is the oracle problem?", options: ["Blockchains predict prices", "Ensuring data written to the chain reflects real-world truth", "Slow internet in rural areas", "QR codes fading in sunlight"], answerIndex: 1 },
+          { question: "What is the strongest defense against false data entry?", options: ["Longer blockchains", "Automated sensor capture hashed directly to the ledger", "More intermediaries reviewing", "Trusting everyone"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+    {
+      title: "Implementation Roadmap & Cost-Benefit Analysis",
+      content: [
+        { type: "paragraph", text: "A realistic rollout takes 12-18 months: months 1-3 map your current traceability gaps and pick one high-value product line; months 4-8 digitize records and pilot QR consumer labels; months 9-18 integrate partners upstream and downstream and pursue certification alignment." },
+        { type: "paragraph", text: "Costs cluster in three areas: software/platform subscriptions ($200-2,000/month for SMEs), IoT hardware ($50-300 per sensor plus connectivity), and change management — training staff and convincing suppliers is the real expense. Budget 60% of project time for people, not technology." },
+        { type: "paragraph", text: "Returns arrive as: premium market access (exporters requiring traceability), 20-40% price premiums for verified-origin goods, waste reduction from faster recalls (hours instead of weeks), reduced fraud exposure, and financing access — lenders increasingly trust verifiable production records." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "Where does most traceability project effort actually go?", options: ["Writing smart contracts", "People: training staff and onboarding partners", "Buying servers", "Designing logos"], answerIndex: 1 },
+          { question: "How does traceability reduce recall costs?", options: ["Recalls never happen", "Affected batches are identified in hours, not weeks", "Insurance becomes free", "It does not affect recalls"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
     }
   ]
 };

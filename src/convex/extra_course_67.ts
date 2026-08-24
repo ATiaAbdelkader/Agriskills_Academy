@@ -76,6 +76,30 @@ export const extraCourse67: ExtraCourse = {
           { question: "What is a good entry point for starting a vertical farm?", options: ["Buy 10 acres of land", "Container farm or small room", "Build a skyscraper", "Start with outdoor farming"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
+    },
+    {
+      title: "Nutrient Solution Management & Water Quality",
+      content: [
+        { type: "paragraph", text: "In hydroponics, the nutrient solution IS the soil. Leafy greens need EC (electrical conductivity) of 1.2-1.8 mS/cm and pH 5.8-6.2; fruiting crops prefer EC 2.0-3.0. Check pH and EC daily — a drifting pH locks out nutrients even when they are present in solution." },
+        { type: "paragraph", text: "Water source matters more than most beginners expect. Well water with high bicarbonate pushes pH up and demands acid dosing; municipal chloramine harms beneficial root microbes. RO filtration gives you a blank slate so recipes are predictable." },
+        { type: "paragraph", text: "Operational discipline: dump and replace small systems every 2-3 weeks, monitor sodium buildup in recirculating loops, and keep solution temperature at 18-20°C — warmer water holds less dissolved oxygen and invites Pythium root rot." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "What pH range keeps nutrients available for most hydroponic crops?", options: ["4.0-4.5", "5.8-6.2", "7.0-7.5", "8.0-8.5"], answerIndex: 1 },
+          { question: "Why keep nutrient solution below 20°C?", options: ["To save electricity", "Warm water holds less oxygen and encourages root rot", "Plants grow faster in warm water", "It only affects taste"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+    {
+      title: "Pest & Disease Control in Sealed Environments",
+      content: [
+        { type: "paragraph", text: "A sealed vertical farm has no inbound pests — until someone brings them in. The two entry points are people and plant material. Double-door entries, sticky mats, staff-only uniforms, and strict no-outside-plants rules eliminate 90% of outbreaks before they start." },
+        { type: "paragraph", text: "When problems appear, biological control shines indoors: predatory mites (Phytoseiulus persimilis) for spider mites, parasitic wasps (Encarsia) for whitefly, and Bacillus thuringiensis for fungus gnats. With no rain or wind, releases stay where you put them." },
+        { type: "paragraph", text: "Humidity management prevents most fungal issues: keep leaves dry overnight, maintain airflow across the canopy, and watch botrytis on dense basil. Sanitize between cycles with food-safe oxidizers like peracetic acid, never persistent chemicals." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "What are the main pest entry routes into a sealed farm?", options: ["Wind and rain", "People and incoming plant material", "Soil contamination", "LED lighting"], answerIndex: 1 },
+          { question: "Which predator controls spider mites indoors?", options: ["Ladybugs only", "Phytoseiulus persimilis mites", "Nematodes", "Parasitic wasps"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
     }
   ]
 };
