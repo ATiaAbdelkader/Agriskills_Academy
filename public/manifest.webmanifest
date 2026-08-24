@@ -1,19 +1,79 @@
 {
-  "name": "AgriSkills Academy",
+  "name": "AgriSkills Academy — Agriculture Training Platform",
   "short_name": "AgriSkills",
-  "description": "Agriculture training platform with 41+ courses, quizzes, certificates, and AI study tools",
+  "description": "Master modern agriculture with 79+ expert courses, AI crop diagnostics, farm simulators, and a global community of farmers.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#fafaf8",
   "theme_color": "#166534",
   "orientation": "portrait-primary",
-  "categories": ["education", "business"],
+  "scope": "/",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["education", "business", "lifestyle"],
+  "iarc_rating_id": "",
+  "prefer_related_applications": false,
   "icons": [
     {
       "src": "/logo.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Course Catalog",
+      "short_name": "Catalog",
+      "description": "Browse 79+ agriculture courses",
+      "url": "/courses",
+      "icons": [
+        {
+          "src": "/logo.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Crop Doctor",
+      "short_name": "Doctor",
+      "description": "AI-powered crop disease diagnosis",
+      "url": "/crop-doctor",
+      "icons": [
+        {
+          "src": "/logo.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Market Prices",
+      "short_name": "Prices",
+      "description": "Real-time agricultural commodity prices",
+      "url": "/market",
+      "icons": [
+        {
+          "src": "/logo.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Farm Dashboard",
+      "short_name": "Farm",
+      "description": "Your farm tools and analytics",
+      "url": "/farm-hub",
+      "icons": [
+        {
+          "src": "/logo.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
     }
   ]
 }

@@ -10,6 +10,7 @@ import { BADGE_DEFS } from "@/lib/badges";
 import { formatMoney, formatSession } from "@/lib/format";
 import { downloadIcs } from "@/lib/ics";
 import { useAction, useMutation, useQuery } from "@/lib/convex-react-safe";
+import { PwaInstallBanner } from "@/components/PwaInstallBanner";
 import {
   Award,
   Bell,
@@ -140,6 +141,7 @@ export default function Dashboard() {
   return (
     <main className="min-h-screen bg-background text-foreground">
       <AppHeader path="/dashboard" />
+      <PwaInstallBanner />
 
       <div className="mx-auto w-full max-w-5xl px-5 py-10 sm:px-8">
         {/* ── Header ────────────────────────────────────────────── */}

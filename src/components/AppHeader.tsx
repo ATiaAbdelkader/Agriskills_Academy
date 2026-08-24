@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { useAuth } from "@/hooks/use-auth";
 import { useQuery } from "@/lib/convex-react-safe";
+import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import {
   Bell,
   Leaf,
@@ -260,6 +261,7 @@ export function AppHeader({ path }: { path?: string }) {
                     </span>
                   )}
                 </Link>
+                <LanguageSwitcher />
                 <ThemeToggle />
                 <span className="hidden max-w-36 truncate text-sm text-muted-foreground lg:inline">
                   {user?.email ?? user?.name ?? "Student"}
@@ -277,6 +279,7 @@ export function AppHeader({ path }: { path?: string }) {
               </>
             ) : (
               <>
+                <LanguageSwitcher />
                 <ThemeToggle />
                 <Button asChild variant="ghost" size="sm" className="text-sm font-medium rounded-xl">
                   <Link href="/auth">Sign In</Link>
