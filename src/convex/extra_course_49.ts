@@ -39,6 +39,10 @@ export const extraCourse49: ExtraCourse = {
           type: "paragraph",
           text: "Types of Agrivoltaic Systems\n1. Fixed-Tilt Panels\n   - Panels at fixed angle (20-35°)\n   - Simple, low maintenance\n   - Lower energy yield\n   - Cost: $0.80-1.20/watt\n   - Best for: Small farms, beginners\n\n2. Single-Axis Tracking\n   - Panels follow sun east-to-west\n   - 15-25% more energy than fixed\n   - Moderate complexity\n   - Cost: $1.00-1.50/watt\n   - Best for: Medium-scale commercial\n\n3. Dual-Axis Tracking\n   - Panels follow sun in all directions\n   - 30-40% more energy than fixed\n   - Highest complexity and cost\n   - Cost: $1.50-2.50/watt\n   - Best for: Maximum energy production\n\n4. Vertical Bifacial Panels\n   - Panels installed vertically (north-south rows)\n   - Light reaches crops from both sides\n   - Panels generate light reflected from ground\n   - Cost: $0.70-1.00/watt\n   - Best for: Crop-focused systems\n\n5. Elevated Platforms\n   - Panels on tall structures (3-5m)\n   - Full agricultural use underneath\n   - Higher structural cost\n   - Best for: Livestock, tall crops",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is drip irrigation's main advantage?", options: ["Uses most water", "Delivers water to roots, minimizing waste", "Only works outdoors", "Requires no electricity"], answerIndex: 1 },
+          { question: "What is a key rainwater harvesting component?", options: ["Solar panel", "Gutters and storage tank", "Windmill", "Tractor"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -52,6 +56,10 @@ export const extraCourse49: ExtraCourse = {
           type: "paragraph",
           text: "Installation Process\nTimeline: 3-6 months from permitting to operation\n\nPhase 1: Permitting (1-3 months)\n- Zoning approval\n- Building permits\n- Electrical permits\n- Utility interconnection application\n- Environmental review (if required)\n\nPhase 2: Construction (1-2 months)\n- Site preparation (minimal disturbance)\n- Foundation installation\n- Racking assembly\n- Panel installation\n- Electrical wiring\n- Inverter installation\n- Grid connection\n\nPhase 3: Commissioning (1-2 weeks)\n- System testing\n- Performance verification\n- Utility inspection\n- Permission to operate\n\nCost Breakdown (per kW installed):\n- Panels: $200-400\n- Racking: $100-200\n- Inverter: $50-100\n- Installation: $100-200\n- Permitting: $20-50\n- Total: $0.80-1.50/watt\n\nROI Timeline:\n- Payback: 5-8 years\n- System life: 25-30 years\n- Annual return: 10-15% after payback",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the efficiency of drip vs flood irrigation?", options: ["Same", "30-50% more efficient", "50-70% more efficient", "10% less efficient"], answerIndex: 2 },
+          { question: "What does ET (evapotranspiration) measure?", options: ["Soil color", "Water loss from soil and plants", "Rainfall amount", "Wind speed"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -65,6 +73,10 @@ export const extraCourse49: ExtraCourse = {
           type: "paragraph",
           text: "Crop Management Under Panels\nPlanting Strategies:\n- Plant between panel rows for maximum light\n- Use drip irrigation under panels\n- Mulch to retain moisture\n- Choose varieties adapted to partial shade\n\nIrrigation:\n- Panels reduce evaporation 15-30%\n- Rain shadow effect (panels divert some rain)\n- Install drip lines under panels\n- Monitor soil moisture closely\n\nSoil Management:\n- Compaction risk from construction\n- Deeper soil preparation before installation\n- Cover crops to improve soil structure\n- Regular soil testing\n\nPest Management:\n- Some pests avoid shade (reduced pest pressure)\n- Beneficial insects may increase\n- Monitor for new pest patterns\n- Use integrated pest management\n\nHarvest Considerations:\n- Equipment access between rows\n- Narrow equipment may be needed\n- Manual harvest for some crops\n- Plan harvest routes around panel structures",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is deficit irrigation?", options: ["Using no water", "Applying less than full crop requirement strategically", "Over-watering", "Using dirty water"], answerIndex: 1 },
+          { question: "What is the main benefit of mulching around crops?", options: ["Looks nice", "Reduces evaporation and suppresses weeds", "Attracts pests", "Increases soil temperature"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -78,6 +90,10 @@ export const extraCourse49: ExtraCourse = {
           type: "paragraph",
           text: "Dual-Income Economics\nRevenue Model (100-hectare farm):\n\nSolar Revenue:\n- System: 1 MW capacity\n- Generation: 1,200-1,500 MWh/year\n- Price: $0.05-0.10/kWh\n- Revenue: $60,000-150,000/year\n\nAgricultural Revenue:\n- Crop production: $2,000-5,000/hectare/year\n- Livestock: $500-1,500/hectare/year\n- Combined: $2,500-6,500/hectare/year\n- Total farm revenue: $250,000-650,000/year\n\nCombined Revenue:\n- Solar: $60,000-150,000\n- Agriculture: $250,000-650,000\n- Total: $310,000-800,000/year\n\nCompared to:\n- Solar only: $60,000-150,000\n- Farm only: $250,000-650,000\n- Combined advantage: 20-40% more total revenue\n\nCost Savings:\n- No separate land purchase for solar\n- Shared infrastructure costs\n- Reduced mowing costs\n- Lower water costs\n- Tax benefits (depreciation + agricultural exemptions)",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is a soil moisture sensor used for?", options: ["Measuring soil pH", "Monitoring soil water content to optimize irrigation", "Testing soil nutrients", "Counting earthworms"], answerIndex: 1 },
+          { question: "What is a weather-based irrigation controller?", options: ["Manual timer", "System that adjusts watering based on weather data", "A rain gauge", "A sprinkler head"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -91,6 +107,10 @@ export const extraCourse49: ExtraCourse = {
           type: "paragraph",
           text: "Permitting & Regulations\nZoning:\n- Most rural zones allow agriculture + solar\n- Some areas require special permits\n- Check setback requirements\n- Height restrictions may apply\n- Visual screening requirements\n\nEnvironmental:\n- NEPA review (federal land)\n- State environmental review\n- Wetland restrictions\n- Endangered species considerations\n- Historical preservation\n\nUtility Interconnection:\n- Application to local utility\n- System size limits (varies by utility)\n- Net metering agreements\n- Time-of-use rate structures\n- Grid upgrade requirements (if needed)\n\nAgricultural Exemptions:\n- Many states exempt solar from property tax if on farmland\n- Agricultural use classification preserved\n- No change in farm assessment\n- Conservation easement compatibility",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the main challenge of flood irrigation?", options: ["Too expensive", "High water waste and uneven distribution", "Requires electricity", "Needs special soil"], answerIndex: 1 },
+          { question: "What is subsurface drip irrigation?", options: ["Drip tape above ground", "Buried drip lines that deliver water below soil surface", "Underground rivers", "Flood irrigation"], answerIndex: 1 }
+        ] },
       ],
     },
     {

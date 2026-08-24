@@ -39,6 +39,11 @@ export const extraCourse44: ExtraCourse = {
           type: "paragraph",
           text: "Types of Aquaponics Systems\n1. Media-Filled Bed (Beginner)\n- Grow beds filled with clay pebbles or gravel\n- Plants grow directly in the media\n- Simple, proven, low cost\n- Best for: Herbs, leafy greens, tomatoes\n\n2. Nutrient Film Technique (NFT)\n- Thin film of water flows through channels\n- Plants sit in net pots with roots in the water\n- Efficient, lightweight\n- Best for: Lettuce, herbs, strawberries\n\n3. Deep Water Culture (DWC)\n- Plants float on rafts over deep water (20-30cm)\n- Roots suspended in nutrient-rich water\n- High density, commercial scale\n- Best for: Lettuce, basil, water spinach\n\n4. Vertical Tower Systems\n- Stackable towers maximize space\n- Water trickles down through towers\n- Ideal for urban/indoor setups\n- Best for: Herbs, leafy greens\n\nSystem Size Options:\n- Home hobby: 100-500 liters (1-4 m²)\n- Small commercial: 2,000-10,000 liters (10-50 m²)\n- Commercial: 10,000-100,000+ liters (100-1,000+ m²)",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What converts ammonia to nitrite in aquaponics?", options: ["Nitrobacter bacteria", "Nitrosomonas bacteria", "Plants", "Fish"], answerIndex: 1 },
+          { question: "How much water does aquaponics use vs traditional farming?", options: ["50% less", "70% less", "90% less", "Same amount"], answerIndex: 2 },
+          { question: "What is the optimal pH range for aquaponics?", options: ["5.0-5.5", "6.8-7.2", "8.0-9.0", "4.0-5.0"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -52,6 +57,11 @@ export const extraCourse44: ExtraCourse = {
           type: "paragraph",
           text: "Building a Media-Filled Bed System\nMaterials List:\n1. 1x IBC tank (1,000L) — cut in half: top = grow bed, bottom = fish tank\n2. 1x submersible pump (1,000-2,000 L/hour)\n3. 1x air pump + 2 air stones\n4. PVC pipe and fittings for plumbing\n5. 200L expanded clay pebbles\n6. Bulkhead fitting for grow bed drain\n7. Bell siphon or timer for flood-and-drain\n\nConstruction Steps:\n1. Cut IBC tank: Bottom half = fish tank, top half (inverted) = grow bed\n2. Drill hole in grow bed bottom for bulkhead fitting\n3. Install bell siphon for automatic flood-and-drain\n4. Connect pump from fish tank to grow bed top\n5. Grow bed drains back to fish tank via bell siphon\n6. Add air pump to fish tank for oxygenation\n7. Fill grow bed with clay pebbles\n8. Fill fish tank with dechlorinated water\n9. Run system for 1 week (cycling) before adding fish\n10. Add fish, then plants after 2-3 weeks",
         },
+        { type: "video", caption: "Watch: Building a DIY IBC aquaponics system from scratch — step-by-step construction guide.", url: "https://example.com/aquaponics/diy-ibc" },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the recommended ratio of fish tank to grow bed?", options: ["1:2", "1:1", "2:1", "1:3"], answerIndex: 1 },
+          { question: "What is the cheapest common fish tank for DIY aquaponics?", options: ["Glass aquarium", "IBC tank", "Concrete pond", "Swimming pool"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -65,6 +75,10 @@ export const extraCourse44: ExtraCourse = {
           type: "paragraph",
           text: "Daily Management Routine\nMorning:\n1. Check water temperature\n2. Observe fish behavior (swimming, eating)\n3. Test ammonia and DO (first few weeks)\n4. Feed fish (observe appetite)\n5. Check water levels, top up if needed\n6. Inspect plants for pests/disease\n7. Check pump and aeration system\n\nEvening:\n1. Second fish feeding\n2. Observe fish behavior\n3. Check for dead fish or plant leaves\n\nWeekly:\n1. Full water test (pH, ammonia, nitrite, nitrate, KH)\n2. Trim plant roots if blocking pipes\n3. Clean pump intake filter\n4. Check for algae growth\n5. Harvest mature plants\n\nMonthly:\n1. Deep clean pump intake\n2. Check plumbing for leaks\n3. Test water from source\n4. Stock assessment (count/estimate fish weight)\n5. Adjust feeding rate based on growth",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What does nitrate serve as in aquaponics?", options: ["Fish food", "Plant fertilizer", "Bacteria food", "Pesticide"], answerIndex: 1 },
+          { question: "At what pH does ammonia become most toxic?", options: ["Below 6.0", "7.0", "Above 8.0", "pH does not affect ammonia toxicity"], answerIndex: 2 }
+        ] },
       ],
     },
     {
@@ -78,6 +92,10 @@ export const extraCourse44: ExtraCourse = {
           type: "paragraph",
           text: "Plant Management\nPlanting:\n- Start seedlings in rockwool or net pots\n- Transplant to grow bed when 2-3 true leaves appear\n- Space: 15-20cm for leafy greens, 30-40cm for fruiting plants\n\nBest Plants for Aquaponics:\nLeafy Greens (Easy):\n- Lettuce, spinach, kale, bok choy, watercress\n- Grow time: 30-45 days\n- Nutrient demand: Low\n\nHerbs (Easy):\n- Basil, cilantro, mint, parsley, chives\n- Grow time: 21-30 days\n- Nutrient demand: Low-Medium\n\nFruiting Plants (Intermediate):\n- Tomatoes, peppers, cucumbers, eggplant\n- Grow time: 60-90 days\n- Nutrient demand: High (need more fish)\n\nStrawberries (Advanced):\n- Year-round production possible\n- Nutrient demand: Medium\n- Need good light and temperature\n\nPlant Care:\n- Monitor for pests (aphids, whiteflies)\n- Use organic pest control (neem oil, ladybugs)\n- Prune for airflow and light penetration\n- Harvest regularly to promote growth\n- Remove dead leaves to prevent disease",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the target stocking density for moderate aquaponics?", options: ["1kg per 5 liters", "1kg per 10 liters", "1kg per 50 liters", "1kg per 100 liters"], answerIndex: 1 },
+          { question: "Which plants are EASIEST for aquaponics beginners?", options: ["Tomatoes and peppers", "Lettuce and herbs", "Carrots and potatoes", "Corn and wheat"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -91,6 +109,10 @@ export const extraCourse44: ExtraCourse = {
           type: "paragraph",
           text: "Pest & Disease Management\nPlant Pests:\n1. Aphids: Spray with diluted neem oil or introduce ladybugs\n2. Whiteflies: Yellow sticky traps, neem oil\n3. Caterpillars: Hand-pick, BT (Bacillus thuringiensis) spray\n4. Fungus gnats: Reduce moisture on surface, BT dunks\n5. Spider mites: Increase humidity, neem oil\n\nFish Diseases:\n1. Ich (white spot): Raise temperature to 30°C, salt at 3 ppt\n2. Fin rot: Improve water quality, antibiotic bath\n3. Dropsy: Remove affected fish, reduce stocking\n4. Parasites: Praziquantel treatment\n\nPrevention > Treatment:\n- Quarantine new plants (dip in dilute hydrogen peroxide)\n- Don't use soil-based plants in aquaponics\n- Remove dead plant material promptly\n- Maintain stable water parameters\n- Don't overstock fish\n- Monitor daily",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What causes pH to crash in aquaponics?", options: ["Too many plants", "Nitrification produces acid, consuming KH", "Too much light", "Fish eating too much"], answerIndex: 1 },
+          { question: "How do you treat Ich (white spot disease)?", options: ["Remove all fish", "Raise temperature to 30°C and add salt at 3 ppt", "Add more plants", "Stop feeding"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -104,6 +126,11 @@ export const extraCourse44: ExtraCourse = {
           type: "paragraph",
           text: "Marketing & Sales\nDirect-to-Consumer:\n- Farmers markets: Premium prices, direct relationship\n- CSA (Community Supported Agriculture) boxes: Weekly subscriptions\n- Online ordering with local delivery\n\nB2B:\n- Restaurants: Fresh, local, pesticide-free = premium pricing\n- Hotels and resorts: Consistent supply contracts\n- Grocery stores: Branded, packaged greens\n- Schools and hospitals: Bulk supply\n\nValue Proposition:\n- 100% pesticide-free (aquaponics = organic by design)\n- Ultra-local (grew it in your neighborhood)\n- Year-round supply (greenhouse systems)\n- Traceable origin (know your farmer)\n- Sustainable (90% water savings)\n\nCertifications:\n- Organic: Some regions certify aquaponics as organic\n- GAP (Good Agricultural Practices)\n- Food safety certifications\n- Sustainability certifications",
         },
+        { type: "note", tone: "info", text: "Business Planning: Use farmOS (farmOS.org) — a free, open-source farm management platform — to track production, costs, and revenue for your aquaponics business plan." },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What percentage of revenue comes from vegetables in commercial aquaponics?", options: ["10%", "30%", "50%", "80%"], answerIndex: 2 },
+          { question: "What is the key value proposition for restaurants?", options: ["Cheapest produce", "100% pesticide-free, ultra-local, year-round supply", "Exotic species", "Organic certification"], answerIndex: 1 }
+        ] },
       ],
     },
   ],

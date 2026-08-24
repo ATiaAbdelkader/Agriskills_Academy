@@ -39,6 +39,10 @@ export const extraCourse51: ExtraCourse = {
           type: "paragraph",
           text: "Getting Started in Seaweed Farming\nMinimal Equipment Needed:\n1. Longline system: Ropes anchored to seabed\n2. Seed rope: Spore-seeded twine\n3. Anchors: Concrete blocks or screw anchors\n4. Buoy markers: Surface floats\n5. Harvesting tools: Knives, scissors, boats\n\nSpace Requirements:\n- Small scale: 100m² of ocean surface\n- Medium scale: 1,000-10,000m²\n- Commercial: 10,000m²+\n\nStartup Costs:\n- Small scale: $1,000-5,000\n- Medium scale: $10,000-50,000\n- Commercial: $50,000-500,000\n\nClimate Requirements:\n- Water temperature: 5-20°C (most species)\n- Salinity: 25-35 ppt\n- Light: Adequate for photosynthesis\n- Currents: Moderate (brings nutrients)\n- Depth: 5-30 meters\n\nLocation Considerations:\n- Clean water (远离 pollution)\n- Protected from storms\n- Access to boats and dock\n- Regulatory approval\n- Market access",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the core principle of organic farming?", options: ["Maximum chemical use", "Working with natural ecological processes", "Monoculture only", "Indoor growing only"], answerIndex: 1 },
+          { question: "What is crop rotation's primary benefit?", options: ["Makes farming easier", "Breaks pest/disease cycles, improves soil health", "Reduces water use", "Increases weed growth"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -52,6 +56,10 @@ export const extraCourse51: ExtraCourse = {
           type: "paragraph",
           text: "Farm Management\nGrowing Season:\n- Plant: Fall (September-November)\n- Harvest: Spring (March-May)\n- Duration: 4-6 months\n- Growth: 1-3 meters per plant\n\nMaintenance:\n- Check lines weekly\n- Remove fouling organisms (barnacles, etc.)\n- Adjust depth for light/temperature\n- Replace broken ropes\n- Monitor for disease\n\nWater Quality Monitoring:\n- Temperature: Weekly\n- Salinity: Monthly\n- Nutrient levels: Monthly\n- Water clarity: Monthly\n- Pollution testing: Quarterly\n\nCommon Issues:\n- Storm damage: Use strong anchors, redundant lines\n- Grazing (sea urchins): Exclude from farm area\n- Fouling: Regular cleaning, anti-fouling measures\n- Disease: Remove affected plants, improve circulation\n- Temperature stress: Adjust depth, harvest early",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "How long does organic certification transition take?", options: ["1 month", "3 years", "10 years", "No waiting period"], answerIndex: 1 },
+          { question: "What is a cover crop?", options: ["A crop covering the whole field", "Planted to protect and enrich soil between main crops", "A greenhouse crop", "A crop on trees"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -65,6 +73,10 @@ export const extraCourse51: ExtraCourse = {
           type: "paragraph",
           text: "Processing Methods\n1. Fresh Sale\n   - Wash, package, deliver within 24 hours\n   - Premium price, limited shelf life\n   - Best for: Local restaurants, markets\n\n2. Drying\n   - Sun drying: 2-5 days (weather dependent)\n   - Dehydrator: 6-12 hours at 40-60°C\n   - Freeze-drying: Best quality, highest cost\n   - Reduce weight 80-90%\n   - Shelf life: 1-2 years\n\n3. Processing Products\n   - Seaweed snacks (seasoned, roasted)\n   - Nori sheets (sushi wraps)\n   - Seaweed flakes (seasoning)\n   - Seaweed powder (supplement)\n   - Agar agar (thickening agent)\n   - Carrageenan (food additive)\n   - Alginate (bioplastics)\n\nValue Chain:\n- Raw material: $1-3/kg (fresh)\n- Dried: $5-15/kg\n- Processed food: $20-50/kg\n- Specialty ingredients: $50-200/kg\n- Cosmetics/pharma: $100-1,000/kg\n\nQuality Standards:\n- Food safety certification\n- Heavy metal testing\n- Microbial testing\n- Moisture content (<12% for dried)\n- Pesticide-free verification",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is green manure?", options: ["Manure from green animals", "Cover crops plowed into soil while still green", "Synthetic fertilizer", "Composted kitchen waste"], answerIndex: 1 },
+          { question: "What does organic mean in farming context?", options: ["Contains carbon", "Grown without synthetic chemicals, using natural methods", "From the ocean", "Genetically modified"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -78,6 +90,10 @@ export const extraCourse51: ExtraCourse = {
           type: "paragraph",
           text: "Microalgae Production Process\n1. Culture Preparation\n   - Start with pure culture from supplier\n   - Grow in small flask (1-5 liters)\n   - Scale up to bucket (10-50 liters)\n   - Transfer to pond or PBR\n\n2. Growth Conditions\n   - Temperature: 20-30°C\n   - Light: 12-16 hours/day (or artificial)\n   - pH: 7-9 (species dependent)\n   - CO2: Enrich to 2-5% for faster growth\n   - Nutrients: Nitrogen, phosphorus, trace elements\n\n3. Harvesting\n   - Flocculation: Add flocculant, algae clumps settle\n   - Centrifugation: Spin to separate (fast, expensive)\n   - Filtration: Membrane filters (moderate cost)\n   - Sun drying: Lowest cost, slowest\n\n4. Processing\n   - Spray drying: Powder form\n   - Freeze drying: Premium quality\n   - Cell disruption: For intracellular products\n   - Extraction: For specific compounds\n\nProduction Rates:\n- Open pond: 10-20 g/m²/day\n- PBR: 20-50 g/m²/day\n- Fermentation: 50-100 g/m²/day equivalent",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is companion planting?", options: ["Planting with friends", "Growing complementary plants together for mutual benefit", "Planting in pairs", "Planting only one crop"], answerIndex: 1 },
+          { question: "What is biodynamic farming?", options: ["Using biology labs", "Holistic approach using astronomical cycles and herbal preparations", "Hydroponic farming", "Genetic modification"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -91,6 +107,10 @@ export const extraCourse51: ExtraCourse = {
           type: "paragraph",
           text: "Marketing Channels\nDirect Sales:\n- Farmers markets: Fresh seaweed\n- Restaurants: Chef partnerships\n- Online: Dried products, supplements\n- CSA boxes: Weekly seaweed shares\n\nB2B Sales:\n- Food manufacturers: Ingredients\n- Cosmetic companies: Extracts\n- Animal feed mills: Supplements\n- Fertilizer companies: Biostimulants\n\nCertifications:\n- Organic certification\n- Food safety (HACCP, SQF)\n- Marine organic (ASC-MSC)\n- Sustainability certifications\n\nMarketing Tips:\n- Emphasize sustainability story\n- Highlight nutritional benefits\n- Offer tasting samples\n- Partner with chefs\n- Use social media (ocean content)\n- Attend seafood trade shows\n\nChallenges:\n- Weather dependency\n- Regulatory hurdles\n- Market education (some consumers unfamiliar)\n- Processing infrastructure\n- Seasonal production",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the main challenge of organic farming?", options: ["Too much money", "Lower yields and higher labor initially", "No regulations", "Government support"], answerIndex: 1 },
+          { question: "What is integrated weed management?", options: ["Using only herbicides", "Combining cultural, mechanical, and biological weed control", "Hand-pulling all weeds", "Ignoring weeds"], answerIndex: 1 }
+        ] },
       ],
     },
     {

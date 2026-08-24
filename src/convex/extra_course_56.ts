@@ -39,6 +39,10 @@ export const extraCourse56: ExtraCourse = {
           type: "paragraph",
           text: "Getting Started in Dairy Processing\nEquipment Needed (Basic):\n1. Pasteurizer: Pot-in-pot or commercial ($200-5,000)\n2. Thermometer: Digital, accurate to 0.5°C ($20-50)\n3. Stainless steel pots: Various sizes ($100-300)\n4. Cheese mold and press: For cheese ($50-200)\n5. Cheese cloth and muslin: For straining ($10-20)\n6. Cultures: Mesophilic, thermophilic, rennet ($30-100)\n7. pH meter: Essential for quality control ($100-300)\n8. Scale: Accurate to 1g ($30-50)\n9. Aging space: Cool, humid area\n\nStartup Costs:\n- Home kitchen: $500-2,000\n- Small commercial: $10,000-50,000\n- Artisan creamery: $50,000-200,000\n- Commercial facility: $200,000-1,000,000+\n\nRegulations:\n- Food safety certification (HACCP)\n- Dairy license/permit\n- Inspection requirements\n- Labeling regulations\n- Milk source requirements\n\nMilk Sources:\n- Own herd (cows, goats, sheep)\n- Local dairy farms\n- Milk cooperatives\n- Organic suppliers",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the biggest challenge in agricultural marketing?", options: ["Too many buyers", "Perishability and price volatility", "Too much land", "Too many crops"], answerIndex: 1 },
+          { question: "What is a farmers market cooperative?", options: ["A single farmers shop", "Group of farmers sharing market space and costs", "A government program", "A type of fertilizer"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -52,6 +56,10 @@ export const extraCourse56: ExtraCourse = {
           type: "paragraph",
           text: "Pasteurization Methods\n1. Batch (Vat) Pasteurization\n   - Heat milk to 63°C (145°F)\n   - Hold for 30 minutes\n   - Cool rapidly\n   - Simple, low equipment cost\n   - Best for: Small operations, artisan cheese\n\n2. HTST (High Temperature Short Time)\n   - Heat to 72°C (161°F)\n   - Hold for 15 seconds\n   - Continuous flow system\n   - Standard commercial method\n   - Equipment: $5,000-50,000\n\n3. UHT (Ultra High Temperature)\n   - Heat to 135-150°C (275-300°F)\n   - Hold for 2-5 seconds\n   - Shelf-stable (no refrigeration needed)\n   - Changes flavor and nutrition\n   - Not for artisan products\n\n4. Low-Temperature Long Time (LTLT)\n   - Heat to 57°C (135°F)\n   - Hold for 25-30 minutes\n   - Gentler on milk\n   - Better for sensitive products\n\nPasteurization Importance:\n- Kills pathogens (E. coli, Salmonella, Listeria)\n- Extends shelf life\n- Required by law in most countries\n- Ensures food safety\n- Minimal nutrient loss",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What does value chain mean in agriculture?", options: ["Price of crops", "All activities from production to consumption that add value", "Weight of produce", "Length of a river"], answerIndex: 1 },
+          { question: "What is contract farming?", options: ["Farming without a plan", "Agreement between farmer and buyer on price, quality, quantity", "Working without payment", "Farming on rented land"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -65,6 +73,10 @@ export const extraCourse56: ExtraCourse = {
           type: "paragraph",
           text: "Cheese Recipes\nFresh Goat Cheese (Chevre):\n1. Heat 10L goat milk to 22°C\n2. Add mesophilic culture, stir gently\n3. Add rennet (1/4 tsp), stir, cover\n4. Let set 12 hours (no cutting)\n5. Ladle into cheesecloth-lined molds\n6. Drain 12-24 hours\n7. Unmold, salt lightly\n8. Eat fresh or age 1 week\n\nSimple Cheddar:\n1. Heat 20L cow milk to 31°C\n2. Add mesophilic culture, ripen 45 min\n3. Add rennet, set 45 min\n4. Cut into 1cm cubes\n5. Cook to 38°C over 30 min (stir)\n6. Drain whey, stack curds (cheddaring)\n7. Mill, salt (2% by weight)\n8. Press at 20kg for 24 hours\n9. Wrap, age at 10°C for 2-12 months\n\nMozzarella:\n1. Heat 10L milk to 33°C\n2. Add thermophilic culture + rennet\n3. Set 45 min, cut into 2cm cubes\n4. Cook to 42°C, hold 30 min\n5. Drain whey, heat curds in hot water (75°C)\n6. Stretch and pull like taffy\n7. Form into balls\n8. Store in brine or whey\n9. Eat within 1 week",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is post-harvest loss?", options: ["Crops left in field", "Loss from harvest to consumer due to handling, storage, transport", "A failed crop", "Weed growth"], answerIndex: 1 },
+          { question: "What is traceability in food supply chains?", options: ["Drawing lines on a map", "Ability to track food from farm to fork", "Tracing crop rows", "Measuring field size"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -78,6 +90,10 @@ export const extraCourse56: ExtraCourse = {
           type: "paragraph",
           text: "Fermentation Science\nThe Bacteria:\n- Lactobacillus bulgaricus: Produces lactic acid\n- Streptococcus thermophilus: Works with L. bulgaricus\n- Lactobacillus acidophilus: Probiotic\n- Bifidobacterium: Probiotic\n- Lactococcus: Mesophilic cultures\n\nFermentation Process:\n1. Bacteria consume lactose (milk sugar)\n2. Produce lactic acid\n3. Acid causes protein to coagulate\n4. Texture becomes thick and creamy\n5. Flavor becomes tangy\n\nTemperature Control:\n- Too cold: Slow fermentation, thin yogurt\n- Too hot: Kills bacteria, no fermentation\n- Optimal: 42-46°C for thermophilic\n- Time: 6-12 hours (longer = tangier)\n\nTroubleshooting:\n- Grainy: Overheated, or stirred too much\n- Thin: Under-fermented, or wrong culture\n- Watery: Over-fermented, or temperature too high\n- Sour: Over-fermented\n- No setting: Dead culture, or temperature too low\n\nProbiotics:\n- Live active cultures = probiotic benefit\n- Check label: 'live and active cultures'\n- Refrigeration preserves probiotics\n- Heat kills probiotics\n- Health benefits: Digestive health, immunity",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is a brand in agricultural marketing?", options: ["A type of cattle", "A name, term, or design that identifies and differentiates products", "A farming tool", "A crop variety"], answerIndex: 1 },
+          { question: "What is market segmentation?", options: ["Dividing land", "Identifying distinct groups of buyers with different needs", "Splitting crops", "Planting in rows"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -91,6 +107,10 @@ export const extraCourse56: ExtraCourse = {
           type: "paragraph",
           text: "Ice Cream Making\nBasic Ice Cream Recipe:\n1. Heat 2L cream + 1L milk + sugar\n2. Add stabilizers (optional: guar gum)\n3. Temper 4 egg yolks into hot mixture\n4. Cook to 82°C (coating back of spoon)\n5. Strain and cool rapidly\n6. Add flavors (vanilla, chocolate, fruit)\n7. Age in fridge 4-12 hours\n8. Churn in ice cream maker\n9. Freeze at -18°C\n\nIce Cream Styles:\n- American: 10-16% fat, light and fluffy\n- French (Custard): Egg-based, rich and creamy\n- Italian (Gelato): Less fat, more dense\n- Sorbet: Dairy-free, fruit-based\n\nValue-Added Dairy Products:\n1. Flavored Milk: Chocolate, strawberry\n2. Cream Cheese: Soft, spreadable\n3. Sour Cream: Cultured cream\n4. Ghee: Clarified butter\n5. Whey Protein: From cheese making waste\n6. Milk Powder: Dehydrated milk\n\nPackaging:\n- Glass jars (premium look)\n- Recyclable plastic\n- Paper cartons (milk)\n- Labels with: ingredients, date, farm name\n- UPC codes for retail",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the key to successful agricultural marketing?", options: ["Lowest price always", "Understanding customer needs and delivering consistent quality", "Advertising only", "Growing more"], answerIndex: 1 },
+          { question: "What is agritourism?", options: ["Touring farms for free", "Revenue from visitors who come to farm for education, recreation, or entertainment", "Traveling to buy crops", "Importing produce"], answerIndex: 1 }
+        ] },
       ],
     },
     {

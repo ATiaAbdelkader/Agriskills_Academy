@@ -39,6 +39,10 @@ export const extraCourse53: ExtraCourse = {
           type: "paragraph",
           text: "Rabbit Breeds for Farming\nMeat Breeds:\n1. California White: 3.5-4.5 kg, white with dark points\n2. New Zealand White: 4-5 kg, all white, fast growing\n3. Champagne d'Argent: 4-5 kg, silver-grey, hardy\n4. Rex: 3.5-4.5 kg, velvety fur, good meat\n\nFiber Breeds:\n1. Angora: 3-4 kg, produces long wool\n2. English Angora: Finest fiber\n3. German Angora: Highest yield\n\nDual Purpose (Meat + Fiber):\n1. Rex: Good meat, velvety fur\n2.Silver Fox: Good meat, silver fur\n\nPet/Show:\n1. Holland Lop\n2. Mini Rex\n3. Lionhead\n\nSelection Criteria:\n- Growth rate: Weight at 8 weeks\n- Litter size: Average kits per litter\n- Feed conversion: Meat produced per feed\n- Mothering ability: Kit survival rate\n- Disease resistance\n- Temperament\n\nRecommended for Beginners:\n- New Zealand White: Most popular, proven performer\n- California White: Excellent meat quality",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What are the three main soil particles?", options: ["Rocks, sand, mud", "Sand, silt, clay", "Gravel, stone, dirt", "Carbon, hydrogen, oxygen"], answerIndex: 1 },
+          { question: "What does soil organic matter improve?", options: ["Soil color only", "Water retention, nutrients, and soil structure", "Pest attraction", "Soil hardness"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -52,6 +56,10 @@ export const extraCourse53: ExtraCourse = {
           type: "paragraph",
           text: "Facility Design\nOutdoor Rabbitry:\n- Shelter from rain, wind, sun\n- Well-drained location\n- Predator-proof (dogs, cats, raccoons)\n- Easy to clean\n- Good ventilation\n\nIndoor Rabbitry:\n- Temperature: 15-25°C (59-77°F)\n- Ventilation: Fresh air without drafts\n- Lighting: 8-12 hours light\n- Humidity: 50-70%\n- Odor management: ventilation + cleaning\n\nCommercial Facility:\n- Rows of cages with central aisle\n- Manure collection system\n- Feed storage area\n- Processing area\n- Freezer storage\n- Office/record keeping space\n\nClimate Considerations:\n- Hot climates: Shade, misting, frozen water bottles\n- Cold climates: Insulation, deep bedding, wind protection\n- Humidity: Avoid dampness (causes respiratory disease)\n\nSpace per Rabbit:\n- Growing kits: 0.1m² each\n- Does with kits: 0.5m² + nesting box\n- Bucks: 0.3m² each\n- Meat rabbits: 0.2m² each",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What pH range do most crops prefer?", options: ["3.0-4.0", "5.5-7.5", "9.0-10.0", "12.0-14.0"], answerIndex: 1 },
+          { question: "What is soil texture?", options: ["How soft soil feels", "The relative proportion of sand, silt, and clay", "Soil color", "Soil temperature"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -65,6 +73,10 @@ export const extraCourse53: ExtraCourse = {
           type: "paragraph",
           text: "Kit Rearing\nBirth to Week 1:\n- Kits are blind, hairless, helpless\n- Do not disturb for first 24 hours\n- Check kit count day 2 (remove dead)\n- Ensure doe is nursing (check belly fullness)\n- Maintain nest temperature (30-33°C)\n\nWeek 2:\n- Kits grow rapidly\n- Eyes open around day 10\n- Start nibbling hay/vegetables\n- Check for mastitis in doe\n\nWeek 3:\n- Kits become active\n- Begin exploring cage\n- Continue nursing\n- Provide unlimited hay\n\nWeek 4:\n- Weaning begins\n- Reduce nursing by separating doe\n- Provide grower feed\n- Monitor weight gain\n\nWeek 6-8:\n- Complete weaning\n- Separate by sex (prevent unwanted breeding)\n- Transfer to grower cages\n- Expected weight: 1-1.5 kg\n\nMortality Management:\n- Kit mortality: 10-30% (normal)\n- Common causes: Cold, starvation, mastitis\n- Monitor: Daily checks\n- Record: Litter size, birth weight, survival",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the soil food web?", options: ["A spider web in soil", "Complex network of organisms that decompose organic matter", "Soil erosion pattern", "Root network"], answerIndex: 1 },
+          { question: "What does CEC measure?", options: ["Soil acidity", "Soils ability to hold and release nutrients", "Soil moisture", "Soil temperature"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -78,6 +90,10 @@ export const extraCourse53: ExtraCourse = {
           type: "paragraph",
           text: "Special Needs\nGrowing Kits (0-8 weeks):\n- Milk: First 3 weeks (from doe)\n- Hay: Start at 2 weeks\n- Pellets: Start at 3 weeks\n- Vegetables: Start at 4 weeks\n- Protein: 18-20%\n\nBreeding Does:\n- Increase pellets during pregnancy\n- Alfalfa hay preferred\n- Extra calcium: Oyster shell\n- Increase feed 25% last week of pregnancy\n- Nursing does: Unlimited pellets\n\nBucks:\n- Standard adult diet\n- Maintain lean body condition\n- Avoid obesity (reduces fertility)\n\nSenior Rabbits (5+ years):\n- Monitor weight closely\n- Dental checks (molar spurs)\n- Adjust pellet amount\n- Continue unlimited hay\n\nFoods to Avoid:\n✗ Iceberg lettuce (causes diarrhea)\n✗ Potatoes\n✗ Corn\n✗ Chocolate\n✗ Avocado\n✗ Rhubarb\n✗ Onions/garlic",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the purpose of a soil test?", options: ["To count worms", "Determine nutrient levels, pH, and organic matter content", "To measure soil depth", "To check for rocks"], answerIndex: 1 },
+          { question: "What is soil structure?", options: ["Soil color", "How soil particles are arranged into aggregates", "Soil depth", "Soil temperature"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -91,6 +107,10 @@ export const extraCourse53: ExtraCourse = {
           type: "paragraph",
           text: "Preventive Health Care\nDaily:\n- Observe behavior and appetite\n- Check droppings (should be round, dry)\n- Clean water bottles\n- Remove uneaten fresh food\n\nWeekly:\n- Clean and sanitize cages\n- Check weight\n- Inspect teeth (overgrowth?)\n- Check ears for mites\n- Trim nails if needed\n\nMonthly:\n- Deep clean facility\n- Check breeding stock condition\n- Review health records\n- Rotate feed stock\n\nQuarterly:\n- Worming (if needed)\n- Dental checks\n- Full health assessment\n\nBiosecurity:\n- Quarantine new rabbits 2 weeks\n- Limit visitor access\n- Change clothes between facilities\n- Wash hands before handling\n- Separate sick rabbits immediately\n\nWhen to Call a Vet:\n- Nasal discharge lasting >3 days\n- Diarrhea not resolved in 24 hours\n- Not eating for >24 hours\n- Difficulty breathing\n- Swelling or lumps",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the role of earthworms in soil?", options: ["They damage roots", "They aerate soil and decompose organic matter", "They eat crops", "They compact soil"], answerIndex: 1 },
+          { question: "What is soil salinity?", options: ["Soil moisture", "Accumulation of salts that can harm plants", "Soil pH", "Soil temperature"], answerIndex: 1 }
+        ] },
       ],
     },
     {

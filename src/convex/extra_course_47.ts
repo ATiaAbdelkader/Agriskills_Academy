@@ -39,6 +39,10 @@ export const extraCourse47: ExtraCourse = {
           type: "paragraph",
           text: "The Soil Food Web\nHealthy soil is a living ecosystem:\n\nOrganisms per teaspoon of healthy soil:\n- Bacteria: 100 million - 1 billion\n- Fungi: 1-10 meters of hyphae\n- Protozoa: 10,000 - 100,000\n- Nematodes: 10-50\n- Micro-arthropods: 10-50\n\nThe Carbon Cycle in Soil:\n1. Plants capture CO2 through photosynthesis\n2. 20-40% of carbon goes to roots as sugars (exudates)\n3. Root exudates feed soil bacteria and fungi\n4. Microbes decompose organic matter\n5. Fungal hyphae transport nutrients to plants\n6. Stable carbon (humus) stores in soil for decades\n\nSoil Health Indicators:\n- Organic matter content: >3% is good, >5% is excellent\n- Water infiltration: >2 inches/hour\n- Earthworm count: >10 per cubic foot\n- Soil respiration: CO2 production shows microbial activity\n- Aggregate stability: Soil clumps that hold together\n\nThe 1% Organic Matter Rule:\nEach 1% increase in soil organic matter:\n- Stores 20,000 gallons more water per acre\n- Adds 1,000 pounds of nitrogen per acre\n- Increases crop yields 10-15%",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the ideal C:N ratio for composting?", options: ["5:1", "30:1", "100:1", "1:1"], answerIndex: 1 },
+          { question: "What temperature indicates active composting?", options: ["10-20C", "40-65C", "80-100C", "Below 0C"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -52,6 +56,10 @@ export const extraCourse47: ExtraCourse = {
           type: "paragraph",
           text: "No-Till Techniques\n1. Cover Crop-Based No-Till\n   - Grow cover crops to suppress weeds\n   - Roll/crimp cover crops to create mulch layer\n   - Plant cash crop through mulch\n   - No herbicides needed (organic approach)\n\n2. Mulch-Based No-Till\n   - Apply thick mulch (straw, wood chips, leaves)\n   - Plant through mulch\n   - Mulch suppresses weeds and retains moisture\n   - Best for gardens and small farms\n\n3. Chemical No-Till (Transitional)\n   - Use herbicides to manage weeds initially\n   - Gradually reduce as cover crop system establishes\n   - Most common transitional approach\n   - Controversial but widely used\n\nNo-Till Equipment:\n- No-Till Drill: Places seed directly into undisturbed soil\n- Planter with coulters: Cuts through residue\n- Roller-crimper: Terminates cover crops mechanically\n- Inter Seeder: Plants cover crops between rows\n\nKey Tips:\n- Start small (one field or section)\n- Be patient (3-5 year transition)\n- Focus on cover crops first\n- Monitor soil biology (earthworm counts)\n- Reduce inputs gradually as soil improves",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "Which is a nitrogen-rich green compost ingredient?", options: ["Dry leaves", "Cardboard", "Fresh grass clippings", "Sawdust"], answerIndex: 2 },
+          { question: "How long does composting typically take?", options: ["1 week", "1-3 months", "2 years", "10 years"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -65,6 +73,10 @@ export const extraCourse47: ExtraCourse = {
           type: "paragraph",
           text: "Cover Crop Management\nTiming:\n- Plant immediately after cash crop harvest\n- Earlier = more biomass\n- Allow 4-8 weeks minimum before winter\n\nTermination Methods:\n1. Winter Kill: Plant species that die in frost (oats, radish)\n2. Roller-crimper: Roll at flowering stage (organic)\n3. Mowing: Cut at soil level (multiple cuts may be needed)\n4. Grazing: Livestock eat cover crops (dual purpose)\n5. Herbicide: Chemical termination (transitional)\n\nPlanting Methods:\n- Broadcast: Spread seed, work into soil\n- Drill: Precision planting with no-till drill\n- Aerial: Fly seed over standing crop (large farms)\n- Interseed: Plant between crop rows during season\n\nCover Crop Economics:\n- Seed cost: $15-40/acre\n- Expected return: $50-150/acre (reduced inputs + yield boost)\n- Break-even: 2-3 years\n- Long-term benefit: Improved soil = higher yields",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What does worm composting (vermicomposting) use?", options: ["Chemicals", "Red wiggler worms", "Bacteria only", "Heat"], answerIndex: 1 },
+          { question: "What is compost tea?", options: ["Tea to drink", "Liquid extract used as fertilizer", "Compost for washing", "A type of bin"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -78,6 +90,10 @@ export const extraCourse47: ExtraCourse = {
           type: "paragraph",
           text: "Soil Amendments\nOrganic Amendments:\n- Compost: 5-10 tons/acre (general soil builder)\n- Worm castings: 1-2 tons/acre (premium biology)\n- Biochar: 1-5 tons/acre (long-term carbon storage)\n- Kelp meal: 100-200 lbs/acre (micronutrients, hormones)\n- Fish meal: 200-400 lbs/acre (nitrogen, phosphorus)\n- Bone meal: 200-500 lbs/acre (phosphorus, calcium)\n- Wood ash: 500-1,000 lbs/acre (potassium, raises pH)\n\nMineral Amendments:\n- Lime: Raises pH (calcium carbonate)\n- Gypsum: Adds calcium + sulfur without changing pH\n- Sulfur: Lowers pH (for acidic soils)\n- Rock phosphate: Slow-release phosphorus\n\nBiochar:\n- Charcoal produced by pyrolysis\n- Stores carbon for 100+ years\n- Increases water retention 20%\n- Provides habitat for soil microbes\n- Reduces fertilizer needs 20-30%\n- Application: 1-5 tons/acre, inoculate with compost tea\n\nApplication Rates:\n- Always soil test first\n- Start with recommended rates\n- Monitor soil biology (earthworms, respiration)\n- Adjust based on results",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the most important factor for successful composting?", options: ["Expensive equipment", "Proper moisture, aeration, and C:N ratio", "Sunlight only", "Indoor location"], answerIndex: 1 },
+          { question: "What should you do if compost smells like ammonia?", options: ["Add more greens", "Add more browns (carbon material)", "Water it more", "Cover it tightly"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -91,6 +107,10 @@ export const extraCourse47: ExtraCourse = {
           type: "paragraph",
           text: "Integrating Livestock with Crops\nCrop-Livestock Integration:\n1. Cover Crop Grazing: Graze cover crops with cattle, sheep, or goats\n   - Reduces cover crop termination costs\n   - Livestock provide natural fertilizer\n   - Speeds nutrient cycling\n\n2. Crop Residue Grazing: Animals graze after harvest\n   - Utilizes waste biomass\n   - Reduces tillage needs\n   - Manure fertilizes next crop\n\n3. Silvopasture: Trees + pasture + livestock\n   - Provides shade for animals\n   - Diversifies income (timber + animals + forage)\n   - Sequesters 5-10x more carbon than open pasture\n\nAnimal Species for Regenerative Systems:\n- Cattle: Best for grasslands, biomass processing\n- Sheep: Best for weed control, brush management\n- Goats: Best for invasive species control\n- Poultry: Best for pest control, scratching\n- Pigs: Best for forest management, tillage\n\nStacking Enterprises:\n- Cattle graze → chickens follow (eat fly larvae in manure)\n- Sheep graze vineyards → reduce mowing costs\n- Goats clear brush → prepare land for planting\n- Ducks in rice paddies → eat pests, add fertilizer",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is biochar?", options: ["A type of charcoal used as soil amendment", "Living bacteria", "A composting bin", "Chemical fertilizer"], answerIndex: 0 },
+          { question: "What does mulching with compost improve?", options: ["Pest attraction", "Soil moisture retention and weed suppression", "Soil erosion", "Plant disease"], answerIndex: 1 }
+        ] },
       ],
     },
     {

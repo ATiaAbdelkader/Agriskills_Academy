@@ -25,7 +25,7 @@ export const extraCourse43: ExtraCourse = {
   durationMinutes: 2800,
   order: 43,
   instructor: "Dr. Amara Osei",
-  instructorTitle: "Academy Instructor",
+  instructorTitle: "Aquaculture Specialist",
   tags: ["aquaculture", "tilapia", "fish farming", "pond management", "protein"],
   modules: [
     {
@@ -38,6 +38,53 @@ export const extraCourse43: ExtraCourse = {
         {
           type: "paragraph",
           text: "Global Tilapia Industry\nTop Producing Countries:\n1. China: 1.8 million tons\n2. Indonesia: 1.2 million tons\n3. Egypt: 800,000 tons\n4. Bangladesh: 350,000 tons\n5. Philippines: 300,000 tons\n\nMarket Value:\n- Global market: $12+ billion annually\n- Export market: $8 billion (frozen fillets, whole fish)\n- Growing 5-7% annually\n\nFarming Systems:\n1. Pond Culture: Most common, low-cost\n2. Cage Culture: In rivers, lakes, reservoirs\n3. Tank Systems: Indoor, high-density\n4. RAS (Recirculating Aquaculture Systems): High-tech, water-efficient\n5. Rice-Fish Culture: Integrated with rice paddies\n\nCareer Opportunities:\n- Small-scale pond farming ($5K-20K startup)\n- Medium-scale commercial ($50K-200K)\n- Hatchery operations ($20K-100K)\n- Feed production ($100K+)\n- Processing and export ($500K+)",
+        },
+        {
+          type: "note",
+          tone: "info",
+          text: "Open-Source Aquaculture Tools: farmOS (farmOS.org) and LiteFarm are free farm management platforms that can track fish growth, feed costs, water quality, and harvest records for aquaculture operations.",
+        },
+        {
+          type: "video",
+          caption: "Watch: How tilapia farming is transforming food security in East Africa — from small ponds to commercial operations.",
+          url: "https://example.com/tilapia/intro-africa",
+        },
+        {
+          type: "quiz",
+          title: "Module Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "Why is tilapia called the 'aquatic chicken'?",
+              options: [
+                "Because it looks like a chicken",
+                "Because of its adaptability, fast growth, and mild taste",
+                "Because it lives on land",
+                "Because it is always white",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "How many eggs can a female tilapia lay per breeding cycle?",
+              options: [
+                "50-100",
+                "200-500",
+                "1,000-2,000",
+                "5,000-10,000",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "What is the global tilapia market value?",
+              options: [
+                "$2 billion",
+                "$5 billion",
+                "$12+ billion",
+                "$25 billion",
+              ],
+              answerIndex: 2,
+            },
+          ],
         },
       ],
     },
@@ -52,6 +99,48 @@ export const extraCourse43: ExtraCourse = {
           type: "paragraph",
           text: "Pond Preparation Protocol\nBefore stocking:\n\nStep 1: Drain & Dry (2-4 weeks)\n- Drain all water\n- Allow bottom to dry completely\n- Crack the dried bottom with a rake\n- Sun exposure kills parasites and pathogens\n\nStep 2: Lime the Bottom\n- Apply agricultural lime (calcium carbonate)\n- Rate: 500-1,000 kg/hectare\n- Neutralizes acidity, improves soil\n- Wait 7 days before filling\n\nStep 3: Fill with Water\n- Fill to 80-100cm depth\n- Filter incoming water (2mm mesh screen)\n- Allow 3-5 days for natural plankton bloom\n\nStep 4: Test Water Quality\n- pH: 6.5-8.5 (optimal 7.0-8.0)\n- Dissolved Oxygen: >4 mg/L\n- Ammonia: <0.5 mg/L\n- Temperature: 25-30°C\n- Turbidity: 30-50cm Secchi disk\n\nStep 5: Stock\n- Stock fingerlings when plankton bloom is visible (green water)\n- Fingerling size: 2-5g (5-8cm)\n- Stocking density: 3-5 fingerlings/m² (earthen), 20-50/m² (tanks)",
         },
+        {
+          type: "code",
+          prompt: true,
+          text: "Pond Stocking Calculator\n───────────────────────\nPond size: 1,000m² (0.1 hectare)\nTarget density: 4 fingerlings/m²\n\nTotal fingerlings needed: 4,000\nAverage weight at stocking: 5g\nTotal biomass at stocking: 20 kg\n\nTarget harvest weight: 500g\nExpected survival: 80%\nHarvest count: 3,200 fish\nTotal harvest weight: 1,600 kg\nYield per hectare: 16,000 kg (16 tons/ha)",
+        },
+        {
+          type: "quiz",
+          title: "Module Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What is the optimal depth for an earthen tilapia pond?",
+              options: [
+                "30-50cm",
+                "1-1.5m at center",
+                "3-5m",
+                "10m+",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why should you lime the pond bottom before filling?",
+              options: [
+                "To make the water blue",
+                "To neutralize acidity and improve soil",
+                "To kill the fish",
+                "To increase water temperature",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "When should you stock fingerlings after filling a pond?",
+              options: [
+                "Immediately after filling",
+                "After 3-5 days when plankton bloom is visible",
+                "After 3 months",
+                "Never",
+              ],
+              answerIndex: 1,
+            },
+          ],
+        },
       ],
     },
     {
@@ -63,7 +152,34 @@ export const extraCourse43: ExtraCourse = {
         },
         {
           type: "paragraph",
-          text: "Hatchery Operations\nFor consistent fry supply, use a hatchery system:\n\n1. hapas (Net Enclosures)\n- Fine-mesh nets (1-2mm) suspended in ponds\n- 1m x 1m x 1m size\n- Stock 10-15 breeding pairs per hapa\n- Collect fry through the net mesh\n- Higher survival than open ponds (80-90%)\n\n2. Indoor Hatchery\n- 10-50 liter plastic tanks\n- Aeration and temperature control\n- Stock 20-30 pairs per tank\n- Collect fry daily\n- Highest control and survival (90-95%)\n\n3. Sex Reversal (All-Male Production)\n- Male tilapia grow 40-60% faster than females\n- Feed fry with 17α-methyltestosterone (MT) treated feed\n- 60mg MT per kg of feed\n- Feed for 21-28 days from first feeding\n- Produces 95-99% male population\n- Essential for commercial efficiency\n\nFry Management:\n- First 2 weeks: Feed finely ground high-protein feed (45-50%)\n- Weeks 3-4: Transition to 38-42% protein crumble\n- Weeks 5+: Standard fry feed (32-35% protein)\n- Grow to 5-10g before transfer to grow-out ponds",
+          text: "Hatchery Operations\nFor consistent fry supply, use a hatchery system:\n\n1. Hapas (Net Enclosures)\n- Fine-mesh nets (1-2mm) suspended in ponds\n- 1m x 1m x 1m size\n- Stock 10-15 breeding pairs per hapa\n- Collect fry through the net mesh\n- Higher survival than open ponds (80-90%)\n\n2. Indoor Hatchery\n- 10-50 liter plastic tanks\n- Aeration and temperature control\n- Stock 20-30 pairs per tank\n- Collect fry daily\n- Highest control and survival (90-95%)\n\n3. Sex Reversal (All-Male Production)\n- Male tilapia grow 40-60% faster than females\n- Feed fry with 17α-methyltestosterone (MT) treated feed\n- 60mg MT per kg of feed\n- Feed for 21-28 days from first feeding\n- Produces 95-99% male population\n- Essential for commercial efficiency\n\nFry Management:\n- First 2 weeks: Feed finely ground high-protein feed (45-50%)\n- Weeks 3-4: Transition to 38-42% protein crumble\n- Weeks 5+: Standard fry feed (32-35% protein)\n- Grow to 5-10g before transfer to grow-out ponds",
+        },
+        {
+          type: "quiz",
+          title: "Module Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What type of brooding behavior do tilapia exhibit?",
+              options: [
+                "Nest building and abandonment",
+                "Mouthbrooding (females incubate eggs in their mouths)",
+                "Live birth",
+                "Egg scattering like salmon",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why is sex reversal (all-male production) important for commercial tilapia farming?",
+              options: [
+                "Males are prettier",
+                "Males grow 40-60% faster than females",
+                "Females are aggressive",
+                "Males are easier to catch",
+              ],
+              answerIndex: 1,
+            },
+          ],
         },
       ],
     },
@@ -76,7 +192,49 @@ export const extraCourse43: ExtraCourse = {
         },
         {
           type: "paragraph",
-          text: "Feeding Management\nFeeding Strategies:\n\n1. Fixed Rate Feeding\n- Feed 2-5% of total fish body weight per day\n- Split into 2-3 meals\n- Adjust monthly based on growth\n- Simple but may over/underfeed\n\n2. Feeding Tray Method\n- Place feeding trays at pond bottom\n- Check consumption after 30 minutes\n- Feed only what fish consume\n- Reduces waste, monitors appetite\n\n3. Demand Feeding\n- Use demand feeders (float-based)\n- Fish eat when hungry\n- Natural behavior, efficient\n- Best for cage culture\n\nFeeding Schedule by Size:\n- <1g (fry): 5-8x daily, finely ground feed\n- 1-10g: 3-4x daily, small crumble\n- 10-100g: 2-3x daily, 2mm pellet\n- 100-300g: 2x daily, 3mm pellet\n- 300g+: 2x daily, 4-5mm pellet\n\nTips:\n- Feed at same time each day\n- Avoid overfeeding (pollutes water)\n- Reduce feeding in cold weather (<20°C)\n- Increase feeding during warm months",
+          text: "Feeding Management\nFeeding Strategies:\n\n1. Fixed Rate Feeding\n- Feed 2-5% of total fish body weight per day\n- Split into 2-3 meals\n- Adjust monthly based on growth\n- Simple but may over/underfeed\n\n2. Feeding Tray Method\n- Place feeding trays at pond bottom\n- Check consumption after 30 minutes\n- Feed only what fish consume\n- Reduces waste, monitors appetite\n\n3. Demand Feeding\n- Use demand feeders (float-based)\n- Fish eat when hungry\n- Natural behavior, efficient\n- Best for cage culture\n\nFeeding Schedule by Size:\n- <1g (fry): 5-8x daily, finely ground feed\n- 1-10g: 3-4x daily, small crumble\n- 10-100g: 2-3x daily, 2mm pellet\n- 100-300g: 2x daily, 3mm pellet\n- 300g+: 2x daily, 4-5mm pellet",
+        },
+        {
+          type: "note",
+          tone: "warn",
+          text: "Overfeeding is the most common mistake in tilapia farming. Uneaten feed decomposes, produces ammonia, depletes oxygen, and can cause fish kills. Start conservatively and adjust based on tray checks.",
+        },
+        {
+          type: "quiz",
+          title: "Module Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What protein level is needed for tilapia fry (0-1g)?",
+              options: [
+                "15-20%",
+                "25-30%",
+                "45-50%",
+                "60-70%",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "What is an optimal Feed Conversion Ratio (FCR) for tilapia?",
+              options: [
+                "0.5-1.0",
+                "1.5-1.8",
+                "3.0-4.0",
+                "5.0-6.0",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What is the most common feeding mistake in tilapia farming?",
+              options: [
+                "Feeding too little",
+                "Feeding at night",
+                "Overfeeding",
+                "Using commercial pellets",
+              ],
+              answerIndex: 2,
+            },
+          ],
         },
       ],
     },
@@ -85,11 +243,53 @@ export const extraCourse43: ExtraCourse = {
       content: [
         {
           type: "paragraph",
-          text: "Water Quality Parameters\nMaintaining good water quality is the single most important factor in tilapia farming:\n\nCritical Parameters:\n1. Dissolved Oxygen (DO): >4 mg/L (critical)\n   - Below 2 mg/L: fish gasping at surface\n   - Below 1 mg/L: fish kills\n   - Aerate if DO drops\n\n2. pH: 6.5-8.5 (optimal 7.0-8.0)\n   - Below 6: stress, reduced growth\n   - Above 9: ammonia becomes toxic\n\n3. Ammonia (NH3): <0.5 mg/L\n   - Produced by fish waste and uneaten feed\n   - Toxic above 1 mg/L\n   - Reduce by: water exchange, aeration, plants\n\n4. Nitrite (NO2-): <1 mg/L\n   - Intermediate in nitrogen cycle\n   - Can cause 'brown blood disease'\n\n5. Temperature: 25-30°C (optimal)\n   - Below 18°C: reduced feeding\n   - Below 12°C: can be lethal\n   - Above 35°C: heat stress\n\n6. Turbidity: 30-50cm Secchi disk\n   - Too clear: algae bloom may crash\n   - Too murky: reduced photosynthesis\n\nMonitoring Schedule:\n- Daily: Temperature, DO, visual observation\n- Weekly: pH, ammonia, alkalinity\n- Monthly: Full water test panel",
+          text: "Water Quality Parameters\nMaintaining good water quality is the single most important factor in tilapia farming:\n\nCritical Parameters:\n1. Dissolved Oxygen (DO): >4 mg/L (critical)\n   - Below 2 mg/L: fish gasping at surface\n   - Below 1 mg/L: fish kills\n   - Aerate if DO drops\n\n2. pH: 6.5-8.5 (optimal 7.0-8.0)\n   - Below 6: stress, reduced growth\n   - Above 9: ammonia becomes toxic\n\n3. Ammonia (NH3): <0.5 mg/L\n   - Produced by fish waste and uneaten feed\n   - Toxic above 1 mg/L\n   - Reduce by: water exchange, aeration, plants\n\n4. Nitrite (NO2-): <1 mg/L\n   - Intermediate in nitrogen cycle\n   - Can cause 'brown blood disease'\n\n5. Temperature: 25-30°C (optimal)\n   - Below 18°C: reduced feeding\n   - Below 12°C: can be lethal\n   - Above 35°C: heat stress\n\nMonitoring Schedule:\n- Daily: Temperature, DO, visual observation\n- Weekly: pH, ammonia, alkalinity\n- Monthly: Full water test panel",
         },
         {
           type: "paragraph",
-          text: "Common Tilapia Diseases\n1. Aeromonas Infection\n   - Symptoms: Ulcers, fin rot, dropsy\n   - Treatment: Antibiotics (oxytetracycline), improve water quality\n   - Prevention: Good husbandry, avoid overcrowding\n\n2. Columnaris (Flexibacter)\n   - Symptoms: White patches on skin, fin erosion\n   - Treatment: Salt baths (3-5 ppt), copper sulfate\n   - Prevention: Avoid stress, maintain temperature\n\n3. Ichthyophthirius (Ich)\n   - Symptoms: White spots on body and fins\n   - Treatment: Salt (5 ppt), formalin, temperature increase\n   - Prevention: Quarantine new stock\n\n4. Aeromonas Hydrophila\n   - Symptoms: Hemorrhages, bloating\n   - Treatment: Antibiotics, improve water quality\n   - Prevention: Reduce stocking density\n\n5. Parasites (Gyrodactylus, Dactylogyrus)\n   - Symptoms: Flashing, mucus, lethargy\n   - Treatment: Praziquantel, salt baths\n   - Prevention: Clean water, proper stocking\n\nDisease Prevention Best Practices:\n- Stock healthy fingerlings from certified hatcheries\n- Maintain proper stocking density\n- Ensure good water quality\n- Don't overfeed\n- Remove dead fish immediately\n- Quarantine new stock for 2 weeks\n- Vaccinate for common diseases",
+          text: "Common Tilapia Diseases\n1. Aeromonas Infection\n   - Symptoms: Ulcers, fin rot, dropsy\n   - Treatment: Antibiotics (oxytetracycline), improve water quality\n   - Prevention: Good husbandry, avoid overcrowding\n\n2. Columnaris (Flexibacter)\n   - Symptoms: White patches on skin, fin erosion\n   - Treatment: Salt baths (3-5 ppt), copper sulfate\n   - Prevention: Avoid stress, maintain temperature\n\n3. Ichthyophthirius (Ich)\n   - Symptoms: White spots on body and fins\n   - Treatment: Salt (5 ppt), formalin, temperature increase\n   - Prevention: Quarantine new stock\n\n4. Parasites (Gyrodactylus, Dactylogyrus)\n   - Symptoms: Flashing, mucus, lethargy\n   - Treatment: Praziquantel, salt baths\n   - Prevention: Clean water, proper stocking\n\nDisease Prevention Best Practices:\n- Stock healthy fingerlings from certified hatcheries\n- Maintain proper stocking density\n- Ensure good water quality\n- Don't overfeed\n- Remove dead fish immediately\n- Quarantine new stock for 2 weeks",
+        },
+        {
+          type: "note",
+          tone: "info",
+          text: "IoT Water Monitoring: Use low-cost ESP32-based water quality sensors with ThingsBoard dashboards (referenced in awesome-agriculture on GitHub) to monitor DO, pH, temperature, and ammonia in real-time. Alerts can notify you before conditions become critical.",
+        },
+        {
+          type: "quiz",
+          title: "Module Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "At what dissolved oxygen level will tilapia start dying?",
+              options: [
+                "Below 8 mg/L",
+                "Below 4 mg/L",
+                "Below 2 mg/L",
+                "Below 1 mg/L",
+              ],
+              answerIndex: 3,
+            },
+            {
+              question: "What causes 'brown blood disease' in tilapia?",
+              options: [
+                "High pH",
+                "High temperature",
+                "High nitrite levels",
+                "Low salinity",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "How often should you do a full water quality test?",
+              options: [
+                "Daily",
+                "Weekly",
+                "Monthly",
+                "Yearly",
+              ],
+              answerIndex: 2,
+            },
+          ],
         },
       ],
     },
@@ -102,10 +302,51 @@ export const extraCourse43: ExtraCourse = {
         },
         {
           type: "paragraph",
-          text: "Post-Harvest Handling & Marketing\nProcessing Options:\n1. Whole Fish: Most common, minimal processing\n   - Chill on ice immediately (0-4°C)\n   - Store in ice slurry for 24-48 hours\n   - Transport in insulated containers\n\n2. Filleting: Higher value product\n   - Gut, scale, and fillet\n   - Vacuum pack for freshness\n   - Can be frozen (-18°C for 6-12 months)\n\n3. Smoked Fish: Preserved product\n   - Traditional smoking in kilns\n   - Extends shelf life to 3-6 months\n   - Popular in Africa and Caribbean\n\n4. Value-Added Products:\n   - Fish cakes and nuggets\n   - Fish sausages\n   - Marinated fillets\n   - Fish jerky\n\nMarketing Channels:\n- Local markets: Direct to consumers\n- Restaurants and hotels: Fresh fillets\n- Supermarkets: Packaged whole fish or fillets\n- Export: Frozen fillets to international markets\n- Processing plants: Bulk sales\n\nPricing (approximate):\n- Fresh whole: $2-4/kg\n- Fresh fillet: $6-10/kg\n- Frozen fillet: $4-8/kg\n- Smoked: $5-8/kg",
+          text: "Post-Harvest Handling & Marketing\nProcessing Options:\n1. Whole Fish: Most common, minimal processing\n   - Chill on ice immediately (0-4°C)\n   - Store in ice slurry for 24-48 hours\n   - Transport in insulated containers\n\n2. Filleting: Higher value product\n   - Gut, scale, and fillet\n   - Vacuum pack for freshness\n   - Can be frozen (-18°C for 6-12 months)\n\n3. Smoked Fish: Preserved product\n   - Traditional smoking in kilns\n   - Extends shelf life to 3-6 months\n   - Popular in Africa and Caribbean\n\nMarketing Channels:\n- Local markets: Direct to consumers\n- Restaurants and hotels: Fresh fillets\n- Supermarkets: Packaged whole fish or fillets\n- Export: Frozen fillets to international markets\n\nPricing (approximate):\n- Fresh whole: $2-4/kg\n- Fresh fillet: $6-10/kg\n- Frozen fillet: $4-8/kg\n- Smoked: $5-8/kg",
+        },
+        {
+          type: "video",
+          caption: "Watch: Post-harvest handling for tilapia — from pond to plate, maintaining quality and safety.",
+          url: "https://example.com/tilapia/harvest-processing",
+        },
+        {
+          type: "quiz",
+          title: "Module Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What is the expected yield from earthen tilapia ponds per hectare per cycle?",
+              options: [
+                "1-2 tons",
+                "4-8 tons",
+                "15-20 tons",
+                "50+ tons",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why should feeding be reduced 24 hours before harvest?",
+              options: [
+                "To save money on feed",
+                "To reduce stress and improve flesh quality",
+                "To make fish grow bigger",
+                "To prevent disease",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "How long can frozen tilapia fillets be stored?",
+              options: [
+                "1-2 months",
+                "3-4 months",
+                "6-12 months",
+                "2-3 years",
+              ],
+              answerIndex: 2,
+            },
+          ],
         },
       ],
     },
   ],
 };
-

@@ -39,6 +39,10 @@ export const extraCourse54: ExtraCourse = {
           type: "paragraph",
           text: "Getting Started with Backyard Chickens\nEquipment Needed:\n1. Coop: 0.4m² per bird (indoor), 1m² per bird (outdoor)\n2. Nesting boxes: 1 per 3-4 hens\n3. Roosts: 20-30cm per bird\n4. Feeders: 1 per 5-10 birds\n5. Waterers: 1 per 10-15 birds\n6. Grit container\n7. Dust bath area\n\nSpace Requirements:\n- Backyard (6-12 chickens): 10-30m² total\n- Small farm (50-100): 200-500m²\n- Commercial (1,000+): Specialized housing\n\nStartup Costs:\n- Backyard: $200-1,000\n- Small farm: $5,000-20,000\n- Commercial: $50,000-500,000+\n\nClimate Considerations:\n- Hot: Shade, ventilation, frozen water\n- Cold: Insulation, deep litter, wind protection\n- Rainy: Covered run, drainage\n- Humidity: Ventilation critical",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is climate-smart agriculture?", options: ["Farming with AC", "Increases productivity while adapting to climate change", "Only climate-resistant crops", "Using drones for weather"], answerIndex: 1 },
+          { question: "Which practice sequesters carbon in soil?", options: ["Burning residue", "No-till farming and cover cropping", "Removing vegetation", "Flood irrigation"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -52,6 +56,10 @@ export const extraCourse54: ExtraCourse = {
           type: "paragraph",
           text: "Equipment\nFeeders:\n- Hanging feeders: Reduce waste\n- Trough feeders: For larger flocks\n- Capacity: 1 bird = 150g feed/day\n- Clean daily\n\nWaterers:\n- Nipple drinkers: Most hygienic\n- Bell waterers: Simple, effective\n- Capacity: 1 bird = 500ml water/day\n- Clean weekly\n- Freeze protection in winter\n\nNesting Boxes:\n- Size: 30cm x 30cm x 30cm\n- 1 box per 3-4 hens\n- Bedding: Straw, wood shavings\n- Dark, private location\n- Collect eggs 2-3 times daily\n\nRoosts:\n- Height: 30-60cm above floor\n- Width: 10-15cm per bird\n- Material: 2x4 lumber (2-inch side up)\n- Spacing: 30cm between roosts\n\nLighting:\n- Layers need 14-16 hours light\n- Use timer for consistent light\n- Natural light supplemented in winter\n- Avoid sudden light changes",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is water-smart farming?", options: ["Use more water", "Maximize water productivity per drop", "Stop using water", "Only irrigate at night"], answerIndex: 1 },
+          { question: "What is a carbon credit?", options: ["A type of loan", "Tradeable permit allowing emission of one ton of CO2", "A soil test result", "A type of seed"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -65,6 +73,10 @@ export const extraCourse54: ExtraCourse = {
           type: "paragraph",
           text: "Feeding Management\nFree-Choice Feeding:\n- Feed available all day\n- Simple, low labor\n- May lead to waste and obesity\n- Best for: Backyard flocks\n\nRestricted Feeding:\n- Set amount at set times\n- Better weight control\n- Less waste\n- Best for: Commercial layers\n\nFeeding Schedule:\n- Morning: Feed immediately at light\n- Midday: Check water, observe flock\n- Evening: Top up if needed\n- Night: Remove wet/spoiled food\n\nFeed Conversion:\n- Layer: 2 kg feed per dozen eggs\n- Broiler: 1.8-2.0 kg feed per 1 kg gain\n- Target FCR: Lower = more efficient\n\nWater:\n- Always available\n- 2x feed intake (500ml per bird/day)\n- Clean daily\n- Add electrolytes in heat stress\n- Apple cider vinegar: 1 tbsp/gallon (optional)\n\nSeasonal Adjustments:\n- Summer: Increase water, add electrolytes\n- Winter: Increase feed 10-15% (energy for warmth)\n- Molting: Increase protein to 20%",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is conservation agriculture?", options: ["No farming at all", "Minimal soil disturbance, permanent cover, crop rotation", "Only organic farming", "Greenhouse farming"], answerIndex: 1 },
+          { question: "What is agroforestry?", options: ["Cutting down trees", "Integrating trees with crops and/or livestock", "Growing only trees", "Forest firefighting"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -78,6 +90,10 @@ export const extraCourse54: ExtraCourse = {
           type: "paragraph",
           text: "Egg Quality & Grading\nEgg Quality Factors:\n1. Shell Quality\n   - Smooth, clean, no cracks\n   - Thick shells = good calcium nutrition\n   - Avoid thin-shelled eggs\n\n2. Albumen Quality\n   - Thick, stands up around yolk\n   - Indicates freshness\n   - Thin/runny = old egg\n\n3. Yolk Quality\n   - Bright orange/yellow\n   - Round, stands up\n   - Centered in egg\n   - Color from feed (marigold, corn)\n\n4. Blood Spots\n   - Small red spots on yolk\n   - Normal, safe to eat\n   - Cause: Small blood vessel rupture\n\nEgg Grading (US):\n- AA: Highest quality, thick albumen\n- A: Good quality, normal albumen\n- B: Acceptable, thinner albumen\n\nCandling:\n- Hold egg up to bright light\n- Check for cracks, blood spots, freshness\n- Air cell size indicates age\n- Fresh: Small air cell\n- Old: Large air cell\n\nStorage:\n- Temperature: 4-7°C (refrigerator)\n- Humidity: 70-80%\n- Pointy end down\n- Don't wash (removes bloom)\n- Shelf life: 4-5 weeks refrigerated",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the purpose of cover cropping in climate-smart agriculture?", options: ["Decoration", "Protects soil, sequesters carbon, reduces erosion", "Attracts pests", "Increases water use"], answerIndex: 1 },
+          { question: "What is a climate vulnerability assessment?", options: ["Weather forecast", "Evaluating how climate change affects farm operations", "Soil testing", "Crop insurance"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -91,6 +107,10 @@ export const extraCourse54: ExtraCourse = {
           type: "paragraph",
           text: "Preventive Health Management\nDaily:\n- Observe flock behavior\n- Check water and feed\n- Collect eggs\n- Look for sick birds\n\nWeekly:\n- Clean feeders and waterers\n- Check for parasites\n- Monitor egg production\n- Remove dead/dying birds\n\nMonthly:\n- Deep clean coop\n- Check ventilation\n- Review health records\n- Dust bath availability\n\nVaccination Schedule:\n- Day 1: Marek's disease\n- Week 1: Newcastle + Bronchitis\n- Week 8: Fowl pox\n- Week 16: Newcastle booster\n- Annual: Boosters as needed\n\nBiosecurity:\n- Limit visitors\n- Change clothes/shoes\n- Quarantine new birds (2 weeks)\n- Separate sick birds\n- Clean equipment between flocks\n\nParasite Control:\n- Internal: Deworm every 3-6 months\n- External: Dust bath, diatomaceous earth\n- Mites: Treat coop with permethrin",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is crop diversification?", options: ["Growing one crop", "Growing multiple crop species to reduce risk", "Planting at different times", "Using different seeds"], answerIndex: 1 },
+          { question: "What is the main goal of climate-smart agriculture?", options: ["Maximize profit only", "Sustainably increase productivity and resilience", "Stop farming", "Use more chemicals"], answerIndex: 1 }
+        ] },
       ],
     },
     {

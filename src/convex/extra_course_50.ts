@@ -39,6 +39,10 @@ export const extraCourse50: ExtraCourse = {
           type: "paragraph",
           text: "Soil Carbon Science\nHow Carbon Gets Into Soil:\n1. Photosynthesis: Plants capture CO2 from atmosphere\n2. Root exudates: 20-40% of plant carbon goes to roots\n3. Microbial processing: Bacteria and fungi transform carbon\n4. Humification: Stable carbon compounds form\n5. Aggregation: Carbon protected inside soil aggregates\n\nCarbon Pools in Soil:\n- Labile carbon: 1-5 year turnover (active)\n- Slow carbon: 5-100 year turnover (semi-stable)\n- Passive carbon: 100-1,000+ year turnover (stable)\n- Total soil carbon: 2-10% of soil weight\n\nFactors Affecting Carbon Storage:\n- Climate: Cooler = more storage\n- Soil type: Clay soils store more carbon\n- Vegetation: More biomass = more carbon input\n- Management: Regenerative practices increase storage\n- Time: Carbon builds over 5-20 years\n\nSaturation Point:\n- Soils have a maximum carbon capacity\n- Sandy soils: 30-50 tons C/hectare\n- Clay soils: 80-150 tons C/hectare\n- Carbon accumulation slows as saturation approaches\n- Important for accurate credit calculations",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the most important factor in post-harvest storage?", options: ["Color of container", "Temperature and humidity control", "Size of facility", "Number of workers"], answerIndex: 1 },
+          { question: "What is cold chain management?", options: ["Using ice only", "Maintaining temperature from harvest to consumer", "Freezing everything", "Refrigerated trucks only"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -52,6 +56,10 @@ export const extraCourse50: ExtraCourse = {
           type: "paragraph",
           text: "Credit Pricing & Markets\nCarbon Credit Pricing:\n- Baseline: $10-15/credit (standard agriculture)\n- Premium: $20-40/credit (verified, co-benefits)\n- High-quality: $50-100/credit (Gold Standard + co-benefits)\n\nPrice Factors:\n- Verification quality\n- Co-benefits (biodiversity, water quality)\n- Permanence guarantee\n- Additionality (would it have happened anyway?)\n- Vintage (year of sequestration)\n- Buyer type (corporate vs individual)\n\nMarketplaces:\n- CBL Markets: Largest platform\n- ACX (AirCarbon Exchange)\n- Toucan Protocol\n- KlimaDAO\n- Direct sales to companies\n\nBuyer Types:\n1. Corporations: Net-zero commitments (Microsoft, Google)\n2. Airlines: Carbon offset requirements\n3. Governments: Climate commitments\n4. Individuals: Personal carbon neutrality\n5. Financial institutions: ESG portfolio requirements\n\nTrends:\n- Prices rising 10-20% annually\n- Demand outpacing supply\n- Quality premiums increasing\n- Technology reducing verification costs",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What causes post-harvest losses in developing countries?", options: ["Too much technology", "Poor handling, storage, and transport", "Overproduction", "Too many consumers"], answerIndex: 1 },
+          { question: "What is Controlled Atmosphere storage?", options: ["Storing in a cave", "Adjusting O2 and CO2 levels to slow ripening", "Freezing produce", "Storing in water"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -65,6 +73,10 @@ export const extraCourse50: ExtraCourse = {
           type: "paragraph",
           text: "Verification Process\nStep 1: Project Design\n- Define project boundary\n- Select carbon credit standard\n- Develop monitoring plan\n- Calculate expected sequestration\n- Submit project design document\n\nStep 2: Baseline Establishment\n- Sample soil carbon at multiple locations\n- Document current management practices\n- Establish reference scenario\n- Third-party validation\n\nStep 3: Monitoring\n- Regular soil sampling (every 3-5 years)\n- Document all management changes\n- Track inputs and outputs\n- Maintain detailed records\n\nStep 4: Verification\n- Independent third-party auditor\n- Reviews data and methodology\n- Confirms carbon sequestration\n- Issues verified carbon credits\n- Verification cost: $5,000-20,000 per project\n\nStep 5: Credit Issuance\n- Credits issued to project registry\n- Credits can be sold on marketplace\n- Unique serial numbers prevent double-counting\n- Credits retire when buyer uses them\n\nTimeline:\n- Project registration: 3-6 months\n- Baseline establishment: 1 year\n- First credit issuance: 2-3 years\n- Ongoing: 5-year verification cycles",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the purpose of pre-cooling harvested crops?", options: ["To freeze them", "Remove field heat quickly and slow deterioration", "To wash them", "To dry them"], answerIndex: 1 },
+          { question: "What is MAP (Modified Atmosphere Packaging)?", options: ["A new type of bag", "Altering gas composition inside packaging to extend shelf life", "A farming technique", "A type of fertilizer"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -78,6 +90,10 @@ export const extraCourse50: ExtraCourse = {
           type: "paragraph",
           text: "Stacking Practices for Maximum Impact\nThe Power of Combining:\nPractice Stack (100-hectare farm):\n\nCover crops: +0.4 tons CO2/ha/year = 40 tons\nNo-till: +0.7 tons CO2/ha/year = 70 tons\nCompost: +1.0 tons CO2/ha/year = 100 tons\nAgroforestry: +5.0 tons CO2/ha/year = 500 tons\n\nTotal: 710 tons CO2/year\nAt $25/credit = $17,750/year\n\nPriority Ranking (Best ROI):\n1. Cover crops (lowest cost, immediate benefit)\n2. No-till (saves fuel + sequesters carbon)\n3. Compost (moderate cost, high impact)\n4. Improved grazing (if livestock present)\n5. Agroforestry (highest impact, longest timeline)\n6. Biochar (highest impact, highest cost)\n\nImplementation Strategy:\nYear 1: Cover crops + no-till (low cost, quick start)\nYear 2: Add compost application\nYear 3: Begin agroforestry planting\nYear 4: Consider biochar if budget allows\nYear 5: First verification and credit issuance",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the ideal temperature for storing most fruits?", options: ["0-2C", "10-15C", "25-30C", "40C+"], answerIndex: 0 },
+          { question: "What is ethylene gas's role in fruit ripening?", options: ["Prevents ripening", "Natural hormone that triggers ripening", "Kills bacteria", "Adds flavor"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -91,6 +107,10 @@ export const extraCourse50: ExtraCourse = {
           type: "paragraph",
           text: "Marketing & Sales\nSelling Carbon Credits:\n\n1. Through Aggregators\n   - Platforms: Indigo Ag, Nori, CIBO\n   - They handle verification and sales\n   - Lower price (platform takes 20-40%)\n   - Easiest entry point\n\n2. Direct to Buyers\n   - Approach corporations with net-zero goals\n   - Build relationships\n   - Higher price (no middleman)\n   - Requires more effort\n\n3. Through Brokers\n   - Carbon credit brokers\n   - Connect buyers and sellers\n   - Commission: 5-15%\n   - Good for larger volumes\n\nBuyer Outreach:\n- Target: Companies with public climate commitments\n- Approach: Sustainability departments\n- Offer: Verified, premium credits with co-benefits\n- Package: Carbon + biodiversity + water quality\n\nCertification Marketing:\n- 'Carbon-neutral product' label\n- 'Regenerative' certification\n- 'Climate-smart' branding\n- Story of the farm's carbon journey\n\nBuilding Premium Value:\n- Document biodiversity co-benefits\n- Water quality improvements\n- Community benefits\n- Photographic evidence\n- Annual impact reports",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the biggest enemy of stored grain?", options: ["Sunlight", "Moisture and insects", "Cold temperatures", "Wind"], answerIndex: 1 },
+          { question: "What is hermetic storage?", options: ["Open-air drying", "Airtight storage that starves pests of oxygen", "Refrigerated storage", "Chemical treatment"], answerIndex: 1 }
+        ] },
       ],
     },
     {

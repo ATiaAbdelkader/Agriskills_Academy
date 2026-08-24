@@ -39,6 +39,10 @@ export const extraCourse55: ExtraCourse = {
           type: "paragraph",
           text: "Getting Started\nEquipment Needed:\n1. Hive: Langstroth (most common), Top Bar, or Warre\n2. Bees: Package bees, nucleus colony, or swarm\n3. Protective gear: Suit, veil, gloves\n4. Smoker: Calms bees during inspection\n5. Hive tool: Pries apart frames\n6. Bee brush: Gently moves bees\n7. Extractor: For honey (can rent initially)\n\nSetup Costs:\n- Starter (2 hives): $500-1,500\n- Small apiary (10 hives): $3,000-8,000\n- Commercial (100+ hives): $30,000-100,000\n\nSpace Requirements:\n- 2-3 hives: Backyard (fenced area)\n- 10-50 hives: 0.5-2 hectares\n- 100+ hives: Migratory setup (trucks)\n\nClimate:\n- Most regions support beekeeping\n- Ensure 8+ months of forage\n- Protected from strong winds\n- Water source nearby\n- South-facing orientation preferred",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the first step in a farm business plan?", options: ["Buy equipment", "Define mission, vision, and market analysis", "Hire workers", "Build a barn"], answerIndex: 1 },
+          { question: "What is a cash flow projection?", options: ["Predicting rainfall", "Forecasting money in and out over time", "Counting crops", "Measuring soil moisture"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -52,6 +56,10 @@ export const extraCourse55: ExtraCourse = {
           type: "paragraph",
           text: "Hive Inspection\nWhat to Check:\n1. Queen Presence\n   - See her OR see eggs (fresh, white, in cell bottom)\n   - Marked queen easier to find\n\n2. Brood Pattern\n   - Solid pattern = healthy queen\n   - Spotty pattern = problem\n   - Eggs, larvae, capped brood present\n\n3. Food Stores\n   - Honey frames: 8-10 frames full for winter\n   - Pollen: Present for brood rearing\n   - Feed if low\n\n4. Population\n   - Strong colony: 6-8+ frames of bees\n   - Weak colony: <3 frames (needs help)\n\n5. Disease/Pests\n   - Varroa mites (sticky board test)\n   - Hive beetles\n   - Wax moths\n   - Foulbrood (check for smell)\n\nInspection Frequency:\n- Spring/Summer: Every 7-14 days\n- Fall: Monthly\n- Winter: Minimal (check food only)\n- Duration: 10-15 minutes per hive\n- Best time: Warm, sunny afternoon",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What does SWOT analysis stand for?", options: ["Soil, Water, Oil, Temperature", "Strengths, Weaknesses, Opportunities, Threats", "Seeds, Weeds, Output, Tillage", "Spring, Winter, Autumn, Summer"], answerIndex: 1 },
+          { question: "What is a breakeven analysis?", options: ["Breaking equipment", "Calculating when revenue equals total costs", "Splitting profits", "Dividing land"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -65,6 +73,10 @@ export const extraCourse55: ExtraCourse = {
           type: "paragraph",
           text: "Honey Varieties & Quality\nMonofloral Honey (Single Flower):\n- Clover: Mild, light, most common\n- Wildflower: Complex flavor, varies\n- Lavender: Floral, premium\n- Orange Blossom: Citrus, light\n- Manuka: Medicinal, premium ($50-200/kg)\n- Buckwheat: Dark, strong flavor\n\nQuality Factors:\n- Moisture: <18% (prevents fermentation)\n- Color: Light to dark (varies by source)\n- Flavor: Distinctive to floral source\n- Clarity: Clear vs crystallized\n- Purity: No additives\n\nTesting:\n- Moisture meter: Essential tool\n- HMF test: Freshness indicator\n- Pollen analysis: Source verification\n\nValue-Added Products:\n- Infused honey (ginger, cinnamon, chili)\n- Honeycomb (cut comb honey)\n- Honey vinegar\n- Honey mead (wine)\n- Honey candy\n- Honey skincare products\n\nPricing:\n- Bulk: $3-5/kg\n- Local/raw: $10-20/kg\n- Monofloral: $15-30/kg\n- Premium (Manuka): $50-200/kg",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is an enterprise budget?", options: ["A farm bank account", "Projected income and expenses for a specific enterprise/crop", "A government budget", "A grocery list"], answerIndex: 1 },
+          { question: "What is the most common reason farm businesses fail?", options: ["Bad weather", "Poor financial management and planning", "Too much land", "Too many employees"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -78,6 +90,10 @@ export const extraCourse55: ExtraCourse = {
           type: "paragraph",
           text: "Apitherapy\nWhat is Apitherapy?\nUsing bee products for health and healing:\n\nPropolis Uses:\n- Sore throat: Tincture gargle\n- Wound healing: Topical application\n- Oral health: Mouth rinse\n- Immune support: Daily supplement\n\nRoyal Jelly Uses:\n- Anti-aging: Skincare supplements\n- Energy: Daily tablespoon\n- Hormonal balance: Menopause support\n- Skin health: Topical cream\n\nBee Pollen Uses:\n- Protein supplement\n- Allergy relief (local pollen)\n- Energy boost\n- Athletic performance\n\nBee Venom Therapy:\n- Arthritis: Bee stings to joints\n- Multiple sclerosis: Venom injections\n- Chronic pain: Venom therapy\n- Must be done by trained practitioner\n- Risk: Allergic reactions\n\n⚠️ Warning: Apitherapy should be practiced under professional guidance. Bee stings can cause anaphylaxis in sensitive individuals.",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is a mission statement?", options: ["A letter to employees", "A brief statement of the farm's purpose and values", "A crop plan", "A marketing plan"], answerIndex: 1 },
+          { question: "What is risk management in farming?", options: ["Taking no risks", "Identifying and mitigating potential threats to the farm business", "Ignoring problems", "Spending all money"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -91,6 +107,10 @@ export const extraCourse55: ExtraCourse = {
           type: "paragraph",
           text: "Pollination Business\nGetting Started:\n1. Build strong, healthy colonies\n2. Establish relationships with farmers\n3. Join local beekeeping association\n4. Get liability insurance\n5. Invest in truck and pallet equipment\n\nContract Elements:\n- Number of hives\n- Colony strength requirement (6+ frames of bees)\n- Placement location\n- Duration of placement\n- Access for inspection\n- Payment terms\n- Liability clauses\n\nPreparing Hives for Pollination:\n- Ensure strong, queen-right colonies\n- Treat for varroa mites before moving\n- Feed if necessary\n- Check for diseases\n- Combine weak colonies\n\nLogistics:\n- Move hives at night (bees inside)\n- Stack hives on pallets (4 hives/pallet)\n- Secure for transport\n- Provide water at destination\n- Place hives in sun, facing southeast\n\nMaximizing Revenue:\n- Pollination + honey production\n- Multiple crop contracts per season\n- Diversify geographies\n- Build reputation for strong colonies\n- Offer year-round pollination services",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is gross margin?", options: ["Total revenue", "Revenue minus variable costs of production", "Total profit", "Total expenses"], answerIndex: 1 },
+          { question: "What is the purpose of a farm succession plan?", options: ["Planting new crops", "Planning transfer of the farm to the next generation", "Retiring early", "Expanding the farm"], answerIndex: 1 }
+        ] },
       ],
     },
     {

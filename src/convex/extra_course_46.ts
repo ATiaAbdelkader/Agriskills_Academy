@@ -39,6 +39,10 @@ export const extraCourse46: ExtraCourse = {
           type: "paragraph",
           text: "Types of Vertical Farms\n1. Container Farms\n   - Modified shipping containers (40ft)\n   - Self-contained, plug-and-play\n   - Cost: $50,000-150,000\n   - Production: 50-100 kg/week\n   - Best for: Restaurants, small operations, R&D\n\n2. Warehouse Farms\n   - Converted warehouses (500-5,000m²)\   - Multi-tier racking systems\n   - Cost: $500,000-5,000,000\n   - Production: 500-5,000 kg/week\n   - Best for: Commercial supply to retailers\n\n3. Purpose-Built Facilities\n   - Custom-designed for vertical farming\n   - Optimized layout, maximum efficiency\n   - Cost: $5,000,000-50,000,000+\n   - Production: 10,000+ kg/week\n   - Best for: Large-scale commercial operations\n\n4. Modular Systems\n   - Stackable, expandable units\n   - Start small, scale as needed\n   - Cost: $10,000-50,000 per module\n   - Best for: Scalable startups, distributed farming",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the primary role of worker bees?", options: ["Lay eggs", "Forage for nectar and pollen", "Fight predators", "Build queen chamber"], answerIndex: 1 },
+          { question: "What is colony collapse disorder?", options: ["Bees sleeping", "Mass disappearance of worker bees", "A type of honey", "Affects only drones"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -52,6 +56,10 @@ export const extraCourse46: ExtraCourse = {
           type: "paragraph",
           text: "Energy Management\nEnergy is the #1 operating cost in vertical farming:\n\nEnergy Breakdown:\n- Lighting: 60-70%\n- HVAC (cooling/heating): 20-25%\n- Pumps and automation: 5-10%\n- Other: 5%\n\nEnergy Reduction Strategies:\n1. High-efficiency LEDs: Latest generation (3.0+ µmol/J)\n2. Light recipe optimization: Right spectrum, right intensity, right duration\n3. Dimming: Reduce light during cloudy grid periods\n4. Off-peak scheduling: Run high-energy tasks at night\n5. Heat recovery: Use LED waste heat for building heating\n6. Solar panels: Offset grid electricity\n7. Battery storage: Store cheap off-peak energy\n\nRenewable Integration:\n- Solar PV: 5-10 kW per 100m² of vertical farm\n- Wind: Complementary for larger operations\n- Geothermal: Efficient heating/cooling\n- Target: 50-100% renewable energy for sustainability\n\nROI on Energy Investments:\n- LED upgrade: 12-18 month payback\n- Solar panels: 3-5 year payback\n- Heat recovery: 2-3 year payback",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "How many flowers must a bee visit for one pound of honey?", options: ["100", "2,000", "2 million", "10 million"], answerIndex: 2 },
+          { question: "What temperature range do bees maintain in the hive?", options: ["10-15C", "34-36C", "45-50C", "20-25C"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -65,6 +73,10 @@ export const extraCourse46: ExtraCourse = {
           type: "paragraph",
           text: "Nutrient Management\nHydroponic Nutrients:\n- Macro: N, P, K, Ca, Mg, S\n- Micro: Fe, Mn, Zn, Cu, B, Mo, Cl\n- Pre-mixed solutions available (A+B formula)\n- Or: Mix from individual salts (advanced)\n\npH Management:\n- Optimal: 5.5-6.5 (most crops)\n- Monitor daily\n- Adjust with pH up/down solutions\n- Drifts naturally over time\n\nEC (Electrical Conductivity):\n- Measures nutrient strength\n- Leafy greens: 1.0-1.6 mS/cm\n- Herbs: 1.2-1.8 mS/cm\n- Tomatoes: 2.0-5.0 mS/cm\n- Monitor daily, adjust with water or nutrients\n\nWater Quality:\n- Source: Reverse osmosis preferred\n- Target EC: <0.3 mS/cm (pure water)\n- Chlorine: <0.5 ppm\n- Hardness: <100 ppm\n- Temperature: 18-22°C (nutrient solution)\n\nFertigation Schedule:\n- Automated dosing systems (Priva, Netafim)\n- pH and EC sensors with automatic correction\n- Data logging for optimization\n- Remote monitoring via phone app",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is propolis used for by bees?", options: ["Food storage", "Sealing cracks and antimicrobial protection", "Building honeycomb", "Attracting mates"], answerIndex: 1 },
+          { question: "How long does a worker bee live in summer?", options: ["1 day", "1 week", "6 weeks", "5 years"], answerIndex: 2 }
+        ] },
       ],
     },
     {
@@ -78,6 +90,10 @@ export const extraCourse46: ExtraCourse = {
           type: "paragraph",
           text: "Automation & Monitoring\nSensors:\n- Temperature (air and water)\n- Humidity (RH%)\n- pH and EC (nutrient solution)\n- Dissolved oxygen\n- CO2 levels\n- Light intensity (PAR meter)\n- Water flow rate\n\nAutomation Systems:\n1. Environmental Controllers\n   - Priva, Argus, Ridder (professional)\n   - Arduino/Raspberry Pi (DIY)\n   - Cloud-based monitoring\n\n2. Fertigation Systems\n   - Automated dosing pumps\n   - pH/EC correction\n   - Water temperature control\n   - Recipe management (per crop)\n\n3. Lighting Controls\n   - Timer-based or PPFD-responsive\n   - Dimming for energy savings\n   - Spectrum adjustment per growth stage\n\n4. Harvest Automation\n   - Conveyor systems\n   - Robotic harvesting (advanced)\n   - Packaging lines\n\nSoftware:\n- Farm management: CropKing, Autogrow, Manna\n- Data analytics: Track yields, costs, efficiency\n- Remote monitoring: Phone/tablet alerts\n- Integration: Connect all systems to one dashboard",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the optimal hive humidity for honey production?", options: ["20-30%", "40-50%", "60-80%", "90-100%"], answerIndex: 2 },
+          { question: "What is a nuc (nucleus colony)?", options: ["A large colony", "A small starter colony with 5 frames", "A dead hive", "A queen cell"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -91,6 +107,10 @@ export const extraCourse46: ExtraCourse = {
           type: "paragraph",
           text: "Production Planning\nCrop Rotation Strategy:\n- Continuous planting: Seed new trays daily\n- Staggered harvest: Daily or weekly picks\n- Multiple crops: Mix high-value herbs with volume lettuce\n\nAnnual Production Targets (1,000m² farm):\n- Lettuce: 360,000 heads/year ($1.4M revenue)\n- Herbs: 120,000 bunches/year ($1.8M revenue)\n- Microgreens: 200,000 trays/year ($2.0M revenue)\n\nSpace Utilization:\n- Growing area: 60% of floor space\n- Walkways: 20%\n- Propagation: 10%\n- Post-harvest: 10%\n\nGrowth Cycle Management:\n- Day 1-7: Germination (propagation area)\n- Day 8-14: Transplant to growing system\n- Day 15-25: Main growth phase\n- Day 26-35: Harvest\n- Day 36: Clean, sanitize, replant\n\nKey Metrics to Track:\n- grams/m²/day (growth rate)\n- grams per kWh (energy efficiency)\n- Cost per head (production cost)\n- Days to harvest\n- Survival rate (>95% target)",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the best time to harvest honey?", options: ["Spring only", "When frames are 80% capped with wax", "Winter", "Any time of year"], answerIndex: 1 },
+          { question: "What is queen excluder used for?", options: ["Killing queens", "Preventing queen from entering honey supers", "Keeping bees out", "Feeding bees"], answerIndex: 1 }
+        ] },
       ],
     },
     {

@@ -39,6 +39,10 @@ export const extraCourse48: ExtraCourse = {
           type: "paragraph",
           text: "Silvopasture Deep Dive\nSilvopasture = Trees + Forage + Livestock\n\nThe most productive agroforestry system:\n- Trees provide shade → animals more productive\n- Animals manage understory → reduces mowing\n- Nutrient cycling → manure fertilizes trees\n- Diversified income → timber + meat/milk + carbon\n\nBenefits for Livestock:\n- 10-20% weight gain improvement in shade\n- Reduced heat stress → better reproduction\n- Wind protection in winter\n- Improved welfare → premium pricing\n\nBenefits for Trees:\n- Natural weed control (animals eat competing vegetation)\n- Fertilization from manure\n- Reduced mowing costs\n- Carbon sequestration incentive payments\n\nTree Density Guidelines:\n- Open silvopasture: 40-100 trees/hectare\n- Moderate: 100-200 trees/hectare\n- Dense: 200+ trees/hectare (gradually thin)\n- Start sparse, add trees as system matures",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What does PTO stand for on a tractor?", options: ["Power Take-Off", "Primary Tire Output", "Pneumatic Transfer Operator", "Power Transfer Oxygen"], answerIndex: 0 },
+          { question: "What is the first step in tractor maintenance?", options: ["Change the oil", "Read the operator manual", "Paint it", "Buy new tires"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -52,6 +56,10 @@ export const extraCourse48: ExtraCourse = {
           type: "paragraph",
           text: "Establishment & Maintenance\nYear 0: Planning\n- Soil test site\n- Select species based on climate, soil, goals\n- Design layout (rows, spacing, access paths)\n- Order seedlings (6 months in advance)\n\nYear 1: Planting\n- Plant seedlings (bare root or containerized)\n- Install tree guards (deer, livestock protection)\n- Mulch 1m radius around each tree\n- Water weekly during dry periods\n- Keep grass/weeds away from tree base\n\nYears 1-3: Establishment\n- Prune lower branches for trunk development\n- Monitor for disease, pests\n- Replace dead trees (10-20% mortality expected)\n- Begin grazing BETWEEN tree rows after year 2\n- Don't graze around young trees until protected\n\nYears 4-10: Development\n- Canopy begins closing\n- Shade benefits become apparent\n- Thin if too dense\n- Prune for timber quality\n- Monitor understory forage growth\n\nYears 10+: Mature System\n- Full canopy development\n- Maximum ecosystem benefits\n- Begin timber harvest (if applicable)\n- Nut harvest begins\n- Full integration with livestock",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What does a disc harrow do?", options: ["Plants seeds", "Breaks up and smooths soil", "Harvests crops", "Irrigates fields"], answerIndex: 1 },
+          { question: "What is a three-point hitch?", options: ["A type of plow", "Standard tractor attachment system", "A hitching post", "A seed drill"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -65,6 +73,10 @@ export const extraCourse48: ExtraCourse = {
           type: "paragraph",
           text: "Alley Cropping Management\nAlley Cropping: Rows of trees with crops grown between the alleys.\n\nAlley Width Guidelines:\n- Narrow (8-12m): Small grains, hay, cover crops\n- Medium (12-20m): Row crops (corn, soybeans)\n- Wide (20-30m): Equipment-friendly, diverse crops\n\nTree Row Management:\n- Prune lower branches for equipment access\n- Maintain clear row middle (mowed or grazed)\n- Manage leaf litter (beneficial or problematic)\n- Control competing vegetation near trees\n\nCrop Selection for Alleys:\n- Small grains: Wheat, oats, barley (low competition)\n- Hay: Alfalfa, timothy, orchardgrass\n- Row crops: Corn, soybeans (if alleys wide enough)\n- Vegetables: High-value crops in early years\n- Cover crops: Always maintain cover between trees\n\nProgression Over Time:\nYears 1-5: Full crop production between young trees\nYears 5-15: Partial shade, reduce to shade-tolerant crops\nYears 15+: Full canopy, transition to hay or silvopasture",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What should you check before every tractor operation?", options: ["The radio station", "Oil, coolant, tires, and lights", "The paint color", "The seat position"], answerIndex: 1 },
+          { question: "What is the most common cause of farm equipment accidents?", options: ["Equipment failure", "Operator error and lack of training", "Bad weather", "Old equipment"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -78,6 +90,10 @@ export const extraCourse48: ExtraCourse = {
           type: "paragraph",
           text: "Carbon Market Opportunities\nAgroforestry is one of the highest carbon-sequestering land uses:\n\nCarbon Sequestration Rates:\n- Silvopasture: 3-10 tons CO2/ha/year\n- Alley cropping: 2-5 tons CO2/ha/year\n- Riparian buffers: 5-15 tons CO2/ha/year\n- Windbreaks: 1-3 tons CO2/ha/year\n\nCarbon Credit Programs:\n1. Verra VCS: International standard\n2. Gold Standard: Premium pricing\n3. American Carbon Registry: US-focused\n4. Climate Action Reserve: US agriculture\n5. Indigo Ag: Farmer-friendly platform\n\nCarbon Credit Revenue Example:\n- 100-hectare silvopasture farm\n- 5 tons CO2/ha/year × $25/ton\n= $12,500/year additional revenue\n- 20-year contract = $250,000 total\n\nGetting Started:\n1. Baseline soil carbon measurement\n2. Implement regenerative practices\n3. Document changes (photos, soil tests)\n4. Enroll in carbon program\n5. Annual verification and payment\n\nChallenges:\n- Measurement complexity\n- Long-term commitment required\n- Verification costs\n- Market price volatility",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is RTK GPS used for in farming?", options: ["Playing music", "Centimeter-level precision for auto-steer and mapping", "Taking photos", "Weather forecasting"], answerIndex: 1 },
+          { question: "What does a grain drill do?", options: ["Mills grain", "Plants seeds at precise depth and spacing", "Harvests grain", "Stores grain"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -91,6 +107,10 @@ export const extraCourse48: ExtraCourse = {
           type: "paragraph",
           text: "Design Principles\n1. Start with the end in mind\n   - What will this look like in 20 years?\n   - Design mature system, implement incrementally\n\n2. Match species to site\n   - Trees suited to soil and climate\n   - Pasture suited to shade level\n   - Livestock suited to forage type\n\n3. Plan for infrastructure\n   - Fencing between tree rows\n   - Water access points\n   - Equipment lanes\n   - Handling facilities\n\n4. Manage edges\n   - Hedgerows for biodiversity\n   - Windbreaks for protection\n   - Riparian buffers for water quality\n\n5. Build in redundancy\n   - Multiple tree species\n   - Multiple income streams\n   - Multiple grazing options\n\nImplementation Checklist:\n□ Complete site assessment\n□ Develop design plan\n□ Order tree seedlings (6 months ahead)\n□ Install fencing\n□ Plant trees (rainy season)\n□ Install tree guards\n□ Begin pasture establishment\n□ Monitor and adapt annually",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the purpose of a seed drill?", options: ["Drilling holes in walls", "Planting seeds at uniform depth and spacing", "Watering plants", "Measuring land"], answerIndex: 1 },
+          { question: "What is auto-steer technology?", options: ["Driving for you", "GPS-guided tractor steering for precision farming", "Automatic braking", "Remote control"], answerIndex: 1 }
+        ] },
       ],
     },
     {

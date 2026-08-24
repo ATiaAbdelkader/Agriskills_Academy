@@ -39,6 +39,10 @@ export const extraCourse52: ExtraCourse = {
           type: "paragraph",
           text: "Getting Started\nEquipment Needed:\n1. Enclosure: Mesh cage, greenhouse, or dedicated pen\n2. Substrate: Soil/leaf litter mix (5-10cm deep)\n3. Shelter: Coconut shells, tiles, or plastic hides\n4. Feeding trays: Shallow dishes\n5. Spray bottle: For humidity\n6. Thermometer/hygrometer\n7. Mesh/netting: predator protection\n\nSpace Requirements:\n- Starter (100 snails): 1-2m²\n- Small farm (1,000 snails): 5-10m²\n- Medium farm (10,000 snails): 50-100m²\n- Commercial (100,000+): 500m²+\n\nStartup Costs:\n- Starter kit: $200-500\n- Small farm: $1,000-5,000\n- Medium farm: $5,000-20,000\n- Commercial: $20,000-100,000\n\nClimate Requirements:\n- Temperature: 20-30°C (optimal)\n- Humidity: 70-90% RH\n- Rainfall: Adequate (or misting)\n- Shelter from direct sun\n- Protection from frost",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the first step in IPM?", options: ["Spray pesticide", "Identify the pest accurately", "Remove all plants", "Burn the field"], answerIndex: 1 },
+          { question: "What is a biological control agent?", options: ["Chemical pesticide", "Natural predator or parasite of the pest", "Fertilizer", "Irrigation system"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -52,6 +56,10 @@ export const extraCourse52: ExtraCourse = {
           type: "paragraph",
           text: "Temperature & Light\nTemperature:\n- Optimal: 20-30°C (68-86°F)\n- Below 15°C: Snails become dormant (estivation)\n- Above 35°C: Heat stress, death risk\n- Daily variation: ±5°C acceptable\n\nHeating (Cold Climates):\n- Heat mats under enclosure\n- Ceramic heat emitters\n- Greenhouse heating\n- Insulation for winter\n\nLight:\n- 12 hours light, 12 hours dark\n- Avoid direct sunlight ( overheating)\n- UVB light beneficial for calcium absorption\n- Natural light preferred\n\nSeasonal Management:\nSpring: Active feeding, breeding begins\nSummer: Peak activity, watch for heat\nAutumn: Increased feeding, egg laying\nWinter: Dormancy (estivation/hibernation)\n\nCold Climate Strategy:\n- Move indoors during winter\n- Or: Allow natural dormancy in insulated pen\n- Reduce feeding during dormancy\n- Mist occasionally to prevent dehydration",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "When should chemical pesticides be used in IPM?", options: ["Always first", "As last resort when other methods fail", "Every week", "Never"], answerIndex: 1 },
+          { question: "What is scouting in IPM?", options: ["Hiking in fields", "Regular monitoring of pest populations to make decisions", "Hunting animals", "Planting crops"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -65,6 +73,10 @@ export const extraCourse52: ExtraCourse = {
           type: "paragraph",
           text: "Hatchery Management\nEgg Collection:\n- Check soil weekly for egg clusters\n- Carefully dig up eggs\n- Place in incubation container\n- Maintain 80% humidity, 25°C\n- Do not turn or disturb eggs\n\nIncubation:\n- Container: Plastic tub with soil\n- Depth: 3-5cm moist soil\n- Cover: Mesh lid for ventilation\n- Temperature: 25-28°C\n- Duration: 14-28 days\n\nHatchling Rearing:\n- Container: Small plastic tubs\n- Substrate: 2-3cm moist soil\n- Feed: Finely chopped vegetables\n- Density: 50-100 per tub\n- Growth rate: 1mm per week\n- Transfer to main pen at 2-3cm\n\nSurvival Rate:\n- Egg to hatchling: 70-90%\n- Hatchling to juvenile: 50-70%\n- Juvenile to adult: 80-90%\n- Overall: 30-60% (improves with experience)\n\nBreeding Stock Selection:\n- Select largest, fastest-growing snails\n- Healthy shell (no cracks, good color)\n- Active feeding behavior\n- Maintain 1:1 ratio (hermaphrodites)\n- Replace breeding stock every 2-3 years",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is an economic threshold in IPM?", options: ["Cheapest pesticide", "Pest level where control cost exceeds crop damage value", "Maximum pest count", "Temperature limit"], answerIndex: 1 },
+          { question: "What is crop scouting?", options: ["Walking aimlessly", "Systematic field monitoring for pests, diseases, and weeds", "Harvesting early", "Planting seeds"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -78,6 +90,10 @@ export const extraCourse52: ExtraCourse = {
           type: "paragraph",
           text: "Feed Management Tips\nCost-Effective Feeding:\n- Use farm waste: Vegetable trimmings, leaves\n- Grow moringa: Fast-growing, nutritious\n- Compost kitchen waste for feed\n- Seasonal abundance: Use what's available\n- Dry excess feed for storage\n\nFeed Preparation:\n- Wash vegetables thoroughly (remove pesticides)\n- Chop into manageable pieces\n- Calcium: Dust feed with crushed shell powder\n- Variety: Rotate feed types for balanced nutrition\n- Fresh water: Shallow dish, change daily\n\nSigns of Good Nutrition:\n✓ Active feeding and movement\n✓ Healthy shell growth (smooth, strong)\n✓ Regular egg laying\n✓ Good body color\n✓ Consistent growth rate\n\nSigns of Poor Nutrition:\n✗ Thin, brittle shells\n✗ Slow growth\n✗ Reduced egg production\n✗ Lethargy\n✗ Shell discoloration\n\nSeasonal Adjustments:\n- Summer: Increase water, provide shade\n- Winter: Reduce feeding (dormancy)\n- Rainy season: More leafy greens\n- Dry season: More water-rich vegetables",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is a pheromone trap?", options: ["A water trap", "Uses insect sex hormones to attract and catch pests", "A sticky card", "A light trap"], answerIndex: 1 },
+          { question: "What is cultural control in IPM?", options: ["Cultural festivals", "Using farming practices to prevent pest problems", "Spraying pesticides", "Biological control"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -91,6 +107,10 @@ export const extraCourse52: ExtraCourse = {
           type: "paragraph",
           text: "Processing & Products\n1. Fresh Snail Meat\n   - Remove from shell with fork/needle\n   - Wash thoroughly (3-4 times)\   - Cook or freeze\n   - Fresh shelf life: 2-3 days\n   - Frozen: 6-12 months\n\n2. Processed Snail Products\n   - Canned escargot: $15-30/can\n   - Frozen prepared: $20-40/kg\n   - Dried snail: $30-60/kg\n   - Snail paste/pâté: $25-50/kg\n\n3. Snail Eggs (ttiéelles)\n   - Delicacy in West Africa\n   - Price: $50-100/kg\n   - Harvest from soil before hatching\n   - Clean, sort, package\n\n4. Snail Slime\n   - Extract using salt/vinegar method\n   - Filter and purify\n   - Cosmetics ingredient\n   - Price: $100-500/kg\n\n5. Snail Shell\n   - Calcium supplement\n   - Craft material\n   - Animal feed additive\n   - Price: $5-15/kg\n\nMarketing:\n- Restaurants: Fresh/processed meat\n- Supermarkets: Packaged products\n- Cosmetics companies: Slime\n- Online: Dried products, supplements\n- Export: Live snails, processed",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is integrated pest management?", options: ["Spraying chemicals regularly", "Combining biological, cultural, physical, and chemical tools to minimize pest damage", "Using only organic methods", "Ignoring pest problems"], answerIndex: 1 },
+          { question: "What is a pest monitoring program?", options: ["Watching TV about pests", "Systematic tracking of pest populations over time", "Counting dead insects", "Spraying on schedule"], answerIndex: 1 }
+        ] },
       ],
     },
     {

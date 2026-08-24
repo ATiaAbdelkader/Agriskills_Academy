@@ -39,6 +39,10 @@ export const extraCourse45: ExtraCourse = {
           type: "paragraph",
           text: "Getting Started\nEquipment Needed:\n1. Pressure cooker or autoclave (15-23 qt)\n2. Still air box or laminar flow hood\n3. Mushroom spawn (grain or sawdust)\n4. Substrate materials (straw, sawdust, coffee grounds)\n5. Growing bags or containers\n6. Spray bottle for misting\n7. Thermometer and hygrometer\n8. Alcohol sanitizer and gloves\n\nSpace Requirements:\n- Home scale: 1-5m² (closet, shelf)\n- Small commercial: 20-100m²\n- Commercial: 500m²+\n\nKey Concepts:\n- Sterilization: Kill competing organisms\n- Inoculation: Introduce mushroom spawn to substrate\n- Colonization: Mycelium grows through substrate\n- Fruiting: Environmental triggers cause mushroom formation\n- Harvest: Pick at optimal size for quality",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What are mushrooms the fruiting bodies of?", options: ["Plants", "Fungi", "Bacteria", "Algae"], answerIndex: 1 },
+          { question: "Which mushroom is easiest for beginners?", options: ["Reishi", "Oyster mushrooms", "Morels", "Truffles"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -52,6 +56,10 @@ export const extraCourse45: ExtraCourse = {
           type: "paragraph",
           text: "Step-by-Step: Straw Substrate\n1. Cut straw into 5-10cm pieces (use weed whacker in bucket)\n2. Pasteurize: Soak in 65-70°C water for 2 hours\n   OR Cold method: Soak in lime water (2% calcium hydroxide) for 18 hours\n3. Drain straw until dripping but not pooling\n4. Fill growing bags or buckets\n5. Add spawn: Mix 5-10% spawn by weight into straw\n6. Seal bags with filter patches (for gas exchange)\n7. Label with date and species\n8. Store in colonization room (20-25°C, dark)\n\nStep-by-Step: Sawdust Blocks\n1. Mix: 80% hardwood sawdust + 20% wheat bran\n2. Add water to 60-65% moisture (squeeze test: 1-2 drops)\n3. Fill autoclavable bags (2-3 kg each)\n4. Fold and seal with autoclave tape\n5. Pressure cook at 15 PSI for 2 hours\n6. Cool overnight (don't open!)\n7. Inoculate in front of still air box or flow hood\n8. Seal and label\n9. Colonize at 20-25°C for 14-21 days",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is spawn in mushroom cultivation?", options: ["Fertilizer", "Fungal seed on grain", "Soil amendment", "Pesticide"], answerIndex: 1 },
+          { question: "What is the ideal substrate moisture content?", options: ["10-20%", "30-40%", "60-70%", "90-100%"], answerIndex: 2 }
+        ] },
       ],
     },
     {
@@ -65,6 +73,10 @@ export const extraCourse45: ExtraCourse = {
           type: "paragraph",
           text: "Inoculation Techniques\nStill Air Box (SAB) Method (Budget):\n1. Clear plastic storage tub, cut arm holes\n2. Spray interior with alcohol, wipe clean\n3. Place all materials inside\n4. Spray hands and gloves with 70% isopropyl alcohol\n5. Work quickly and deliberately\n6. Minimize air movement\n7. Break spawn into small pieces\n8. Mix evenly into cooled substrate\n9. Seal bag/container immediately\n\nLaminar Flow Hood Method (Professional):\n1. HEPA-filtered air blows across workspace\n2. Sterile air prevents contamination\n3. Place materials in the sterile zone\n4. Work efficiently but calmly\n5. Higher success rate (95%+)\n\nCritical Rules:\n- Never open bags in unclean air\n- Always work near a flame (alcohol lamp)\n- Wear gloves, sanitize frequently\n- Work in draft-free room\n- If in doubt, throw it out (contaminated bags)",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What triggers mushroom fruiting?", options: ["More light", "Temperature drop and humidity increase", "More food", "Higher CO2"], answerIndex: 1 },
+          { question: "What CO2 level should be maintained during fruiting?", options: ["400 ppm", "800-1000 ppm", "5000+ ppm", "CO2 does not matter"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -78,6 +90,10 @@ export const extraCourse45: ExtraCourse = {
           type: "paragraph",
           text: "Fruiting Phase\nOnce substrate is fully colonized, trigger fruiting:\n\nFruiting Triggers:\n1. Temperature drop: Reduce by 5-10°C\n2. Fresh air: Increase ventilation (higher O2, lower CO2)\n3. Light: 12 hours indirect light per day\n4. Humidity: 85-95% relative humidity\n5. Physical shock: Gentle tapping can stimulate pinning\n\nFruiting Chamber Setup:\n- Plastic storage tub with holes (DIY fruiting chamber)\n- Perlite on bottom for humidity\n- Spray walls 3-4 times daily\n- Or use: Martha tent (greenhouse shelving + plastic)\n- Or automated: Fruiting room with humidifier + fan\n\nFruiting Timeline:\n- Pinning: 3-7 days after fruiting conditions\n- Small pins form (baby mushrooms)\n- Growth: Pins double in size every 24-48 hours\n- Harvest: 5-10 days after pinning\n\nMultiple Flushes:\n- First flush: Largest yield\n- Soak substrate 12-24 hours between flushes\n- 2-3 flushes per substrate block\n- Yields decrease 30-50% per flush\n- Total yield: 1-1.5 kg per 3kg block",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "When should mushrooms be harvested?", options: ["When fully dried", "Before or as cap edge uncurls", "After spore release", "Any time"], answerIndex: 1 },
+          { question: "How should fresh mushrooms be stored?", options: ["In direct sunlight", "In paper bags in the refrigerator", "In plastic bags at room temperature", "In water"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -91,6 +107,10 @@ export const extraCourse45: ExtraCourse = {
           type: "paragraph",
           text: "Post-Harvest Handling\nFresh Mushrooms:\n- Do NOT refrigerate until dry (condensation causes decay)\n- Store in paper bag in fridge: 5-10 days\n- Or: Brown paper bag at 2-4°C\n- Never use plastic bags (traps moisture)\n\nDrying:\n- Dehydrator at 35-40°C for 8-12 hours\n- Or air dry in well-ventilated room\n- Store dried in airtight containers\n- Shelf life: 1-2 years\n- Rehydrate before cooking\n\nValue-Added Products:\n1. Mushroom Powder: Dried → ground → supplement\n2. Mushroom Tea: Dried → hot water extract\n3. Mushroom Tincture: Alcohol extraction (medicinal)\n4. Pickled Mushrooms: Vinegar preservation\n5. Mushroom Jerky: Marinated and dried\n\nMarket Prices (Fresh):\n- Oyster: $8-15/kg\n- Shiitake: $15-30/kg\n- Lion's Mane: $20-40/kg\n- Reishi (dried): $30-60/kg\n- Button: $4-8/kg\n\nDried premium: 8-10x fresh price",
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the global mushroom market value?", options: ["$1 billion", "$15 billion", "$60+ billion", "$200 billion"], answerIndex: 2 },
+          { question: "What is the price range for gourmet oyster mushrooms?", options: ["$1-3/lb", "$8-15/lb", "$30-50/lb", "$100+/lb"], answerIndex: 1 }
+        ] },
       ],
     },
     {
