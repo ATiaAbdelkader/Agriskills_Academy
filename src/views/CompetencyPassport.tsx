@@ -10,6 +10,10 @@ import {
   courseCompetencies,
 } from "@/lib/course-competencies";
 import {
+  getBatchCourseCompetencies,
+  batchCourseCompetencies,
+} from "@/lib/course-competencies-batch";
+import {
   getLevelLabel,
   getLevelColor,
   getAssessmentIcon,
@@ -101,13 +105,16 @@ export default function CompetenciesPage() {
   const achievedComps = learnerCompetencies.filter((l) => l.level >= 3).length;
   const masteryComps = learnerCompetencies.filter((l) => l.level >= 4).length;
 
-  // Courses with competency data
+  // All courses with competency data (merged from both files)
   const competencyCourses = useMemo(() => {
     if (!courses) return [];
+    const allSlugs = new Set([...Object.keys(courseCompetencies), ...Object.keys(batchCourseCompetencies)]);
     return courses
-      .filter((c) => courseCompetencies[c.slug])
+      .filter((c) => allSlugs.has(c.slug))
       .map((course) => {
-        const comps = getCourseCompetencies(course.slug);
+        const comps = courseCompetencies[course.slug]
+          ? getCourseCompetencies(course.slug)
+          : getBatchCourseCompetencies(course.slug);
         const courseLc = learnerCompetencies.filter((lc) =>
           comps.some((c) => c.id === lc.competencyId),
         );
