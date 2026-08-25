@@ -42,22 +42,22 @@ export default function Badges() {
           <div className="bg-white border border-gray-200 rounded-lg p-4 text-center">
             <Trophy className="w-5 h-5 text-amber-500 mx-auto mb-1" />
             <div className="text-2xl font-bold">{stats?.points ?? 0}</div>
-            <div className="text-xs text-gray-500 uppercase tracking-wider">Total Points</div>
+            <div className="text-xs text-gray-500 uppercase tracking-wider">{t("gami.points")}</div>
           </div>
           <div className="bg-white border border-gray-200 rounded-lg p-4 text-center">
             <Award className="w-5 h-5 text-green-500 mx-auto mb-1" />
             <div className="text-2xl font-bold">{earnedBadges.length}</div>
-            <div className="text-xs text-gray-500 uppercase tracking-wider">Badges Earned</div>
+            <div className="text-xs text-gray-500 uppercase tracking-wider">{t("gami.badgesEarned")}</div>
           </div>
           <div className="bg-white border border-gray-200 rounded-lg p-4 text-center">
             <Flame className="w-5 h-5 text-orange-500 mx-auto mb-1" />
             <div className="text-2xl font-bold">{stats?.streakDays ?? 0}</div>
-            <div className="text-xs text-gray-500 uppercase tracking-wider">Day Streak</div>
+            <div className="text-xs text-gray-500 uppercase tracking-wider">{t("gami.dayStreak")}</div>
           </div>
           <div className="bg-white border border-gray-200 rounded-lg p-4 text-center">
             <Star className="w-5 h-5 text-purple-500 mx-auto mb-1" />
             <div className="text-2xl font-bold">{stats?.bestStreak ?? 0}</div>
-            <div className="text-xs text-gray-500 uppercase tracking-wider">Best Streak</div>
+            <div className="text-xs text-gray-500 uppercase tracking-wider">{t("gami.bestStreak")}</div>
           </div>
         </div>
 

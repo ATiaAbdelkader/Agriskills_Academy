@@ -36,7 +36,7 @@ export default function Store() {
         <div className="flex items-center justify-between mb-6">
           <div>
             <h1 className="text-2xl font-bold">{t("page.store.title")}</h1>
-            <p className="text-muted-foreground font-mono text-sm">Spend your earned points on rewards</p>
+            <p className="text-muted-foreground font-mono text-sm">{t("store.spendPoints")}</p>
           </div>
           <div className="flex items-center gap-2 px-4 py-2 bg-amber-500/10 border border-amber-500/30 rounded-lg">
             <Star className="w-5 h-5 text-amber-500" />

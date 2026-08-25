@@ -1311,6 +1311,21 @@ const translations = {
     "common.error": "Erro",
     "common.success": "Sucesso",
     "common.language": "Idioma",
+
+    "gami.globalRank": "Classificação global",
+    "gami.badgesEarned": "Emblemas conquistados",
+    "gami.bestStreak": "Melhor sequência",
+    "gami.howToEarnXp": "Como ganhar XP",
+    "lb.student": "Estudante",
+    "lb.quizzes": "Quizzes",
+    "lb.howPointsWork": "Como funcionam os pontos",
+    "catalog.statCourses": "Cursos",
+    "catalog.statTracks": "Trilhas",
+    "catalog.statContent": "Conteúdo",
+    "catalog.noCoursesFound": "Nenhum curso encontrado",
+    "store.spendPoints": "Gaste seus pontos ganhos em recompensas",
+    "course.notesPlaceholder": "Suas próprias anotações de estudo para este curso…",
+    "dashboard.competencyPassport": "Passaporte de Competências",
   },
 
   hi: {

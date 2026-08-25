@@ -53,7 +53,7 @@ export default function Gamification() {
             {myRank != null && myRank >= 0 && (
               <div className="ml-auto text-right">
                 <div className="text-2xl font-bold">#{myRank + 1}</div>
-                <div className="text-green-200 text-xs">Global Rank</div>
+                <div className="text-green-200 text-xs">{t("gami.globalRank")}</div>
               </div>
             )}
           </div>
@@ -74,17 +74,17 @@ export default function Gamification() {
           <div className="bg-white border border-gray-200 rounded-lg p-4 text-center">
             <Zap className="w-5 h-5 text-amber-500 mx-auto mb-1" />
             <div className="text-2xl font-bold">{points}</div>
-            <div className="text-xs text-gray-500 uppercase tracking-wider">Total XP</div>
+            <div className="text-xs text-gray-500 uppercase tracking-wider">{t("gami.totalXp")}</div>
           </div>
           <div className="bg-white border border-gray-200 rounded-lg p-4 text-center">
             <Flame className="w-5 h-5 text-orange-500 mx-auto mb-1" />
             <div className="text-2xl font-bold">{streak}</div>
-            <div className="text-xs text-gray-500 uppercase tracking-wider">Day Streak</div>
+            <div className="text-xs text-gray-500 uppercase tracking-wider">{t("gami.dayStreak")}</div>
           </div>
           <div className="bg-white border border-gray-200 rounded-lg p-4 text-center">
             <Award className="w-5 h-5 text-green-500 mx-auto mb-1" />
             <div className="text-2xl font-bold">{badges.length}</div>
-            <div className="text-xs text-gray-500 uppercase tracking-wider">Badges</div>
+            <div className="text-xs text-gray-500 uppercase tracking-wider">{t("gami.badges")}</div>
           </div>
           <div className="bg-white border border-gray-200 rounded-lg p-4 text-center">
             <Medal className="w-5 h-5 text-purple-500 mx-auto mb-1" />
@@ -96,7 +96,7 @@ export default function Gamification() {
         {/* Points Earning Guide */}
         <div className="bg-white border border-gray-200 rounded-lg overflow-hidden mb-8">
           <div className="px-4 py-3 border-b border-gray-200 bg-gray-50">
-            <h2 className="font-bold text-sm uppercase tracking-wider">How to Earn XP</h2>
+            <h2 className="font-bold text-sm uppercase tracking-wider">{t("gami.howToEarnXp")}</h2>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-px bg-gray-100">
             {Object.entries(POINTS).map(([action, pts]) => (
@@ -114,7 +114,7 @@ export default function Gamification() {
         {/* Leaderboard */}
         <div className="bg-white border border-gray-200 rounded-lg overflow-hidden">
           <div className="px-4 py-3 border-b border-gray-200 bg-gray-50">
-            <h2 className="font-bold text-sm uppercase tracking-wider">Leaderboard</h2>
+            <h2 className="font-bold text-sm uppercase tracking-wider">{t("gami.leaderboard")}</h2>
           </div>
           <div className="divide-y divide-gray-100">
             {leaderboard && leaderboard.rows && leaderboard.rows.length > 0 ? (
