@@ -67,7 +67,7 @@ export const extraCourse44: ExtraCourse = {
           type: "paragraph",
           text: "Building a Media-Filled Bed System\nMaterials List:\n1. 1x IBC tank (1,000L) — cut in half: top = grow bed, bottom = fish tank\n2. 1x submersible pump (1,000-2,000 L/hour)\n3. 1x air pump + 2 air stones\n4. PVC pipe and fittings for plumbing\n5. 200L expanded clay pebbles\n6. Bulkhead fitting for grow bed drain\n7. Bell siphon or timer for flood-and-drain\n\nConstruction Steps:\n1. Cut IBC tank: Bottom half = fish tank, top half (inverted) = grow bed\n2. Drill hole in grow bed bottom for bulkhead fitting\n3. Install bell siphon for automatic flood-and-drain\n4. Connect pump from fish tank to grow bed top\n5. Grow bed drains back to fish tank via bell siphon\n6. Add air pump to fish tank for oxygenation\n7. Fill grow bed with clay pebbles\n8. Fill fish tank with dechlorinated water\n9. Run system for 1 week (cycling) before adding fish\n10. Add fish, then plants after 2-3 weeks",
         },
-        { type: "video", caption: "Watch: Building a DIY IBC aquaponics system from scratch — step-by-step construction guide.", url: "https://example.com/aquaponics/diy-ibc" },
+        { type: "video", caption: "Watch: Building a DIY IBC aquaponics system from scratch — step-by-step construction guide.", url: "https://www.youtube.com/watch?v=M_MhuY588pA" },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is the recommended ratio of fish tank to grow bed?", options: ["1:2", "1:1", "2:1", "1:3"], answerIndex: 1 },
           { question: "What is the cheapest common fish tank for DIY aquaponics?", options: ["Glass aquarium", "IBC tank", "Concrete pond", "Swimming pool"], answerIndex: 1 }

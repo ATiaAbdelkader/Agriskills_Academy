@@ -34,7 +34,7 @@ export const extraCourse68: ExtraCourse = {
         { type: "paragraph", text: "Five Core Principles: (1) Minimize soil disturbance (reduce tillage), (2) Keep soil covered (mulch, cover crops), (3) Maximize crop diversity (rotations, polycultures), (4) Maintain living roots year-round, (5) Integrate livestock where possible." },
         { type: "paragraph", text: "Why It Matters: Conventional farming has degraded 33% of global topsoil. Regenerative practices can rebuild soil organic matter at 0.4-1.2% per year. Healthy soil stores 5x more carbon than the atmosphere and holds 20x more water than degraded soil." },
         { type: "paragraph", text: "Carbon Farming: Agriculture can shift from being a carbon source (10-12% of global emissions) to a carbon sink. Regenerative practices sequester 0.5-3 tonnes of CO2 per hectare per year. Carbon credit markets now pay farmers $15-30/tonne for verified sequestration." },
-        { type: "video", caption: "Watch: Regenerative Agriculture in Action — How farms are rebuilding soil and profitability.", url: "https://example.com/regen/intro" },
+        { type: "video", caption: "Watch: Regenerative Agriculture in Action — How farms are rebuilding soil and profitability.", url: "https://www.youtube.com/watch?v=qBZG3leMZMY" },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How many core principles does regenerative agriculture have?", options: ["3", "5", "7", "10"], answerIndex: 1 },
           { question: "How much CO2 can regenerative practices sequester per hectare per year?", options: ["0.05-0.3 tonnes", "0.5-3 tonnes", "10-20 tonnes", "50-100 tonnes"], answerIndex: 1 }
@@ -72,7 +72,7 @@ export const extraCourse68: ExtraCourse = {
         { type: "paragraph", text: "Benefits: Reduces fuel costs 50-80%, eliminates 1-3 tonnes CO2/ha/year from tillage emissions, increases water infiltration 50-100%, builds soil organic matter 0.1-0.4%/year, and preserves earthworm populations that naturally aerate soil." },
         { type: "paragraph", text: "Transition Challenges: The first 2-3 years may see yield dips as soil biology adjusts. Weed management requires different strategies (cover crop mulch, targeted herbicide, or flame weeding). Equipment investment in no-till planters is needed." },
         { type: "paragraph", text: "Carbon Credits: Voluntary carbon markets (Verra, Gold Standard) pay $15-30/tonne CO2 for verified soil carbon sequestration. Measurement requires soil sampling at baseline and periodically, adding $5-10/ha in monitoring costs." },
-        { type: "video", caption: "Watch: No-Till Transition — A 3-year timeline of soil health improvement.", url: "https://example.com/regen/notill" },
+        { type: "video", caption: "Watch: No-Till Transition — A 3-year timeline of soil health improvement.", url: "https://www.youtube.com/watch?v=qBZG3leMZMY" },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How long does the no-till transition period typically last?", options: ["6 months", "2-3 years", "5-10 years", "Immediate results"], answerIndex: 1 },
           { question: "How much CO2/ha/year does no-till eliminate from tillage emissions?", options: ["0.1-0.5 tonnes", "1-3 tonnes", "10-20 tonnes", "50 tonnes"], answerIndex: 1 }

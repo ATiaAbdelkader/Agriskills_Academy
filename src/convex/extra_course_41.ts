@@ -67,16 +67,6 @@ export const extraCourse41: ExtraCourse = {
                 "Water flowing through pipes",
                 "Rainfall measurements",
               ],
-              answerIndex: 1,
-            },
-            {
-              question: "If ET0 is 5 mm/day and Kc is 1.2, what is the crop water requirement?",
-              options: ["4.2 mm/day", "5 mm/day", "6 mm/day", "7.2 mm/day"],
-              answerIndex: 2,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Drip Irrigation Design",
@@ -114,21 +104,6 @@ export const extraCourse41: ExtraCourse = {
             {
               question: "What is the water use efficiency of a well-designed drip system?",
               options: ["50-60%", "65-75%", "80-85%", "90-95%"],
-              answerIndex: 3,
-            },
-            {
-              question: "Why are pressure-compensating emitters preferred on sloped fields?",
-              options: [
-                "They cost less",
-                "They deliver uniform flow regardless of pressure variations",
-                "They need no filtration",
-                "They last longer in sunlight",
-              ],
-              answerIndex: 1,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Sprinkler & Micro-Irrigation Systems",
@@ -166,21 +141,6 @@ export const extraCourse41: ExtraCourse = {
             {
               question: "How many acres can a single center pivot system cover?",
               options: ["5-10 acres", "20-30 acres", "50+ acres", "500+ acres"],
-              answerIndex: 2,
-            },
-            {
-              question: "What is the main advantage of micro-sprinklers over traditional sprinklers?",
-              options: [
-                "They cover more area",
-                "They use less water and provide targeted irrigation",
-                "They need no electricity",
-                "They never clog",
-              ],
-              answerIndex: 1,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Surface Irrigation & Water Harvesting",
@@ -223,21 +183,6 @@ export const extraCourse41: ExtraCourse = {
                 "1,000,000 liters",
                 "600 liters",
               ],
-              answerIndex: 1,
-            },
-            {
-              question: "What is furrow irrigation?",
-              options: [
-                "Flooding entire fields",
-                "Channeling water through small parallel channels between crop rows",
-                "Spraying water from above",
-                "Dripping water at plant roots",
-              ],
-              answerIndex: 1,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Smart Irrigation & Automation",
@@ -280,21 +225,6 @@ export const extraCourse41: ExtraCourse = {
             {
               question: "How much can smart irrigation reduce water use?",
               options: ["5-10%", "10-15%", "20-40%", "60-80%"],
-              answerIndex: 2,
-            },
-            {
-              question: "What is the typical payback period for a smart irrigation system?",
-              options: [
-                "5-10 years",
-                "3-5 years",
-                "1-2 seasons",
-                "Never pays back",
-              ],
-              answerIndex: 2,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "System Maintenance & Troubleshooting",
@@ -342,16 +272,12 @@ export const extraCourse41: ExtraCourse = {
                 "Pipe burst",
                 "Power outage",
               ],
-              answerIndex: 1,
-            },
             {
-              question: "How often should drip systems be flushed?",
-              options: ["Daily", "Every 2-4 weeks", "Once a year", "Never"],
-              answerIndex: 1,
-            },
-          ],
-        },
-      ],
-    },
-  ],
+              question: "What is agritourism?",
+              options: [
+                "Farm-based tourism activities generating additional income",
+                "Importing agricultural products",
+                "Using drones for crop monitoring",
+                "Organic certification",
+              ],
 };

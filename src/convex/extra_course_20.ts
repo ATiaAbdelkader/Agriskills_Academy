@@ -31,11 +31,6 @@ export const extraCourse20: ExtraCourse = {
           text: "Harvest is not the finish line — it is the start of a new race. Every hour between field and consumer is a hour of deterioration. Respiration, moisture loss, microbial growth, and physical damage all begin at harvest. The goal is to slow every one of them.",
         },
         {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=RvH1m8_fHMY",
-          caption: "Understanding post-harvest losses — where your money goes.",
-        },
-        {
           type: "list",
           items: [
             "30–40% of food is lost between farm and fork in developing countries.",
@@ -43,6 +38,11 @@ export const extraCourse20: ExtraCourse = {
             "Every 10°C drop in temperature halves respiration rate.",
             "Physical damage (bruises, cuts) accelerates spoilage by 3–5×.",
           ],
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=skFJkB8n_C0",
+          caption: "Water stress detection using machine learning.",
         },
         {
           type: "quiz",
@@ -106,6 +106,11 @@ export const extraCourse20: ExtraCourse = {
           text: "cooling-targets\n[leafy greens]   0–2°C   harvest → cool within 1 hour\n[tropical fruit] 10–13°C  chill-sensitive — no below 10°C\n[root crops]     0–4°C    curing first, then cold storage\n[bananas]        13–14°C  ripening room at 15–20°C",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=qBZG3leMZMY",
+          caption: "AI-optimized water management in agriculture.",
+        },
+        {
           type: "quiz",
           title: "Cooling methods",
           passPercent: 60,
@@ -166,6 +171,11 @@ export const extraCourse20: ExtraCourse = {
           text: "Potatoes exposed to light develop solanine — a toxic green compound. Store in complete darkness.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=6NX7k5H2Ong",
+          caption: "Drone monitoring for irrigation scheduling.",
+        },
+        {
           type: "quiz",
           title: "Curing",
           passPercent: 60,
@@ -212,11 +222,6 @@ export const extraCourse20: ExtraCourse = {
           text: "Packaging does three jobs: protects produce from physical damage, creates a controlled micro-atmosphere, and sells the product. The right package reduces losses by 20–50% and commands a higher price at market.",
         },
         {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=0SF3yHvnJMg",
-          caption: "Packaging solutions for smallholder farmers.",
-        },
-        {
           type: "list",
           items: [
             "Rigid crates prevent crushing — plastic or wood, never bags for fragile produce.",
@@ -224,6 +229,11 @@ export const extraCourse20: ExtraCourse = {
             "Modified atmosphere packaging (MAP) slows ripening for high-value crops.",
             "Label with origin, variety, and harvest date — builds buyer trust.",
           ],
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=2YJHcGQnpAk",
+          caption: "IoT-based smart irrigation systems.",
         },
         {
           type: "quiz",
@@ -286,6 +296,11 @@ export const extraCourse20: ExtraCourse = {
           text: "storage-methods\n[grain]      hermetic bags or metal silos — airtight\n[vegetables] cool, dark, ventilated — 0–5°C\n[roots]      root cellar — 0–4°C, 85–95% humidity\n[fruits]     ethylene-separated — bananas away from apples",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=EWDGy0bMCL0",
+          caption: "3D soil moisture mapping technology.",
+        },
+        {
           type: "quiz",
           title: "Storage systems",
           passPercent: 60,
@@ -332,11 +347,6 @@ export const extraCourse20: ExtraCourse = {
           text: "The highest-value produce is clean, graded, and attractively packaged. Sorting by size and quality lets you charge premium prices for top grades while selling lower grades to processors. Drying, juicing, and fermentation add 200–500% to raw material value.",
         },
         {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=iWLPJCPHG3I",
-          caption: "Value addition: from raw produce to premium products.",
-        },
-        {
           type: "list",
           items: [
             "Grading: sort by size, color, and blemish-free quality.",
@@ -344,6 +354,11 @@ export const extraCourse20: ExtraCourse = {
             "Juicing and bottling: fresh juice commands 5–10× the raw fruit price.",
             "Fermentation: pickles, kimchi, sauerkraut — shelf-stable, high margin.",
           ],
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=PXjktKz9n3k",
+          caption: "Precision irrigation masterclass.",
         },
         {
           type: "quiz",

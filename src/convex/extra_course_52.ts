@@ -92,6 +92,16 @@ export const extraCourse52: ExtraCourse = {
           { question: "What is an economic threshold in IPM?", options: ["Cheapest pesticide", "Pest level where control cost exceeds crop damage value", "Maximum pest count", "Temperature limit"], answerIndex: 1 },
           { question: "What is crop scouting?", options: ["Walking aimlessly", "Systematic field monitoring for pests, diseases, and weeds", "Harvesting early", "Planting seeds"], answerIndex: 1 }
         ] },
+            {
+              question: "Resistance management in IPM means:",
+              options: [
+                "Rotating pest control methods to prevent adaptation",
+                "Using maximum pesticide doses",
+                "Planting only resistant varieties",
+                "Ignoring pest populations",
+              ],
+              answerIndex: 0,
+            },
       ],
     },
     {
@@ -114,7 +124,17 @@ export const extraCourse52: ExtraCourse = {
           { question: "What is a pheromone trap?", options: ["A water trap", "Uses insect sex hormones to attract and catch pests", "A sticky card", "A light trap"], answerIndex: 1 },
           { question: "What is cultural control in IPM?", options: ["Cultural festivals", "Using farming practices to prevent pest problems", "Spraying pesticides", "Biological control"], answerIndex: 1 }
         ] },
-      ],
+            {
+              question: "What is push-pull technology?",
+              options: [
+                "Using repellent and attractant plants together to manage pests",
+                "A mechanical weeding method",
+                "A type of irrigation",
+                "Soil testing technique",
+              ],
+              answerIndex: 0,
+            },
+          ],
     },
     {
       title: "Harvesting & Processing",
@@ -136,7 +156,17 @@ export const extraCourse52: ExtraCourse = {
           { question: "What is integrated pest management?", options: ["Spraying chemicals regularly", "Combining biological, cultural, physical, and chemical tools to minimize pest damage", "Using only organic methods", "Ignoring pest problems"], answerIndex: 1 },
           { question: "What is a pest monitoring program?", options: ["Watching TV about pests", "Systematic tracking of pest populations over time", "Counting dead insects", "Spraying on schedule"], answerIndex: 1 }
         ] },
-      ],
+            {
+              question: "Biological control agents include:",
+              options: [
+                "Predatory insects, parasitoids, and pathogens",
+                "Chemical pesticides only",
+                "Herbicides",
+                "Fertilizers",
+              ],
+              answerIndex: 0,
+            },
+          ],
     },
     {
       title: "Business & Marketing",

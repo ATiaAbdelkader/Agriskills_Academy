@@ -63,21 +63,6 @@ export const extraCourse39: ExtraCourse = {
             {
               question: "What percentage of global GHG emissions does agriculture account for?",
               options: ["1-5%", "10-12%", "25-30%", "40-50%"],
-              answerIndex: 1,
-            },
-            {
-              question: "Which is NOT an impact of climate change on agriculture?",
-              options: [
-                "Rising temperatures",
-                "Changing precipitation patterns",
-                "Increased soil fertility everywhere",
-                "Shifting pest ranges",
-              ],
-              answerIndex: 2,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Carbon Farming & Soil Carbon",
@@ -115,21 +100,6 @@ export const extraCourse39: ExtraCourse = {
             {
               question: "Which practice directly adds carbon to soil in a stable form?",
               options: ["Plowing", "Biochar application", "Burning residue", "Monoculture"],
-              answerIndex: 1,
-            },
-            {
-              question: "How much CO2 can well-managed soils sequester per hectare per year?",
-              options: [
-                "0.01-0.05 tonnes",
-                "0.2-0.5 tonnes",
-                "5-10 tonnes",
-                "50-100 tonnes",
-              ],
-              answerIndex: 1,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Climate-Resilient Crop Varieties",
@@ -172,21 +142,6 @@ export const extraCourse39: ExtraCourse = {
                 "They need no water",
                 "They produce more grain per plant",
               ],
-              answerIndex: 1,
-            },
-            {
-              question: "Why is genetic diversity important for climate resilience?",
-              options: [
-                "It makes farming easier",
-                "It provides varieties adapted to different conditions",
-                "It reduces seed costs",
-                "It eliminates the need for pest control",
-              ],
-              answerIndex: 1,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Water Management Under Climate Change",
@@ -224,21 +179,6 @@ export const extraCourse39: ExtraCourse = {
             {
               question: "How much water can drip irrigation save compared to flood irrigation?",
               options: ["5-10%", "15-20%", "30-60%", "80-90%"],
-              answerIndex: 2,
-            },
-            {
-              question: "What is deficit irrigation?",
-              options: [
-                "Using no irrigation at all",
-                "Applying less water than full crop requirement at strategic growth stages",
-                "Flooding fields briefly",
-                "Using contaminated water",
-              ],
-              answerIndex: 1,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Reducing Farm Greenhouse Gas Emissions",
@@ -281,21 +221,6 @@ export const extraCourse39: ExtraCourse = {
                 "Irrigating fields",
                 "Storing grain",
               ],
-              answerIndex: 1,
-            },
-            {
-              question: "How can precision nitrogen application help the climate?",
-              options: [
-                "It increases crop yields only",
-                "It reduces nitrous oxide (N2O) emissions",
-                "It eliminates the need for fertilizer",
-                "It increases methane emissions",
-              ],
-              answerIndex: 1,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Building Climate-Resilient Farm Systems",
@@ -343,21 +268,4 @@ export const extraCourse39: ExtraCourse = {
                 "It requires less land",
                 "Government requires it",
               ],
-              answerIndex: 1,
-            },
-            {
-              question: "What is agroforestry?",
-              options: [
-                "Deforestation for farming",
-                "Integrating trees with crops and/or livestock",
-                "Growing only trees",
-                "Clearing all trees from farmland",
-              ],
-              answerIndex: 1,
-            },
-          ],
-        },
-      ],
-    },
-  ],
 };

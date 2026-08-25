@@ -35,7 +35,7 @@ export const extraCourse71: ExtraCourse = {
         { type: "paragraph", text: "Early Disease Detection: AI models detect subtle behavioral changes 24-72 hours before clinical symptoms appear. Reduced activity, changes in feeding patterns, social isolation, and altered vocalizations are all predictive signals that AI can identify in real-time." },
         { type: "paragraph", text: "ROI of Monitoring: Early disease detection reduces mortality 20-40%, decreases antibiotic use 30-50%, improves feed conversion ratios 5-15%, and reduces veterinary costs. A typical sensor system pays for itself within 1-2 production cycles." },
         { type: "note", tone: "info", text: "Open-Source Tools: Use ThingsBoard (thingsboard.io) with ESP32 sensors for custom livestock monitoring dashboards. The Farm-Data-Relay-System (GitHub) enables LoRa-based sensor networks for remote pastures without WiFi." },
-        { type: "video", caption: "Watch: Smart Livestock — How IoT sensors and AI are revolutionizing animal health management.", url: "https://example.com/livestock-ai/sensors" },
+        { type: "video", caption: "Watch: Smart Livestock — How IoT sensors and AI are revolutionizing animal health management.", url: "https://www.youtube.com/watch?v=qBZG3leMZMY" },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How far in advance can AI detect disease before clinical symptoms?", options: ["1-2 hours", "24-72 hours", "1 week", "It cannot detect disease early"], answerIndex: 1 },
           { question: "What is the typical ROI period for livestock monitoring sensors?", options: ["5-10 years", "1-2 production cycles", "6 months", "They never pay for themselves"], answerIndex: 1 }

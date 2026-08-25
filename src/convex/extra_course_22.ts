@@ -31,11 +31,6 @@ export const extraCourse22: ExtraCourse = {
           text: "Every raindrop that hits your roof, driveway, or bare ground is a resource waiting to be captured. A 100 m² roof in a 500 mm rainfall zone collects 50,000 liters per year — enough to irrigate a significant garden. Water harvesting is the cheapest irrigation source available.",
         },
         {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=HGCJt4lkcEQ",
-          caption: "Rainwater harvesting basics for small farms.",
-        },
-        {
           type: "list",
           items: [
             "Catchment area × rainfall = potential harvest (m² × mm = liters).",
@@ -44,6 +39,11 @@ export const extraCourse22: ExtraCourse = {
             "Storage: ferro-cement tanks, plastic tanks, or lined earthen dams.",
             "Legal: check local regulations — some areas restrict rainwater harvesting.",
           ],
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=EWDGy0bMCL0",
+          caption: "Smart storage monitoring technology.",
         },
         {
           type: "quiz",
@@ -107,6 +107,11 @@ export const extraCourse22: ExtraCourse = {
           text: "storage-comparison\n[plastic]   $0.30–$0.50/L   <10,000 L   15–20 year life\n[ferro-cement] $0.10–$0.20/L  10,000–100,000 L  30+ years\n[earthen]  lowest cost/L    >100,000 L  clay liner required",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=LEnjAR6AwOo",
+          caption: "Automated quality control systems.",
+        },
+        {
           type: "quiz",
           title: "Storage systems",
           passPercent: 60,
@@ -153,11 +158,6 @@ export const extraCourse22: ExtraCourse = {
           text: "Drip irrigation delivers water directly to the root zone — drop by drop. It uses 30–50% less water than overhead sprinklers and reduces foliar disease by keeping leaves dry. The key components: filter, pressure regulator, mainline, sub-main, laterals, and emitters.",
         },
         {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=g8dQ7eBnCqU",
-          caption: "Drip irrigation installation step by step.",
-        },
-        {
           type: "list",
           items: [
             "Filter: 150-mesh minimum — clogged emitters are the #1 drip system failure.",
@@ -171,6 +171,11 @@ export const extraCourse22: ExtraCourse = {
           type: "code",
           prompt: true,
           text: "drip-system-spec\n[filter]   150-mesh — clean water before emitters\n[pressure] 0.5–1.5 bar (7–22 PSI)\n[main]     25–50 mm PE pipe from tank\n[laterals] 16 mm drip tape per row\n[emitter]  20–30 cm spacing — row crops",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=skFJkB8n_C0",
+          caption: "Machine learning for crop grading and sorting.",
         },
         {
           type: "quiz",
@@ -234,6 +239,11 @@ export const extraCourse22: ExtraCourse = {
           text: "Sprinklers on clay soil must run at low precipitation rates — if water arrives faster than soil absorbs it, runoff carries topsoil downhill.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=qBZG3leMZMY",
+          caption: "AI-powered post-harvest quality monitoring.",
+        },
+        {
           type: "quiz",
           title: "Sprinkler systems",
           passPercent: 60,
@@ -295,6 +305,11 @@ export const extraCourse22: ExtraCourse = {
           text: "irrigation-scheduling\n[meter]     soil moisture meter — check at 15 cm depth\n[timing]    water before dawn — lowest evaporation\n[frequency] deep and infrequent — not shallow daily\n[mulch]     5–8 cm layer — reduces evaporation 50–70%",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=6NX7k5H2Ong",
+          caption: "Drone-based crop maturity assessment.",
+        },
+        {
           type: "quiz",
           title: "Scheduling",
           passPercent: 60,
@@ -354,6 +369,11 @@ export const extraCourse22: ExtraCourse = {
           type: "note",
           tone: "warn",
           text: "Never use greywater on root vegetables that contact the soil directly (carrots, radishes). Use only on fruit trees, ornamentals, or surface-drip on raised beds.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=m6h9qVV8SlQ",
+          caption: "Large-scale food processing and handling.",
         },
         {
           type: "quiz",

@@ -31,11 +31,6 @@ export const extraCourse21: ExtraCourse = {
           text: "The biggest equipment mistake is buying too much too soon. A 2-acre farm does not need a 100 HP tractor — it needs a two-wheel walk-behind and good hand tools. Match equipment to your scale, your crop, and your cash flow. Leasing and sharing are often smarter than owning.",
         },
         {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=FgjqpWw9IbU",
-          caption: "How to choose the right farm equipment for your scale.",
-        },
-        {
           type: "list",
           items: [
             "Under 1 acre: quality hand tools, broadfork, stirrup hoe.",
@@ -44,6 +39,11 @@ export const extraCourse21: ExtraCourse = {
             "20+ acres: utility tractor (50–80 HP) with full implement suite.",
             "Equipment sharing cooperatives reduce cost 40–60% for small farms.",
           ],
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=bxasOHtn3r4",
+          caption: "FarmDroid autonomous seeding and weeding.",
         },
         {
           type: "quiz",
@@ -107,6 +107,11 @@ export const extraCourse21: ExtraCourse = {
           text: "A sharp tool is a safe tool. Dull blades require more force, leading to more injuries. Sharpen hand tools weekly during active use.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=Qx_Rzk08YWU",
+          caption: "Next-generation farming robots.",
+        },
+        {
           type: "quiz",
           title: "Hand tools",
           passPercent: 60,
@@ -153,11 +158,6 @@ export const extraCourse21: ExtraCourse = {
           text: "The two-wheel tractor is the Swiss Army knife of small farms. One engine powers a rototiller, mower, plow, seeder, and wood chipper. For 1–5 acres, this single investment replaces 5 separate machines. European-made two-wheel tractors (BCS, Grillo) outlast cheap imports by 10×.",
         },
         {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=Y8GZxJdPCpQ",
-          caption: "Two-wheel tractor attachments and their uses.",
-        },
-        {
           type: "list",
           items: [
             "Rototiller attachment: bed preparation in one pass.",
@@ -166,6 +166,11 @@ export const extraCourse21: ExtraCourse = {
             "Seeder attachment: precision row planting for small seeds.",
             "PTO-driven: power wood chippers, flail mowers, and more.",
           ],
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=A_j0rFi-gBY",
+          caption: "Robotic harvesting of fruits and vegetables.",
         },
         {
           type: "quiz",
@@ -229,6 +234,11 @@ export const extraCourse21: ExtraCourse = {
           text: "tractor-specs\n[HP]        25–40 HP — compact class\n[PTO]       540 RPM standard\n[hitch]     Category 1 three-point\n[loader]    front-end, bucket 1.2 m\n[ballast]   counterweight when using front implements",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=t_vRkzAjt5Q",
+          caption: "AI-powered farming robots working 24/7.",
+        },
+        {
           type: "quiz",
           title: "Tractor basics",
           passPercent: 60,
@@ -275,11 +285,6 @@ export const extraCourse21: ExtraCourse = {
           text: "Maintenance is cheaper than repair, and repair is cheaper than replacement. A 15-minute pre-operation check prevents most breakdowns. Change oil every 100–200 hours. Grease fittings weekly. Check tire pressure monthly. Clean air filters daily in dusty conditions.",
         },
         {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=VAEfKyOCfXo",
-          caption: "Basic tractor maintenance every farmer should know.",
-        },
-        {
           type: "list",
           items: [
             "Pre-operation check: oil, coolant, tire pressure, loose bolts, PTO shield.",
@@ -293,6 +298,11 @@ export const extraCourse21: ExtraCourse = {
           type: "note",
           tone: "warn",
           text: "Never operate a PTO without the master shield in place. PTO shafts spin at 540 RPM and can entangle clothing and limbs in a fraction of a second.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=E6wqU-2i_Os",
+          caption: "Farm robotics revolutionizing agriculture.",
         },
         {
           type: "quiz",
@@ -354,6 +364,11 @@ export const extraCourse21: ExtraCourse = {
           type: "note",
           tone: "info",
           text: "Start with phone-based precision tools before investing in drones. A smartphone soil test kit costs $50 and gives actionable data immediately.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=AApfdEQKiQs",
+          caption: "Amazing farm technology robots and machinery.",
         },
         {
           type: "quiz",

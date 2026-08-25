@@ -92,6 +92,16 @@ export const extraCourse53: ExtraCourse = {
           { question: "What is the soil food web?", options: ["A spider web in soil", "Complex network of organisms that decompose organic matter", "Soil erosion pattern", "Root network"], answerIndex: 1 },
           { question: "What does CEC measure?", options: ["Soil acidity", "Soils ability to hold and release nutrients", "Soil moisture", "Soil temperature"], answerIndex: 1 }
         ] },
+            {
+              question: "Soil erosion is accelerated by:",
+              options: [
+                "Bare soil, steep slopes, and heavy rainfall",
+                "Cover crops",
+                "Mulching",
+                "No-till farming",
+              ],
+              answerIndex: 0,
+            },
       ],
     },
     {
@@ -114,7 +124,17 @@ export const extraCourse53: ExtraCourse = {
           { question: "What is the purpose of a soil test?", options: ["To count worms", "Determine nutrient levels, pH, and organic matter content", "To measure soil depth", "To check for rocks"], answerIndex: 1 },
           { question: "What is soil structure?", options: ["Soil color", "How soil particles are arranged into aggregates", "Soil depth", "Soil temperature"], answerIndex: 1 }
         ] },
-      ],
+            {
+              question: "What does soil bulk density indicate?",
+              options: [
+                "Compaction level and pore space availability",
+                "Nutrient content",
+                "Organic matter percentage",
+                "Moisture level",
+              ],
+              answerIndex: 0,
+            },
+          ],
     },
     {
       title: "Health & Disease Management",
@@ -136,7 +156,17 @@ export const extraCourse53: ExtraCourse = {
           { question: "What is the role of earthworms in soil?", options: ["They damage roots", "They aerate soil and decompose organic matter", "They eat crops", "They compact soil"], answerIndex: 1 },
           { question: "What is soil salinity?", options: ["Soil moisture", "Accumulation of salts that can harm plants", "Soil pH", "Soil temperature"], answerIndex: 1 }
         ] },
-      ],
+            {
+              question: "Cation Exchange Capacity (CEC) measures:",
+              options: [
+                "Soils ability to hold and release nutrient ions",
+                "Water drainage speed",
+                "Soil temperature",
+                "Root depth",
+              ],
+              answerIndex: 0,
+            },
+          ],
     },
     {
       title: "Harvesting & Marketing",

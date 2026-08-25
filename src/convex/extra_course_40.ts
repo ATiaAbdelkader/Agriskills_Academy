@@ -67,21 +67,6 @@ export const extraCourse40: ExtraCourse = {
                 "A type of hydroponic system",
                 "A farming technique for arid regions",
               ],
-              answerIndex: 1,
-            },
-            {
-              question: "What is Singapore's food production goal by 2030?",
-              options: [
-                "10% local production",
-                "30% local production",
-                "50% local production",
-                "100% local production",
-              ],
-              answerIndex: 1,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Hydroponic Systems",
@@ -119,21 +104,6 @@ export const extraCourse40: ExtraCourse = {
             {
               question: "How much water does hydroponics save compared to field farming?",
               options: ["10-20%", "30-40%", "60-70%", "90%"],
-              answerIndex: 3,
-            },
-            {
-              question: "What is the Kratky method?",
-              options: [
-                "A soil-based method",
-                "A passive hydroponic system with no pump",
-                "A vertical farming technique",
-                "A fish farming method",
-              ],
-              answerIndex: 1,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Vertical Farming & Container Farms",
@@ -176,21 +146,6 @@ export const extraCourse40: ExtraCourse = {
                 "Potatoes and onions",
                 "Corn and soybeans",
               ],
-              answerIndex: 1,
-            },
-            {
-              question: "What does LED lighting in vertical farming primarily control?",
-              options: [
-                "Soil temperature",
-                "Light spectrum, intensity, and photoperiod for photosynthesis",
-                "Wind speed",
-                "Water pH",
-              ],
-              answerIndex: 1,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Aeroponics & Advanced Techniques",
@@ -228,21 +183,6 @@ export const extraCourse40: ExtraCourse = {
             {
               question: "How much less water does aeroponics use compared to field farming?",
               options: ["50%", "75%", "98%", "99.9%"],
-              answerIndex: 2,
-            },
-            {
-              question: "Who originally developed aeroponic technology?",
-              options: [
-                "Farmers",
-                "NASA for growing food in space",
-                "The military",
-                "Chemical companies",
-              ],
-              answerIndex: 1,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Urban Farm Business Models",
@@ -286,21 +226,6 @@ export const extraCourse40: ExtraCourse = {
                 "It grows faster",
                 "It has more calories",
               ],
-              answerIndex: 1,
-            },
-            {
-              question: "Which is NOT a common urban farm revenue stream?",
-              options: [
-                "Restaurant partnerships",
-                "Farm tours",
-                "Bulk commodity export",
-                "Subscription boxes",
-              ],
-              answerIndex: 2,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Designing Your Urban Farm",
@@ -348,16 +273,12 @@ export const extraCourse40: ExtraCourse = {
                 "Wait for perfect conditions",
                 "Copy exactly what others are doing",
               ],
-              answerIndex: 1,
-            },
             {
-              question: "How much revenue can a 100 sq ft hydroponic setup generate annually?",
-              options: ["$100-500", "$500-1,000", "$2,000-5,000", "$50,000-100,000"],
-              answerIndex: 2,
-            },
-          ],
-        },
-      ],
-    },
-  ],
+              question: "What is comparative advantage in agricultural trade?",
+              options: [
+                "Producing goods at lower opportunity cost than trading partners",
+                "Having more land than competitors",
+                "Lower labor costs",
+                "Government subsidies",
+              ],
 };

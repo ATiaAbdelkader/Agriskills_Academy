@@ -31,11 +31,6 @@ export const extraCourse19: ExtraCourse = {
           text: "A honeybee colony is a superorganism: the queen lays eggs, workers build comb and forage, drones mate with new queens. Understanding the caste system is the foundation of beekeeping — you are managing a society, not individual insects.",
         },
         {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=YqYRJ5jhjTQ",
-          caption: "Inside the hive — roles of queen, worker, and drone.",
-        },
-        {
           type: "list",
           items: [
             "Queen: one per colony, lays up to 2,000 eggs per day in peak season.",
@@ -43,6 +38,11 @@ export const extraCourse19: ExtraCourse = {
             "Drones: male, live to mate with a queen from another colony. Evicted in autumn.",
             "A strong colony has 40,000–60,000 bees at peak population.",
           ],
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=jJmyfiyNv04",
+          caption: "Plant disease detection web app tutorial.",
         },
         {
           type: "quiz",
@@ -106,6 +106,11 @@ export const extraCourse19: ExtraCourse = {
           text: "hive-setup-check\n[hive]    2 deep brood boxes + 2 medium supers\n[tools]   smoker + hive tool + veil\n[location] south-facing, elevated 45–90 cm\n[cost]    $200–$400 per hive startup",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=LEnjAR6AwOo",
+          caption: "Building pest detection systems with ML.",
+        },
+        {
           type: "quiz",
           title: "Equipment",
           passPercent: 60,
@@ -152,11 +157,6 @@ export const extraCourse19: ExtraCourse = {
           text: "A package contains 3 lbs of bees (about 10,000) and a caged queen. Shake them into the hive, release the queen after 3 days, and feed 1:1 sugar syrup until natural nectar flows. The first 6 weeks are critical — the colony must build comb and raise brood before winter.",
         },
         {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=Loe2MH8D6Mg",
-          caption: "Installing a package of bees — step by step.",
-        },
-        {
           type: "list",
           items: [
             "Feed 1:1 sugar syrup continuously until natural nectar is available.",
@@ -164,6 +164,11 @@ export const extraCourse19: ExtraCourse = {
             "First inspection: check for eggs after 7 days — confirms queen is laying.",
             "Do not harvest honey in the first year — let the colony build reserves.",
           ],
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=skFJkB8n_C0",
+          caption: "Machine learning for pest pattern analysis.",
         },
         {
           type: "quiz",
@@ -226,6 +231,11 @@ export const extraCourse19: ExtraCourse = {
           text: "By the time you see a capped queen cell, swarming may be imminent. Inspect weekly in spring — you cannot prevent a swarm from cells that are already capped.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=6NX7k5H2Ong",
+          caption: "Drone-based pest monitoring in fields.",
+        },
+        {
           type: "quiz",
           title: "Swarm prevention",
           passPercent: 60,
@@ -272,11 +282,6 @@ export const extraCourse19: ExtraCourse = {
           text: "Harvest when frames are at least 80% capped — uncapped honey has too much moisture and will ferment. Remove bees with a bee escape or fume board, uncap cells with a heated knife, and spin in an extractor. Filter, bottle, and store below 20°C to prevent granulation.",
         },
         {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=nHMaJRQGGeE",
-          caption: "Honey extraction — from comb to bottle.",
-        },
-        {
           type: "list",
           items: [
             "Only harvest from frames that are 80%+ capped.",
@@ -285,6 +290,11 @@ export const extraCourse19: ExtraCourse = {
             "Extracted honey must be filtered through 400-micron mesh minimum.",
             "Store honey below 20°C to slow granulation.",
           ],
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=NkY2ch1LAac",
+          caption: "YOLOv12 for crop disease detection.",
         },
         {
           type: "quiz",
@@ -345,6 +355,11 @@ export const extraCourse19: ExtraCourse = {
           type: "note",
           tone: "info",
           text: "Transport hives at night when all bees are inside. Move hives early morning or after dark to avoid losing foragers who fly home to the old location.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=BWYZChKHTkg",
+          caption: "Using AI to identify plant diseases and pests.",
         },
         {
           type: "quiz",

@@ -46,8 +46,8 @@ export const extraCourse43: ExtraCourse = {
         },
         {
           type: "video",
-          caption: "Watch: How tilapia farming is transforming food security in East Africa — from small ponds to commercial operations.",
-          url: "https://example.com/tilapia/intro-africa",
+          url: "https://www.youtube.com/watch?v=jywBDrfO6LQ",
+          caption: "Backyard Tilapia Farming Tutorial.",
         },
         {
           type: "quiz",
@@ -105,6 +105,11 @@ export const extraCourse43: ExtraCourse = {
           text: "Pond Stocking Calculator\n───────────────────────\nPond size: 1,000m² (0.1 hectare)\nTarget density: 4 fingerlings/m²\n\nTotal fingerlings needed: 4,000\nAverage weight at stocking: 5g\nTotal biomass at stocking: 20 kg\n\nTarget harvest weight: 500g\nExpected survival: 80%\nHarvest count: 3,200 fish\nTotal harvest weight: 1,600 kg\nYield per hectare: 16,000 kg (16 tons/ha)",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=pmDkUM7eEtY",
+          caption: "Tilapia Farming Process: From Spawning to Harvest.",
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -155,6 +160,11 @@ export const extraCourse43: ExtraCourse = {
           text: "Hatchery Operations\nFor consistent fry supply, use a hatchery system:\n\n1. Hapas (Net Enclosures)\n- Fine-mesh nets (1-2mm) suspended in ponds\n- 1m x 1m x 1m size\n- Stock 10-15 breeding pairs per hapa\n- Collect fry through the net mesh\n- Higher survival than open ponds (80-90%)\n\n2. Indoor Hatchery\n- 10-50 liter plastic tanks\n- Aeration and temperature control\n- Stock 20-30 pairs per tank\n- Collect fry daily\n- Highest control and survival (90-95%)\n\n3. Sex Reversal (All-Male Production)\n- Male tilapia grow 40-60% faster than females\n- Feed fry with 17α-methyltestosterone (MT) treated feed\n- 60mg MT per kg of feed\n- Feed for 21-28 days from first feeding\n- Produces 95-99% male population\n- Essential for commercial efficiency\n\nFry Management:\n- First 2 weeks: Feed finely ground high-protein feed (45-50%)\n- Weeks 3-4: Transition to 38-42% protein crumble\n- Weeks 5+: Standard fry feed (32-35% protein)\n- Grow to 5-10g before transfer to grow-out ponds",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=m6h9qVV8SlQ",
+          caption: "How Millions of Tilapia Are Farmed & Processed.",
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -198,6 +208,11 @@ export const extraCourse43: ExtraCourse = {
           type: "note",
           tone: "warn",
           text: "Overfeeding is the most common mistake in tilapia farming. Uneaten feed decomposes, produces ammonia, depletes oxygen, and can cause fish kills. Start conservatively and adjust based on tray checks.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=M_MhuY588pA",
+          caption: "How to Setup a Tilapia Farm and Garden.",
         },
         {
           type: "quiz",
@@ -255,6 +270,11 @@ export const extraCourse43: ExtraCourse = {
           text: "IoT Water Monitoring: Use low-cost ESP32-based water quality sensors with ThingsBoard dashboards (referenced in awesome-agriculture on GitHub) to monitor DO, pH, temperature, and ammonia in real-time. Alerts can notify you before conditions become critical.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=MrrbeSZmKCY",
+          caption: "Tilapia Fish Farming Step-by-Step Guide.",
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -306,8 +326,8 @@ export const extraCourse43: ExtraCourse = {
         },
         {
           type: "video",
-          caption: "Watch: Post-harvest handling for tilapia — from pond to plate, maintaining quality and safety.",
-          url: "https://example.com/tilapia/harvest-processing",
+          url: "https://www.youtube.com/watch?v=WLIDWtJMGBw",
+          caption: "Feeding Tilapia in Large Intensive Aquaculture Ponds.",
         },
         {
           type: "quiz",

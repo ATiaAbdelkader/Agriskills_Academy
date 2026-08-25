@@ -31,11 +31,6 @@ export const extraCourse17: ExtraCourse = {
           text: "Propagation is multiplication — the ability to turn one parent plant into dozens, hundreds, or thousands of identical copies. Sexual propagation (seeds) introduces variation. Asexual propagation (cuttings, division, grafting) preserves exact genetics. Choose the method based on what you need.",
         },
         {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=EHRn1hBG3pg",
-          caption: "Seed vs. vegetative propagation — when to use each.",
-        },
-        {
           type: "list",
           items: [
             "Seeds: cheapest, best for large quantities, introduces genetic variation.",
@@ -43,6 +38,11 @@ export const extraCourse17: ExtraCourse = {
             "Division: ideal for perennials and clumping grasses.",
             "Grafting: combines rootstock vigor with scion fruit quality.",
           ],
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=0eqkUqYmq5M",
+          caption: "Sustainable propagation practices.",
         },
         {
           type: "quiz",
@@ -101,6 +101,11 @@ export const extraCourse17: ExtraCourse = {
           text: "Never use garden soil for seed starting — it compacts, drains poorly, and may contain pathogens. Use sterile seed-starting mix.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=NkY2ch1LAac",
+          caption: "Disease detection in nursery seedlings.",
+        },
+        {
           type: "quiz",
           title: "Seed germination",
           passPercent: 60,
@@ -147,11 +152,6 @@ export const extraCourse17: ExtraCourse = {
           text: "A cutting is a piece of plant that grows its own roots. Hardwood cuttings take longer but are more resilient. Softwood cuttings root fast but need high humidity. The node — where leaves attach — is where roots emerge. Always cut just below a node.",
         },
         {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=v2gBZJMP5uE",
-          caption: "Taking and rooting stem cuttings step by step.",
-        },
-        {
           type: "list",
           items: [
             "Hardwood cuttings: taken in winter, 15–30 cm, slow to root but hardy.",
@@ -160,6 +160,11 @@ export const extraCourse17: ExtraCourse = {
             "Rooting hormone (IBA) increases success rate by 30–50%.",
             "Division works for clumping plants: dig, split, replant immediately.",
           ],
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=EWDGy0bMCL0",
+          caption: "Optimizing growing media with soil science.",
         },
         {
           type: "quiz",
@@ -222,6 +227,11 @@ export const extraCourse17: ExtraCourse = {
           text: "Grafting is not possible across unrelated plant families. Tomatoes can be grafted to other Solanaceae. Apple to pear works. Apple to citrus does not.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=BWYZChKHTkg",
+          caption: "AI for identifying seedling health issues.",
+        },
+        {
           type: "quiz",
           title: "Grafting",
           passPercent: 60,
@@ -268,11 +278,6 @@ export const extraCourse17: ExtraCourse = {
           text: "A nursery is a production system: input (seeds, cuttings), process (germination, rooting, hardening), and output (sellable plants). Even a small nursery needs clean water, shade structure, and pest management. Start small, perfect the process, then scale.",
         },
         {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=Iv4VJqG9_Yc",
-          caption: "Setting up a small-scale plant nursery.",
-        },
-        {
           type: "list",
           items: [
             "Shade structure: 50–70% shade cloth protects young plants from scorch.",
@@ -285,6 +290,11 @@ export const extraCourse17: ExtraCourse = {
           type: "code",
           prompt: true,
           text: "nursery-setup-budget\n[shade]  50% shade cloth — 50 m²     $150\n[media]  peat + perlite + vermiculite  $80\n[trays]  84-cell trays × 50            $120\n[irrig]  mist nozzles + timer           $90\n[total]  starter kit                   $440",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=2YJHcGQnpAk",
+          caption: "IoT-based nursery environment monitoring.",
         },
         {
           type: "quiz",
@@ -346,6 +356,11 @@ export const extraCourse17: ExtraCourse = {
           type: "note",
           tone: "warn",
           text: "Never transplant root-bound plants without loosening the root ball. Circling roots will continue to grow in a circle, strangling the plant.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=sU26o3IJn6o",
+          caption: "Seed starting media preparation and testing.",
         },
         {
           type: "quiz",

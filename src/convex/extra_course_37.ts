@@ -72,16 +72,6 @@ export const extraCourse37: ExtraCourse = {
                 "High profit margins",
                 "Low labor requirements",
               ],
-              answerIndex: 1,
-            },
-            {
-              question: "By what year is global food demand expected to increase by 60%?",
-              options: ["2030", "2040", "2050", "2060"],
-              answerIndex: 2,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Commodity Markets & Pricing",
@@ -128,21 +118,6 @@ export const extraCourse37: ExtraCourse = {
                 "A loan for farming equipment",
                 "An insurance policy for crops",
               ],
-              answerIndex: 1,
-            },
-            {
-              question: "What is 'basis risk'?",
-              options: [
-                "The risk of crop failure",
-                "The difference between futures and spot prices",
-                "Currency exchange risk",
-                "Soil degradation risk",
-              ],
-              answerIndex: 1,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Farm Financial Management",
@@ -179,21 +154,6 @@ export const extraCourse37: ExtraCourse = {
             {
               question: "If total costs are $8,000/acre and expected yield is 200 bushels/acre, what is the break-even price?",
               options: ["$25/bushel", "$30/bushel", "$40/bushel", "$50/bushel"],
-              answerIndex: 2,
-            },
-            {
-              question: "Which financial statement shows a farm's assets and liabilities at a point in time?",
-              options: [
-                "Income statement",
-                "Cash flow statement",
-                "Balance sheet",
-                "Tax return",
-              ],
-              answerIndex: 2,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Value Chain Analysis",
@@ -236,21 +196,6 @@ export const extraCourse37: ExtraCourse = {
             {
               question: "What percentage of the retail food price do farmers typically receive?",
               options: ["50-70%", "30-50%", "15-30%", "5-10%"],
-              answerIndex: 2,
-            },
-            {
-              question: "Which strategy lets farmers capture more of the consumer dollar?",
-              options: [
-                "Growing more commodity crops",
-                "Adding value through processing or direct marketing",
-                "Reducing farm labor",
-                "Using more pesticides",
-              ],
-              answerIndex: 1,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Agricultural Policy & Subsidies",
@@ -287,21 +232,6 @@ export const extraCourse37: ExtraCourse = {
             {
               question: "How often is the US Farm Bill renewed?",
               options: ["Every 2 years", "Every 5 years", "Every 10 years", "Every year"],
-              answerIndex: 1,
-            },
-            {
-              question: "Which program pays farmers to take land out of production for conservation?",
-              options: [
-                "Price support program",
-                "Crop insurance",
-                "Conservation Reserve Program",
-                "Trade adjustment assistance",
-              ],
-              answerIndex: 2,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Building a Profitable Farm Business",
@@ -349,21 +279,4 @@ export const extraCourse37: ExtraCourse = {
                 "Ignoring market trends",
                 "Offering farm services",
               ],
-              answerIndex: 2,
-            },
-            {
-              question: "What should be the foundation of every farm business decision?",
-              options: [
-                "Tradition",
-                "Government subsidies",
-                "Accurate records and measurable goals",
-                "What neighbors are doing",
-              ],
-              answerIndex: 2,
-            },
-          ],
-        },
-      ],
-    },
-  ],
 };

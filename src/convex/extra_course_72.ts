@@ -34,7 +34,7 @@ export const extraCourse72: ExtraCourse = {
         { type: "paragraph", text: "NDVI Mapping: Normalized Difference Vegetation Index from drone or satellite imagery reveals vine vigor patterns. High NDVI zones have dense canopies (may need canopy management). Low NDVI zones may need irrigation or nutrition adjustment." },
         { type: "paragraph", text: "Soil Variability: Electrical conductivity (EC) mapping reveals soil texture and drainage differences across a vineyard. Sand zones drain fast (need more irrigation). Clay zones hold water (risk of waterlogging). Match rootstocks to soil zones." },
         { type: "paragraph", text: "Yield Mapping: GPS-tagged harvest data creates yield maps showing which zones produce the most and best fruit. Combine with quality data (Brix, pH, phenolics) to create management zones that balance quantity with quality." },
-        { type: "video", caption: "Watch: Precision Viticulture — How technology is transforming vineyard management from guesswork to data-driven decisions.", url: "https://example.com/viti/mapping" },
+        { type: "video", caption: "Watch: Precision Viticulture — How technology is transforming vineyard management from guesswork to data-driven decisions.", url: "https://www.youtube.com/watch?v=PXjktKz9n3k" },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What does NDVI mapping reveal in a vineyard?", options: ["Water table depth", "Vine vigor patterns", "Insect populations", "Soil pH"], answerIndex: 1 },
           { question: "Why divide a vineyard into management zones?", options: ["It looks more organized", "To apply tailored treatments to each zone", "To reduce the number of vines", "Zones are required by law"], answerIndex: 1 }

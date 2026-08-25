@@ -62,21 +62,6 @@ export const extraCourse38: ExtraCourse = {
             {
               question: "Which macronutrient provides the most energy per gram?",
               options: ["Protein", "Carbohydrates", "Fats", "Vitamins"],
-              answerIndex: 2,
-            },
-            {
-              question: "Why do lactating animals need higher energy diets?",
-              options: [
-                "They exercise more",
-                "Milk production requires significant energy",
-                "They eat less",
-                "They absorb nutrients less efficiently",
-              ],
-              answerIndex: 1,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Feed Types & Quality Assessment",
@@ -114,21 +99,6 @@ export const extraCourse38: ExtraCourse = {
             {
               question: "Which feed type is primarily used for ruminant animals?",
               options: ["Concentrates", "Roughages", "Mineral supplements", "Vitamins"],
-              answerIndex: 1,
-            },
-            {
-              question: "What does 'Crude Protein' on a feed tag represent?",
-              options: [
-                "The weight of the feed",
-                "The minimum percentage of protein",
-                "The maximum fiber content",
-                "The energy value",
-              ],
-              answerIndex: 1,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Feed Formulation & Ration Balancing",
@@ -170,21 +140,6 @@ export const extraCourse38: ExtraCourse = {
                 "Feeding animals at total random",
                 "A ration with only minerals",
               ],
-              answerIndex: 1,
-            },
-            {
-              question: "The Pearson Square method is used for:",
-              options: [
-                "Measuring animal weight",
-                "Balancing simple two-ingredient rations",
-                "Calculating feed costs",
-                "Testing feed quality",
-              ],
-              answerIndex: 1,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Pasture Management & Grazing Systems",
@@ -232,72 +187,6 @@ export const extraCourse38: ExtraCourse = {
                 "Animals gain less weight",
                 "It requires fewer animals",
               ],
-              answerIndex: 1,
-            },
-            {
-              question: "How much can rotational grazing increase pasture productivity?",
-              options: ["5-10%", "10-20%", "30-70%", "100-200%"],
-              answerIndex: 2,
-            },
-          ],
-        },
-      ],
-    },
-    {
-      title: "Species-Specific Feeding Programs",
-      content: [
-        { type: "heading", text: "Feeding Cattle, Poultry, Goats, and Pigs" },
-        {
-          type: "paragraph",
-          text: "Different livestock species have vastly different digestive systems and nutritional needs. This module covers practical feeding programs for the four most common farm animals.",
-        },
-        {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
-          caption: "Tools and equipment.",
-        },
-        {
-          type: "list",
-          items: [
-            "Cattle: rumen nutrition, creep feeding, finishing diets",
-            "Poultry: starter-grower-finisher programs, layer nutrition",
-            "Goats: browser nutrition, browse vs. pasture, seasonal needs",
-            "Pigs: nursery through finishing, amino acid requirements",
-            "Supplementation strategies for each species",
-          ],
-        },
-        {
-          type: "paragraph",
-          text: "Ruminants (cattle, goats) can digest fiber thanks to rumen microorganisms, while monogastrics (pigs, poultry) need more easily digestible, energy-dense diets.",
-        },
-        {
-          type: "quiz",
-          title: "Species-Specific Feeding Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "What makes ruminants different from monogastrics in digestion?",
-              options: [
-                "They eat more",
-                "They have a rumen with microorganisms that digest fiber",
-                "They need less protein",
-                "They don't need water",
-              ],
-              answerIndex: 1,
-            },
-            {
-              question: "Poultry feeding programs typically follow which progression?",
-              options: [
-                "Finisher → Grower → Starter",
-                "Layer → Broiler → Starter",
-                "Starter → Grower → Finisher",
-                "Hay → Grain → Finisher",
-              ],
-              answerIndex: 2,
-            },
-          ],
-        },
-      ],
     },
     {
       title: "Feed Costs & Economic Optimization",
@@ -335,21 +224,4 @@ export const extraCourse38: ExtraCourse = {
             {
               question: "What percentage of livestock production costs do feed costs typically represent?",
               options: ["20-30%", "40-50%", "60-70%", "80-90%"],
-              answerIndex: 2,
-            },
-            {
-              question: "A lower Feed Conversion Ratio (FCR) means:",
-              options: [
-                "The animal is less efficient",
-                "The animal is more efficient at converting feed to gain",
-                "Feed costs are higher",
-                "The animal eats less total feed",
-              ],
-              answerIndex: 1,
-            },
-          ],
-        },
-      ],
-    },
-  ],
 };

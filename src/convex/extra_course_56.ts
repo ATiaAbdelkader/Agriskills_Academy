@@ -92,6 +92,16 @@ export const extraCourse56: ExtraCourse = {
           { question: "What is post-harvest loss?", options: ["Crops left in field", "Loss from harvest to consumer due to handling, storage, transport", "A failed crop", "Weed growth"], answerIndex: 1 },
           { question: "What is traceability in food supply chains?", options: ["Drawing lines on a map", "Ability to track food from farm to fork", "Tracing crop rows", "Measuring field size"], answerIndex: 1 }
         ] },
+            {
+              question: "Quality grading of agricultural products:",
+              options: [
+                "Classifies products by size, appearance, and quality for pricing",
+                "Only measures weight",
+                "Determines seed variety",
+                "Checks soil health",
+              ],
+              answerIndex: 0,
+            },
       ],
     },
     {
@@ -114,7 +124,17 @@ export const extraCourse56: ExtraCourse = {
           { question: "What is a brand in agricultural marketing?", options: ["A type of cattle", "A name, term, or design that identifies and differentiates products", "A farming tool", "A crop variety"], answerIndex: 1 },
           { question: "What is market segmentation?", options: ["Dividing land", "Identifying distinct groups of buyers with different needs", "Splitting crops", "Planting in rows"], answerIndex: 1 }
         ] },
-      ],
+            {
+              question: "What is a commodity exchange?",
+              options: [
+                "A organized market for trading standardized agricultural products",
+                "A farmers market only",
+                "A retail store",
+                "A government office",
+              ],
+              answerIndex: 0,
+            },
+          ],
     },
     {
       title: "Butter, Ice Cream & Value-Added",
@@ -136,7 +156,17 @@ export const extraCourse56: ExtraCourse = {
           { question: "What is the key to successful agricultural marketing?", options: ["Lowest price always", "Understanding customer needs and delivering consistent quality", "Advertising only", "Growing more"], answerIndex: 1 },
           { question: "What is agritourism?", options: ["Touring farms for free", "Revenue from visitors who come to farm for education, recreation, or entertainment", "Traveling to buy crops", "Importing produce"], answerIndex: 1 }
         ] },
-      ],
+            {
+              question: "Branding in agriculture helps by:",
+              options: [
+                "Creating recognition and premium pricing for products",
+                "Reducing production costs",
+                "Eliminating competition",
+                "Simplifying farming",
+              ],
+              answerIndex: 0,
+            },
+          ],
     },
     {
       title: "Quality Control & Food Safety",

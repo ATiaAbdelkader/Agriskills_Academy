@@ -34,7 +34,7 @@ export const extraCourse70: ExtraCourse = {
         { type: "paragraph", text: "Profitable Species: Oyster mushrooms (easiest, $8-15/lb), Shiitake ($12-20/lb), Lion's Mane ($15-25/lb), Reishi ($20-40/lb dried), and Wine Caps ($10-18/lb). Each has different substrates, temperatures, and growing conditions." },
         { type: "paragraph", text: "Market Opportunity: The global mushroom market is $60B+ and growing 8% annually. Local gourmet mushrooms sell for $10-25/lb at farmers markets. Medical mushroom extracts (Reishi, Chaga, Cordyceps) command $30-80/oz." },
         { type: "paragraph", text: "The Mushroom Life Cycle: Spores → Mycelium (colonization) → Primordia (pinning) → Fruiting body (harvest). Understanding each stage is essential for controlling yield and quality." },
-        { type: "video", caption: "Watch: Mushroom Farming Basics — The lifecycle and why fungi are the future of sustainable protein.", url: "https://example.com/myco/intro" },
+        { type: "video", caption: "Watch: Mushroom Farming Basics — The lifecycle and why fungi are the future of sustainable protein.", url: "https://www.youtube.com/watch?v=pxLmIz8PVw8" },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Which mushroom species is easiest for beginners to grow?", options: ["Reishi", "Oyster mushrooms", "Truffle", "Morel"], answerIndex: 1 },
           { question: "What do mushrooms grow on (their food source)?", options: ["Sunlight", "Water only", "Agricultural waste substrates", "Animal feed"], answerIndex: 2 }

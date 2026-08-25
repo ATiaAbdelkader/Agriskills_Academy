@@ -35,7 +35,7 @@ export const extraCourse74: ExtraCourse = {
         { type: "paragraph", text: "Technology Stack: Computer vision (cameras + AI), GPS/RTK navigation (cm-level accuracy), LiDAR (3D environment mapping), robotic actuators (arms, grippers), and edge computing (on-robot processing for real-time decisions)." },
         { type: "paragraph", text: "ROI Analysis: Labor costs are 30-50% of farm operating expenses. A weeding robot replaces 2-3 seasonal workers. An autonomous sprayer reduces chemical use 60-90% through precision application. Payback periods range from 1-3 years depending on farm size." },
         { type: "note", tone: "info", text: "Open-Source Robotics: FarmBot (farm.bot) is an open-source precision farming robot for small-scale gardens. ROS Agriculture (GitHub) is an open-source community using Robot Operating System for farming robots. Fields2Cover provides autonomous coverage path planning." },
-        { type: "video", caption: "Watch: Farm Robots in Action — How autonomous machines are transforming agriculture.", url: "https://example.com/robo/landscape" },
+        { type: "video", caption: "Watch: Farm Robots in Action — How autonomous machines are transforming agriculture.", url: "https://www.youtube.com/watch?v=t_vRkzAjt5Q" },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What percentage of farm operating expenses do labor costs typically represent?", options: ["5-10%", "30-50%", "70-80%", "90%+"], answerIndex: 1 },
           { question: "How much chemical use can precision spraying reduce?", options: ["5-10%", "20-30%", "60-90%", "No reduction"], answerIndex: 2 }

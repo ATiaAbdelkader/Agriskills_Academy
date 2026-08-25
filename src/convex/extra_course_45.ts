@@ -92,6 +92,16 @@ export const extraCourse45: ExtraCourse = {
           { question: "What triggers mushroom fruiting?", options: ["More light", "Temperature drop and humidity increase", "More food", "Higher CO2"], answerIndex: 1 },
           { question: "What CO2 level should be maintained during fruiting?", options: ["400 ppm", "800-1000 ppm", "5000+ ppm", "CO2 does not matter"], answerIndex: 1 }
         ] },
+            {
+              question: "Pasteurization of substrates serves to:",
+              options: [
+                "Kill competing organisms while preserving beneficial ones",
+                "Increase nutrient content",
+                "Add flavor to mushrooms",
+                "Sterilize packaging",
+              ],
+              answerIndex: 0,
+            },
       ],
     },
     {
@@ -114,7 +124,17 @@ export const extraCourse45: ExtraCourse = {
           { question: "When should mushrooms be harvested?", options: ["When fully dried", "Before or as cap edge uncurls", "After spore release", "Any time"], answerIndex: 1 },
           { question: "How should fresh mushrooms be stored?", options: ["In direct sunlight", "In paper bags in the refrigerator", "In plastic bags at room temperature", "In water"], answerIndex: 1 }
         ] },
-      ],
+            {
+              question: "Contamination in mushroom farming is most commonly caused by:",
+              options: [
+                "Bacteria and competing fungi",
+                "Too much light",
+                "Low humidity",
+                "Poor packaging",
+              ],
+              answerIndex: 0,
+            },
+          ],
     },
     {
       title: "Harvesting & Processing",
@@ -136,7 +156,17 @@ export const extraCourse45: ExtraCourse = {
           { question: "What is the global mushroom market value?", options: ["$1 billion", "$15 billion", "$60+ billion", "$200 billion"], answerIndex: 2 },
           { question: "What is the price range for gourmet oyster mushrooms?", options: ["$1-3/lb", "$8-15/lb", "$30-50/lb", "$100+/lb"], answerIndex: 1 }
         ] },
-      ],
+            {
+              question: "How long does it typically take for oyster mushrooms to fruit?",
+              options: [
+                "7-14 days after inoculation",
+                "60-90 days",
+                "1 day",
+                "6 months",
+              ],
+              answerIndex: 0,
+            },
+          ],
     },
     {
       title: "Mushroom Business & Marketing",

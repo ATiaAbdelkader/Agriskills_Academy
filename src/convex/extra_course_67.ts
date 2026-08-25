@@ -34,7 +34,7 @@ export const extraCourse67: ExtraCourse = {
         { type: "paragraph", text: "Why Vertical Farming? Traditional agriculture uses 70% of global freshwater and occupies 40% of Earth's ice-free land. Vertical farms use 95% less water, require no pesticides, and produce 100-400x more per square meter than conventional farming." },
         { type: "paragraph", text: "Key Benefits: Year-round production, minimal water use, no pesticide dependency, reduced food miles (grow near consumers), climate-independent, and space-efficient. Challenges include high initial capital costs and energy requirements for lighting." },
         { type: "paragraph", text: "Market Growth: The global vertical farming market is projected to reach $35.3 billion by 2030 (from $5.7B in 2022). Major companies include AeroFarms, Plenty, Bowery Farming, and Infarm. The technology is maturing rapidly." },
-        { type: "video", caption: "Watch: The Future of Farming — How vertical farms are transforming urban food production.", url: "https://example.com/vf/intro" },
+        { type: "video", caption: "Watch: The Future of Farming — How vertical farms are transforming urban food production.", url: "https://www.youtube.com/watch?v=NtnV_gviDfY" },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How much less water do vertical farms use compared to conventional farming?", options: ["50% less", "75% less", "95% less", "Same amount"], answerIndex: 2 },
           { question: "What is one major challenge of vertical farming?", options: ["Too much rain", "High initial capital costs", "Requires large land area", "Cannot grow leafy greens"], answerIndex: 1 }
@@ -72,7 +72,7 @@ export const extraCourse67: ExtraCourse = {
         { type: "paragraph", text: "Light Recipes: Different crops need different light spectra and durations. Leafy greens thrive under blue-heavy light (16-18 hours/day). Fruiting crops need red spectrum during flowering. UV-B exposure can increase phytonutrient content." },
         { type: "paragraph", text: "Climate Control: Temperature (18-24°C for most crops), humidity (50-70%), CO2 levels (800-1200 ppm boosts growth 30%), and airflow all require precise monitoring and control. HVAC systems are typically 30-40% of operating costs." },
         { type: "paragraph", text: "Automation: Modern vertical farms use IoT sensors, automated nutrient dosing, robotic seeding/harvesting, and AI-driven climate management. A single operator can manage 100,000+ sq ft of growing space with proper automation." },
-        { type: "video", caption: "Watch: LED Lighting for Vertical Farms — Understanding light spectra and energy optimization.", url: "https://example.com/vf/lighting" },
+        { type: "video", caption: "Watch: LED Lighting for Vertical Farms — Understanding light spectra and energy optimization.", url: "https://www.youtube.com/watch?v=NtnV_gviDfY" },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What percentage of operating costs do HVAC systems typically represent?", options: ["10-15%", "30-40%", "60-70%", "5%"], answerIndex: 1 },
           { question: "What CO2 level boosts plant growth by approximately 30%?", options: ["400 ppm (normal air)", "800-1200 ppm", "2000-3000 ppm", "CO2 has no effect on growth"], answerIndex: 1 }

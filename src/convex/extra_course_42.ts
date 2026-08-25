@@ -46,8 +46,8 @@ export const extraCourse42: ExtraCourse = {
         },
         {
           type: "video",
-          caption: "Watch: How Black Soldier Fly farms are transforming waste management in Kenya — from small-scale to commercial operations.",
-          url: "https://example.com/bsf/intro-kenya",
+          url: "https://www.youtube.com/watch?v=xLtlM_mjyPs",
+          caption: "The BSF Lifecycle — eggs, larvae, pupae, and adult stages.",
         },
         {
           type: "quiz",
@@ -95,8 +95,13 @@ export const extraCourse42: ExtraCourse = {
           text: "BSF Lifecycle Timeline Calculator\n─────────────────────────────\nEgg stage:       Day 0-4\nFeeding instars: Day 4-22\nPre-pupa:        Day 22-36\nPupa:            Day 36-50\nAdult:           Day 50-58\n\nTo maintain continuous production:\n- Start 5 breeding cohorts, 7 days apart\n- Harvest every 3-5 days\n- Maintain 27-30°C year-round",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=qol6H54s4nw",
+          caption: "BSF Larvae Rearing Environment — optimal conditions for fast growth.",
+        },
+        {
           type: "quiz",
-          title: "Module Quiz",
+title: "Module Quiz",
           passPercent: 70,
           questions: [
             {
@@ -150,8 +155,13 @@ export const extraCourse42: ExtraCourse = {
           text: "Critical: Always test incoming waste for pesticide residues. Chemicals can kill larvae or accumulate in the protein, making it unsafe for animal consumption. Establish a documented feedstock sourcing protocol.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=KrS-EPo-GQA",
+          caption: "How to Start a BSF Bin & Grow Free Animal Food.",
+        },
+        {
           type: "quiz",
-          title: "Module Quiz",
+title: "Module Quiz",
           passPercent: 70,
           questions: [
             {
@@ -196,8 +206,8 @@ export const extraCourse42: ExtraCourse = {
         },
         {
           type: "video",
-          caption: "Watch: Building a commercial BSF rearing system — from tray setup to automated feeding.",
-          url: "https://example.com/bsf/rearing-system",
+          url: "https://www.youtube.com/watch?v=mILj6PuhtDc",
+          caption: "Automatic Harvesting of BSF Larvae — self-harvesting bin setup.",
         },
         {
           type: "quiz",
@@ -245,8 +255,13 @@ export const extraCourse42: ExtraCourse = {
           text: "Harvest Yield Calculator\n───────────────────────\nInput: 1,000 larvae starting colony\nFeeding period: 14 days\nWaste processed: 14 kg\n\nExpected yield:\n- Fresh larvae:  2.0 kg (at 2g each)\n- Dried larvae:  0.6 kg (30% of fresh weight)\n- Protein meal:  0.54 kg (90% recovery)\n- Frass:         8-10 kg (dried)\n\nRevenue estimate:\n- Dried larvae:  $1.80-3.60\n- Frass:         $1.60-4.00\n- Total:         $3.40-7.60 per 1,000 larvae batch",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=XXxBI8ZgBC0",
+          caption: "How to Start BSF Farming — complete beginner step-by-step guide.",
+        },
+        {
           type: "quiz",
-          title: "Module Quiz",
+title: "Module Quiz",
           passPercent: 70,
           questions: [
             {
@@ -291,8 +306,8 @@ export const extraCourse42: ExtraCourse = {
         },
         {
           type: "video",
-          caption: "Watch: How to build a BSF business plan — revenue models, marketing strategies, and scaling tips.",
-          url: "https://example.com/bsf/business-plan",
+          url: "https://www.youtube.com/watch?v=zS5UxH0Dxqc",
+          caption: "Starting a BSF Farm from Scratch — collecting eggs and rearing larvae.",
         },
         {
           type: "quiz",

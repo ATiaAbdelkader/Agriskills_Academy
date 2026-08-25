@@ -31,11 +31,6 @@ export const extraCourse16: ExtraCourse = {
           text: "A garden is a system, not a decoration. Every layout decision — orientation, bed shape, path width — affects how much you grow, how easy it is to maintain, and how well plants perform. Design follows function; beauty follows function well executed.",
         },
         {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=JCYL3yCyx3I",
-          caption: "Garden design principles — form follows function.",
-        },
-        {
           type: "list",
           items: [
             "Start with the sun map: track light across your site through the day.",
@@ -43,6 +38,11 @@ export const extraCourse16: ExtraCourse = {
             "Make paths wide enough for a wheelbarrow — 60 cm minimum.",
             "Group plants by water needs to simplify irrigation.",
           ],
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=skFJkB8n_C0",
+          caption: "Monitoring crop health in garden environments.",
         },
         {
           type: "quiz",
@@ -91,14 +91,14 @@ export const extraCourse16: ExtraCourse = {
           text: "Before you dig a single hole, read the site. Sun exposure changes through the season. Wind patterns affect transpiration and pest spread. Slope determines drainage. A half-day spent observing saves months of frustration.",
         },
         {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=AjE1PYGKGHI",
-          caption: "How to map sun and shade in your garden.",
-        },
-        {
           type: "note",
           tone: "warn",
           text: "Full sun means 6+ hours of direct light. Partial shade means 3–6 hours. Most vegetables need full sun; many herbs and greens tolerate partial shade.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=PXjktKz9n3k",
+          caption: "Precision agriculture for garden-scale production.",
         },
         {
           type: "quiz",
@@ -161,6 +161,11 @@ export const extraCourse16: ExtraCourse = {
           text: "raised-bed-spec\n[plan] width:   1.2 m\n[plan] depth:   25–30 cm\n[plan] length:  2.4 m or 3.0 m\n[plan] path:    60 cm between beds\n[soil] 60% topsoil + 30% compost + 10% perlite",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=qBZG3leMZMY",
+          caption: "AI-assisted garden planning.",
+        },
+        {
           type: "quiz",
           title: "Bed construction",
           passPercent: 60,
@@ -207,11 +212,6 @@ export const extraCourse16: ExtraCourse = {
           text: "Companion planting is not superstition — it is ecology. Basil near tomatoes repels certain fly pests. Marigolds exude compounds that suppress nematodes. Tall corn shades heat-sensitive lettuce. The right neighbors reduce chemical inputs.",
         },
         {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=tGBcrGHJjLc",
-          caption: "Companion planting strategies that actually work.",
-        },
-        {
           type: "list",
           items: [
             "Three Sisters: corn provides structure, beans fix nitrogen, squash shades soil.",
@@ -219,6 +219,11 @@ export const extraCourse16: ExtraCourse = {
             "Avoid planting fennel near most crops — it inhibits growth.",
             "Interplant fast-growing radishes with slow-growing parsnips to mark rows.",
           ],
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=0eqkUqYmq5M",
+          caption: "Sustainable garden design practices.",
         },
         {
           type: "quiz",
@@ -281,6 +286,11 @@ export const extraCourse16: ExtraCourse = {
           text: "Wood chip paths attract beneficial fungi. Leave them unturned to build fungal networks that benefit nearby plant roots.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=EWDGy0bMCL0",
+          caption: "3D soil nutrient mapping for garden planning.",
+        },
+        {
           type: "quiz",
           title: "Infrastructure layout",
           passPercent: 60,
@@ -327,11 +337,6 @@ export const extraCourse16: ExtraCourse = {
           text: "A garden that feeds you year-round is not an accident — it is a calendar. Succession planting means sowing the same crop at regular intervals so you harvest continuously instead of all at once. Seasonal planning turns a summer garden into a year-round pantry.",
         },
         {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=mHfT3b8zCjU",
-          caption: "Succession planting for continuous harvest.",
-        },
-        {
           type: "list",
           items: [
             "Plant lettuce every 2 weeks from early spring through fall.",
@@ -344,6 +349,11 @@ export const extraCourse16: ExtraCourse = {
           type: "code",
           prompt: true,
           text: "succession-example\n[week 01] sow lettuce row A\n[week 03] sow lettuce row B\n[week 05] sow lettuce row C\n[week 07] harvest row A — repeat cycle",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=sU26o3IJn6o",
+          caption: "Soil testing and preparation for garden beds.",
         },
         {
           type: "quiz",

@@ -92,6 +92,16 @@ export const extraCourse51: ExtraCourse = {
           { question: "What is green manure?", options: ["Manure from green animals", "Cover crops plowed into soil while still green", "Synthetic fertilizer", "Composted kitchen waste"], answerIndex: 1 },
           { question: "What does organic mean in farming context?", options: ["Contains carbon", "Grown without synthetic chemicals, using natural methods", "From the ocean", "Genetically modified"], answerIndex: 1 }
         ] },
+            {
+              question: "The organic premium price compensates for:",
+              options: [
+                "Higher labor costs and lower yields",
+                "Cheaper inputs",
+                "Faster growth rates",
+                "Simpler management",
+              ],
+              answerIndex: 0,
+            },
       ],
     },
     {
@@ -114,7 +124,17 @@ export const extraCourse51: ExtraCourse = {
           { question: "What is companion planting?", options: ["Planting with friends", "Growing complementary plants together for mutual benefit", "Planting in pairs", "Planting only one crop"], answerIndex: 1 },
           { question: "What is biodynamic farming?", options: ["Using biology labs", "Holistic approach using astronomical cycles and herbal preparations", "Hydroponic farming", "Genetic modification"], answerIndex: 1 }
         ] },
-      ],
+            {
+              question: "Green manures are used to:",
+              options: [
+                "Fix nitrogen and add organic matter to soil",
+                "Replace chemical pesticides",
+                "Increase water runoff",
+                "Attract pollinators only",
+              ],
+              answerIndex: 0,
+            },
+          ],
     },
     {
       title: "Business & Marketing",
@@ -136,7 +156,17 @@ export const extraCourse51: ExtraCourse = {
           { question: "What is the main challenge of organic farming?", options: ["Too much money", "Lower yields and higher labor initially", "No regulations", "Government support"], answerIndex: 1 },
           { question: "What is integrated weed management?", options: ["Using only herbicides", "Combining cultural, mechanical, and biological weed control", "Hand-pulling all weeds", "Ignoring weeds"], answerIndex: 1 }
         ] },
-      ],
+            {
+              question: "Crop rotation in organic farming helps by:",
+              options: [
+                "Breaking pest and disease cycles naturally",
+                "Increasing synthetic inputs",
+                "Reducing biodiversity",
+                "Eliminating the need for compost",
+              ],
+              answerIndex: 0,
+            },
+          ],
     },
     {
       title: "Environmental Impact & Sustainability",

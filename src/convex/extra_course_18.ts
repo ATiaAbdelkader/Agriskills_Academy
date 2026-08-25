@@ -31,11 +31,6 @@ export const extraCourse18: ExtraCourse = {
           text: "Composting is controlled decomposition — you are managing billions of microorganisms to break organic waste into stable humus. Every ton of compost replaces synthetic fertilizer, builds soil structure, and sequesters carbon. It is the cheapest soil builder on the planet.",
         },
         {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=E_pqHjl7zCM",
-          caption: "How composting works — the biology behind the pile.",
-        },
-        {
           type: "list",
           items: [
             "Compost replaces 25–50% of synthetic fertilizer needs.",
@@ -43,6 +38,11 @@ export const extraCourse18: ExtraCourse = {
             "Finished compost suppresses soil-borne pathogens.",
             "Composting diverts 30% of household waste from landfills.",
           ],
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=2YJHcGQnpAk",
+          caption: "IoT sensors for compost temperature monitoring.",
         },
         {
           type: "quiz",
@@ -101,6 +101,11 @@ export const extraCourse18: ExtraCourse = {
           text: "Meat, dairy, and oily food should NOT go in hot compost — they attract pests and slow decomposition.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=PXjktKz9n3k",
+          caption: "Precision soil management technology.",
+        },
+        {
           type: "quiz",
           title: "Hot composting",
           passPercent: 60,
@@ -147,11 +152,6 @@ export const extraCourse18: ExtraCourse = {
           text: "Vermicomposting uses red wiggler worms (Eisenia fetida) to convert food waste into castings — the richest natural fertilizer. Bokashi is anaerobic fermentation using Effective Microorganisms, perfect for meat and dairy that hot compost cannot handle.",
         },
         {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=UwW6aIy-XN4",
-          caption: "Vermicomposting setup and worm care.",
-        },
-        {
           type: "list",
           items: [
             "Red wigglers eat half their body weight per day.",
@@ -159,6 +159,11 @@ export const extraCourse18: ExtraCourse = {
             "Bokashi produces fermented pickled waste — bury it in soil 2 weeks before planting.",
             "Vermicastings are 5× richer in nitrogen than the original waste.",
           ],
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=qBZG3leMZMY",
+          caption: "AI-powered compost monitoring systems.",
         },
         {
           type: "quiz",
@@ -221,6 +226,11 @@ export const extraCourse18: ExtraCourse = {
           text: "soil-test-interpretation\n[pH]    6.0–7.0 — ideal for most vegetables\n[OM]    <2% — needs compost addition\n[N]     low — add legume cover crop or compost\n[P]     high — stop adding phosphorus amendments\n[K]     test and adjust annually",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=0eqkUqYmq5M",
+          caption: "Sustainable composting for soil health.",
+        },
+        {
           type: "quiz",
           title: "Soil testing",
           passPercent: 60,
@@ -279,6 +289,11 @@ export const extraCourse18: ExtraCourse = {
           type: "note",
           tone: "info",
           text: "More is not better with amendments. Over-liming can push pH too high, locking out iron and manganese. Always test first.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=sU26o3IJn6o",
+          caption: "Soil amendment optimization techniques.",
         },
         {
           type: "quiz",
@@ -340,6 +355,11 @@ export const extraCourse18: ExtraCourse = {
           type: "code",
           prompt: true,
           text: "application-rates\n[established]  2–5 cm per year — annual top-dress\n[degraded]      5–10 cm first year, then 2–5 cm\n[lawn]          1 cm fine compost — top-dress only\n[timing]        autumn preferred — integrates over winter",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=EWDGy0bMCL0",
+          caption: "Soil testing for compost quality assessment.",
         },
         {
           type: "quiz",
