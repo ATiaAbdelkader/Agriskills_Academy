@@ -167,16 +167,16 @@ export default function Dashboard() {
               <Link href="/courses">{t("dashboard.browseCatalog")}</Link>
             </Button>
             <Button asChild variant="outline" size="sm" className="rounded-xl text-sm">
-              <Link href="/farm-hub">Farm dashboard</Link>
+              <Link href="/farm-hub">{t("dashboard.farmDashboard")}</Link>
             </Button>
             <Button asChild variant="outline" size="sm" className="rounded-xl text-sm">
-              <Link href="/gamification">Gamification</Link>
+              <Link href="/gamification">{t("dashboard.gamification")}</Link>
             </Button>
             <Button asChild variant="outline" size="sm" className="rounded-xl text-sm">
-              <Link href="/competencies">Competency Passport</Link>
+              <Link href="/competencies">{t("dashboard.competencyPassport")}</Link>
             </Button>
             <Button asChild variant="outline" size="sm" className="rounded-xl text-sm">
-              <Link href="/ai-assistant">AI assistant</Link>
+              <Link href="/ai-assistant">{t("dashboard.aiAssistant")}</Link>
             </Button>
             {isAdmin && (
               <Button
@@ -577,9 +577,9 @@ export default function Dashboard() {
             {insights !== undefined && insights !== null && insights.length > 0 && (
               <div>
                 <div className="grid grid-cols-[1fr_4rem_6rem_auto] items-center gap-3 border-b border-border/40 px-5 py-2.5 text-xs font-medium uppercase tracking-wider text-muted-foreground sm:grid-cols-[1fr_4rem_6rem_14rem_auto]">
-                  <span>Course</span>
-                  <span className="text-right">Best</span>
-                  <span className="text-right">Attempts</span>
+                  <span>{t("catalog.statCourses")}</span>
+                  <span className="text-right">{t("course.score")}</span>
+                  <span className="text-right">{t("course.attempts")}</span>
                   <span className="hidden text-right sm:block">Last 5 scores</span>
                   <span className="w-24 text-right">Review</span>
                 </div>
@@ -694,9 +694,9 @@ export default function Dashboard() {
 
           <div className="mt-3 rounded-2xl border border-border/60 bg-card">
             <div className="grid grid-cols-[1fr_auto_auto_auto] items-center gap-3 border-b border-border/40 px-5 py-2.5 text-xs font-medium uppercase tracking-wider text-muted-foreground sm:grid-cols-[1.4fr_1fr_6rem_6rem_auto]">
-              <span>Course</span>
-              <span className="hidden sm:block">Session</span>
-              <span className="text-right">Amount</span>
+              <span>{t("catalog.statCourses")}</span>
+              <span className="hidden sm:block">{t("dashboard.bookings")}</span>
+              <span className="text-right">{t("gami.points")}</span>
               <span className="text-right">Status</span>
               <span className="w-16 text-right">Action</span>
             </div>

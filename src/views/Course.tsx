@@ -159,6 +159,7 @@ function NotesPanel({
   initialNote: string;
 }) {
   const setNote = useMutation(api.progress.setNote);
+  const { t } = useTranslation();
   const [draft, setDraft] = useState(initialNote);
   const [saving, setSaving] = useState(false);
   const [saved, setSaved] = useState(false);
@@ -186,7 +187,7 @@ function NotesPanel({
         value={draft}
         onChange={(e) => setDraft(e.target.value)}
         rows={3}
-        placeholder="Your own study notes for this course…"
+        placeholder={t("course.notesPlaceholder")}
         maxLength={5000}
         className="resize-none text-xs"
       />

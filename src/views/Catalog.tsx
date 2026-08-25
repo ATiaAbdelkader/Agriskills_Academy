@@ -114,7 +114,7 @@ export default function Catalog() {
                   <p className="text-xl font-bold">
                     {published?.length ?? "…"}
                   </p>
-                  <p className="text-sm text-muted-foreground">Courses</p>
+                  <p className="text-sm text-muted-foreground">{t("catalog.statCourses")}</p>
                 </div>
               </div>
             </div>
@@ -125,7 +125,7 @@ export default function Catalog() {
                 </div>
                 <div>
                   <p className="text-xl font-bold">{categories.length}</p>
-                  <p className="text-sm text-muted-foreground">Tracks</p>
+                  <p className="text-sm text-muted-foreground">{t("catalog.statTracks")}</p>
                 </div>
               </div>
             </div>
@@ -136,7 +136,7 @@ export default function Catalog() {
                 </div>
                 <div>
                   <p className="text-xl font-bold">~{Math.floor(totalMinutes / 60)}h</p>
-                  <p className="text-sm text-muted-foreground">Content</p>
+                  <p className="text-sm text-muted-foreground">{t("catalog.statContent")}</p>
                 </div>
               </div>
             </div>
@@ -252,7 +252,7 @@ export default function Catalog() {
                 <div className="mb-4 flex size-14 items-center justify-center rounded-2xl bg-agri-amber/10">
                   <Search className="size-6 text-agri-amber" />
                 </div>
-                <h3 className="text-lg font-semibold">No courses found</h3>
+                <h3 className="text-lg font-semibold">{t("catalog.noCoursesFound")}</h3>
                 <p className="mt-2 max-w-sm text-sm text-muted-foreground">
                   No courses match your current search or filter. Try adjusting
                   your keywords or clearing the filters — search also covers
