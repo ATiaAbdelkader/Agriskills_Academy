@@ -1,9 +1,9 @@
 ▲ Next.js 16.3.2 (Turbopack)
 - Local:         http://localhost:3000
-- Network:       http://172.20.0.51:3000
+- Network:       http://172.20.0.48:3000
 - Environments: .env.local
-✓ Ready in 3.1s
-✓ Running next.config.ts took 203ms
-⚠ Slow filesystem detected. The benchmark took 300ms. If /home/daytona/codebase/.next/dev is a network drive, consider moving it to a local folder.
+✓ Ready in 2.6s
+✓ Running next.config.ts took 295ms
+⚠ Slow filesystem detected. The benchmark took 208ms. If /home/daytona/codebase/.next/dev is a network drive, consider moving it to a local folder.
 See more: https://nextjs.org/docs/app/guides/local-development
 
