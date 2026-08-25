@@ -91,7 +91,7 @@ export const extraCourse56: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is post-harvest loss?", options: ["Crops left in field", "Loss from harvest to consumer due to handling, storage, transport", "A failed crop", "Weed growth"], answerIndex: 1 },
           { question: "What is traceability in food supply chains?", options: ["Drawing lines on a map", "Ability to track food from farm to fork", "Tracing crop rows", "Measuring field size"], answerIndex: 1 }
-        ] },
+,
             {
               question: "Quality grading of agricultural products:",
               options: [
@@ -101,7 +101,8 @@ export const extraCourse56: ExtraCourse = {
                 "Checks soil health",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
       ],
     },
     {
@@ -123,7 +124,7 @@ export const extraCourse56: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is a brand in agricultural marketing?", options: ["A type of cattle", "A name, term, or design that identifies and differentiates products", "A farming tool", "A crop variety"], answerIndex: 1 },
           { question: "What is market segmentation?", options: ["Dividing land", "Identifying distinct groups of buyers with different needs", "Splitting crops", "Planting in rows"], answerIndex: 1 }
-        ] },
+,
             {
               question: "What is a commodity exchange?",
               options: [
@@ -133,7 +134,8 @@ export const extraCourse56: ExtraCourse = {
                 "A government office",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
           ],
     },
     {
@@ -155,7 +157,7 @@ export const extraCourse56: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is the key to successful agricultural marketing?", options: ["Lowest price always", "Understanding customer needs and delivering consistent quality", "Advertising only", "Growing more"], answerIndex: 1 },
           { question: "What is agritourism?", options: ["Touring farms for free", "Revenue from visitors who come to farm for education, recreation, or entertainment", "Traveling to buy crops", "Importing produce"], answerIndex: 1 }
-        ] },
+,
             {
               question: "Branding in agriculture helps by:",
               options: [
@@ -165,7 +167,8 @@ export const extraCourse56: ExtraCourse = {
                 "Simplifying farming",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
           ],
     },
     {

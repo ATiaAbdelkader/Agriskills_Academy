@@ -91,7 +91,7 @@ export const extraCourse49: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is deficit irrigation?", options: ["Using no water", "Applying less than full crop requirement strategically", "Over-watering", "Using dirty water"], answerIndex: 1 },
           { question: "What is the main benefit of mulching around crops?", options: ["Looks nice", "Reduces evaporation and suppresses weeds", "Attracts pests", "Increases soil temperature"], answerIndex: 1 }
-        ] },
+,
             {
               question: "Water-use efficiency in agriculture measures:",
               options: [
@@ -101,7 +101,8 @@ export const extraCourse49: ExtraCourse = {
                 "Tank size",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
       ],
     },
     {
@@ -123,7 +124,7 @@ export const extraCourse49: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is a soil moisture sensor used for?", options: ["Measuring soil pH", "Monitoring soil water content to optimize irrigation", "Testing soil nutrients", "Counting earthworms"], answerIndex: 1 },
           { question: "What is a weather-based irrigation controller?", options: ["Manual timer", "System that adjusts watering based on weather data", "A rain gauge", "A sprinkler head"], answerIndex: 1 }
-        ] },
+,
             {
               question: "Aquifer recharge helps by:",
               options: [
@@ -133,7 +134,8 @@ export const extraCourse49: ExtraCourse = {
                 "Reducing rainfall",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
           ],
     },
     {
@@ -155,7 +157,7 @@ export const extraCourse49: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is the main challenge of flood irrigation?", options: ["Too expensive", "High water waste and uneven distribution", "Requires electricity", "Needs special soil"], answerIndex: 1 },
           { question: "What is subsurface drip irrigation?", options: ["Drip tape above ground", "Buried drip lines that deliver water below soil surface", "Underground rivers", "Flood irrigation"], answerIndex: 1 }
-        ] },
+,
             {
               question: "Rainwater harvesting capacity depends on:",
               options: [
@@ -165,7 +167,8 @@ export const extraCourse49: ExtraCourse = {
                 "Farm size",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
           ],
     },
     {

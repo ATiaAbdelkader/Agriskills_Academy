@@ -91,7 +91,7 @@ export const extraCourse55: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is an enterprise budget?", options: ["A farm bank account", "Projected income and expenses for a specific enterprise/crop", "A government budget", "A grocery list"], answerIndex: 1 },
           { question: "What is the most common reason farm businesses fail?", options: ["Bad weather", "Poor financial management and planning", "Too much land", "Too many employees"], answerIndex: 1 }
-        ] },
+,
             {
               question: "Break-even analysis helps farmers decide:",
               options: [
@@ -101,7 +101,8 @@ export const extraCourse55: ExtraCourse = {
                 "Optimal planting date",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
       ],
     },
     {
@@ -123,7 +124,7 @@ export const extraCourse55: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is a mission statement?", options: ["A letter to employees", "A brief statement of the farm's purpose and values", "A crop plan", "A marketing plan"], answerIndex: 1 },
           { question: "What is risk management in farming?", options: ["Taking no risks", "Identifying and mitigating potential threats to the farm business", "Ignoring problems", "Spending all money"], answerIndex: 1 }
-        ] },
+,
             {
               question: "Working capital management focuses on:",
               options: [
@@ -133,7 +134,8 @@ export const extraCourse55: ExtraCourse = {
                 "Annual tax planning",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
           ],
     },
     {
@@ -155,7 +157,7 @@ export const extraCourse55: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is gross margin?", options: ["Total revenue", "Revenue minus variable costs of production", "Total profit", "Total expenses"], answerIndex: 1 },
           { question: "What is the purpose of a farm succession plan?", options: ["Planting new crops", "Planning transfer of the farm to the next generation", "Retiring early", "Expanding the farm"], answerIndex: 1 }
-        ] },
+,
             {
               question: "Diversification in farm business reduces risk by:",
               options: [
@@ -165,7 +167,8 @@ export const extraCourse55: ExtraCourse = {
                 "Eliminating all costs",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
           ],
     },
     {

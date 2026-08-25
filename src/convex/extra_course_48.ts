@@ -91,7 +91,7 @@ export const extraCourse48: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What should you check before every tractor operation?", options: ["The radio station", "Oil, coolant, tires, and lights", "The paint color", "The seat position"], answerIndex: 1 },
           { question: "What is the most common cause of farm equipment accidents?", options: ["Equipment failure", "Operator error and lack of training", "Bad weather", "Old equipment"], answerIndex: 1 }
-        ] },
+,
             {
               question: "Preventive maintenance of farm equipment includes:",
               options: [
@@ -101,7 +101,8 @@ export const extraCourse48: ExtraCourse = {
                 "Painting equipment yearly",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
       ],
     },
     {
@@ -123,7 +124,7 @@ export const extraCourse48: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is RTK GPS used for in farming?", options: ["Playing music", "Centimeter-level precision for auto-steer and mapping", "Taking photos", "Weather forecasting"], answerIndex: 1 },
           { question: "What does a grain drill do?", options: ["Mills grain", "Plants seeds at precise depth and spacing", "Harvests grain", "Stores grain"], answerIndex: 1 }
-        ] },
+,
             {
               question: "Hydraulic systems in farm machinery are used for:",
               options: [
@@ -133,7 +134,8 @@ export const extraCourse48: ExtraCourse = {
                 "Storing grain",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
           ],
     },
     {
@@ -155,7 +157,7 @@ export const extraCourse48: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is the purpose of a seed drill?", options: ["Drilling holes in walls", "Planting seeds at uniform depth and spacing", "Watering plants", "Measuring land"], answerIndex: 1 },
           { question: "What is auto-steer technology?", options: ["Driving for you", "GPS-guided tractor steering for precision farming", "Automatic braking", "Remote control"], answerIndex: 1 }
-        ] },
+,
             {
               question: "PTO (Power Take-Off) shields protect against:",
               options: [
@@ -165,7 +167,8 @@ export const extraCourse48: ExtraCourse = {
                 "Electrical shock",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
           ],
     },
     {

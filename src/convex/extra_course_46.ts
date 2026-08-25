@@ -91,7 +91,7 @@ export const extraCourse46: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is propolis used for by bees?", options: ["Food storage", "Sealing cracks and antimicrobial protection", "Building honeycomb", "Attracting mates"], answerIndex: 1 },
           { question: "How long does a worker bee live in summer?", options: ["1 day", "1 week", "6 weeks", "5 years"], answerIndex: 2 }
-        ] },
+,
             {
               question: "What is the primary purpose of a queen excluder?",
               options: [
@@ -101,7 +101,8 @@ export const extraCourse46: ExtraCourse = {
                 "Separate different bee species",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
       ],
     },
     {
@@ -123,7 +124,7 @@ export const extraCourse46: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is the optimal hive humidity for honey production?", options: ["20-30%", "40-50%", "60-80%", "90-100%"], answerIndex: 2 },
           { question: "What is a nuc (nucleus colony)?", options: ["A large colony", "A small starter colony with 5 frames", "A dead hive", "A queen cell"], answerIndex: 1 }
-        ] },
+,
             {
               question: "The waggle dance communicates:",
               options: [
@@ -133,7 +134,8 @@ export const extraCourse46: ExtraCourse = {
                 "Hive temperature",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
           ],
     },
     {
@@ -155,7 +157,7 @@ export const extraCourse46: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is the best time to harvest honey?", options: ["Spring only", "When frames are 80% capped with wax", "Winter", "Any time of year"], answerIndex: 1 },
           { question: "What is queen excluder used for?", options: ["Killing queens", "Preventing queen from entering honey supers", "Keeping bees out", "Feeding bees"], answerIndex: 1 }
-        ] },
+,
             {
               question: "How many eggs can a healthy queen lay per day at peak?",
               options: [
@@ -165,7 +167,8 @@ export const extraCourse46: ExtraCourse = {
                 "10-20",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
           ],
     },
     {

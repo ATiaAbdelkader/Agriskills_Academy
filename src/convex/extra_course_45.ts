@@ -91,7 +91,7 @@ export const extraCourse45: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What triggers mushroom fruiting?", options: ["More light", "Temperature drop and humidity increase", "More food", "Higher CO2"], answerIndex: 1 },
           { question: "What CO2 level should be maintained during fruiting?", options: ["400 ppm", "800-1000 ppm", "5000+ ppm", "CO2 does not matter"], answerIndex: 1 }
-        ] },
+,
             {
               question: "Pasteurization of substrates serves to:",
               options: [
@@ -101,7 +101,8 @@ export const extraCourse45: ExtraCourse = {
                 "Sterilize packaging",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
       ],
     },
     {
@@ -123,7 +124,7 @@ export const extraCourse45: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "When should mushrooms be harvested?", options: ["When fully dried", "Before or as cap edge uncurls", "After spore release", "Any time"], answerIndex: 1 },
           { question: "How should fresh mushrooms be stored?", options: ["In direct sunlight", "In paper bags in the refrigerator", "In plastic bags at room temperature", "In water"], answerIndex: 1 }
-        ] },
+,
             {
               question: "Contamination in mushroom farming is most commonly caused by:",
               options: [
@@ -133,7 +134,8 @@ export const extraCourse45: ExtraCourse = {
                 "Poor packaging",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
           ],
     },
     {
@@ -155,7 +157,7 @@ export const extraCourse45: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is the global mushroom market value?", options: ["$1 billion", "$15 billion", "$60+ billion", "$200 billion"], answerIndex: 2 },
           { question: "What is the price range for gourmet oyster mushrooms?", options: ["$1-3/lb", "$8-15/lb", "$30-50/lb", "$100+/lb"], answerIndex: 1 }
-        ] },
+,
             {
               question: "How long does it typically take for oyster mushrooms to fruit?",
               options: [
@@ -165,7 +167,8 @@ export const extraCourse45: ExtraCourse = {
                 "6 months",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
           ],
     },
     {

@@ -91,7 +91,7 @@ export const extraCourse50: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is the purpose of pre-cooling harvested crops?", options: ["To freeze them", "Remove field heat quickly and slow deterioration", "To wash them", "To dry them"], answerIndex: 1 },
           { question: "What is MAP (Modified Atmosphere Packaging)?", options: ["A new type of bag", "Altering gas composition inside packaging to extend shelf life", "A farming technique", "A type of fertilizer"], answerIndex: 1 }
-        ] },
+,
             {
               question: "Curing in root crop storage means:",
               options: [
@@ -101,7 +101,8 @@ export const extraCourse50: ExtraCourse = {
                 "Removing all leaves",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
       ],
     },
     {
@@ -123,7 +124,7 @@ export const extraCourse50: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is the ideal temperature for storing most fruits?", options: ["0-2C", "10-15C", "25-30C", "40C+"], answerIndex: 0 },
           { question: "What is ethylene gas's role in fruit ripening?", options: ["Prevents ripening", "Natural hormone that triggers ripening", "Kills bacteria", "Adds flavor"], answerIndex: 1 }
-        ] },
+,
             {
               question: "Evaporative cooling is effective because:",
               options: [
@@ -133,7 +134,8 @@ export const extraCourse50: ExtraCourse = {
                 "It freezes produce",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
           ],
     },
     {
@@ -155,7 +157,7 @@ export const extraCourse50: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is the biggest enemy of stored grain?", options: ["Sunlight", "Moisture and insects", "Cold temperatures", "Wind"], answerIndex: 1 },
           { question: "What is hermetic storage?", options: ["Open-air drying", "Airtight storage that starves pests of oxygen", "Refrigerated storage", "Chemical treatment"], answerIndex: 1 }
-        ] },
+,
             {
               question: "Controlled atmosphere storage maintains:",
               options: [
@@ -165,7 +167,8 @@ export const extraCourse50: ExtraCourse = {
                 "Complete darkness",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
           ],
     },
     {

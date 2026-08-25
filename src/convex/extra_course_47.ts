@@ -91,7 +91,7 @@ export const extraCourse47: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What does worm composting (vermicomposting) use?", options: ["Chemicals", "Red wiggler worms", "Bacteria only", "Heat"], answerIndex: 1 },
           { question: "What is compost tea?", options: ["Tea to drink", "Liquid extract used as fertilizer", "Compost for washing", "A type of bin"], answerIndex: 1 }
-        ] },
+,
             {
               question: "Lime is added to compost to:",
               options: [
@@ -101,7 +101,8 @@ export const extraCourse47: ExtraCourse = {
                 "Reduce odor from fish waste",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
       ],
     },
     {
@@ -123,7 +124,7 @@ export const extraCourse47: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is the most important factor for successful composting?", options: ["Expensive equipment", "Proper moisture, aeration, and C:N ratio", "Sunlight only", "Indoor location"], answerIndex: 1 },
           { question: "What should you do if compost smells like ammonia?", options: ["Add more greens", "Add more browns (carbon material)", "Water it more", "Cover it tightly"], answerIndex: 1 }
-        ] },
+,
             {
               question: "Biochar is best used as:",
               options: [
@@ -133,7 +134,8 @@ export const extraCourse47: ExtraCourse = {
                 "Irrigation tool",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
           ],
     },
     {
@@ -155,7 +157,7 @@ export const extraCourse47: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is biochar?", options: ["A type of charcoal used as soil amendment", "Living bacteria", "A composting bin", "Chemical fertilizer"], answerIndex: 0 },
           { question: "What does mulching with compost improve?", options: ["Pest attraction", "Soil moisture retention and weed suppression", "Soil erosion", "Plant disease"], answerIndex: 1 }
-        ] },
+,
             {
               question: "Hot composting requires temperatures of:",
               options: [
@@ -165,7 +167,8 @@ export const extraCourse47: ExtraCourse = {
                 "100°C+",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
           ],
     },
     {

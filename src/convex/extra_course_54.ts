@@ -91,7 +91,7 @@ export const extraCourse54: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is conservation agriculture?", options: ["No farming at all", "Minimal soil disturbance, permanent cover, crop rotation", "Only organic farming", "Greenhouse farming"], answerIndex: 1 },
           { question: "What is agroforestry?", options: ["Cutting down trees", "Integrating trees with crops and/or livestock", "Growing only trees", "Forest firefighting"], answerIndex: 1 }
-        ] },
+,
             {
               question: "What is a climate risk assessment for farms?",
               options: [
@@ -101,7 +101,8 @@ export const extraCourse54: ExtraCourse = {
                 "Using maximum irrigation",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
       ],
     },
     {
@@ -123,7 +124,7 @@ export const extraCourse54: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is the purpose of cover cropping in climate-smart agriculture?", options: ["Decoration", "Protects soil, sequesters carbon, reduces erosion", "Attracts pests", "Increases water use"], answerIndex: 1 },
           { question: "What is a climate vulnerability assessment?", options: ["Weather forecast", "Evaluating how climate change affects farm operations", "Soil testing", "Crop insurance"], answerIndex: 1 }
-        ] },
+,
             {
               question: "Agroforestry contributes to climate resilience by:",
               options: [
@@ -133,7 +134,8 @@ export const extraCourse54: ExtraCourse = {
                 "Using chemical inputs exclusively",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
           ],
     },
     {
@@ -155,7 +157,7 @@ export const extraCourse54: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is crop diversification?", options: ["Growing one crop", "Growing multiple crop species to reduce risk", "Planting at different times", "Using different seeds"], answerIndex: 1 },
           { question: "What is the main goal of climate-smart agriculture?", options: ["Maximize profit only", "Sustainably increase productivity and resilience", "Stop farming", "Use more chemicals"], answerIndex: 1 }
-        ] },
+,
             {
               question: "Drought-tolerant crop varieties are developed through:",
               options: [
@@ -165,7 +167,8 @@ export const extraCourse54: ExtraCourse = {
                 "Ignoring weather patterns",
               ],
               answerIndex: 0,
-            },
+            }
+        ] },
           ],
     },
     {
