@@ -59,19 +59,10 @@ export const extraCourse37: ExtraCourse = {
           tone: "info",
           text: "The FAO reports that global food demand will increase by 60% by 2050, creating enormous economic opportunities for efficient producers.",
         },
-        {
-          type: "quiz",
-          title: "Agricultural Economics Basics",
-          passPercent: 70,
-          questions: [
-            {
-              question: "What makes agricultural economics unique compared to other industries?",
-              options: [
-                "Government involvement",
-                "Perishable products, weather-dependent supply, and seasonal cycles",
-                "High profit margins",
-                "Low labor requirements",
-              ],
+        { type: "quiz", title: "Agricultural Economics Basics", passPercent: 70, questions: [
+          { question: "What makes agricultural economics unique compared to other industries?", options: ["Government involvement", "Perishable products, weather-dependent supply, and seasonal cycles", "High profit margins", "Low labor requirements"], answerIndex: 1 }
+        ] },
+      ],
     },
     {
       title: "Commodity Markets & Pricing",
@@ -105,19 +96,10 @@ export const extraCourse37: ExtraCourse = {
           tone: "warn",
           text: "Never speculate with money you cannot afford to lose. Futures trading can amplify both gains and losses.",
         },
-        {
-          type: "quiz",
-          title: "Commodity Markets Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "What is a futures contract?",
-              options: [
-                "A promise to grow crops in the future",
-                "An agreement to buy/sell a commodity at a set price on a future date",
-                "A loan for farming equipment",
-                "An insurance policy for crops",
-              ],
+        { type: "quiz", title: "Commodity Markets Quiz", passPercent: 70, questions: [
+          { question: "What is a futures contract?", options: ["A promise to grow crops in the future", "An agreement to buy/sell a commodity at a set price on a future date", "A loan for farming equipment", "An insurance policy for crops"], answerIndex: 1 }
+        ] },
+      ],
     },
     {
       title: "Farm Financial Management",
@@ -146,14 +128,10 @@ export const extraCourse37: ExtraCourse = {
           type: "code",
           text: `Break-Even Price = Total Costs / Expected Yield\n\nExample:\nTotal Costs: $5,000/acre\nExpected Yield: 180 bushels/acre\nBreak-Even Price: $5,000 / 180 = $27.78/bushel\n\nIf market price > $27.78, you profit.\nIf market price < $27.78, you lose money.`,
         },
-        {
-          type: "quiz",
-          title: "Farm Finance Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "If total costs are $8,000/acre and expected yield is 200 bushels/acre, what is the break-even price?",
-              options: ["$25/bushel", "$30/bushel", "$40/bushel", "$50/bushel"],
+        { type: "quiz", title: "Farm Finance Quiz", passPercent: 70, questions: [
+          { question: "If total costs are $8,000/acre and expected yield is 200 bushels/acre, what is the break-even price?", options: ["$25/bushel", "$40/bushel", "$30/bushel", "$50/bushel"], answerIndex: 1 }
+        ] },
+      ],
     },
     {
       title: "Value Chain Analysis",
@@ -188,14 +166,10 @@ export const extraCourse37: ExtraCourse = {
           tone: "info",
           text: "Community Supported Agriculture (CSA) models allow farmers to capture 100% of the retail price by selling directly to consumers.",
         },
-        {
-          type: "quiz",
-          title: "Value Chain Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "What percentage of the retail food price do farmers typically receive?",
-              options: ["50-70%", "30-50%", "15-30%", "5-10%"],
+        { type: "quiz", title: "Value Chain Quiz", passPercent: 70, questions: [
+          { question: "What percentage of the retail food price do farmers typically receive?", options: ["50-70%", "30-50%", "15-30%", "5-10%"], answerIndex: 2 }
+        ] },
+      ],
     },
     {
       title: "Agricultural Policy & Subsidies",
@@ -208,7 +182,7 @@ export const extraCourse37: ExtraCourse = {
         {
           type: "video",
           url: "https://www.youtube.com/watch?v=xFQVreJvaXs",
-          caption: "Tools and equipment.",
+          caption: "Policy analysis.",
         },
         {
           type: "list",
@@ -224,59 +198,10 @@ export const extraCourse37: ExtraCourse = {
           type: "paragraph",
           text: "In the US, the Farm Bill (renewed every 5 years) governs agricultural policy, allocating billions in subsidies, crop insurance, nutrition programs, and conservation initiatives.",
         },
-        {
-          type: "quiz",
-          title: "Agricultural Policy Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "How often is the US Farm Bill renewed?",
-              options: ["Every 2 years", "Every 5 years", "Every 10 years", "Every year"],
+        { type: "quiz", title: "Farm Business Quiz", passPercent: 70, questions: [
+          { question: "Which is NOT a recommended strategy for diversifying farm income?", options: ["Agritourism", "Value-added products", "Ignoring market trends", "Offering farm services"], answerIndex: 2 }
+        ] },
+      ],
     },
-    {
-      title: "Building a Profitable Farm Business",
-      content: [
-        { type: "heading", text: "Strategies for Long-Term Profitability" },
-        {
-          type: "paragraph",
-          text: "This final module brings everything together: how to build a farm business plan, diversify income streams, leverage technology for efficiency, and plan for succession and growth.",
-        },
-        {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=Qfz3j6QpXMQ",
-          caption: "Troubleshooting and tips.",
-        },
-        {
-          type: "list",
-          items: [
-            "Writing a comprehensive farm business plan",
-            "Diversifying income: agritourism, value-added products, services",
-            "Leveraging precision agriculture for cost savings",
-            "Accessing capital: loans, grants, investor funding",
-            "Succession planning and farm transfer",
-            "Building relationships with buyers and processors",
-          ],
-        },
-        {
-          type: "paragraph",
-          text: "The most profitable farms treat farming as a business, not a hobby. This means keeping accurate records, setting measurable goals, investing strategically, and continuously learning about market opportunities.",
-        },
-        {
-          type: "note",
-          tone: "info",
-          text: "USDA's Beginning Farmer and Rancher Development Program provides grants and training for new farmers. Check if similar programs exist in your country.",
-        },
-        {
-          type: "quiz",
-          title: "Farm Business Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "Which is NOT a recommended strategy for diversifying farm income?",
-              options: [
-                "Agritourism",
-                "Value-added products",
-                "Ignoring market trends",
-                "Offering farm services",
-              ],
+  ],
 };

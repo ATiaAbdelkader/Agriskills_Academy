@@ -55,14 +55,10 @@ export const extraCourse39: ExtraCourse = {
           tone: "warn",
           text: "The IPCC estimates that climate change could reduce global crop yields by 2-6% per decade, while demand is projected to increase 14% per decade.",
         },
-        {
-          type: "quiz",
-          title: "Climate & Agriculture Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "What percentage of global GHG emissions does agriculture account for?",
-              options: ["1-5%", "10-12%", "25-30%", "40-50%"],
+        { type: "quiz", title: "Climate & Agriculture Quiz", passPercent: 70, questions: [
+          { question: "What percentage of global GHG emissions does agriculture account for?", options: ["1-5%", "10-12%", "25-30%", "40-50%"], answerIndex: 1 }
+        ] },
+      ],
     },
     {
       title: "Carbon Farming & Soil Carbon",
@@ -92,14 +88,10 @@ export const extraCourse39: ExtraCourse = {
           type: "paragraph",
           text: "Soil can store 2,000-5,000 tonnes of carbon per hectare in its deepest layers. Well-managed agricultural soils can sequester 0.2-0.5 tonnes of CO2 per hectare per year.",
         },
-        {
-          type: "quiz",
-          title: "Carbon Farming Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "Which practice directly adds carbon to soil in a stable form?",
-              options: ["Plowing", "Biochar application", "Burning residue", "Monoculture"],
+        { type: "quiz", title: "Carbon Farming Quiz", passPercent: 70, questions: [
+          { question: "Which practice directly adds carbon to soil in a stable form?", options: ["Plowing", "Biochar application", "Burning residue", "Monoculture"], answerIndex: 1 }
+        ] },
+      ],
     },
     {
       title: "Climate-Resilient Crop Varieties",
@@ -129,19 +121,10 @@ export const extraCourse39: ExtraCourse = {
           type: "paragraph",
           text: "The International Rice Research Institute (IRRI) developed Sub1 rice varieties that can survive 2+ weeks of complete submergence, protecting millions of farmers in flood-prone regions.",
         },
-        {
-          type: "quiz",
-          title: "Resilient Varieties Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "What makes Sub1 rice varieties special?",
-              options: [
-                "They grow faster",
-                "They can survive 2+ weeks of complete submergence",
-                "They need no water",
-                "They produce more grain per plant",
-              ],
+        { type: "quiz", title: "Resilient Varieties Quiz", passPercent: 70, questions: [
+          { question: "What makes Sub1 rice varieties special?", options: ["They grow faster", "They can survive 2+ weeks of complete submergence", "They need no water", "They produce more grain per plant"], answerIndex: 1 }
+        ] },
+      ],
     },
     {
       title: "Water Management Under Climate Change",
@@ -171,14 +154,10 @@ export const extraCourse39: ExtraCourse = {
           type: "paragraph",
           text: "Drip irrigation can reduce water use by 30-60% compared to flood irrigation while maintaining or improving yields. It delivers water directly to the root zone, minimizing waste.",
         },
-        {
-          type: "quiz",
-          title: "Water Management Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "How much water can drip irrigation save compared to flood irrigation?",
-              options: ["5-10%", "15-20%", "30-60%", "80-90%"],
+        { type: "quiz", title: "Water Management Quiz", passPercent: 70, questions: [
+          { question: "How much water can drip irrigation save compared to flood irrigation?", options: ["5-10%", "15-20%", "30-60%", "80-90%"], answerIndex: 2 }
+        ] },
+      ],
     },
     {
       title: "Reducing Farm Greenhouse Gas Emissions",
@@ -208,64 +187,10 @@ export const extraCourse39: ExtraCourse = {
           type: "paragraph",
           text: "Anaerobic digesters can convert livestock manure into biogas (methane), which is then burned for electricity. This simultaneously reduces methane emissions and generates renewable energy.",
         },
-        {
-          type: "quiz",
-          title: "GHG Reduction Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "What is an anaerobic digester used for on farms?",
-              options: [
-                "Drying crops",
-                "Converting manure into biogas for energy",
-                "Irrigating fields",
-                "Storing grain",
-              ],
+        { type: "quiz", title: "Farm Resilience Quiz", passPercent: 70, questions: [
+          { question: "Why is farm diversification considered the best climate insurance?", options: ["It reduces paperwork", "Diverse operations absorb shocks that devastate monocultures", "It requires less land", "Government requires it"], answerIndex: 1 }
+        ] },
+      ],
     },
-    {
-      title: "Building Climate-Resilient Farm Systems",
-      content: [
-        { type: "heading", text: "Whole-Farm Climate Adaptation Strategies" },
-        {
-          type: "paragraph",
-          text: "Climate-smart agriculture isn't just about individual practices — it's about designing resilient whole-farm systems that can absorb climate shocks while maintaining productivity and profitability.",
-        },
-        {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=YQ8MvaGO-AE",
-          caption: "Troubleshooting and tips.",
-        },
-        {
-          type: "list",
-          items: [
-            "Diversification: multiple crops, livestock, and income streams",
-            "Agroforestry for windbreaks, shade, and carbon",
-            "Insurance and financial risk management",
-            "Early warning systems and climate information services",
-            "Community-based adaptation and knowledge sharing",
-            "Long-term planning: 5-10 year farm climate strategy",
-          ],
-        },
-        {
-          type: "paragraph",
-          text: "The most resilient farms are diverse. A farm with crops, livestock, trees, and agritourism can absorb shocks that would devastate a monoculture operation. Diversity is the ultimate climate insurance.",
-        },
-        {
-          type: "note",
-          tone: "info",
-          text: "Consider joining a farmer cooperative or climate adaptation network to share knowledge, resources, and risk with other producers in your region.",
-        },
-        {
-          type: "quiz",
-          title: "Farm Resilience Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "Why is farm diversification considered the best climate insurance?",
-              options: [
-                "It reduces paperwork",
-                "Diverse operations absorb shocks that devastate monocultures",
-                "It requires less land",
-                "Government requires it",
-              ],
+  ],
 };

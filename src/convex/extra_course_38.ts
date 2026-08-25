@@ -54,14 +54,10 @@ export const extraCourse38: ExtraCourse = {
           type: "paragraph",
           text: "Each species and production stage has unique nutritional requirements. A lactating dairy cow needs far more energy than a dry cow, and a broiler chicken has different needs than a laying hen.",
         },
-        {
-          type: "quiz",
-          title: "Nutrition Fundamentals",
-          passPercent: 70,
-          questions: [
-            {
-              question: "Which macronutrient provides the most energy per gram?",
-              options: ["Protein", "Carbohydrates", "Fats", "Vitamins"],
+        { type: "quiz", title: "Nutrition Fundamentals", passPercent: 70, questions: [
+          { question: "Which macronutrient provides the most energy per gram?", options: ["Protein", "Carbohydrates", "Fats", "Vitamins"], answerIndex: 2 }
+        ] },
+      ],
     },
     {
       title: "Feed Types & Quality Assessment",
@@ -91,14 +87,10 @@ export const extraCourse38: ExtraCourse = {
           type: "code",
           text: `Feed Tag Analysis:\nCrude Protein (CP): minimum percentage\nCrude Fat: minimum percentage\nCrude Fiber: maximum percentage\n\nExample: A 20% CP cattle supplement means\nat least 20% of the feed is protein.`,
         },
-        {
-          type: "quiz",
-          title: "Feed Quality Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "Which feed type is primarily used for ruminant animals?",
-              options: ["Concentrates", "Roughages", "Mineral supplements", "Vitamins"],
+        { type: "quiz", title: "Feed Quality Quiz", passPercent: 70, questions: [
+          { question: "Which feed type is primarily used for ruminant animals?", options: ["Concentrates", "Roughages", "Mineral supplements", "Vitamins"], answerIndex: 1 }
+        ] },
+      ],
     },
     {
       title: "Feed Formulation & Ration Balancing",
@@ -127,19 +119,10 @@ export const extraCourse38: ExtraCourse = {
           type: "code",
           text: `Pearson Square Example:\nTarget: 16% CP ration\n\nCorn (9% CP)  |  Soybean Meal (44% CP)\n           |           |\n           28 parts  |  7 parts\n           |           |\n           35 total parts\n\nCorn: 28/35 = 80%\nSBM: 7/35 = 20%`,
         },
-        {
-          type: "quiz",
-          title: "Feed Formulation Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "What is a Total Mixed Ration (TMR)?",
-              options: [
-                "Feeding only one type of feed",
-                "A ration mixed to provide uniform nutrition in every bite",
-                "Feeding animals at total random",
-                "A ration with only minerals",
-              ],
+        { type: "quiz", title: "Feed Formulation Quiz", passPercent: 70, questions: [
+          { question: "What is a Total Mixed Ration (TMR)?", options: ["Feeding only one type of feed", "A ration mixed to provide uniform nutrition in every bite", "Feeding animals at total random", "A ration with only minerals"], answerIndex: 1 }
+        ] },
+      ],
     },
     {
       title: "Pasture Management & Grazing Systems",
@@ -174,54 +157,10 @@ export const extraCourse38: ExtraCourse = {
           tone: "info",
           text: "Well-managed rotational grazing can increase pasture productivity by 30-70% compared to continuous grazing.",
         },
-        {
-          type: "quiz",
-          title: "Pasture Management Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "What is the main advantage of rotational over continuous grazing?",
-              options: [
-                "Less fencing needed",
-                "Pastures have time to recover and regrow",
-                "Animals gain less weight",
-                "It requires fewer animals",
-              ],
+        { type: "quiz", title: "Feed Economics Quiz", passPercent: 70, questions: [
+          { question: "What percentage of livestock production costs do feed costs typically represent?", options: ["20-30%", "40-50%", "60-70%", "80-90%"], answerIndex: 2 }
+        ] },
+      ],
     },
-    {
-      title: "Feed Costs & Economic Optimization",
-      content: [
-        { type: "heading", text: "Minimizing Feed Costs While Maximizing Returns" },
-        {
-          type: "paragraph",
-          text: "Feed typically represents 60-70% of livestock production costs. Optimizing feed efficiency and cost is the single most impactful way to improve farm profitability.",
-        },
-        {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=YQ8MvaGO-AE",
-          caption: "Troubleshooting and tips.",
-        },
-        {
-          type: "list",
-          items: [
-            "Feed cost per unit of gain calculation",
-            "Feed conversion ratios by species",
-            "Using by-products and alternative feeds",
-            "Seasonal purchasing strategies",
-            "On-farm feed production vs. purchasing",
-            "Record-keeping for feed efficiency tracking",
-          ],
-        },
-        {
-          type: "code",
-          text: `Feed Conversion Ratio (FCR):\nFCR = Feed Intake / Weight Gain\n\nExample:\n1000 lbs feed / 200 lbs gain = 5.0 FCR\n(lower is better)\n\nFeed Cost per Pound of Gain:\n$200 feed cost / 200 lbs gain = $1.00/lb`,
-        },
-        {
-          type: "quiz",
-          title: "Feed Economics Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "What percentage of livestock production costs do feed costs typically represent?",
-              options: ["20-30%", "40-50%", "60-70%", "80-90%"],
+  ],
 };

@@ -52,21 +52,12 @@ export const extraCourse41: ExtraCourse = {
         },
         {
           type: "code",
-          text: `Crop Water Requirement (ETc):\nETc = ET0 × Kc\n\nExample (mid-season corn):\nET0 = 6 mm/day (hot climate)\nKc = 1.15 (mid-season corn coefficient)\nETc = 6 × 1.15 = 6.9 mm/day\n\nFor 1 hectare = 69,000 liters/day`,
+          text: `Crop Water Requirement (ETc):\nETc = ET0 x Kc\n\nExample (mid-season corn):\nET0 = 6 mm/day (hot climate)\nKc = 1.15 (mid-season corn coefficient)\nETc = 6 x 1.15 = 6.9 mm/day\n\nFor 1 hectare = 69,000 liters/day`,
         },
-        {
-          type: "quiz",
-          title: "Irrigation Principles Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "What does evapotranspiration (ET) represent?",
-              options: [
-                "Water added to soil",
-                "Combined water loss from soil evaporation and plant transpiration",
-                "Water flowing through pipes",
-                "Rainfall measurements",
-              ],
+        { type: "quiz", title: "Irrigation Principles Quiz", passPercent: 70, questions: [
+          { question: "What does evapotranspiration (ET) represent?", options: ["Water added to soil", "Combined water loss from soil evaporation and plant transpiration", "Water flowing through pipes", "Rainfall measurements"], answerIndex: 1 }
+        ] },
+      ],
     },
     {
       title: "Drip Irrigation Design",
@@ -94,16 +85,12 @@ export const extraCourse41: ExtraCourse = {
         },
         {
           type: "code",
-          text: `Drip System Sizing:\n\nFlow rate per emitter: 2 L/hr\nEmitters per plant: 2\nPlants per row: 100\nRows per zone: 10\n\nZone flow = 2 × 2 × 100 × 10 = 4,000 L/hr\nPump capacity needed: 4,000 ÷ 0.85 (efficiency) = 4,706 L/hr`,
+          text: `Drip System Sizing:\n\nFlow rate per emitter: 2 L/hr\nEmitters per plant: 2\nPlants per row: 100\nRows per zone: 10\n\nZone flow = 2 x 2 x 100 x 10 = 4,000 L/hr\nPump capacity needed: 4,000 / 0.85 (efficiency) = 4,706 L/hr`,
         },
-        {
-          type: "quiz",
-          title: "Drip Irrigation Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "What is the water use efficiency of a well-designed drip system?",
-              options: ["50-60%", "65-75%", "80-85%", "90-95%"],
+        { type: "quiz", title: "Drip Irrigation Quiz", passPercent: 70, questions: [
+          { question: "What is the water use efficiency of a well-designed drip system?", options: ["50-60%", "65-75%", "80-85%", "90-95%"], answerIndex: 3 }
+        ] },
+      ],
     },
     {
       title: "Sprinkler & Micro-Irrigation Systems",
@@ -133,14 +120,10 @@ export const extraCourse41: ExtraCourse = {
           type: "paragraph",
           text: "Center pivot irrigation covers 50+ million acres worldwide and can irrigate up to 500 acres per system. Modern pivots with GPS guidance create precision application maps for variable-rate irrigation.",
         },
-        {
-          type: "quiz",
-          title: "Sprinkler Systems Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "How many acres can a single center pivot system cover?",
-              options: ["5-10 acres", "20-30 acres", "50+ acres", "500+ acres"],
+        { type: "quiz", title: "Sprinkler Systems Quiz", passPercent: 70, questions: [
+          { question: "How many acres can a single center pivot system cover?", options: ["5-10 acres", "20-30 acres", "50+ acres", "500+ acres"], answerIndex: 2 }
+        ] },
+      ],
     },
     {
       title: "Surface Irrigation & Water Harvesting",
@@ -170,19 +153,10 @@ export const extraCourse41: ExtraCourse = {
           type: "paragraph",
           text: "A 1,000 square meter roof in a region receiving 600mm annual rainfall can harvest up to 480,000 liters per year (after accounting for losses) — enough to irrigate a significant garden plot.",
         },
-        {
-          type: "quiz",
-          title: "Surface Irrigation Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "How much water can a 1,000 m² roof harvest in a 600mm rainfall region?",
-              options: [
-                "60,000 liters",
-                "480,000 liters",
-                "1,000,000 liters",
-                "600 liters",
-              ],
+        { type: "quiz", title: "Surface Irrigation Quiz", passPercent: 70, questions: [
+          { question: "How much water can a 1,000 m2 roof harvest in a 600mm rainfall region?", options: ["60,000 liters", "480,000 liters", "1,000,000 liters", "600 liters"], answerIndex: 1 }
+        ] },
+      ],
     },
     {
       title: "Smart Irrigation & Automation",
@@ -217,67 +191,10 @@ export const extraCourse41: ExtraCourse = {
           tone: "info",
           text: "The USDA offers EQIP (Environmental Quality Incentives Program) cost-share payments of up to 75% for installing smart irrigation systems in the US.",
         },
-        {
-          type: "quiz",
-          title: "Smart Irrigation Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "How much can smart irrigation reduce water use?",
-              options: ["5-10%", "10-15%", "20-40%", "60-80%"],
+        { type: "quiz", title: "Smart Irrigation Quiz", passPercent: 70, questions: [
+          { question: "How much can smart irrigation reduce water use?", options: ["5-10%", "10-15%", "20-40%", "60-80%"], answerIndex: 2 }
+        ] },
+      ],
     },
-    {
-      title: "System Maintenance & Troubleshooting",
-      content: [
-        { type: "heading", text: "Keeping Your System Running" },
-        {
-          type: "paragraph",
-          text: "An irrigation system is only as good as its maintenance. Regular care prevents clogs, leaks, and inefficiencies that waste water and money. This module covers the essential maintenance routines and troubleshooting skills every irrigator needs.",
-        },
-        {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=YQ8MvaGO-AE",
-          caption: "Troubleshooting and tips.",
-        },
-        {
-          type: "list",
-          items: [
-            "Filter cleaning and replacement schedules",
-            "Emitter flushing and acid treatment",
-            "Leak detection and repair",
-            "Pump maintenance and efficiency checks",
-            "Winterization and freeze protection",
-            "Water quality testing and treatment",
-            "Seasonal system inspections",
-          ],
-        },
-        {
-          type: "paragraph",
-          text: "Clogged emitters are the #1 cause of drip system failure. Regular flushing (every 2-4 weeks) and acid treatment (monthly in hard water areas) prevent buildup and maintain uniform water distribution.",
-        },
-        {
-          type: "code",
-          text: `Maintenance Schedule:\n\nWeekly:  Check pressure gauges, visual inspection\nBi-weekly: Flush mainlines and laterals\nMonthly:  Acid treatment (pH 2-3, 30 min)\nQuarterly: Full system audit, check uniformity\nAnnually: Pump service, replace worn filters\n\nWater Quality Thresholds:\nTurbidity: < 2 NTU (for drip)\npH: 5.5-7.0\nIron: < 0.3 mg/L\nManganese: < 0.1 mg/L`,
-        },
-        {
-          type: "quiz",
-          title: "System Maintenance Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "What is the #1 cause of drip irrigation system failure?",
-              options: [
-                "Pump breakdown",
-                "Clogged emitters",
-                "Pipe burst",
-                "Power outage",
-              ],
-            {
-              question: "What is agritourism?",
-              options: [
-                "Farm-based tourism activities generating additional income",
-                "Importing agricultural products",
-                "Using drones for crop monitoring",
-                "Organic certification",
-              ],
+  ],
 };

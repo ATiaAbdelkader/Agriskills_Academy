@@ -54,19 +54,10 @@ export const extraCourse40: ExtraCourse = {
           type: "paragraph",
           text: "The global urban farming market is projected to reach $24.8 billion by 2030, growing at 9.5% annually. Cities like Singapore aim to produce 30% of their food locally by 2030.",
         },
-        {
-          type: "quiz",
-          title: "Urban Farming Basics",
-          passPercent: 70,
-          questions: [
-            {
-              question: "What is a 'food desert'?",
-              options: [
-                "A desert where food grows naturally",
-                "An area with limited access to affordable, nutritious food",
-                "A type of hydroponic system",
-                "A farming technique for arid regions",
-              ],
+        { type: "quiz", title: "Urban Farming Basics", passPercent: 70, questions: [
+          { question: "What is a 'food desert'?", options: ["A desert where food grows naturally", "An area with limited access to affordable, nutritious food", "A type of hydroponic system", "A farming technique for arid regions"], answerIndex: 1 }
+        ] },
+      ],
     },
     {
       title: "Hydroponic Systems",
@@ -96,14 +87,10 @@ export const extraCourse40: ExtraCourse = {
           type: "code",
           text: `Basic Hydroponic Nutrient Solution (per gallon):\n- Calcium Nitrate: 3-4 grams\n- Potassium Nitrate: 2-3 grams\n- Monopotassium Phosphate: 1 gram\n- Magnesium Sulfate: 2 grams\n- Micro-nutrient mix: per label\n\nTarget pH: 5.5-6.5\nTarget EC: 1.2-2.0 mS/cm`,
         },
-        {
-          type: "quiz",
-          title: "Hydroponic Systems Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "How much water does hydroponics save compared to field farming?",
-              options: ["10-20%", "30-40%", "60-70%", "90%"],
+        { type: "quiz", title: "Hydroponic Systems Quiz", passPercent: 70, questions: [
+          { question: "How much water does hydroponics save compared to field farming?", options: ["10-20%", "30-40%", "60-70%", "90%"], answerIndex: 3 }
+        ] },
+      ],
     },
     {
       title: "Vertical Farming & Container Farms",
@@ -133,19 +120,10 @@ export const extraCourse40: ExtraCourse = {
           type: "paragraph",
           text: "Leafy greens, herbs, microgreens, and strawberries are the most profitable vertical farm crops because they grow quickly, have shallow roots, and command premium prices at farmers markets and restaurants.",
         },
-        {
-          type: "quiz",
-          title: "Vertical Farming Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "Which crops are most profitable in vertical farms?",
-              options: [
-                "Wheat and corn",
-                "Leafy greens, herbs, microgreens, and strawberries",
-                "Potatoes and onions",
-                "Corn and soybeans",
-              ],
+        { type: "quiz", title: "Vertical Farming Quiz", passPercent: 70, questions: [
+          { question: "Which crops are most profitable in vertical farms?", options: ["Wheat and corn", "Leafy greens, herbs, microgreens, and strawberries", "Potatoes and onions", "Corn and soybeans"], answerIndex: 1 }
+        ] },
+      ],
     },
     {
       title: "Aeroponics & Advanced Techniques",
@@ -175,14 +153,10 @@ export const extraCourse40: ExtraCourse = {
           type: "paragraph",
           text: "NASA research shows aeroponic systems use 98% less water than field farming and grow plants up to 3x faster. The technology was originally developed for growing food in space.",
         },
-        {
-          type: "quiz",
-          title: "Aeroponics Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "How much less water does aeroponics use compared to field farming?",
-              options: ["50%", "75%", "98%", "99.9%"],
+        { type: "quiz", title: "Aeroponics Quiz", passPercent: 70, questions: [
+          { question: "How much less water does aeroponics use compared to field farming?", options: ["50%", "75%", "98%", "99.9%"], answerIndex: 2 }
+        ] },
+      ],
     },
     {
       title: "Urban Farm Business Models",
@@ -213,72 +187,10 @@ export const extraCourse40: ExtraCourse = {
           type: "paragraph",
           text: "Premium urban-grown produce can sell for 2-3x the price of conventional farm produce because of freshness, local sourcing, and the story behind the food.",
         },
-        {
-          type: "quiz",
-          title: "Urban Farm Business Quiz",
-          passPercent: 70,
-          questions: [
-            {
-              question: "Why can urban-grown produce command premium prices?",
-              options: [
-                "It uses more pesticides",
-                "Freshness, local sourcing, and the story behind the food",
-                "It grows faster",
-                "It has more calories",
-              ],
+        { type: "quiz", title: "Urban Farm Business Quiz", passPercent: 70, questions: [
+          { question: "Why can urban-grown produce command premium prices?", options: ["It uses more pesticides", "Freshness, local sourcing, and the story behind the food", "It grows faster", "It has more calories"], answerIndex: 1 }
+        ] },
+      ],
     },
-    {
-      title: "Designing Your Urban Farm",
-      content: [
-        { type: "heading", text: "Putting It All Together" },
-        {
-          type: "paragraph",
-          text: "This final module guides you through designing your own urban farm — from site assessment to system selection, business planning to first harvest. You'll create a complete plan for your urban farming venture.",
-        },
-        {
-          type: "video",
-          url: "https://www.youtube.com/watch?v=YQ8MvaGO-AE",
-          caption: "Troubleshooting and tips.",
-        },
-        {
-          type: "list",
-          items: [
-            "Site assessment: space, light, water, power, zoning",
-            "System selection based on goals and budget",
-            "Startup cost estimation and financing",
-            "First crop selection and growing schedule",
-            "Marketing and customer acquisition plan",
-            "Scaling from hobby to full business",
-          ],
-        },
-        {
-          type: "code",
-          text: `Urban Farm Startup Budget Example:\n\nSmall Hydroponic Setup (100 sq ft):\n- Growing system: $500-2,000\n- Nutrients (6 months): $100-200\n- Lighting (LED): $300-800\n- Seeds/seedlings: $50-100\n- pH/EC meter: $50-150\n- Miscellaneous: $200-500\n\nTotal: $1,200-3,750\nExpected ROI: 6-12 months`,
-        },
-        {
-          type: "note",
-          tone: "info",
-          text: "Start small, prove the concept, then scale. A 100 sq ft hydroponic setup can generate $2,000-5,000/year in revenue.",
-        },
-        {
-          type: "quiz",
-          title: "Design Your Urban Farm",
-          passPercent: 70,
-          questions: [
-            {
-              question: "What is the recommended approach for starting an urban farm?",
-              options: [
-                "Invest everything at once",
-                "Start small, prove the concept, then scale",
-                "Wait for perfect conditions",
-                "Copy exactly what others are doing",
-              ],
-            {
-              question: "What is comparative advantage in agricultural trade?",
-              options: [
-                "Producing goods at lower opportunity cost than trading partners",
-                "Having more land than competitors",
-                "Lower labor costs",
-                "Government subsidies",
-              ],
+  ],
 };
