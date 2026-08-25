@@ -35,6 +35,11 @@ export const extraCourse35: ExtraCourse = {
           text: "Every AI tool — ChatGPT, Claude, Gemini, specialized agronomy AI — is only as good as the prompt you give it. A vague prompt like 'help with my crops' gets a vague answer. A structured prompt with soil data, location, crop type, and growth stage gets a precise recommendation.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=mHfMFzLJMQU",
+          caption: "Introduction and overview.",
+        },
+        {
           type: "paragraph",
           text: "The key insight from prompt engineering research is: 'The best prompt is not the longest. It is the one where every word is load-bearing.' Most farmers waste AI interactions by being too general. This course teaches you to be specific, structured, and effective.",
         },
@@ -87,6 +92,11 @@ export const extraCourse35: ExtraCourse = {
         {
           type: "paragraph",
           text: "Professional prompt engineers use a structured framework to extract maximum value from AI. The 9-Dimension Intent Framework covers: Task, Input, Output format, Constraints, Context, Audience, Memory/prior knowledge, Success criteria, and Examples.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=xFQVreJvaXs",
+          caption: "Hands-on demonstration.",
         },
         {
           type: "paragraph",
@@ -143,6 +153,11 @@ export const extraCourse35: ExtraCourse = {
           text: "Crop recommendation is one of the most powerful AI use cases in agriculture. The key is providing environmental parameters: soil NPK levels, pH, temperature range, rainfall, altitude, and sunlight hours. AI models like those in the AgroAI system use these features to recommend optimal crops.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=Qfz3j6QpXMQ",
+          caption: "Advanced techniques.",
+        },
+        {
           type: "paragraph",
           text: "A strong crop recommendation prompt includes: soil composition (N, P, K values), temperature range (min/max), humidity percentage, rainfall in mm, pH level, and sunlight hours. The more precise your data, the better the recommendation.",
         },
@@ -195,6 +210,11 @@ export const extraCourse35: ExtraCourse = {
         {
           type: "paragraph",
           text: "AI-powered plant disease detection uses image analysis and symptom description to identify problems. When using text-based AI, your prompt must describe symptoms precisely: leaf discoloration pattern, affected plant parts, progression timeline, and environmental conditions.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=YQ8MvaGO-AE",
+          caption: "Practical field application.",
         },
         {
           type: "paragraph",
@@ -251,6 +271,11 @@ export const extraCourse35: ExtraCourse = {
           text: "Soil analysis prompts should include raw test data and ask for specific interpretations. Instead of 'Is my soil good?', provide your lab results and ask: 'Interpret these soil test results for maize production. Identify deficiencies, excesses, and recommend amendments with exact application rates.'",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
+          caption: "Tools and equipment.",
+        },
+        {
           type: "paragraph",
           text: "The feature engineering approach from machine learning applies to prompts too. Include derived parameters: NPK ratios, organic matter percentage, cation exchange capacity (CEC), and micronutrient levels. AI can calculate optimal amendment blends when given complete data.",
         },
@@ -303,6 +328,11 @@ export const extraCourse35: ExtraCourse = {
         {
           type: "paragraph",
           text: "Advanced techniques include few-shot prompting (showing AI an example of the output you want), chain-of-thought prompting (asking AI to reason step by step), and role assignment (telling AI to act as an experienced agronomist). These dramatically improve response quality.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
+          caption: "Troubleshooting and tips.",
         },
         {
           type: "paragraph",

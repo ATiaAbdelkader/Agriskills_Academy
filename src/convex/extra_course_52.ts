@@ -36,6 +36,11 @@ export const extraCourse52: ExtraCourse = {
           text: "Why Farm Snails?\nSnail farming (heliculture) is one of the lowest-cost livestock operations:\n- Startup cost: $200-2,000\n- Feed cost: Minimal (vegetable waste, leaves)\n- Space: Small (can start in backyard)\n- Labor: Low (1-2 hours/day)\n- Climate: Most regions (tropical to temperate)\n- Market: Growing demand globally\n\nSnail Products:\n1. Meat: Premium protein ($15-40/kg)\n2. Eggs (ttiéelles): Delicacy ($50-100/kg)\n3. Shell: Calcium supplement, crafts\n4. Slime: Cosmetics ingredient ($100-500/kg)\n5. Manure: Organic fertilizer\n\nSpecies:\n- Giant African Snail (Achatina fulica): Fastest growing, most common\n- Helix pomatia (Burgundy snail): European escargot, premium price\n- Helix aspersa (Petit-gris): Small, high demand\n- Archachatina marginata: Large, meaty\n\nGlobal Market:\n- $1.5 billion industry\n- Leading producers: Nigeria, Ghana, China, France\n- Growing demand in US, Europe, Asia\n- Premium pricing for organic/free-range",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
+          caption: "Introduction and overview.",
+        },
+        {
           type: "paragraph",
           text: "Getting Started\nEquipment Needed:\n1. Enclosure: Mesh cage, greenhouse, or dedicated pen\n2. Substrate: Soil/leaf litter mix (5-10cm deep)\n3. Shelter: Coconut shells, tiles, or plastic hides\n4. Feeding trays: Shallow dishes\n5. Spray bottle: For humidity\n6. Thermometer/hygrometer\n7. Mesh/netting: predator protection\n\nSpace Requirements:\n- Starter (100 snails): 1-2m²\n- Small farm (1,000 snails): 5-10m²\n- Medium farm (10,000 snails): 50-100m²\n- Commercial (100,000+): 500m²+\n\nStartup Costs:\n- Starter kit: $200-500\n- Small farm: $1,000-5,000\n- Medium farm: $5,000-20,000\n- Commercial: $20,000-100,000\n\nClimate Requirements:\n- Temperature: 20-30°C (optimal)\n- Humidity: 70-90% RH\n- Rainfall: Adequate (or misting)\n- Shelter from direct sun\n- Protection from frost",
         },
@@ -51,6 +56,11 @@ export const extraCourse52: ExtraCourse = {
         {
           type: "paragraph",
           text: "Enclosure Design\n1. Indoor Pen (Best for control)\n   - Concrete or wooden enclosure\n   - 1m high walls with mesh top\n   - 10-50m² floor space\n   - Drainage system\n   - Misting system\n\n2. Greenhouse Pen\n   - Modified greenhouse structure\n   - Good temperature control\n   - Natural light\n   - Higher setup cost\n\n3. Outdoor Pen (Budget option)\n   - Fenced area with netting\n   - Natural vegetation\n   - Weather-dependent\n   - Predator risk higher\n\nSubstrate:\n- 5-10cm deep soil/leaf litter mix\n- 60% garden soil + 40% organic matter\n- Keep moist (not waterlogged)\n- Replace every 3-6 months\n- Add lime for calcium (egg production)\n\nShelter:\n- Coconut shells with entry hole\n- Terracotta tiles\n- PVC pipe sections\n- Plastic hides\n- Density: 1 shelter per 10-15 snails\n\nHumidity Management:\n- Misting: 2-3 times daily\n- Water features: Small shallow dishes\n- Wet burlap: draped over shelter\n- Automated misting: Timer-based\n- Target: 70-90% RH",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
+          caption: "Hands-on demonstration.",
         },
         {
           type: "paragraph",
@@ -70,6 +80,11 @@ export const extraCourse52: ExtraCourse = {
           text: "Snail Breeding Basics\nSnails are hermaphrodites (have both male and female organs) but need a partner to reproduce.\n\nBreeding Conditions:\n- Age: 6-12 months old\n- Size: 5-8cm shell diameter\n- Temperature: 20-25°C (optimal)\n- Humidity: 80-90%\n- Nutrition: Calcium-rich diet\n- Photoperiod: 12 hours light\n\nMating Behavior:\n- Courtship: 2-6 hours of circling\n- Mating:互换 sperm packets\n- Egg laying: 1-2 weeks after mating\n- Each snail lays 100-500 eggs per clutch\n- 2-4 clutches per year\n\nEgg Laying:\n- Snails dig 2-5cm holes in soil\n- Lay eggs in clusters (100-500)\n- Cover eggs with soil\n- Eggs: White, round, 3-5mm diameter\n- Incubation: 14-28 days (species dependent)\n\nHatchling Care:\n- Tiny snails emerge (2-3mm)\n- Very fragile, need high humidity\n- Feed finely ground vegetables\n- Separate from adults (predation risk)\n- Grow rapidly in first 3 months",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=NEFGxu2sVYc",
+          caption: "Advanced techniques.",
+        },
+        {
           type: "paragraph",
           text: "Hatchery Management\nEgg Collection:\n- Check soil weekly for egg clusters\n- Carefully dig up eggs\n- Place in incubation container\n- Maintain 80% humidity, 25°C\n- Do not turn or disturb eggs\n\nIncubation:\n- Container: Plastic tub with soil\n- Depth: 3-5cm moist soil\n- Cover: Mesh lid for ventilation\n- Temperature: 25-28°C\n- Duration: 14-28 days\n\nHatchling Rearing:\n- Container: Small plastic tubs\n- Substrate: 2-3cm moist soil\n- Feed: Finely chopped vegetables\n- Density: 50-100 per tub\n- Growth rate: 1mm per week\n- Transfer to main pen at 2-3cm\n\nSurvival Rate:\n- Egg to hatchling: 70-90%\n- Hatchling to juvenile: 50-70%\n- Juvenile to adult: 80-90%\n- Overall: 30-60% (improves with experience)\n\nBreeding Stock Selection:\n- Select largest, fastest-growing snails\n- Healthy shell (no cracks, good color)\n- Active feeding behavior\n- Maintain 1:1 ratio (hermaphrodites)\n- Replace breeding stock every 2-3 years",
         },
@@ -85,6 +100,11 @@ export const extraCourse52: ExtraCourse = {
         {
           type: "paragraph",
           text: "Snail Diet\nSnails are herbivores with specific nutritional needs:\n\nFeed Types:\n1. Green Vegetables (Primary)\n   - Lettuce, cabbage, kale, spinach\n   - Cassava leaves, sweet potato leaves\n   - Moringa leaves (excellent nutrition)\n   - Banana leaves and peels\n\n2. Fruits (Supplementary)\n   - Banana, papaya, mango\n   - Watermelon rinds\n   - Citrus peels (limited)\n\n3. Calcium Sources (Critical)\n   - Crushed eggshells\n   - Oyster shell powder\n   - Limestone powder\n   - Bone meal\n   - Charcoal\n\n4. Protein (Occasional)\n   - Fish meal (small amounts)\n   - Soybean meal\n   - Chicken feed (limited)\n\nFeeding Schedule:\n- Feed once daily (evening preferred)\n- Amount: 10-15% of body weight\n- Remove uneaten food after 24 hours\n- Always provide fresh water (shallow dish)\n- Calcium source available at all times\n\nNutritional Requirements:\n- Protein: 12-15% of diet\n- Calcium: Critical for shell growth\n- Moisture: High (vegetables provide this)\n- Vitamins: A, D, E\n- Avoid: Salt, processed foods, onions",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
+          caption: "Practical field application.",
         },
         {
           type: "paragraph",
@@ -104,6 +124,11 @@ export const extraCourse52: ExtraCourse = {
           text: "Harvesting Methods\nWhen to Harvest:\n- Size: 5-8cm shell diameter\n- Age: 6-8 months from hatching\n- Weight: 30-50g per snail\n\nHarvesting:\n1. Selective Harvest: Pick largest snails, leave breeders\n2. Complete Harvest: Collect all market-size snails\n3. Timing: Early morning when snails are active\n4. Method: Hand-pick from surfaces and leaves\n\nPre-Harvest Preparation (Purging):\n- Stop feeding 3-5 days before harvest\n- Snails purge their digestive system\n- Results in cleaner, better-tasting meat\n- Provide clean water during purge\n- Keep in clean, empty container\n\nPost-Harvest:\n- Sort by size\n- Weigh and count\n- Process immediately OR\n- Store live in cool, humid conditions (7-14 days)\n- Live storage: 10-15°C, 80% humidity\n- Do not refrigerate below 5°C (kills snails)",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
+          caption: "Tools and equipment.",
+        },
+        {
           type: "paragraph",
           text: "Processing & Products\n1. Fresh Snail Meat\n   - Remove from shell with fork/needle\n   - Wash thoroughly (3-4 times)\   - Cook or freeze\n   - Fresh shelf life: 2-3 days\n   - Frozen: 6-12 months\n\n2. Processed Snail Products\n   - Canned escargot: $15-30/can\n   - Frozen prepared: $20-40/kg\n   - Dried snail: $30-60/kg\n   - Snail paste/pâté: $25-50/kg\n\n3. Snail Eggs (ttiéelles)\n   - Delicacy in West Africa\n   - Price: $50-100/kg\n   - Harvest from soil before hatching\n   - Clean, sort, package\n\n4. Snail Slime\n   - Extract using salt/vinegar method\n   - Filter and purify\n   - Cosmetics ingredient\n   - Price: $100-500/kg\n\n5. Snail Shell\n   - Calcium supplement\n   - Craft material\n   - Animal feed additive\n   - Price: $5-15/kg\n\nMarketing:\n- Restaurants: Fresh/processed meat\n- Supermarkets: Packaged products\n- Cosmetics companies: Slime\n- Online: Dried products, supplements\n- Export: Live snails, processed",
         },
@@ -119,6 +144,11 @@ export const extraCourse52: ExtraCourse = {
         {
           type: "paragraph",
           text: "Business Models\n1. Fresh Snail Sales\n   - Sell live or fresh meat\n   - Local restaurants and markets\n   - Revenue: $10-20/kg live, $15-40/kg meat\n   - Low processing requirements\n\n2. Processed Products\n   - Canned, frozen, dried\n   - Higher margin, wider market\n   - Revenue: $30-60/kg\n   - Requires processing equipment\n\n3. Premium Products\n   - Escargot (French style)\n   - Snail eggs\n   - Snail slime cosmetics\n   - Revenue: $50-500/kg\n   - Niche market, high margin\n\n4. Breeding Stock Sales\n   - Sell breeding stock to other farmers\n   - Revenue: $5-15/snail\n   - Recurring income\n   - Knowledge transfer included\n\n5. Snail Farm Tours\n   - Educational tourism\n   - Revenue: $20-50/visitor\n   - Good marketing channel\n   - Seasonal income\n\nRevenue Potential:\n- Small farm (1,000 snails): $5,000-15,000/year\n- Medium farm (10,000): $20,000-80,000/year\n- Commercial (100,000+): $100,000-500,000/year",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
+          caption: "Troubleshooting and tips.",
         },
         {
           type: "paragraph",

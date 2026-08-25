@@ -36,6 +36,11 @@ export const extraCourse38: ExtraCourse = {
           text: "Animal nutrition is the science of feeding livestock to meet their physiological needs for maintenance, growth, reproduction, and production. Understanding nutrient requirements is the foundation of profitable livestock farming.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
+          caption: "Introduction and overview.",
+        },
+        {
           type: "list",
           items: [
             "Macronutrients: carbohydrates, proteins, and fats",
@@ -80,6 +85,11 @@ export const extraCourse38: ExtraCourse = {
         {
           type: "paragraph",
           text: "Feed quality directly impacts animal health and productivity. Learning to assess, source, and store feed ingredients is essential for every livestock farmer.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
+          caption: "Hands-on demonstration.",
         },
         {
           type: "list",
@@ -127,6 +137,11 @@ export const extraCourse38: ExtraCourse = {
         {
           type: "paragraph",
           text: "Feed formulation is the process of combining ingredients in the right proportions to meet an animal's nutritional requirements at the lowest cost. This is where economics meets nutrition science.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=mHfMFzLJMQU",
+          caption: "Advanced techniques.",
         },
         {
           type: "list",
@@ -178,6 +193,11 @@ export const extraCourse38: ExtraCourse = {
         {
           type: "paragraph",
           text: "Good pasture management is the most cost-effective way to feed ruminant livestock. Proper grazing systems improve pasture productivity, soil health, and animal performance while reducing feed costs.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=xFQVreJvaXs",
+          caption: "Practical field application.",
         },
         {
           type: "list",
@@ -232,6 +252,11 @@ export const extraCourse38: ExtraCourse = {
           text: "Different livestock species have vastly different digestive systems and nutritional needs. This module covers practical feeding programs for the four most common farm animals.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
+          caption: "Tools and equipment.",
+        },
+        {
           type: "list",
           items: [
             "Cattle: rumen nutrition, creep feeding, finishing diets",
@@ -281,6 +306,11 @@ export const extraCourse38: ExtraCourse = {
         {
           type: "paragraph",
           text: "Feed typically represents 60-70% of livestock production costs. Optimizing feed efficiency and cost is the single most impactful way to improve farm profitability.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=YQ8MvaGO-AE",
+          caption: "Troubleshooting and tips.",
         },
         {
           type: "list",

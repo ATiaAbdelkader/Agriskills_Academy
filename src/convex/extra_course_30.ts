@@ -35,6 +35,11 @@ export const extraCourse30: ExtraCourse = {
           text: "The Internet of Things (IoT) is revolutionizing agriculture by enabling real-time monitoring of soil, weather, and crop conditions. IoT sensor networks allow farmers to make data-driven decisions instead of relying on intuition alone.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=1BIHIB3fRCo",
+          caption: "Introduction and overview.",
+        },
+        {
           type: "paragraph",
           text: "Key concepts include: sensor nodes, gateway devices, cloud connectivity, and data visualization. An IoT agriculture system typically consists of field-deployed sensors that measure soil and environmental parameters, communicate wirelessly to a gateway, which forwards data to a cloud platform for analysis and dashboard display.",
         },
@@ -82,6 +87,11 @@ export const extraCourse30: ExtraCourse = {
         {
           type: "paragraph",
           text: "Soil sensors come in many varieties, each designed to measure specific parameters critical for crop growth. Understanding sensor types is essential for building an effective monitoring system. The main categories include chemical sensors (pH, EC, NPK), physical sensors (moisture, temperature, compaction), and biological sensors (organic carbon, microbial activity).",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=xFQVreJvaXs",
+          caption: "Hands-on demonstration.",
         },
         {
           type: "paragraph",
@@ -136,6 +146,11 @@ export const extraCourse30: ExtraCourse = {
         {
           type: "paragraph",
           text: "Modbus is the industry-standard communication protocol for industrial and agricultural sensors. It uses a master-slave architecture where a central controller (master) queries field devices (slaves) for sensor readings. Modbus RTU operates over RS-485 serial connections, making it ideal for long-distance field wiring.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=hGGCzJKk9NE",
+          caption: "Advanced techniques.",
         },
         {
           type: "paragraph",
@@ -197,6 +212,11 @@ export const extraCourse30: ExtraCourse = {
           text: "Raw sensor data must be collected, validated, cleaned, and stored in a structured format before it can be used for analysis. A robust data pipeline handles sensor drift detection, outlier filtering, missing data interpolation, and timestamp alignment. The AgroAI system uses PostgreSQL as its time-series data store.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=RtaHCn2aF_4",
+          caption: "Practical field application.",
+        },
+        {
           type: "paragraph",
           text: "Data quality is a major challenge in field-deployed sensors. Environmental factors like temperature extremes, moisture ingress, and power fluctuations can cause sensor readings to drift or produce anomalous values. Statistical methods like Z-score filtering, rolling median smoothing, and interquartile range (IQR) detection help identify and handle bad data points.",
         },
@@ -256,6 +276,11 @@ export const extraCourse30: ExtraCourse = {
           text: "Real-time dashboards transform raw sensor data into actionable insights for farmers. Effective dashboards show current soil conditions, historical trends, threshold alerts, and spatial maps of field variability. The AgroAI system includes a real-time dashboard that displays live sensor readings alongside weather data.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
+          caption: "Tools and equipment.",
+        },
+        {
           type: "paragraph",
           text: "Key dashboard components include: gauge charts for current readings (NPK, pH, moisture), line charts for historical trends, heat maps for spatial soil variability, and alert panels for threshold violations. Time-series visualization helps farmers identify patterns — seasonal nutrient depletion, moisture stress periods, and optimal planting windows.",
         },
@@ -308,6 +333,11 @@ export const extraCourse30: ExtraCourse = {
         {
           type: "paragraph",
           text: "Deploying IoT sensor networks in the field requires careful planning around sensor placement, power supply, connectivity, and weatherproofing. Sensor locations should represent the spatial variability of the field — avoid placing all sensors in the best or worst spot. Grid-based or zone-based placement strategies ensure representative coverage.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=Qfz3j6QpXMQ",
+          caption: "Troubleshooting and tips.",
         },
         {
           type: "paragraph",

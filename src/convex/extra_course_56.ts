@@ -36,6 +36,11 @@ export const extraCourse56: ExtraCourse = {
           text: "Why Dairy Processing?\nDairy processing transforms raw milk into high-value products:\n\nValue Addition:\n- Raw milk: $0.50-1.00/liter\n- Pasteurized milk: $1.00-2.00/liter\n- Yogurt: $3-8/kg\n- Cheese: $10-50/kg\n- Artisan cheese: $30-100/kg\n- Butter: $8-20/kg\n- Ice cream: $5-15/kg\n\nThe Farm-to-Table Opportunity:\n- Own the entire value chain\n- Higher margins than commodity milk\n- Direct customer relationships\n- Premium pricing for artisan products\n- Year-round income (vs seasonal production)\n\nDairy Products:\n1. Fluid Milk: Pasturized, flavored, raw (where legal)\n2. Yogurt: Set, stirred, Greek, drinkable\n3. Cheese: Fresh, soft, semi-hard, hard, blue\n4. Butter: Salted, unsalted, cultured, clarified\n5. Ice Cream: Premium, gelato, sorbet\n6. Whey Products: Protein powder, ricotta\n7. Fermented: Kefir, buttermilk, sour cream\n\nGlobal Dairy Market:\n- $800+ billion industry\n- Growing 3-4% annually\n- Strong demand for artisan/premium products\n- Plant-based alternatives creating niche opportunities",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
+          caption: "Introduction and overview.",
+        },
+        {
           type: "paragraph",
           text: "Getting Started in Dairy Processing\nEquipment Needed (Basic):\n1. Pasteurizer: Pot-in-pot or commercial ($200-5,000)\n2. Thermometer: Digital, accurate to 0.5°C ($20-50)\n3. Stainless steel pots: Various sizes ($100-300)\n4. Cheese mold and press: For cheese ($50-200)\n5. Cheese cloth and muslin: For straining ($10-20)\n6. Cultures: Mesophilic, thermophilic, rennet ($30-100)\n7. pH meter: Essential for quality control ($100-300)\n8. Scale: Accurate to 1g ($30-50)\n9. Aging space: Cool, humid area\n\nStartup Costs:\n- Home kitchen: $500-2,000\n- Small commercial: $10,000-50,000\n- Artisan creamery: $50,000-200,000\n- Commercial facility: $200,000-1,000,000+\n\nRegulations:\n- Food safety certification (HACCP)\n- Dairy license/permit\n- Inspection requirements\n- Labeling regulations\n- Milk source requirements\n\nMilk Sources:\n- Own herd (cows, goats, sheep)\n- Local dairy farms\n- Milk cooperatives\n- Organic suppliers",
         },
@@ -51,6 +56,11 @@ export const extraCourse56: ExtraCourse = {
         {
           type: "paragraph",
           text: "Milk Composition\nCow's Milk (Average):\n- Water: 87%\n- Fat: 3.5-4.5%\n- Protein: 3.2-3.5%\n- Lactose: 4.6-4.8%\n- Minerals: 0.7%\n- Vitamins: A, D, B12, riboflavin\n\nMilk Quality Factors:\n- Bacteria count: <100,000 CFU/mL (fresh)\n- Somatic cell count: <200,000/mL\n- Temperature: Cool to 4°C within 2 hours\n- Cleanliness: Critical for quality\n\nFat Content Varieties:\n- Whole milk: 3.25-4%\n- Reduced fat: 2%\n- Low fat: 1%\n- Skim: <0.5%\n\nFor Cheese Making:\n- Higher fat = creamier cheese\n- Cow: 3.5-4% fat\n- Goat: 3.5-4.5% fat\n- Sheep: 6-8% fat (richest)\n- Buffalo: 7-8% fat\n\nMilk Testing:\n- Fat test: Gerber method or electronic\n- Protein test: Kjeldahl or infrared\n- Bacteria count: Plate count or electronic\n- Antibiotic test: ELISA\n- Freezing point: Detects adulteration",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
+          caption: "Hands-on demonstration.",
         },
         {
           type: "paragraph",
@@ -70,6 +80,11 @@ export const extraCourse56: ExtraCourse = {
           text: "Cheese Making Fundamentals\nThe Basic Process:\n1. Warm milk to target temperature (30-37°C)\n2. Add starter culture (mesophilic or thermophilic)\n3. Add rennet (liquid or tablets)\n4. Wait for curd formation (30-60 minutes)\n5. Cut curds (size affects cheese type)\n6. Cook curds (if needed)\n7. Drain whey\n8. Press curds (if needed)\n9. Salt (dry or brine)\n10. Age (if needed)\n\nCheese Types by Moisture:\n- Fresh: 60-80% moisture (mozzarella, ricotta, goat cheese)\n- Soft-ripened: 50-60% (brie, camembert)\n- Semi-hard: 40-50% (cheddar, gouda)\n- Hard: 30-40% (parmesan, manchego)\n- Blue: 40-50% (roquefort, gorgonzola)\n\nCheese Yield:\n- 10 liters milk → 1 kg fresh cheese\n- 10 liters milk → 1 kg semi-hard cheese\n- 10 liters milk → 0.8 kg hard cheese\n- Fat content affects yield\n\nStarter Cultures:\n- Mesophilic: 20-35°C (cheddar, goat cheese)\n- Thermophilic: 38-45°C (mozzarella, parmesan)\n- Propionic: For Swiss-style (eyes)",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=NEFGxu2sVYc",
+          caption: "Advanced techniques.",
+        },
+        {
           type: "paragraph",
           text: "Cheese Recipes\nFresh Goat Cheese (Chevre):\n1. Heat 10L goat milk to 22°C\n2. Add mesophilic culture, stir gently\n3. Add rennet (1/4 tsp), stir, cover\n4. Let set 12 hours (no cutting)\n5. Ladle into cheesecloth-lined molds\n6. Drain 12-24 hours\n7. Unmold, salt lightly\n8. Eat fresh or age 1 week\n\nSimple Cheddar:\n1. Heat 20L cow milk to 31°C\n2. Add mesophilic culture, ripen 45 min\n3. Add rennet, set 45 min\n4. Cut into 1cm cubes\n5. Cook to 38°C over 30 min (stir)\n6. Drain whey, stack curds (cheddaring)\n7. Mill, salt (2% by weight)\n8. Press at 20kg for 24 hours\n9. Wrap, age at 10°C for 2-12 months\n\nMozzarella:\n1. Heat 10L milk to 33°C\n2. Add thermophilic culture + rennet\n3. Set 45 min, cut into 2cm cubes\n4. Cook to 42°C, hold 30 min\n5. Drain whey, heat curds in hot water (75°C)\n6. Stretch and pull like taffy\n7. Form into balls\n8. Store in brine or whey\n9. Eat within 1 week",
         },
@@ -85,6 +100,11 @@ export const extraCourse56: ExtraCourse = {
         {
           type: "paragraph",
           text: "Yogurt Making\nBasic Yogurt:\n1. Heat 4L milk to 85°C (hold 5 minutes)\n   - Denatures proteins for thicker texture\n2. Cool to 43-46°C\n3. Add 2-4 tablespoons live culture\n4. Incubate at 43°C for 6-12 hours\n5. Refrigerate to stop fermentation\n6. Flavor or eat plain\n\nYogurt Types:\n- Set Yogurt: Fermented in final container\n- Stirred Yogurt: Fermented in bulk, stirred\n- Strained (Greek): Remove whey for thickness\n- Drinkable: Thinner consistency\n- Frozen: Yogurt ice cream\n\nGreek Yogurt:\n- Regular yogurt strained through cheesecloth\n- Remove 50-70% whey\n- 2-3x protein of regular yogurt\n- Thicker, creamier texture\n- Premium pricing ($8-15/kg)\n\nKefir:\n- Fermented milk drink\n- Kefir grains (symbiotic culture)\n- Ferment 12-24 hours at room temperature\n- Tangy, slightly effervescent\n- Probiotic-rich\n\nOther Fermented Dairy:\n- Buttermilk: Cultured, thick\n- Sour cream: Cultured cream\n- Crème fraîche: Cultured heavy cream\n- Labneh: Strained yogurt (Middle Eastern)",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
+          caption: "Practical field application.",
         },
         {
           type: "paragraph",
@@ -104,6 +124,11 @@ export const extraCourse56: ExtraCourse = {
           text: "Butter Making\nChurning Butter:\n1. Start with heavy cream (35-40% fat)\n2. Warm to 15-18°C (room temperature)\n3. Churn: 20-30 minutes (or shake in jar)\n4. Butter separates from buttermilk\n5. Wash butter with cold water (3-4 times)\n6. Knead to remove remaining buttermilk\n7. Salt if desired (1-2% by weight)\n8. Shape and refrigerate\n\nButter Varieties:\n- Unsalted: Pure cream flavor\n- Salted: Preserved, longer shelf life\n- Cultured: Made from ripened cream (richer flavor)\n- Clarified/Ghee: Milk solids removed (high smoke point)\n- Compound: Mixed with herbs, garlic, etc.\n\nButter Yield:\n- 4L cream → 1 kg butter\n- Buttermilk is a byproduct (use for baking)\n\nButter Pricing:\n- Homemade: $15-25/kg\n- Artisan: $20-40/kg\n- Premium/cultured: $30-60/kg\n- Flavored: $25-50/kg",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
+          caption: "Tools and equipment.",
+        },
+        {
           type: "paragraph",
           text: "Ice Cream Making\nBasic Ice Cream Recipe:\n1. Heat 2L cream + 1L milk + sugar\n2. Add stabilizers (optional: guar gum)\n3. Temper 4 egg yolks into hot mixture\n4. Cook to 82°C (coating back of spoon)\n5. Strain and cool rapidly\n6. Add flavors (vanilla, chocolate, fruit)\n7. Age in fridge 4-12 hours\n8. Churn in ice cream maker\n9. Freeze at -18°C\n\nIce Cream Styles:\n- American: 10-16% fat, light and fluffy\n- French (Custard): Egg-based, rich and creamy\n- Italian (Gelato): Less fat, more dense\n- Sorbet: Dairy-free, fruit-based\n\nValue-Added Dairy Products:\n1. Flavored Milk: Chocolate, strawberry\n2. Cream Cheese: Soft, spreadable\n3. Sour Cream: Cultured cream\n4. Ghee: Clarified butter\n5. Whey Protein: From cheese making waste\n6. Milk Powder: Dehydrated milk\n\nPackaging:\n- Glass jars (premium look)\n- Recyclable plastic\n- Paper cartons (milk)\n- Labels with: ingredients, date, farm name\n- UPC codes for retail",
         },
@@ -119,6 +144,11 @@ export const extraCourse56: ExtraCourse = {
         {
           type: "paragraph",
           text: "Dairy Safety Standards\nCritical Control Points (HACCP):\n1. Raw milk receiving: Test temperature, bacteria\n2. Pasteurization: Verify time/temperature\n3. Cooling: Rapid cooling post-pasteurization\n4. Fermentation: Monitor temperature and pH\n5. Packaging: Clean, sealed containers\n6. Storage: Proper temperature\n7. Distribution: Cold chain maintained\n\nTesting Requirements:\n- Bacteria count: Before and after pasteurization\n- Somatic cell count: Animal health indicator\n- Antibiotic residue: Zero tolerance\n- pH monitoring: Fermentation control\n- Temperature logging: Continuous\n\nRecord Keeping:\n- Batch logs: Every production run\n- Temperature logs: Continuous\n- Cleaning logs: Daily/weekly\n- Supplier verification\n- Customer complaints\n\nAllergen Management:\n- Milk is a major allergen\n- Label all dairy products clearly\n- Prevent cross-contamination\n- Train staff on allergen protocols",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
+          caption: "Troubleshooting and tips.",
         },
         {
           type: "paragraph",

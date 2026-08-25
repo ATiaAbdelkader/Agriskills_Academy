@@ -36,6 +36,11 @@ export const extraCourse39: ExtraCourse = {
           text: "Agriculture is both a contributor to and a victim of climate change. The sector accounts for 10-12% of global greenhouse gas emissions, while simultaneously being one of the most vulnerable industries to shifting weather patterns.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
+          caption: "Introduction and overview.",
+        },
+        {
           type: "list",
           items: [
             "How rising temperatures affect crop yields",
@@ -83,6 +88,11 @@ export const extraCourse39: ExtraCourse = {
           text: "Carbon farming involves practices that sequester atmospheric carbon dioxide into the soil. Healthy soils with high organic carbon are more fertile, hold more water, and produce better crops — making carbon farming both an environmental and economic strategy.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
+          caption: "Hands-on demonstration.",
+        },
+        {
           type: "list",
           items: [
             "No-till and reduced tillage practices",
@@ -128,6 +138,11 @@ export const extraCourse39: ExtraCourse = {
         {
           type: "paragraph",
           text: "Climate-resilient crop varieties are bred or selected to withstand drought, heat, flooding, and disease pressure. Selecting the right varieties is the first line of defense against climate impacts.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=mHfMFzLJMQU",
+          caption: "Advanced techniques.",
         },
         {
           type: "list",
@@ -182,6 +197,11 @@ export const extraCourse39: ExtraCourse = {
           text: "Water scarcity is projected to become the defining challenge for agriculture in the coming decades. Climate-smart water management combines efficiency, conservation, and diversification of water sources.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=xFQVreJvaXs",
+          caption: "Practical field application.",
+        },
+        {
           type: "list",
           items: [
             "Deficit irrigation strategies",
@@ -227,6 +247,11 @@ export const extraCourse39: ExtraCourse = {
         {
           type: "paragraph",
           text: "Beyond carbon sequestration, farms can directly reduce their greenhouse gas emissions through efficiency improvements, renewable energy adoption, and better management of methane and nitrous oxide sources.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
+          caption: "Tools and equipment.",
         },
         {
           type: "list",
@@ -279,6 +304,11 @@ export const extraCourse39: ExtraCourse = {
         {
           type: "paragraph",
           text: "Climate-smart agriculture isn't just about individual practices — it's about designing resilient whole-farm systems that can absorb climate shocks while maintaining productivity and profitability.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=YQ8MvaGO-AE",
+          caption: "Troubleshooting and tips.",
         },
         {
           type: "list",

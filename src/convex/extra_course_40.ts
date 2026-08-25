@@ -36,6 +36,11 @@ export const extraCourse40: ExtraCourse = {
           text: "Urban farming brings food production into cities — rooftops, balconies, warehouses, and unused lots. It reduces food miles, creates green jobs, and provides fresh produce to communities that lack access to quality food.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
+          caption: "Introduction and overview.",
+        },
+        {
           type: "list",
           items: [
             "Types of urban farming: container, rooftop, vertical, aquaponic",
@@ -87,6 +92,11 @@ export const extraCourse40: ExtraCourse = {
           text: "Hydroponics grows plants in nutrient-rich water solutions instead of soil. This technique uses 90% less water than field farming, produces higher yields per square meter, and can be deployed anywhere with electricity and water.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
+          caption: "Hands-on demonstration.",
+        },
+        {
           type: "list",
           items: [
             "Deep Water Culture (DWC) — simplest system",
@@ -132,6 +142,11 @@ export const extraCourse40: ExtraCourse = {
         {
           type: "paragraph",
           text: "Vertical farming stacks growing layers on top of each other, controlled by LED lighting and automated systems. Container farms repurpose shipping containers as self-contained growing environments.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=mHfMFzLJMQU",
+          caption: "Advanced techniques.",
         },
         {
           type: "list",
@@ -186,6 +201,11 @@ export const extraCourse40: ExtraCourse = {
           text: "Aeroponics suspends plant roots in air and mists them with nutrient solution. It uses even less water than hydroponics and produces faster growth. Combined with AI monitoring, it represents the cutting edge of urban farming.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=xFQVreJvaXs",
+          caption: "Practical field application.",
+        },
+        {
           type: "list",
           items: [
             "Aeroponic systems: tower gardens, air-dome designs",
@@ -231,6 +251,11 @@ export const extraCourse40: ExtraCourse = {
         {
           type: "paragraph",
           text: "A successful urban farm needs a solid business model. From direct-to-consumer sales to restaurant supply contracts, there are many revenue streams available to urban producers.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
+          caption: "Tools and equipment.",
         },
         {
           type: "list",
@@ -284,6 +309,11 @@ export const extraCourse40: ExtraCourse = {
         {
           type: "paragraph",
           text: "This final module guides you through designing your own urban farm — from site assessment to system selection, business planning to first harvest. You'll create a complete plan for your urban farming venture.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=YQ8MvaGO-AE",
+          caption: "Troubleshooting and tips.",
         },
         {
           type: "list",

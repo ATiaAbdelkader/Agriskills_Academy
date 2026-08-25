@@ -35,6 +35,11 @@ export const extraCourse36: ExtraCourse = {
           text: "Agricultural drones (UAVs) are unmanned aerial vehicles designed for farm operations. They range from small multi-rotor drones for scouting to large fixed-wing platforms for mapping hundreds of hectares in a single flight. Drones bridge the gap between satellite imagery and ground-level observation.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
+          caption: "Introduction and overview.",
+        },
+        {
           type: "paragraph",
           text: "Key applications include: crop health monitoring via NDVI (Normalized Difference Vegetation Index), precision spraying of pesticides and fertilizers, field boundary mapping, irrigation management, livestock monitoring, and post-harvest damage assessment.",
         },
@@ -87,6 +92,11 @@ export const extraCourse36: ExtraCourse = {
         {
           type: "paragraph",
           text: "Multi-rotor drones (quadcopters, hexacopters) are ideal for precision spraying and targeted scouting. They hover in place, fly slowly, and carry spray payloads. Fixed-wing drones cover large areas quickly — up to 400 hectares per flight — making them perfect for field mapping and NDVI surveys.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=xFQVreJvaXs",
+          caption: "Hands-on demonstration.",
         },
         {
           type: "paragraph",
@@ -143,6 +153,11 @@ export const extraCourse36: ExtraCourse = {
           text: "Safe drone operations require flight planning software that maps field boundaries, calculates optimal flight paths, sets altitude and overlap parameters, and accounts for airspace restrictions. Popular apps include DJI Ground Station, Pix4Dcapture, and DroneDeploy.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=Qfz3j6QpXMQ",
+          caption: "Advanced techniques.",
+        },
+        {
           type: "paragraph",
           text: "Agricultural drone regulations vary by country but generally require: pilot certification, drone registration, operational limits (visual line of sight, maximum altitude), insurance, and sometimes agricultural spraying permits. Always check local aviation authority rules before flying.",
         },
@@ -195,6 +210,11 @@ export const extraCourse36: ExtraCourse = {
         {
           type: "paragraph",
           text: "NDVI (Normalized Difference Vegetation Index) is the most widely used remote sensing metric for crop health. It measures the difference between near-infrared (which healthy vegetation reflects strongly) and red light (which healthy vegetation absorbs). NDVI values range from -1 to +1, with healthy crops typically above 0.6.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=mHfMFzLJMQU",
+          caption: "Practical field application.",
         },
         {
           type: "paragraph",
@@ -251,6 +271,11 @@ export const extraCourse36: ExtraCourse = {
           text: "Agricultural spray drones can reduce pesticide use by 30-50% compared to blanket application. They target only affected areas identified by scouting or NDVI maps, apply precise doses, and operate at heights that ensure uniform coverage with minimal drift.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
+          caption: "Tools and equipment.",
+        },
+        {
           type: "paragraph",
           text: "Key spray parameters: flight speed (4-8 km/h for fine droplets), height above canopy (2-3 meters), nozzle type (deflector or fan), droplet size (150-300 microns), and swath width (3-8 meters depending on rotor configuration).",
         },
@@ -303,6 +328,11 @@ export const extraCourse36: ExtraCourse = {
         {
           type: "paragraph",
           text: "Raw drone data is useless without processing. Orthomosaic stitching combines hundreds of images into seamless field maps. Point cloud generation creates 3D terrain models. Plant counting algorithms estimate stand counts and detect gaps.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=YQ8MvaGO-AE",
+          caption: "Troubleshooting and tips.",
         },
         {
           type: "paragraph",

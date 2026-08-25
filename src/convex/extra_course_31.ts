@@ -35,6 +35,11 @@ export const extraCourse31: ExtraCourse = {
           text: "Crop recommendation is one of the most impactful applications of AI in agriculture. By analyzing soil nutrients (NPK), pH, moisture, electrical conductivity, temperature, humidity, rainfall, and geographic features, ML models can predict which crops will thrive in a given field condition.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=kPT3tPJ_pSg",
+          caption: "Introduction and overview.",
+        },
+        {
           type: "paragraph",
           text: "The AgroAI Crop Recommendation Engine uses a multi-model approach: baseline classifiers (Random Forest, XGBoost, SVM), neural networks, and stacked ensembles. It processes both sensor data and weather data along with geographic features to make recommendations.",
         },
@@ -97,6 +102,11 @@ export const extraCourse31: ExtraCourse = {
         {
           type: "paragraph",
           text: "Feature engineering transforms raw sensor and weather data into informative inputs for ML models. The AgroAI system creates 8 agronomic interaction features: N×P, N×K, P×K (NPK cross-products), temperature×moisture, temperature×humidity, rainfall×humidity, pH×EC, and moisture-rain ratio.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=UWgK1JHiXUw",
+          caption: "Hands-on demonstration.",
         },
         {
           type: "paragraph",
@@ -163,6 +173,11 @@ export const extraCourse31: ExtraCourse = {
           text: "The AgroAI system trains multiple model families and selects the best performer. Baseline models include Random Forest, XGBoost, Support Vector Machines, and K-Nearest Neighbors. A neural network provides a deep learning alternative. Model comparison uses macro-F1 score as the primary metric.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=YQ8MvaGO-AE",
+          caption: "Advanced techniques.",
+        },
+        {
           type: "paragraph",
           text: "Hyperparameter tuning uses Optuna with 30 trials and 3-fold cross-validation. The system enforces anti-overfitting gates: the training-validation accuracy gap must be ≤6%, and the validation-test gap must be ≤4%.",
         },
@@ -222,6 +237,11 @@ export const extraCourse31: ExtraCourse = {
           text: "Ensemble methods combine multiple models to produce better predictions than any single model. The AgroAI system uses stacking (meta-learner on base model predictions) and hierarchical classification (predict crop family first, then specific crop).",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=6kDvPgOkTXY",
+          caption: "Practical field application.",
+        },
+        {
           type: "paragraph",
           text: "The stacking architecture uses Random Forest, XGBoost, and SVM as base learners, with a logistic regression meta-learner on top. Stacking is adopted only if it improves validation accuracy by at least 0.5% over the best base model.",
         },
@@ -279,6 +299,11 @@ export const extraCourse31: ExtraCourse = {
         {
           type: "paragraph",
           text: "Out-of-distribution (OOD) detection identifies when input data falls outside the model's training distribution. In agriculture, this happens when a farmer queries conditions from a region the model was never trained on, or when sensor malfunctions produce impossible readings.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=mHfMFzLJMQU",
+          caption: "Tools and equipment.",
         },
         {
           type: "paragraph",
@@ -343,6 +368,11 @@ export const extraCourse31: ExtraCourse = {
         {
           type: "paragraph",
           text: "Deploying ML models in production agriculture requires handling real-time sensor input, model versioning, performance monitoring, and graceful degradation. The AgroAI system exposes the crop recommendation model via a FastAPI endpoint behind an API gateway.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
+          caption: "Troubleshooting and tips.",
         },
         {
           type: "paragraph",

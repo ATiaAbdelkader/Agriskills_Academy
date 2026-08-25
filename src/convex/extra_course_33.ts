@@ -31,6 +31,11 @@ export const extraCourse33: ExtraCourse = {
       title: "Introduction to Smart Agriculture Systems",
       content: [
         { type: "paragraph", text: "Smart agriculture systems integrate multiple technologies — IoT sensors, machine learning, cloud computing, and mobile applications — into a cohesive ecosystem. The AgroAI framework demonstrates this with 8 interconnected modules." },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=4Q8QBiDJiYc",
+          caption: "Introduction and overview.",
+        },
         { type: "paragraph", text: "A well-designed system must handle: real-time data ingestion from field sensors, asynchronous ML model inference, user authentication, cross-platform mobile access, and reliable cloud deployment." },
         { type: "paragraph", text: "Microservice architecture offers: independent deployment (update disease detector without touching sensors), technology flexibility (Python for ML, Flutter for mobile, PostgreSQL for data), fault isolation, and horizontal scaling." },
         { type: "quiz", title: "Smart Agriculture Systems", passPercent: 60, questions: [
@@ -45,6 +50,11 @@ export const extraCourse33: ExtraCourse = {
       title: "Microservice Design Patterns",
       content: [
         { type: "paragraph", text: "The AgroAI system implements key patterns: API Gateway (centralized request routing), Circuit Breaker (fault tolerance), Event-Driven Communication (async data flow), and Database-per-service (preventing tight coupling)." },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=bD5tx8uLULQ",
+          caption: "Hands-on demonstration.",
+        },
         { type: "paragraph", text: "The API Gateway centralizes cross-cutting concerns: authentication, rate limiting, request routing, and response caching. It routes requests to the appropriate backend service." },
         { type: "paragraph", text: "Database-per-service gives each microservice its own database. AgroSensor uses PostgreSQL for time-series data, Auth uses PostgreSQL for user credentials, and ML services use file-based model storage. Services communicate through APIs, not shared databases." },
         { type: "quiz", title: "Microservice Patterns", passPercent: 60, questions: [
@@ -59,6 +69,11 @@ export const extraCourse33: ExtraCourse = {
       title: "Authentication & Security",
       content: [
         { type: "paragraph", text: "The AgroAI Auth microservice implements JWT (JSON Web Token) authentication with PostgreSQL-backed user management. JWT tokens provide stateless authentication, reducing database lookups on every request." },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=uSt3dnHv_No",
+          caption: "Advanced techniques.",
+        },
         { type: "paragraph", text: "Security best practices: HTTPS everywhere, role-based access control (farmers see their data, admins see all), API key management for IoT devices, and input validation." },
         { type: "paragraph", text: "The auth flow: (1) Register with email/password, (2) Password hashed with bcrypt, (3) On login, verify credentials and issue JWT, (4) JWT contains user ID and role, (5) Subsequent requests include JWT in Authorization header, (6) API Gateway validates JWT before routing." },
         { type: "quiz", title: "Authentication & Security", passPercent: 60, questions: [
@@ -73,6 +88,11 @@ export const extraCourse33: ExtraCourse = {
       title: "Cloud Deployment & DevOps",
       content: [
         { type: "paragraph", text: "Deploying agriculture systems to the cloud requires reliable infrastructure. The AgroAI system deploys on Oracle Cloud with Nginx reverse proxy, systemd service management, and automated deployment scripts." },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=rGPu5vNfy5I",
+          caption: "Practical field application.",
+        },
         { type: "paragraph", text: "Key deployment components: Nginx (load balancing, SSL termination, static file serving), systemd (auto-restart on failure, resource limits), Docker containers for service isolation, and CI/CD pipelines for automated testing and deployment." },
         { type: "paragraph", text: "Monitoring and observability: track API response times (<200ms), sensor data freshness (alert if >5 minutes old), ML model accuracy drift, and system resource usage. Prometheus + Grafana is the standard open-source monitoring stack." },
         { type: "quiz", title: "Cloud Deployment", passPercent: 60, questions: [
@@ -87,6 +107,11 @@ export const extraCourse33: ExtraCourse = {
       title: "Mobile App Development for Agriculture",
       content: [
         { type: "paragraph", text: "The AgroAI mobile app uses Flutter/Dart for cross-platform deployment (Android and iOS). Flutter's single codebase approach reduces development time while providing native performance." },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
+          caption: "Tools and equipment.",
+        },
         { type: "paragraph", text: "Key mobile features: offline data caching (poor connectivity), camera integration for disease detection, GPS for field mapping, push notifications, and local model inference for real-time diagnosis." },
         { type: "paragraph", text: "Mobile UX for agriculture must account for: bright sunlight (high contrast, large targets), gloved hands (big buttons), limited connectivity (offline-first design), multilingual support, and data usage awareness." },
         { type: "quiz", title: "Mobile Development", passPercent: 60, questions: [
@@ -101,6 +126,11 @@ export const extraCourse33: ExtraCourse = {
       title: "Scaling & Production Operations",
       content: [
         { type: "paragraph", text: "Scaling from prototype to production requires: concurrent sensor connections, API throughput, storage growth for time-series data, and model serving latency for real-time disease detection." },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
+          caption: "Troubleshooting and tips.",
+        },
         { type: "paragraph", text: "Horizontal scaling: multiple API gateway instances behind a load balancer, database read replicas, containerized ML services that scale independently, and CDN for static assets." },
         { type: "paragraph", text: "Production best practices: blue-green deployments (zero-downtime updates), automated backups, disaster recovery (geographic redundancy), cost monitoring, and user feedback loops. The system must be reliable enough that farmers trust it with their livelihood." },
         { type: "quiz", title: "Scaling & Operations", passPercent: 60, questions: [

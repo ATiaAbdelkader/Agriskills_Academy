@@ -36,6 +36,11 @@ export const extraCourse54: ExtraCourse = {
           text: "Why Poultry Farming?\nPoultry is the most popular and accessible form of animal agriculture:\n\nAdvantages:\n- Small space: 10 chickens need 4-10m²\n- Quick returns: First eggs at 18-20 weeks\n- Daily income: Eggs every day\n- Dual purpose: Meat + eggs\n- Low startup cost: $200-1,000 for backyard\n- Self-sustaining: Hatching your own replacement stock\n- Pest control: Chickens eat insects\n- Fertilizer: Excellent manure\n\nPoultry Types:\n1. Layers (Egg Production)\n   - Production: 250-320 eggs/year\n   - Peak: First 2 years\n   - Breeds: ISA Brown, Lohmann, Hy-Line\n\n2. Broilers (Meat Production)\n   - Harvest: 6-8 weeks\n   - Weight: 2-3 kg\n   - Breeds: Cornish Cross, Ross, Cobb\n\n3. Dual Purpose\n   - Good for eggs AND meat\n   - Breeds: Rhode Island Red, Australorp, Orpington\n\n4. Heritage Breeds\n   - Rare breeds, conservation\n   - Lower production, higher value\n   - Breeds: Sussex, Plymouth Rock, Wyandotte",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
+          caption: "Introduction and overview.",
+        },
+        {
           type: "paragraph",
           text: "Getting Started with Backyard Chickens\nEquipment Needed:\n1. Coop: 0.4m² per bird (indoor), 1m² per bird (outdoor)\n2. Nesting boxes: 1 per 3-4 hens\n3. Roosts: 20-30cm per bird\n4. Feeders: 1 per 5-10 birds\n5. Waterers: 1 per 10-15 birds\n6. Grit container\n7. Dust bath area\n\nSpace Requirements:\n- Backyard (6-12 chickens): 10-30m² total\n- Small farm (50-100): 200-500m²\n- Commercial (1,000+): Specialized housing\n\nStartup Costs:\n- Backyard: $200-1,000\n- Small farm: $5,000-20,000\n- Commercial: $50,000-500,000+\n\nClimate Considerations:\n- Hot: Shade, ventilation, frozen water\n- Cold: Insulation, deep litter, wind protection\n- Rainy: Covered run, drainage\n- Humidity: Ventilation critical",
         },
@@ -51,6 +56,11 @@ export const extraCourse54: ExtraCourse = {
         {
           type: "paragraph",
           text: "Coop Design\nSmall Backyard Coop:\n- Size: 1.2m x 1.2m for 4-6 hens\n- Height: 1.5-2m (human access)\n- Nesting boxes: 30cm x 30cm x 30cm\n- Roosts: 15-20cm above highest nesting box\n- Ventilation: Windows or vents near roof\n- Door: Predator-proof latch\n\nRun Design:\n- Attached to coop\n- Wire mesh (hardware cloth, not chicken wire)\n- Dig barrier: 30cm underground\n- Roof: For predator protection\n- Size: Minimum 1m² per bird\n\nCommercial Layer House:\n- Cage-free: 0.07m² per bird (floor)\n- Enriched colony: 0.075m² per bird\n- Free-range: 4m² per bird outdoor\n- Multi-tier aviary systems\n- Automated egg collection\n- Feed and water systems\n\nVentilation:\n- Cross-ventilation: Windows on opposite sides\n- Ridge vent: Hot air escape\n- Fan systems: For large houses\n- Target: 1-2 air changes per hour\n\nPredator Protection:\n- Hardware cloth (not chicken wire)\n- Secure latches (predators can open simple locks)\n- Underground dig barrier\n- Secure coop at night",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
+          caption: "Hands-on demonstration.",
         },
         {
           type: "paragraph",
@@ -70,6 +80,11 @@ export const extraCourse54: ExtraCourse = {
           text: "Poultry Nutrition\nLayer Feed Requirements:\n- Protein: 16-18% (for layers)\n- Calcium: 3.5-4.5% (for shell formation)\n- Phosphorus: 0.3-0.4%\n- Methionine: 0.3-0.4%\n- Energy: 2,700-2,900 kcal/kg\n\nFeed Types:\n1. Starter Feed (0-8 weeks)\n   - 20-22% protein\n   - Crumble form\n   - Medicated or non-medicated\n\n2. Grower Feed (8-18 weeks)\n   - 16-18% protein\n   - Pellet or crumble form\n\n3. Layer Feed (18+ weeks)\n   - 16-18% protein\n   - High calcium (3.5-4.5%)\n   - Pellet or mash form\n\n4. Scratch Grains (Treats)\n   - Corn, wheat, oats\n   - Maximum 10% of diet\n   - Scatter on ground for activity\n\nCalcium Supplement:\n- Oyster shell: Available free choice\n- Critical for strong eggshells\n- Provide in separate container\n- Never mix with feed (too much calcium)",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=NEFGxu2sVYc",
+          caption: "Advanced techniques.",
+        },
+        {
           type: "paragraph",
           text: "Feeding Management\nFree-Choice Feeding:\n- Feed available all day\n- Simple, low labor\n- May lead to waste and obesity\n- Best for: Backyard flocks\n\nRestricted Feeding:\n- Set amount at set times\n- Better weight control\n- Less waste\n- Best for: Commercial layers\n\nFeeding Schedule:\n- Morning: Feed immediately at light\n- Midday: Check water, observe flock\n- Evening: Top up if needed\n- Night: Remove wet/spoiled food\n\nFeed Conversion:\n- Layer: 2 kg feed per dozen eggs\n- Broiler: 1.8-2.0 kg feed per 1 kg gain\n- Target FCR: Lower = more efficient\n\nWater:\n- Always available\n- 2x feed intake (500ml per bird/day)\n- Clean daily\n- Add electrolytes in heat stress\n- Apple cider vinegar: 1 tbsp/gallon (optional)\n\nSeasonal Adjustments:\n- Summer: Increase water, add electrolytes\n- Winter: Increase feed 10-15% (energy for warmth)\n- Molting: Increase protein to 20%",
         },
@@ -85,6 +100,11 @@ export const extraCourse54: ExtraCourse = {
         {
           type: "paragraph",
           text: "Egg Production Cycle\nThe Egg-Laying Process:\n1. Ovary releases yolk (25 hours before lay)\n2. Yolk travels through oviduct (20-22 hours)\n3. Albumen (egg white) added\n4. Membranes formed\n5. Shell deposited (20 hours)\n6. Pigment applied (if colored)\n7. Egg laid\n\nProduction Timeline:\n- Pullets start laying: 18-22 weeks\n- Peak production: 25-45 weeks\n- Production rate: 90-95% at peak\n- Declining: 5% per year after peak\n- End of lay: 72-80 weeks (commercial)\n\nEgg Size Development:\n- Small (S): 43-50g (first 2 weeks)\n- Medium (M): 50-57g\n- Large (L): 57-64g\n- Extra Large (XL): 64-71g\n- Jumbo (J): 71g+\n\nFactors Affecting Production:\n- Light: 14-16 hours required\n- Nutrition: Balanced layer feed\n- Health: Disease-free flock\n- Stress: Minimize disturbances\n- Age: Peak in first year\n- Breed: Genetics play major role",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
+          caption: "Practical field application.",
         },
         {
           type: "paragraph",
@@ -104,6 +124,11 @@ export const extraCourse54: ExtraCourse = {
           text: "Common Poultry Diseases\n1. Marek's Disease\n   - Symptoms: Paralysis, tumors\n   - Treatment: None (viral)\n   - Prevention: Vaccination at hatchery\n\n2. Newcastle Disease\n   - Symptoms: Respiratory distress, diarrhea\n   - Treatment: Supportive care\n   - Prevention: Vaccination\n\n3. Coccidiosis\n   - Symptoms: Bloody droppings, lethargy\n   - Treatment: Amprolium in water\n   - Prevention: Clean litter, medicated feed\n\n4. Bumblefoot\n   - Symptoms: Swollen foot pad, lameness\n   - Treatment: Antibiotics, foot soak\n   - Prevention: Soft roosts, clean flooring\n\n5. Egg Binding\n   - Symptoms: Straining, lethargy, no eggs\n   - Treatment: Calcium, warmth, vet help\n   - Prevention: Good nutrition, exercise\n\n6. Respiratory Infections\n   - Symptoms: Sneezing, nasal discharge\n   - Treatment: Antibiotics (bacterial)\n   - Prevention: Ventilation, low dust",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
+          caption: "Tools and equipment.",
+        },
+        {
           type: "paragraph",
           text: "Preventive Health Management\nDaily:\n- Observe flock behavior\n- Check water and feed\n- Collect eggs\n- Look for sick birds\n\nWeekly:\n- Clean feeders and waterers\n- Check for parasites\n- Monitor egg production\n- Remove dead/dying birds\n\nMonthly:\n- Deep clean coop\n- Check ventilation\n- Review health records\n- Dust bath availability\n\nVaccination Schedule:\n- Day 1: Marek's disease\n- Week 1: Newcastle + Bronchitis\n- Week 8: Fowl pox\n- Week 16: Newcastle booster\n- Annual: Boosters as needed\n\nBiosecurity:\n- Limit visitors\n- Change clothes/shoes\n- Quarantine new birds (2 weeks)\n- Separate sick birds\n- Clean equipment between flocks\n\nParasite Control:\n- Internal: Deworm every 3-6 months\n- External: Dust bath, diatomaceous earth\n- Mites: Treat coop with permethrin",
         },
@@ -119,6 +144,11 @@ export const extraCourse54: ExtraCourse = {
         {
           type: "paragraph",
           text: "Business Models\n1. Backyard Egg Sales\n   - 6-12 hens, sell extras\n   - Revenue: $2,000-5,000/year\n   - Direct to neighbors, farmers market\n   - Low cost, low labor\n\n2. Small Farm Egg Production\n   - 50-200 hens\n   - Revenue: $10,000-40,000/year\n   - Farmers market, restaurants, CSA\n   - Part-time operation\n\n3. Pasture-Raised Egg Business\n   - 500-2,000 hens on pasture\n   - Revenue: $50,000-200,000/year\n   - Premium pricing ($6-12/dozen)\n   - Full-time operation\n\n4. Commercial Egg Production\n   - 5,000+ hens\n   - Revenue: $200,000-1,000,000+/year\n   - Wholesale and retail\n   - Full-time, employees\n\n5. Hatching Egg Business\n   - Sell fertile eggs for incubation\n   - Revenue: $3-10/egg\n   - Heritage breeds command premium\n   - Online sales\n\nPricing:\n- Conventional: $2-4/dozen\n- Free-range: $4-6/dozen\n- Pasture-raised: $6-12/dozen\n- Organic: $8-15/dozen\n- Heritage/rare: $10-20/dozen",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
+          caption: "Troubleshooting and tips.",
         },
         {
           type: "paragraph",

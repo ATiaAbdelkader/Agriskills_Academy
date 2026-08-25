@@ -26,6 +26,11 @@ export const extraCourse78: ExtraCourse = {
       title: "Drone Types & Sensors for Agriculture",
       content: [
         { type: "paragraph", text: "Agricultural drones come in two main types: multi-rotor (hover, precise, short range — ideal for targeted spraying and detailed scouting) and fixed-wing (long range, high endurance — ideal for mapping large areas). VTOL hybrids combine both advantages." },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
+          caption: "Introduction and overview.",
+        },
         { type: "paragraph", text: "Camera Types: RGB (visible light — crop health, stand counts), multispectral (5-10 bands — NDVI, crop stress detection), thermal (temperature — irrigation issues, disease detection), LiDAR (3D terrain and canopy structure), and hyperspectral (200+ bands — nutrient analysis)." },
         { type: "paragraph", text: "Spraying Drones: Agriculture's fastest-growing drone application. Carry 10-50L tanks, spray with GPS precision, and cover 10-40 acres/hour. AI-guided spraying applies chemicals only where needed — reducing pesticide use 30-80% compared to blanket application." },
         { type: "paragraph", text: "Payload Capacity vs Endurance Trade-off: Heavier payloads (spray tanks, larger cameras) reduce flight time. A DJI Agras T40 carries 40L spray but flies only 10-15 minutes. A fixed-wing mapping drone with a multispectral camera flies 45-60 minutes covering 500+ acres." },
@@ -40,6 +45,11 @@ export const extraCourse78: ExtraCourse = {
       title: "Flight Planning & Autonomous Operations",
       content: [
         { type: "paragraph", text: "Flight Planning Software: DJI GS Pro, Pix4Dcapture, DroneDeploy, and Agisoft Mission Planner automate flight paths. Define the area, set altitude (30-120m), overlap (70-80% for mapping), and speed — the software generates an optimal flight path." },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
+          caption: "Hands-on demonstration.",
+        },
         { type: "paragraph", text: "Autonomous Missions: Pre-programmed flights execute without pilot input. The drone follows GPS waypoints, maintains altitude, captures images at set intervals, and returns home when done. One operator can manage multiple drones in sequence." },
         { type: "paragraph", text: "Fleet Management: Software platforms (Kittyhawk, DroneUp, Pix4Dfields) manage multiple drones, track maintenance schedules, monitor battery health, store flight logs, and ensure regulatory compliance. Essential for operations with 5+ drones." },
         { type: "paragraph", text: "Regulations: Most countries require drone pilot certification, airspace authorization, visual line of sight rules, and weight restrictions. In the US, Part 107 covers commercial operations. Beyond visual line of sight (BVLOS) requires special waivers." },
@@ -54,6 +64,11 @@ export const extraCourse78: ExtraCourse = {
       title: "AI Image Processing & Decision Support",
       content: [
         { type: "paragraph", text: "Orthomosaic Processing: Stitch thousands of drone images into a single high-resolution map (1-3 cm/pixel). Software like Pix4D, DroneDeploy, and OpenDroneMap creates georeferenced maps you can measure, annotate, and share with agronomists." },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=NEFGxu2sVYc",
+          caption: "Advanced techniques.",
+        },
         { type: "paragraph", text: "AI Analysis: Machine learning models automatically detect and count plants, identify weeds vs crops, measure canopy cover, assess crop health (NDVI), detect pest/disease damage, and estimate yield — all from drone imagery." },
         { type: "paragraph", text: "Prescription Maps: AI-generated maps tell other farm equipment what to do. Variable-rate application maps guide sprayers to apply different rates across the field. Planting maps adjust seed population based on soil zones. Integration with John Deere Operations Center, Climate FieldView, and other platforms." },
         { type: "paragraph", text: "Time-Series Analysis: Fly the same fields on a regular schedule (weekly during growing season). Compare maps over time to track crop development, detect problems early, and measure the effectiveness of treatments. Historical data improves AI predictions year over year." },
@@ -68,6 +83,11 @@ export const extraCourse78: ExtraCourse = {
       title: "Multispectral Imaging & NDVI Workflows",
       content: [
         { type: "paragraph", text: "Plants reflect near-infrared strongly when healthy and absorb red light for photosynthesis — NDVI (Normalized Difference Vegetation Index) exploits this gap to quantify vigor: (NIR - Red) / (NIR + Red). Values run 0.2 for bare soil to 0.9 for dense canopy. Declining NDVI zones flag stress before eyes catch yellowing." },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
+          caption: "Practical field application.",
+        },
         { type: "paragraph", text: "Beyond NDVI, advanced indices answer specific questions: NDRE uses red-edge bands to see through dense canopy (better nitrogen assessment late-season), thermal imaging maps stomatal closure for water stress, and RGB photogrammetry builds 3D canopy models estimating plant height and biomass volume." },
         { type: "paragraph", text: "A production-grade workflow: plan flight at 70-75% image overlap, fly at consistent altitude/time-of-day, process with OpenDroneMap or Pix4D into orthomosaics and index maps, ground-truth anomalies with field scouting, then convert prescriptions into variable-rate application files. The drone is 20% of the system — the workflow is the product." },
         { type: "quiz", title: "Module Quiz", questions: [
@@ -80,6 +100,11 @@ export const extraCourse78: ExtraCourse = {
       title: "Fleet Maintenance, Batteries & Safety Programs",
       content: [
         { type: "paragraph", text: "Fleet operations live or die on battery discipline: lithium packs degrade fastest stored fully charged or fully empty — keep them at 50-60% for storage, cycle-count them, retire packs after 300-500 cycles or when capacity drops below 80%. A structured battery log prevents mid-mission power failures and fire risks." },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
+          caption: "Tools and equipment.",
+        },
         { type: "paragraph", text: "Maintenance follows manufacturer hour-based schedules: propeller inspection every flight, gimbal calibration weekly, firmware updates staged (never fleet-wide on mission day), motor bearing checks monthly. One aircraft down is an inconvenience; a fleet grounded by a skipped recall is lost season data." },
         { type: "paragraph", text: "Safety programs are regulatory requirements in most jurisdictions: written flight operations manual, incident reporting procedures, crew training records, insurance coverage verified per operation type, and pre-flight checklists enforced without exception. Drones over livestock need special care — animal-welfare distance rules apply alongside airspace rules." },
         { type: "quiz", title: "Module Quiz", questions: [
@@ -92,6 +117,11 @@ export const extraCourse78: ExtraCourse = {
       title: "Regulations & Flight Operations Management",
       content: [
         { type: "paragraph", text: "Drone regulation clusters into weight classes: sub-250g craft face minimal requirements almost everywhere; commercial operations typically demand pilot certification (Part 107 in the US, EASA A2 in Europe), registration, and visual line-of-sight. BVLOS (beyond visual line of sight) requires waivers and often a remote ID broadcast." },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
+          caption: "Troubleshooting and tips.",
+        },
         { type: "paragraph", text: "Operations management software turns compliance into routine: platforms like DroneDeploy and AirData track flight logs automatically, flag airspace restrictions (LAANC authorization near airports in minutes), monitor maintenance intervals, and generate the audit trail regulators increasingly request." },
         { type: "paragraph", text: "Scaling from one drone to a fleet changes the job: define standard operating procedures so any certified pilot can execute missions consistently; standardize hardware within fleets to simplify spares and training; schedule missions around weather windows systematically rather than opportunistically; and centralize data processing so imagery becomes comparable across pilots, dates, and fields." },
         { type: "quiz", title: "Module Quiz", questions: [

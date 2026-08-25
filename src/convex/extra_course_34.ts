@@ -31,6 +31,11 @@ export const extraCourse34: ExtraCourse = {
       title: "ML Pipeline Overview for Agriculture",
       content: [
         { type: "paragraph", text: "A production ML pipeline for agriculture connects raw sensor data to actionable farmer recommendations through automated stages: data ingestion, preprocessing, feature engineering, model training, evaluation, deployment, and monitoring." },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=YQ8MvaGO-AE",
+          caption: "Introduction and overview.",
+        },
         { type: "paragraph", text: "The AgroAI ML pipeline processes data from IoT sensors and weather stations through 6 stages: (1) Raw CSV ingestion, (2) Preprocessing with missing value handling, (3) Feature engineering with 8 interaction features, (4) Model training with 4+ algorithms, (5) Temporal and geographic validation, (6) Deployment via FastAPI with confidence thresholds." },
         { type: "paragraph", text: "Key principles: reproducibility (fixed random seeds, versioned datasets), modularity (swap models without changing preprocessing), monitoring (track prediction quality over time), and automation (retrain on schedule or when performance degrades)." },
         { type: "quiz", title: "ML Pipeline Basics", passPercent: 60, questions: [
@@ -45,6 +50,11 @@ export const extraCourse34: ExtraCourse = {
       title: "Data Preprocessing & Quality",
       content: [
         { type: "paragraph", text: "Agricultural data is inherently noisy — sensors drift, get damaged, and produce anomalous readings during extreme weather. Preprocessing must handle missing values, outliers, inconsistent formats, and temporal gaps." },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=mHfMFzLJMQU",
+          caption: "Hands-on demonstration.",
+        },
         { type: "paragraph", text: "The AgroAI preprocessing pipeline includes: data type validation, range checking (N: 0-500 mg/kg, pH: 3.0-10.0), missing value imputation (median for numeric, mode for categorical), duplicate removal, and temporal alignment." },
         { type: "paragraph", text: "The preprocessing report documents every transformation: rows removed, values imputed, outliers detected, and feature distributions before/after cleaning. This audit trail is essential for debugging model issues." },
         { type: "quiz", title: "Data Preprocessing", passPercent: 60, questions: [
@@ -59,6 +69,11 @@ export const extraCourse34: ExtraCourse = {
       title: "Model Selection & Comparison",
       content: [
         { type: "paragraph", text: "No single ML algorithm is best for all agricultural problems. AgroAI benchmarks: Random Forest (robust, interpretable), XGBoost (high accuracy, handles missing data), SVM (good for small datasets), KNN (simple baseline), and ANNs (complex patterns)." },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=UWgK1JHiXUw",
+          caption: "Advanced techniques.",
+        },
         { type: "paragraph", text: "Model comparison uses macro-F1 score, which handles class imbalance better than accuracy. If a dataset has 1000 rice samples but only 50 cashew samples, accuracy is misleading — a model that always predicts rice gets 95% accuracy but is useless for cashew." },
         { type: "paragraph", text: "The model selection process: (1) Train all candidates with default hyperparameters, (2) Compare on validation set using macro-F1, (3) Select top 3 for hyperparameter tuning, (4) Apply anti-overfitting gates (max 6% train-val gap, max 4% val-test gap), (5) Benchmark ensembles, (6) Deploy the winner." },
         { type: "quiz", title: "Model Selection", passPercent: 60, questions: [
@@ -73,6 +88,11 @@ export const extraCourse34: ExtraCourse = {
       title: "Hyperparameter Tuning with Optuna",
       content: [
         { type: "paragraph", text: "Hyperparameter tuning searches for the optimal model configuration. AgroAI uses Optuna with 30 trials and 3-fold cross-validation. Optuna uses Bayesian optimization — it learns from previous trials to suggest better hyperparameters." },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=6kDvPgOkTXY",
+          caption: "Practical field application.",
+        },
         { type: "paragraph", text: "Key hyperparameters: Random Forest (n_estimators, max_depth, min_samples_split), XGBoost (learning_rate, max_depth, subsample), SVM (C, kernel, gamma), and Neural Network (hidden_layers, learning_rate, dropout)." },
         { type: "paragraph", text: "Best practices: use a fixed random seed for reproducibility, set early stopping trials, log all trial results, and use the validation set consistently (never tune on test data)." },
         { type: "quiz", title: "Hyperparameter Tuning", passPercent: 60, questions: [
@@ -87,6 +107,11 @@ export const extraCourse34: ExtraCourse = {
       title: "Temporal & Geographic Validation",
       content: [
         { type: "paragraph", text: "Standard random train-test splits can be misleading for agricultural ML because nearby locations and consecutive time periods are correlated. AgroAI uses grouped-by-location splits and temporal validation for honest performance estimates." },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
+          caption: "Tools and equipment.",
+        },
         { type: "paragraph", text: "Geographic grouping ensures all rows from a given location land in exactly one split. With 300 locations: 45 to test, 45 to validation, 210 to training. This prevents geographic leakage." },
         { type: "paragraph", text: "Temporal validation uses 2023-2024 data for training and 2025 for testing. This simulates real-world deployment where the model must predict for future growing seasons." },
         { type: "quiz", title: "Validation Strategy", passPercent: 60, questions: [
@@ -101,6 +126,11 @@ export const extraCourse34: ExtraCourse = {
       title: "Production Inference & Monitoring",
       content: [
         { type: "paragraph", text: "Production inference: validates input bounds → applies feature engineering → runs ensemble prediction → calibrates probabilities → checks OOD conditions → returns recommendations with confidence scores. Each step is logged for debugging." },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
+          caption: "Troubleshooting and tips.",
+        },
         { type: "paragraph", text: "Confidence-based responses: high (>75%) shows single recommendation, medium (60-75%) shows top-3, low (<60%) triggers expert consultation warning. This graduated response respects model uncertainty." },
         { type: "paragraph", text: "Monitoring tracks: prediction distribution, confidence score distribution, input feature distributions, and feedback loops (do farmers report good outcomes?). Model drift detection triggers automatic retraining." },
         { type: "quiz", title: "Production Inference", passPercent: 60, questions: [

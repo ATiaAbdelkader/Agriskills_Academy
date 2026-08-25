@@ -36,6 +36,11 @@ export const extraCourse37: ExtraCourse = {
           text: "Agricultural economics applies economic theory to the production and distribution of food and fiber. Understanding these principles helps farmers make better business decisions, from what to grow to when to sell.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
+          caption: "Introduction and overview.",
+        },
+        {
           type: "list",
           items: [
             "Supply and demand dynamics in agriculture",
@@ -85,6 +90,11 @@ export const extraCourse37: ExtraCourse = {
         {
           type: "paragraph",
           text: "Commodity markets determine the prices farmers receive for their products. Understanding how these markets work — including futures contracts, options, and spot markets — is essential for managing price risk.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
+          caption: "Hands-on demonstration.",
         },
         {
           type: "list",
@@ -143,6 +153,11 @@ export const extraCourse37: ExtraCourse = {
           text: "Sound financial management is the backbone of a successful farming operation. This module covers budgeting, cash flow management, record-keeping, and financial analysis tools every farmer needs.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
+          caption: "Advanced techniques.",
+        },
+        {
           type: "list",
           items: [
             "Creating an annual farm budget",
@@ -187,6 +202,11 @@ export const extraCourse37: ExtraCourse = {
         {
           type: "paragraph",
           text: "The agricultural value chain encompasses every step from input supply to final consumer sale. Understanding where value is created — and captured — helps farmers negotiate better prices and identify new business opportunities.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=mHfMFzLJMQU",
+          caption: "Practical field application.",
         },
         {
           type: "list",
@@ -241,6 +261,11 @@ export const extraCourse37: ExtraCourse = {
           text: "Government agricultural policies — from price supports and subsidies to trade agreements and environmental regulations — profoundly impact farm profitability. Understanding these policies helps farmers plan strategically.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=xFQVreJvaXs",
+          caption: "Tools and equipment.",
+        },
+        {
           type: "list",
           items: [
             "Direct payments vs. price support programs",
@@ -285,6 +310,11 @@ export const extraCourse37: ExtraCourse = {
         {
           type: "paragraph",
           text: "This final module brings everything together: how to build a farm business plan, diversify income streams, leverage technology for efficiency, and plan for succession and growth.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=Qfz3j6QpXMQ",
+          caption: "Troubleshooting and tips.",
         },
         {
           type: "list",

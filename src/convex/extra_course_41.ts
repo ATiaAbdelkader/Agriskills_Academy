@@ -36,6 +36,11 @@ export const extraCourse41: ExtraCourse = {
           text: "Effective irrigation meets crop water requirements with maximum efficiency. This starts with understanding evapotranspiration (ET) — the combined water loss from soil evaporation and plant transpiration.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
+          caption: "Introduction and overview.",
+        },
+        {
           type: "list",
           items: [
             "Reference evapotranspiration (ET0) and crop coefficients (Kc)",
@@ -80,6 +85,11 @@ export const extraCourse41: ExtraCourse = {
         {
           type: "paragraph",
           text: "Drip irrigation delivers water directly to the plant root zone through emitters, minimizing waste. It's the most efficient irrigation method, achieving 90-95% water use efficiency when properly designed and maintained.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
+          caption: "Hands-on demonstration.",
         },
         {
           type: "list",
@@ -129,6 +139,11 @@ export const extraCourse41: ExtraCourse = {
           text: "Sprinkler systems simulate rainfall, spraying water over crops from above. They're ideal for large areas, turf, and crops that benefit from overhead water. Micro-sprinklers bridge the gap between sprinklers and drip.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=mHfMFzLJMQU",
+          caption: "Advanced techniques.",
+        },
+        {
           type: "list",
           items: [
             "Center pivot systems for large fields",
@@ -174,6 +189,11 @@ export const extraCourse41: ExtraCourse = {
         {
           type: "paragraph",
           text: "Surface irrigation (flood, furrow, basin) remains the most widely used method globally. Combined with water harvesting techniques, these low-cost systems can be highly effective for smallholder farmers.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=xFQVreJvaXs",
+          caption: "Practical field application.",
         },
         {
           type: "list",
@@ -228,6 +248,11 @@ export const extraCourse41: ExtraCourse = {
           text: "Smart irrigation uses sensors, weather data, and automation to apply the right amount of water at the right time. This precision approach can reduce water use by 20-40% while improving crop yields.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
+          caption: "Tools and equipment.",
+        },
+        {
           type: "list",
           items: [
             "Soil moisture sensors: capacitance, tensiometer, TDR",
@@ -278,6 +303,11 @@ export const extraCourse41: ExtraCourse = {
         {
           type: "paragraph",
           text: "An irrigation system is only as good as its maintenance. Regular care prevents clogs, leaks, and inefficiencies that waste water and money. This module covers the essential maintenance routines and troubleshooting skills every irrigator needs.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=YQ8MvaGO-AE",
+          caption: "Troubleshooting and tips.",
         },
         {
           type: "list",
