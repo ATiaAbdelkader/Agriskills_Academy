@@ -36,8 +36,8 @@ export const extraCourse31: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=kPT3tPJ_pSg",
-          caption: "Introduction and overview.",
+          url: "https://www.youtube.com/watch?v=1z2n7BZtmYg",
+          caption: "Watch: Crop Recommendation System with ML — how soil NPK, pH, and climate features drive crop suggestions.",
         },
         {
           type: "paragraph",
@@ -105,8 +105,8 @@ export const extraCourse31: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=UWgK1JHiXUw",
-          caption: "Hands-on demonstration.",
+          url: "https://www.youtube.com/watch?v=DkLQtGqQedo",
+          caption: "Watch: Introduction to Feature Engineering — turning raw soil and weather readings into model-ready inputs.",
         },
         {
           type: "paragraph",
@@ -174,8 +174,8 @@ export const extraCourse31: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=YQ8MvaGO-AE",
-          caption: "Advanced techniques.",
+          url: "https://www.youtube.com/watch?v=fSytzGwwBVw",
+          caption: "Watch: Cross Validation Explained (StatQuest) — evaluating models honestly before trusting their accuracy.",
         },
         {
           type: "paragraph",
@@ -238,8 +238,8 @@ export const extraCourse31: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=6kDvPgOkTXY",
-          caption: "Practical field application.",
+          url: "https://www.youtube.com/watch?v=gkXX4h3qYm4",
+          caption: "Watch: What is Random Forest? — bagging, feature randomness, and why ensembles beat single trees.",
         },
         {
           type: "paragraph",
@@ -302,8 +302,8 @@ export const extraCourse31: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=mHfMFzLJMQU",
-          caption: "Tools and equipment.",
+          url: "https://www.youtube.com/watch?v=veYq6EWZyVc",
+          caption: "Watch: MIT 6.S191 — Uncertainty in Deep Learning — knowing when a model doesn't know, and OOD robustness.",
         },
         {
           type: "paragraph",
@@ -371,8 +371,8 @@ export const extraCourse31: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
-          caption: "Troubleshooting and tips.",
+          url: "https://www.youtube.com/watch?v=pJ_nCklQ65w",
+          caption: "Watch: Deploying ML with FastAPI, Docker & AWS — packaging a trained crop-recommendation model as a live API.",
         },
         {
           type: "paragraph",

@@ -36,8 +36,8 @@ export const extraCourse30: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=1BIHIB3fRCo",
-          caption: "Introduction and overview.",
+          url: "https://www.youtube.com/watch?v=bbmKgNuPZMs",
+          caption: "Watch: The Ultimate Guide to IoT Smart Farming — how sensor nodes, gateways, and cloud dashboards fit together end to end.",
         },
         {
           type: "paragraph",
@@ -90,8 +90,8 @@ export const extraCourse30: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=xFQVreJvaXs",
-          caption: "Hands-on demonstration.",
+          url: "https://www.youtube.com/watch?v=UkJ1cks4ueA",
+          caption: "Watch: Capacitive Soil Moisture Sensor Explained — how dielectric sensing works, with a live demo and calibration notes.",
         },
         {
           type: "paragraph",
@@ -149,8 +149,8 @@ export const extraCourse30: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=hGGCzJKk9NE",
-          caption: "Advanced techniques.",
+          url: "https://www.youtube.com/watch?v=WtBi7-IF9Fg",
+          caption: "Watch: Beginner's Guide to Modbus RS-485 — master-slave polling, register maps, and wiring for long field runs.",
         },
         {
           type: "paragraph",
@@ -213,8 +213,8 @@ export const extraCourse30: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=RtaHCn2aF_4",
-          caption: "Practical field application.",
+          url: "https://www.youtube.com/watch?v=himpHeVBmP0",
+          caption: "Watch: Designing a Time-Series Data Pipeline — from raw temperature-sensor readings to a queryable database.",
         },
         {
           type: "paragraph",
@@ -277,8 +277,8 @@ export const extraCourse30: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
-          caption: "Tools and equipment.",
+          url: "https://www.youtube.com/watch?v=izvZF8Ipqkg",
+          caption: "Watch: Agrology's Farm Dashboard — real farmers using Grafana, IoT sensors, and machine learning to fight climate risk.",
         },
         {
           type: "paragraph",
@@ -336,8 +336,8 @@ export const extraCourse30: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=Qfz3j6QpXMQ",
-          caption: "Troubleshooting and tips.",
+          url: "https://www.youtube.com/watch?v=AuR45OUiO6U",
+          caption: "Watch: Building a Solar-Powered Field Node — antenna mounting, weatherproof enclosures, and battery sizing for off-grid sensors.",
         },
         {
           type: "paragraph",
