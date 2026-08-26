@@ -76,6 +76,12 @@ import { extraCourse76 } from "./extra_course_76";
 import { extraCourse77 } from "./extra_course_77";
 import { extraCourse78 } from "./extra_course_78";
 import { extraCourse79 } from "./extra_course_79";
+import { extraCourse80 } from "./extra_course_80";
+import { extraCourse81 } from "./extra_course_81";
+import { extraCourse82 } from "./extra_course_82";
+import { extraCourse83 } from "./extra_course_83";
+import { extraCourse84 } from "./extra_course_84";
+import { extraCourse85 } from "./extra_course_85";
 
 export const DAY_MS = 24 * 60 * 60 * 1000;
 
