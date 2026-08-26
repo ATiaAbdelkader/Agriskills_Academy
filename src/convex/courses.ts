@@ -3403,6 +3403,12 @@ const seedCatalog: SeedCourse[] = [
   { ...extraCourse77 },
   { ...extraCourse78 },
   { ...extraCourse79 },
+  { ...extraCourse80 },
+  { ...extraCourse81 },
+  { ...extraCourse82 },
+  { ...extraCourse83 },
+  { ...extraCourse84 },
+  { ...extraCourse85 },
 ];
 function atHour(dayOffset: number, hour: number): number {
   const now = new Date();
