@@ -24,7 +24,7 @@ export const extraCourse23: ExtraCourse = {
     "Master the science of choosing the right crop varieties for your climate, soil, and goals. Based on USDA hardiness zone data covering 1,972 plant varieties with planting calendars, companion planting, and nutrition profiles.",
   category: "Crop Science",
   priceCents: 0,
-  durationMinutes: 360,
+  durationMinutes: 4000,
   order: 23,
   instructor: "Dr. Amara Osei",
   instructorTitle: "Senior Agronomist",
@@ -34,7 +34,11 @@ export const extraCourse23: ExtraCourse = {
       content: [
         {
           type: "paragraph",
-          text: "A plant species (e.g., Solanum lycopersicum) is the broadest classification. Within a species, varieties are naturally occurring or bred subgroups with distinct characteristics. Cultivars (cultivated varieties) are specifically developed by plant breeders for desirable traits like disease resistance, flavor, or yield.",
+          text: "A plant species (e.g., Solanum lycopersicum) is the broadest classification. Within a species, varieties are naturally occurring or bred subgroups with distinct characteristics. Cultivars (cultivated varieties) are specifically developed by plant breeders for desirable traits like disease resistance, flavor, or yield. The International Code of Nomenclature for Cultivated Plants governs how cultivar names are assigned — they are always in single quotes after the species name (e.g., Solanum lycopersicum 'Roma').",
+        },
+        {
+          type: "paragraph",
+          text: "Understanding the genetic architecture behind these classifications matters practically. Open-pollinated (OP) varieties breed true — save seed from a Roma tomato, and next year's plants will produce Roma-type fruit. F1 hybrids are crosses between two inbred parent lines and do NOT breed true: saving seed from an F1 produces unpredictable offspring that may revert to either parent or show entirely new traits. This is why hybrid seed costs more each season — you cannot replant saved seed.",
         },
         {
           type: "video",
@@ -43,19 +47,29 @@ export const extraCourse23: ExtraCourse = {
         },
         {
           type: "paragraph",
-          text: "When selecting varieties, consider: (1) Days to harvest — how long from planting to productive yield; (2) USDA Hardiness Zone — your minimum winter temperature determines which perennials survive; (3) Sun requirements — full sun (6+ hours), partial sun (4-6 hours), or shade (less than 4 hours); (4) Water needs — low, medium, or high; (5) Soil type and pH preferences.",
+          text: "When selecting varieties, consider five primary factors: (1) Days to harvest — how long from planting to productive yield, typically 30 days for radishes to 120+ days for winter squash; (2) USDA Hardiness Zone — your minimum winter temperature determines which perennials survive; (3) Sun requirements — full sun (6+ hours), partial sun (4-6 hours), or shade (less than 4 hours); (4) Water needs — low, medium, or high; and (5) Soil type and pH preferences. Each of these factors narrows the field of suitable varieties for your specific situation.",
+        },
+        {
+          type: "code",
+          text: "VARIETY SELECTION DECISION FRAMEWORK\n\nStep 1: Confirm your hardiness zone (USDA Zone Map)\nStep 2: Measure your growing season (frost dates)\nStep 3: Test your soil (pH, drainage, organic matter)\nStep 4: List your goals (yield vs flavor vs shelf life)\nStep 5: Cross-reference: which varieties match ALL criteria?\n\nExample for Zone 7, 180-day season, pH 6.5:\n  Tomato → Roma (75 days, determinate, paste type)\n  Lettuce → Buttercrunch (55 days, heat-tolerant)\n  Bean → Provider (50 days, bush, cold-tolerant)",
         },
         {
           type: "paragraph",
-          text: "Heirloom varieties are open-pollinated, passed down through generations, and valued for flavor and genetic diversity. Hybrids (F1) are crosses between two parent varieties, offering hybrid vigor, disease resistance, and uniformity. Neither is inherently better — heirlooms offer flavor and seed-saving potential, while hybrids offer reliability and disease resistance.",
+          text: "Heirloom varieties are open-pollinated, passed down through generations, and valued for flavor and genetic diversity. Their primary advantage is seed stability — you can save and replant indefinitely. However, they often lack modern disease resistance and may produce lower yields. Hybrids (F1) are crosses between two parent varieties, offering hybrid vigor (heterosis), disease resistance, and uniformity. Neither is inherently better — the choice depends on whether you prioritize flavor diversity and seed saving (heirloom) or reliability and disease resistance (hybrid).",
+        },
+        {
+          type: "note",
+          tone: "info",
+          text: "Many farms use a 70/30 strategy: 70% reliable hybrid varieties for consistent market supply, 30% heirlooms for premium pricing and flavor differentiation at farmers' markets.",
         },
         {
           type: "list",
           items: [
-            "Species is the broadest classification; varieties and cultivars are subgroups.",
-            "Cultivars are specifically bred for desirable traits by plant breeders.",
+            "Species is the broadest classification; varieties and cultivars are subgroups within it.",
+            "Cultivars are specifically bred for desirable traits by plant breeders and named per ICNCP rules.",
+            "Open-pollinated varieties breed true — saved seed produces the same plant next season.",
+            "F1 hybrids do NOT breed true — saved seed produces unpredictable offspring.",
             "Heirlooms offer flavor and seed-saving; hybrids offer reliability and disease resistance.",
-            "F1 on a seed packet means first-generation hybrid.",
           ],
         },
         {
@@ -64,34 +78,44 @@ export const extraCourse23: ExtraCourse = {
           passPercent: 60,
           questions: [
             {
-              question: "What is the primary difference between a variety and a cultivar?",
+              question: "What is the primary difference between an open-pollinated variety and an F1 hybrid?",
               options: [
-                "Varieties occur naturally; cultivars are bred by humans",
-                "Cultivars are organic; varieties are conventional",
-                "Varieties are for vegetables; cultivars are for flowers",
-                "There is no difference",
-              ],
-              answerIndex: 0,
-            },
-            {
-              question: "Which factor is MOST important when selecting a variety for your farm?",
-              options: [
-                "The variety's color",
-                "Your USDA hardiness zone and days to harvest",
-                "The price of seeds",
-                "What your neighbor is growing",
+                "OP varieties are organic; hybrids are conventional",
+                "OP varieties breed true from seed; F1 hybrids do not",
+                "Hybrids are always larger than OP varieties",
+                "There is no practical difference",
               ],
               answerIndex: 1,
             },
             {
-              question: "What does 'F1' mean on a seed packet?",
+              question: "A farmer saves seed from an F1 hybrid tomato. What should they expect?",
               options: [
-                "First harvest",
-                "Fertilizer type 1",
-                "First-generation hybrid",
-                "Field-ready variety",
+                "Identical fruit to the parent plant",
+                "Improved产量 (yield) from natural selection",
+                "Unpredictable offspring that may not resemble the parent",
+                "Sterile plants that produce no fruit",
               ],
               answerIndex: 2,
+            },
+            {
+              question: "Why might a market farmer choose heirloom varieties despite lower yields?",
+              options: [
+                "Heirlooms grow faster",
+                "Heirlooms are always disease-resistant",
+                "Heirlooms offer unique flavors that command premium prices",
+                "Heirlooms require less water",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "What does 'days to harvest' on a seed packet indicate?",
+              options: [
+                "Total days from seed purchase to market",
+                "Days from transplant (or direct sow) to first harvestable product",
+                "Days the crop can remain in the field after maturity",
+                "Number of days between successive harvests",
+              ],
+              answerIndex: 1,
             },
           ],
         },
@@ -102,7 +126,11 @@ export const extraCourse23: ExtraCourse = {
       content: [
         {
           type: "paragraph",
-          text: "The USDA Plant Hardiness Zone Map divides North America into 13 zones based on average annual minimum winter temperature. Zone 1 is the coldest (below -50°F), Zone 13 is the warmest (above 60°F). Each zone spans 10°F, with subzones (a and b) spanning 5°F. Your zone determines which perennial plants can survive winter in your location.",
+          text: "The USDA Plant Hardiness Zone Map divides North America into 13 zones based on average annual minimum winter temperature. Zone 1 is the coldest (below -50°F / -45.6°C), Zone 13 is the warmest (above 60°F / 15.6°C). Each zone spans 10°F, with subzones (a and b) spanning 5°F. Your zone determines which perennial plants can survive winter in your location. The 2023 revision moved many areas half a zone warmer due to climate trends, so always check the most current map.",
+        },
+        {
+          type: "paragraph",
+          text: "Beyond minimum temperature, growing season length — the number of days between the last spring frost and the first fall frost — determines which annual crops can reach maturity. A Zone 6 farm with 180 growing days can mature most warm-season crops, while a Zone 5 farm with only 120 days must select short-season varieties (e.g., 'Early Girl' tomato at 50 days vs. 'Brandywine' at 80+ days). Frost dates are not exact — they represent statistical averages, and actual frost can occur 2-3 weeks on either side.",
         },
         {
           type: "video",
@@ -110,22 +138,28 @@ export const extraCourse23: ExtraCourse = {
           caption: "USDA hardiness zones — how climate data guides variety selection.",
         },
         {
+          type: "code",
+          text: "GROWING SEASON PLANNING EXAMPLE\n\nFarm: Zone 6b, Last frost April 20, First frost October 15\nAvailable season: 178 days\n\nTransplant indoor starts (sow 6-8 weeks before last frost):\n  Tomato 'Celebrity' (70 days) → transplant April 20 → harvest July 1\n  Pepper 'California Wonder' (75 days) → transplant April 25 → harvest July 9\n\nDirect sow after last frost:\n  Bean 'Provider' (50 days) → sow May 1 → harvest June 20\n  Carrot 'Napoli' (58 days) → sow May 5 → harvest July 2\n\nFall planting (count back from first frost):\n  Kale 'Winterbor' (60 days) → sow August 15 → harvest October 14\n  Spinach 'Bloomsdale' (45 days) → sow September 1 → harvest October 16",
+        },
+        {
           type: "paragraph",
-          text: "Beyond minimum temperature, growing season length (days between last spring frost and first fall frost) determines which crops can mature. Cool-season crops (lettuce, spinach, kale) thrive in 40-60°F, warm-season crops (tomatoes, peppers, squash) need 60-85°F, and tropical crops require year-round warmth.",
+          text: "Cool-season crops (lettuce, spinach, kale, peas, broccoli) thrive in 40-60°F and can tolerate light frost. Warm-season crops (tomatoes, peppers, squash, beans, corn) need 60-85°F soil temperature for germination and are killed by frost. Tropical crops (sweet potato, okra, peanuts) require long, hot seasons and warm soil. Understanding these thermal categories is the foundation of crop planning.",
+        },
+        {
+          type: "note",
+          tone: "warn",
+          text: "Microclimates within your farm can vary by 1-2 zones. South-facing slopes, urban heat islands, and sheltered areas near buildings are warmer; valleys, low spots, and north-facing slopes are colder. Map your microclimates and site crops accordingly — a Zone 6 farm may have a Zone 7 microclimate against a south-facing stone wall.",
         },
         {
           type: "list",
           items: [
-            "There are 13 USDA hardiness zones based on minimum winter temperatures.",
-            "Cool-season crops thrive in 40-60°F; warm-season crops need 60-85°F.",
+            "There are 13 USDA hardiness zones based on average annual minimum winter temperatures.",
+            "Each zone spans 10°F, with subzones (a and b) spanning 5°F.",
+            "Cool-season crops thrive in 40-60°F; warm-season crops need 60-85°F soil temperature.",
+            "Growing season length (days between frost dates) is as important as zone for annual crops.",
             "Succession planting maximizes short seasons by sowing at regular intervals.",
-            "Disease-resistant varieties are essential for humid climates.",
+            "Disease-resistant varieties are essential for humid climates within any zone.",
           ],
-        },
-        {
-          type: "note",
-          tone: "info",
-          text: "The Plant Variety Database provides 20,728 variety × zone planting calendar entries, specifying indoor sow start, outdoor transplant start, direct sow, and harvest windows for each variety in each zone.",
         },
         {
           type: "quiz",
@@ -133,29 +167,44 @@ export const extraCourse23: ExtraCourse = {
           passPercent: 60,
           questions: [
             {
-              question: "How many USDA hardiness zones are there?",
-              options: ["5", "10", "13", "20"],
+              question: "How many USDA hardiness zones are there, and what does each span?",
+              options: [
+                "10 zones, each spanning 15°F",
+                "13 zones, each spanning 10°F",
+                "8 zones, each spanning 20°F",
+                "20 zones, each spanning 5°F",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "A farm has a 140-day growing season. Which strategy is most critical?",
+              options: [
+                "Grow only tropical crops",
+                "Select varieties with short days-to-harvest that fit within 140 days",
+                "Plant everything at once on the last frost date",
+                "Ignore frost dates and plant when convenient",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What is a common microclimate that is warmer than the surrounding area?",
+              options: [
+                "A low-lying valley floor",
+                "A north-facing slope",
+                "A south-facing stone or brick wall",
+                "The center of a large open field",
+              ],
               answerIndex: 2,
             },
             {
-              question: "Which crops are best suited for cool-season growing (40-60°F)?",
+              question: "Cool-season crops like spinach and kale can tolerate what condition?",
               options: [
-                "Tomatoes and peppers",
-                "Lettuce, spinach, and kale",
-                "Corn and watermelon",
-                "Bananas and mangoes",
+                "Extended periods above 90°F",
+                "Heavy shade with no direct sunlight",
+                "Light frost and temperatures in the 30s°F",
+                "Permanent flooding of root zones",
               ],
-              answerIndex: 1,
-            },
-            {
-              question: "What is succession planting?",
-              options: [
-                "Planting the same crop every year",
-                "Planting at different times to extend harvest",
-                "Planting in rows",
-                "Planting cover crops",
-              ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -166,7 +215,11 @@ export const extraCourse23: ExtraCourse = {
       content: [
         {
           type: "paragraph",
-          text: "Companion planting is the practice of growing certain plants together for mutual benefit. The Plant Variety Database contains 21,880 companion plant pairings with relationship types and reasons. Benefits include pest deterrence, pollinator attraction, shade provision, soil improvement, and space optimization.",
+          text: "Companion planting is the practice of growing certain plants together for mutual benefit. The Plant Variety Database contains 21,880 companion plant pairings with relationship types and reasons. Benefits fall into five categories: pest deterrence (aromatics confuse pest navigation), pollinator attraction (flowers provide nectar corridors), shade provision (tall plants shelter heat-sensitive ones), soil improvement (legumes fix nitrogen, deep roots mine subsoil minerals), and space optimization (layered planting uses vertical and horizontal space).",
+        },
+        {
+          type: "paragraph",
+          text: "The science behind companion planting rests on three mechanisms. First, chemical ecology — plants release volatile organic compounds (VOCs) that attract beneficial insects or repel pests. Basil planted near tomatoes releases methyl eugenol, which repels thrips and aphids. Second, physical architecture — tall plants provide trellises and shade for shorter companions. Third, nutritional synergy — legumes host Rhizobium bacteria in root nodules that convert atmospheric N₂ into plant-available ammonium, enriching soil for nitrogen-demanding neighbours within their root zone.",
         },
         {
           type: "video",
@@ -175,15 +228,26 @@ export const extraCourse23: ExtraCourse = {
         },
         {
           type: "paragraph",
-          text: "Corn, beans, and squash planted together form the 'Three Sisters' — a Native American polyculture system. Corn provides a trellis for beans; beans fix nitrogen in the soil; squash leaves shade the ground, suppressing weeds and retaining moisture. This is companion planting at its finest.",
+          text: "Corn, beans, and squash planted together form the 'Three Sisters' — a Native American polyculture system refined over 1,000 years. Corn provides a living trellis for beans to climb. Beans fix nitrogen in the soil, feeding the nitrogen-hungry corn. Squash leaves spread across the ground, suppressing weeds and retaining soil moisture. The combination produces more total nutrition per unit of land than any of the three grown alone — a principle modern intercropping research confirms.",
+        },
+        {
+          type: "code",
+          text: "COMPANION PLANTING CHEAT SHEET\n\nBENEFICIAL PAIRS (plant together):\n  Tomatoes + Basil    → Basil repels thrips, may improve flavor\n  Corn + Beans        → Beans fix N for corn; corn provides trellis\n  Carrots + Onions    → Onion scent deters carrot fly\n  Lettuce + Tall crops → Tall plants provide afternoon shade\n  Brassicas + Nasturtium → Nasturtium acts as trap crop for aphids\n\nANTAGONISTIC PAIRS (keep apart):\n  Tomatoes + Fennel   → Fennel releases allelopathic chemicals\n  Beans + Onions/Garlic → Alliums inhibit Rhizobium nitrogen fixation\n  Dill + Carrots       → Cross-pollination ruins seed saving\n  Walnut trees + Most crops → Juglone toxin extends 15-20 m from roots",
+        },
+        {
+          type: "note",
+          tone: "info",
+          text: "Trap cropping uses sacrificial plants to protect high-value crops. Plant nasturtiums at bed edges to attract aphids away from brassicas. The aphids colonize the nasturtiums, and predatory wasps and ladybirds naturally follow. The main crop stays clean without any pesticide application.",
         },
         {
           type: "list",
           items: [
-            "Trap cropping uses sacrificial plants to attract pests away from main crops.",
-            "Allelopathy — some plants release chemicals that inhibit nearby weeds.",
-            "Legumes host Rhizobium bacteria that convert atmospheric N₂ to plant-available forms.",
-            "Flowers like marigolds and nasturtiums attract pollinators and predatory insects.",
+            "Companion planting works through three mechanisms: chemical ecology, physical architecture, and nutritional synergy.",
+            "The Three Sisters (corn, beans, squash) is the most famous polyculture system, refined over 1,000+ years.",
+            "Trap cropping uses sacrificial plants to attract pests away from high-value crops.",
+            "Allelopathy — some plants (black walnut, fennel) release chemicals that inhibit nearby crops.",
+            "Legumes host Rhizobium bacteria that convert atmospheric N₂ to plant-available ammonium.",
+            "Flowers like marigolds, nasturtiums, and alyssum attract pollinators and predatory insects.",
           ],
         },
         {
@@ -192,32 +256,42 @@ export const extraCourse23: ExtraCourse = {
           passPercent: 60,
           questions: [
             {
-              question: "What are the 'Three Sisters' in companion planting?",
+              question: "In the Three Sisters system, what role does the bean plant play?",
               options: [
-                "Tomatoes, basil, and peppers",
-                "Corn, beans, and squash",
-                "Carrots, onions, and lettuce",
-                "Roses, lavender, and sunflowers",
+                "Provides shade for the corn",
+                "Fixes nitrogen in the soil for the corn",
+                "Repels pests from the squash",
+                "Acts as a trellis for the squash",
               ],
               answerIndex: 1,
             },
             {
-              question: "How do legumes benefit companion plants?",
+              question: "Why should you avoid planting beans near onions or garlic?",
               options: [
-                "They repel insects",
-                "They provide shade",
-                "They fix nitrogen in the soil",
-                "They attract pollinators",
+                "Onions attract the same pests as beans",
+                "Alliums inhibit the Rhizobium bacteria that fix nitrogen in bean roots",
+                "Beans and onions compete for the same micronutrients",
+                "Onions grow too tall and shade out beans",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
-              question: "What is trap cropping?",
+              question: "How does trap cropping protect a main crop?",
               options: [
-                "Planting crops in traps",
-                "Using sacrificial plants to attract pests away from main crops",
-                "Catching beneficial insects",
-                "Building physical traps for rodents",
+                "It creates a physical barrier around the main crop",
+                "Sacrificial plants attract pests away from the valuable crop",
+                "It releases chemicals that kill all insects nearby",
+                "It fixes nitrogen that strengthens the main crop's natural defenses",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What is allelopathy in the context of companion planting?",
+              options: [
+                "Plants sharing water through connected root systems",
+                "One plant releasing chemicals that inhibit the growth of nearby plants",
+                "Plants growing taller to compete for sunlight",
+                "Beneficial insects moving between companion plants",
               ],
               answerIndex: 1,
             },
@@ -230,7 +304,11 @@ export const extraCourse23: ExtraCourse = {
       content: [
         {
           type: "paragraph",
-          text: "Soil pH affects nutrient availability. Most vegetables thrive in pH 6.0-7.0 (slightly acidic to neutral). Blueberries prefer pH 4.5-5.5, while asparagus tolerates pH 7.0-8.0. The Plant Variety Database includes soil pH preferences for each variety, enabling precise matching to your soil conditions.",
+          text: "Soil pH is the single most influential chemical property of soil because it controls nutrient availability at the molecular level. At pH below 5.5, aluminum and manganese become soluble enough to poison roots. Above pH 7.5, iron, zinc, and manganese become chemically locked in insoluble forms, causing deficiency even when the nutrients are physically present in the soil. Most vegetables thrive in pH 6.0-7.0 (slightly acidic to neutral), which is the 'Goldilocks zone' where all 17 essential nutrients are most available.",
+        },
+        {
+          type: "paragraph",
+          text: "Plants need 17 essential nutrients. Macronutrients (N-P-K): Nitrogen drives leaf growth and chlorophyll production — deficiency shows as yellowing of older leaves first. Phosphorus powers root development, flowering, and seed set — deficiency causes dark green/purple leaves and stunted roots. Potassium regulates water balance, disease resistance, and overall plant health — deficiency shows as brown leaf margins. Secondary nutrients: Calcium builds cell walls (blossom-end rot in tomatoes is a calcium transport problem, not a soil deficiency). Magnesium is the central atom in every chlorophyll molecule. Sulfur is essential for protein synthesis.",
         },
         {
           type: "video",
@@ -239,19 +317,26 @@ export const extraCourse23: ExtraCourse = {
         },
         {
           type: "paragraph",
-          text: "Plants need 17 essential nutrients. Macronutrients (N-P-K): Nitrogen for leaf growth, Phosphorus for roots and flowers, Potassium for overall health. Secondary nutrients: Calcium, Magnesium, Sulfur. Micronutrients: Iron, Manganese, Zinc, Copper, Boron, Molybdenum, Chlorine, Nickel.",
+          text: "Micronutrients — Iron, Manganese, Zinc, Copper, Boron, Molybdenum, Chlorine, and Nickel — are needed in tiny quantities but are just as essential. Boron deficiency causes hollow stems in brassicas. Iron deficiency creates interveinal yellowing in new leaves. Zinc is critical for enzyme function and is often deficient in high-pH soils. The key principle is Liebig's Law of the Minimum: plant growth is limited by the scarcest nutrient, not the most abundant. A field with abundant N-P-K but缺 boron will still show boron deficiency symptoms.",
         },
         {
-          type: "paragraph",
-          text: "The Plant Variety Database joins 1,036 USDA FoodData Central nutrition records to growable varieties. This enables growing decisions based on nutritional goals — for example, selecting high-vitamin-K leafy greens that grow in your zone, or choosing high-protein legumes suited to your climate.",
+          type: "code",
+          text: "SOIL pH - EFFECT ON NUTRIENT AVAILABILITY\n\npH 4.5-5.5: Mn, Fe, Al, B available — risk of Al/Mn toxicity\npH 5.5-6.0: Most nutrients increasing — risk of Mo deficiency\npH 6.0-7.0: ALL nutrients available (ideal) — minimal risk\npH 7.0-7.5: Most nutrients adequate — Fe/Zn deficiency starts\npH 7.5-8.5: Mo available, others declining — Fe/Zn/Mn locked out\n\nAmendment guide:\n  Too acidic (pH < 6.0): Apply agricultural lime (CaCO3)\n    Rate: 1-2 kg/m2 to raise pH by 1 full unit (varies by soil type)\n  Too alkaline (pH > 7.5): Apply eleite sulfur or acidifying compost\n    Rate: 0.5-1.0 kg/m2 to lower pH by 1 full unit\n  Clay soils buffer more strongly: need higher amendment rates",
+        },
+        {
+          type: "note",
+          tone: "warn",
+          text: "Always test your soil before amending. Over-liming (raising pH too high) locks out iron and zinc, creating deficiency symptoms that look like disease. Soil tests cost $15-30 and can save hundreds in wasted amendments. Test in autumn so you have time for lime to react before spring planting.",
         },
         {
           type: "list",
           items: [
-            "Most vegetables thrive in soil pH 6.0-7.0.",
-            "Nitrogen (N) drives leaf growth; Phosphorus (P) drives roots and flowers.",
-            "Test your soil before selecting varieties.",
-            "Amend soil with lime (raise pH), sulfur (lower pH), or compost (improve structure).",
+            "Soil pH controls nutrient availability — the most critical factor for plant nutrition.",
+            "Most vegetables thrive in pH 6.0-7.0 where all 17 essential nutrients are available.",
+            "N-P-K are macronutrients: Nitrogen for leaves, Phosphorus for roots/flowers, Potassium for overall health.",
+            "Liebig's Law of the Minimum: growth is limited by the scarcest nutrient, not the most abundant.",
+            "Always soil test before amending — over-liming causes more problems than it solves.",
+            "Amend soil with lime (raise pH), sulfur (lower pH), or compost (improve structure and buffering).",
           ],
         },
         {
@@ -260,28 +345,43 @@ export const extraCourse23: ExtraCourse = {
           passPercent: 60,
           questions: [
             {
-              question: "What pH range do most vegetables prefer?",
+              question: "Why is soil pH so important for crop production?",
               options: [
-                "4.0-5.0 (strongly acidic)",
-                "5.0-6.0 (moderately acidic)",
-                "6.0-7.0 (slightly acidic to neutral)",
-                "7.5-8.5 (alkaline)",
+                "It determines soil temperature",
+                "It controls the chemical availability of nutrients to plant roots",
+                "It prevents all soil-borne diseases",
+                "It determines soil texture and drainage",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
-              question: "Which macronutrient is primarily responsible for leaf growth?",
+              question: "A tomato plant shows yellowing of its oldest lower leaves while new growth is green. What is most likely deficient?",
               options: [
-                "Phosphorus (P)",
-                "Potassium (K)",
-                "Nitrogen (N)",
-                "Calcium (Ca)",
+                "Iron — affects new leaves first",
+                "Nitrogen — mobile nutrient moves from old leaves to new growth",
+                "Calcium — causes blossom-end rot",
+                "Phosphorus — causes purple leaf tinting",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
-              question: "How many essential plant nutrients are there?",
-              options: ["6", "12", "17", "24"],
+              question: "What is Liebig's Law of the Minimum?",
+              options: [
+                "Plants need a minimum of 17 nutrients to grow",
+                "Growth is limited by the scarcest available nutrient, not the most abundant",
+                "Minimum tillage produces the best yields",
+                "Crops need minimum spacing to thrive",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "A farmer's soil test shows pH 8.2. Which deficiency is most likely to appear?",
+              options: [
+                "Nitrogen deficiency",
+                "Calcium deficiency",
+                "Iron or zinc deficiency — locked out at high pH",
+                "Phosphorus deficiency",
+              ],
               answerIndex: 2,
             },
           ],
@@ -293,7 +393,11 @@ export const extraCourse23: ExtraCourse = {
       content: [
         {
           type: "paragraph",
-          text: "Not all varieties perform well in containers. The Plant Variety Database flags container-friendly varieties, which are bred for compact growth, shallow root systems, and productivity in confined spaces. Look for determinate tomatoes, bush beans, dwarf peppers, and compact herbs.",
+          text: "Not all varieties perform well in containers. The Plant Variety Database flags container-friendly varieties, which are bred for compact growth, shallow root systems, and productivity in confined spaces. Look for determinate tomatoes (set fruit all at once, then stop), bush beans (no trellis needed), dwarf peppers, and compact herbs. Container growing changes the physics of plant life — roots encounter temperature fluctuations 2-3× greater than in-ground, water evaporates faster from exposed surfaces, and nutrient reserves deplete rapidly in small volumes of media.",
+        },
+        {
+          type: "paragraph",
+          text: "Container size directly determines yield potential. The root zone volume limits how much the plant can forage for water and nutrients. A tomato in a 5-gallon bucket may produce 5-8 lb of fruit; the same variety in a 15-gallon fabric pot can produce 15-25 lb. The general rule is: the container diameter should be at least 1/3 the plant's mature spread. Match container size to plant needs: Small (6-8 inches / 15-20 cm): herbs, lettuce, radishes. Medium (10-14 inches / 25-35 cm): peppers, bush beans, carrots. Large (16-20 inches / 40-50 cm): tomatoes, squash, cucumbers. Extra-large (24+ inches / 60+ cm): fruit trees, large squash varieties.",
         },
         {
           type: "video",
@@ -301,16 +405,23 @@ export const extraCourse23: ExtraCourse = {
           caption: "Container gardening — selecting and growing varieties in small spaces.",
         },
         {
-          type: "paragraph",
-          text: "Match container size to plant needs: (1) Small (6-8 inches): herbs, lettuce, radishes; (2) Medium (10-14 inches): peppers, bush beans, carrots; (3) Large (16-20 inches): tomatoes, squash, cucumbers; (4) Extra-large (24+ inches): fruit trees, large squash varieties. Always ensure drainage holes.",
+          type: "code",
+          text: "CONTAINER GROWING - KEY NUMBERS\n\n6-8 in (15cm): Herbs, lettuce, radishes → Continuous harvest\n10-14 in (30cm): Peppers, bush beans, herbs → 2-5 lb per plant\n16-20 in (50cm): Tomatoes, squash, cucumbers → 8-20 lb per plant\n24+ in (60cm): Fruit trees, large vines → Variable\n\nSOIL MIX RECIPE (by volume):\n  1/3 peat moss or coco coir → moisture retention\n  1/3 perlite or pumice → drainage and aeration\n  1/3 compost or worm castings → nutrition and biology\n\nWATERING RULES:\n  Check daily (twice daily in summer above 85°F)\n  Water until 10-20% drains from bottom holes\n  Mulch surface with 1 inch of straw to reduce evaporation\n  Feed weekly with half-strength liquid fertilizer after 4 weeks",
+        },
+        {
+          type: "note",
+          tone: "info",
+          text: "Vertical growing multiplies space efficiency. Trellis indeterminate tomatoes, cucumbers, and pole beans upward instead of letting them sprawl. A 4×8 ft raised bed with vertical trellises on the north side can produce 2-3× the yield of the same bed without vertical support, because light intercept and air circulation are both improved.",
         },
         {
           type: "list",
           items: [
-            "Determinate (bush) tomatoes are best for containers.",
-            "Container soil mix: 1/3 peat moss, 1/3 perlite, 1/3 compost.",
-            "Use trellises for vining crops to maximize vertical space.",
-            "Add slow-release fertilizer at planting time.",
+            "Determinate (bush) tomatoes are best for containers — they set fruit all at once, then stop growing.",
+            "Container volume directly limits yield — bigger containers produce more food per plant.",
+            "Use a soil mix of 1/3 peat, 1/3 perlite, 1/3 compost for optimal drainage and nutrition.",
+            "Containers dry out 2-3× faster than in-ground beds — check moisture daily.",
+            "Trellis vining crops upward to multiply usable growing space by 2-3×.",
+            "Add slow-release fertilizer at planting and supplement with liquid feed after 4 weeks.",
           ],
         },
         {
@@ -319,27 +430,42 @@ export const extraCourse23: ExtraCourse = {
           passPercent: 60,
           questions: [
             {
-              question: "Which tomato type is best for containers?",
+              question: "Why do determinate tomatoes perform better in containers than indeterminate varieties?",
               options: [
-                "Indeterminate (vining)",
-                "Determinate (bush)",
-                "Cherry only",
-                "Any type works equally",
+                "Determinate tomatoes taste better",
+                "Determinate varieties have compact growth and set fruit all at once, matching container constraints",
+                "Indeterminate tomatoes cannot survive in containers at all",
+                "Determinate tomatoes require no water",
               ],
               answerIndex: 1,
             },
             {
-              question: "What is the recommended container size for growing peppers?",
-              options: ["6-8 inches", "10-14 inches", "16-20 inches", "24+ inches"],
+              question: "A grower plants a tomato in a 5-gallon bucket and gets 6 lb of fruit. What would most likely increase yield?",
+              options: [
+                "Moving the container to full shade",
+                "Switching to a 15-gallon fabric pot with the same variety",
+                "Reducing watering frequency",
+                "Adding more perlite to the soil mix",
+              ],
               answerIndex: 1,
             },
             {
-              question: "What is the key component for drainage in container soil mix?",
+              question: "What is the primary function of perlite in container soil mix?",
               options: [
-                "Peat moss",
-                "Compost",
-                "Perlite or vermiculite",
-                "Sand only",
+                "Adds nitrogen to feed the plant",
+                "Retains moisture for longer periods",
+                "Provides drainage and aeration to prevent root rot",
+                "Lowers soil pH for acid-loving plants",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "Why should container surfaces be mulched?",
+              options: [
+                "Mulch prevents soil from blowing out of the container",
+                "Mulch adds essential nutrients directly to leaves",
+                "Mulch reduces surface evaporation and moderates root zone temperature",
+                "Mulch eliminates the need for watering entirely",
               ],
               answerIndex: 2,
             },
@@ -352,7 +478,11 @@ export const extraCourse23: ExtraCourse = {
       content: [
         {
           type: "paragraph",
-          text: "Cold frames are bottomless boxes with transparent lids that trap solar heat, extending the growing season by 4-8 weeks. Place them against south-facing walls for maximum sun exposure. Hotbeds add a layer of decomposing manure beneath the soil for bottom heat, enabling early seedling starts.",
+          text: "Season extension is the practice of modifying the growing environment to start crops earlier in spring and harvest later into autumn (or even winter). The economic impact is significant: farms that extend their season by 6-8 weeks at each end can capture early-season and late-season premiums of 30-50% over commodity-season pricing, because they supply fresh produce when most competitors cannot. The three primary tools are cold frames, row covers, and high tunnels.",
+        },
+        {
+          type: "paragraph",
+          text: "Cold frames are bottomless boxes with transparent lids (glass or polycarbonate) that trap solar radiation via the greenhouse effect. They warm the soil and air inside by 10-20°F above ambient. Place them against south-facing walls to maximise reflected heat and block prevailing cold winds. Propping the lid open on warm days (above 60°F inside) prevents overheating — air temperatures inside an unventilated cold frame on a sunny day can exceed 100°F and kill transplants. Hotbeds add a 4-inch layer of fresh horse manure beneath the growing medium; microbial decomposition generates bottom heat for 3-4 weeks, enabling direct sowing 4-6 weeks before the last frost.",
         },
         {
           type: "video",
@@ -361,21 +491,27 @@ export const extraCourse23: ExtraCourse = {
         },
         {
           type: "paragraph",
-          text: "Floating row covers (lightweight fabric) protect crops from frost while allowing light and water through. Heavy-weight covers provide 4-8°F of frost protection. Low tunnels (hoops with plastic or fabric) create miniature greenhouses over beds, extending the season cost-effectively.",
+          text: "Floating row covers (lightweight spunbond fabric at 0.5-1.0 oz/yd²) protect crops from frost while allowing 85-95% of light and rain through. They float directly on crops or are supported by wire hoops. Heavy-weight covers (1.5-2.0 oz/yd²) provide 4-8°F of frost protection and also serve as insect barriers against flea beetles, cabbage moths, and aphids. Low tunnels (wire or PVC hoops with plastic or fabric) create miniature greenhouses over beds, providing 8-15°F of frost protection and the most cost-effective season extension for row crops.",
         },
         {
-          type: "list",
-          items: [
-            "Cold frames extend the growing season by 4-8 weeks at each end.",
-            "Heavy-weight row covers provide 4-8°F of frost protection.",
-            "South-facing slopes are warmer; valleys collect cold air.",
-            "With season extension, grow varieties rated 1-2 zones warmer than yours.",
-          ],
+          type: "code",
+          text: "SEASON EXTENSION COMPARISON\n\nRow cover (light): 2-4°F protection, $30-50/bed, 2-3 week gain\nRow cover (heavy): 4-8°F protection, $60-100/bed, 3-4 week gain\nLow tunnel (plastic): 8-15°F protection, $50-80/bed, 4-6 week gain\nCold frame: 10-20°F protection, $100-300/bed, 6-8 week gain\nHigh tunnel: 15-25°F protection, $2-5/sq ft, 8-12 week gain\n\nCOLD FRAME MANAGEMENT:\n  Open lid when inside temp > 60°F (use a stick to prop)\n  Close lid before sunset on clear, cold nights\n  Ventilation prevents leggy seedlings reaching for light\n  Move hardening transplants outdoors progressively:\n    Week 1: Open 2 hrs/day → Week 2: 4 hrs → Week 3: 8 hrs → Week 4: overnight",
         },
         {
           type: "note",
           tone: "info",
-          text: "Every farm has microclimates — areas that are warmer, cooler, windier, or more sheltered. Map your microclimates and site crops accordingly.",
+          text: "Every farm has microclimates — areas that are warmer, cooler, windier, or more sheltered. South-facing slopes absorb more solar radiation. Valleys and low spots collect cold air that drains downhill (frost pockets). Stone walls and buildings radiate stored heat at night. Map your microclimates using a max/min thermometer placed at different locations over two weeks, and site your season extension structures in the warmest microclimates.",
+        },
+        {
+          type: "list",
+          items: [
+            "Cold frames trap solar heat, extending the growing season by 6-8 weeks at each end.",
+            "Place cold frames against south-facing walls for maximum reflected heat and wind protection.",
+            "Heavy-weight row covers provide 4-8°F of frost protection and double as insect barriers.",
+            "Low tunnels (hoops + plastic) provide 8-15°F of frost protection — the most cost-effective method.",
+            "Always ventilate enclosed structures when inside temperature exceeds 60°F to prevent overheating.",
+            "Map your microclimates with thermometers before deciding where to place extension structures.",
+          ],
         },
         {
           type: "quiz",
@@ -383,23 +519,43 @@ export const extraCourse23: ExtraCourse = {
           passPercent: 60,
           questions: [
             {
-              question: "How much frost protection does a heavy-weight row cover provide?",
-              options: ["1-2°F", "4-8°F", "15-20°F", "25-30°F"],
-              answerIndex: 1,
-            },
-            {
-              question: "Where should you place a cold frame for maximum effectiveness?",
+              question: "Why must cold frames be vented on sunny days?",
               options: [
-                "North-facing slope",
-                "Against a south-facing wall",
-                "In a valley",
-                "Under a tree canopy",
+                "To let rain in for natural watering",
+                "Air temperatures can exceed 100°F and kill transplants inside an unventilated frame",
+                "To prevent beneficial insects from being trapped",
+                "To equalize pressure with the outside atmosphere",
               ],
               answerIndex: 1,
             },
             {
-              question: "How many weeks can cold frames typically extend the growing season?",
-              options: ["1-2 weeks", "4-8 weeks", "12-16 weeks", "Year-round"],
+              question: "Which season extension method provides the most frost protection at the lowest cost per bed?",
+              options: [
+                "Lightweight floating row cover",
+                "Hotbed with fresh manure",
+                "Low tunnel with plastic over hoops",
+                "Cold frame with glass lid",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "What is a 'frost pocket' and why does it matter for crop placement?",
+              options: [
+                "A container that collects frost — needs insulation",
+                "A low-lying area where cold air drains and settles, creating a microclimate 2-3°F colder than surrounding slopes",
+                "A pocket of frost-resistant seeds stored for emergencies",
+                "A cold frame that has lost its insulation",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What is the purpose of the hardening-off process for transplants?",
+              options: [
+                "To harden the soil around the roots",
+                "To gradually acclimate indoor-grown seedlings to outdoor conditions (wind, UV, temperature swings) over 1-2 weeks",
+                "To apply a protective chemical coating to the leaves",
+                "To compact the potting mix so the plant is more stable",
+              ],
               answerIndex: 1,
             },
           ],
