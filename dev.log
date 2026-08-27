@@ -3,7 +3,5 @@
 - Network:       http://172.20.0.26:3000
 - Environments: .env.local
 ✓ Ready in 3.4s
-✓ Running next.config.ts took 494ms
-⚠ Slow filesystem detected. The benchmark took 403ms. If /home/daytona/codebase/.next/dev is a network drive, consider moving it to a local folder.
-See more: https://nextjs.org/docs/app/guides/local-development
+✓ Running next.config.ts took 110ms
 
