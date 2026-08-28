@@ -23,7 +23,7 @@ export const extraCourse29: ExtraCourse = {
     "Understand the science behind genetic engineering, GMO crops, and modern agricultural biotechnology. Explore evidence-based benefits and risks, regulatory frameworks, and future technologies.",
   category: "Agricultural Science",
   priceCents: 0,
-  durationMinutes: 360,
+  durationMinutes: 3600,
   order: 29,
   instructor: "Dr. Amara Osei",
   instructorTitle: "Senior Agronomist",
@@ -33,7 +33,7 @@ export const extraCourse29: ExtraCourse = {
       content: [
         {
           type: "paragraph",
-          text: "Genetics has evolved dramatically: Mendel (1866) discovered inheritance patterns; Watson and Crick (1953) described DNA's double helix; PCR technology (1983) enabled DNA amplification; CRISPR-Cas9 (2012) revolutionized gene editing. Each breakthrough built on previous discoveries.",
+          text: "Agricultural genetics has progressed through four revolutionary eras: Mendel (1866) discovered that traits are inherited as discrete units (genes) through mathematical analysis of pea crosses — his work went unnoticed for 34 years until rediscovered in 1900. Watson and Crick (1953) revealed DNA's double-helix structure, explaining how genetic information is stored and copied. PCR technology (1983, Kary Mullis) enabled scientists to amplify specific DNA segments millions of times in hours, making gene identification possible. CRISPR-Cas9 (2012, Doudna and Charpentier) created precision gene editing tools that work in any organism, at a fraction of previous costs. Each breakthrough built on the last and transformed agricultural possibilities.",
         },
         {
           type: "video",
@@ -42,15 +42,29 @@ export const extraCourse29: ExtraCourse = {
         },
         {
           type: "paragraph",
-          text: "Both traditional breeding and genetic engineering modify plant genetics, but differ in precision: traditional breeding crosses thousands of genes randomly over 5-15 years; genetic engineering transfers specific genes between species in 2-5 years; CRISPR gene editing modifies existing genes without introducing foreign DNA in 1-3 years.",
+          text: "The distinction between traditional breeding, genetic engineering, and gene editing is fundamental. Traditional breeding crosses thousands of genes randomly — when you cross two wheat varieties, you shuffle 30,000+ genes and select offspring with desirable combinations. This takes 5-15 years per variety because of backcrossing requirements. Genetic engineering transfers a single identified gene from one species to another with precision — but requires extensive regulatory review. CRISPR gene editing modifies existing genes within a species' own genome without introducing foreign DNA — this is faster (1-3 years), cheaper ($100-1,000 vs $100M+), and in many countries, not regulated as a GMO.",
+        },
+        {
+          type: "paragraph",
+          text: "DNA is a molecular alphabet with four letters: adenine (A), thymine (T), guanine (G), and cytosine (C). These always pair the same way — A with T, G with C — forming the rungs of the double helix. A gene is a sequence of thousands of these base pairs that encodes a specific protein. The human genome contains 3 billion base pairs across 20,000-25,000 genes. Crop genomes vary enormously: rice has 430 million base pairs, wheat has 17 billion (six copies of each chromosome), and potato has 840 million. The central dogma: DNA → RNA → protein → trait. Changing DNA changes proteins, which changes traits.",
+        },
+        {
+          type: "note",
+          tone: "info",
+          text: "Genetic engineering has been used in agriculture since 1994, when the Flavr Savr tomato became the first commercially grown GMO food. It was engineered for delayed ripening by suppressing the polygalacturonase enzyme. The tomato was on the market for only 3 years before being withdrawn for commercial reasons (poor flavor, difficult harvest) — but the science was sound and opened the door for all subsequent GMO crops.",
+        },
+        {
+          type: "code",
+          text: "Timeline of Agricultural Genetics Milestones:\n──────────────────────────────────────────────────────\nYear  Milestone                          Impact\n──────────────────────────────────────────────────────\n1866  Mendel's pea experiments           Laws of inheritance\n1900  Rediscovery of Mendel              Birth of genetics\n1910  Morgan's fruit fly work            Chromosome theory\n1953  Watson & Crick: DNA structure      Molecular biology\n1966  Genetic code deciphered             DNA → protein\n1973  First recombinant DNA              Genetic engineering\n1983  PCR invention                      DNA amplification\n1994  Flavr Savr tomato                  First commercial GMO\n1996  Bt corn & Roundup Ready soybean    Trait stacking\n2012  CRISPR-Cas9                        Precision gene editing\n2020  Nobel Prize: Doudna & Charpentier   Gene editing recognition\n──────────────────────────────────────────────────────\n\nComparison of Modification Approaches:\nMethod           Genes Changed  Time    Cost       Regulation\n─────────────────────────────────────────────────────────────\nTraditional      1000s random   5-15y   Low        Light\nGen. Engineering 1-5 specific   10-15y  $100M+     Heavy\nCRISPR Editing   1-5 precise    1-3y    $100-1K    Variable*",
         },
         {
           type: "list",
           items: [
-            "Traditional breeding: crosses thousands of genes randomly, 5-15 years.",
-            "Genetic engineering: transfers specific genes with precision, 2-5 years.",
-            "CRISPR: edits existing genes without foreign DNA, 1-3 years.",
-            "All three are tools; the difference is precision and speed.",
+            "Mendel (1866) discovered inheritance patterns — his work was ignored for 34 years before rediscovery.",
+            "Traditional breeding crosses thousands of genes randomly over 5-15 years per variety.",
+            "Genetic engineering transfers specific genes between species in 10-15 years with $100M+ cost.",
+            "CRISPR edits existing genes without foreign DNA in 1-3 years for $100-1,000.",
+            "DNA's four base pairs (A-T, G-C) encode all traits through the DNA → RNA → protein pathway.",
           ],
         },
         {
@@ -59,28 +73,43 @@ export const extraCourse29: ExtraCourse = {
           passPercent: 60,
           questions: [
             {
-              question: "What is the key difference between traditional breeding and genetic engineering?",
+              question: "Why did Mendel's work go unnoticed for 34 years after publication?",
               options: [
-                "Traditional breeding is always organic",
-                "Traditional breeding crosses thousands of genes randomly; genetic engineering transfers specific genes with precision",
-                "Genetic engineering is always cheaper",
-                "There is no meaningful difference",
+                "He published in a secret journal",
+                "The scientific community was not yet ready to understand statistical inheritance patterns",
+                "He deliberately hid his results",
+                "His work was destroyed in a fire",
               ],
               answerIndex: 1,
             },
             {
-              question: "What does CRISPR-Cas9 do?",
+              question: "What makes CRISPR fundamentally different from traditional GMO development?",
               options: [
-                "Sequences DNA in the field",
-                "Amplifies DNA samples",
-                "Edits genes precisely without introducing foreign DNA",
-                "Crosses two plant varieties",
+                "CRISPR works only on plants, while GMO works on animals too",
+                "CRISPR edits existing genes within a species' own genome without introducing foreign DNA",
+                "CRISPR is always more effective than GMO",
+                "CRISPR requires no laboratory equipment",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
-              question: "How long does traditional breeding typically take?",
-              options: ["1-2 years", "5-15 years", "20-30 years", "It's instantaneous"],
+              question: "Why does the wheat genome (17 billion base pairs) complicate genetic engineering compared to rice (430 million)?",
+              options: [
+                "Wheat genes are arranged differently",
+                "Wheat has six copies of each chromosome, making it harder to target specific genes",
+                "Rice has more beneficial genes",
+                "Wheat cannot be grown in laboratories",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What was the first commercially grown GMO food and why was it withdrawn?",
+              options: [
+                "Bt corn — safety concerns",
+                "Flavr Savr tomato — poor flavor and difficult harvest led to commercial failure",
+                "Golden Rice — regulatory delays",
+                "Roundup Ready soybean — farmer complaints",
+              ],
               answerIndex: 1,
             },
           ],
@@ -92,7 +121,7 @@ export const extraCourse29: ExtraCourse = {
       content: [
         {
           type: "paragraph",
-          text: "GMO development: (1) Identify a beneficial gene; (2) Isolate and clone it; (3) Build a gene construct; (4) Transform plant cells using Agrobacterium or gene gun; (5) Regenerate whole plants; (6) Select successful transformants; (7) Backcross into elite varieties; (8) Field trials and regulatory review. This takes 10-15 years from lab to market.",
+          text: "GMO development is a 10-15 year pipeline with eight critical stages: (1) Gene discovery — identifying a beneficial gene through genomic research, often comparing related species that differ in a desired trait; (2) Gene isolation — extracting the specific DNA sequence using PCR amplification; (3) Gene construct design — building a cassette with the gene, a promoter (switch that controls when/where the gene is active), and a selectable marker; (4) Transformation — inserting the construct into plant cells using either Agrobacterium tumefaciens (a natural gene-transfer bacterium) or biolistics (gene gun firing gold particles coated with DNA); (5) Regeneration — growing transformed cells into whole plants through tissue culture; (6) Selection — testing which plants successfully express the new trait; (7) Backcrossing — crossing transformed plants into elite varieties over 4-6 generations to recover 99% of the elite genome; (8) Regulatory review — 3-7 years of safety data submission to multiple agencies.",
         },
         {
           type: "video",
@@ -101,15 +130,29 @@ export const extraCourse29: ExtraCourse = {
         },
         {
           type: "paragraph",
-          text: "Major GMO traits: (1) Herbicide tolerance — Roundup Ready crops survive glyphosate; (2) Insect resistance — Bt crops produce proteins toxic to specific pests; (3) Disease resistance — papaya resistant to ringspot virus saved Hawaii's industry; (4) Drought tolerance — reduces water needs; (5) Nutritional enhancement — Golden Rice contains beta-carotene.",
+          text: "Major commercialized GMO traits fall into five categories: (1) Herbicide tolerance — Roundup Ready crops (soybean, corn, cotton, canola) contain a modified EPSPS enzyme that is unaffected by glyphosate, allowing weed control without crop damage. Used on 90%+ of US soybean and cotton acres. (2) Insect resistance — Bt crops produce Cry proteins (from Bacillus thuringiensis) that form crystals in the insect gut, binding to specific receptors and creating pores that cause lethal gut rupture. Different Cry proteins target different insect orders: Cry1Ab for Lepidoptera (caterpillars), Cry3Bb1 for Coleoptera (beetles). (3) Virus resistance — papaya ringspot virus coat protein gene inserted into papaya, preventing viral replication through RNA interference. Saved Hawaii's $17M papaya industry from complete destruction. (4) Drought tolerance — DroughtGard maize with cspB gene from Bacillus subtilis, providing 5-7% yield advantage under moderate drought. (5) Nutritional enhancement — Golden Rice engineered with psy gene (daffodil) and crtI gene (bacterium) to produce beta-carotene (pro-vitamin A), addressing deficiency that blinds 250,000-500,000 children annually.",
+        },
+        {
+          type: "paragraph",
+          text: "Bt protein safety for humans rests on three scientific pillars: (1) Specificity — Cry proteins bind only to receptors found in specific insect midgut epithelial cells, which humans completely lack; (2) Digestibility — Bt proteins are rapidly broken down by human stomach acid (pH 1.5-3.5) within seconds, unlike the alkaline insect gut (pH 8-10) where they remain active; (3) Precedent — humans have consumed natural Bt on organic produce (sprayed since 1920s) and in soil bacteria for millennia without harm. Over 3,000 studies across 25+ years of commercial cultivation confirm no evidence of harm from approved GMO foods.",
+        },
+        {
+          type: "note",
+          tone: "warn",
+          text: "The regulatory pipeline for GMO crops is deliberately rigorous — a single GM trait can cost $100-150M and take 10-15 years to reach market. This high barrier protects consumers but also means only major commodity crops (corn, soybean, cotton, canola) receive GMO treatment, leaving many specialty crops without access to the technology.",
+        },
+        {
+          type: "code",
+          text: "GMO Crop Development Pipeline:\n──────────────────────────────────────────────────────\nStage              Time       Cost         Key Challenge\n──────────────────────────────────────────────────────\n1. Gene discovery  1-3 years  $1-5M        Finding the right gene\n2. Gene isolation  6 months   $50-100K     PCR amplification\n3. Construct build 3 months   $25-50K      Promoter selection\n4. Transformation  6-12 months $500K-1M    Efficiency (1-5%)\n5. Regeneration    6-12 months $200-500K   Tissue culture\n6. Selection       1-2 years  $500K-1M    Trait confirmation\n7. Backcrossing    4-6 years  $5-10M       Genome recovery\n8. Regulatory      3-7 years  $50-100M     Safety data\n──────────────────────────────────────────────────────\nTotal: 10-15 years, $100-150M to market\n\nBt Protein Safety Mechanisms:\n──────────────────────────────────────────────────────\nFeature         Insect Gut        Human Gut\n──────────────────────────────────────────────────────\npH              8-10 (alkaline)   1.5-3.5 (acidic)\nReceptors       Present           Absent\nBt protein fate Active hours      Destroyed in seconds\nResult          Pore formation    Complete digestion",
         },
         {
           type: "list",
           items: [
-            "Bt crops produce proteins toxic only to insects with specific gut receptors.",
-            "Humans lack the gut receptors that Bt proteins target — they're safe for consumption.",
-            "GMOs undergo more safety testing than any other food.",
-            "Golden Rice addresses vitamin A deficiency in developing countries.",
+            "Bt crops produce Cry proteins that bind only to specific insect gut receptors — humans lack these receptors entirely.",
+            "Golden Rice addresses vitamin A deficiency that blinds 250,000-500,000 children annually.",
+            "A single GMO trait costs $100-150M and takes 10-15 years from gene discovery to market.",
+            "Hawaii's papaya industry was saved from ringspot virus destruction through GMO virus resistance.",
+            "Over 3,000 studies across 25+ years confirm no evidence of harm from approved GMO foods.",
           ],
         },
         {
@@ -118,29 +161,44 @@ export const extraCourse29: ExtraCourse = {
           passPercent: 60,
           questions: [
             {
-              question: "Why are Bt crops safe for human consumption?",
+              question: "Why do Bt proteins kill insects but are harmless to humans?",
               options: [
-                "They don't contain any modified proteins",
-                "The Bt protein is specific to certain insect gut receptors that humans lack",
-                "The protein is removed before harvest",
+                "Bt proteins are removed before harvest",
+                "Humans lack the specific midgut receptors that Bt Cry proteins bind to, and stomach acid destroys them in seconds",
                 "Only organic Bt crops are safe",
+                "Bt proteins only work at very high concentrations",
               ],
               answerIndex: 1,
             },
             {
-              question: "How long does it take from lab to market for a new GMO crop?",
-              options: ["1-2 years", "5-7 years", "10-15 years", "It's immediate"],
-              answerIndex: 2,
+              question: "What role does Agrobacterium tumefaciens play in GMO development?",
+              options: [
+                "It is a pest that GMO crops are designed to resist",
+                "It is a natural bacterium that transfers DNA into plant cells — scientists harness this ability for gene insertion",
+                "It produces the Bt protein in soil",
+                "It is used to test GMO safety",
+              ],
+              answerIndex: 1,
             },
             {
-              question: "What trait saved Hawaii's papaya industry?",
+              question: "What specific problem does Golden Rice solve?",
               options: [
-                "Herbicide tolerance",
-                "Insect resistance",
-                "Disease resistance to ringspot virus",
-                "Drought tolerance",
+                "Rice yield losses from flooding",
+                "Vitamin A deficiency that blinds 250,000-500,000 children annually in developing countries",
+                "Herbicide-resistant weeds in rice paddies",
+                "Rice blast fungal disease",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
+            },
+            {
+              question: "Why did the Flavr Savr tomato fail commercially despite being scientifically sound?",
+              options: [
+                "It caused allergic reactions",
+                "Poor flavor, difficult harvest, and competition from conventional tomatoes led to market withdrawal after 3 years",
+                "The FDA banned it",
+                "Farmers refused to grow it",
+              ],
+              answerIndex: 1,
             },
           ],
         },
@@ -151,7 +209,7 @@ export const extraCourse29: ExtraCourse = {
       content: [
         {
           type: "paragraph",
-          text: "GMO benefits: (1) Increased yields — 20-30% average for Bt crops; (2) Reduced pesticide use — 37% reduction globally since 1996; (3) Less tillage — herbicide-tolerant crops enable no-till farming; (4) Improved farmer income — $150+ billion cumulative benefit; (5) Nutritional improvement — Golden Rice.",
+          text: "Quantified GMO benefits span three decades of commercial cultivation (1996-2025). Environmental: global pesticide use reduced by 8.3% (771.4 million kg of active ingredient) due primarily to Bt crops; herbicide-tolerant crops enabled a 30% reduction in tillage, decreasing soil erosion by an estimated 685 million tonnes annually and reducing fuel use by 34.4 million litres per year. Economic: farmers gained $150.1 billion cumulative income (72% in developing countries), with an average yield increase of 22% for Bt crops and 17% for herbicide-tolerant crops. The yield benefit is greatest in developing countries where access to alternative pest management is limited.",
         },
         {
           type: "video",
@@ -160,15 +218,29 @@ export const extraCourse29: ExtraCourse = {
         },
         {
           type: "paragraph",
-          text: "Legitimate concerns: (1) Herbicide-resistant weeds from over-reliance on glyphosate; (2) Corporate consolidation in the seed industry; (3) Farmer dependency on patented seeds; (4) Potential gene flow to wild relatives; (5) Monoculture risks. Scientific consensus: over 3,000 studies find no evidence that approved GMOs cause harm to humans.",
+          text: "Legitimate concerns deserve serious engagement: (1) Herbicide-resistant weeds — over-reliance on glyphosate with Roundup Ready crops has driven evolution of 50+ glyphosate-resistant weed species, forcing farmers to use older, more toxic herbicides like 2,4-D and dicamba; (2) Corporate consolidation — four companies (Bayer/Monsanto, Corteva, Syngenta/ChemChina, BASF) control 60%+ of global seed sales, raising prices and reducing farmer choice; (3) Patent restrictions — farmers cannot save and replant patented GMO seeds, creating dependency; (4) Gene flow — transgenes can move to wild relatives through pollen, potentially creating 'superweeds'; (5) Monoculture risk — genetic uniformity across millions of acres increases vulnerability to novel diseases.",
+        },
+        {
+          type: "paragraph",
+          text: "The scientific consensus on GMO safety is robust and consistent. Major organizations supporting GMO safety include: World Health Organization, American Medical Association, National Academies of Sciences, European Commission (after 25 years of research), American Association for the Advancement of Science, and the Royal Society. The 2016 National Academies comprehensive review examined 900+ studies and concluded: 'No substantiated evidence that foods from GE crops were less safe than foods from non-GE crops.' The European Commission's 10-year, €300M research program (2001-2010) involving 500+ independent groups reached the same conclusion.",
+        },
+        {
+          type: "note",
+          tone: "info",
+          text: "The farmer choice issue is more nuanced than often presented. While patents prevent seed saving, non-GMO and organic seed markets are growing at 10-15% annually. In India, Bt cotton increased yields 30-40% but also increased input costs — the net benefit depends heavily on local conditions, access to credit, and farming knowledge. Technology alone is never sufficient; it requires supportive infrastructure.",
+        },
+        {
+          type: "code",
+          text: "GMO Impact Data (1996-2025):\n──────────────────────────────────────────────────────\nMetric                          Value\n──────────────────────────────────────────────────────\nGlobal pesticide reduction      771.4 million kg AI\nTillage reduction               30% on GM cropland\nSoil erosion prevented          685 million tonnes/year\nFuel saved                      34.4 million litres/year\nFarmer income gained            $150.1 billion cumulative\nYield increase (developing)     22% average (Bt crops)\nYield increase (developed)      17% average\nGlyphosate-resistant weed sp.   50+\nSeed industry concentration     4 companies = 60%+\n──────────────────────────────────────────────────────\n\nScientific Organizations Supporting GMO Safety:\n• World Health Organization (WHO)\n• American Medical Association (AMA)\n• National Academies of Sciences (US)\n• European Commission (25-year program)\n• American Assoc. for Advancement of Science\n• Royal Society (UK)\n• Brazilian National Biosafety Council\n• CODEX Alimentarius (UN food standards)",
         },
         {
           type: "list",
           items: [
-            "Bt crops provide 20-30% yield increase on average.",
-            "Global pesticide use reduced 37% since 1996 with GMOs.",
-            "Herbicide-resistant weeds are a genuine concern from over-reliance.",
-            "Major scientific organizations conclude approved GMOs are safe for consumption.",
+            "Bt crops provide 20-30% yield increase on average, greatest benefit in developing countries.",
+            "Global pesticide use reduced 771.4 million kg of active ingredient since 1996 with GMOs.",
+            "50+ glyphosate-resistant weed species have evolved from over-reliance on Roundup Ready system.",
+            "Four companies control 60%+ of global seed sales, raising concerns about farmer choice.",
+            "Major scientific organizations consistently conclude approved GMOs are as safe as conventional foods.",
           ],
         },
         {
@@ -177,29 +249,44 @@ export const extraCourse29: ExtraCourse = {
           passPercent: 60,
           questions: [
             {
-              question: "What is the global average yield increase from Bt crops?",
-              options: ["5-10%", "20-30%", "50-70%", "100%+"],
+              question: "Why has the yield benefit of Bt crops been greater in developing countries than in developed countries?",
+              options: [
+                "Developing countries have better soil",
+                "Developing countries have limited access to alternative pest management tools, so Bt provides a larger comparative advantage",
+                "Bt crops are not sold in developed countries",
+                "Developing countries use less pesticide",
+              ],
               answerIndex: 1,
             },
             {
-              question: "What is a legitimate concern about GMO technology?",
+              question: "What is the 'gene flow' concern with GMO crops?",
               options: [
-                "They contain unsafe proteins",
-                "They cause immediate health problems",
-                "Herbicide-resistant weeds from over-reliance on glyphosate",
-                "They make soil infertile",
+                "GMO genes escape into the atmosphere",
+                "Transgenes can move to wild relatives through pollen, potentially creating herbicide-resistant weeds",
+                "GMO genes degrade in soil",
+                "Gene flow only happens in实验室",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "How long and how much did the European Commission spend researching GMO safety before concluding they are safe?",
+              options: [
+                "1 year, €1M",
+                "5 years, €50M",
+                "10 years, €300M involving 500+ independent research groups",
+                "20 years, €1B",
               ],
               answerIndex: 2,
             },
             {
-              question: "What does scientific consensus say about GMO safety?",
+              question: "What is the cumulative farmer income benefit from GMO crops globally (1996-2025)?",
               options: [
-                "GMOs are proven dangerous",
-                "Approved GMOs are as safe as conventional foods",
-                "More research is needed before any conclusion",
-                "GMOs are healthier than organic food",
+                "$10 billion",
+                "$50 billion",
+                "$150.1 billion, with 72% going to developing-country farmers",
+                "$500 billion",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -210,7 +297,7 @@ export const extraCourse29: ExtraCourse = {
       content: [
         {
           type: "paragraph",
-          text: "CRISPR-Cas9 is a revolutionary gene editing tool adapted from a natural bacterial immune system. A guide RNA directs the Cas9 enzyme to the target gene, makes a precise cut, and the cell's natural repair system enables gene deletion, insertion, or modification. Think of it as molecular scissors with a GPS navigator.",
+          text: "CRISPR-Cas9 is adapted from a natural bacterial immune system. Bacteria store fragments of invading viral DNA in CRISPR arrays (Clustered Regularly Interspaced Short Palindromic Repeats) as molecular memory. When the same virus attacks again, the bacterium produces a guide RNA (gRNA) matching the viral DNA sequence, which directs the Cas9 enzyme — a molecular scissors — to cut the viral genome at that exact location, destroying it. Scientists realized in 2012 that this system could be programmed to cut any DNA sequence in any organism, revolutionizing genetics.",
         },
         {
           type: "video",
@@ -219,15 +306,29 @@ export const extraCourse29: ExtraCourse = {
         },
         {
           type: "paragraph",
-          text: "CRISPR vs traditional GMO: CRISPR edits existing genes; GMO inserts foreign genes. CRISPR costs $100-1,000 vs $100M+ for GMO. Some countries regulate CRISPR differently from traditional GMOs. Applications include disease resistance, drought tolerance, nutritional improvement, herbicide tolerance, shelf life extension, and yield improvement.",
+          text: "CRISPR works in three steps: (1) Design — scientists design a 20-nucleotide guide RNA complementary to the target gene sequence; (2) Cut — the Cas9 enzyme, guided by the RNA, binds to and cuts both strands of the target DNA at the precise location; (3) Repair — the cell's natural DNA repair system activates. If researchers provide a DNA template, the cell incorporates it during repair (gene insertion). If no template is provided, the cell's error-prone repair often creates small insertions or deletions that disable the gene (gene knockout). This simplicity and versatility explain why CRISPR has been adopted in virtually every biology laboratory worldwide.",
+        },
+        {
+          type: "paragraph",
+          text: "CRISPR vs traditional GMO comparison reveals why gene editing is transforming agriculture: Traditional GMO requires inserting foreign DNA from another species (transgenesis), takes 10-15 years and $100M+, faces heavy regulation in all countries, and is limited to major commodity crops. CRISPR can edit a plant's own genes without introducing foreign DNA (cisgenesis), takes 1-3 years and $100-1,000, faces lighter regulation in many countries (US, Japan, Brazil, Argentina treat non-transgenic edits as conventional breeding), and is accessible to small labs and public universities. CRISPR applications already in development include: disease-resistant cacao (fighting frosty pod rot), low-gluten wheat (for celiac sufferers), non-browning mushrooms, high-oleic soybeans, compact tomato plants, and powdery mildew-resistant wheat.",
+        },
+        {
+          type: "note",
+          tone: "info",
+          text: "Regulatory divergence on gene editing is reshaping global agriculture. The US, Japan, Brazil, Argentina, Australia, and Colombia regulate gene edits without foreign DNA as conventional breeding (no GMO labeling or approval required). The EU initially treated all gene edits as GMOs but is moving toward lighter regulation. China approved gene-edited soybeans for food use in 2022. This regulatory patchwork means the same gene-edited crop may be classified differently in different countries.",
+        },
+        {
+          type: "code",
+          text: "CRISPR Mechanism — Step by Step:\n──────────────────────────────────────────────────────\n1. DESIGN: Scientist writes 20-nt guide RNA sequence\n   Example: 5'-ATCGATCGATCGATCGATCG-3' (matches target gene)\n\n2. DELIVER: Cas9 protein + guide RNA introduced to plant cell\n   Methods: Agrobacterium, gene gun, or protoplast transfection\n\n3. FIND: Cas9 scans DNA for PAM sequence (NGG)\n   When found adjacent to guide RNA match → locks on\n\n4. CUT: Cas9 makes double-strand break at target site\n   Result: Both DNA strands severed precisely\n\n5. REPAIR:\n   a) With template → Gene insertion/modification\n   b) Without template → Gene knockout (frameshift mutation)\n\nCRISPR vs GMO Comparison:\n──────────────────────────────────────────────────────\nFeature        Traditional GMO     CRISPR Gene Edit\n──────────────────────────────────────────────────────\nDNA source     Foreign species     Same species\nForeign DNA    Yes                 No (if knockout only)\nTime           10-15 years         1-3 years\nCost           $100M+              $100-1,000\nRegulation     Heavy (all countries) Light (US, Japan, etc.)\nAccessibility  Corporate labs only  University labs too\nTechnique      Agrobacterium/gun   Multiple delivery methods",
         },
         {
           type: "list",
           items: [
-            "CRISPR costs $100-1,000 vs $100M+ for traditional GMO development.",
-            "CRISPR can make edits without introducing foreign DNA.",
-            "US does not regulate gene-edited crops without foreign DNA as GMOs.",
-            "CRISPR enables rapid development of disease-resistant crop varieties.",
+            "CRISPR was adapted from a natural bacterial immune system that stores viral DNA as molecular memory.",
+            "CRISPR costs $100-1,000 vs $100M+ for traditional GMO development — a 100,000× cost reduction.",
+            "CRISPR can edit genes without introducing foreign DNA, qualifying for lighter regulation in many countries.",
+            "US, Japan, Brazil, and others treat non-transgenic CRISPR edits as conventional breeding, not GMO.",
+            "CRISPR applications include disease-resistant cacao, low-gluten wheat, and compact tomato plants.",
           ],
         },
         {
@@ -236,34 +337,44 @@ export const extraCourse29: ExtraCourse = {
           passPercent: 60,
           questions: [
             {
-              question: "How does CRISPR-Cas9 edit genes?",
+              question: "What is the PAM sequence and why is it essential for CRISPR function?",
               options: [
-                "It replaces entire chromosomes",
-                "A guide RNA directs Cas9 enzyme to cut DNA at a specific location",
-                "It uses radiation to mutate genes randomly",
-                "It crosses two organisms together",
+                "PAM is the guide RNA that directs Cas9 to the target",
+                "PAM (NGG) is a short DNA motif that Cas9 must find adjacent to the target before cutting — without it, no cut occurs",
+                "PAM is the repair template inserted after cutting",
+                "PAM is the bacterial protein that protects Cas9",
               ],
               answerIndex: 1,
             },
             {
-              question: "What is a key advantage of CRISPR over traditional GMO?",
+              question: "What happens when CRISPR cuts DNA without providing a repair template?",
               options: [
-                "CRISPR is always more effective",
-                "CRISPR can edit genes without introducing foreign DNA",
-                "CRISPR is approved in all countries",
-                "CRISPR costs more but produces better results",
+                "The cell dies immediately",
+                "The cell's error-prone repair creates small insertions or deletions that typically disable (knock out) the gene",
+                "Nothing happens — the cell ignores the cut",
+                "The gene duplicates itself",
               ],
               answerIndex: 1,
             },
             {
-              question: "How much does CRISPR cost compared to traditional GMO development?",
+              question: "Why does the EU regulate CRISPR gene edits differently than the US?",
               options: [
-                "The same cost",
-                "CRISPR is 100x more expensive",
-                "CRISPR is $100-1,000 vs $100M+ for GMO",
-                "CRISPR is free",
+                "The EU has better scientists",
+                "The EU applies a precautionary principle, initially treating all gene edits as GMOs regardless of whether foreign DNA is present",
+                "CRISPR does not work in European crops",
+                "The US has no regulations on gene editing",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
+            },
+            {
+              question: "What practical agricultural application of CRISPR is currently in development for cacao?",
+              options: [
+                "Faster-growing cacao trees",
+                "Disease-resistant cacao to fight frosty pod rot, which destroys 30-40% of global production",
+                "Cacao with higher caffeine content",
+                "Cacao that grows in cold climates",
+              ],
+              answerIndex: 1,
             },
           ],
         },
@@ -274,7 +385,7 @@ export const extraCourse29: ExtraCourse = {
       content: [
         {
           type: "paragraph",
-          text: "Emerging technologies: (1) Synthetic biology — designing new biological systems from scratch; (2) Gene drives — spreading traits through wild populations (with major ethical considerations); (3) RNA interference (RNAi) — silencing specific genes for pest control; (4) Speed breeding — using controlled environments to accelerate generation times.",
+          text: "Five emerging technologies will reshape agriculture in the next 20 years: (1) Synthetic biology — designing entirely new biological functions from standardized genetic parts, like engineering microbes that produce nitrogen fertilizer from air, potentially eliminating the need for synthetic nitrogen in non-legume crops; (2) Gene drives — CRISPR-based systems that spread engineered traits through wild populations at super-Mendelian rates (>50%), offering tools to control invasive species and disease vectors (mosquitoes), but raising profound ethical questions about irreversibility and ecosystem effects; (3) RNA interference (RNAi) — spraying double-stranded RNA that silences essential genes in target pests, with species specificity far greater than any chemical pesticide; (4) Speed breeding — using extended photoperiods (22-hour days) and controlled environments to grow 6 generations of wheat per year instead of 1-2, collapsing variety development timelines; (5) Genomic selection — using genome-wide markers to predict breeding values without field trials, reducing selection cycles from years to weeks.",
         },
         {
           type: "video",
@@ -283,15 +394,29 @@ export const extraCourse29: ExtraCourse = {
         },
         {
           type: "paragraph",
-          text: "Climate adaptation biotechnology: SUB1 gene enables rice to survive 2 weeks underwater; drought-tolerant maize for sub-Saharan Africa; heat-tolerant wheat varieties; salt-tolerant crops for degraded soils. Indoor farming drives compact growth habits, optimized light response, and enhanced flavor for controlled environments.",
+          text: "Climate adaptation biotechnology is already producing results. The SUB1 gene, discovered in a traditional Indian rice variety, enables rice to survive complete submergence for up to 2 weeks — critical for 6 million hectares of flood-prone rice land in South and Southeast Asia. Water-efficient maize (WEMA) combining conventional breeding with transgenic drought tolerance has been released in 13 African countries. Salt-tolerant rice varieties using the SKC1 gene can grow in soils with 30% seawater salinity, potentially reclaiming 1 billion hectares of salt-affected land worldwide. Heat-tolerant wheat using the TaHsfA6f gene maintains yield at temperatures 3-4°C above current tolerance limits.",
+        },
+        {
+          type: "paragraph",
+          text: "The most transformative potential breakthrough is engineering nitrogen fixation in non-legume crops. Currently, only legumes (beans, peas, clover) host Rhizobium bacteria that convert atmospheric N₂ into plant-available ammonium. If cereal crops (corn, wheat, rice) could fix their own nitrogen, it would reduce the $80 billion global nitrogen fertilizer market, cut greenhouse gas emissions from fertilizer production (1.5% of global CO₂), and eliminate nitrate pollution of waterways. Research teams at UC Davis, MIT, and the John Innes Centre have made significant progress — transferring nitrogenase gene clusters into plant cells and engineering synthetic root nodules on cereal roots. Commercialization is likely 10-15 years away.",
+        },
+        {
+          type: "note",
+          tone: "warn",
+          text: "Gene drives present an unprecedented ethical dilemma: unlike all previous genetic technologies, gene drives are designed to spread through wild populations and cannot be recalled once released. A gene drive to eliminate malaria-carrying mosquitoes could save 600,000 lives annually, but could also disrupt ecosystems where mosquitoes serve as pollinators and food sources. International governance frameworks are still being developed — no country has yet approved an environmental release.",
+        },
+        {
+          type: "code",
+          text: "Emerging Ag Biotechnology Timeline:\n──────────────────────────────────────────────────────\nTechnology          Current Status     Potential Impact\n──────────────────────────────────────────────────────\nSynthetic biology   Research phase     N₂ fixation in cereals\nGene drives          Lab only           Invasive species control\nRNAi sprays          Commercializing    Species-specific pest mgmt\nSpeed breeding       Deployed           6 generations/year\nGenomic selection    Mainstream         50% faster breeding\nSUB1 flood rice      Released           6M ha protected\nDrought maize        Released (Africa)  13 countries\nSalt-tolerant rice   Advanced trials    1B ha potential\n──────────────────────────────────────────────────────\n\nClimate Adaptation Crops Already Released:\nCrop         Trait              Gene     Benefit\n──────────────────────────────────────────────────\nRice         Flood tolerance    SUB1     Survive 2 weeks submerged\nMaize        Drought tolerance  wcs120   5-7% yield advantage\nWheat        Heat tolerance     TaHsfA6f +3-4°C tolerance\nRice         Salt tolerance     SKC1     Grow in 30% seawater\nMaize        Nitrogen use       CspB     10-15% less N needed",
         },
         {
           type: "list",
           items: [
-            "The SUB1 gene enables rice to survive 2 weeks underwater.",
-            "Engineering nitrogen fixation in non-legumes would reduce fertilizer needs.",
-            "Ensuring small farmers benefit from biotechnology is a key ethical priority.",
-            "Speed breeding uses controlled environments to accelerate generation times.",
+            "The SUB1 gene enables rice to survive 2 weeks underwater, protecting 6 million hectares of flood-prone farmland.",
+            "Engineering nitrogen fixation in non-legumes could reduce the $80B global fertilizer market and cut 1.5% of global CO₂ emissions.",
+            "Speed breeding enables 6 wheat generations per year instead of 1-2, collapsing variety development timelines.",
+            "RNAi sprays offer species-specific pest control with specificity far greater than any chemical pesticide.",
+            "Gene drives can spread traits through wild populations — saving 600,000 lives from malaria annually, but ecosystem effects are unknown.",
           ],
         },
         {
@@ -300,32 +425,42 @@ export const extraCourse29: ExtraCourse = {
           passPercent: 60,
           questions: [
             {
-              question: "What is the SUB1 gene in rice?",
+              question: "Why is engineering nitrogen fixation in cereal crops considered so transformative?",
               options: [
-                "A gene for increased yield",
-                "A gene enabling rice to survive 2 weeks underwater",
-                "A gene for herbicide tolerance",
-                "A gene for vitamin enhancement",
+                "It would make cereals grow faster",
+                "It could reduce the $80B fertilizer market, cut 1.5% of global CO₂ emissions, and eliminate nitrate water pollution",
+                "It would make cereals taste better",
+                "It would increase cereal protein content",
               ],
               answerIndex: 1,
             },
             {
-              question: "What is a key goal of synthetic biology in agriculture?",
+              question: "What makes gene drives fundamentally different from all previous agricultural biotechnologies?",
               options: [
-                "Making all crops GMOs",
-                "Engineering nitrogen fixation in non-legume crops",
-                "Eliminating all pests",
-                "Creating artificial sunlight",
+                "They work only in insects",
+                "They are designed to spread through wild populations and cannot be recalled once released, unlike contained technologies",
+                "They are cheaper than CRISPR",
+                "They have been approved for environmental release worldwide",
               ],
               answerIndex: 1,
             },
             {
-              question: "Why is access an important ethical consideration?",
+              question: "How does speed breeding accelerate crop improvement?",
               options: [
-                "Technology should be free",
-                "Small farmers need to benefit, not just large corporations",
-                "Everyone should grow the same crops",
-                "Biotechnology should only be used in wealthy countries",
+                "It uses more fertilizer",
+                "Extended photoperiods (22-hour days) and controlled environments enable 6 wheat generations per year instead of 1-2",
+                "It uses genetic modification",
+                "It eliminates the need for field trials",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What is the potential global impact of salt-tolerant rice using the SKC1 gene?",
+              options: [
+                "Improved taste in coastal areas",
+                "Reclaiming up to 1 billion hectares of salt-affected land worldwide for rice production",
+                "Eliminating the need for irrigation",
+                "Growing rice in desert climates",
               ],
               answerIndex: 1,
             },
