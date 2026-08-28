@@ -41,22 +41,84 @@ export const extraCourse41: ExtraCourse = {
           caption: "Introduction and overview.",
         },
         {
-          type: "list",
-          items: [
-            "Reference evapotranspiration (ET0) and crop coefficients (Kc)",
-            "Crop water requirements by growth stage",
-            "Soil water-holding capacity and management",
-            "Allowable depletion and irrigation scheduling",
-            "Water balance approach to irrigation management",
-          ],
+          type: "paragraph",
+          text: "Reference ET (ET0) is the water loss from a standard reference crop (grass or alfalfa) under ideal conditions. It is measured by weather stations or calculated using the Penman-Monteith equation. To get actual crop water use, multiply ET0 by a crop coefficient (Kc) that accounts for the specific crop's characteristics.",
+        },
+        {
+          type: "paragraph",
+          text: "Crop Coefficients (Kc) change through the season. For corn: Kc is 0.3 during initial growth (small plants, mostly bare soil evaporation), rises to 1.15-1.20 during mid-season (full canopy), and drops to 0.6 at maturity. This means a 50-hectare corn farm needs 3× more water during mid-season than at planting.",
+        },
+        {
+          type: "paragraph",
+          text: "Allowable Depletion (MAD): The maximum amount of soil water that can be depleted before the crop suffers stress. For most vegetables: MAD = 25-33% of available water. For field crops: MAD = 50-65%. If your soil holds 100 mm of available water per meter of root depth, and MAD is 30%, you irrigate when 30 mm has been depleted.",
         },
         {
           type: "code",
-          text: `Crop Water Requirement (ETc):\nETc = ET0 x Kc\n\nExample (mid-season corn):\nET0 = 6 mm/day (hot climate)\nKc = 1.15 (mid-season corn coefficient)\nETc = 6 x 1.15 = 6.9 mm/day\n\nFor 1 hectare = 69,000 liters/day`,
+          text: "=== CROP WATER REQUIREMENT CALCULATION ===\n\nETc = ET0 × Kc\n\nExample: Mid-season corn in hot climate\n  ET0 = 6 mm/day (measured by weather station)\n  Kc = 1.15 (mid-season corn coefficient)\n  ETc = 6 × 1.15 = 6.9 mm/day\n\nFor 1 hectare: 6.9 mm × 10,000 m² = 69,000 liters/day\nFor 50 hectares: 3,450,000 liters/day = 3.45 ML/day\n\n=== CROP COEFFICIENTS (Kc) BY GROWTH STAGE ===\nCrop        Initial   Mid-Season   Late Season\nCorn:       0.3-0.5   1.15-1.20    0.50-0.60\nWheat:      0.3-0.4   1.05-1.15    0.40-0.50\nTomatoes:   0.4-0.6   1.05-1.25    0.70-0.80\nLettuce:    0.4-0.6   0.90-1.00    0.85-0.95\nSoybeans:   0.3-0.5   1.05-1.15    0.50-0.60\nCotton:     0.3-0.5   1.10-1.20    0.65-0.75\n\n=== SOIL WATER HOLDING CAPACITY ===\nSoil Type    Available Water (mm/m depth)\nSand:        50-80\nSandy loam:  100-150\nLoam:        150-200\nClay loam:   175-225\nClay:        150-200\n\nExample: 1m deep loam soil = 175 mm available water\nWith MAD 30%: Irrigate when 52.5 mm depleted\nAt 6.9 mm/day ET: Irrigation every 7.6 days\n\n=== IRRIGATION SCHEDULING METHODS ===\n1. Soil moisture monitoring (tensiometer, capacitance)\n   Trigger: -30 to -60 kPa for most crops\n2. ET-based calculation\n   Trigger: When cumulative ET = MAD threshold\n3. Calendar-based (least accurate)\n   Fixed schedule regardless of actual conditions\n4. Plant-based monitoring\n   Visual stress, pressure chamber, infrared thermometer",
         },
-        { type: "quiz", title: "Irrigation Principles Quiz", passPercent: 70, questions: [
-          { question: "What does evapotranspiration (ET) represent?", options: ["Water added to soil", "Combined water loss from soil evaporation and plant transpiration", "Water flowing through pipes", "Rainfall measurements"], answerIndex: 1 }
-        ] },
+        {
+          type: "note",
+          tone: "info",
+          text: "The Penman-Monteith equation (FAO-56) is the global standard for calculating ET0. Free online tools like FAO's CLIMWAT and CROPWAT allow you to calculate crop water requirements for any location using local weather data. This is the most scientifically rigorous approach to irrigation scheduling.",
+        },
+        {
+          type: "list",
+          items: [
+            "ETc = ET0 × Kc (crop coefficient changes through the season)",
+            "Allowable depletion: 25-33% for vegetables, 50-65% for field crops",
+            "Mid-season corn needs 6.9 mm/day = 69,000 liters/ha/day",
+            "Loam soil holds 150-200 mm of available water per meter depth",
+            "Soil moisture monitoring (tensiometer) is more accurate than calendar scheduling",
+            "FAO Penman-Monteith is the global standard for ET calculation",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Irrigation Principles Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What does evapotranspiration (ET) represent?",
+              options: [
+                "Combined water loss from soil evaporation and plant transpiration",
+                "Water added to soil",
+                "Water flowing through pipes",
+                "Rainfall measurements",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "If ET0 is 6 mm/day and the crop coefficient (Kc) for mid-season corn is 1.15, what is the daily crop water requirement?",
+              options: [
+                "6.9 mm/day",
+                "5.2 mm/day",
+                "6.0 mm/day",
+                "7.5 mm/day",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "What is Allowable Depletion (MAD) for most vegetables?",
+              options: [
+                "25-33% of available soil water",
+                "50-65% of available soil water",
+                "10-15% of available soil water",
+                "80-90% of available soil water",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "Which method is the most accurate for irrigation scheduling?",
+              options: [
+                "Soil moisture monitoring with tensiometers or capacitance probes",
+                "Calendar-based fixed schedule",
+                "Rainfall estimation by observation",
+                "Watering when plants look wilted",
+              ],
+              answerIndex: 0,
+            },
+          ],
+        },
       ],
     },
     {
@@ -65,7 +127,7 @@ export const extraCourse41: ExtraCourse = {
         { type: "heading", text: "Precision Water Delivery" },
         {
           type: "paragraph",
-          text: "Drip irrigation delivers water directly to the plant root zone through emitters, minimizing waste. It's the most efficient irrigation method, achieving 90-95% water use efficiency when properly designed and maintained.",
+          text: "Drip irrigation delivers water directly to the plant root zone through emitters, minimizing waste. It is the most efficient irrigation method, achieving 90-95% water use efficiency when properly designed and maintained.",
         },
         {
           type: "video",
@@ -73,23 +135,84 @@ export const extraCourse41: ExtraCourse = {
           caption: "Hands-on demonstration.",
         },
         {
-          type: "list",
-          items: [
-            "Emitter types: pressure-compensating vs. non-compensating",
-            "Mainline, sub-main, and lateral pipe sizing",
-            "Hydraulic calculations and friction losses",
-            "Filtration requirements by water source",
-            "Flushing and maintenance schedules",
-            "Fertigation through drip systems",
-          ],
+          type: "paragraph",
+          text: "Emitter Types: Non-pressure-compensating (NPC) emitters deliver a fixed flow rate that varies with line pressure — cheaper but less uniform on slopes or long laterals. Pressure-compensating (PC) emitters maintain a constant flow rate (e.g., 2 L/hr) across a pressure range of 0.5-3.5 bar, ensuring uniform delivery on slopes and long runs. PC emitters cost 2-3× more but are essential for fields with elevation changes.",
+        },
+        {
+          type: "paragraph",
+          text: "Filtration is critical: drip emitters have tiny passages (0.5-1.2 mm) that clog easily. Sand media filters ($500-$5,000) are best for surface water (ponds, rivers). Disc filters ($100-$500) work well for cleaner well water. Screen filters ($50-$200) for municipal water. Never skip filtration — clogged emitters mean uneven irrigation, stressed crops, and costly replacements.",
+        },
+        {
+          type: "paragraph",
+          text: "System Sizing: The key hydraulic calculation is ensuring uniform flow across all emitters. Pressure variation along a lateral should stay within ±10% of the design pressure. This limits lateral length based on flow rate, diameter, and slope. For 16mm PE laterals with 2 L/hr emitters: maximum 80-100 m on flat ground, 40-60 m on moderate slopes.",
         },
         {
           type: "code",
-          text: `Drip System Sizing:\n\nFlow rate per emitter: 2 L/hr\nEmitters per plant: 2\nPlants per row: 100\nRows per zone: 10\n\nZone flow = 2 x 2 x 100 x 10 = 4,000 L/hr\nPump capacity needed: 4,000 / 0.85 (efficiency) = 4,706 L/hr`,
+          text: "=== DRIP SYSTEM COMPONENT SIZING ===\n\nStep 1: Calculate zone flow requirement\n  Emitter flow rate:    2 L/hr\n  Emitters per plant:   2\n  Plants per row:       100\n  Rows per zone:        10\n  Zone flow = 2 × 2 × 100 × 10 = 4,000 L/hr\n\nStep 2: Size mainline\n  Total flow (4 zones): 4 × 4,000 = 16,000 L/hr\n  Velocity limit: 1.5 m/s in mainline\n  Diameter needed: Q / (π × r² × 3600)\n  For 16,000 L/hr: 75mm (3\") mainline recommended\n\nStep 3: Size pump\n  Total flow: 16,000 L/hr\n  Pump efficiency: 85%\n  Pump capacity: 16,000 / 0.85 = 18,824 L/hr\n  Head: elevation + friction + emitter pressure\n  Typical: 20-40 m total dynamic head\n\nStep 4: Check lateral uniformity\n  16mm lateral, 2 L/hr emitters at 0.3 m spacing\n  Max lateral length (flat): 80-100 m\n  Max lateral length (slope): 40-60 m\n  Pressure variation: must be < ±10%\n\n=== FILTRATION BY WATER SOURCE ===\nSource              Filter Type       Mesh/Size   Cost\nWell water (clean): Disc or screen    120-200 mesh $50-$500\nRiver/pond water:   Sand media        150-200 mesh $500-$5,000\nMunicipal water:    Screen or disc    150 mesh     $50-$200\nRecycled water:     Sand + disc       200+ mesh   $1,000-$8,000\n\n=== DRIP SYSTEM MAINTENANCE SCHEDULE ===\nWeekly:  Check filter pressure differential (>0.5 bar = clean)\n         Verify system pressure and flow\nMonthly: Flush all laterals (open end caps, run clear water)\n         Check emitter flow with catch cans\n         Inspect and clean filters\nSeasonal: Inject acid flush (pH 2-3, 30 min) for mineral buildup\n          Chlorinate system (50 ppm, 30 min) for algae/bacteria\n          Replace clogged emitters\n          Full system pressure test",
         },
-        { type: "quiz", title: "Drip Irrigation Quiz", passPercent: 70, questions: [
-          { question: "What is the water use efficiency of a well-designed drip system?", options: ["50-60%", "65-75%", "80-85%", "90-95%"], answerIndex: 3 }
-        ] },
+        {
+          type: "note",
+          tone: "warn",
+          text: "Never skip filtration on a drip system. Clogged emitters cause uneven irrigation — some plants get too much water, others too little. This leads to patchy crop growth, wasted water, and expensive emitter replacement. The $500-$5,000 filter investment protects a $5,000-$50,000 drip system.",
+        },
+        {
+          type: "list",
+          "items": [
+            "Pressure-compensating emitters maintain constant flow on slopes and long runs",
+            "Filtration is essential: sand media for surface water, disc for well water",
+            "Maximum lateral length: 80-100 m flat, 40-60 m on slopes (16mm pipe)",
+            "Pressure variation must stay within ±10% for uniform delivery",
+            "Flush laterals monthly, acid flush seasonally, chlorinate annually",
+            "System achieves 90-95% water use efficiency when properly maintained",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Drip Irrigation Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What is the water use efficiency of a well-designed drip system?",
+              options: [
+                "90-95%",
+                "50-60%",
+                "65-75%",
+                "80-85%",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "Why are pressure-compensating (PC) emitters preferred on sloped fields?",
+              options: [
+                "They maintain constant flow rate regardless of pressure variations from elevation changes",
+                "They cost less than non-compensating emitters",
+                "They require no filtration",
+                "They use less water per hour",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "How often should you flush all drip laterals?",
+              options: [
+                "Monthly — open end caps and run clear water through the system",
+                "Once per year",
+                "Daily",
+                "Never — the system is self-cleaning",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "What filter type is best for surface water (ponds, rivers)?",
+              options: [
+                "Sand media filters ($500-$5,000)",
+                "Screen filters ($50-$200)",
+                "No filtration needed for drip systems",
+                "Coffee filter paper",
+              ],
+              answerIndex: 0,
+            },
+          ],
+        },
       ],
     },
     {
@@ -98,7 +221,7 @@ export const extraCourse41: ExtraCourse = {
         { type: "heading", text: "Overhead and Micro-Sprinkler Solutions" },
         {
           type: "paragraph",
-          text: "Sprinkler systems simulate rainfall, spraying water over crops from above. They're ideal for large areas, turf, and crops that benefit from overhead water. Micro-sprinklers bridge the gap between sprinklers and drip.",
+          text: "Sprinkler systems simulate rainfall, spraying water over crops from above. They are ideal for large areas, turf, and crops that benefit from overhead water. Micro-sprinklers bridge the gap between sprinklers and drip.",
         },
         {
           type: "video",
@@ -106,23 +229,84 @@ export const extraCourse41: ExtraCourse = {
           caption: "Advanced techniques.",
         },
         {
-          type: "list",
-          items: [
-            "Center pivot systems for large fields",
-            "Traveling gun and hose-reel systems",
-            "Solid-set sprinkler layouts",
-            "Micro-sprinklers for orchards and nurseries",
-            "Impact vs. rotary vs. fixed spray heads",
-            "Wind effects and precipitation uniformity",
-          ],
+          type: "paragraph",
+          text: "Center Pivot Irrigation: Covers 50+ million acres worldwide. A single pivot can irrigate 50-500 acres depending on arm length (130-400 m). Modern pivots use GPS guidance and variable-rate irrigation (VRI) to apply different water amounts across the field based on soil type and topography. Cost: $50,000-$200,000 per system.",
         },
         {
           type: "paragraph",
-          text: "Center pivot irrigation covers 50+ million acres worldwide and can irrigate up to 500 acres per system. Modern pivots with GPS guidance create precision application maps for variable-rate irrigation.",
+          text: "Sprinkler Efficiency: Solid-set sprinklers achieve 65-75% efficiency. Center pivots: 75-85%. Impact sprinklers are wind-sensitive — at 15+ km/h wind, efficiency drops to 50-60% due to drift and evaporation. Morning and evening irrigation (lower wind, less evaporation) improves efficiency by 10-20%.",
         },
-        { type: "quiz", title: "Sprinkler Systems Quiz", passPercent: 70, questions: [
-          { question: "How many acres can a single center pivot system cover?", options: ["5-10 acres", "20-30 acres", "50+ acres", "500+ acres"], answerIndex: 2 }
-        ] },
+        {
+          type: "paragraph",
+          text: "Micro-sprinklers deliver 20-200 L/hr through small sprinkler heads (1-3 m radius). They are ideal for orchards, nurseries, and tree crops where drip is impractical. Lower pressure requirements (0.8-1.5 bar) reduce energy costs compared to big sprinklers (2-4 bar).",
+        },
+        {
+          type: "code",
+          text: "=== SPRINKLER SYSTEM COMPARISON ===\n\nSystem              Efficiency  Coverage    Pressure  Best For\nSolid-set:          65-75%     Fixed area  2-4 bar   Gardens, turf\nTraveling gun:      60-70%     10-50 ac    4-6 bar   Temporary\nCenter pivot:       75-85%     50-500 ac   1-3 bar   Large fields\nLateral move:       70-80%     50-200 ac   2-3 bar   Rectangular\nMicro-sprinkler:    75-85%     1-3 m rad   0.8-1.5   Orchards\n\n=== CENTER PIVOT ECONOMICS ===\nSystem cost:          $50,000-$200,000\nCoverage:             50-500 acres\nAnnual operating:     $15-$30/acre\n  (energy, maintenance, labor)\nPayback period:       5-10 years\nLifespan:             20-30 years\n\nVariable-Rate Irrigation (VRI):\n  Uses soil maps + GPS to apply different\n  rates across the field\n  Water savings: 10-20% vs uniform application\n  Yield increase: 5-10% in variable soils\n  Cost add-on: $10,000-$30,000 per pivot\n\n=== WIND EFFECTS ON SPRINKLER EFFICIENCY ===\nWind Speed    Efficiency    Action\n0-5 km/h:    75-85%        Normal operation\n5-10 km/h:   70-75%        Monitor distribution\n10-15 km/h:  60-70%        Consider delaying\n15-20 km/h:  50-60%        Pause if possible\n>20 km/h:    <50%          DO NOT irrigate\n\nBest times: Early morning (5-9 AM) or\n  late evening (7-10 PM) — lowest wind,\n  lowest evaporation",
+        },
+        {
+          type: "note",
+          tone: "info",
+          text: "Center pivot irrigation covers over 50 million acres worldwide and is the dominant system for large-scale row crops. Modern pivots with variable-rate irrigation (VRI) can save 10-20% water by applying different amounts based on soil variability within the field.",
+        },
+        {
+          type: "list",
+          items: [
+            "Center pivot: 75-85% efficiency, covers 50-500 acres, $50K-$200K cost",
+            "Wind above 15 km/h reduces sprinkler efficiency to 50-60%",
+            "Micro-sprinklers: 20-200 L/hr, ideal for orchards and nurseries",
+            "Variable-rate irrigation saves 10-20% water on variable soils",
+            "Morning/evening irrigation improves efficiency 10-20% vs midday",
+            "Sprinkler efficiency: solid-set 65-75%, pivot 75-85%, gun 60-70%",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Sprinkler Systems Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "How many acres can a single center pivot system cover?",
+              options: [
+                "50-500 acres",
+                "5-10 acres",
+                "20-30 acres",
+                "1,000+ acres",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "At what wind speed should you pause sprinkler irrigation?",
+              options: [
+                "Above 15-20 km/h (efficiency drops below 50-60%)",
+                "Wind does not affect sprinklers",
+                "Only during thunderstorms",
+                "Above 50 km/h",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "What is variable-rate irrigation (VRI)?",
+              options: [
+                "Using GPS and soil maps to apply different water amounts across the field",
+                "Using only variable water pressures",
+                "Rotating sprinkler heads at different speeds",
+                "Alternating between drip and sprinkler",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "What is the most efficient time of day to run sprinkler irrigation?",
+              options: [
+                "Early morning (5-9 AM) or late evening (7-10 PM)",
+                "Midday (12-2 PM)",
+                "Any time — time of day does not matter",
+                "Nighttime only (12-4 AM)",
+              ],
+              answerIndex: 0,
+            },
+          ],
+        },
       ],
     },
     {
@@ -131,7 +315,7 @@ export const extraCourse41: ExtraCourse = {
         { type: "heading", text: "Traditional Methods & Rainwater Capture" },
         {
           type: "paragraph",
-          text: "Surface irrigation (flood, furrow, basin) remains the most widely used method globally. Combined with water harvesting techniques, these low-cost systems can be highly effective for smallholder farmers.",
+          text: "Surface irrigation (flood, furrow, basin) remains the most widely used method globally — over 80% of irrigated land uses surface methods. Combined with water harvesting techniques, these low-cost systems can be highly effective for smallholder farmers.",
         },
         {
           type: "video",
@@ -139,23 +323,84 @@ export const extraCourse41: ExtraCourse = {
           caption: "Practical field application.",
         },
         {
-          type: "list",
-          items: [
-            "Basin irrigation for rice and level fields",
-            "Furrow irrigation design and management",
-            "Border strip irrigation for flat land",
-            "Contour banking for sloped fields",
-            "Rainwater harvesting: rooftops, farm ponds, check dams",
-            "Sub-surface dam construction",
-          ],
+          type: "paragraph",
+          text: "Furrow Irrigation Efficiency: Typical furrow irrigation is 40-60% efficient — significant water is lost to deep percolation at the head and runoff at the tail. Short furrows (60-120 m), proper slope (0.1-0.5%), and cutoff timing (stop inflow when water reaches 80% of furrow length) can improve efficiency to 60-70%.",
         },
         {
           type: "paragraph",
-          text: "A 1,000 square meter roof in a region receiving 600mm annual rainfall can harvest up to 480,000 liters per year (after accounting for losses) — enough to irrigate a significant garden plot.",
+          text: "Basin Irrigation: Enclosed areas with levees that hold water. Level basins are ideal for rice and clay soils. The design is simple: level the basin, build a 15-30 cm levee, and flood to 5-10 cm depth. Basin size depends on available flow: larger basins need higher flow rates for uniform distribution.",
         },
-        { type: "quiz", title: "Surface Irrigation Quiz", passPercent: 70, questions: [
-          { question: "How much water can a 1,000 m2 roof harvest in a 600mm rainfall region?", options: ["60,000 liters", "480,000 liters", "1,000,000 liters", "600 liters"], answerIndex: 1 }
-        ] },
+        {
+          type: "paragraph",
+          text: "Rainwater Harvesting Potential: A 1,000 m² roof in a 600 mm rainfall region captures 480,000 liters/year (after 20% losses). That's enough to irrigate 0.5 hectares of vegetables for an entire season. Farm ponds ($2,000-$10,000 for 500,000-2,000,000 liters) provide water storage for dry periods.",
+        },
+        {
+          type: "code",
+          text: "=== SURFACE IRRIGATION COMPARISON ===\n\nMethod          Efficiency  Cost      Best For\nFlood:          30-50%      Very low  Rice, pasture\nFurrow:         40-60%      Low       Row crops\nBorder strip:   50-70%      Low       Alfalfa, grains\nLevel basin:    60-80%      Medium    Rice, clay soils\n\n=== FURROW IRRIGATION DESIGN ===\nFurrow length:    60-120 m (shorter = more uniform)\nFurrow spacing:   75-100 cm (matches crop row)\nSlope:            0.1-0.5% (too steep = erosion)\nFlow rate:        0.5-2.0 L/s per furrow\nCutoff timing:    Stop when water reaches 80% length\n\nImproved furrow techniques:\n  - Compact furrow (reduced infiltration at head)\n  - Surge flow (pulse irrigation reduces runoff)\n  - Straight furrows (uniform flow)\n  - Tailwater recovery (reuse runoff)\n\n=== RAINWATER HARVESTING CALCULATIONS ===\n1,000 m² roof × 600 mm rainfall = 600,000 liters\n  After losses (20%): 480,000 liters/year\n\n480,000 liters ÷ 5,000 L/ha/day = 96 irrigation days\n  On 0.5 ha: 48 irrigation days\n  On 0.25 ha: 96 irrigation days (full season)\n\n=== FARM POND ECONOMICS ===\nSize             Cost         Water Stored   Coverage\nSmall (500K L):  $2,000-$5K  500,000 L      0.5 ha\nMedium (1ML):     $5,000-$10K 1,000,000 L    1.0 ha\nLarge (5ML):      $15,000-$30K 5,000,000 L   5.0 ha\n\nPayback: Saves $200-$500/ha/year in pumping costs\n  and provides insurance against drought",
+        },
+        {
+          type: "note",
+          tone: "info",
+          text: "Over 80% of irrigated land globally uses surface methods. While less efficient than drip or sprinkler, surface irrigation is the lowest-cost option and can be highly effective with proper design — short furrows, proper slope, and correct cutoff timing can improve efficiency from 40% to 70%.",
+        },
+        {
+          type: "list",
+          items: [
+            "Over 80% of global irrigated land uses surface methods (flood, furrow, basin)",
+            "Short furrows (60-120 m) and proper cutoff timing improve furrow efficiency to 60-70%",
+            "Rainwater harvesting: 1,000 m² roof captures 480,000 liters/year in 600mm rainfall region",
+            "Farm ponds provide drought insurance and reduce pumping costs $200-$500/ha/year",
+            "Level basins (60-80% efficient) are ideal for rice and clay soils",
+            "Surface irrigation is the lowest-cost option for smallholder farmers",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Surface Irrigation Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "How much water can a 1,000 m² roof harvest in a 600mm rainfall region?",
+              options: [
+                "480,000 liters (after 20% losses)",
+                "60,000 liters",
+                "1,000,000 liters",
+                "600 liters",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "What is the typical efficiency of furrow irrigation?",
+              options: [
+                "40-60% (improvable to 60-70% with good management)",
+                "90-95%",
+                "100%",
+                "10-20%",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "What is the correct cutoff timing for furrow irrigation?",
+              options: [
+                "Stop inflow when water reaches 80% of furrow length",
+                "Run water until the entire furrow overflows",
+                "Stop when water reaches 20% of furrow length",
+                "Keep water running continuously",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "What slope range is optimal for furrow irrigation?",
+              options: [
+                "0.1-0.5% (too steep causes erosion)",
+                "5-10%",
+                "0% (perfectly level)",
+                "15-20%",
+              ],
+              answerIndex: 0,
+            },
+          ],
+        },
       ],
     },
     {
@@ -172,28 +417,84 @@ export const extraCourse41: ExtraCourse = {
           caption: "Tools and equipment.",
         },
         {
-          type: "list",
-          items: [
-            "Soil moisture sensors: capacitance, tensiometer, TDR",
-            "Weather-based irrigation controllers (ET controllers)",
-            "IoT-connected valve and pump automation",
-            "Remote monitoring and smartphone control",
-            "Machine learning for irrigation scheduling",
-            "Integration with farm management systems",
-          ],
+          type: "paragraph",
+          text: "Soil Moisture Sensors: Tensiometers measure soil water tension in kilopascals (kPa). -10 kPa = saturated, -30 kPa = field capacity (ideal for most crops), -60 kPa = moderate stress, -100 kPa = severe stress, -1,500 kPa = permanent wilting point. Capacitance sensors measure volumetric water content (VWC) — 20-30% VWC is ideal for most soils.",
         },
         {
           type: "paragraph",
-          text: "Smart irrigation systems typically pay for themselves within 1-2 seasons through water savings alone, with additional benefits from reduced energy costs and improved crop quality.",
+          text: "ET-Based Controllers: These weather-driven systems calculate daily crop water use from temperature, humidity, wind, and solar radiation data. They automatically adjust irrigation schedules — watering less on cool, cloudy days and more during hot, windy periods. Studies show 15-30% water savings compared to timer-based schedules.",
+        },
+        {
+          type: "paragraph",
+          text: "IoT Automation: Remote valve control via smartphone, real-time pressure and flow monitoring, automatic leak detection, and integration with weather forecasts for predictive scheduling. A basic IoT system (valve controller + flow meter + soil sensor) costs $500-$2,000 and pays back in 1-2 seasons through water and labor savings.",
+        },
+        {
+          type: "code",
+          text: "=== SOIL MOISTURE SENSOR GUIDE ===\n\nTensiometer Readings (kPa):\n  0 to -10:    Saturated — too wet, risk of root rot\n  -10 to -30:  Field capacity — ideal for most crops\n  -30 to -60:  Moderate — acceptable, monitor closely\n  -60 to -100: Stress — irrigate soon\n  -100 to -300: Severe stress — irrigate immediately\n  -1,500:      Permanent wilting point — crop damage\n\nTrigger point for most vegetables: -30 to -50 kPa\nTrigger point for field crops:     -50 to -80 kPa\n\nCapacitance Sensor Readings (VWC%):\n  Sand:    5-10% dry, 15-20% optimal, >25% saturated\n  Loam:    15-20% dry, 25-35% optimal, >40% saturated\n  Clay:    25-30% dry, 35-45% optimal, >50% saturated\n\n=== SMART IRRIGATION ROI ===\nInvestment:\n  Soil sensors (4):        $200-$800\n  Valve controller:         $300-$1,000\n  Flow meter:               $100-$300\n  Weather station:          $200-$500\n  Total:                    $800-$2,600\n\nAnnual savings:\n  Water savings (25%):      $500-$2,000\n  Energy savings (pumping): $200-$800\n  Labor savings:            $300-$1,000\n  Yield improvement (5-10%): $500-$2,000\n  Total annual benefit:     $1,500-$5,800\n\nPayback period: 3-12 months\n\n=== EQIP COST-SHARE (US) ===\nProgram: Environmental Quality Incentives Program\n  Cost-share: 50-75% of installation cost\n  Eligible: Soil moisture sensors, smart controllers,\n    automated valves, weather-based systems\n  Max payment: $450,000 over contract life\n  Application: Through local NRCS office",
         },
         {
           type: "note",
           tone: "info",
-          text: "The USDA offers EQIP (Environmental Quality Incentives Program) cost-share payments of up to 75% for installing smart irrigation systems in the US.",
+          text: "The USDA EQIP program offers 50-75% cost-share for installing smart irrigation systems in the US. A $2,000 sensor system could cost you only $500-$1,000 after reimbursement. Contact your local NRCS office to apply.",
         },
-        { type: "quiz", title: "Smart Irrigation Quiz", passPercent: 70, questions: [
-          { question: "How much can smart irrigation reduce water use?", options: ["5-10%", "10-15%", "20-40%", "60-80%"], answerIndex: 2 }
-        ] },
+        {
+          type: "list",
+          items: [
+            "Tensiometer trigger: -30 to -50 kPa for vegetables, -50 to -80 kPa for field crops",
+            "ET-based controllers save 15-30% water vs timer-based schedules",
+            "Basic IoT irrigation system: $800-$2,600, pays back in 3-12 months",
+            "Smart irrigation reduces water use 20-40% while improving yields",
+            "USDA EQIP offers 50-75% cost-share for smart irrigation in the US",
+            "Capacitance sensors measure VWC: 25-35% optimal for loam soils",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Smart Irrigation Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "How much can smart irrigation reduce water use?",
+              options: [
+                "20-40%",
+                "5-10%",
+                "10-15%",
+                "60-80%",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "At what tensiometer reading should you irrigate most vegetables?",
+              options: [
+                "-30 to -50 kPa",
+                "0 to -10 kPa",
+                "-100 to -300 kPa",
+                "-1,500 kPa",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "How quickly does a basic $2,000 smart irrigation system pay for itself?",
+              options: [
+                "3-12 months through water, energy, labor, and yield savings",
+                "10-15 years",
+                "Never — it is a cost with no return",
+                "Only after government subsidies are applied",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "What percentage of smart irrigation installation costs does the USDA EQIP program cover?",
+              options: [
+                "50-75%",
+                "10-20%",
+                "100%",
+                "EQIP does not cover irrigation systems",
+              ],
+              answerIndex: 0,
+            },
+          ],
+        },
       ],
     },
   ],
