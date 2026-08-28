@@ -33,7 +33,15 @@ export const extraCourse44: ExtraCourse = {
       content: [
         {
           type: "paragraph",
-          text: "What is Aquaponics?\nAquaponics is a food production system that combines aquaculture (raising fish) with hydroponics (growing plants without soil) in a symbiotic closed-loop environment.\n\nThe Core Cycle:\n1. Fish produce waste (ammonia-rich excrement)\n2. Beneficial bacteria (Nitrosomonas) convert ammonia → nitrite\n3. Second bacteria (Nitrobacter) convert nitrite → nitrate\n4. Plants absorb nitrate as fertilizer\n5. Clean water returns to the fish tank\n\nThis natural nitrogen cycle eliminates the need for chemical fertilizers for plants and water filtration for fish. The system uses 90% less water than traditional farming because water is recycled continuously.\n\nKey Benefits:\n- Dual output: Fish AND vegetables from one system\n- 90% water savings vs traditional agriculture\n- No soil needed (urban-friendly)\n- No chemical fertilizers\n- Year-round production\n- Organic by design\n- Can be set up anywhere: rooftops, basements, warehouses, backyards",
+          text: "What is Aquaponics?\nAquaponics is a food production system that combines aquaculture (raising fish) with hydroponics (growing plants without soil) in a symbiotic closed-loop environment. The concept has ancient roots — the Aztec chinampas (floating gardens, 1,200 CE) and Chinese rice-fish culture (2,000+ years ago) both exploited this symbiosis before it had a modern name.\n\nThe Core Nitrogen Cycle:\n1. Fish produce waste: Ammonia (NH3/NH4+) through gills (80%) and feces (20%)\n2. Nitrosomonas bacteria oxidize ammonia → nitrite (NO2-) at 0.5-5 mg/L\n3. Nitrobacter bacteria oxidize nitrite → nitrate (NO3-) at <200 mg/L\n4. Plant roots absorb nitrate as fertilizer (target: 5-40 mg/L)\n5. Clean, filtered water returns to the fish tank\n\nThis biological filtration happens on every surface in the system — the grow media, tank walls, plumbing, and plant roots all host billions of nitrifying bacteria. A properly cycled system converts toxic ammonia to plant-available nitrate within 24-48 hours.\n\nQuantified Benefits vs Traditional Farming:\n- Water use: 90% less (10 liters/kg fish vs 100 liters/kg in ponds)\n- Land use: 6× more food per m² (vertical stacking possible)\n- No soil needed: Enables rooftop, basement, warehouse, desert production\n- Zero chemical fertilizers: Fish waste provides all plant nutrition\n- Year-round production: Greenhouse systems produce in any climate\n- Organic by design: No pesticides needed when managed properly\n- Dual revenue: Fish (40%) + vegetables (50%) + education (10%)",
+        },
+        {
+          type: "paragraph",
+          text: "Types of Aquaponics Systems\n\n1. Media-Filled Bed (Best for Beginners)\n- Grow beds filled with expanded clay pebbles (LECA), gravel, or lava rock\n- Plants grow directly in the media; roots access nutrients from water\n- Flood-and-drain cycle (bell siphon): 15 min fill, 5 min drain\n- Media provides mechanical AND biological filtration\n- Best for: Herbs, leafy greens, tomatoes, peppers, cucumbers\n- Cost: $30-80/m² of grow bed\n\n2. Nutrient Film Technique (NFT)\n- Thin film (1-3mm) of water continuously flows through sloped channels\n- Plants in net pots with roots touching the film\n- Lightweight, efficient, commercial-scale friendly\n- Best for: Lettuce, herbs, strawberries, small leafy greens\n- Limitation: No root vegetables, vulnerable to pump failure\n- Cost: $50-120/m² of channel\n\n3. Deep Water Culture (DWC / Raft System)\n- Plants float on polystyrene rafts over 20-30cm deep water\n- Roots fully submerged in aerated, nutrient-rich water\n- Highest plant density, most forgiving for beginners\n- Best for: Lettuce, basil, water spinach, pak choi\n- Limitation: Fish tank must be 3-4× larger than in media systems\n- Cost: $40-100/m² of raft\n\n4. Vertical Tower Systems\n- Stackable columns maximize production per m² of floor space\n- Water pumped to top, trickles down through stacked pots\n- Ideal for urban, indoor, and commercial vertical farms\n- Best for: Herbs, leafy greens, strawberries\n- Yield increase: 3-5× per m² vs horizontal systems\n\nSystem Selection Guide:\n- Home hobby (100-500L, 1-4 m²): Media-filled bed, $500-1,500\n- Small commercial (2,000-10,000L, 10-50 m²): DWC or NFT, $5,000-15,000\n- Commercial (10,000-100,000L+, 100-1,000+ m²): DWC/NFT hybrid, $25,000-100,000+",
+        },
+        {
+          type: "code",
+          text: "Aquaponics System Comparison\n──────────────────────────────────────────────\nSystem        | Complexity | Plant Types   | Cost/m²  | Best For\n────────────────────────────────────────────\nMedia-Filled  | Low        | All types     | $30-80   | Beginners, variety\nNFT           | Medium     | Leafy/herbs   | $50-120  | Lettuce, herbs\nDWC (Raft)    | Low-Med    | Leafy greens  | $40-100  | Commercial lettuce\nVertical      | High       | Leafy/herbs   | $80-200  | Urban, space-limited\n────────────────────────────────────────────\n\nNitrogen Cycle Timeline (System Startup):\n────────────────────────────────────────────\nDay 1-3:    Add ammonia source (fish food or pure NH3)\nDay 3-10:   Ammonia rises → Nitrosomonas colonize\nDay 7-14:   Nitrite appears → Nitrobacter colonize\nDay 14-21:  Nitrate appears → Nitrite drops\nDay 21-28:  Both ammonia AND nitrite at 0 → system cycled!\n────────────────────────────────────────────\nTarget at cycle completion:\n  Ammonia: 0 mg/L | Nitrite: 0 mg/L | Nitrate: 5-40 mg/L",
         },
         {
           type: "video",
@@ -41,14 +49,52 @@ export const extraCourse44: ExtraCourse = {
           caption: "Introduction and overview.",
         },
         {
-          type: "paragraph",
-          text: "Types of Aquaponics Systems\n1. Media-Filled Bed (Beginner)\n- Grow beds filled with clay pebbles or gravel\n- Plants grow directly in the media\n- Simple, proven, low cost\n- Best for: Herbs, leafy greens, tomatoes\n\n2. Nutrient Film Technique (NFT)\n- Thin film of water flows through channels\n- Plants sit in net pots with roots in the water\n- Efficient, lightweight\n- Best for: Lettuce, herbs, strawberries\n\n3. Deep Water Culture (DWC)\n- Plants float on rafts over deep water (20-30cm)\n- Roots suspended in nutrient-rich water\n- High density, commercial scale\n- Best for: Lettuce, basil, water spinach\n\n4. Vertical Tower Systems\n- Stackable towers maximize space\n- Water trickles down through towers\n- Ideal for urban/indoor setups\n- Best for: Herbs, leafy greens\n\nSystem Size Options:\n- Home hobby: 100-500 liters (1-4 m²)\n- Small commercial: 2,000-10,000 liters (10-50 m²)\n- Commercial: 10,000-100,000+ liters (100-1,000+ m²)",
+          type: "quiz",
+          title: "Module Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What converts ammonia to nitrite in aquaponics?",
+              options: [
+                "Nitrobacter bacteria",
+                "Nitrosomonas bacteria",
+                "Plants",
+                "Fish",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "How much water does aquaponics use vs traditional farming?",
+              options: [
+                "50% less",
+                "70% less",
+                "90% less",
+                "Same amount",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "Which system type is best for aquaponics beginners?",
+              options: [
+                "Deep Water Culture",
+                "Nutrient Film Technique",
+                "Media-filled bed",
+                "Vertical towers",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "How long does a new aquaponics system take to fully cycle before adding fish?",
+              options: [
+                "1-3 days",
+                "1 week",
+                "2-4 weeks",
+                "3 months",
+              ],
+              answerIndex: 2,
+            },
+          ],
         },
-        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "What converts ammonia to nitrite in aquaponics?", options: ["Nitrobacter bacteria", "Nitrosomonas bacteria", "Plants", "Fish"], answerIndex: 1 },
-          { question: "How much water does aquaponics use vs traditional farming?", options: ["50% less", "70% less", "90% less", "Same amount"], answerIndex: 2 },
-          { question: "What is the optimal pH range for aquaponics?", options: ["5.0-5.5", "6.8-7.2", "8.0-9.0", "4.0-5.0"], answerIndex: 1 }
-        ] },
       ],
     },
     {
@@ -56,7 +102,20 @@ export const extraCourse44: ExtraCourse = {
       content: [
         {
           type: "paragraph",
-          text: "Designing Your System\nStep 1: Choose Fish Species\n- Tilapia: Most popular, hardy, fast-growing\n- Trout: Cold water systems\n- Catfish: Hardy, tolerant of poor water quality\n- Ornamental fish: Koi, goldfish (for hobby systems)\n\nStep 2: Choose Plants\n- Beginner: Lettuce, herbs (basil, mint, cilantro)\n- Intermediate: Tomatoes, peppers, cucumbers\n- Advanced: Strawberries, beans, root vegetables\n\nStep 3: Size the System\n- Fish tank: 1,000 liters supports 50-80 fish (500g each)\n- Grow bed: 1:1 ratio with fish tank (media-filled)\n- Water volume: Total system volume = fish tank + grow beds\n- Pump capacity: Circulate full volume every 1-2 hours\n\nStep 4: Materials\n- Fish tank: IBC tanks (1,000L), ponds, or custom tanks\n- Grow beds: 30cm deep, food-safe plastic\n- Media: Expanded clay pebbles (LECA), gravel, or lava rock\n- Plumbing: PVC pipe, bulkhead fittings, valves\n- Pump: Submersible or external, sized to flow rate\n- Aeration: Air pump + air stones\n\nEstimated Costs:\n- Home system (1,000L): $500-1,500\n- Small commercial (10,000L): $5,000-15,000\n- Commercial (50,000L+): $25,000-100,000+",
+          text: "Designing Your System — Step by Step\n\nStep 1: Choose Fish Species\n- Tilapia: Most popular for aquaponics (hardy, fast-growing, 25-30°C optimal)\n- Trout: Best for cold-water systems (10-18°C, requires chiller in warm climates)\n- Catfish: Extremely tolerant of water quality fluctuations\n- Jade perch / Barramundi: Premium market fish for warm climates\n- Ornamental (Koi, goldfish): Hobby systems, no harvest needed\n\nStep 2: Choose Plants Based on Nutrient Needs\n- Low nutrient (starter systems): Lettuce, herbs, watercress, bok choy\n- Medium nutrient (established systems): Tomatoes, peppers, cucumbers, beans\n- High nutrient (heavy fish load): Strawberries, eggplant, squash, root vegetables\n- Compatibility: All plants thrive at pH 6.0-7.0; fish tolerate this range\n\nStep 3: Size Your System Using the Fish-to-Plant Ratio\n- Rule of thumb: 1 kg of fish supports 2-4 m² of leafy greens\n- Media-filled beds: Fish tank volume = Grow bed volume (1:1)\n- DWC systems: Fish tank = 1/3 to 1/4 of grow bed area\n- Pump capacity: Must circulate full system volume every 1-2 hours\n- Aeration: 1 watt of air pump per 4-5 liters of fish tank\n\nStep 4: Materials and Construction\n- Fish tank: IBC totes (1,000L, $50-80), stock tanks, ponds, or custom tanks\n- Grow beds: 30cm deep minimum, food-safe plastic or fiberglass\n- Media: Expanded clay pebbles (LECA) — lightweight, pH-neutral, reusable\n- Plumbing: 25-50mm PVC, bulkhead fittings, ball valves for flow control\n- Pump: Submersible ($30-100) or external ($100-500), sized to flow rate\n- Aeration: Diaphragm air pump + air stones (1 air stone per 200L fish tank)\n- Monitoring: pH meter, thermometer, DO meter (essential for troubleshooting)\n\nStartup Cost Estimates:\n- Home hobby (500L fish tank): $500-1,500\n- Small commercial (5,000L): $5,000-15,000\n- Commercial (50,000L+): $50,000-200,000",
+        },
+        {
+          type: "paragraph",
+          text: "Building a Media-Filled Bed System (IBC Tote Design)\n\nThe most popular DIY aquaponics build uses a single IBC (Intermediate Bulk Container) tote — 1,000 liters, food-grade, available for $50-80 at most industrial suppliers.\n\nMaterials List:\n- 1× IBC tote (1,000L) — cut into two halves\n- 1× submersible pump (1,000-2,000 L/hour, $30-60)\n- 1× air pump + 2 air stones ($25-50)\n- PVC pipe and fittings for plumbing ($30-60)\n- 200L expanded clay pebbles ($60-100)\n- 1× bulkhead fitting for grow bed drain ($10-15)\n- 1× bell siphon kit (or build from PVC, $5-15)\n- Plumbing sealant, clamps, zip ties ($10)\n\nConstruction Steps:\n1. Cut IBC tank horizontally at 30cm from bottom — bottom = fish tank (700L), top inverted = grow bed (300L)\n2. Smooth all cut edges with sandpaper (prevents fish injury and liner damage)\n3. Drill 25mm hole in grow bed bottom center for bulkhead fitting\n4. Install bulkhead fitting with rubber gasket, tighten firmly\n5. Build bell siphon: 100mm outer bell over 25mm standpipe, gravel guard on top\n6. Connect pump outlet to grow bed top with 25mm PVC hose\n7. Grow bed drains through bell siphon back to fish tank\n8. Install air pump with 2 air stones in fish tank (one near each end)\n9. Fill grow bed with clay pebbles, leaving 5cm below overflow\n10. Fill fish tank with dechlorinated water (24-hour aged or carbon-filtered)\n11. Run system dry for 24 hours — check for leaks\n12. Add ammonia source (fish food or pure ammonia) and begin cycling\n13. Add fish after system is cycled (ammonia and nitrite both read 0)\n14. Add plants 1-2 weeks after fish are established",
+        },
+        {
+          type: "code",
+          text: "IBC Tote Aquaponics Build — Cost & Specs\n──────────────────────────────────────────────\nComponent          | Spec              | Cost\n──────────────────────────────────────────────\nIBC Tote (1,000L)  | Food-grade HDPE   | $50-80\nSubmersible Pump   | 1,500 L/hr        | $30-60\nAir Pump + Stones  | Dual-outlet       | $25-50\nPVC Plumbing       | 25mm, fittings    | $30-60\nClay Pebbles       | 200L LECA         | $60-100\nBell Siphon        | DIY or kit        | $5-15\nBulkhead Fitting   | 25mm              | $10-15\nMisc (sealant, etc)| Clamps, ties      | $10\n──────────────────────────────────────────────\nTOTAL                           | $220-480\n\nOutput:\n  Fish tank: 700L → 35-70 tilapia (500g each) = 17-35 kg\n  Grow bed: 300L → 20-30 lettuce plants, or 8-12 tomato plants\n  Annual production: 50-100 kg fish + 100-200 kg vegetables\n──────────────────────────────────────────────",
+        },
+        {
+          type: "note",
+          text: "Bell Siphon is the Heart of a Flood-and-Drain System: The bell siphon automatically fills the grow bed, then drains it completely when water reaches the bell's top — no timers, no electricity, no moving parts. Ensure the drain pipe can handle 2× the pump flow rate to prevent overflow.",
+          tone: "info",
         },
         {
           type: "video",
@@ -64,14 +123,52 @@ export const extraCourse44: ExtraCourse = {
           caption: "Hands-on demonstration.",
         },
         {
-          type: "paragraph",
-          text: "Building a Media-Filled Bed System\nMaterials List:\n1. 1x IBC tank (1,000L) — cut in half: top = grow bed, bottom = fish tank\n2. 1x submersible pump (1,000-2,000 L/hour)\n3. 1x air pump + 2 air stones\n4. PVC pipe and fittings for plumbing\n5. 200L expanded clay pebbles\n6. Bulkhead fitting for grow bed drain\n7. Bell siphon or timer for flood-and-drain\n\nConstruction Steps:\n1. Cut IBC tank: Bottom half = fish tank, top half (inverted) = grow bed\n2. Drill hole in grow bed bottom for bulkhead fitting\n3. Install bell siphon for automatic flood-and-drain\n4. Connect pump from fish tank to grow bed top\n5. Grow bed drains back to fish tank via bell siphon\n6. Add air pump to fish tank for oxygenation\n7. Fill grow bed with clay pebbles\n8. Fill fish tank with dechlorinated water\n9. Run system for 1 week (cycling) before adding fish\n10. Add fish, then plants after 2-3 weeks",
+          type: "quiz",
+          title: "Module Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What is the recommended ratio of fish tank volume to grow bed volume in media-filled systems?",
+              options: [
+                "1:2 (fish tank twice as big)",
+                "1:1 (equal volumes)",
+                "2:1 (grow bed twice as big)",
+                "1:3 (grow bed three times as big)",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "How many watts of air pump are needed per liter of fish tank?",
+              options: [
+                "1 watt per 1 liter",
+                "1 watt per 4-5 liters",
+                "1 watt per 20 liters",
+                "1 watt per 100 liters",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "How long should you run a new system before adding fish?",
+              options: [
+                "Immediately after filling",
+                "24 hours to check for leaks",
+                "1-2 weeks until cycled (ammonia and nitrite at 0)",
+                "3 months",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "How much does a basic IBC tote aquaponics system cost to build?",
+              options: [
+                "$50-100",
+                "$200-500",
+                "$1,000-2,000",
+                "$5,000+",
+              ],
+              answerIndex: 1,
+            },
+          ],
         },
-        { type: "video", caption: "Watch: Building a DIY IBC aquaponics system from scratch — step-by-step construction guide.", url: "https://www.youtube.com/watch?v=M_MhuY588pA" },
-        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "What is the recommended ratio of fish tank to grow bed?", options: ["1:2", "1:1", "2:1", "1:3"], answerIndex: 1 },
-          { question: "What is the cheapest common fish tank for DIY aquaponics?", options: ["Glass aquarium", "IBC tank", "Concrete pond", "Swimming pool"], answerIndex: 1 }
-        ] },
       ],
     },
     {
@@ -79,7 +176,20 @@ export const extraCourse44: ExtraCourse = {
       content: [
         {
           type: "paragraph",
-          text: "The Nitrogen Cycle in Detail\nAmmonia (NH3/NH4+): Produced by fish excretion and decomposition\n- Source: Fish gills (primary), uneaten food, dead matter\n- Toxic above 0.02 mg/L (unionized NH3)\n- pH dependent: more toxic at higher pH\n\nNitrite (NO2-): Intermediate product\n- Produced by Nitrosomonas bacteria\n- Toxic above 1 mg/L\n- Causes 'brown blood disease' (methemoglobinemia)\n\nNitrate (NO3-): End product, plant food\n- Produced by Nitrobacter bacteria\n- Non-toxic up to 200 mg/L\n- Absorbed by plants as fertilizer\n- Target: 5-30 mg/L (plants' sweet spot)\n\npH Management:\n- Optimal: 6.8-7.2 (balance between fish and plant needs)\n- Fish prefer: 7.0-8.0\n- Plants prefer: 5.5-6.5\n- Bacteria prefer: 7.0-8.0\n- Compromise: 6.8-7.2 works for all three\n\nOther Parameters:\n- Dissolved Oxygen: >5 mg/L\n- Temperature: 22-28°C (tilapia optimal)\n- Carbonate Hardness (KH): 50-150 ppm (buffer)\n- Electrical Conductivity: <2,000 µS/cm",
+          text: "The Nitrogen Cycle in Depth\nAquaponics is fundamentally a biological system — understanding the nitrogen cycle is the single most important skill for any aquaponics operator.\n\nStage 1: Ammonia Production\n- Fish excrete ammonia (NH3/NH4+) through their gills as their primary nitrogenous waste\n- 1 kg of fish produces approximately 2-5 grams of total ammonia nitrogen (TAN) per day\n- Additional ammonia comes from decomposing uneaten food and fish feces\n- Unionized ammonia (NH3) is toxic; ionized ammonium (NH4+) is less toxic\n- NH3/NH4+ ratio depends on pH and temperature — at pH 9.0 and 30°C, up to 30% is toxic NH3\n\nStage 2: Nitrosomonas Conversion (Ammonia → Nitrite)\n- Chemoautotrophic bacteria oxidize NH3 → NO2-\n- Colonization time: 7-14 days in new system\n- Optimal conditions: pH 7.0-8.0, DO >2 mg/L, temperature 20-30°C\n- Colony location: Every wet surface (media, tank walls, plant roots)\n- Nitrite (NO2-) is also toxic — binds to hemoglobin, preventing oxygen transport\n\nStage 3: Nitrobacter Conversion (Nitrite → Nitrate)\n- Second group of bacteria oxidizes NO2- → NO3-\n- Colonization time: 14-21 days (slower than Nitrosomonas)\n- Nitrate (NO3-) is relatively non-toxic to fish (safe up to 200 mg/L)\n- Target for plants: 5-40 mg/L — this is the 'sweet spot'\n\nStage 4: Plant Uptake\n- Plant roots absorb NO3- as their primary nitrogen source\n- Also absorb potassium, calcium, iron, and micronutrients from fish waste\n- A balanced system: 60-80% of nitrogen is absorbed by plants\n\nOther Critical Water Parameters:\n- pH: 6.8-7.2 (compromise: fish want 7.5, plants want 6.0, bacteria want 7.5)\n- Dissolved Oxygen: >5 mg/L for fish, >4 mg/L for plant roots\n- Temperature: 22-28°C (tilapia optimal: 25-30°C)\n- Carbonate Hardness (KH): 50-150 ppm — natural pH buffer; when KH drops below 50, pH crashes\n- Iron: 2-5 mg/L (most common plant deficiency in aquaponics)\n- Electrical Conductivity: <2,000 µS/cm",
+        },
+        {
+          type: "paragraph",
+          text: "Daily Management Routine\n\nMorning (7-8 AM):\n1. Check water temperature (should be within 2°C of yesterday's reading)\n2. Observe fish behavior — active swimming and approach to feeding = healthy\n3. Feed fish (observe appetite — refusal indicates stress)\n4. Test pH and DO (first 4 weeks; weekly once stable)\n5. Check water level — top up with dechlorinated water if needed\n6. Inspect plants for wilting, yellowing, or pest damage\n7. Verify pump is running and bell siphon is cycling properly\n\nEvening (5-6 PM):\n1. Second fish feeding (split daily ration into 2-3 meals)\n2. Observe fish behavior again — evening activity indicates health\n3. Remove any dead fish or plant material immediately\n\nWeekly:\n1. Full water test: pH, ammonia, nitrite, nitrate, KH, temperature\n2. Trim plant roots that may be blocking plumbing\n3. Clean pump intake filter/screen\n4. Harvest mature plants and replant seedlings\n5. Check for algae growth on fish tank walls\n\nMonthly:\n1. Deep-clean pump intake and plumbing connections\n2. Test source water for chlorine, pH, hardness\n3. Estimate fish biomass (sample 10 fish, average weight)\n4. Adjust feeding rate: 1.5-2% of estimated total biomass per day\n5. Inspect all plumbing for leaks or biofilm buildup",
+        },
+        {
+          type: "code",
+          text: "Water Quality Quick Reference\n──────────────────────────────────────────────\nParameter    | Ideal     | Acceptable | Danger Zone\n──────────────────────────────────────────────\npH           | 6.8-7.2   | 6.5-7.5    | <6.0 or >8.0\nAmmonia (TAN)| <0.5      | 0.5-1.0    | >1.0 mg/L\nNitrite      | <0.5      | 0.5-1.0    | >1.0 mg/L\nNitrate      | 5-40      | 0-80       | >200 mg/L\nDO           | 5-8       | 4-5        | <3 mg/L\nKH           | 80-150    | 50-200     | <50 (pH crash)\nTemp         | 24-28°C   | 20-30°C    | <18 or >35°C\n──────────────────────────────────────────────\n\nWhen pH drops below 6.5:\n  1. Add 1-2 handfuls crushed coral per 100L to grow bed\n  2. Add calcium hydroxide (hydrated lime): 1 tsp per 100L\n  3. Check KH — if <50 ppm, pH will crash again without intervention\n  4. Feed fish slightly more (more waste = more KH consumed)",
+        },
+        {
+          type: "note",
+          text: "The most common aquaponics failure is pH crash: nitrifying bacteria consume carbonate (KH) as their carbon source. When KH drops below 50 ppm, pH plummets below 6.0, killing the bacteria, which causes ammonia to spike, which kills the fish. Test KH weekly and keep it above 80 ppm with crushed coral or potassium bicarbonate.",
+          tone: "warn",
         },
         {
           type: "video",
@@ -87,13 +197,52 @@ export const extraCourse44: ExtraCourse = {
           caption: "Advanced techniques.",
         },
         {
-          type: "paragraph",
-          text: "Daily Management Routine\nMorning:\n1. Check water temperature\n2. Observe fish behavior (swimming, eating)\n3. Test ammonia and DO (first few weeks)\n4. Feed fish (observe appetite)\n5. Check water levels, top up if needed\n6. Inspect plants for pests/disease\n7. Check pump and aeration system\n\nEvening:\n1. Second fish feeding\n2. Observe fish behavior\n3. Check for dead fish or plant leaves\n\nWeekly:\n1. Full water test (pH, ammonia, nitrite, nitrate, KH)\n2. Trim plant roots if blocking pipes\n3. Clean pump intake filter\n4. Check for algae growth\n5. Harvest mature plants\n\nMonthly:\n1. Deep clean pump intake\n2. Check plumbing for leaks\n3. Test water from source\n4. Stock assessment (count/estimate fish weight)\n5. Adjust feeding rate based on growth",
+          type: "quiz",
+          title: "Module Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What does nitrate serve as in aquaponics?",
+              options: [
+                "Fish food that is toxic to plants",
+                "Primary plant fertilizer produced by bacterial conversion",
+                "Bacteria food that runs out quickly",
+                "A pesticide for organic farming",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What is the most common cause of aquaponics system failure?",
+              options: [
+                "Too many plants",
+                "pH crash from depleted carbonate hardness",
+                "Too much sunlight",
+                "Fish eating plants",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "How many grams of ammonia does 1 kg of fish produce per day?",
+              options: [
+                "0.1-0.5 g",
+                "2-5 g",
+                "20-50 g",
+                "100+ g",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why is KH (carbonate hardness) important in aquaponics?",
+              options: [
+                "It feeds the fish",
+                "It buffers pH — without it, pH crashes from bacterial acid production",
+                "It kills harmful bacteria",
+                "It has no importance",
+              ],
+              answerIndex: 1,
+            },
+          ],
         },
-        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "What does nitrate serve as in aquaponics?", options: ["Fish food", "Plant fertilizer", "Bacteria food", "Pesticide"], answerIndex: 1 },
-          { question: "At what pH does ammonia become most toxic?", options: ["Below 6.0", "7.0", "Above 8.0", "pH does not affect ammonia toxicity"], answerIndex: 2 }
-        ] },
       ],
     },
     {
@@ -101,7 +250,20 @@ export const extraCourse44: ExtraCourse = {
       content: [
         {
           type: "paragraph",
-          text: "Fish Management\nStocking Density Guidelines:\n- Conservative: 1kg fish per 20 liters (low maintenance)\n- Moderate: 1kg per 10 liters (standard)\n- Intensive: 1kg per 5 liters (requires strong aeration)\n\nFeeding:\n- 1-2% of body weight per day (2-3 meals)\n- FCR target: 1.4-1.8\n- High-quality aquaculture feed (32-35% protein)\n- Don't overfeed — uneaten food degrades water quality\n\nFish Health Signs:\n✓ Active swimming, good appetite\n✓ Bright colors, no lesions\n✓ Normal gill movement\n✗ Gasping at surface (low DO)\n✗ White spots (Ich disease)\n✗ Fin erosion (bacterial infection)\n✗ Lethargy, loss of appetite\n\nGrowth Expectations:\n- Tilapia: 1-2g/day at optimal conditions\n- Reach 500g in 6-8 months\n- Harvest at 300-500g for home systems\n- Harvest at 500-800g for commercial",
+          text: "Fish Management in Aquaponics\n\nStocking Density Guidelines (grams of fish per liter of system water):\n- Conservative (beginner): 40-50 g/L → 50g fish per 1-1.25L\n- Moderate (intermediate): 80-100 g/L → 50g fish per 0.5-0.6L\n- Intensive (advanced): 150-200 g/L → 50g fish per 0.25-0.33L (requires heavy aeration and filtration)\n\nFeeding Protocol:\n- Feed 1-2% of total fish body weight per day, split into 2-3 meals\n- Protein: 32-35% for grower tilapia, 40-45% for fingerlings\n- FCR target: 1.4-1.8 (1.5 kg feed = 1 kg fish growth)\n- Feed only what fish consume in 5 minutes — remove uneaten food\n- Feeding rate rule: Decrease 0.1% BW/day for every 1°C below optimum\n\nFish Health Monitoring:\n✓ Healthy signs: Active swimming, surface feeding, bright colors, normal gill movement\n✗ Stress signs: Gasping at surface (low DO), clamped fins, flashing (parasites),\n  white spots (Ich), fin erosion (bacteria), lethargy, loss of appetite\n\nGrowth Expectations for Tilapia in Aquaponics:\n- 1g fingerling → 500g market fish in 6-8 months\n- Growth rate: 1-2g/day at 25-28°C with proper feeding\n- Harvest at 300-500g for home systems, 500-800g for commercial\n- Life expectancy in system: 2-3 years; maximum size 1-2 kg",
+        },
+        {
+          type: "paragraph",
+          text: "Plant Management in Aquaponics\n\nPlanting Protocol:\n- Start seedlings in rockwool cubes or peat plugs (NOT soil!)\n- Transplant to grow bed when seedling has 2-3 true leaves\n- Spacing: 15-20cm for leafy greens, 30-40cm for fruiting crops\n- Media-filled beds: Bury roots in clay pebbles, keep stem above media\n- NFT/DWC: Place in net pots with clay pebbles supporting stem\n\nBest Plants by Difficulty:\n\nEASY (Start Here — Low Nutrient Demand):\n- Lettuce, spinach, bok choy, watercress, kale\n- Grow time: 30-45 days | Fish density: 40-60 g/L sufficient\n- These plants thrive on the natural waste from modest fish populations\n\nINTERMEDIATE (Established System — Medium Nutrient Demand):\n- Tomatoes, peppers, cucumbers, eggplant, beans, Swiss chard\n- Grow time: 60-90 days | Fish density: 80-120 g/L needed\n- May need potassium and calcium supplementation (fish waste alone is insufficient)\n\nADVANCED (Heavy Fish Load — High Nutrient Demand):\n- Strawberries, root vegetables (radishes, carrots), squash, melons\n- Fish density: 120-200 g/L required\n- Need supplemental iron, calcium, potassium for fruit/root development\n\nCommon Plant Deficiencies in Aquaponics:\n- Yellow lower leaves: Nitrogen deficiency → increase fish or feeding\n- Yellow upper leaves / interveinal chlorosis: Iron deficiency → add chelated iron (Fe-DTPA)\n- Blossom end rot (tomatoes): Calcium deficiency → add calcium chloride\n- Purple leaf veins: Phosphorus deficiency → increase fish feeding\n- Brown leaf edges: Potassium deficiency → add potassium hydroxide",
+        },
+        {
+          type: "code",
+          text: "Fish-to-Plant Ratio Calculator\n───────────────────────────────────────────\nSystem: 1,000L fish tank + 1,000L media grow bed\nFish: 50 tilapia, average 300g = 15 kg total biomass\n\nAmmonia production: 15 kg × 4g TAN/kg/day = 60g TAN/day\nNitrate produced: ~60g NO3-/day (after bacterial conversion)\n\nPlant demand (lettuce, 50 heads):\n  N uptake: 50 heads × 1.2g N/head = 60g N/day\n  → System is BALANCED\n\nPlant demand (tomatoes, 12 plants):\n  N uptake: 12 plants × 3g N/head = 36g N/day\n  → 60g available, 36g used → NITRATE ACCUMULATES (test and water exchange)\n\nIf upgrading to 100 tilapia (30 kg biomass):\n  Ammonia: 120g TAN/day → 120g NO3-/day\n  → Can support 100 lettuce heads OR 40 tomato plants\n───────────────────────────────────────────",
+        },
+        {
+          type: "note",
+          text: "Never use soil-grown plants in aquaponics — soil introduces pathogens, fungi, and pests that can devastate both plants and fish. Start all seedlings in sterile media (rockwool, coco coir, or peat plugs) and rinse roots thoroughly before transplanting to the system.",
+          tone: "warn",
         },
         {
           type: "video",
@@ -109,13 +271,52 @@ export const extraCourse44: ExtraCourse = {
           caption: "Practical field application.",
         },
         {
-          type: "paragraph",
-          text: "Plant Management\nPlanting:\n- Start seedlings in rockwool or net pots\n- Transplant to grow bed when 2-3 true leaves appear\n- Space: 15-20cm for leafy greens, 30-40cm for fruiting plants\n\nBest Plants for Aquaponics:\nLeafy Greens (Easy):\n- Lettuce, spinach, kale, bok choy, watercress\n- Grow time: 30-45 days\n- Nutrient demand: Low\n\nHerbs (Easy):\n- Basil, cilantro, mint, parsley, chives\n- Grow time: 21-30 days\n- Nutrient demand: Low-Medium\n\nFruiting Plants (Intermediate):\n- Tomatoes, peppers, cucumbers, eggplant\n- Grow time: 60-90 days\n- Nutrient demand: High (need more fish)\n\nStrawberries (Advanced):\n- Year-round production possible\n- Nutrient demand: Medium\n- Need good light and temperature\n\nPlant Care:\n- Monitor for pests (aphids, whiteflies)\n- Use organic pest control (neem oil, ladybugs)\n- Prune for airflow and light penetration\n- Harvest regularly to promote growth\n- Remove dead leaves to prevent disease",
+          type: "quiz",
+          title: "Module Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What is the target stocking density for moderate aquaponics?",
+              options: [
+                "150-200 g/L",
+                "80-100 g/L",
+                "10-20 g/L",
+                "500+ g/L",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Which plants are EASIEST for aquaponics beginners?",
+              options: [
+                "Tomatoes and peppers",
+                "Lettuce, spinach, and herbs",
+                "Carrots and potatoes",
+                "Corn and wheat",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What does interveinal chlorosis (yellowing between leaf veins) indicate in aquaponics?",
+              options: [
+                "Nitrogen deficiency",
+                "Iron deficiency — add chelated iron",
+                "Too much fish waste",
+                "Overwatering",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "How much ammonia does 15 kg of tilapia produce per day?",
+              options: [
+                "0.5-1g",
+                "15-25g",
+                "60g (4g per kg body weight)",
+                "300g",
+              ],
+              answerIndex: 2,
+            },
+          ],
         },
-        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "What is the target stocking density for moderate aquaponics?", options: ["1kg per 5 liters", "1kg per 10 liters", "1kg per 50 liters", "1kg per 100 liters"], answerIndex: 1 },
-          { question: "Which plants are EASIEST for aquaponics beginners?", options: ["Tomatoes and peppers", "Lettuce and herbs", "Carrots and potatoes", "Corn and wheat"], answerIndex: 1 }
-        ] },
       ],
     },
     {
@@ -123,7 +324,20 @@ export const extraCourse44: ExtraCourse = {
       content: [
         {
           type: "paragraph",
-          text: "System Cycling Issues\nProblem: Ammonia spike after starting\nCause: Insufficient bacteria colony\nSolution: Dose with ammonia source (fish food, pure ammonia) to grow bacteria before adding fish. Test daily until ammonia → nitrite → nitrate conversion is established.\n\nProblem: pH crashing (dropping below 6.0)\nCause: Nitrification produces acid, consuming KH\nSolution: Add crushed coral or oyster shells to grow bed. Use potassium hydroxide or calcium hydroxide to raise pH.\n\nProblem: High ammonia despite cycling\nCause: Overfeeding, dead fish, filter clogging\nSolution: Reduce feeding, remove dead matter, clean filters, partial water change.\n\nProblem: Algae bloom (green water)\nCause: Excess light + nutrients in fish tank\nSolution: Cover fish tank to block light. Add floating plants. Accept some algae — it's natural.\n\nProblem: Plant nutrient deficiency\nCause: Insufficient fish waste for plant needs\nSolution: Add more fish, increase feeding, supplement with seaweed extract or chelated iron.",
+          text: "System Cycling Problems\n\nProblem: Ammonia spike after adding fish\nCause: Insufficient bacterial colony (system not fully cycled)\nSolution: Immediately reduce feeding by 50%. Add a bacterial starter (Seachem Stability or similar). Test ammonia daily. If >2 mg/L, do a 50% water change with aged water. Continue testing until ammonia and nitrite both read 0.\n\nProblem: pH crashing (dropping below 6.0 within days)\nCause: Nitrifying bacteria consume carbonate (KH) as they process ammonia. In a new or heavily stocked system, KH depletes rapidly.\nSolution: Add crushed coral or oyster shells to the grow bed (2-3 handfuls per 100L). For emergency: add calcium hydroxide (hydrated lime) at 1 tsp per 100L. Test KH weekly — maintain above 80 ppm.\n\nProblem: High ammonia despite being cycled\nCause: Overfeeding, dead fish in tank, pump failure, or filter clogging\nSolution: Remove all dead matter. Reduce feeding. Clean pump intake. Do 30% water change. Test again in 12 hours.\n\nProblem: Algae bloom (green water in fish tank)\nCause: Excess light reaching nutrient-rich water\nSolution: Cover fish tank with opaque lid or paint exterior black. Add floating plants (water lettuce, duckweed) to compete. Accept small amounts — algae produces oxygen during the day.\n\nProblem: Plant nutrient deficiency despite good fish load\nCause: Plants need more iron, potassium, or calcium than fish waste provides\nSolution: Supplement with chelated iron (Fe-DTPA, 2mg/L), potassium hydroxide (for pH and K), and calcium chloride (for Ca). These are the only three supplements most aquaponics systems need.",
+        },
+        {
+          type: "paragraph",
+          text: "Pest & Disease Management\n\nPlant Pests:\n1. Aphids: Spray with diluted neem oil (5ml/L water), or introduce ladybugs\n2. Whiteflies: Yellow sticky traps + neem oil spray, check undersides of leaves\n3. Caterpillars/worms: Hand-pick, Bacillus thuringiensis (Bt) spray — safe for fish\n4. Fungus gnats: Reduce surface moisture, Bt dunks in standing water areas\n5. Spider mites: Increase humidity >60%, neem oil, introduce predatory mites\n\nFish Diseases:\n1. Ich (Ichthyophthirius — white spot disease):\n   - Raise water temperature to 30°C over 24 hours (accelerates parasite life cycle)\n   - Add aquarium salt at 3 g/L (0.3%) — dissolve completely before adding\n   - Remove carbon filter during treatment (it absorbs the salt)\n\n2. Fin Rot (Aeromonas/Columnaris):\n   - First treatment: Improve water quality (10-20% water change + increased aeration)\n   - Second treatment: Salt bath at 5 g/L for 10 minutes (dip, don't add to system)\n   - Severe: Antibiotic treatment (oxytetracycline in feed)\n\n3. Dropsy (bacterial kidney infection):\n   - Isolate affected fish immediately (highly contagious)\n   - Reduce stocking density, improve water quality\n   - Often fatal once symptoms are advanced — prevention is key\n\nPrevention Protocol:\n- Quarantine new plants: Dip in 3% hydrogen peroxide solution for 30 seconds\n- Never introduce soil or soil-grown plants directly to the system\n- Remove dead fish and plant material within hours\n- Maintain stable water parameters (ammonia, nitrite, pH, temperature)\n- Don't overstock — stress invites disease",
+        },
+        {
+          type: "code",
+          text: "Troubleshooting Decision Tree\n──────────────────────────────────────────────\nSymptom                    | First Check         | Action\n──────────────────────────────────────────────\nFish gasping at surface    | DO meter            | Aerate immediately\n                             |                     | Check pump is running\npH dropping rapidly         | KH test             | Add crushed coral/KOH\n                             |                     | Check feeding rate\nAmmonia > 1 mg/L           | Ammonia test        | Reduce feeding 50%\n                             |                     | Water change 30%\nNitrite > 1 mg/L           | Nitrite test        | Add salt 3g/L\n                             |                     | Increase aeration\nWhite spots on fish        | Visual inspection   | Temp to 30°C + salt\nPlants yellowing at base   | Visual inspection   | Add chelated iron\nPlants purple veins        | Visual inspection   | Increase fish feeding\nGreen water (algae)        | Light check         | Cover fish tank\nNo siphon cycling          | Bell siphon check   | Clean debris from bell\n──────────────────────────────────────────────\nGolden Rule: In aquaponics, 90% of problems\ntrace back to feeding too much or water quality.",
+        },
+        {
+          type: "note",
+          text: "Bacillus thuringiensis (Bt) is the safest pesticide for aquaponics — it's a naturally occurring bacterium that only kills caterpillars and mosquito larvae. It's completely safe for fish, plants, beneficial insects, and humans. Apply as a foliar spray in the evening (UV light degrades it within 48 hours).",
+          tone: "info",
         },
         {
           type: "video",
@@ -131,13 +345,52 @@ export const extraCourse44: ExtraCourse = {
           caption: "Tools and equipment.",
         },
         {
-          type: "paragraph",
-          text: "Pest & Disease Management\nPlant Pests:\n1. Aphids: Spray with diluted neem oil or introduce ladybugs\n2. Whiteflies: Yellow sticky traps, neem oil\n3. Caterpillars: Hand-pick, BT (Bacillus thuringiensis) spray\n4. Fungus gnats: Reduce moisture on surface, BT dunks\n5. Spider mites: Increase humidity, neem oil\n\nFish Diseases:\n1. Ich (white spot): Raise temperature to 30°C, salt at 3 ppt\n2. Fin rot: Improve water quality, antibiotic bath\n3. Dropsy: Remove affected fish, reduce stocking\n4. Parasites: Praziquantel treatment\n\nPrevention > Treatment:\n- Quarantine new plants (dip in dilute hydrogen peroxide)\n- Don't use soil-based plants in aquaponics\n- Remove dead plant material promptly\n- Maintain stable water parameters\n- Don't overstock fish\n- Monitor daily",
+          type: "quiz",
+          title: "Module Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What is the FIRST action when pH drops below 6.0 in aquaponics?",
+              options: [
+                "Add more fish",
+                "Add crushed coral or calcium hydroxide to buffer KH and raise pH",
+                "Drain the entire system",
+                "Add chemical pH-up剂",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "How do you treat Ich (white spot disease) in aquaponics?",
+              options: [
+                "Remove all fish and restart",
+                "Raise temperature to 30°C and add aquarium salt at 3 g/L",
+                "Add more plants to absorb the disease",
+                "Stop feeding for a week",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why should you never introduce soil-grown plants to aquaponics?",
+              options: [
+                "Soil blocks sunlight",
+                "Soil introduces pathogens, fungi, and pests that harm fish and plants",
+                "Soil makes water too acidic",
+                "It doesn't matter — soil is fine",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What is the safest pesticide to use in an aquaponics system?",
+              options: [
+                "Malathion",
+                "Bacillus thuringiensis (Bt) — safe for fish, plants, and beneficials",
+                "Roundup",
+                "Diazinon",
+              ],
+              answerIndex: 1,
+            },
+          ],
         },
-        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "What causes pH to crash in aquaponics?", options: ["Too many plants", "Nitrification produces acid, consuming KH", "Too much light", "Fish eating too much"], answerIndex: 1 },
-          { question: "How do you treat Ich (white spot disease)?", options: ["Remove all fish", "Raise temperature to 30°C and add salt at 3 ppt", "Add more plants", "Stop feeding"], answerIndex: 1 }
-        ] },
       ],
     },
     {
@@ -145,7 +398,20 @@ export const extraCourse44: ExtraCourse = {
       content: [
         {
           type: "paragraph",
-          text: "Scaling to Commercial Production\nCommercial aquaponics combines high-density fish production with intensive plant growing.\n\nSystem Design for Commercial:\n- Fish tanks: 10,000-50,000 liters each\n- Grow beds: DWC (raft) or NFT for maximum plant density\n- Greenhouse: Temperature control, extend growing season\n- RAS components: Drum filters, biofilters, UV sterilizers\n\nProduction Targets:\n- Fish: 20-40 kg/m³ (tilapia)\n- Leafy greens: 100-200 heads/m²/year\n- Herbs: 5-10 kg/m²/year\n- Revenue: $100-300/m²/year\n\nStartup Costs:\n- Small commercial (500m²): $30,000-80,000\n- Medium commercial (2,000m²): $100,000-300,000\n- Large commercial (5,000m²+): $500,000-2,000,000\n\nRevenue Model:\n- Fish sales: 40% of revenue\n- Vegetable sales: 50% of revenue\n- Educational tours: 10% of revenue",
+          text: "Scaling to Commercial Production\nCommercial aquaponics combines high-density fish production with intensive plant growing in greenhouse or warehouse environments. The key difference from hobby systems is engineering precision, monitoring automation, and business planning.\n\nCommercial System Components:\n- Fish tanks: 10,000-50,000L polyethylene or fiberglass tanks\n- Biological filter: Moving bed biofilm reactor (MBBR) — 50-100L of media per 1,000L fish tank\n- Mechanical filter: Drum filter or swirl separator — removes solid waste before biofilter\n- Grow beds: DWC (raft) for maximum lettuce density, or NFT for herbs\n- UV sterilizer: 40W-80W for pathogen control in water return line\n- Greenhouse: 6-8mm twin-wall polycarbonate, heating/cooling, supplemental lighting\n- Automation: pH/DO/temp sensors, automatic feeders, water level controllers\n\nProduction Targets (Commercial):\n- Fish: 20-40 kg/m³ (tilapia in large tanks with RAS components)\n- Lettuce (DWC): 100-200 heads/m²/year (harvest every 30-35 days)\n- Herbs (NFT): 5-10 kg/m²/year\n- Tomatoes: 15-25 kg/m²/year\n- Revenue: $100-300/m²/year (lettuce-dominant systems)\n\nStartup Cost Estimates:\n- Small commercial (500m²): $30,000-80,000\n- Medium commercial (2,000m²): $100,000-300,000\n- Large commercial (5,000m²+): $500,000-2,000,000\n\nRevenue Model (Typical Commercial):\n- Fish sales: 40% of total revenue (tilapia, trout, or barramundi)\n- Vegetable sales: 50% of revenue (lettuce, herbs, tomatoes)\n- Educational tours/workshops: 10% (significant secondary income)",
+        },
+        {
+          type: "paragraph",
+          text: "Marketing & Sales Channels\n\nDirect-to-Consumer (Highest Margin):\n- Farmers markets: $4-8/head lettuce, $3-6/bunch herbs (60-80% margin)\n- CSA (Community Supported Agriculture) boxes: Weekly subscriptions, $25-50/box\n- Online ordering with local delivery: $5-8 delivery fee, minimum order $30\n- Farm gate sales: No overhead, 80-100% margin\n\nB2B (Highest Volume):\n- Restaurants: Premium for fresh, local, pesticide-free — $0.50-1.50/head lettuce\n- Hotels and resorts: Consistent supply contracts, monthly invoicing\n- Grocery stores: Branded, packaged greens with shelf life labels\n- Schools and hospitals: Bulk supply, government contracts\n- Food processors: Pre-washed salad mixes, herb bundles\n\nValue Proposition for Each Channel:\n- Freshness: Harvested within 24 hours (vs 5-14 days for transported produce)\n- Pesticide-free: Aquaponics = organic by design, zero synthetic chemicals\n- Year-round: Greenhouse production regardless of season\n- Traceable: Full supply chain transparency (QR code on packaging)\n- Sustainable: 90% less water, no soil degradation, low carbon footprint\n\nCertifications (Vary by Region):\n- Organic: Some jurisdictions certify aquaponics (USDA considers it for NOP)\n- GAP (Good Agricultural Practices): Required by many retailers\n- HACCP: Food safety management system\n- ISO 22000: International food safety standard",
+        },
+        {
+          type: "code",
+          text: "Commercial Aquaponics Business Model\n───────────────────────────────────────────\nSystem: 500m² greenhouse, DWC + NFT hybrid\n\nCapital Costs:\n  Greenhouse structure:      $25,000\n  Fish tanks (4× 10,000L):  $8,000\n  RAS equipment:            $12,000\n  DWC grow beds (300m²):    $15,000\n  NFT channels (100m²):     $5,000\n  Plumbing & electrical:    $8,000\n  Automation & monitoring:  $5,000\n  ─────────────────────────────\n  TOTAL STARTUP:            $78,000\n\nAnnual Operating Costs:\n  Fish feed (5,000 kg):     $4,000\n  Seedlings & seeds:        $2,000\n  Electricity (pumps, heat): $6,000\n  Labor (1.5 FTE):         $30,000\n  Packaging & delivery:     $5,000\n  Miscellaneous:            $3,000\n  ─────────────────────────────\n  TOTAL OPERATING:          $50,000\n\nAnnual Revenue:\n  Fish: 2,000 kg × $5/kg:   $10,000\n  Lettuce: 60,000 heads × $1: $60,000\n  Herbs: 500 kg × $8/kg:     $4,000\n  Tours/workshops:           $5,000\n  ─────────────────────────────\n  TOTAL REVENUE:             $79,000\n\nAnnual Profit: $79,000 - $50,000 = $29,000\nPayback Period: $78,000 ÷ $29,000 = 2.7 years\n───────────────────────────────────────────",
+        },
+        {
+          type: "note",
+          text: "Educational tours and workshops can generate 10-15% of revenue with minimal cost. Schools pay $5-10/student for guided tours; adult workshops ($50-100/person for 3-hour sessions) attract hobbyists and entrepreneurs. This income stream is recession-resistant and builds community support.",
+          tone: "info",
         },
         {
           type: "video",
@@ -153,16 +419,53 @@ export const extraCourse44: ExtraCourse = {
           caption: "Troubleshooting and tips.",
         },
         {
-          type: "paragraph",
-          text: "Marketing & Sales\nDirect-to-Consumer:\n- Farmers markets: Premium prices, direct relationship\n- CSA (Community Supported Agriculture) boxes: Weekly subscriptions\n- Online ordering with local delivery\n\nB2B:\n- Restaurants: Fresh, local, pesticide-free = premium pricing\n- Hotels and resorts: Consistent supply contracts\n- Grocery stores: Branded, packaged greens\n- Schools and hospitals: Bulk supply\n\nValue Proposition:\n- 100% pesticide-free (aquaponics = organic by design)\n- Ultra-local (grew it in your neighborhood)\n- Year-round supply (greenhouse systems)\n- Traceable origin (know your farmer)\n- Sustainable (90% water savings)\n\nCertifications:\n- Organic: Some regions certify aquaponics as organic\n- GAP (Good Agricultural Practices)\n- Food safety certifications\n- Sustainability certifications",
+          type: "quiz",
+          title: "Module Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What percentage of revenue typically comes from vegetables in commercial aquaponics?",
+              options: [
+                "10-20%",
+                "30-40%",
+                "50-60%",
+                "80-90%",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "What is the key value proposition for restaurant buyers?",
+              options: [
+                "Cheapest produce available",
+                "Freshly harvested within 24 hours, pesticide-free, local, year-round",
+                "Exotic species they can't get elsewhere",
+                "Organic certification only",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "How many heads of lettuce per m² per year can a commercial DWC aquaponics system produce?",
+              options: [
+                "10-20 heads",
+                "30-50 heads",
+                "100-200 heads",
+                "500+ heads",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "What is the typical payback period for a $78,000 commercial aquaponics startup?",
+              options: [
+                "3-6 months",
+                "1 year",
+                "2-3 years",
+                "8-10 years",
+              ],
+              answerIndex: 2,
+            },
+          ],
         },
-        { type: "note", tone: "info", text: "Business Planning: Use farmOS (farmOS.org) — a free, open-source farm management platform — to track production, costs, and revenue for your aquaponics business plan." },
-        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "What percentage of revenue comes from vegetables in commercial aquaponics?", options: ["10%", "30%", "50%", "80%"], answerIndex: 2 },
-          { question: "What is the key value proposition for restaurants?", options: ["Cheapest produce", "100% pesticide-free, ultra-local, year-round supply", "Exotic species", "Organic certification"], answerIndex: 1 }
-        ] },
       ],
     },
   ],
 };
-
