@@ -21,8 +21,8 @@ export const extraCourse34: ExtraCourse = {
   category: "AgTech",
   duration: "8 weeks",
   difficulty: "Advanced",
-  priceCents: 9900,
-  durationMinutes: 480,
+  priceCents: 0,
+  durationMinutes: 4800,
   order: 34,
   instructor: "Dr. Aniket Asawale",
   instructorTitle: "Machine Learning Engineer & Agricultural Data Scientist",
@@ -30,115 +30,529 @@ export const extraCourse34: ExtraCourse = {
     {
       title: "ML Pipeline Overview for Agriculture",
       content: [
-        { type: "paragraph", text: "A production ML pipeline for agriculture connects raw sensor data to actionable farmer recommendations through automated stages: data ingestion, preprocessing, feature engineering, model training, evaluation, deployment, and monitoring." },
+        {
+          type: "paragraph",
+          text: "A production ML pipeline for agriculture connects raw sensor data to actionable farmer recommendations through automated, reproducible stages. Unlike research notebooks where data scientists manually explore and iterate, production pipelines must handle new data continuously, run reliably at scale, and produce consistent results that farmers can trust with their livelihoods. The pipeline has seven stages: (1) Data ingestion — collecting sensor readings, weather data, and soil tests from distributed field nodes; (2) Preprocessing — handling missing values, outliers, and format inconsistencies; (3) Feature engineering — creating agronomic interaction features; (4) Model training — benchmarking multiple algorithms; (5) Evaluation — temporal and geographic validation; (6) Deployment — serving predictions via API; (7) Monitoring — tracking model performance over time and triggering retraining.",
+        },
         {
           type: "video",
           url: "https://www.youtube.com/watch?v=YQ8MvaGO-AE",
-          caption: "Introduction and overview.",
+          caption: "ML pipeline architecture for agricultural AI — from raw sensor data to farmer recommendations.",
         },
-        { type: "paragraph", text: "The AgroAI ML pipeline processes data from IoT sensors and weather stations through 6 stages: (1) Raw CSV ingestion, (2) Preprocessing with missing value handling, (3) Feature engineering with 8 interaction features, (4) Model training with 4+ algorithms, (5) Temporal and geographic validation, (6) Deployment via FastAPI with confidence thresholds." },
-        { type: "paragraph", text: "Key principles: reproducibility (fixed random seeds, versioned datasets), modularity (swap models without changing preprocessing), monitoring (track prediction quality over time), and automation (retrain on schedule or when performance degrades)." },
-        { type: "quiz", title: "ML Pipeline Basics", passPercent: 60, questions: [
-          { question: "What are the 6 stages of the AgroAI ML pipeline?", options: ["Data → Code → Model → Output", "Ingestion → Preprocessing → Feature Engineering → Training → Evaluation → Deployment", "Collect → Store → Display", "Plan → Build → Test"], answerIndex: 1 },
-          { question: "Why is reproducibility critical in agricultural ML?", options: ["It makes code shorter", "Farmers need consistent, trustworthy recommendations across seasons", "It reduces server costs", "It is required by programming languages"], answerIndex: 1 },
-          { question: "What challenge does seasonal variation present?", options: ["Models run slower in summer", "Training data from one season may not generalize to another", "Seasons are too short", "There is no seasonal variation"], answerIndex: 1 },
-          { question: "Why should ML pipelines be modular?", options: ["To make them harder to understand", "To swap models without changing preprocessing", "To reduce features", "Modularity is not important"], answerIndex: 1 },
-        ]},
+        {
+          type: "paragraph",
+          text: "The AgroAI ML pipeline processes data from IoT sensors and weather stations through 6 automated stages. The pipeline ingests raw CSV files from the sensor module, preprocesses them with type validation and missing value handling, engineers 8 agronomic interaction features (N×P, N×K, temperature×moisture, etc.), trains and compares 4+ algorithms (Random Forest, XGBoost, SVM, Neural Network), validates with temporal and geographic splits to prevent data leakage, and deploys via FastAPI with confidence-gated recommendations. Each stage is independently testable and replaceable — you can swap the model without changing preprocessing, or upgrade the feature engineering without retraining.",
+        },
+        {
+          type: "paragraph",
+          text: "Four principles govern production ML pipelines: (1) Reproducibility — fixed random seeds (numpy, torch, random, CUDA), versioned datasets (DVC or S3 versioning), and deterministic algorithms ensure identical results across runs; (2) Modularity — each stage is an independent module with defined inputs/outputs, enabling A/B testing of components; (3) Monitoring — track prediction distributions, confidence scores, and feature drift to detect silent model degradation; (4) Automation — scheduled retraining (quarterly) or event-triggered retraining (when monitoring detects drift) keeps the model current as conditions change.",
+        },
+        {
+          type: "note",
+          tone: "info",
+          text: "Agricultural ML pipelines are uniquely challenging because of temporal non-stationarity — the same field produces different optimal crops in different years due to weather variation, soil changes, and evolving pest patterns. This means model performance naturally degrades over time, making monitoring and retraining more critical than in many other ML domains.",
+        },
+        {
+          type: "code",
+          text: "AgroAI ML Pipeline Architecture:\n──────────────────────────────────────────────────────\nStage 1: INGESTION\n  Input:  Raw CSV (sensor readings, weather, soil tests)\n  Output: Validated DataFrame (N rows × M columns)\n  Tools:  pandas, SQLAlchemy\n\nStage 2: PREPROCESSING\n  Input:  Raw DataFrame\n  Output: Clean DataFrame (no nulls, no outliers)\n  Steps:  Type validation → Range check → Imputation → Dedup\n\nStage 3: FEATURE ENGINEERING\n  Input:  Clean DataFrame\n  Output: Feature DataFrame (12 raw + 8 engineered = 20 features)\n  Steps:  NPK interactions → Climate interactions → Encoding\n\nStage 4: MODEL TRAINING\n  Input:  Feature DataFrame + labels\n  Output: Trained models (RF, XGB, SVM, NN)\n  Tools:  scikit-learn, XGBoost, PyTorch\n\nStage 5: EVALUATION\n  Input:  Trained models + held-out test set\n  Output: Metrics report (F1, accuracy, confusion matrix)\n  Method: Temporal split + geographic grouping\n\nStage 6: DEPLOYMENT\n  Input:  Best model + calibration data\n  Output: FastAPI endpoint with confidence gating\n  Tools:  FastAPI, Docker, ONNX\n\nStage 7: MONITORING\n  Input:  Production predictions + farmer feedback\n  Output: Drift alerts + retraining triggers\n  Tools:  Prometheus, Grafana, custom drift detector",
+        },
+        {
+          type: "list",
+          items: [
+            "Production ML pipelines differ from research notebooks — they must handle continuous new data and produce trustworthy results.",
+            "Seven pipeline stages: Ingestion → Preprocessing → Feature Engineering → Training → Evaluation → Deployment → Monitoring.",
+            "Modularity enables A/B testing — swap the model without changing preprocessing, or upgrade features without retraining.",
+            "Agricultural models degrade naturally due to temporal non-stationarity — monitoring and retraining are essential.",
+            "Reproducibility requires fixed random seeds, versioned datasets, and deterministic algorithms across all stages.",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "ML Pipeline Basics",
+          passPercent: 60,
+          questions: [
+            {
+              question: "Why is temporal non-stationarity particularly challenging for agricultural ML pipelines?",
+              options: [
+                "It makes training faster",
+                "The same field produces different outcomes each year due to weather, soil changes, and pest evolution — causing natural model degradation",
+                "It only affects image data",
+                "It is easily solved with more training data",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why must agricultural ML pipelines be modular rather than monolithic?",
+              options: [
+                "Modular pipelines use less memory",
+                "Each stage is independently testable and replaceable — enabling A/B testing of components without affecting the rest of the pipeline",
+                "Monolithic pipelines don't work",
+                "Modularity is always required by regulations",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What makes a production ML pipeline different from a research notebook?",
+              options: [
+                "Production pipelines are shorter",
+                "Production pipelines handle continuous new data, run reliably at scale, and produce consistent results farmers can trust",
+                "Research notebooks are more accurate",
+                "There is no difference",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What four principles govern agricultural ML pipelines?",
+              options: [
+                "Speed, size, cost, aesthetics",
+                "Reproducibility, modularity, monitoring, and automation",
+                "Accuracy, precision, recall, F1",
+                "Python, R, SQL, JavaScript",
+              ],
+              answerIndex: 1,
+            },
+          ],
+        },
       ],
     },
     {
       title: "Data Preprocessing & Quality",
       content: [
-        { type: "paragraph", text: "Agricultural data is inherently noisy — sensors drift, get damaged, and produce anomalous readings during extreme weather. Preprocessing must handle missing values, outliers, inconsistent formats, and temporal gaps." },
+        {
+          type: "paragraph",
+          text: "Agricultural sensor data is inherently noisy — a reality that every ML pipeline must address aggressively before training. Common data quality issues: (1) Sensor drift — calibration shifts over months, causing readings to gradually drift 2-5% from true values; (2) Power failures — solar-powered sensors produce corrupted readings during low-light periods; (3) Communication dropouts — missing time periods when radios fail; (4) Physical damage — rodent-chewed cables produce random spike readings; (5) Environmental extremes — temperatures below -10°C or above 50°C push electronics beyond operating specs. A preprocessing pipeline that handles these issues robustly is more valuable than a sophisticated model trained on dirty data.",
+        },
         {
           type: "video",
           url: "https://www.youtube.com/watch?v=mHfMFzLJMQU",
-          caption: "Hands-on demonstration.",
+          caption: "Data preprocessing for agricultural ML — handling the noise that field sensors inevitably produce.",
         },
-        { type: "paragraph", text: "The AgroAI preprocessing pipeline includes: data type validation, range checking (N: 0-500 mg/kg, pH: 3.0-10.0), missing value imputation (median for numeric, mode for categorical), duplicate removal, and temporal alignment." },
-        { type: "paragraph", text: "The preprocessing report documents every transformation: rows removed, values imputed, outliers detected, and feature distributions before/after cleaning. This audit trail is essential for debugging model issues." },
-        { type: "quiz", title: "Data Preprocessing", passPercent: 60, questions: [
-          { question: "Why is agricultural sensor data inherently noisy?", options: ["Sensors are always perfect", "Sensors drift, get damaged, and produce anomalous readings", "Farmers intentionally corrupt data", "Agriculture data is cleaner than other domains"], answerIndex: 1 },
-          { question: "What is the purpose of range checking?", options: ["To make data look better", "To catch physically impossible sensor readings", "To reduce features", "To speed up training"], answerIndex: 1 },
-          { question: "Why is a preprocessing audit trail important?", options: ["It is not important", "To trace model errors back through preprocessing to raw data", "To make reports look professional", "To reduce code complexity"], answerIndex: 1 },
-          { question: "How does AgroAI handle missing values?", options: ["Delete all rows with missing data", "Impute with median for numeric and mode for categorical", "Replace with zeros", "Ignore missing values entirely"], answerIndex: 1 },
-        ]},
+        {
+          type: "paragraph",
+          text: "The AgroAI preprocessing pipeline includes five stages: (1) Data type validation — ensure numeric fields are actually numeric (catch string corruption from communication errors); (2) Range checking — N: 0-500 mg/kg, P: 0-200 mg/kg, K: 0-500 mg/kg, pH: 3.0-10.0, temperature: -40 to 60°C, moisture: 0-100% VWC, EC: 0-20 dS/m; values outside these physical bounds are flagged as outliers; (3) Missing value imputation — median for numeric features (robust to skew), mode for categorical features (preserves most common category), and forward-fill for time-series gaps (carries last known value forward up to 4 hours); (4) Duplicate removal — exact duplicates from communication retries are removed, keeping the first occurrence; (5) Temporal alignment — syncing sensor readings to common timestamps using nearest-neighbor interpolation.",
+        },
+        {
+          type: "paragraph",
+          text: "The preprocessing report is an essential debugging tool that documents every transformation: number of rows before/after each step, percentage of values imputed per feature, number of outliers detected and how they were handled, and distribution statistics (mean, median, std, min, max) before and after cleaning. This audit trail enables tracing any model error back through the entire preprocessing chain to the raw data. For example, if the model recommends an unusually high nitrogen application, the preprocessing report reveals whether the input N value was imputed, which could explain the unusual recommendation.",
+        },
+        {
+          type: "note",
+          tone: "warn",
+          text: "Never delete outlier rows without investigation — a reading of N=500 mg/kg might be a sensor error (delete) or genuinely high-nitrogen soil from recent fertilizer application (keep and investigate). The preprocessing report should flag outliers for human review, not automatically discard them. In agriculture, the unusual readings often contain the most valuable information.",
+        },
+        {
+          type: "code",
+          text: "Preprocessing Pipeline Report Example:\n──────────────────────────────────────────────────────\nInput: 10,000 rows × 12 columns\n\nStage 1 — Type Validation:\n  47 rows with string values in numeric columns → converted or flagged\n\nStage 2 — Range Checking:\n  N: 23 outliers (0.23%) — 18 imputed, 5 flagged for review\n  P: 12 outliers (0.12%) — all imputed\n  pH: 3 outliers (0.03%) — 1 impossible (< 0), 2 extreme but valid\n  Temperature: 8 outliers (0.08%) — all from winter sensor malfunction\n\nStage 3 — Missing Value Imputation:\n  N: 156 missing (1.56%) → median imputation (median=62.3)\n  P: 89 missing (0.89%) → median imputation (median=48.7)\n  Moisture: 234 missing (2.34%) → forward-fill (max gap: 3.5 hours)\n\nStage 4 — Duplicate Removal:\n  312 exact duplicates removed (3.12%)\n\nStage 5 — Temporal Alignment:\n  15-minute intervals, nearest-neighbor interpolation\n  0 gaps remaining\n\nOutput: 9,389 rows × 20 features (12 raw + 8 engineered)\n──────────────────────────────────────────────────────\n\nRange Checking Rules:\nParameter   Min    Max    Unit     Action if exceeded\n──────────────────────────────────────────────────\nN           0      500    mg/kg    Flag + review\nP           0      200    mg/kg    Flag + review\nK           0      500    mg/kg    Flag + review\npH          3.0    10.0   —        Flag (pH < 0 = impossible)\nTemperature -40    60     °C       Flag (electronics range)\nMoisture    0      100    %VWC     Flag (> 100 = impossible)\nEC          0      20     dS/m     Flag + review",
+        },
+        {
+          type: "list",
+          items: [
+            "Sensor data issues include drift (2-5%), power failure corruption, communication dropouts, rodent damage, and environmental extremes.",
+            "Range checking catches physically impossible readings — pH < 0 is always an error, but N=500 might be valid high-fertilizer soil.",
+            "Forward-fill for time-series gaps carries last known value forward up to 4 hours — beyond that, flag as missing.",
+            "The preprocessing audit trail enables tracing any model error back through every transformation to the raw data.",
+            "Never auto-delete outliers — unusual readings often contain the most valuable agricultural information.",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Data Preprocessing",
+          passPercent: 60,
+          questions: [
+            {
+              question: "Why shouldn't preprocessing automatically delete outlier rows?",
+              options: [
+                "Outliers are always correct",
+                "A high nitrogen reading might be genuine high-fertilizer soil, not a sensor error — unusual readings often contain the most valuable agricultural information",
+                "Deleting rows slows down the pipeline",
+                "Outliers improve model accuracy",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why is forward-fill used for time-series gaps instead of median imputation?",
+              options: [
+                "Forward-fill is faster",
+                "Soil conditions change gradually — the last known value is a better estimate than the overall median for gaps up to 4 hours",
+                "Median imputation doesn't work for time series",
+                "Forward-fill uses less memory",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What would the preprocessing report reveal if the model recommends unusually high nitrogen application?",
+              options: [
+                "Nothing useful",
+                "Whether the input N value was imputed from missing data, which could explain the unusual recommendation — enabling the agronomist to verify",
+                "The model's training time",
+                "The server's CPU usage",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why is rodent-chewed cable damage a common data quality issue in agricultural IoT?",
+              options: [
+                "Cables are always underground",
+                "Field-deployed cables are exposed to wildlife — rodent damage produces random spike readings that look like valid extreme values",
+                "Rodents are attracted to electrical signals",
+                "Cables degrade from UV exposure only",
+              ],
+              answerIndex: 1,
+            },
+          ],
+        },
       ],
     },
     {
       title: "Model Selection & Comparison",
       content: [
-        { type: "paragraph", text: "No single ML algorithm is best for all agricultural problems. AgroAI benchmarks: Random Forest (robust, interpretable), XGBoost (high accuracy, handles missing data), SVM (good for small datasets), KNN (simple baseline), and ANNs (complex patterns)." },
+        {
+          type: "paragraph",
+          text: "No single ML algorithm is best for all agricultural problems — the no free lunch theorem applies. AgroAI benchmarks five model families, each with distinct strengths: Random Forest handles mixed feature types (continuous + categorical), is robust to outliers, and provides feature importance rankings — making it the most interpretable option. XGBoost achieves highest raw accuracy through gradient boosting with L1/L2 regularization, and handles missing data natively. SVM excels in high-dimensional spaces with clear decision boundaries. KNN provides an interpretable baseline (prediction = most common class among K nearest neighbors). Neural networks capture complex non-linear patterns but require more data and are harder to interpret.",
+        },
         {
           type: "video",
           url: "https://www.youtube.com/watch?v=UWgK1JHiXUw",
-          caption: "Advanced techniques.",
+          caption: "Model selection and comparison for agricultural ML — choosing the right algorithm for the right problem.",
         },
-        { type: "paragraph", text: "Model comparison uses macro-F1 score, which handles class imbalance better than accuracy. If a dataset has 1000 rice samples but only 50 cashew samples, accuracy is misleading — a model that always predicts rice gets 95% accuracy but is useless for cashew." },
-        { type: "paragraph", text: "The model selection process: (1) Train all candidates with default hyperparameters, (2) Compare on validation set using macro-F1, (3) Select top 3 for hyperparameter tuning, (4) Apply anti-overfitting gates (max 6% train-val gap, max 4% val-test gap), (5) Benchmark ensembles, (6) Deploy the winner." },
-        { type: "quiz", title: "Model Selection", passPercent: 60, questions: [
-          { question: "Why is macro-F1 preferred over accuracy?", options: ["It is faster to compute", "It handles class imbalance by averaging F1 across all classes equally", "It always gives higher values", "It requires less memory"], answerIndex: 1 },
-          { question: "If a model always predicts rice with 1000 rice and 50 cashew samples, what problem occurs?", options: ["The model is too slow", "High accuracy but completely fails on minority classes", "The model overfits", "The model uses too much memory"], answerIndex: 1 },
-          { question: "What are the anti-overfitting gates?", options: ["Firewall rules", "Max 6% train-val gap and max 4% val-test gap", "Speed requirements", "Memory limits"], answerIndex: 1 },
-          { question: "Which model handles missing data gracefully?", options: ["Linear Regression", "XGBoost", "K-Nearest Neighbors", "Naive Bayes"], answerIndex: 1 },
-        ]},
+        {
+          type: "paragraph",
+          text: "Model comparison uses macro-F1 score as the primary metric because agricultural datasets are typically imbalanced. If a dataset has 1,000 rice samples but only 50 cashew samples, accuracy is deeply misleading — a model that always predicts rice achieves 95% accuracy but is completely useless for cashew. Macro-F1 calculates F1 (harmonic mean of precision and recall) for each class independently, then averages without class-size weighting. This means the model is equally evaluated on rice (1,000 samples) and cashew (50 samples), rewarding models that perform well across all classes regardless of representation.",
+        },
+        {
+          type: "paragraph",
+          text: "The model selection process follows a disciplined six-step protocol: (1) Train all five candidates with default hyperparameters on the training set; (2) Compare on the validation set using macro-F1; (3) Select top 3 for hyperparameter tuning; (4) Apply anti-overfitting gates — training-validation gap must be ≤6%, validation-test gap must be ≤4%, cross-validation standard deviation must be ≤3%; (5) Benchmark ensemble combinations (RF+XGB, RF+XGB+SVM stacking); (6) Deploy the winner with calibration (isotonic regression) and confidence thresholds. If stacking doesn't improve macro-F1 by ≥0.5% over the best single model, it is not adopted.",
+        },
+        {
+          type: "note",
+          tone: "info",
+          text: "XGBoost's native handling of missing data is a significant advantage in agriculture. When sensor readings are missing, most models require imputation before training. XGBoost learns the optimal split direction for missing values during training — if N is missing, it decides whether to send that sample left or right at each tree node based on what produces the best outcome. This often outperforms median imputation because it uses the label information.",
+        },
+        {
+          type: "code",
+          text: "Model Comparison Results (typical):\n──────────────────────────────────────────────────────\nModel            Macro-F1  Accuracy  Train Time  Interpretable\n──────────────────────────────────────────────────────\nRandom Forest    0.92      93.5%     12s         Yes (feature imp.)\nXGBoost          0.94      94.8%     18s         Partial (SHAP)\nSVM (RBF)        0.90      91.2%     45s         No\nKNN (k=5)        0.87      88.4%     2s          Yes (neighbor list)\nNeural Network   0.93      94.1%     120s        No\nStacking (RF+XGB) 0.95    95.2%     180s        No\n──────────────────────────────────────────────────────\n\nAnti-Overfitting Gates:\nGate                        Threshold    Action if exceeded\n──────────────────────────────────────────────────────\nTraining-Validation gap     ≤6%          Reject model\nValidation-Test gap         ≤4%          Reject model\nCross-validation std        ≤3%          Flag for review\nStacking improvement        ≥0.5%        Use single model\n──────────────────────────────────────────────────────\n\nModel Selection Decision Tree:\nSmall dataset (<500 samples)?  → KNN or SVM\nNeed interpretability?          → Random Forest\nNeed maximum accuracy?          → XGBoost or Stacking\nHave GPU + large data?          → Neural Network\nNeed fast inference?            → KNN or Random Forest\nSensor data has missing values? → XGBoost (native handling)",
+        },
+        {
+          type: "list",
+          "items": [
+            "No single algorithm wins for all agricultural problems — benchmark 5+ families and let data decide.",
+            "Macro-F1 treats all classes equally regardless of sample size — critical when saffron (87 samples) matters as much as rice (5,000).",
+            "Anti-overfitting gates (≤6% train-val gap, ≤4% val-test gap) reject models that memorize rather than generalize.",
+            "XGBoost handles missing values natively — often outperforms median imputation because it uses label information.",
+            "Stacking is adopted only if it improves macro-F1 by ≥0.5% — the complexity must justify the accuracy gain.",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Model Selection",
+          passPercent: 60,
+          questions: [
+            {
+              question: "Why is a model that always predicts rice with 95% accuracy actually problematic for a crop recommendation system?",
+              options: [
+                "95% accuracy is too low for any application",
+                "The model completely fails on minority classes like cashew (50 samples) — it provides zero value for the 5% of farmers who need cashew recommendations",
+                "Rice is the most important crop",
+                "Accuracy is irrelevant for agriculture",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "How does XGBoost handle missing sensor data differently from other models?",
+              options: [
+                "It deletes rows with missing data",
+                "XGBoost learns the optimal split direction for missing values during training — often outperforming median imputation because it uses label information",
+                "It replaces missing values with zeros",
+                "It requires complete data like all other models",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What is the decision criteria for adopting a stacking ensemble over a single best model?",
+              options: [
+                "Always adopt stacking — more models are better",
+                "Stacking is adopted only if it improves macro-F1 by ≥0.5% — the accuracy gain must justify the added complexity",
+                "Stacking is never worth the cost",
+                "Stacking always improves by 10%+",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "When would KNN or SVM be preferred over XGBoost for agricultural ML?",
+              options: [
+                "When the dataset is very large",
+                "When the dataset is small (<500 samples) — KNN and SVM perform better with limited data, while XGBoost needs more samples to learn effective splits",
+                "When missing data is common",
+                "When maximum accuracy is needed",
+              ],
+              answerIndex: 1,
+            },
+          ],
+        },
       ],
     },
     {
       title: "Hyperparameter Tuning with Optuna",
       content: [
-        { type: "paragraph", text: "Hyperparameter tuning searches for the optimal model configuration. AgroAI uses Optuna with 30 trials and 3-fold cross-validation. Optuna uses Bayesian optimization — it learns from previous trials to suggest better hyperparameters." },
+        {
+          type: "paragraph",
+          text: "Hyperparameter tuning searches for the optimal model configuration — the settings that maximize generalization rather than memorization. AgroAI uses Optuna with 30 trials and 3-fold cross-validation. Optuna uses Tree-structured Parzen Estimator (TPE) Bayesian optimization — it builds probability models of which hyperparameter values tend to produce good results, then samples from those models to suggest increasingly better configurations. This is fundamentally more efficient than random search (which ignores past results) or grid search (which exhaustively tries all combinations, wasting time on poor regions).",
+        },
         {
           type: "video",
           url: "https://www.youtube.com/watch?v=6kDvPgOkTXY",
-          caption: "Practical field application.",
+          caption: "Hyperparameter tuning with Optuna — Bayesian optimization for agricultural ML models.",
         },
-        { type: "paragraph", text: "Key hyperparameters: Random Forest (n_estimators, max_depth, min_samples_split), XGBoost (learning_rate, max_depth, subsample), SVM (C, kernel, gamma), and Neural Network (hidden_layers, learning_rate, dropout)." },
-        { type: "paragraph", text: "Best practices: use a fixed random seed for reproducibility, set early stopping trials, log all trial results, and use the validation set consistently (never tune on test data)." },
-        { type: "quiz", title: "Hyperparameter Tuning", passPercent: 60, questions: [
-          { question: "How does Optuna's Bayesian optimization differ from random search?", options: ["It tries every combination", "It learns from previous trials to suggest better hyperparameters", "It uses no prior information", "It always finds the global optimum"], answerIndex: 1 },
-          { question: "Why never tune on the test set?", options: ["It is faster to skip the test set", "The test set must remain unseen for unbiased final evaluation", "Test sets are too small", "It doesn't matter"], answerIndex: 1 },
-          { question: "What does 'learning_rate' control in XGBoost?", options: ["How fast the computer runs", "How much each tree contributes to the final prediction", "The number of features", "The training dataset size"], answerIndex: 1 },
-          { question: "Why is early stopping important during tuning?", options: ["To save disk space", "To prune unpromising trials and focus resources on promising ones", "To increase accuracy", "It is not important"], answerIndex: 1 },
-        ]},
+        {
+          type: "paragraph",
+          text: "Key hyperparameters and their search spaces for each model: Random Forest — n_estimators (100-500, integer), max_depth (5-30, integer), min_samples_split (2-10, integer), min_samples_leaf (1-5, integer); XGBoost — learning_rate (0.01-0.3, log-uniform), max_depth (3-10, integer), n_estimators (100-500, integer), subsample (0.6-1.0, uniform), colsample_bytree (0.6-1.0, uniform); SVM — C (0.1-100, log-uniform), kernel (rbf, linear, poly, sigmoid), gamma (scale, auto); Neural Network — hidden_layers (1-3, integer), neurons_per_layer (32-256, categorical), dropout_rate (0.1-0.5, uniform), learning_rate (0.001-0.01, log-uniform).",
+        },
+        {
+          type: "paragraph",
+          text: "Best practices for reliable tuning: (1) Fixed random seeds — numpy, torch, random, and CUDA seeds set to the same value across all trials for reproducibility; (2) Early stopping trials — if no improvement after 10 consecutive trials, stop the study (saves compute); (3) Pruning unpromising trials — Optuna's MedianPruner evaluates intermediate results and stops trials that are clearly underperforming; (4) Consistent validation set — never change the validation split during tuning, and absolutely never tune on the test set (the test set must remain completely unseen until final evaluation); (5) Logging — every trial's hyperparameters, scores, and training duration are logged for analysis and debugging.",
+        },
+        {
+          type: "note",
+          tone: "info",
+          text: "Log-uniform distributions are used for learning rate and regularization parameters because optimal values span orders of magnitude. Learning rate 0.001 is fundamentally different from 0.01 (10× difference), but 0.001 vs 0.002 is barely different. Log-uniform sampling gives equal probability to each order of magnitude, exploring the space more efficiently than uniform sampling.",
+        },
+        {
+          type: "code",
+          text: "Optuna Hyperparameter Search Spaces:\n──────────────────────────────────────────────────────\nRandom Forest:\n  n_estimators:       [100, 500]     int, uniform\n  max_depth:          [5, 30]        int, uniform\n  min_samples_split:  [2, 10]        int, uniform\n  min_samples_leaf:   [1, 5]         int, uniform\n\nXGBoost:\n  learning_rate:      [0.01, 0.3]    float, log-uniform\n  max_depth:          [3, 10]        int, uniform\n  n_estimators:       [100, 500]     int, uniform\n  subsample:          [0.6, 1.0]     float, uniform\n  colsample_bytree:   [0.6, 1.0]     float, uniform\n\nSVM:\n  C:                  [0.1, 100]     float, log-uniform\n  kernel:             [rbf, linear, poly, sigmoid]  categorical\n  gamma:              [scale, auto]   categorical\n──────────────────────────────────────────────────────\n\nTuning Protocol:\n1. Set fixed random seeds (numpy, torch, random, CUDA)\n2. Run 30 Optuna trials with TPE Bayesian optimization\n3. Each trial: 3-fold cross-validation on training set\n4. MedianPruner stops unpromising trials early\n5. Early stopping if no improvement for 10 consecutive trials\n6. Best trial → final model → evaluate on held-out test set\n7. Log all trial results for analysis\n\nWhy Log-Uniform for Learning Rate:\n  Uniform: P(0.001-0.01) = P(0.01-0.1) ← wrong!\n  Log-uniform: Equal probability per order of magnitude ← right!\n  Because 0.001→0.01 is a 10× change (significant)\n  while 0.01→0.02 is a 2× change (less significant)",
+        },
+        {
+          type: "list",
+          "items": [
+            "Optuna uses TPE Bayesian optimization — learns from past trials to suggest better hyperparameters than random search.",
+            "Log-uniform distributions for learning rate and C — equal probability per order of magnitude, not per value.",
+            "MedianPruner stops unpromising trials early — a trial performing below median at epoch 10 is unlikely to improve.",
+            "Never tune on the test set — it must remain completely unseen for unbiased final evaluation.",
+            "Early stopping after 10 consecutive non-improving trials saves compute without sacrificing result quality.",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Hyperparameter Tuning",
+          passPercent: 60,
+          questions: [
+            {
+              question: "Why does Optuna use log-uniform distributions for learning rate instead of uniform?",
+              options: [
+                "Log-uniform is faster to compute",
+                "Learning rate 0.001 vs 0.01 is a 10× change (significant), while 0.01 vs 0.02 is barely different — log-uniform gives equal probability to each order of magnitude",
+                "Uniform distributions don't work in Python",
+                "Log-uniform is the default setting",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What is MedianPruner and why does it save significant compute time?",
+              options: [
+                "It removes bad hyperparameters permanently",
+                "It evaluates intermediate results during training and stops trials that are clearly underperforming the median — avoiding wasting hours on hopeless configurations",
+                "It prunes the decision tree",
+                "It compresses the model",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why must the validation split remain identical throughout all tuning trials?",
+              options: [
+                "It doesn't matter as long as you get good results",
+                "Changing the validation split between trials makes scores incomparable — you cannot tell if improvement came from better hyperparameters or an easier validation set",
+                "It speeds up training",
+                "It is required by Optuna",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "How does TPE Bayesian optimization differ from grid search?",
+              options: [
+                "They are identical",
+                "Grid search exhaustively tries all combinations (wasting time on poor regions), while TPE builds probability models of good/bad regions and samples intelligently from promising areas",
+                "TPE is always slower",
+                "Grid search uses machine learning",
+              ],
+              answerIndex: 1,
+            },
+          ],
+        },
       ],
     },
     {
       title: "Temporal & Geographic Validation",
       content: [
-        { type: "paragraph", text: "Standard random train-test splits can be misleading for agricultural ML because nearby locations and consecutive time periods are correlated. AgroAI uses grouped-by-location splits and temporal validation for honest performance estimates." },
+        {
+          type: "paragraph",
+          text: "Standard random train-test splits can produce dangerously misleading performance estimates for agricultural ML. Two forms of data leakage inflate apparent accuracy: (1) Geographic leakage — nearby locations share soil type, climate, and farming practices. If sensor readings from the same field appear in both training and test sets, the model memorizes location-specific patterns instead of learning generalizable agronomic relationships. A model with 98% accuracy on random splits might achieve only 85% on truly unseen locations. (2) Temporal leakage — consecutive time periods are autocorrelated (today's soil moisture is highly predictive of tomorrow's). Using future data to predict past conditions is impossible in deployment and inflates validation metrics.",
+        },
         {
           type: "video",
           url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Tools and equipment.",
+          caption: "Temporal and geographic validation for agricultural ML — preventing data leakage that inflates performance.",
         },
-        { type: "paragraph", text: "Geographic grouping ensures all rows from a given location land in exactly one split. With 300 locations: 45 to test, 45 to validation, 210 to training. This prevents geographic leakage." },
-        { type: "paragraph", text: "Temporal validation uses 2023-2024 data for training and 2025 for testing. This simulates real-world deployment where the model must predict for future growing seasons." },
-        { type: "quiz", title: "Validation Strategy", passPercent: 60, questions: [
-          { question: "Why can standard random splits overestimate performance?", options: ["Random splits are always wrong", "Nearby locations and consecutive periods are correlated, causing data leakage", "Random splits are too slow", "Random splits use too much memory"], answerIndex: 1 },
-          { question: "What does geographic grouping prevent?", options: ["Overfitting to weather patterns", "Geographic leakage where model memorizes location-specific patterns", "Model training entirely", "Data collection"], answerIndex: 1 },
-          { question: "In temporal validation, which years are used for training vs testing?", options: ["2025 training, 2023 testing", "2023-2024 training, 2025 testing", "All years for both", "Only the most recent year"], answerIndex: 1 },
-          { question: "What does temporal validation reveal?", options: ["How fast the model trains", "Whether the model captures stable relationships or overfits to weather patterns", "The model's memory usage", "The number of parameters"], answerIndex: 1 },
-        ]},
+        {
+          type: "paragraph",
+          text: "AgroAI's validation strategy uses geographic grouping: all sensor readings from a given location are assigned to the same split. With 300 locations: 210 for training (70%), 45 for validation (15%), and 45 for testing (15%). This ensures the test set contains only readings from locations the model has never seen — mimicking real deployment where a new farmer in a new region queries the system. Geographic grouping typically reveals a 5-15% accuracy drop compared to random splits — this is the honest performance estimate.",
+        },
+        {
+          type: "paragraph",
+          text: "Temporal validation uses chronological splitting: 2023-2024 data for training, 2025 data for testing. This simulates real-world deployment where the model must predict for future growing seasons. The temporal split reveals whether the model captures stable agronomic relationships (performance maintained) or overfits to year-specific weather patterns (performance drops). Combined with geographic grouping (temporal split within each location group), this produces the most honest estimate of real-world performance. The key metric: if temporal-geographic validation shows macro-F1 ≥0.85, the model is production-ready; if 0.75-0.85, the model needs improvement; if <0.75, fundamental changes are required.",
+        },
+        {
+          type: "note",
+          tone: "info",
+          text: "The gap between random-split and temporal-geographic validation accuracy is itself informative. A small gap (1-3%) suggests the model generalizes well. A large gap (10-15%) indicates the model was relying on location-specific memorization rather than learning agronomic principles. This gap is often called the 'leakage premium' and should be reported alongside all other metrics.",
+        },
+        {
+          type: "code",
+          text: "Validation Strategy Comparison:\n──────────────────────────────────────────────────────\nMethod              Leakage Risk    Honest?   Recommended?\n──────────────────────────────────────────────────────\nRandom split        High            No        Never for production\nGrouped by location Medium          Mostly    Yes (minimum standard)\nTemporal split      Low             Yes       Yes (when data available)\nTemp + Geo grouped  Very low        Yes       Best practice\n──────────────────────────────────────────────────────\n\nGeographic Grouping (300 locations):\n  Train: 210 locations (70%) — diverse soil, climate, practices\n  Val:    45 locations (15%) — unseen locations\n  Test:   45 locations (15%) — truly held-out locations\n\nTemporal Split (within geographic groups):\n  Train: 2023-2024 data from training locations\n  Val:   2023-2024 data from validation locations\n  Test:  2025 data from all test locations (future prediction)\n\nLeakage Premium Example:\n  Random split macro-F1:     0.948  (94.8%)\n  Temporal-Geo macro-F1:     0.873  (87.3%)\n  Leakage premium:           7.5%\n  → Model was memorizing 7.5% of accuracy from location/time patterns\n\nProduction Readiness Thresholds:\n  Macro-F1 ≥ 0.85  → Production-ready\n  Macro-F1 0.75-0.85 → Needs improvement\n  Macro-F1 < 0.75  → Fundamental redesign required",
+        },
+        {
+          type: "list",
+          "items": [
+            "Random splits inflate accuracy by 5-15% through geographic and temporal data leakage — never use for production evaluation.",
+            "Geographic grouping ensures all readings from one location stay in one split — prevents memorizing location-specific patterns.",
+            "Temporal validation uses 2023-2024 for training, 2025 for testing — simulates real deployment on future seasons.",
+            "The 'leakage premium' (random minus temporal-geographic accuracy) reveals how much memorization was occurring.",
+            "Production-ready threshold: macro-F1 ≥0.85 on temporal-geographic validation.",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Validation Strategy",
+          passPercent: 60,
+          questions: [
+            {
+              question: "Why might a model showing 98% accuracy on random splits achieve only 85% on temporal-geographic validation?",
+              options: [
+                "The test set is corrupted",
+                "Random splits allow geographic/temporal leakage — nearby locations and consecutive time periods leak information, inflating accuracy by 5-15%",
+                "The model was trained incorrectly",
+                "Temporal validation uses different features",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What is the 'leakage premium' and why should it be reported?",
+              options: [
+                "The cost of preventing data leakage",
+                "The gap between random-split and temporal-geographic accuracy — it quantifies how much memorization (rather than genuine learning) was occurring",
+                "The price of data augmentation",
+                "The premium paid for better validation",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "If temporal-geographic validation shows macro-F1 of 0.78, what should the team do?",
+              options: [
+                "Deploy immediately",
+                "The model needs improvement — 0.75-0.85 is below production-ready threshold (0.85), requiring feature engineering or model architecture changes",
+                "Retrain with more epochs",
+                "Switch to random splits for better numbers",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why is geographic grouping more important than random splitting for agricultural ML?",
+              options: [
+                "It is faster",
+                "Soil type, climate, and farming practices are location-correlated — random splits let the model memorize rather than learn generalizable agronomic principles",
+                "Random splitting doesn't work in Python",
+                "Geographic grouping always produces higher accuracy",
+              ],
+              answerIndex: 1,
+            },
+          ],
+        },
       ],
     },
     {
       title: "Production Inference & Monitoring",
       content: [
-        { type: "paragraph", text: "Production inference: validates input bounds → applies feature engineering → runs ensemble prediction → calibrates probabilities → checks OOD conditions → returns recommendations with confidence scores. Each step is logged for debugging." },
+        {
+          type: "paragraph",
+          text: "Production inference is a seven-step pipeline that transforms a trained model into a reliable farmer-facing service: (1) Input validation — physical bounds check (N: 0-140, pH: 3.5-9.5, temperature: -5 to 55°C); (2) Feature engineering — compute 8 interaction features and encode categoricals; (3) Model ensemble — run RF, XGBoost, SVM, and neural network; (4) Calibrated probabilities — isotonic regression mapping raw scores to calibrated probabilities; (5) OOD detection — Mahalanobis distance and ensemble disagreement flag unfamiliar inputs; (6) Confidence gating — threshold-based response selection; (7) Response formatting — JSON with crop, probability, confidence, and key influencing features. Each step is logged for debugging and monitoring.",
+        },
         {
           type: "video",
           url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
-          caption: "Troubleshooting and tips.",
+          caption: "Production inference and monitoring for agricultural ML — from model to farmer-facing service.",
         },
-        { type: "paragraph", text: "Confidence-based responses: high (>75%) shows single recommendation, medium (60-75%) shows top-3, low (<60%) triggers expert consultation warning. This graduated response respects model uncertainty." },
-        { type: "paragraph", text: "Monitoring tracks: prediction distribution, confidence score distribution, input feature distributions, and feedback loops (do farmers report good outcomes?). Model drift detection triggers automatic retraining." },
-        { type: "quiz", title: "Production Inference", passPercent: 60, questions: [
-          { question: "What does AgroAI do at medium confidence (60-75%)?", options: ["Returns no recommendation", "Shows top-3 options so the farmer can choose", "Always recommends rice", "Shuts down the service"], answerIndex: 1 },
-          { question: "Why monitor prediction distribution in production?", options: ["It is not important", "To detect if the model is becoming biased toward certain crops", "To reduce server costs", "To make the dashboard look better"], answerIndex: 1 },
-          { question: "What triggers automatic model retraining?", options: ["A fixed daily schedule only", "Performance degradation detected through monitoring", "When the farmer asks", "Never — models are trained once"], answerIndex: 1 },
-          { question: "What is a feedback loop in agricultural ML?", options: ["Data flowing from sensor to database", "Collecting farmer reports on recommendation quality to improve models", "Running the model twice", "Storing data in two databases"], answerIndex: 1 },
-        ]},
+        {
+          type: "paragraph",
+          text: "Confidence-based graduated responses respect model uncertainty: high confidence (>75%) returns a single crop recommendation with probability and top influencing features — the farmer can act immediately. Medium confidence (60-75%) returns top-3 crop options with probabilities and their key differentiating factors — the farmer or agronomist makes the final choice. Low confidence (<60%) returns a warning explaining the uncertainty (likely OOD input, unusual soil conditions, or conflicting sensor data) and recommends consulting an agronomist before planting. This graduated approach prevents farmers from acting on overconfident wrong predictions while still providing maximum information when the model is confident.",
+        },
+        {
+          type: "paragraph",
+          text: "Production monitoring tracks four distribution signals: (1) Prediction distribution — if 80% of recommendations suddenly become one crop, something is wrong (sensor calibration drift, data pipeline error, or seasonal change); (2) Confidence score distribution — if mean confidence drops from 85% to 70% over a month, the model is encountering more unfamiliar inputs; (3) Input feature distributions — if temperature readings shift from normal range, a sensor may be malfunctioning; (4) Farmer feedback — tracking 'Was this recommendation helpful?' responses correlates predicted confidence with actual outcomes. Monitoring uses KL divergence (>0.1 triggers alert) and PSI (Population Stability Index >0.2 triggers retraining) as quantitative drift metrics.",
+        },
+        {
+          type: "note",
+          tone: "warn",
+          text: "Model degradation is silent and inevitable in production. Unlike software bugs that cause crashes, ML model degradation produces gradually less accurate predictions with no error messages. A sensor calibration drift of 5% shifts input distributions slowly, and the model continues producing predictions — just worse ones. Without monitoring, this degradation accumulates for months before anyone notices through increased farmer complaints. Quarterly retraining and continuous drift monitoring are not optional — they are essential for maintaining farmer trust.",
+        },
+        {
+          type: "code",
+          text: "Production Inference Pipeline:\n──────────────────────────────────────────────────────\nStep 1: Input Validation\n  N: 0-140 ✓   P: 0-145 ✓   K: 0-205 ✓\n  pH: 3.5-9.5 ✓   Temp: -5 to 55°C ✓\n  → If ANY fails: return error with specific bounds violated\n\nStep 2: Feature Engineering\n  Compute: N×P, N×K, P×K, Temp×Moisture, Temp×Humidity,\n           Rain×Humidity, pH×EC, Moisture/Rain ratio\n\nStep 3: Model Ensemble\n  RF probability:  [0.82 rice, 0.12 wheat, 0.06 maize]\n  XGB probability: [0.78 rice, 0.15 wheat, 0.07 maize]\n  SVM probability: [0.75 rice, 0.18 wheat, 0.07 maize]\n  NN probability:  [0.80 rice, 0.13 wheat, 0.07 maize]\n\nStep 4: Calibrated Probabilities (isotonic regression)\n  Average: [0.79 rice, 0.14 wheat, 0.07 maize]\n\nStep 5: OOD Detection\n  Mahalanobis distance: 1.8 (below 95th percentile) → OK\n  Ensemble entropy: 0.62 (low disagreement) → OK\n\nStep 6: Confidence Gating\n  0.79 > 0.75 → HIGH confidence → Single recommendation\n\nStep 7: Response\n  {crop: \"Rice\", probability: 0.79, confidence: \"high\",\n   top_features: [\"N×P balance optimal\", \"Season: Kharif\",\n                   \"Rainfall adequate\"]}\n──────────────────────────────────────────────────────\n\nMonitoring Metrics:\nMetric              Normal Range   Alert Threshold\n──────────────────────────────────────────────────\nMean confidence     >80%           <70% → Warning\nPrediction entropy  <0.5           >1.0 → Review\nKL divergence       <0.05          >0.1  → Alert\nPSI (feature drift) <0.1           >0.2  → Retrain\nFarmer satisfaction >85%           <75%  → Review",
+        },
+        {
+          type: "list",
+          "items": [
+            "Confidence gating: >75% single recommendation, 60-75% top-3 options, <60% expert consultation warning.",
+            "KL divergence >0.1 or PSI >0.2 triggers alerts — quantitative metrics for detecting silent model degradation.",
+            "Each inference step is logged — enabling debugging of any incorrect recommendation back through the pipeline.",
+            "Model degradation is silent — without monitoring, accuracy drops accumulate for months before anyone notices.",
+            "Quarterly retraining and continuous drift monitoring are essential, not optional, for maintaining farmer trust.",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Production Inference",
+          passPercent: 60,
+          questions: [
+            {
+              question: "Why does the system return top-3 options at medium confidence instead of a single 'best' recommendation?",
+              options: [
+                "It is faster to compute",
+                "When the model is uncertain, providing multiple well-calibrated options lets the farmer or agronomist make the informed final decision — a single wrong prediction could waste an entire season",
+                "Top-3 is always more accurate",
+                "It requires less calibration",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What is KL divergence and why is >0.1 a meaningful alert threshold?",
+              options: [
+                "KL divergence measures training speed",
+                "KL divergence measures how much the production prediction distribution has drifted from the training distribution — >0.1 indicates significant shift that may require retraining",
+                "KL divergence counts features",
+                "KL divergence is a hardware metric",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why is model degradation silent in production unlike software bugs?",
+              options: [
+                "ML models never degrade",
+                "ML models produce gradually less accurate predictions with no error messages — unlike crashes, accuracy drops accumulate silently for months",
+                "Software bugs are always loud",
+                "Monitoring prevents all degradation",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What information does the response include when confidence is high (>75%)?",
+              options: [
+                "Just the crop name",
+                "The crop name, probability, confidence level, and the top 2-3 influencing features — enabling the farmer to understand WHY the recommendation was made",
+                "A detailed soil analysis",
+                "The model's training history",
+              ],
+              answerIndex: 1,
+            },
+          ],
+        },
       ],
     },
   ],
