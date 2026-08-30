@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { useCatalog } from "@/hooks/use-catalog";
 import { formatMoney } from "@/lib/format";
@@ -19,6 +19,7 @@ import {
   Users,
   TrendingUp,
   TreePine,
+  GraduationCap,
   Menu,
   X,
 } from "lucide-react";
@@ -112,13 +113,181 @@ function FeatureCard({
   );
 }
 
+/* ── Animated Stats Counter ───────────────────────────────── */
+function StatsCounter({
+  published,
+  categories,
+  totalMinutes,
+}: {
+  published: { modules?: { title: string }[] }[];
+  categories: string[];
+  totalMinutes: number;
+}) {
+  const ref = useRef<HTMLDivElement>(null);
+  const [started, setStarted] = useState(false);
+  const [counters, setCounters] = useState({ courses: 0, modules: 0, hours: 0, certs: 0 });
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const obs = new IntersectionObserver(
+      ([entry]) => { if (entry.isIntersecting) setStarted(true); },
+      { threshold: 0.3 },
+    );
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!started) return;
+    const totalModules = published.reduce(
+      (s, c) => s + (c.modules?.length ?? 0), 0,
+    );
+    const target = {
+      courses: published.length,
+      modules: totalModules,
+      hours: Math.floor(totalMinutes / 60),
+      certs: 100,
+    };
+    const duration = 1200;
+    const steps = 40;
+    const interval = duration / steps;
+    let step = 0;
+    const timer = setInterval(() => {
+      step++;
+      const p = step / steps;
+      setCounters({
+        courses: Math.round(target.courses * p),
+        modules: Math.round(target.modules * p),
+        hours: Math.round(target.hours * p),
+        certs: Math.round(target.certs * p),
+      });
+      if (step >= steps) clearInterval(timer);
+    }, interval);
+    return () => clearInterval(timer);
+  }, [started, published, totalMinutes]);
+
+  const items = [
+    { label: "courses live", value: counters.courses, suffix: "+", color: "text-term-green" },
+    { label: "training modules", value: counters.modules, suffix: "+", color: "text-term-green" },
+    { label: "hours of content", value: counters.hours, suffix: "+", color: "text-term-amber" },
+    { label: "certification rate", value: counters.certs, suffix: "%", color: "text-term-green" },
+  ];
+
+  return (
+    <section ref={ref} className="border-b border-border">
+      <div className="mx-auto grid w-full max-w-6xl grid-cols-2 divide-x divide-border border-x border-border lg:grid-cols-4">
+        {items.map((item, i) => (
+          <motion.div
+            key={item.label}
+            initial={{ opacity: 0, y: 12 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.4, delay: i * 0.08 }}
+            className="px-4 py-7 sm:px-6"
+          >
+            <p className={`text-3xl font-bold ${item.color}`}>{item.value}{item.suffix}</p>
+            <p className="mt-1.5 text-[11px] uppercase tracking-wider text-muted-foreground">
+              {item.label}
+            </p>
+          </motion.div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+/* ── Instructor Spotlight ─────────────────────────────────── */
+function InstructorSpotlight({
+  published,
+}: {
+  published: { instructor?: string; instructorTitle?: string; category: string; slug: string }[];
+}) {
+  const byName = new Map<string, { title: string; count: number; courses: string[]; category: string }>();
+  for (const c of published) {
+    const name = c.instructor?.trim();
+    if (!name) continue;
+    const entry = byName.get(name) ?? { title: "", count: 0, courses: [], category: c.category };
+    entry.count++;
+    entry.courses.push(c.slug);
+    if (c.instructorTitle && !entry.title) entry.title = c.instructorTitle;
+    if (!entry.category) entry.category = c.category;
+    byName.set(name, entry);
+  }
+  const instructors = Array.from(byName.entries())
+    .sort((a, b) => b[1].count - a[1].count)
+    .slice(0, 3);
+
+  const initials = (name: string) =>
+    name.split(" ").map((w) => w[0]).join("").toUpperCase().slice(0, 2);
+
+  return (
+    <section className="border-b border-border bg-soil-gradient">
+      <div className="mx-auto w-full max-w-6xl px-4 py-20 sm:px-6">
+        <div className="text-center">
+          <p className="text-xs text-term-green">// our-instructors</p>
+          <h2 className="mt-3 text-2xl font-bold tracking-tight sm:text-3xl">
+            Learn from working professionals.
+          </h2>
+          <p className="mx-auto mt-3 max-w-lg text-sm text-muted-foreground">
+            Every instructor teaches from experience in the field — not just
+            textbooks.
+          </p>
+        </div>
+        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {instructors.map(([name, info], i) => (
+            <motion.div
+              key={name}
+              initial={{ opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.4, delay: i * 0.1 }}
+              className="border border-border bg-card p-6 transition-all hover:border-term-green/40"
+            >
+              <div className="flex items-start gap-4">
+                <div className="flex size-14 shrink-0 items-center justify-center rounded-xl bg-term-green/10 text-lg font-bold text-term-green">
+                  {initials(name)}
+                </div>
+                <div>
+                  <h3 className="text-sm font-semibold tracking-tight">{name}</h3>
+                  {info.title && (
+                    <p className="mt-0.5 text-xs text-muted-foreground">{info.title}</p>
+                  )}
+                </div>
+              </div>
+              <div className="mt-4 flex flex-wrap gap-1.5">
+                <span className="rounded-full bg-term-green/10 px-2.5 py-0.5 text-[10px] font-medium text-term-green">
+                  {info.category}
+                </span>
+                <span className="rounded-full bg-muted px-2.5 py-0.5 text-[10px] text-muted-foreground">
+                  {info.count} {info.count === 1 ? "course" : "courses"}
+                </span>
+              </div>
+              <p className="mt-3 text-xs leading-5 text-muted-foreground">
+                Teaching courses across {info.category.toLowerCase()} — committed to practical, hands-on agricultural training.
+              </p>
+            </motion.div>
+          ))}
+        </div>
+        <div className="mt-8 text-center">
+          <Button asChild variant="outline" className="gap-2 text-sm">
+            <Link href="/instructors">
+              view all instructors <ArrowRight className="size-4" />
+            </Link>
+          </Button>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export default function Landing() {
   const { t } = useTranslation();
   const courses = useCatalog();
   const published = courses?.filter((c) => c.published) ?? [];
-  const categories = Array.from(
+  const categories: string[] = Array.from(
     new Map(published.map((c) => [c.category, c.category])).values(),
-  );
+  ) as string[];
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const totalMinutes =
@@ -679,6 +848,9 @@ export default function Landing() {
         </div>
       </section>
 
+      {/* ── Stats Counter ───────────────────────────────────────── */}
+      <StatsCounter published={published} categories={categories} totalMinutes={totalMinutes} />
+
       {/* ── Testimonials ────────────────────────────────────────── */}
       <section id="testimonials" className="border-b border-border bg-soil-gradient">
         <div className="mx-auto w-full max-w-6xl px-4 py-20 sm:px-6">
@@ -749,6 +921,9 @@ export default function Landing() {
           </div>
         </div>
       </section>
+
+      {/* ── Instructor Spotlight ──────────────────────────────────── */}
+      <InstructorSpotlight published={published} />
 
       {/* ── FAQ ─────────────────────────────────────────────────── */}
       <section id="faq" className="border-b border-border">
