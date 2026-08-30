@@ -37,8 +37,13 @@ import {
   Landmark,
   MessageSquare,
   Target,
+  BookOpen,
+  Clock,
+  Star,
+  Zap,
+  ArrowRight,
 } from "lucide-react";
-import { useState, type ReactNode } from "react";
+import { useMemo, useState, type ReactNode } from "react";
 import { toast } from "sonner";
 
 export default function Dashboard() {
@@ -78,6 +83,40 @@ export default function Dashboard() {
   const [reviewCourse, setReviewCourse] = useState<string | null>(null);
 
   const isAdmin = user?.role === "admin";
+
+  // ── Personalized Recommendations ────────────────────────────────
+  const completedCourseIds = useMemo(
+    () => new Set(progress?.filter((p) => p.status === "completed").map((p) => p.courseId) ?? []),
+    [progress],
+  );
+  const startedCategoryIds = useMemo(() => {
+    const cats = new Set<string>();
+    for (const p of progress ?? []) {
+      if (p.status === "started") {
+        const c = (courses ?? []).find((c) => c._id === p.courseId);
+        if (c) cats.add(c.category);
+      }
+    }
+    return cats;
+  }, [progress, courses]);
+
+  const recommendations = useMemo(() => {
+    const allPublished = (courses ?? []).filter((c) => c.published);
+    if (allPublished.length === 0) return [];
+    const candidates = allPublished.filter((c) => !completedCourseIds.has(c._id));
+    // Score: same category as in-progress courses get a boost
+    const scored = candidates.map((c) => {
+      let score = 0;
+      if (startedCategoryIds.has(c.category)) score += 10;
+      // Lower order = foundational, good for beginners with no progress
+      score += (85 - c.order) * 0.1;
+      // Free courses get a small boost for new learners
+      if (c.priceCents === 0) score += 2;
+      return { ...c, score };
+    });
+    scored.sort((a, b) => b.score - a.score);
+    return scored.slice(0, 6);
+  }, [courses, completedCourseIds, startedCategoryIds]);
 
   const publishedCourses = (courses ?? []).filter((c) => c.published);
   const completedCount =
@@ -331,6 +370,55 @@ export default function Dashboard() {
             )}
           </div>
         </div>
+
+        {/* ── Recommended For You ──────────────────────────────── */}
+        {recommendations.length > 0 && progress.length === 0 && (
+          <div className="mt-10">
+            <SectionHeading icon={<Sparkles className="size-4" />} title="Recommended For You" badge="Personalized" />
+            <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {recommendations.map((course) => (
+                <Link
+                  key={course._id}
+                  href={`/courses/${course.slug}`}
+                  className="group rounded-2xl border border-border/60 bg-card p-5 transition-all hover:border-agri-green/40 card-hover"
+                >
+                  <div className="flex items-start justify-between gap-2">
+                    <span className="rounded-full bg-agri-green/10 px-2.5 py-0.5 text-[11px] font-medium text-agri-green">
+                      {course.category}
+                    </span>
+                    <span className="flex items-center gap-1 text-xs text-muted-foreground">
+                      <Clock className="size-3" />
+                      {course.durationMinutes}m
+                    </span>
+                  </div>
+                  <h3 className="mt-3 text-sm font-semibold tracking-tight group-hover:text-agri-green transition-colors">
+                    {course.title}
+                  </h3>
+                  <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-muted-foreground">
+                    {course.description}
+                  </p>
+                  <div className="mt-3 flex items-center justify-between border-t border-border/40 pt-3">
+                    <span className="flex items-center gap-1.5 text-xs text-muted-foreground">
+                      {course.instructor && (
+                        <><BookOpen className="size-3 text-agri-green" />{course.instructor}</>
+                      )}
+                    </span>
+                    <span className="flex items-center gap-1 text-xs font-medium text-agri-green transition-transform group-hover:translate-x-0.5">
+                      Start <ArrowRight className="size-3" />
+                    </span>
+                  </div>
+                </Link>
+              ))}
+            </div>
+            <div className="mt-4 text-center">
+              <Button asChild variant="outline" size="sm" className="rounded-xl text-sm gap-1.5">
+                <Link href="/courses">
+                  Browse full catalog <ArrowRight className="size-3.5" />
+                </Link>
+              </Button>
+            </div>
+          </div>
+        )}
 
         {/* ── Resume learning ──────────────────────────────────── */}
         {resumeEntries.length > 0 && (
@@ -884,6 +972,40 @@ export default function Dashboard() {
               ))}
           </div>
         </div>
+
+        {/* ── Continue Learning (with progress) ──────────────── */}
+        {resumeEntries.length === 0 && progress.length > 0 && recommendations.length > 0 && (
+          <div className="mt-10">
+            <SectionHeading icon={<Lightbulb className="size-4" />} title="Suggested Next" badge="AI Pick" />
+            <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {recommendations.slice(0, 3).map((course) => (
+                <Link
+                  key={course._id}
+                  href={`/courses/${course.slug}`}
+                  className="group rounded-2xl border border-border/60 bg-card p-5 transition-all hover:border-agri-green/40 card-hover"
+                >
+                  <div className="flex items-start justify-between gap-2">
+                    <span className="rounded-full bg-agri-amber/10 px-2.5 py-0.5 text-[11px] font-medium text-agri-amber">
+                      {course.category}
+                    </span>
+                    <Zap className="size-3.5 text-agri-amber" />
+                  </div>
+                  <h3 className="mt-3 text-sm font-semibold tracking-tight group-hover:text-agri-green transition-colors">
+                    {course.title}
+                  </h3>
+                  <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-muted-foreground">
+                    {course.description}
+                  </p>
+                  <div className="mt-3 flex items-center justify-end border-t border-border/40 pt-3">
+                    <span className="flex items-center gap-1 text-xs font-medium text-agri-green transition-transform group-hover:translate-x-0.5">
+                      View course <ChevronRight className="size-3.5" />
+                    </span>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
 
         {cancelError && (
           <div className="mt-4 flex items-center gap-2 rounded-xl border border-agri-amber/40 bg-agri-amber/[0.05] px-4 py-3 text-sm text-agri-amber">

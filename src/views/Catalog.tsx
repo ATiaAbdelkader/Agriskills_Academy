@@ -296,14 +296,40 @@ export default function Catalog() {
                         <div className="absolute inset-0 bg-gradient-to-t from-card/90 via-card/30 to-transparent" />
                       </div>
 
-                      {/* Category badge + order number */}
+                      {/* Category badge + difficulty + free badge */}
                       <div className="relative mb-3 flex items-center justify-between">
-                        <span className="rounded-full bg-agri-green/10 px-3 py-1 text-xs font-medium text-agri-green">
-                          {course.category}
-                        </span>
-                        <span className="flex size-7 items-center justify-center rounded-lg bg-muted text-xs font-bold text-muted-foreground">
-                          {String(course.order).padStart(2, "0")}
-                        </span>
+                        <div className="flex items-center gap-1.5">
+                          <span className="rounded-full bg-agri-green/10 px-3 py-1 text-xs font-medium text-agri-green">
+                            {course.category}
+                          </span>
+                          {(() => {
+                            const modCount = course.modules?.length ?? 0;
+                            if (modCount >= 6) return (
+                              <span className="rounded-full bg-agri-amber/10 px-2 py-0.5 text-[10px] font-medium text-agri-amber">
+                                Advanced
+                              </span>
+                            );
+                            if (modCount >= 4) return (
+                              <span className="rounded-full bg-muted px-2 py-0.5 text-[10px] font-medium text-muted-foreground">
+                                Intermediate
+                              </span>
+                            );
+                            return (
+                              <span className="rounded-full bg-agri-green/5 px-2 py-0.5 text-[10px] font-medium text-agri-green/70">
+                                Beginner
+                              </span>
+                            );
+                          })()}
+                        </div>
+                        {course.priceCents === 0 ? (
+                          <span className="rounded-full bg-agri-green/10 px-2.5 py-0.5 text-[11px] font-bold text-agri-green">
+                            FREE
+                          </span>
+                        ) : (
+                          <span className="flex size-7 items-center justify-center rounded-lg bg-muted text-xs font-bold text-muted-foreground">
+                            {String(course.order).padStart(2, "0")}
+                          </span>
+                        )}
                       </div>
 
                       {/* Title */}
@@ -335,11 +361,19 @@ export default function Catalog() {
                         )}
                       </div>
 
-                      {/* Footer: duration + price + arrow */}
+                      {/* Footer: modules + duration + price + arrow */}
                       <div className="relative mt-5 flex items-center justify-between border-t border-border/40 pt-4">
-                        <span className="flex items-center gap-1.5 text-sm text-muted-foreground">
-                          <Clock className="size-3.5" />
-                          {course.durationMinutes} min
+                        <span className="flex items-center gap-3 text-sm text-muted-foreground">
+                          <span className="flex items-center gap-1">
+                            <Clock className="size-3.5" />
+                            {course.durationMinutes}m
+                          </span>
+                          {course.modules && course.modules.length > 0 && (
+                            <span className="flex items-center gap-1">
+                              <BookOpen className="size-3.5" />
+                              {course.modules.length} mod
+                            </span>
+                          )}
                         </span>
                         <div className="flex items-center gap-2">
                           <span
