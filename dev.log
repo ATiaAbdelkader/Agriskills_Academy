@@ -2,6 +2,6 @@
 - Local:         http://localhost:3000
 - Network:       http://172.20.0.20:3000
 - Environments: .env.local
-✓ Ready in 1481ms
-✓ Running next.config.ts took 102ms
+✓ Ready in 2.6s
+✓ Running next.config.ts took 206ms
 

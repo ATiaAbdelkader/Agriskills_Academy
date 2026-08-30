@@ -8,8 +8,10 @@ import {
   ArrowRight,
   BookOpen,
   ChevronRight,
+  Clock,
   Leaf,
   Sprout,
+  UserRound,
   Zap,
   Sun,
   Droplets,
@@ -23,6 +25,7 @@ import {
 import { motion } from "framer-motion";
 import { useTranslation } from "@/lib/i18n/provider";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
+import { getCourseImage } from "@/lib/course-images";
 
 const fadeUp = {
   initial: { opacity: 0, y: 16 },
@@ -408,6 +411,109 @@ export default function Landing() {
               />
             </motion.div>
           </motion.div>
+        </div>
+      </section>
+
+      {/* ── Featured Courses ──────────────────────────────────── */}
+      <section className="border-b border-border bg-soil-gradient">
+        <div className="mx-auto w-full max-w-6xl px-4 py-20 sm:px-6">
+          <div className="text-center">
+            <p className="text-xs text-term-green">// featured-courses</p>
+            <h2 className="mt-3 text-2xl font-bold tracking-tight sm:text-3xl">
+              Start with our most popular courses.
+            </h2>
+            <p className="mx-auto mt-3 max-w-lg text-sm text-muted-foreground">
+              Curated picks across different skill levels — each one includes
+              hands-on modules, quizzes, and a verified certificate on
+              completion.
+            </p>
+          </div>
+
+          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {published
+              .filter((c) => [
+                "soil-science-and-land-management",
+                "pest-and-disease-management",
+                "ai-powered-crop-monitoring",
+              ].includes(c.slug) || c.order <= 3)
+              .slice(0, 3)
+              .map((course, i) => {
+                const modCount = course.modules?.length ?? 0;
+                const diffLabel = modCount >= 6 ? "Advanced" : modCount >= 4 ? "Intermediate" : "Beginner";
+                const diffColor = modCount >= 6 ? "text-term-amber" : modCount >= 4 ? "text-muted-foreground" : "text-term-green";
+                return (
+                  <motion.div
+                    key={course._id}
+                    initial={{ opacity: 0, y: 16 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.4, delay: i * 0.1 }}
+                  >
+                    <Link
+                      href={`/courses/${course.slug}`}
+                      className="group block overflow-hidden border border-border bg-card transition-all hover:border-term-green/40 hover:shadow-[4px_4px_0_0_color-mix(in_oklch,var(--term-green)_10%,transparent)]"
+                    >
+                      <div className="relative h-44 overflow-hidden">
+                        <img
+                          src={getCourseImage(course.slug, course.category)}
+                          alt={course.title}
+                          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                          loading="lazy"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-card via-card/20 to-transparent" />
+                        <span className="absolute right-3 bottom-3 rounded bg-term-green/90 px-2.5 py-1 text-[11px] font-bold text-white">
+                          {diffLabel}
+                        </span>
+                      </div>
+                      <div className="p-5">
+                        <div className="flex items-center justify-between">
+                          <span className="rounded border border-term-green/20 bg-term-green/5 px-2 py-0.5 text-[10px] text-term-green">
+                            {course.category}
+                          </span>
+                          <span className="flex items-center gap-2 text-[11px] text-muted-foreground">
+                            <span className="flex items-center gap-1">
+                              <BookOpen className="size-3" />
+                              {modCount} modules
+                            </span>
+                            <span className="flex items-center gap-1">
+                              <Clock className="size-3" />
+                              {course.durationMinutes}m
+                            </span>
+                          </span>
+                        </div>
+                        <h3 className="mt-3 text-[15px] font-semibold tracking-tight group-hover:text-term-green transition-colors">
+                          {course.title}
+                        </h3>
+                        <p className="mt-2 line-clamp-2 text-xs leading-relaxed text-muted-foreground">
+                          {course.description}
+                        </p>
+                        <div className="mt-4 flex items-center justify-between border-t border-border pt-3">
+                          <span className="text-xs text-muted-foreground">
+                            {course.instructor && (
+                              <span className="flex items-center gap-1">
+                                <UserRound className="size-3 text-term-green" />
+                                {course.instructor}
+                              </span>
+                            )}
+                          </span>
+                          <span className="flex items-center gap-1 text-xs font-medium text-term-green transition-transform group-hover:translate-x-0.5">
+                            Start learning <ArrowRight className="size-3.5" />
+                          </span>
+                        </div>
+                      </div>
+                    </Link>
+                  </motion.div>
+                );
+              })}
+          </div>
+
+          <div className="mt-8 text-center">
+            <Button asChild variant="outline" className="gap-2 text-sm">
+              <Link href="/courses">
+                view all {published.length} courses <ArrowRight className="size-4" />
+              </Link>
+            </Button>
+          </div>
         </div>
       </section>
 
