@@ -555,5 +555,95 @@ export const extraCourse34: ExtraCourse = {
         },
       ],
     },
+    {
+      title: "Hands-On Agricultural Datasets & Exercises",
+      content: [
+        {
+          type: "paragraph",
+          text: "This module provides hands-on exercises using real-world agricultural datasets from open-source repositories. Learning ML pipelines is most effective when applied to actual agricultural data — not toy datasets. These exercises progress from simple classification to production-grade pipelines, using datasets that the global agricultural AI community has validated and benchmarked against."
+        },
+        {
+          type: "paragraph",
+          text: "Dataset 1: PlantVillage (54,306 images, 38 classes). The most widely-used crop disease dataset in agricultural ML research. Contains high-resolution images of healthy and diseased leaves across 14 crop species: apple, blueberry, cherry, corn, grape, orange, peach, pepper, potato, raspberry, soybean, squash, strawberry, and tomato. Each image is labeled by crop species, disease type, and severity. Available on Kaggle and GitHub. Use cases: disease detection model training, transfer learning benchmarking, data augmentation testing."
+        },
+        {
+          type: "paragraph",
+          text: "Dataset 2: OpenSourceAgriculture Weeds (30+ datasets). The largest curated collection of weed detection datasets for precision agriculture. Key datasets include: DeepWeeds (8 classes, 17,509 images from Australian rangelands), Broadleaf Detection (1,200 images, 6 species), Sugar Beet Weed (4,387 images, organic farm conditions), and Rice Weeds (multi-season, multi-variety). These datasets enable building weed detection models for targeted herbicide application — reducing chemical use by 60-90% compared to broadcast spraying."
+        },
+        {
+          type: "paragraph",
+          text: "Dataset 3: Crop Recommendation (Kaggle, 2,200 samples, 7 features). Simple tabular dataset for learning classification pipelines: N (nitrogen), P (phosphorus), K (potassium), temperature, humidity, pH, and rainfall predict the optimal crop from 22 species. Ideal for practicing the full AgroAI pipeline: preprocessing, feature engineering, model comparison, hyperparameter tuning, and evaluation. Small enough for rapid iteration, representative enough to demonstrate real challenges (class imbalance, feature correlation, seasonal variation)."
+        },
+        {
+          type: "paragraph",
+          text: "Dataset 4: ISRIC SoilGrids (global, 250m resolution). Open global soil property maps providing 15 soil characteristics (clay, sand, silt, organic carbon, pH, CEC, nitrogen, bulk density, etc.) at 6 standard depths (0-5cm through 100-200cm). Available via REST API or Python package (soilgrids). Use cases: soil-based crop recommendation features, site-specific fertilizer planning, soil health monitoring over time. Integration with ground-truth soil tests improves model accuracy by 15-25%."
+        },
+        {
+          type: "paragraph",
+          text: "Dataset 5: FAOSTAT (50+ years, 200+ countries). FAO's global agricultural database with annual time series for crop production, yields, area harvested, trade, and food supply. Available as CSV downloads or via the faostat Python package. Use cases: training yield prediction models, analyzing long-term production trends, benchmarking regional performance against global averages, building price forecasting features."
+        },
+        {
+          type: "code",
+          text: "Hands-On Exercise Guide:\n──────────────────────────────────────────────────────\nExercise 1: Crop Disease Classification (PlantVillage)\n  Goal: Build a CNN classifier achieving >90% accuracy\n  Steps:\n    1. Download PlantVillage from Kaggle\n    2. Split: 70% train, 15% val, 15% test (stratified by crop)\n    3. Apply data augmentation (rotation, flip, brightness)\n    4. Train ResNet-50 with transfer learning (ImageNet weights)\n    5. Evaluate: confusion matrix, per-class F1, top-3 accuracy\n  Benchmark: State-of-the-art = 99.4% (EfficientNet-B7 ensemble)\n\nExercise 2: Weed Detection (OpenSourceAgriculture)\n  Goal: Build object detection for targeted spraying\n  Steps:\n    1. Download DeepWeeds (17,509 images, 8 classes)\n    2. Convert to COCO format for YOLO/Mask R-CNN\n    3. Train YOLOv8-nano (fastest) and YOLOv8-medium (best balance)\n    4. Evaluate: mAP@0.5, inference speed, model size\n  Benchmark: mAP@0.5 > 0.85 for production deployment\n\nExercise 3: Crop Recommendation Pipeline\n  Goal: Full ML pipeline on tabular data\n  Steps:\n    1. Download Kaggle Crop Recommendation dataset\n    2. Preprocessing: range check, missing value handling\n    3. Feature engineering: NPK ratios, climate interactions\n    4. Model comparison: RF, XGB, SVM, KNN\n    5. Hyperparameter tuning with Optuna (30 trials)\n    6. Production inference with confidence gating\n  Benchmark: Macro-F1 > 0.95, inference < 1ms\n\nExercise 4: Soil-Crop Integration\n  Goal: Combine SoilGrids with crop recommendation\n  Steps:\n    1. Extract SoilGrids data for training locations\n    2. Merge soil properties with crop recommendation data\n    3. Compare model accuracy: with vs without soil data\n    4. Feature importance analysis: which soil properties matter\n  Expected: 15-25% accuracy improvement with soil features\n\nExercise 5: Yield Trend Analysis (FAOSTAT)\n  Goal: Build time-series yield prediction\n  Steps:\n    1. Download 30 years of country-level yield data\n    2. Engineer features: 3-year moving avg, trend, seasonality\n    3. Train ARIMA, Prophet, and LSTM models\n    4. Evaluate: RMSE, MAE, MAPE on held-out years\n  Benchmark: MAPE < 5% for 1-year-ahead prediction",
+        },
+        {
+          type: "list",
+          items: [
+            "PlantVillage (54K images, 38 classes) is the benchmark dataset for crop disease detection — state-of-the-art achieves 99.4%.",
+            "OpenSourceAgriculture provides 30+ weed datasets — enabling targeted herbicide application that reduces chemical use by 60-90%.",
+            "ISRIC SoilGrids provides global soil properties at 250m resolution — adding soil features improves crop models by 15-25%.",
+            "FAOSTAT offers 50+ years of global production data — essential for training time-series yield prediction models.",
+            "The Crop Recommendation dataset (2,200 samples) is ideal for practicing the full ML pipeline from preprocessing to production.",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Hands-On Datasets",
+          passPercent: 70,
+          questions: [
+            {
+              question: "Why is PlantVillage the most widely-used dataset in agricultural disease detection?",
+              options: [
+                "It is the only available dataset",
+                "It covers 14 crop species with 38 disease classes and 54K labeled images — providing sufficient diversity for training robust classifiers",
+                "It is proprietary and exclusive",
+                "It has the highest resolution images",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "How much can targeted herbicide application (using weed detection models) reduce chemical use compared to broadcast spraying?",
+              options: [
+                "10-20% reduction",
+                "30-40% reduction",
+                "60-90% reduction",
+                "No reduction",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "What accuracy improvement does adding ISRIC SoilGrids data typically provide to crop recommendation models?",
+              options: [
+                "1-5% improvement",
+                "5-10% improvement",
+                "15-25% improvement",
+                "No improvement",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "What is the recommended train/val/test split for the PlantVillage disease classification exercise?",
+              options: [
+                "50/25/25",
+                "70/15/15 stratified by crop",
+                "80/10/10",
+                "60/20/20",
+              ],
+              answerIndex: 1,
+            },
+          ],
+        },
+      ],
+    },
   ],
 };

@@ -487,5 +487,95 @@ export const extraCourse10: ExtraCourse = {
         },
       ],
     },
+    {
+      title: "Practical Calibration Challenges",
+      content: [
+        {
+          type: "paragraph",
+          text: "This module transforms theoretical calibration knowledge into practical skills through hands-on challenges. Inspired by AgriLearn's gamified approach, these exercises simulate real-world scenarios where you must make decisions under pressure, calculate quickly, and troubleshoot problems — the same skills needed in the field."
+        },
+        {
+          type: "paragraph",
+          text: "Challenge 1: The Nozzle Swap. Your sprayer develops an uneven pattern — the left third of the boom applies 30% more product than the right third. You have 20 minutes before the spray window closes. Diagnose the cause (clogged nozzle? worn nozzle? pressure drop?), select the replacement nozzle type, calculate the new flow rate, and verify the pattern is uniform before resuming. This challenge tests your ability to troubleshoot quickly under time pressure."
+        },
+        {
+          type: "paragraph",
+          text: "Challenge 2: The Speed Trap. GPS shows your sprayer traveling at 12 km/h, but your calibration assumed 8 km/h. If you continue at 12 km/h, how much product are you under-dosing? What adjustment (nozzle size, pressure, or both) restores the correct rate without exceeding maximum pressure ratings? Calculate the exact nozzle orifice size needed and verify with a catch test."
+        },
+        {
+          type: "paragraph",
+          text: "Challenge 3: The Tank Mix Mystery. You need to apply a tank mix of herbicide (2 L/ha), surfactant (0.5 L/ha), and blue marker dye (0.1 L/ha) to 10 hectares. Your sprayer has a 1,000-liter tank and 15-meter boom. Calculate: total product needed, mixing order (which goes in first?), number of tank loads, and total water volume. If the surfactant is oil-based and you change nozzle type mid-season, what recalibration is needed?"
+        },
+        {
+          type: "paragraph",
+          text: "Challenge 4: The Weather Window. Wind speed is forecast to increase from 12 km/h to 25 km/h in 90 minutes. You have 40 hectares of crop protection to apply. Your sprayer does 10 ha/hour. Should you: (a) start now with standard nozzles, (b) switch to drift-reducing nozzles and start, (c) wait for a better window, or (d) reduce boom height and continue? Consider label requirements, drift risk, and crop protection efficacy in your decision."
+        },
+        {
+          type: "paragraph",
+          text: "Challenge 5: The Calibration Audit. A regulatory inspector arrives unannounced while you're spraying. They request: your last calibration records, the current nozzle sizes, your sprayer speed verification, weather conditions at the time of spraying, and the product labels. Do you have everything organized and accessible? This challenge teaches you to maintain documentation that is always inspection-ready."
+        },
+        {
+          type: "code",
+          text: "Challenge Scoring System:\n──────────────────────────────────────────────────────\nEach challenge is scored on three dimensions:\n\n1. Accuracy (40 points)\n   Correct calculations, proper nozzle selection,\n   accurate pattern verification\n\n2. Speed (30 points)\n   Time to complete: <5 min = 30, 5-10 min = 20,\n   >10 min = 10, >20 min = 0\n\n3. Decision Quality (30 points)\n   Considering all factors (drift, economics, safety),\n   documentation completeness, label compliance\n\nTotal: 100 points per challenge\nPass threshold: 70 points\nGold standard: 90+ points\n\nChallenge Difficulty Progression:\n──────────────────────────────────────────────────────\nLevel 1 (Beginner):   Challenge 1 - Nozzle Swap\nLevel 2 (Beginner):   Challenge 2 - Speed Trap\nLevel 3 (Intermediate): Challenge 3 - Tank Mix\nLevel 4 (Advanced):   Challenge 4 - Weather Window\nLevel 5 (Expert):     Challenge 5 - Audit Prep\n──────────────────────────────────────────────────────\n\nPractical Formulas:\n──────────────────────────────────────────────────────\nUnder-dosing % = ((Calculated Rate - Actual Rate) / Calculated Rate) × 100\n\nNew Nozzle Size = Current Size × sqrt(Target Rate / Current Rate)\n\nTank Mix Order:\n  1. Water (half tank)\n  2. Wettable powder / WDG\n  3. Suspension concentrate\n  4. Emulsifiable concentrate\n  5. Surfactant (oil-based last)\n  6. Top up with water\n──────────────────────────────────────────────────────\n\nDrift Risk Matrix:\nWind Speed    Nozzle Type         Boom Height   Risk\n─────────────────────────────────────────────────────\n<10 km/h     Standard            50 cm         Low\n10-15 km/h   Standard            40 cm         Medium\n10-15 km/h   LD (drift red.)     40 cm         Low\n15-20 km/h   LD (drift red.)     30 cm         Medium\n>20 km/h     Any                 Any           High (stop)",
+        },
+        {
+          type: "list",
+          items: [
+            "Challenge 1 (Nozzle Swap): Diagnose uneven pattern under time pressure — tests troubleshooting speed and accuracy.",
+            "Challenge 2 (Speed Trap): Calculate under-dosing from GPS speed mismatch — tests mental math and nozzle selection.",
+            "Challenge 3 (Tank Mix): Order products correctly and calculate volumes — tests mixing protocol knowledge.",
+            "Challenge 4 (Weather Window): Make real-time decisions about spray windows — tests risk assessment and label compliance.",
+            "Challenge 5 (Audit Prep): Maintain inspection-ready documentation — tests record-keeping habits.",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Practical Challenges",
+          passPercent: 70,
+          questions: [
+            {
+              question: "In Challenge 2, if you continue at 12 km/h instead of the calibrated 8 km/h, by what percentage are you under-dosing?",
+              options: [
+                "25% under-dosing",
+                "33% under-dosing (8/12 = 67% of target rate)",
+                "50% under-dosing",
+                "No under-dosing — speed doesn't affect rate"
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What is the correct order for adding products to a tank mix?",
+              options: [
+                "Surfactant first, then water",
+                "Water (half), then powders, then suspensions, then emulsifiable concentrates, then surfactant, then top up",
+                "Everything at once",
+                "Water first, then everything else in any order"
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "In Challenge 4, at what wind speed should you stop spraying regardless of nozzle type?",
+              options: [
+                "15 km/h",
+                "20 km/h — even with drift-reducing nozzles, risk is too high",
+                "25 km/h",
+                "Wind speed doesn't matter"
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why does oil-based surfactant go in last during tank mixing?",
+              options: [
+                "It is the most expensive product",
+                "Oil-based products are hardest to mix and can cause emulsion problems if added early — adding last ensures proper dispersion",
+                "It improves the color of the mix",
+                "It doesn't matter when it's added"
+              ],
+              answerIndex: 1,
+            },
+          ],
+        },
+      ],
+    },
   ],
 };

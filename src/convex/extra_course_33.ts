@@ -555,5 +555,185 @@ export const extraCourse33: ExtraCourse = {
         },
       ],
     },
+    {
+      title: "Satellite Data Integration for Smart Agriculture",
+      content: [
+        {
+          type: "paragraph",
+          text: "Integrating satellite and remote sensing data transforms smart agriculture systems from field-level monitoring to regional intelligence. NASA, ESA, and commercial providers offer petabytes of free and low-cost satellite imagery that, when processed through cloud-based pipelines, provide crop health maps, soil moisture estimates, and yield predictions at scales impossible with ground sensors alone. This module covers the satellite data ecosystem, processing pipelines, and how to integrate remote sensing into your smart agriculture architecture."
+        },
+        {
+          type: "paragraph",
+          text: "Key Satellite Data Sources: (1) Sentinel-2 (ESA, free) — 10m resolution, 5-day revisit, 13 spectral bands including red-edge for vegetation health; (2) Landsat 8/9 (NASA/USGS, free) — 30m resolution, 16-day revisit, thermal band for surface temperature; (3) MODIS (NASA, free) — 250m-1km resolution, daily revisit, 20+ years of continuous data; (4) Planet Labs ($100-500/mo) — 3-5m resolution, daily revisit, commercial high-res; (5) Sentinel-1 SAR (ESA, free) — radar imagery that works through clouds and at night, critical for tropical regions with persistent cloud cover."
+        },
+        {
+          type: "paragraph",
+          text: "Processing Pipeline Architecture: Raw satellite data → Atmospheric correction (sen2cor for Sentinel-2) → Cloud masking (Fmask or s2cloudless) → Band math (vegetation indices) → Temporal compositing (16-day or monthly) → Spatial aggregation (field-boundary zonal stats) → ML feature engineering → Integration with ground sensor data. The pipeline runs on cloud compute (Google Earth Engine, AWS, or Azure) and outputs GeoJSON features per field that your API can serve to the dashboard."
+        },
+        {
+          type: "paragraph",
+          text: "Vegetation Indices for Crop Monitoring: NDVI = (NIR - Red) / (NIR + Red) — general crop vigor; NDRE = (NIR - RedEdge) / (NIR + RedEdge) — sensitive to chlorophyll content in dense canopies; SAVI = ((NIR - Red) / (NIR + Red + L)) × (1 + L) — soil-adjusted for sparse crops (L=0.5); EVI = 2.5 × (NIR - Red) / (NIR + 6×Red - 7.5×Blue + 1) — less saturated than NDVI in dense vegetation. Each index reveals different aspects of crop health and maps directly to irrigation, fertilization, and pest management decisions."
+        },
+        {
+          type: "paragraph",
+          text: "Integration with Ground Sensors: Satellite data provides spatial coverage but limited temporal resolution (5-16 day revisit). Ground sensors provide continuous temporal data but limited spatial coverage. The optimal architecture combines both: ground sensors calibrate satellite readings at point locations, while satellite data interpolates sensor readings across entire fields. Use sensor data for real-time alerts and satellite data for weekly/monthly trend analysis. Kalman filtering or Gaussian process regression optimally blends both sources."
+        },
+        {
+          type: "paragraph",
+          text: "Cloud-Native Processing Options: (1) Google Earth Engine (GEE) — server-side processing of petabytes, Python/JS API, free for research; (2) Open Data Cube — open-source stack (Python, xarray, Dask) for self-hosted analysis; (3) AWS S3 + Lambda — event-driven processing on new satellite scenes; (4) Microsoft Planetary Computer — STAC-compliant access to petabytes of environmental data. GEE is the fastest path to production — it handles atmospheric correction, cloud masking, and temporal compositing with 2-3 lines of code."
+        },
+        {
+          type: "code",
+          text: "Satellite Data Integration Architecture:\n──────────────────────────────────────────────────────\nData Sources          Processing          Integration\n──────────────────────────────────────────────────────\nSentinel-2 (10m)  ─→ Atmospheric corr. ─→ NDVI/NDRE maps\nLandsat 8/9 (30m) ─→ Cloud masking     ─→ Thermal maps\nMODIS (250m)      ─→ Temporal composit. ─→ Season trends\nSentinel-1 SAR    ─→ Speckle filter    ─→ Cloud-penetrating\nPlanet (3m)       ─→ Cloud-free comp.  ─→ High-res details\n──────────────────────────────────────────────────────\n         │                    │                    │\n         ▼                    ▼                    ▼\n  Cloud Storage        GEE / OpenDC       Ground Sensors\n  (S3/GCS)            (Processing)        (IoT Network)\n         │                    │                    │\n         └────────────────────┼────────────────────┘\n                              ▼\n                    Field-Level Features\n                    (GeoJSON per field)\n                              │\n                              ▼\n                    Smart Ag API + Dashboard\n──────────────────────────────────────────────────────\n\nProcessing Timeline:\n  Day 0:    Satellite scene captured\n  Day 0-1:  Atmospheric correction + cloud masking\n  Day 1-2:  Vegetation index calculation\n  Day 2-3:  Temporal compositing + feature extraction\n  Day 3:    Integrated features served via API\n\nCost Comparison:\n  Google Earth Engine    Free (research) / pay-per-use\n  AWS S3 + Lambda        ~$50-200/mo for daily processing\n  Planet Labs            $100-500/mo for commercial high-res\n  Open Data Cube         Free (self-hosted, ~$200/mo compute)",
+        },
+        {
+          type: "list",
+          items: [
+            "Sentinel-2 provides free 10m imagery every 5 days — the backbone of most smart agriculture satellite systems.",
+            "NDVI measures general crop vigor; NDRE is better for dense canopies; SAVI compensates for soil background in sparse crops.",
+            "Combine satellite (spatial coverage) with ground sensors (temporal frequency) using Kalman filtering for optimal monitoring.",
+            "Google Earth Engine handles atmospheric correction and cloud masking in 2-3 lines of code — fastest path to production.",
+            "Sentinel-1 SAR radar data works through clouds — critical for tropical agriculture with persistent cloud cover.",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Satellite Data Integration",
+          passPercent: 70,
+          questions: [
+            {
+              question: "Why combine satellite data with ground sensor data instead of using either alone?",
+              options: [
+                "Satellite data is always more accurate",
+                "Satellites provide spatial coverage but limited revisit frequency; ground sensors provide continuous temporal data but limited spatial coverage — combining both gives the best of both worlds",
+                "Ground sensors are too expensive",
+                "They provide the same information",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why is Sentinel-1 SAR data critical for tropical agriculture?",
+              options: [
+                "It has higher resolution than optical satellites",
+                "Radar imagery penetrates clouds and works at night — essential in tropical regions with persistent cloud cover that blocks optical satellites",
+                "It is cheaper than optical data",
+                "SAR data is easier to process",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What is the difference between NDVI and NDRE?",
+              options: [
+                "They measure the same thing",
+                "NDVI uses the red band for general vigor; NDRE uses the red-edge band which is more sensitive to chlorophyll in dense canopies where NDVI saturates",
+                "NDRE is always more accurate",
+                "NDVI is used for forests, NDRE for crops",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What is the typical latency from satellite scene capture to API-ready features?",
+              options: [
+                "Real-time (seconds)",
+                "1-3 days (atmospheric correction, cloud masking, index calculation, and feature extraction)",
+                "1-2 weeks",
+                "1 month",
+              ],
+              answerIndex: 1,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Open-Source Agriculture Tools & Datasets",
+      content: [
+        {
+          type: "paragraph",
+          text: "The open-source agriculture ecosystem provides hundreds of tools, datasets, and frameworks that dramatically accelerate smart agriculture development. Knowing which tools exist — and when to use them — saves months of redundant work. This module surveys the most impactful open-source resources organized by smart agriculture layer: data collection, processing, modeling, and application."
+        },
+        {
+          type: "paragraph",
+          text: "IoT & Data Collection: (1) FarmOS — web-based farm management with sensor integration, record keeping, and API access; (2) Tania — lightweight farm management in Go with Vue.js frontend; (3) OpenMQTTGateway — universal IoT gateway supporting 50+ sensor protocols (LoRa, Zigbee, BLE); (4) ESPHome — firmware for ESP32/ESP8266 sensor nodes with MQTT integration; (5) LibreSensor — open-source soil sensor hardware designs with BOM under $20. For smart agriculture, these tools provide the sensor infrastructure layer without proprietary vendor lock-in."
+        },
+        {
+          type: "paragraph",
+          text: "Remote Sensing & GIS: (1) QGIS — full-featured desktop GIS for spatial analysis, field mapping, and satellite image processing; (2) Google Earth Engine — cloud-based processing of petabytes of satellite data with Python/JS API; (3) Open Data Cube — open-source stack (Python, xarray, Dask) for self-hosted satellite data analysis; (4) rasterio — Python library for reading/writing geospatial raster data; (5) GDAL — the Swiss Army knife of geospatial data format conversion. These tools form the backbone of any satellite data processing pipeline."
+        },
+        {
+          type: "paragraph",
+          text: "ML & Crop Modeling: (1) scikit-learn — classical ML for tabular soil/crop data; (2) PyTorch/TensorFlow — deep learning for disease detection from images; (3) OpenCrop — plant disease datasets with 80K+ images across 38 classes; (4) PlantVillage — 50K+ annotated images of healthy and diseased crops; (5) FAOSTAT — 50 years of global agricultural production data; (6) ISRIC SoilGrids — global soil property maps at 250m resolution. These datasets and tools enable building crop recommendation, disease detection, and yield prediction models from scratch."
+        },
+        {
+          type: "paragraph",
+          text: "Farm Management Software: (1) farmOS — most feature-complete open-source FMS with mobile app, API, and plugin ecosystem; (2) Ekylibre — full-ERP for farms (accounting, inventory, traceability) in Ruby on Rails; (3) LiteFarm — community-based FMS with participatory mapping; (4) OpenATM — agricultural technology management for equipment and operations. These platforms provide the application layer that farmers interact with daily, integrating sensor data, satellite insights, and ML recommendations into actionable dashboards."
+        },
+        {
+          type: "paragraph",
+          text: "Key Open Datasets for Training Models: Crop Recommendation: Kaggle dataset (2,200 samples, 7 features, 22 crops) — ideal for learning; Plant Disease: PlantVillage (50K+ images, 38 classes) — benchmark dataset for disease detection; Soil Properties: ISRIC SoilGrids (global 250m resolution) — 15 soil properties; Climate: ERA5 (ECMWF, 1979-present) — hourly reanalysis of global climate; Yield Statistics: USDA NASS (1986-present) — county-level crop yields. Starting with these public datasets is faster and more reliable than collecting your own data from scratch."
+        },
+        {
+          type: "code",
+          text: "Open-Source Smart Agriculture Stack:\n──────────────────────────────────────────────────────\nLayer              Tools                    Use Case\n──────────────────────────────────────────────────────\n\nIoT & Sensors\n  ESPHome          ESP32 firmware           Field sensor nodes\n  OpenMQTTGateway  Universal gateway        50+ sensor protocols\n  FarmOS           Farm management         Data recording + API\n  LibreSensor      Open HW designs         Soil sensors <$20\n\nRemote Sensing\n  QGIS             Desktop GIS             Spatial analysis\n  Google Earth Engine  Cloud satellite     Petabyte processing\n  rasterio         Raster I/O              GeoTIFF handling\n  GDAL             Format conversion       Universal translator\n\nMachine Learning\n  scikit-learn     Classical ML            Tabular crop data\n  PyTorch          Deep learning           Disease detection\n  PlantVillage     Dataset (50K+ images)   Disease benchmark\n  OpenCrop         Dataset (80K+ images)   38 crop classes\n\nData & Statistics\n  FAOSTAT          Global production       50 years of data\n  SoilGrids        Global soil maps        250m resolution\n  ERA5             Climate reanalysis      Hourly since 1979\n  USDA NASS        US crop yields          County-level\n\nFarm Management\n  farmOS           Full FMS + mobile       Most complete OSS\n  Ekylibre         Farm ERP (Ruby)         Accounting + trace\n  LiteFarm         Community FMS           Participatory maps",
+        },
+        {
+          type: "list",
+          items: [
+            "farmOS is the most feature-complete open-source farm management system with mobile app and API.",
+            "Google Earth Engine provides free cloud processing of petabytes of satellite data — the fastest path to production.",
+            "PlantVillage (50K+ images) and OpenCrop (80K+ images) are the go-to datasets for training crop disease detection models.",
+            "ISRIC SoilGrids provides global soil property maps at 250m resolution — essential for crop recommendation systems.",
+            "ESPHome + OpenMQTTGateway enables building field sensor networks for under $100 per node.",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Open-Source Tools & Datasets",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What is farmOS and why is it significant for smart agriculture?",
+              options: [
+                "A farming video game",
+                "The most feature-complete open-source farm management system with sensor integration, mobile app, and API — providing the application layer without vendor lock-in",
+                "A satellite processing tool",
+                "A machine learning library",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why start with public datasets like PlantVillage instead of collecting your own data?",
+              options: [
+                "Public datasets are always more accurate",
+                "Public datasets provide pre-labeled, validated data that enables rapid model prototyping — collecting your own takes months of field work and annotation",
+                "Private data is illegal",
+                "There are no agriculture datasets",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What makes Google Earth Engine particularly valuable for smart agriculture development?",
+              options: [
+                "It is the only satellite data source",
+                "It provides free cloud-based processing of petabytes of satellite data with built-in atmospheric correction and cloud masking — handling the hardest parts of satellite data processing",
+                "It is faster than local processing",
+                "It only works with Sentinel-2 data",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What is the approximate cost of building an open-source field sensor node?",
+              options: [
+                "$500-1,000",
+                "$200-500",
+                "Under $100 with ESPHome + LibreSensor designs",
+                "$2,000+",
+              ],
+              answerIndex: 2,
+            },
+          ],
+        },
+      ],
+    },
   ],
 };
