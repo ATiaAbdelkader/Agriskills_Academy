@@ -173,6 +173,61 @@ Update this file each time new resources are found or integrated.
 | M5 Risk & change management ✅ | — | [PMI — Risk Management](https://www.pmi.org/learning/library/risk-management-9096) + [PMI — Risks vs. Issues](https://www.pmi.org/learning/library/risks-vs-issues-project-failure-2328) |
 | M6 Closing, handover & lessons ✅ | — | [PMI — Lessons Learned](https://www.pmi.org/learning/library/lessons-learned-next-level-Communicating-7991) + [PMI — Applying Lessons Learned](https://www.pmi.org/learning/library/applying-lessons-learned-implement-project-8344) |
 
+## Course 16 — Garden Design & Layout (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Principles of garden design ✅ | — | [Rutgers FS129 — Planning a Vegetable Garden](https://njaes.rutgers.edu/fs129/) + [Virginia Tech 426-312 — Planning the Vegetable Garden](https://pubs.ext.vt.edu/426/426-312/426-312.html) |
+| M2 Site analysis and sun mapping ✅ | — | [UW–Madison — Site Selection and Soil Preparation](https://hort.extension.wisc.edu/articles/beginning-vegetable-garden-basics-site-selection-and-soil-preparation/) |
+| M3 Bed shapes, sizes, and raised bed construction ✅ | — | [Utah State — Raised Bed Gardening](https://extension.usu.edu/yardandgarden/research/raised-bed-gardening) + [Oregon State FS 270 — Raised Bed Gardening](https://extension.oregonstate.edu/catalog/fs-270-raised-bed-gardening) |
+| M4 Companion planting and spatial planning ✅ | — | [WSU — Gardening with Companion Plants](https://pubs.extension.wsu.edu/product/gardening-with-companion-plants-home-garden-series/) + [UMN — Companion Planting in Home Gardens](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens) |
+| M5 Pathways, irrigation layout, and infrastructure ✅ | — | [Colorado State — Drip Irrigation for Home Gardens](https://extension.colostate.edu/resource/drip-irrigation-for-home-gardens/) + [Iowa State — Using Drip Irrigation in the Garden](https://yardandgarden.extension.iastate.edu/how-to/using-drip-irrigation-garden) |
+| M6 Seasonal planning and crop succession ✅ | — | [WVU — Succession Planting](https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/succession-planting) + [UF/IFAS Gardening Solutions — Succession Planting](https://gardeningsolutions.ifas.ufl.edu/care/planting/succession-planting/) |
+
+## Course 17 — Plant Propagation & Nursery Management (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Propagation methods overview ✅ | — | [NC State Extension Gardener Handbook — Ch. 13 Propagation](https://content.ces.ncsu.edu/extension-gardener-handbook/13-propagation) + [UGA B818 — Propagating Deciduous Fruit Plants](https://fieldreport.caes.uga.edu/publications/B818/propagating-deciduous-fruit-plants-common-to-georgia/) |
+| M2 Seed starting and germination ✅ | — | [Utah State — Starting Vegetable Seeds Indoors: Germination](https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-germination) + [UMN — Starting Seeds Indoors](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-minnesota/starting-seeds-indoors) |
+| M3 Vegetative propagation: cuttings and division ✅ | — | [Purdue HO-37-W — New Plants From Cuttings](https://www.purdue.edu/hla/sites/yardandgarden/extpub/new-plants-from-cuttings-text-only/) + [WSU — Propagating with Stem Cuttings](https://pubs.extension.wsu.edu/product/propagating-deciduous-and-evergreen-shrubs-trees-vines-with-stem-cuttings/) |
+| M4 Grafting techniques and rootstock selection ✅ | — | [Mississippi State — Basic Grafting Techniques](https://extension.msstate.edu/publications/basic-grafting-techniques) + [Oklahoma State — Propagating Fruit Trees by Budding](https://extension.okstate.edu/fact-sheets/propagating-fruit-trees-by-budding) |
+| M5 Nursery setup and growing media ✅ | — | [Penn State — Potting Media and Plant Propagation](https://extension.psu.edu/potting-media-and-plant-propagation/) + [UMD — Growing Media (Potting Soil) for Containers](https://extension.umd.edu/resource/growing-media-potting-soil-containers) |
+| M6 Hardening off and transplanting ✅ | — | [MSU — Hardening Off Vegetable Transplants](https://www.canr.msu.edu/news/hardening-off-vegetable-transplants-is-easy) + [Nebraska Extension — Hardening Off Transplants](https://lancaster.unl.edu/hardening-transplants/) |
+
+## Course 18 — Composting & Soil Amendments (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Why composting matters ✅ | — | [Cornell CWMI — Composting](https://cwmi.css.cornell.edu/composting.htm) |
+| M2 Hot composting: the fast method ✅ | — | [Cornell Composting](https://compost.css.cornell.edu/) + [Cornell — Compost Microorganisms](https://compost.css.cornell.edu/microorg.html) |
+| M3 Vermicomposting and bokashi ✅ | — | [Oregon State EM 9034 — Composting with Worms](https://extension.oregonstate.edu/catalog/em-9034-composting-worms) + [WSU Kitsap — Bokashi Composting](https://extension.wsu.edu/kitsap/bokashi-composting/) |
+| M4 Soil testing and interpretation ✅ | — | [Missouri G9077](https://extension.missouri.edu/publications/g9077) + [OSU EC 1478 — Soil Test Interpretation Guide](https://extension.oregonstate.edu/catalog/ec-1478-soil-test-interpretation-guide) *(reused from courses 4–5 — the definitive soil-test pair)* |
+| M5 Organic amendments: lime, gypsum, and rock minerals ✅ | — | [K-State MF1065 — Liming Acid Soils](https://bookstore.ksre.ksu.edu/download/liming-acid-soils_MF1065) + [Ohio State AgBMPs — Amending Soils with Lime or Gypsum](https://agbmps.osu.edu/bmp/amending-soils-lime-or-gypsum-nrcs-333) |
+| M6 Compost application rates and timing ✅ | — | [Oregon State EM 9308 — How to Use Compost in Gardens and Landscapes](https://extension.oregonstate.edu/catalog/em-9308-how-use-compost-gardens-landscapes) + [NC State — Compost Production and Use in Sustainable Farming](https://content.ces.ncsu.edu/compost-production-and-use-in-sustainable-farming-systems) |
+
+## Course 19 — Beekeeping & Pollination Services (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 The hive and its inhabitants ✅ | — | [Mississippi State — Beginning Beekeeping](https://extension.msstate.edu/publications/beginning-beekeeping-mississippi) + [Missouri G7600 — Beekeeping Tips for Beginners](https://extension.missouri.edu/publications/g7600) |
+| M2 Equipment and hive setup ✅ | — | [UGA — A Beginner's Guide to Successful Beekeeping](https://fieldreport.caes.uga.edu/beginners-guide-to-beekeeping/) |
+| M3 Installing a package and establishing a colony ✅ | — | [NC State — Installing a New Package of Bees](https://entomology.ces.ncsu.edu/news/installing-a-new-package-of-bees-heres-a-new-tip-to-improve-acceptance/) |
+| M4 Seasonal management and swarm prevention ✅ | — | [Penn State — Honey Bee Management Throughout the Seasons](https://extension.psu.edu/honey-bee-management-throughout-the-seasons/) |
+| M5 Honey extraction and processing ✅ | — | [Oklahoma State — Honey Harvest Methods & Breakeven](https://extension.okstate.edu/fact-sheets/beekeeping-honey-harvest-methods-costs-and-breakeven-calculations) + [Honey moisture reduction and its quality (open access)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6133847/) |
+| M6 Pollination services and farm contracts ✅ | — | [UNH — What Growers Should Expect in Rented Pollination Colonies](https://extension.unh.edu/resource/what-grower-should-expect-colonies-rented-pollination) + [SARE — Pollination Costs and Benefits: Almonds](https://www.sare.org/publications/managing-alternative-pollinators/chapter-one-the-business-of-pollination/pollination-costs-and-benefits-almonds/) |
+
+## Course 20 — Post-Harvest Handling & Storage (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 The post-harvest chain ✅ | — | [UC Davis — Postharvest Research & Extension Center](https://postharvest.ucdavis.edu/) *(shared anchor with course 9 — deep-dive course)* |
+| M2 Cooling methods and cold chain ✅ | — | [UC Davis — Cooling publications](https://postharvest.ucdavis.edu/publication-category/cooling) + [NC State — Forced-Air Cooling chapter](https://content.ces.ncsu.edu/introduction-to-the-postharvest-engineering-for-fresh-fruits-and-vegetables/3a-forced-air-cooling) |
+| M3 Curing and preparation for storage ✅ | — | [Iowa State — Storing Winter Storage Vegetables](https://yardandgarden.extension.iastate.edu/how-to/storing-winter-storage-vegetables) + [Illinois Extension — Shelf-Life with Proper Harvest and Storage](https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2022-07-22-extend-garden-vegetable-shelf-life-proper-harvest-and) |
+| M4 Packaging for protection and marketing ✅ | — | [Modified Atmosphere Packaging review (open access)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7089433/) |
+| M5 Storage systems and pest management ✅ | — | [Purdue — PICS hermetic bags](https://www.purdue.edu/newsroom/archive/releases/2018/Q1/chemical-free,-low-cost-crop-storage-bags-that-preserve-food-longer-now-commercially-available.html) + [PLOS ONE — Maize storage in PICS bags](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0168624) |
+| M6 Market preparation and value addition ✅ | — | [USDA AMS — Grades and Standards](https://www.ams.usda.gov/grades-standards) + [USDA AMS — Vegetable Grade Standards](https://www.ams.usda.gov/grades-standards/vegetables) |
+
 ---
 
 ## Parked resources (researched, best fit in later courses)
@@ -190,6 +245,10 @@ Update this file each time new resources are found or integrated.
 | [e-GRO](https://www.e-gro.org/) + [MSU Floriculture DLI](https://www.canr.msu.edu/resources/daily_light_integral_defined) | Course 11 (M2, M4) + later greenhouse/CEA courses 23, 46, 79 | Integrated ✅ — climate alerts + light planning |
 | [Strategyzer — BMC & VPC](https://www.strategyzer.com/library/the-business-model-canvas) | Course 14 + any canvas/business-model module | Integrated ✅ — official templates |
 | [PMI project pages](https://www.pmi.org/about/what-is-a-project) | Course 15 + any project-management module | Integrated ✅ — PMBOK, risk, lessons learned |
+| [NC State Extension Gardener Handbook ch. 13 Propagation](https://content.ces.ncsu.edu/extension-gardener-handbook/13-propagation) | Course 17 M1 + any propagation module | Integrated ✅ |
+| [Cornell CWMI](https://cwmi.css.cornell.edu/composting.htm) + [Oregon State EM 9034 worms](https://extension.oregonstate.edu/catalog/em-9034-composting-worms) | Course 18 M1/M3 + vermicomposting modules | Integrated ✅ — compost theory + worms |
+| [UNH colony rental expectations](https://extension.unh.edu/resource/what-grower-should-expect-colonies-rented-pollination) + [USDA ERS pollination market report](https://www.ers.usda.gov/sites/default/files/_laserfiche/outlooks/37059/49131_special-article-september_-pollinator-service-market-4-.pdf?v=98973) | Course 19 M6 + any pollination module | Integrated ✅ (UNH in module; ERS report parked for economics deep-dive) |
+| [UC Davis Postharvest cooling library](https://postharvest.ucdavis.edu/publication-category/cooling) + [Purdue PICS](https://www.purdue.edu/newsroom/archive/releases/2018/Q1/chemical-free,-low-cost-crop-storage-bags-that-preserve-food-longer-now-commercially-available.html) | Course 20 M2/M5 + later postharvest courses 63 | Integrated ✅ — cooling + hermetic storage |
 | [1EdTech validator](https://github.com/1EdTech/digital-credentials-public-validator) | certificates/cert-templates work | Already used in Course 1 M6 |
 
 ## How to add resources

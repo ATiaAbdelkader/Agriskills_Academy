@@ -70,6 +70,22 @@ export const extraCourse16: ExtraCourse = {
           text: "garden-layout --zones\n[zone 1] 0–15m from house  herbs, salad, seedlings, compost\n[zone 2] 15–30m           fruit bushes, root crops, beans\n[zone 3] 30–50m           orchard, field crops, cover crops\n[ok] bed orientation  north–south for even light\n[ok] path width       60cm main paths, 40cm between beds",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Rutgers NJAES FS129 - Planning a Vegetable Garden",
+              url: "https://njaes.rutgers.edu/fs129/",
+              note: "Full sun, drainage, distance from competing trees and the layout decisions that make a garden productive instead of decorative.",
+            },
+            {
+              label: "Virginia Tech 426-312 - Planning the Vegetable Garden",
+              url: "https://pubs.ext.vt.edu/426/426-312/426-312.html",
+              note: "Draw the plan on paper first: arrangement, spacing, row orientation and a season-long planting map.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Design basics",
           passPercent: 60,
@@ -162,6 +178,17 @@ export const extraCourse16: ExtraCourse = {
             "Fruit trees need 6–8 hours for reliable fruiting.",
             "Wind corridors between structures can dry beds in hours — add windbreaks.",
             "A 2-metre fence creates a sheltered zone of 20–30 metres downwind.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UW-Madison Extension - Beginning Vegetable Garden Basics: Site Selection and Soil Preparation",
+              url: "https://hort.extension.wisc.edu/articles/beginning-vegetable-garden-basics-site-selection-and-soil-preparation/",
+              note: "Read the site before you dig: sun hours, slope, wind and soil - plus the to-scale map that records it.",
+            },
           ],
         },
         {
@@ -260,6 +287,22 @@ export const extraCourse16: ExtraCourse = {
           text: "Never use CCA-treated (chromated copper arsenate) lumber for raised beds that grow food. The arsenic can leach into soil and be taken up by crops. Untreated hardwood, concrete blocks, or galvanised steel are safe alternatives.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Utah State Extension - Raised Bed Gardening",
+              url: "https://extension.usu.edu/yardandgarden/research/raised-bed-gardening",
+              note: "Bed dimensions, soil mixes and why a reachable width beats an impressive one.",
+            },
+            {
+              label: "Oregon State FS 270 - Raised Bed Gardening",
+              url: "https://extension.oregonstate.edu/catalog/fs-270-raised-bed-gardening",
+              note: "Construction options and soil-mix guidance for beds from eight inches up.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Bed construction",
           passPercent: 60,
@@ -353,6 +396,22 @@ export const extraCourse16: ExtraCourse = {
           type: "note",
           tone: "info",
           text: "The Three Sisters (corn, beans, squash) is a 1,000+ year-old Indigenous American companion planting system. It remains one of the most efficient polyculture designs ever developed — each plant provides something the others need.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "WSU Extension - Gardening with Companion Plants",
+              url: "https://pubs.extension.wsu.edu/product/gardening-with-companion-plants-home-garden-series/",
+              note: "The science-based view of companion planting - what ecology really does before you trust a pairing chart.",
+            },
+            {
+              label: "UMN Extension - Companion Planting in Home Gardens",
+              url: "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens",
+              note: "Why diversity beats superstition: root structure, pest confusion and beneficial habitat in the same bed.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -450,6 +509,22 @@ export const extraCourse16: ExtraCourse = {
           caption: "3D soil nutrient mapping for garden planning.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Colorado State Extension - Drip Irrigation for Home Gardens",
+              url: "https://extension.colostate.edu/resource/drip-irrigation-for-home-gardens/",
+              note: "Design the drip system around plant water needs and bed shape - paths and infrastructure planned first.",
+            },
+            {
+              label: "Iowa State Yard & Garden - Using Drip Irrigation in the Garden",
+              url: "https://yardandgarden.extension.iastate.edu/how-to/using-drip-irrigation-garden",
+              note: "Sketch the yard, map barriers and slopes, then lay out lines that serve each bed without wasted runs.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Infrastructure layout",
           passPercent: 60,
@@ -543,6 +618,22 @@ export const extraCourse16: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=sU26o3IJn6o",
           caption: "Soil testing and preparation for garden beds.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "WVU Extension - Succession Planting",
+              url: "https://extension.wvu.edu/lawn-gardening-pests/gardening/garden-management/succession-planting",
+              note: "Crop-by-crop sowing windows that keep harvests coming from spring to fall instead of one glut.",
+            },
+            {
+              label: "UF/IFAS Gardening Solutions - Succession Planting",
+              url: "https://gardeningsolutions.ifas.ufl.edu/care/planting/succession-planting/",
+              note: "Staggering and replanting methods with a Florida-friendly view of continuous harvest.",
+            },
+          ],
         },
         {
           type: "quiz",

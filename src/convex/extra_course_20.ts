@@ -70,6 +70,17 @@ export const extraCourse20: ExtraCourse = {
           text: "post-harvest-loss-audit\n[harvest]     delayed 2+ hrs · field heat retained · respiration high\n[handling]    rough · 15% bruise rate · pathogen entry points\n[cooling]     none · field temp 30°C → spoilage in 2 days\n[packaging]   bags · crushing · no ventilation\n[storage]     ambient · pests · humidity swings\n[total loss]  38% — fix cooling alone → loss drops to ~20%",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UC Davis - Postharvest Research & Extension Center",
+              url: "https://postharvest.ucdavis.edu/",
+              note: "The reference for postharvest loss prevention - respiration, moisture loss and the chain from field to consumer.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Post-harvest basics",
           passPercent: 60,
@@ -163,6 +174,22 @@ export const extraCourse20: ExtraCourse = {
           type: "note",
           tone: "info",
           text: "The CoolBot system is a $35 controller that tricks a standard room air conditioner into cooling below its normal minimum. Combined with a $100 AC unit and $500 of insulation, it creates a cold room for under $700 — compared to $5,000+ for a commercial walk-in cooler.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UC Davis Postharvest Center - Cooling publications",
+              url: "https://postharvest.ucdavis.edu/publication-category/cooling",
+              note: "The cooling library: room, forced-air, hydrocooling and vacuum methods and when each fits.",
+            },
+            {
+              label: "NC State - Forced-Air Cooling (Postharvest Engineering guide)",
+              url: "https://content.ces.ncsu.edu/introduction-to-the-postharvest-engineering-for-fresh-fruits-and-vegetables/3a-forced-air-cooling",
+              note: "Why forced-air is roughly ten times faster than room cooling - and how to design the fan-and-stack setup.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -260,6 +287,22 @@ export const extraCourse20: ExtraCourse = {
           caption: "Drone monitoring for irrigation scheduling.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Iowa State Yard & Garden - Storing Winter Storage Vegetables",
+              url: "https://yardandgarden.extension.iastate.edu/how-to/storing-winter-storage-vegetables",
+              note: "Curing potatoes at 50-60 F and 85-90% humidity, plus onions, garlic and squash storage specs.",
+            },
+            {
+              label: "Illinois Extension - Extend Garden Vegetable Shelf-Life with Proper Harvest and Storage",
+              url: "https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2022-07-22-extend-garden-vegetable-shelf-life-proper-harvest-and",
+              note: "Don't wash before storing - curing, air drying and the handling that keeps root crops and alliums sound.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Curing",
           passPercent: 60,
@@ -353,6 +396,17 @@ export const extraCourse20: ExtraCourse = {
           type: "note",
           tone: "info",
           text: "Ventilation holes in packaging should be 1–2 cm diameter, spaced 5–10 cm apart. Too few holes trap heat and moisture; too many collapse the structural integrity. For leafy greens, ventilation should cover 5–8% of the package surface area.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Modified Atmosphere Packaging Technology of Fresh and Fresh-cut Produce (open-access review)",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7089433/",
+              note: "How packaging controls the micro-atmosphere - slowing respiration and decay while protecting the product.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -450,6 +504,22 @@ export const extraCourse20: ExtraCourse = {
           text: "A single ripening apple placed in a bag of lettuce will cause the lettuce to yellow and wilt within 48 hours. This is not spoilage — it is the apple's ethylene gas triggering the lettuce's senescence programme. Always separate fruits and vegetables in storage.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Purdue - PICS (Purdue Improved Crop Storage) Bags",
+              url: "https://www.purdue.edu/newsroom/archive/releases/2018/Q1/chemical-free,-low-cost-crop-storage-bags-that-preserve-food-longer-now-commercially-available.html",
+              note: "Triple-layer hermetic bags that starve insects of oxygen - no pesticide needed.",
+            },
+            {
+              label: "PLOS ONE - Storage of Maize in Purdue Improved Crop Storage (PICS) Bags",
+              url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0168624",
+              note: "The trial evidence: airtight storage protects grain quality and controls storage pests.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Storage systems",
           passPercent: 60,
@@ -543,6 +613,22 @@ export const extraCourse20: ExtraCourse = {
           type: "note",
           tone: "info",
           text: "Food safety regulations vary by jurisdiction. Before selling juice, fermented products, or processed foods commercially, check local requirements for food handler permits, facility inspections, and labelling standards. Many regions allow direct farmer-to-consumer sales with minimal regulation but require permits for wholesale distribution.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA AMS - Grades and Standards",
+              url: "https://www.ams.usda.gov/grades-standards",
+              note: "The USDA grade shield - how official grading turns sorted, sized produce into a premium story.",
+            },
+            {
+              label: "USDA AMS - Vegetable Grade Standards",
+              url: "https://www.ams.usda.gov/grades-standards/vegetables",
+              note: "Crop-by-crop grade standards that define U.S. No. 1 quality for the buyers you want to reach.",
+            },
+          ],
         },
         {
           type: "quiz",

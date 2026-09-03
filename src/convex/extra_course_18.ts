@@ -70,6 +70,17 @@ export const extraCourse18: ExtraCourse = {
           text: "compost-economics\n[synthetic N]  $400–600/tonne · single nutrient · 1-season effect\n[compost]      $20–50/tonne to produce · NPK + microbes + structure · 3–5 yr effect\n[water]        +20,000 gal/acre-ft improved retention in sandy soils\n[disease]      competitive exclusion — living microbial shield",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Cornell Waste Management Institute - Composting",
+              url: "https://cwmi.css.cornell.edu/composting.htm",
+              note: "Composting as controlled decomposition - turning crop waste into stable humus and closing the fertility loop.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Composting basics",
           passPercent: 60,
@@ -163,6 +174,22 @@ export const extraCourse18: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=PXjktKz9n3k",
           caption: "Precision soil management technology.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Cornell Composting",
+              url: "https://compost.css.cornell.edu/",
+              note: "The recipes that hit 55-70 C: 25-30:1 carbon to nitrogen, 50-60% moisture and regular turning.",
+            },
+            {
+              label: "Cornell - Compost Microorganisms",
+              url: "https://compost.css.cornell.edu/microorg.html",
+              note: "The bacteria and fungi that actually drive a hot pile - and what each temperature range means.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -260,6 +287,22 @@ export const extraCourse18: ExtraCourse = {
           text: "The ideal vermicompost bin temperature is 15–25°C. Worms die above 35°C and go dormant below 10°C. In tropical climates, shade the bin and add ice packs in heatwaves. In cold climates, insulate with straw bales.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Oregon State EM 9034 - Composting with Worms",
+              url: "https://extension.oregonstate.edu/catalog/em-9034-composting-worms",
+              note: "Red wiggler bins: stocking rates, bedding, feeding and harvesting castings.",
+            },
+            {
+              label: "WSU Kitsap Extension - Bokashi Composting",
+              url: "https://extension.wsu.edu/kitsap/bokashi-composting/",
+              note: "The anaerobic fermentation alternative - sealed container, inoculated bran and food waste in weeks.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Vermicomposting and bokashi",
           passPercent: 60,
@@ -353,6 +396,22 @@ export const extraCourse18: ExtraCourse = {
           type: "note",
           tone: "warn",
           text: "A soil test without proper sampling is useless. Take 10–15 sub-samples from across the area, mix them, and send 200 g of the mixed sample. A single sample from one spot does not represent the whole field.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Missouri Extension G9077 - Soil Testing",
+              url: "https://extension.missouri.edu/publications/g9077",
+              note: "Sampling the same way every time and reading pH, nutrients and organic matter before you amend.",
+            },
+            {
+              label: "OSU Extension EC 1478 - Soil Test Interpretation Guide",
+              url: "https://extension.oregonstate.edu/catalog/ec-1478-soil-test-interpretation-guide",
+              note: "Turn lab numbers into decisions - what each value means and what it implies for amendments.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -450,6 +509,22 @@ export const extraCourse18: ExtraCourse = {
           caption: "Soil amendment optimization techniques.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "K-State MF1065 - Liming Acid Soils",
+              url: "https://bookstore.ksre.ksu.edu/download/liming-acid-soils_MF1065",
+              note: "How lime raises pH, effective neutralizing value and rates that fix acidity rather than guess at it.",
+            },
+            {
+              label: "Ohio State AgBMPs - Amending Soils with Lime or Gypsum (NRCS 333)",
+              url: "https://agbmps.osu.edu/bmp/amending-soils-lime-or-gypsum-nrcs-333",
+              note: "Lime versus gypsum side by side: calcium without pH change, and when each mineral earns its place.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Mineral amendments",
           passPercent: 60,
@@ -543,6 +618,22 @@ export const extraCourse18: ExtraCourse = {
           type: "note",
           tone: "info",
           text: "Compost applied on the surface in spring can act as mulch — suppressing weeds and retaining moisture — while simultaneously feeding the soil. This dual-purpose application saves time and provides two benefits for one effort.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Oregon State EM 9308 - How to Use Compost in Gardens and Landscapes",
+              url: "https://extension.oregonstate.edu/catalog/em-9308-how-use-compost-gardens-landscapes",
+              note: "Layer depths for new and established beds and the timing that lets compost integrate before planting.",
+            },
+            {
+              label: "NC State Extension - Compost Production and Use in Sustainable Farming Systems",
+              url: "https://content.ces.ncsu.edu/compost-production-and-use-in-sustainable-farming-systems",
+              note: "Agronomic rates per acre and what compost actually delivers in first-year nutrients.",
+            },
+          ],
         },
         {
           type: "quiz",

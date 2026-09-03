@@ -70,6 +70,22 @@ export const extraCourse17: ExtraCourse = {
           text: "propagation-comparison\n[method]     seed       cutting     graft       tissue culture\n[cost/plant] $0.02      $0.30       $2.50       $0.80\n[time]       8–12 wks   4–6 wks     6–10 wks    8–12 wks\n[uniformity] variable   identical   identical   identical\n[scale]      10,000+    1,000s      100s        10,000+\n[best for]   field veg  shrubs      fruit trees  banana, potato",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "NC State Extension Gardener Handbook - Chapter 13: Propagation",
+              url: "https://content.ces.ncsu.edu/extension-gardener-handbook/13-propagation",
+              note: "Sexual versus asexual propagation: when seeds add variation and when cuttings, division and grafting copy a winner.",
+            },
+            {
+              label: "UGA Extension B818 - Propagating Deciduous Fruit Plants Common to Georgia",
+              url: "https://fieldreport.caes.uga.edu/publications/B818/propagating-deciduous-fruit-plants-common-to-georgia/",
+              note: "Layering, cuttings, budding and grafting compared on real fruit crops - including why rootstocks matter.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Propagation methods",
           passPercent: 60,
@@ -162,6 +178,22 @@ export const extraCourse17: ExtraCourse = {
             "Scarification (nicking the coat) triggers germination in tough seeds.",
             "Do not overwater — seeds need oxygen as much as moisture.",
             "Surface-sow tiny seeds; bury large seeds at 2× their diameter.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Utah State Extension - Starting Vegetable Seeds Indoors: III. Germination",
+              url: "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-germination",
+              note: "Soil temperature targets (65-75 F for most crops) and the moisture-air-light conditions seeds need to break.",
+            },
+            {
+              label: "UMN Extension - Starting Seeds Indoors",
+              url: "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-minnesota/starting-seeds-indoors",
+              note: "The full indoor seed-starting routine - media, light, watering and when to pot up.",
+            },
           ],
         },
         {
@@ -260,6 +292,22 @@ export const extraCourse17: ExtraCourse = {
           text: "The best time to take cuttings is early morning when the plant is fully turgid (hydrated). A dehydrated cutting has already lost the water it needs to initiate root growth.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Purdue HO-37-W - New Plants From Cuttings",
+              url: "https://www.purdue.edu/hla/sites/yardandgarden/extpub/new-plants-from-cuttings-text-only/",
+              note: "Stem, leaf and leaf-bud cutting methods with the node and humidity requirements that decide rooting success.",
+            },
+            {
+              label: "WSU Extension - Propagating Shrubs, Vines, and Trees from Stem Cuttings",
+              url: "https://pubs.extension.wsu.edu/product/propagating-deciduous-and-evergreen-shrubs-trees-vines-with-stem-cuttings/",
+              note: "Softwood, semi-hardwood and hardwood stages - when to take each type and how to handle it.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Cuttings and division",
           passPercent: 60,
@@ -353,6 +401,22 @@ export const extraCourse17: ExtraCourse = {
           type: "note",
           tone: "info",
           text: "Grafting is not possible across unrelated plant families. Tomatoes can be grafted to other Solanaceae. Apple to pear works. Apple to citrus does not. Compatibility follows taxonomic family lines.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Mississippi State Extension - Basic Grafting Techniques",
+              url: "https://extension.msstate.edu/publications/basic-grafting-techniques",
+              note: "The cambium-to-cambium join: tools, cuts and aftercare for plants that cannot be copied by cuttings.",
+            },
+            {
+              label: "Oklahoma State Extension - Propagating Fruit Trees by Budding",
+              url: "https://extension.okstate.edu/fact-sheets/propagating-fruit-trees-by-budding",
+              note: "Step-by-step bud grafting - preparing stock, inserting the bud chip and wrapping the graft.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -450,6 +514,22 @@ export const extraCourse17: ExtraCourse = {
           caption: "IoT-based nursery environment monitoring.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Penn State Extension - Potting Media and Plant Propagation",
+              url: "https://extension.psu.edu/potting-media-and-plant-propagation/",
+              note: "Why soilless mixes beat field soil for propagation - drainage, disease avoidance and seedling support.",
+            },
+            {
+              label: "University of Maryland Extension - Growing Media (Potting Soil) for Containers",
+              url: "https://extension.umd.edu/resource/growing-media-potting-soil-containers",
+              note: "Mix options and the physical properties that make a propagation or container media work.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Nursery management",
           passPercent: 60,
@@ -543,6 +623,22 @@ export const extraCourse17: ExtraCourse = {
           type: "note",
           tone: "warn",
           text: "Never transplant root-bound plants without loosening the root ball. Circling roots will continue to grow in a circle, strangling the plant. Gently tease apart the outer roots before planting.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "MSU Extension - Hardening Off Vegetable Transplants Is Easy",
+              url: "https://www.canr.msu.edu/news/hardening-off-vegetable-transplants-is-easy",
+              note: "Start 7-10 days before the frost-free date: the exposure ladder from shade to full sun.",
+            },
+            {
+              label: "Nebraska Extension in Lancaster County - Hardening Off Transplants",
+              url: "https://lancaster.unl.edu/hardening-transplants/",
+              note: "Why cell walls thicken and how gradual exposure turns soft seedlings into field-ready plants.",
+            },
+          ],
         },
         {
           type: "quiz",

@@ -70,6 +70,22 @@ export const extraCourse19: ExtraCourse = {
           text: "colony-anatomy\n[queen]    1 per colony · 1,500–2,000 eggs/day · queen pheromone\n[workers]  female · 40,000–60,000 at peak · rotate 5 roles by age\n[drones]    male · mate in flight · evicted in autumn\n\nworker-role-timeline\n[day 1–3]    cell cleaners\n[day 4–12]   nurse bees (larvae feeding)\n[day 12–18]  wax producers & comb builders\n[day 18–21]  guard bees\n[day 21+]    foragers (nectar, pollen, water, propolis)",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Mississippi State Extension - Beginning Beekeeping in Mississippi",
+              url: "https://extension.msstate.edu/publications/beginning-beekeeping-mississippi",
+              note: "The colony as a superorganism - queen, workers and drones - plus the Langstroth frame-and-beespace design.",
+            },
+            {
+              label: "Missouri Extension G7600 - Beekeeping Tips for Beginners",
+              url: "https://extension.missouri.edu/publications/g7600",
+              note: "What a beginner hive needs and how the parts of the hive work together.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Hive roles",
           passPercent: 60,
@@ -163,6 +179,17 @@ export const extraCourse19: ExtraCourse = {
           type: "note",
           tone: "warn",
           text: "Never place hives where the entrance faces north (no morning sun) or where afternoon sun hits the entrance directly in hot climates — overheated colonies will abscond. Water within 500m is essential; bees need up to 500 litres of water daily in hot weather for cooling.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UGA Extension - A Beginner's Guide to Successful Beekeeping",
+              url: "https://fieldreport.caes.uga.edu/beginners-guide-to-beekeeping/",
+              note: "Hive components, protective gear, smokers and tools - the full equipment list for a first season.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -260,6 +287,17 @@ export const extraCourse19: ExtraCourse = {
           text: "If you find no eggs at the 7-day inspection, the queen may have been rejected or failed to mate. Requeen immediately — a colony without a laying queen cannot survive. Purchase a mated queen and install her in a cage.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "NC State Extension - Installing a New Package of Bees",
+              url: "https://entomology.ces.ncsu.edu/news/installing-a-new-package-of-bees-heres-a-new-tip-to-improve-acceptance/",
+              note: "Package versus nucleus colony, shaking in, queen acceptance and the first feeding weeks.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Colony establishment",
           passPercent: 60,
@@ -353,6 +391,17 @@ export const extraCourse19: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=6NX7k5H2Ong",
           caption: "Drone-based pest monitoring in fields.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Penn State Extension - Honey Bee Management Throughout the Seasons",
+              url: "https://extension.psu.edu/honey-bee-management-throughout-the-seasons/",
+              note: "The year-round calendar: space management, swarm prevention and feeding through the seasons.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -450,6 +499,22 @@ export const extraCourse19: ExtraCourse = {
           text: "Crystallised honey is not spoiled — it is a natural process where glucose separates from water. To reliquify, place the jar in warm water (not boiling) at 40–45°C. Never microwave honey — it destroys enzymes and alters flavour.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Oklahoma State Extension - Beekeeping: Honey Harvest Methods, Costs and Breakeven Calculations",
+              url: "https://extension.okstate.edu/fact-sheets/beekeeping-honey-harvest-methods-costs-and-breakeven-calculations",
+              note: "Harvest only capped frames - moisture and fermentation risk - plus the economics of extraction choices.",
+            },
+            {
+              label: "Honey Moisture Reduction and Its Quality (open-access review)",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6133847/",
+              note: "The science of honey moisture and gentle processing - what heat does to quality.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Harvesting honey",
           passPercent: 60,
@@ -543,6 +608,22 @@ export const extraCourse19: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=BWYZChKHTkg",
           caption: "Using AI to identify plant diseases and pests.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UNH Extension - What the Grower Should Expect in Colonies Rented for Pollination",
+              url: "https://extension.unh.edu/resource/what-grower-should-expect-colonies-rented-pollination",
+              note: "Stocking rates per crop (apples, blueberries, almonds) and what a rental agreement should specify.",
+            },
+            {
+              label: "SARE - Managing Alternative Pollinators: Pollination Costs and Benefits",
+              url: "https://www.sare.org/publications/managing-alternative-pollinators/chapter-one-the-business-of-pollination/pollination-costs-and-benefits-almonds/",
+              note: "Real per-hive returns and the colony economics behind pollination as a revenue line.",
+            },
+          ],
         },
         {
           type: "quiz",
