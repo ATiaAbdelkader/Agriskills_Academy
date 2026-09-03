@@ -24,6 +24,12 @@ export const extraCourse60: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Plant Disease & Pest Identification",
+      objectives: [
+        "Remember — describe the identification problem and its stakes.",
+        "Understand — explain how visual patterns distinguish diseases and pests.",
+        "Apply — describe the symptoms a detection system must recognise.",
+        "Evaluate — judge the limits of visual-only identification.",
+      ],
       content: [
         { type: "paragraph", text: "Crop diseases and pests cause 20-40% of global crop losses annually—approximately $220 billion in destroyed produce. The FAO estimates that if farmers could detect diseases one week earlier, 30-50% of those losses would be preventable. AI-powered identification systems can now achieve this early-detection window by analyzing images from smartphones, drones, or fixed cameras." },
         { type: "paragraph", text: "The Pathogen Landscape: Four categories of crop threats dominate globally. Fungal pathogens account for 70-80% of all plant diseases (late blight caused the Irish Potato Famine of 1845 and still destroys $6 billion of potatoes annually). Bacterial diseases (15-20%) produce water-soaked lesions and systemic wilts. Viral infections (5-10%) cause mosaic patterns and stunting with no chemical cure—only vector management. Physiological disorders (nutrient deficiencies, salt stress, water stress) mimic disease symptoms but require fundamentally different management." },
@@ -43,6 +49,12 @@ export const extraCourse60: ExtraCourse = {
     },
     {
       title: "Image Data Collection & Dataset Building",
+      objectives: [
+        "Remember — list the steps of building an image dataset.",
+        "Understand — explain how diversity and labelling quality set model performance.",
+        "Apply — collect and label field images for a disease class.",
+        "Analyze — spot bias and class imbalance in a dataset.",
+      ],
       content: [
         { type: "paragraph", text: "The quality and diversity of your training data determines the ceiling of model performance. A model trained only on clean laboratory images from PlantVillage will fail on real farms. This module covers how to build production-quality agricultural image datasets from scratch." },
         { type: "paragraph", text: "Image Sources and Trade-offs: (1) Smartphone field photography—lowest cost, highest variety, but inconsistent quality; target 10-50 megapixels, consistent 2-3 meter distance from leaf. (2) Research datasets—PlantVillage (54,306 images, 38 classes, 14 crops), PlantDoc (2,598 images, 27 classes), Rice Disease Dataset (5,812 images)—useful for pre-training but lack field diversity. (3) Citizen science submissions—scale to thousands of images but require expert verification of labels. (4) Macro photography—essential for small pests (aphids, mites, thrips) at 10-50× magnification. (5) Drone hyperspectral—captures canopy-level disease stress 7-14 days before visible symptoms using NDVI and other indices." },
@@ -63,6 +75,12 @@ export const extraCourse60: ExtraCourse = {
     },
     {
       title: "Deep Learning Models for Classification",
+      objectives: [
+        "Remember — name the model families used for image classification.",
+        "Understand — explain how training, augmentation, and transfer learning work.",
+        "Apply — train and evaluate a classifier on a plant image dataset.",
+        "Analyze — read a confusion matrix and fix its worst class.",
+      ],
       content: [
         { type: "paragraph", text: "Classification models answer the question 'What disease or pest is this?' This module covers the architecture choices, transfer learning strategies, and training techniques that determine whether your model achieves 85% or 99% accuracy." },
         { type: "paragraph", text: "CNN Architecture Evolution: The field progressed from AlexNet (2012, 8 layers, 60M params, ImageNet breakthrough) through VGG (2014, 19 layers, 138M params—simple but heavy) and GoogLeNet (2014, 22 layers, inception modules) to ResNet (2015, 152 layers, skip connections solving vanishing gradients). EfficientNet (2019) introduced compound scaling—balancing depth, width, and input resolution together. For agricultural disease detection, EfficientNet-B3/B4 offer the best accuracy-parameter tradeoff: 92-94% top-1 on ImageNet with only 12-19M parameters versus ResNet-152's 60M." },
@@ -83,6 +101,12 @@ export const extraCourse60: ExtraCourse = {
     },
     {
       title: "Object Detection for Pests & Lesions",
+      objectives: [
+        "Remember — define object detection and contrast it with classification.",
+        "Understand — explain how bounding boxes localise lesions and insects.",
+        "Apply — run a detection model and assess its outputs.",
+        "Analyze — evaluate detection precision and recall in field conditions.",
+      ],
       content: [
         { type: "paragraph", text: "Classification tells you what disease is present; object detection tells you where each individual pest or lesion is located and how many there are. This spatial information is critical for severity assessment, pest population counting, and precision treatment application." },
         { type: "paragraph", text: "Detection Architecture Families: Two-stage detectors (Faster R-CNN, Cascade R-CNN) first propose regions of interest, then classify each region. They achieve the highest accuracy (45-50 mAP on COCO) but run at 5-15 FPS. One-stage detectors (YOLOv8, YOLOv9, SSD, RetinaNet) predict bounding boxes and classes in a single pass, achieving 37-45 mAP at 30-120 FPS. Anchor-free detectors (FCOS, CenterNet, RT-DETR) eliminate predefined anchor boxes, reducing hyperparameters and simplifying training. For field deployment, YOLOv8-nano/micro provides the best speed-accuracy tradeoff: 37.3 mAP at 120+ FPS on edge GPUs." },
@@ -103,6 +127,12 @@ export const extraCourse60: ExtraCourse = {
     },
     {
       title: "Mobile & Edge Deployment",
+      objectives: [
+        "Remember — list the deployment options for field diagnostics.",
+        "Understand — explain how model size and speed trade against accuracy.",
+        "Apply — deploy a model to a mobile or edge device.",
+        "Evaluate — judge offline versus cloud diagnosis for field use.",
+      ],
       content: [
         { type: "paragraph", text: "A model that achieves 99% accuracy in the lab but cannot run on a farmer's $200 smartphone is useless. This module covers the complete pipeline from trained model to field-deployable application, covering optimization, conversion, and mobile application architecture." },
         { type: "paragraph", text: "Model Optimization Techniques: Quantization reduces numerical precision—FP32 (32-bit float) → FP16 (half the size, <1% accuracy loss) → INT8 (quarter the size, 1-3% accuracy loss). For agricultural disease models, INT8 quantization of EfficientNet-B3 reduces model from 48MB to 12MB while maintaining 96-98% of FP32 accuracy. Pruning removes redundant weights—structured pruning (remove entire channels/filters) achieves 30-50% parameter reduction with <2% accuracy loss; unstructured pruning achieves 70-90% sparsity but requires sparse inference support. Knowledge distillation trains a small 'student' model (MobileNetV3, 5.4M params) to mimic a large 'teacher' (EfficientNet-B4, 19M params), achieving 95% of teacher accuracy at 28% of the model size." },
@@ -123,6 +153,12 @@ export const extraCourse60: ExtraCourse = {
     },
     {
       title: "Integrated Pest Management with AI",
+      objectives: [
+        "Remember — describe how AI detection feeds IPM decisions.",
+        "Understand — explain how counts and thresholds turn detections into actions.",
+        "Apply — design a scout-and-verify workflow with AI alerts.",
+        "Create — build an IPM plan where AI triggers targeted human verification.",
+      ],
       content: [
         { type: "paragraph", text: "Computer vision is a powerful tool, but it achieves maximum impact only when integrated into a complete Integrated Pest Management (IPM) system. IPM combines biological, cultural, mechanical, and chemical controls in an economically and environmentally rational framework—and AI enhances every stage." },
         { type: "paragraph", text: "The IPM Pyramid: Prevention forms the foundation (crop rotation, resistant varieties, sanitation, optimal planting dates). Monitoring is the next level—AI-powered scouting replaces or augments manual scouting, detecting problems 7-14 days earlier. Threshold-based decision-making ensures treatments are applied only when economically justified. Control actions follow a strict hierarchy: biological control first (beneficial insects, biopesticides), cultural/mechanical controls second (trap crops, row covers), and targeted chemical control as a last resort." },

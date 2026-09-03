@@ -30,6 +30,12 @@ export const extraCourse51: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Seaweed Farming",
+      objectives: [
+        "Remember — describe seaweed farming and the main cultivated species.",
+        "Understand — explain why seaweed needs no land, fresh water, or fertiliser.",
+        "Apply — assess a coastline or site for seaweed suitability.",
+        "Evaluate — judge the environmental claims made for seaweed farming.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -54,6 +60,12 @@ export const extraCourse51: ExtraCourse = {
     },
     {
       title: "Cultivation Techniques",
+      objectives: [
+        "Remember — list the main cultivation methods: line, raft, and net.",
+        "Understand — explain how species and water depth set the cultivation method.",
+        "Apply — plan a cultivation cycle from seeding to harvest.",
+        "Analyze — troubleshoot fouling, grazing, and detachment losses.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -78,6 +90,12 @@ export const extraCourse51: ExtraCourse = {
     },
     {
       title: "Harvesting & Processing",
+      objectives: [
+        "Remember — describe harvest timing and handling for seaweed.",
+        "Understand — explain how drying and processing set product quality.",
+        "Apply — harvest, dry, and grade seaweed to market specification.",
+        "Evaluate — choose between food, feed, and extract product paths.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -102,6 +120,12 @@ export const extraCourse51: ExtraCourse = {
     },
     {
       title: "Microalgae Cultivation",
+      objectives: [
+        "Remember — define microalgae and list the main cultivated strains.",
+        "Understand — explain the difference between open ponds and photobioreactors.",
+        "Apply — manage a culture for light, nutrients, and harvest.",
+        "Analyze — diagnose a culture crash from its colour and oxygen signs.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -126,6 +150,12 @@ export const extraCourse51: ExtraCourse = {
     },
     {
       title: "Business & Marketing",
+      objectives: [
+        "Remember — list the market segments for seaweed products.",
+        "Understand — explain the cost structure of a seaweed operation.",
+        "Apply — build a unit-economics model for a chosen product.",
+        "Create — design a market entry plan for a seaweed product.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -150,6 +180,12 @@ export const extraCourse51: ExtraCourse = {
     },
     {
       title: "Environmental Impact & Sustainability",
+      objectives: [
+        "Remember — list the environmental benefits and risks of seaweed farming.",
+        "Understand — explain how seaweed farms affect local water and ecosystems.",
+        "Apply — plan a farm to maximise benefits and minimise risks.",
+        "Evaluate — judge the carbon and nutrient-credit claims of seaweed farming.",
+      ],
       content: [
         {
           type: "paragraph",

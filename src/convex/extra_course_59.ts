@@ -24,6 +24,12 @@ export const extraCourse59: ExtraCourse = {
   modules: [
     {
       title: "Fundamentals of Agricultural Irrigation",
+      objectives: [
+        "Remember — describe irrigation systems and their efficiency measures.",
+        "Understand — explain how crop water demand is estimated.",
+        "Apply — compute a water budget for a field.",
+        "Evaluate — judge which irrigation losses matter most on a farm.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -120,6 +126,12 @@ ET₀ Calculation (Simplified Penman-Monteith):
     },
     {
       title: "IoT Sensors for Water Management",
+      objectives: [
+        "Remember — list the sensors used for soil and water monitoring.",
+        "Understand — explain what each sensor measures and its accuracy limits.",
+        "Apply — install and calibrate soil moisture sensors.",
+        "Analyze — interpret sensor readings against soil reality.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -211,6 +223,12 @@ Power Budget (Solar Sensor Node):
     },
     {
       title: "AI Algorithms for Irrigation Scheduling",
+      objectives: [
+        "Remember — name the AI approaches used for irrigation scheduling.",
+        "Understand — explain how models learn from soil, weather, and crop data.",
+        "Apply — set up a model-driven schedule with guardrails.",
+        "Evaluate — judge when to trust an AI schedule over a manual one.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -318,6 +336,12 @@ Performance Comparison (100-acre corn, 5-year average):
     },
     {
       title: "Variable Rate Irrigation Systems",
+      objectives: [
+        "Remember — define variable rate irrigation.",
+        "Understand — explain how maps and controllers vary water across zones.",
+        "Apply — build a zone application map from soil and sensor data.",
+        "Evaluate — judge the water and energy savings of variable rate irrigation.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -419,6 +443,12 @@ Catch Can Test Protocol:
     },
     {
       title: "Water Quality Monitoring with AI",
+      objectives: [
+        "Remember — list the water quality parameters relevant to irrigation.",
+        "Understand — explain how poor water quality harms soil and crop.",
+        "Apply — monitor and respond to salinity, pH, and clogging risk.",
+        "Analyze — interpret a water test and choose the right treatment.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -504,6 +534,12 @@ Water Quality Sensor Budget:
     },
     {
       title: "System Integration & Water Conservation",
+      objectives: [
+        "Remember — list the components of an integrated smart irrigation system.",
+        "Understand — explain how data flows from field to decision.",
+        "Apply — design an integrated system with fail-safes.",
+        "Create — draft a water conservation plan with measurable targets.",
+      ],
       content: [
         {
           type: "paragraph",

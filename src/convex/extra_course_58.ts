@@ -24,6 +24,12 @@ export const extraCourse58: ExtraCourse = {
   modules: [
     {
       title: "Foundations of Yield Prediction",
+      objectives: [
+        "Remember — define yield prediction and its uses.",
+        "Understand — explain why yield is hard to predict: weather, soil, and management interact.",
+        "Apply — state the data needed for a yield model.",
+        "Evaluate — judge the accuracy claims of yield models.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -108,6 +114,12 @@ Metrics Interpretation Guide:
     },
     {
       title: "Weather Data & Climate Features",
+      objectives: [
+        "Remember — list the weather features that drive yield.",
+        "Understand — explain how growing degree days and stress indices capture weather effects.",
+        "Apply — engineer weather features from daily climate records.",
+        "Analyze — identify the weather window that matters most for a crop.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -221,6 +233,12 @@ Feature Importance for Corn Yield Prediction:
     },
     {
       title: "Soil Data & Field Characteristics",
+      objectives: [
+        "Remember — list the soil properties used in yield models.",
+        "Understand — explain how soil and terrain modulate weather effects.",
+        "Apply — prepare soil and terrain features for a model.",
+        "Analyze — interpret which soil features explain yield variation.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -323,6 +341,12 @@ EC Survey Cost-Benefit:
     },
     {
       title: "Remote Sensing Features for Yield Models",
+      objectives: [
+        "Remember — describe the remote sensing inputs to yield models.",
+        "Understand — explain how vegetation indices track crop development.",
+        "Apply — compute seasonal index summaries for model input.",
+        "Evaluate — judge when remote sensing adds predictive value.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -425,6 +449,12 @@ Remote Sensing Feature Engineering Pipeline:
     },
     {
       title: "Building ML Yield Prediction Models",
+      objectives: [
+        "Remember — list the model families used for yield prediction.",
+        "Understand — explain how validation prevents overconfident yield forecasts.",
+        "Apply — train and validate a simple yield model on real data.",
+        "Analyze — read error metrics and feature importance.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -543,6 +573,12 @@ Deployment Checklist:
     },
     {
       title: "Advanced Techniques & Real-World Deployment",
+      objectives: [
+        "Remember — list the advanced approaches: ensembles, deep learning, and hybrids.",
+        "Understand — explain how forecast updates improve through the season.",
+        "Apply — design a deployment that updates forecasts as the season unfolds.",
+        "Create — propose a yield forecasting service with its uncertainty communicated.",
+      ],
       content: [
         {
           type: "paragraph",

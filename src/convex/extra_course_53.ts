@@ -30,6 +30,12 @@ export const extraCourse53: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Rabbit Farming",
+      objectives: [
+        "Remember — describe rabbit production systems and their outputs.",
+        "Understand — explain why rabbits are efficient converters of feed.",
+        "Apply — assess the fit of rabbit farming to a farm and market.",
+        "Evaluate — judge the claims made about rabbit farming profitability.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -54,6 +60,12 @@ export const extraCourse53: ExtraCourse = {
     },
     {
       title: "Housing & Equipment",
+      objectives: [
+        "Remember — list the housing types: cages, hutches, and colony systems.",
+        "Understand — explain how ventilation, space, and hygiene interact.",
+        "Apply — set up housing with correct space per rabbit class.",
+        "Analyze — diagnose health and behaviour problems from housing faults.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -78,6 +90,12 @@ export const extraCourse53: ExtraCourse = {
     },
     {
       title: "Breeding & Reproduction",
+      objectives: [
+        "Remember — describe rabbit reproduction and doe management.",
+        "Understand — explain the breeding cycle from kindling to rebreeding.",
+        "Apply — manage a breeding schedule with correct nest and kindling care.",
+        "Analyze — troubleshoot low conception and kit mortality.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -102,6 +120,12 @@ export const extraCourse53: ExtraCourse = {
     },
     {
       title: "Feeding & Nutrition",
+      objectives: [
+        "Remember — list the nutrient needs of each rabbit class.",
+        "Understand — explain the role of fibre in rabbit digestion.",
+        "Apply — feed correct amounts of forage, pellets, and water.",
+        "Analyze — diagnose digestive upsets and their feed causes.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -126,6 +150,12 @@ export const extraCourse53: ExtraCourse = {
     },
     {
       title: "Health & Disease Management",
+      objectives: [
+        "Remember — list the main rabbit diseases and their signs.",
+        "Understand — explain how biosecurity prevents herd outbreaks.",
+        "Apply — run a health routine: inspection, vaccination, and quarantine.",
+        "Evaluate — judge when to treat versus cull a sick animal.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -150,6 +180,12 @@ export const extraCourse53: ExtraCourse = {
     },
     {
       title: "Harvesting & Marketing",
+      objectives: [
+        "Remember — describe the humane slaughter and processing steps for rabbits.",
+        "Understand — explain the quality and hygiene standards for rabbit meat.",
+        "Apply — process and present a product to market standard.",
+        "Create — design a marketing plan for meat, breeding stock, or manure.",
+      ],
       content: [
         {
           type: "paragraph",

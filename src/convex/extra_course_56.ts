@@ -30,6 +30,12 @@ export const extraCourse56: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Dairy Processing",
+      objectives: [
+        "Remember — describe the dairy value chain from farm to consumer.",
+        "Understand — explain why milk is processed rather than sold raw.",
+        "Apply — map the products and processes of a small dairy.",
+        "Evaluate — judge the market opportunity for value-added dairy.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -149,6 +155,12 @@ Startup Cost Scenarios:
     },
     {
       title: "Milk Science & Pasteurization",
+      objectives: [
+        "Remember — describe milk composition and its components.",
+        "Understand — explain how pasteurisation kills pathogens while preserving quality.",
+        "Apply — run a pasteurisation cycle with correct time and temperature.",
+        "Analyze — troubleshoot shelf-life and quality problems from milk handling.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -257,6 +269,12 @@ Batch Pasteurization Protocol:
     },
     {
       title: "Cheese Making",
+      objectives: [
+        "Remember — list the main cheese types and their processes.",
+        "Understand — explain how cultures, rennet, and cutting set cheese character.",
+        "Apply — make a fresh and a pressed cheese with correct steps.",
+        "Analyze — diagnose defects in curd, texture, or flavour.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -359,6 +377,12 @@ Aging Room Requirements:
     },
     {
       title: "Yogurt & Fermented Products",
+      objectives: [
+        "Remember — describe the fermentation behind yogurt and related products.",
+        "Understand — explain how cultures, temperature, and milk solids set yogurt quality.",
+        "Apply — produce yogurt with correct incubation and cooling.",
+        "Analyze — troubleshoot thin, sour, or lumpy yogurt.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -475,6 +499,12 @@ Kefir vs Yogurt Comparison:
     },
     {
       title: "Butter, Ice Cream & Value-Added",
+      objectives: [
+        "Remember — list the value-added dairy products a small plant can make.",
+        "Understand — explain how fat handling differs between butter and ice cream.",
+        "Apply — churn butter or freeze ice cream to a consistent standard.",
+        "Evaluate — choose value-added products by equipment and margin.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -576,6 +606,12 @@ Revenue per Product Line (50L cream/week):
     },
     {
       title: "Quality Control & Food Safety",
+      objectives: [
+        "Remember — list the critical control points in dairy processing.",
+        "Understand — explain how hygiene, temperature, and testing prevent dairy risk.",
+        "Apply — run cleaning and testing routines to food-safety standard.",
+        "Evaluate — judge a plant’s readiness for inspection or certification.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -676,6 +712,12 @@ Disposal Decision Tree:
     },
     {
       title: "Dairy Business & Marketing",
+      objectives: [
+        "Remember — list the dairy market channels and their requirements.",
+        "Understand — explain the cost structure and margins of dairy products.",
+        "Apply — build a simple product cost and pricing model.",
+        "Create — design a market plan for a small dairy line.",
+      ],
       content: [
         {
           type: "paragraph",

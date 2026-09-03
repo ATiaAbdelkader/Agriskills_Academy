@@ -30,6 +30,12 @@ export const extraCourse55: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Beekeeping",
+      objectives: [
+        "Remember — describe the hive and the roles of the three castes.",
+        "Understand — explain how bees produce honey, wax, and other products.",
+        "Apply — assess the inputs needed to start an apiary.",
+        "Evaluate — judge the claims made about beekeeping profitability.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -146,6 +152,12 @@ Beekeeping Calendar (Temperate Climate):
     },
     {
       title: "Hive Management",
+      objectives: [
+        "Remember — list the seasonal tasks of hive management.",
+        "Understand — explain how inspection, feeding, and swarm control keep colonies strong.",
+        "Apply — run an inspection and record colony condition.",
+        "Analyze — diagnose a weak or failing colony from its frames and behaviour.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -251,6 +263,12 @@ Swarm Prevention Signs:
     },
     {
       title: "Honey Production & Harvesting",
+      objectives: [
+        "Remember — describe the steps from capped frames to bottled honey.",
+        "Understand — explain how moisture, temperature, and hygiene set honey quality.",
+        "Apply — harvest and process honey while protecting its quality.",
+        "Evaluate — judge honey quality by moisture, colour, and taste.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -357,6 +375,12 @@ Quality Checkpoints:
     },
     {
       title: "Bee Products & Apitherapy",
+      objectives: [
+        "Remember — list the hive products: honey, pollen, propolis, royal jelly, and venom.",
+        "Understand — explain the evidence behind apitherapy claims.",
+        "Apply — harvest and prepare a secondary hive product safely.",
+        "Evaluate — separate evidence-based uses of bee products from marketing claims.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -462,6 +486,12 @@ Diversified Bee Revenue (50 hives):
     },
     {
       title: "Pollination Services",
+      objectives: [
+        "Remember — define pollination services and their value to crops.",
+        "Understand — explain how hive strength and placement decide pollination success.",
+        "Apply — plan hive numbers and placement for a crop.",
+        "Evaluate — judge fair contract terms between grower and beekeeper.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -573,6 +603,12 @@ Hive Placement Guide:
     },
     {
       title: "Business & Marketing Bee Products",
+      objectives: [
+        "Remember — list the revenue streams of a bee business.",
+        "Understand — explain how quality, grading, and branding set honey prices.",
+        "Apply — price products with full production cost and margin.",
+        "Create — design a marketing plan for honey and hive products.",
+      ],
       content: [
         {
           type: "paragraph",

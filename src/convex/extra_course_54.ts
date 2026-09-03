@@ -30,6 +30,12 @@ export const extraCourse54: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Poultry Farming",
+      objectives: [
+        "Remember — describe the main poultry enterprises: layers, broilers, and dual purpose.",
+        "Understand — explain the production cycle of egg and meat flocks.",
+        "Apply — choose a poultry enterprise for a market and scale.",
+        "Evaluate — judge the welfare and economic trade-offs of production systems.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -128,6 +134,12 @@ Revenue Projection (50 hens, pasture-raised):
     },
     {
       title: "Housing & Infrastructure",
+      objectives: [
+        "Remember — list the housing systems for layers and broilers.",
+        "Understand — explain how ventilation, light, and space drive flock performance.",
+        "Apply — set up housing with correct stocking and environment.",
+        "Analyze — diagnose poor performance from housing and climate causes.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -237,6 +249,12 @@ Predator-Proofing Checklist:
     },
     {
       title: "Nutrition & Feeding",
+      objectives: [
+        "Remember — state the nutrient needs of layers and broilers at each stage.",
+        "Understand — explain how feed form and formulation affect performance.",
+        "Apply — feed a flock to a program with correct quantities.",
+        "Analyze — troubleshoot egg or growth problems from feed quality.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -335,6 +353,12 @@ FCR Comparison:
     },
     {
       title: "Egg Production & Quality",
+      objectives: [
+        "Remember — describe the egg production curve and grading standards.",
+        "Understand — explain the factors that set egg size, shell, and interior quality.",
+        "Apply — manage the flock for peak production and egg quality.",
+        "Evaluate — judge egg quality and choose between grading and markets.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -441,6 +465,12 @@ Egg Economics (50 hens):
     },
     {
       title: "Health & Disease Management",
+      objectives: [
+        "Remember — list the main poultry diseases and their signs.",
+        "Understand — explain how biosecurity, vaccination, and hygiene prevent disease.",
+        "Apply — run a biosecurity and vaccination program.",
+        "Analyze — respond to a flock health problem with a systematic check.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -561,6 +591,12 @@ Emergency Kit Checklist:
     },
     {
       title: "Business & Marketing",
+      objectives: [
+        "Remember — list the poultry revenue streams: eggs, meat, and manure.",
+        "Understand — explain the cost structure of an egg or broiler enterprise.",
+        "Apply — build a simple flock budget with feed as the main cost.",
+        "Create — design a marketing plan for direct or wholesale sales.",
+      ],
       content: [
         {
           type: "paragraph",

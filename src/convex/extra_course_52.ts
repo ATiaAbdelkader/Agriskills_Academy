@@ -30,6 +30,12 @@ export const extraCourse52: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Heliculture",
+      objectives: [
+        "Remember — describe snail farming and the main commercial species.",
+        "Understand — explain the market demand for escargot and snail products.",
+        "Apply — assess whether heliculture fits a site and a market.",
+        "Evaluate — judge the profitability claims commonly made about snail farming.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -54,6 +60,12 @@ export const extraCourse52: ExtraCourse = {
     },
     {
       title: "Housing & Environment",
+      objectives: [
+        "Remember — list the housing options: pens, greenhouses, and indoor units.",
+        "Understand — explain how temperature, humidity, and soil set snail health.",
+        "Apply — set up a snail enclosure with correct substrate and shade.",
+        "Analyze — diagnose the causes of mortality in an enclosure.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -78,6 +90,12 @@ export const extraCourse52: ExtraCourse = {
     },
     {
       title: "Breeding & Hatchery",
+      objectives: [
+        "Remember — describe snail reproduction and egg laying.",
+        "Understand — explain why controlled breeding improves productivity.",
+        "Apply — run a breeding cycle with correct soil and moisture for egg deposition.",
+        "Evaluate — judge when to buy breeders versus rear your own.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -102,6 +120,12 @@ export const extraCourse52: ExtraCourse = {
     },
     {
       title: "Feeding & Nutrition",
+      objectives: [
+        "Remember — list the foods snails eat at each stage.",
+        "Understand — explain how calcium and moisture drive shell and growth.",
+        "Apply — feed a balanced diet with correct calcium supplementation.",
+        "Analyze — diagnose slow growth and shell defects from feeding causes.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -126,6 +150,12 @@ export const extraCourse52: ExtraCourse = {
     },
     {
       title: "Harvesting & Processing",
+      objectives: [
+        "Remember — describe when and how to harvest snails.",
+        "Understand — explain the purging and fasting steps before processing.",
+        "Apply — purge, clean, and process snails to food standard.",
+        "Evaluate — choose between live, frozen, and prepared markets.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -150,6 +180,12 @@ export const extraCourse52: ExtraCourse = {
     },
     {
       title: "Business & Marketing",
+      objectives: [
+        "Remember — list the snail product market channels.",
+        "Understand — explain the cost drivers of a heliculture operation.",
+        "Apply — build a simple production and revenue model.",
+        "Create — design a market plan for live or processed snails.",
+      ],
       content: [
         {
           type: "paragraph",

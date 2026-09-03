@@ -24,6 +24,12 @@ export const extraCourse57: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Crop Monitoring Technologies",
+      objectives: [
+        "Remember — list the technologies used to monitor crops at scale.",
+        "Understand — explain what each technology measures and its limits.",
+        "Apply — match a monitoring tool to a farm question.",
+        "Evaluate — judge which monitoring investments pay back first.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -112,6 +118,12 @@ ROI Calculator (500 acres):
     },
     {
       title: "Satellite Imagery & Remote Sensing",
+      objectives: [
+        "Remember — explain the resolution trade-offs of satellite imagery.",
+        "Understand — describe how vegetation indices are computed and used.",
+        "Apply — obtain and interpret a vegetation index map for a field.",
+        "Analyze — spot cloud, shadow, and calibration artefacts in imagery.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -222,6 +234,12 @@ Google Earth Engine Getting Started:
     },
     {
       title: "Drone-Based Monitoring Systems",
+      objectives: [
+        "Remember — list the drone sensors used for crop monitoring.",
+        "Understand — explain how flight planning affects image quality and coverage.",
+        "Apply — plan and fly a monitoring mission and process its data.",
+        "Evaluate — compare drone versus satellite monitoring for cost and detail.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -333,6 +351,12 @@ Regulatory Checklist (US — Part 107):
     },
     {
       title: "Computer Vision for Crop Health Analysis",
+      objectives: [
+        "Remember — define the computer vision tasks used on crop images.",
+        "Understand — explain how models detect stress, disease, and weeds.",
+        "Apply — run a trained model on field images and interpret its outputs.",
+        "Analyze — diagnose false positives and negatives in detection results.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -437,6 +461,12 @@ Augmentation Impact:
     },
     {
       title: "Time-Series Analytics & Anomaly Detection",
+      objectives: [
+        "Remember — describe how time series reveal field trends.",
+        "Understand — explain how anomaly detection flags unexpected changes.",
+        "Apply — read a vegetation time series and identify an anomaly.",
+        "Evaluate — judge when an anomaly warrants a field visit.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -549,6 +579,12 @@ Time Investment by Method:
     },
     {
       title: "Decision Support Systems & Field Deployment",
+      objectives: [
+        "Remember — list the components of a crop monitoring decision system.",
+        "Understand — explain how alerts and maps become field actions.",
+        "Apply — design an alert workflow from satellite to scout.",
+        "Create — build a season monitoring plan that ends in verified action.",
+      ],
       content: [
         {
           type: "paragraph",
