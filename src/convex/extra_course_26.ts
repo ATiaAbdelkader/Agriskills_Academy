@@ -215,7 +215,7 @@ export const extraCourse26: ExtraCourse = {
         },
         {
           type: "paragraph",
-          text: "Auto-steer systems use RTK GPS to guide tractors along precise paths with sub-inch重复性 (repeatability). The benefits are threefold: (1) Overlap reduction — automated guidance prevents double-application of seed, fertilizer, and chemicals on headlands and previously covered areas, saving 5-10% on inputs; (2) Operator fatigue reduction — the driver monitors systems instead of steering, enabling longer productive hours; (3) Controlled traffic farming — confining wheel tracks to permanent lanes reduces soil compaction across 80-90% of the field, improving root growth, water infiltration, and yields by 5-10%.",
+          text: "Auto-steer systems use RTK GPS to guide tractors along precise paths with sub-inch repeatability. The benefits are threefold: (1) Overlap reduction — automated guidance prevents double-application of seed, fertilizer, and chemicals on headlands and previously covered areas, saving 5-10% on inputs; (2) Operator fatigue reduction — the driver monitors systems instead of steering, enabling longer productive hours; (3) Controlled traffic farming — confining wheel tracks to permanent lanes reduces soil compaction across 80-90% of the field, improving root growth, water infiltration, and yields by 5-10%.",
         },
         {
           type: "video",

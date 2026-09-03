@@ -25,6 +25,12 @@ export const extraCourse16: ExtraCourse = {
   modules: [
     {
       title: "Principles of garden design",
+      objectives: [
+        "Remember — recall the core design principles: unity, balance, rhythm, and focal point.",
+        "Understand — explain how form, line, and scale shape a garden’s feel.",
+        "Apply — sketch a layout that applies two design principles to a real site.",
+        "Evaluate — critique a garden plan for balance and flow.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -114,6 +120,12 @@ export const extraCourse16: ExtraCourse = {
     },
     {
       title: "Site analysis and sun mapping",
+      objectives: [
+        "Remember — list the site factors to record before designing.",
+        "Understand — explain why sun, wind, and drainage determine what can grow where.",
+        "Apply — produce a sun map for a site across a season.",
+        "Analyze — place shade-tolerant and sun-loving crops from the sun map.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -203,6 +215,12 @@ export const extraCourse16: ExtraCourse = {
     },
     {
       title: "Bed shapes, sizes, and raised bed construction",
+      objectives: [
+        "Remember — state the maximum practical bed width and the reason for it.",
+        "Understand — explain how bed height, soil mix, and drainage interact.",
+        "Apply — size and lay out beds for comfortable reach and access.",
+        "Create — plan a raised bed system with materials, dimensions, and soil volume for a site.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -292,6 +310,12 @@ export const extraCourse16: ExtraCourse = {
     },
     {
       title: "Companion planting and spatial planning",
+      objectives: [
+        "Remember — give examples of beneficial companion plant pairings.",
+        "Understand — explain the mechanisms: pest confusion, nutrient sharing, and trap crops.",
+        "Apply — arrange plants in guilds that support each other.",
+        "Evaluate — judge which companion claims are evidence-based rather than folklore.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -381,6 +405,12 @@ export const extraCourse16: ExtraCourse = {
     },
     {
       title: "Pathways, irrigation layout, and infrastructure",
+      objectives: [
+        "Remember — list the infrastructure elements of a productive garden.",
+        "Understand — explain how path width and surface affect access and maintenance.",
+        "Apply — lay out paths and irrigation zones that match the bed design.",
+        "Create — design a water-efficient irrigation layout with zones by crop need.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -470,6 +500,12 @@ export const extraCourse16: ExtraCourse = {
     },
     {
       title: "Seasonal planning and crop succession",
+      objectives: [
+        "Remember — define succession planting and its purpose.",
+        "Understand — explain how day length and temperature set the season calendar.",
+        "Apply — build a succession plan that keeps beds productive across the seasons.",
+        "Create — design a year-round cropping calendar for a real site.",
+      ],
       content: [
         {
           type: "paragraph",

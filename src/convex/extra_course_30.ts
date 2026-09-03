@@ -481,7 +481,7 @@ export const extraCourse30: ExtraCourse = {
         },
         {
           type: "paragraph",
-          text: "Sensor placement strategies include: (1) Grid-based — uniform spacing (e.g., 1 sensor per 0.5 hectare) provides systematic coverage but may over-sample uniform areas; (2) Zone-based — divide the field into management zones based on soil type, topography, or historical yield maps, then place 1-2 sensors per zone (more efficient); (3) Targeted — place sensors at known problem areas (low spots, sandy patches,盐碱 areas) for maximum information value; (4) Stratified random — combine zone delineation with random placement within zones for statistical validity. The optimal approach for most farms is zone-based with 1 sensor per management zone, totaling 5-15 sensors per 10-hectare field.",
+          text: "Sensor placement strategies include: (1) Grid-based — uniform spacing (e.g., 1 sensor per 0.5 hectare) provides systematic coverage but may over-sample uniform areas; (2) Zone-based — divide the field into management zones based on soil type, topography, or historical yield maps, then place 1-2 sensors per zone (more efficient); (3) Targeted — place sensors at known problem areas (low spots, sandy patches, saline-alkali areas) for maximum information value; (4) Stratified random — combine zone delineation with random placement within zones for statistical validity. The optimal approach for most farms is zone-based with 1 sensor per management zone, totaling 5-15 sensors per 10-hectare field.",
         },
         {
           type: "paragraph",

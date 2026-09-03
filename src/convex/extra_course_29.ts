@@ -264,7 +264,7 @@ export const extraCourse29: ExtraCourse = {
                 "GMO genes escape into the atmosphere",
                 "Transgenes can move to wild relatives through pollen, potentially creating herbicide-resistant weeds",
                 "GMO genes degrade in soil",
-                "Gene flow only happens in实验室",
+                "Gene flow only happens in laboratories",
               ],
               answerIndex: 1,
             },

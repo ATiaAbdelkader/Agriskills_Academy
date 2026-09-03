@@ -25,6 +25,12 @@ export const extraCourse18: ExtraCourse = {
   modules: [
     {
       title: "Why composting matters",
+      objectives: [
+        "Remember — list the benefits of compost for soil and budget.",
+        "Understand — explain the economics of compost versus synthetic fertilizer.",
+        "Apply — estimate the compost needed for an area from soil goals.",
+        "Evaluate — judge when buying compost beats making it.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -114,6 +120,12 @@ export const extraCourse18: ExtraCourse = {
     },
     {
       title: "Hot composting: the fast method",
+      objectives: [
+        "Remember — state the recipe targets: C:N near 30:1 and moisture at 50–60%.",
+        "Understand — explain why heat, turning, and pile size drive decomposition speed.",
+        "Apply — build and manage a hot pile through its temperature curve.",
+        "Analyze — troubleshoot cold, smelly, or wet piles from their symptoms.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -203,6 +215,12 @@ export const extraCourse18: ExtraCourse = {
     },
     {
       title: "Vermicomposting and bokashi",
+      objectives: [
+        "Remember — state the operating needs of red wiggler worms.",
+        "Understand — explain how bokashi fermentation differs from aerobic composting.",
+        "Apply — set up a worm bin or bokashi bucket for a household waste stream.",
+        "Evaluate — choose between hot, worm, and bokashi systems for a given waste type.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -292,6 +310,12 @@ export const extraCourse18: ExtraCourse = {
     },
     {
       title: "Soil testing and interpretation",
+      objectives: [
+        "Remember — list the core results on a soil test: pH, organic matter, NPK, and CEC.",
+        "Understand — explain why pH and organic matter control nutrient availability.",
+        "Apply — interpret a soil report and translate it into amendment actions.",
+        "Analyze — diagnose a deficiency that is really a pH or organic matter problem.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -328,10 +352,10 @@ export const extraCourse18: ExtraCourse = {
         {
           type: "note",
           tone: "warn",
-          text: "A soil test without proper sampling is useless. Take 10–15 sub-samples from across the area, mix them, and send 200g of the混合. A single sample from one spot does not represent the whole field.",
+          text: "A soil test without proper sampling is useless. Take 10–15 sub-samples from across the area, mix them, and send 200 g of the mixed sample. A single sample from one spot does not represent the whole field.",
         },
         {
-          "type": "quiz",
+          type: "quiz",
           title: "Soil testing",
           passPercent: 60,
           questions: [
@@ -381,6 +405,12 @@ export const extraCourse18: ExtraCourse = {
     },
     {
       title: "Organic amendments: lime, gypsum, and rock minerals",
+      objectives: [
+        "Remember — state what lime, gypsum, and rock phosphate each add to soil.",
+        "Understand — explain why gypsum corrects calcium without shifting pH.",
+        "Apply — choose an amendment from a soil test result and set an application rate.",
+        "Evaluate — judge when over-amending does more harm than good.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -470,6 +500,12 @@ export const extraCourse18: ExtraCourse = {
     },
     {
       title: "Compost application rates and timing",
+      objectives: [
+        "Remember — recall the standard application depths for maintenance and degraded soil.",
+        "Understand — explain how timing and method, top-dressing versus incorporation, change results.",
+        "Apply — compute compost volume and weight for an area and target depth.",
+        "Create — build an annual compost application plan for the operation.",
+      ],
       content: [
         {
           type: "paragraph",

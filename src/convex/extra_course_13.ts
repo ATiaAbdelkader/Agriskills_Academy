@@ -25,6 +25,12 @@ export const extraCourse13: ExtraCourse = {
   modules: [
     {
       title: "What agribusiness really is",
+      objectives: [
+        "Remember — define agribusiness and name its main segments.",
+        "Understand — explain how farming connects to input supply, processing, and distribution.",
+        "Apply — map a farm’s activities onto the agribusiness segments.",
+        "Evaluate — judge where in the chain an operation captures or loses value.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -114,6 +120,12 @@ export const extraCourse13: ExtraCourse = {
     },
     {
       title: "The value chain",
+      objectives: [
+        "Remember — list the links in a typical agri-food value chain.",
+        "Understand — explain how value and margin accumulate at each link.",
+        "Apply — trace one product from seed to shelf and find where costs concentrate.",
+        "Analyze — identify the links where a small producer has real leverage.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -202,6 +214,12 @@ export const extraCourse13: ExtraCourse = {
     },
     {
       title: "Markets, customers & pricing",
+      objectives: [
+        "Remember — distinguish the main market channels open to producers.",
+        "Understand — explain how channel choice sets price, volume, and quality demands.",
+        "Apply — compare two channels for one product using net price per unit.",
+        "Evaluate — judge which channel fits a given farm’s scale and risk tolerance.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -291,6 +309,12 @@ export const extraCourse13: ExtraCourse = {
     },
     {
       title: "The farm as a business",
+      objectives: [
+        "Remember — list the core business functions a farm must run.",
+        "Understand — explain the difference between revenue, margin, and profit.",
+        "Apply — calculate the gross margin of one enterprise from real numbers.",
+        "Analyze — find which enterprise or cost line drives overall profitability.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -380,6 +404,12 @@ export const extraCourse13: ExtraCourse = {
     },
     {
       title: "Risk & resilience",
+      objectives: [
+        "Remember — name the main risk categories in farming.",
+        "Understand — explain how price, weather, and biological risks interact.",
+        "Apply — build a simple risk register with likelihood and impact ratings.",
+        "Create — design mitigation actions for the top risks: diversification, contracts, insurance.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -469,6 +499,12 @@ export const extraCourse13: ExtraCourse = {
     },
     {
       title: "Growth, finance & partnerships",
+      objectives: [
+        "Remember — list the common financing options for farm growth.",
+        "Understand — explain the trade-off between debt, equity, and partnership.",
+        "Apply — compare financing options for an expansion using their cost of capital.",
+        "Evaluate — judge when growth is worth the added financial risk.",
+      ],
       content: [
         {
           type: "paragraph",

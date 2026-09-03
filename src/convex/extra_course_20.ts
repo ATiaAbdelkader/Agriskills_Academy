@@ -25,6 +25,12 @@ export const extraCourse20: ExtraCourse = {
   modules: [
     {
       title: "The post-harvest chain",
+      objectives: [
+        "Remember — list the steps between harvest and sale.",
+        "Understand — explain why every hour between field and cooling costs quality.",
+        "Apply — map a crop’s journey and identify the loss points.",
+        "Evaluate — judge where in the chain the biggest value is lost on a given farm.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -114,6 +120,12 @@ export const extraCourse20: ExtraCourse = {
     },
     {
       title: "Cooling methods and cold chain",
+      objectives: [
+        "Remember — name the main cooling methods: room, forced-air, hydro, and vacuum.",
+        "Understand — explain why field heat must be removed rapidly and evenly.",
+        "Apply — choose a cooling method by crop, scale, and budget and cool to specification.",
+        "Analyze — measure pulp temperature and detect breaks in the cold chain.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -203,6 +215,12 @@ export const extraCourse20: ExtraCourse = {
     },
     {
       title: "Curing and preparation for storage",
+      objectives: [
+        "Remember — define curing and list the crops that need it.",
+        "Understand — explain how curing heals skin and sets storage life.",
+        "Apply — run a curing regime at the correct temperature and humidity for a crop.",
+        "Evaluate — judge when a crop is cured and ready for long-term storage.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -292,6 +310,12 @@ export const extraCourse20: ExtraCourse = {
     },
     {
       title: "Packaging for protection and marketing",
+      objectives: [
+        "Remember — list the functions of packaging: protect, breathe, display, and unitize.",
+        "Understand — explain how ventilation and stacking interact inside boxes.",
+        "Apply — select packaging that fits the market channel and the crop’s respiration rate.",
+        "Analyze — diagnose bruising or condensation damage caused by packaging choices.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -381,6 +405,12 @@ export const extraCourse20: ExtraCourse = {
     },
     {
       title: "Storage systems and pest management",
+      objectives: [
+        "Remember — state the storage climate needs for key crops: temperature, humidity, and airflow.",
+        "Understand — explain how temperature and humidity control spoilage and pest cycles.",
+        "Apply — monitor a store and respond to a rising temperature reading or pest sign.",
+        "Create — design an integrated storage and pest-monitoring routine for a facility.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -470,6 +500,12 @@ export const extraCourse20: ExtraCourse = {
     },
     {
       title: "Market preparation and value addition",
+      objectives: [
+        "Remember — list the market preparation steps: grade, size, clean, and label.",
+        "Understand — explain how grading and presentation lift price more than volume.",
+        "Apply — grade and pack a batch to a buyer’s specification.",
+        "Evaluate — compare selling raw versus value-added and choose the better margin path.",
+      ],
       content: [
         {
           type: "paragraph",

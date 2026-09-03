@@ -91,7 +91,7 @@ export const extraCourse23: ExtraCourse = {
               question: "A farmer saves seed from an F1 hybrid tomato. What should they expect?",
               options: [
                 "Identical fruit to the parent plant",
-                "Improved产量 (yield) from natural selection",
+                "Improved yield from natural selection",
                 "Unpredictable offspring that may not resemble the parent",
                 "Sterile plants that produce no fruit",
               ],
@@ -317,7 +317,7 @@ export const extraCourse23: ExtraCourse = {
         },
         {
           type: "paragraph",
-          text: "Micronutrients — Iron, Manganese, Zinc, Copper, Boron, Molybdenum, Chlorine, and Nickel — are needed in tiny quantities but are just as essential. Boron deficiency causes hollow stems in brassicas. Iron deficiency creates interveinal yellowing in new leaves. Zinc is critical for enzyme function and is often deficient in high-pH soils. The key principle is Liebig's Law of the Minimum: plant growth is limited by the scarcest nutrient, not the most abundant. A field with abundant N-P-K but缺 boron will still show boron deficiency symptoms.",
+          text: "Micronutrients — Iron, Manganese, Zinc, Copper, Boron, Molybdenum, Chlorine, and Nickel — are needed in tiny quantities but are just as essential. Boron deficiency causes hollow stems in brassicas. Iron deficiency creates interveinal yellowing in new leaves. Zinc is critical for enzyme function and is often deficient in high-pH soils. The key principle is Liebig's Law of the Minimum: plant growth is limited by the scarcest nutrient, not the most abundant. A field with abundant N-P-K but lacking boron will still show boron deficiency symptoms.",
         },
         {
           type: "code",

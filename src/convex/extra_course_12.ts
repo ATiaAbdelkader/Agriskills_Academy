@@ -25,6 +25,12 @@ export const extraCourse12: ExtraCourse = {
   modules: [
     {
       title: "Why biology comes first",
+      objectives: [
+        "Remember — name the main groups of soil organisms and their jobs.",
+        "Understand — explain how a living soil delivers nutrients without synthetic inputs.",
+        "Apply — assess whether a soil biology is thriving from visible and measurable clues.",
+        "Evaluate — judge when poor yields are a biology problem rather than a chemistry problem.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -109,6 +115,12 @@ export const extraCourse12: ExtraCourse = {
     },
     {
       title: "Making compost that works",
+      objectives: [
+        "Remember — recall the four ingredients of a working pile: carbon, nitrogen, water, and oxygen.",
+        "Understand — explain why the C:N ratio and pile size drive compost temperature.",
+        "Apply — build and turn a pile to hold 55–65°C for the required period.",
+        "Analyze — troubleshoot a cold, smelly, or stalled pile from its symptoms.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -182,6 +194,12 @@ export const extraCourse12: ExtraCourse = {
     },
     {
       title: "Using compost well",
+      objectives: [
+        "Remember — list the ways compost can be applied to soil.",
+        "Understand — explain why timing and rate change with soil condition and crop.",
+        "Apply — match an application method and rate to a specific bed and crop.",
+        "Evaluate — compare compost versus fertilizer economics for a given field.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -260,6 +278,12 @@ export const extraCourse12: ExtraCourse = {
     },
     {
       title: "Choosing & planting cover crops",
+      objectives: [
+        "Remember — name the main cover crop families and their functions.",
+        "Understand — explain how roots, residue, and nitrogen fixation improve soil.",
+        "Apply — select and plant a cover crop mix for a specific gap in the rotation.",
+        "Analyze — match cover choice to the following cash crop and its weed pressure.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -349,6 +373,12 @@ export const extraCourse12: ExtraCourse = {
     },
     {
       title: "The rotation effect",
+      objectives: [
+        "Remember — state what a rotation is and its main purposes.",
+        "Understand — explain how alternating plant families breaks pest, disease, and weed cycles.",
+        "Apply — build a three-to-four-year rotation that sequences cover crops between cash crops.",
+        "Create — design a rotation plan for a real set of crops and fields.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -432,6 +462,12 @@ export const extraCourse12: ExtraCourse = {
     },
     {
       title: "Measuring progress",
+      objectives: [
+        "Remember — list the simple tests that track soil biology change over time.",
+        "Understand — explain why earthworms, aggregate stability, and organic matter are leading indicators.",
+        "Apply — run a season-by-season measurement routine for worms, infiltration, and organic matter.",
+        "Evaluate — read two years of trend data and judge whether the system is improving.",
+      ],
       content: [
         {
           type: "paragraph",

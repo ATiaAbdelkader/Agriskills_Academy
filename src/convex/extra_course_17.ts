@@ -25,6 +25,12 @@ export const extraCourse17: ExtraCourse = {
   modules: [
     {
       title: "Propagation methods overview",
+      objectives: [
+        "Remember — list the main propagation methods: seed, cuttings, division, and grafting.",
+        "Understand — explain the trade-offs between sexual and vegetative propagation.",
+        "Apply — select a method for a given species and production goal.",
+        "Evaluate — judge when clonal uniformity matters more than seed cost.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -114,6 +120,12 @@ export const extraCourse17: ExtraCourse = {
     },
     {
       title: "Seed starting and germination",
+      objectives: [
+        "Remember — state the germination requirements: moisture, temperature, oxygen, and light.",
+        "Understand — explain why some seeds need pre-treatment such as scarification or stratification.",
+        "Apply — run a germination test and calculate the germination percentage.",
+        "Analyze — troubleshoot poor germination from medium, depth, or watering errors.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -125,7 +137,7 @@ export const extraCourse17: ExtraCourse = {
         },
         {
           type: "paragraph",
-          text: "The pre-soaking technique works wonders for hard-coated seeds. Beans, peas, and morning glory have seed coats so tough that water penetration is the limiting factor. Soaking these in room-temperature water for 12–24 hours软化 the coat and triggers imbibition (water absorption) — the first step of germination. Some seeds (like lupins) benefit from scarification: lightly nicking the seed coat with sandpaper or a file to create a water entry point. Pre-treatment can cut germination time from weeks to days.",
+          text: "The pre-soaking technique works wonders for hard-coated seeds. Beans, peas, and morning glory have seed coats so tough that water penetration is the limiting factor. Soaking these in room-temperature water for 12–24 hours softens the coat and triggers imbibition (water absorption) — the first step of germination. Some seeds (like lupins) benefit from scarification: lightly nicking the seed coat with sandpaper or a file to create a water entry point. Pre-treatment can cut germination time from weeks to days.",
         },
         {
           type: "code",
@@ -203,6 +215,12 @@ export const extraCourse17: ExtraCourse = {
     },
     {
       title: "Vegetative propagation: cuttings and division",
+      objectives: [
+        "Remember — name the cutting types: softwood, semi-ripe, and hardwood.",
+        "Understand — explain why humidity and sanitation decide cutting success.",
+        "Apply — prepare and stick a batch of cuttings with correct wounding and hormone use.",
+        "Evaluate — judge which species are easier to root and why.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -292,6 +310,12 @@ export const extraCourse17: ExtraCourse = {
     },
     {
       title: "Grafting techniques and rootstock selection",
+      objectives: [
+        "Remember — list the common graft types: whip, cleft, and bud.",
+        "Understand — explain why rootstock choice changes vigor, disease resistance, and yield.",
+        "Apply — perform a whip-and-tongue or cleft graft with aligned cambium layers.",
+        "Analyze — diagnose a failed graft: misalignment, drying out, or infection.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -381,6 +405,12 @@ export const extraCourse17: ExtraCourse = {
     },
     {
       title: "Nursery setup and growing media",
+      objectives: [
+        "Remember — list the core nursery infrastructure: propagation bench, mist, and media.",
+        "Understand — explain what makes a propagation medium: aeration, drainage, and sterility.",
+        "Apply — mix and fill a propagation medium for a given crop.",
+        "Create — plan a small nursery layout with capacity and workflow in mind.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -470,6 +500,12 @@ export const extraCourse17: ExtraCourse = {
     },
     {
       title: "Hardening off and transplanting",
+      objectives: [
+        "Remember — define hardening off and its purpose.",
+        "Understand — explain why an abrupt change of environment shocks young plants.",
+        "Apply — run a gradual hardening-off schedule before field planting.",
+        "Evaluate — judge whether a plant is ready to transplant based on its history and condition.",
+      ],
       content: [
         {
           type: "paragraph",

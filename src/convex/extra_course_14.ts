@@ -25,6 +25,12 @@ export const extraCourse14: ExtraCourse = {
   modules: [
     {
       title: "Why the canvas works",
+      objectives: [
+        "Remember — name the nine building blocks of the Business Model Canvas.",
+        "Understand — explain why a one-page canvas beats a long business plan in the early stages.",
+        "Apply — sketch the nine blocks for a familiar farm example.",
+        "Evaluate — judge which block is weakest in an example business.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -114,6 +120,12 @@ export const extraCourse14: ExtraCourse = {
     },
     {
       title: "Customer segments & value propositions",
+      objectives: [
+        "Remember — define customer segment and value proposition.",
+        "Understand — explain the fit between what buyers need and what a farm offers.",
+        "Apply — write a value proposition for a specific customer segment.",
+        "Analyze — compare two segments and choose which one to serve first.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -203,6 +215,12 @@ export const extraCourse14: ExtraCourse = {
     },
     {
       title: "Channels & customer relationships",
+      objectives: [
+        "Remember — list the channel types: direct, wholesale, retail, and digital.",
+        "Understand — explain how channels shape margin and customer contact.",
+        "Apply — pick channels that fit a product’s perishability and volume.",
+        "Evaluate — decide how much relationship investment each segment justifies.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -292,6 +310,12 @@ export const extraCourse14: ExtraCourse = {
     },
     {
       title: "Revenue streams & cost structure",
+      objectives: [
+        "Remember — distinguish fixed, variable, and one-off costs.",
+        "Understand — explain how revenue streams map onto cost structure for breakeven.",
+        "Apply — compute the breakeven volume for a given price and cost scenario.",
+        "Analyze — find which cost block most threatens profitability.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -381,6 +405,12 @@ export const extraCourse14: ExtraCourse = {
     },
     {
       title: "Key resources, activities & partners",
+      objectives: [
+        "Remember — name the key resources and activities of a farm business.",
+        "Understand — explain why partners such as suppliers, buyers, and services matter.",
+        "Apply — list the resources and partnerships a planned venture requires.",
+        "Create — draft a full canvas for a new farm venture from scratch.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -474,6 +504,12 @@ export const extraCourse14: ExtraCourse = {
     },
     {
       title: "Filling & validating your canvas",
+      objectives: [
+        "Remember — recall the order in which the canvas blocks should be validated.",
+        "Understand — explain why assumptions must be tested before investment.",
+        "Apply — design small tests such as interviews and pilot sales for the riskiest assumptions.",
+        "Evaluate — revise a canvas based on what a market test revealed.",
+      ],
       content: [
         {
           type: "paragraph",

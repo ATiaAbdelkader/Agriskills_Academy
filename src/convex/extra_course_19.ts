@@ -25,6 +25,12 @@ export const extraCourse19: ExtraCourse = {
   modules: [
     {
       title: "The hive and its inhabitants",
+      objectives: [
+        "Remember — name the three castes of honey bees and their roles.",
+        "Understand — explain the division of labour and the brood cycle inside the hive.",
+        "Apply — identify queen, worker, and drone cells during an inspection.",
+        "Analyze — interpret frame patterns to judge colony strength and health.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -114,6 +120,12 @@ export const extraCourse19: ExtraCourse = {
     },
     {
       title: "Equipment and hive setup",
+      objectives: [
+        "Remember — list the parts of a hive and the essential protective gear.",
+        "Understand — explain how hive components respect bee space and enable management.",
+        "Apply — assemble and site a hive correctly: level, aspect, and clear flight path.",
+        "Evaluate — choose equipment for a given climate and management style.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -203,6 +215,12 @@ export const extraCourse19: ExtraCourse = {
     },
     {
       title: "Installing a package and establishing a colony",
+      objectives: [
+        "Remember — state the steps for installing a package or nucleus colony.",
+        "Understand — explain what a new colony needs in its first weeks.",
+        "Apply — install a package and feed the colony until comb is drawn.",
+        "Analyze — diagnose queen acceptance problems and take corrective action.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -292,6 +310,12 @@ export const extraCourse19: ExtraCourse = {
     },
     {
       title: "Seasonal management and swarm prevention",
+      objectives: [
+        "Remember — recall the seasonal calendar of hive work.",
+        "Understand — explain why crowding and brood-nest dynamics trigger swarming.",
+        "Apply — inspect colonies and add supers or make splits at the right triggers.",
+        "Create — build a swarm-prevention plan for the season.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -381,6 +405,12 @@ export const extraCourse19: ExtraCourse = {
     },
     {
       title: "Honey extraction and processing",
+      objectives: [
+        "Remember — list the steps from frame to jar.",
+        "Understand — explain why temperature, moisture, and cleanliness set honey quality.",
+        "Apply — extract, filter, and settle honey while keeping moisture below specification.",
+        "Evaluate — judge honey readiness for harvest from capped frames and moisture readings.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -470,6 +500,12 @@ export const extraCourse19: ExtraCourse = {
     },
     {
       title: "Pollination services and farm contracts",
+      objectives: [
+        "Remember — define pollination service and its value to crops.",
+        "Understand — explain what makes a contract fair for both grower and beekeeper.",
+        "Apply — size hive numbers to a crop’s pollination demand and plan hive placement.",
+        "Create — draft a pollination contract with timing, colony strength, and payment terms.",
+      ],
       content: [
         {
           type: "paragraph",

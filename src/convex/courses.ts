@@ -1955,6 +1955,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "CEC & holding capacity",
+        objectives: [
+          "Remember — recall what CEC measures and the units a lab reports it in.",
+          "Understand — explain how clay type and organic matter set a soil's holding capacity.",
+          "Apply — rank two soils by how often they need re-fertilizing using their CEC values.",
+          "Evaluate — judge when a low-CEC soil needs split applications rather than one big dose.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -2011,6 +2017,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Reading macronutrients",
+        objectives: [
+          "Remember — list the primary macronutrients and the units used on a typical report.",
+          "Understand — explain what the index or ppm band for P and K really tells you.",
+          "Apply — read an N-P-K panel and spot which nutrient is limiting first.",
+          "Analyze — compare last season's report to this one and identify the trend direction.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -2070,6 +2082,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Building the plan in three passes",
+        objectives: [
+          "Remember — name the three passes used to build a fertility plan.",
+          "Understand — explain why pH and structure corrections come before nutrient top-ups.",
+          "Apply — draft a season plan that sequences lime, base fertilizer, and top-dressing.",
+          "Create — turn a completed soil report into a written plan with rates, timing, and triggers.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -2129,6 +2147,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Logging & defensible decisions",
+        objectives: [
+          "Remember — state what must be logged for every fertilizer decision.",
+          "Understand — explain why the log, not the memory, is what defends a decision later.",
+          "Apply — record an application event with product, rate, date, and field.",
+          "Evaluate — audit a season of logs and judge which decisions had real evidence behind them.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -2198,6 +2222,12 @@ const seedCatalog: SeedCourse[] = [
     modules: [
       {
         title: "Why routine beats response",
+        objectives: [
+          "Remember — recall the core difference between routine scouting and crisis response.",
+          "Understand — explain why problems caught early cost less to control.",
+          "Apply — schedule a weekly scouting slot that protects the routine from busy weeks.",
+          "Evaluate — judge a past pest outbreak and identify which early sign was missed.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -2257,6 +2287,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "The weekly loop",
+        objectives: [
+          "Remember — list the steps of the weekly scouting loop in order.",
+          "Understand — explain what each step contributes to a reliable decision.",
+          "Apply — run the loop on one real field and record a clean result.",
+          "Analyze — spot which step of the loop broke down when an infestation slipped through.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -2313,6 +2349,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Where and how to sample",
+        objectives: [
+          "Remember — recall the standard W or zig-zag walking pattern for fields.",
+          "Understand — explain why sampling points are chosen away from edges and headlands.",
+          "Apply — mark a sampling route for a given field shape and crop stage.",
+          "Analyze — compare samples from two zones and decide whether to treat them separately.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -2372,6 +2414,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Counting without guessing",
+        objectives: [
+          "Remember — state the difference between presence and a counted population.",
+          "Understand — explain why counts beat gut feel for threshold decisions.",
+          "Apply — count a fixed sample unit (plant, leaf, trap) and convert it to a per-area number.",
+          "Evaluate — judge whether a count is trustworthy enough to act on.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -2428,6 +2476,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Economic thresholds",
+        objectives: [
+          "Remember — define economic threshold in one sentence.",
+          "Understand — explain how control cost and crop value set the threshold level.",
+          "Apply — compare a field count against its threshold and recommend action or no action.",
+          "Evaluate — weigh whether spraying below threshold pays when pest pressure is rising fast.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -2484,6 +2538,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Your scouting log as evidence",
+        objectives: [
+          "Remember — list the fields a complete scouting log entry should include.",
+          "Understand — explain how consistent logs become evidence for future decisions.",
+          "Apply — write a log entry that another scout could read and act on.",
+          "Create — build a season-long log that shows trends and supports your spray record.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -2548,6 +2608,12 @@ const seedCatalog: SeedCourse[] = [
     modules: [
       {
         title: "Measure, apply, log",
+        objectives: [
+          "Remember — recall the three-part cycle that governs irrigation decisions.",
+          "Understand — explain why logging matters as much as measuring.",
+          "Apply — measure soil moisture, apply water, and record the event in one session.",
+          "Evaluate — review a week of records and judge whether applications matched need.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -2602,6 +2668,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Matching application to need",
+        objectives: [
+          "Remember — state the main signals that tell you a crop needs water.",
+          "Understand — explain why crop stage changes how much water is needed.",
+          "Apply — estimate application depth for a crop at a given stage and soil type.",
+          "Analyze — compare two fields and explain why one needs water before the other.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -2653,6 +2725,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Soil types & water behavior",
+        objectives: [
+          "Remember — name how sand, silt, and clay differ in water holding.",
+          "Understand — explain why available water capacity differs between soil types.",
+          "Apply — estimate how long a soil type can go between irrigations at peak demand.",
+          "Analyze — diagnose a wilting field that still reads wet on the meter.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -2707,6 +2785,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Splitting applications",
+        objectives: [
+          "Remember — define a split application.",
+          "Understand — explain why small frequent doses beat one big dose on sandy soils.",
+          "Apply — split a weekly water allowance into the right number of runs for the soil.",
+          "Evaluate — judge when a single long application is actually better than splits.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -2758,6 +2842,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "The water record",
+        objectives: [
+          "Remember — list the data fields a water record should capture.",
+          "Understand — explain what trends the record reveals across a season.",
+          "Apply — log an irrigation event with depth, duration, and the reason behind it.",
+          "Create — design a season water ledger that supports next year's planning.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -2809,6 +2899,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Seasonal adjustments",
+        objectives: [
+          "Remember — recall how evaporation demand changes from spring to summer.",
+          "Understand — explain why the same crop needs different water in different months.",
+          "Apply — adjust irrigation frequency for a heat spell using forecast demand.",
+          "Evaluate — review last season's record and judge where water was wasted or short.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -2876,6 +2972,12 @@ const seedCatalog: SeedCourse[] = [
     modules: [
       {
         title: "Most failures are skipped checks",
+        objectives: [
+          "Remember — state the most common cause of equipment failure in the field.",
+          "Understand — explain how a skipped pre-start check escalates into a breakdown.",
+          "Apply — follow a pre-start check before first use of the season.",
+          "Evaluate — judge a breakdown story and identify which check would have caught it.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -2930,6 +3032,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "The daily walkaround",
+        objectives: [
+          "Remember — list the items covered in a daily walkaround.",
+          "Understand — explain what each check protects (safety, longevity, or both).",
+          "Apply — run a full walkaround and tick off every item without prompting.",
+          "Analyze — interpret a small leak or odd sound and decide whether to stop work.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -2981,6 +3089,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Weekly checks",
+        objectives: [
+          "Remember — recall which items are checked weekly rather than daily.",
+          "Understand — explain why some wear only shows after hours of use.",
+          "Apply — perform a weekly check on tires, filters, belts, and fluid levels.",
+          "Evaluate — review a maintenance sheet and flag items that are due or overdue.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -3035,6 +3149,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Seasonal service & storage",
+        objectives: [
+          "Remember — list the tasks in an end-of-season service.",
+          "Understand — explain why proper storage prevents first-use failures next season.",
+          "Apply — prepare a machine for storage: clean, protect, and note known issues.",
+          "Create — build a seasonal service calendar for the machines you operate.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -3086,6 +3206,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Safety: guards & never-options",
+        objectives: [
+          "Remember — state the never-options for guards and safety devices.",
+          "Understand — explain why removing a guard is a system failure, not a timesaver.",
+          "Apply — identify missing or damaged guards during a pre-start check.",
+          "Evaluate — respond to a colleague bypassing a safety device and judge the right action.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -3137,6 +3263,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Building the maintenance habit",
+        objectives: [
+          "Remember — recall the habit loop of check, fix, log.",
+          "Understand — explain how small consistent checks beat occasional big services.",
+          "Apply — keep a simple maintenance log across one full season.",
+          "Create — design a maintenance routine that fits your real weekly workload.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -3201,6 +3333,12 @@ const seedCatalog: SeedCourse[] = [
     modules: [
       {
         title: "The crop is won in the field, lost in the shed",
+        objectives: [
+          "Remember — state why post-harvest losses happen even on a perfect crop.",
+          "Understand — explain how field condition at harvest sets the storage risk.",
+          "Apply — assess a harvested lot and rank the risks it carries into storage.",
+          "Evaluate — judge which losses on your farm are field-caused and which are storage-caused.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -3255,6 +3393,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Drying to specification",
+        objectives: [
+          "Remember — recall the target moisture range for the crops you store.",
+          "Understand — explain why moisture above spec heats and spoils grain.",
+          "Apply — take a moisture reading and decide whether the lot is ready to store.",
+          "Analyze — diagnose condensation or hot spots caused by uneven drying.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -3306,6 +3450,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Cleaning & treating the space",
+        objectives: [
+          "Remember — list the steps to prepare a storage space before filling it.",
+          "Understand — explain why cleaning beats treating when it comes to pests.",
+          "Apply — prepare a store: sweep, inspect, seal, and treat only where needed.",
+          "Create — write a pre-season store checklist for your own facility.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -3360,6 +3510,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Monitoring temperature & moisture",
+        objectives: [
+          "Remember — recall how often stored product should be checked in the first weeks.",
+          "Understand — explain why temperature drives most storage spoilage.",
+          "Apply — take and log temperature and moisture readings at the right depth and points.",
+          "Analyze — interpret a rising temperature reading and identify the likely cause.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -3411,6 +3567,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "The first two weeks",
+        objectives: [
+          "Remember — state why the first two weeks are the highest-risk period.",
+          "Understand — explain how settling and residual moisture change the stack.",
+          "Apply — run a first-fortnight monitoring schedule and act on any warning reading.",
+          "Evaluate — judge when a warning reading justifies turning or moving the lot.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -3462,6 +3624,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "The storage routine as a habit",
+        objectives: [
+          "Remember — list the components of a steady-state storage routine.",
+          "Understand — explain why consistent checking beats dramatic interventions.",
+          "Apply — keep a storage log through a full season and spot trends early.",
+          "Create — design a year-round storage routine that fits your workload.",
+        ],
         content: [
           {
             type: "paragraph",

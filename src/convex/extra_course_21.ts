@@ -439,7 +439,7 @@ export const extraCourse21: ExtraCourse = {
               options: [
                 "Run more efficiently",
                 "Destroy its engine in seconds — a $10,000 loss a dipstick check would have prevented",
-                "自动 shut down safely",
+                "Automatically shut down safely",
                 "Nothing — oil pressure is not critical",
               ],
               answerIndex: 1,

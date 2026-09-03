@@ -25,6 +25,12 @@ export const extraCourse11: ExtraCourse = {
   modules: [
     {
       title: "Why grow under cover",
+      objectives: [
+        "Remember — list the main types of protected structures and what each one protects against.",
+        "Understand — explain how a cover changes temperature, light, and humidity compared with open field.",
+        "Apply — choose a structure type for a given crop, climate, and budget.",
+        "Evaluate — judge when the extra cost of a cover is repaid by yield, quality, and season gains.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -109,6 +115,12 @@ export const extraCourse11: ExtraCourse = {
     },
     {
       title: "Temperature & humidity",
+      objectives: [
+        "Remember — state the target day and night temperature ranges for common greenhouse crops.",
+        "Understand — explain how humidity drives disease pressure under cover.",
+        "Apply — use ventilation and heating to hold a target temperature–humidity window.",
+        "Analyze — diagnose why condensation forms on the crop and which diseases follow it.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -187,6 +199,12 @@ export const extraCourse11: ExtraCourse = {
     },
     {
       title: "Water & fertigation",
+      objectives: [
+        "Remember — recall how fertigation differs from plain irrigation.",
+        "Understand — explain why growing media need more frequent feeding than field soil.",
+        "Apply — schedule fertigation events by crop stage and drain percentage.",
+        "Evaluate — interpret EC and pH readings and decide whether to adjust the feed.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -261,6 +279,12 @@ export const extraCourse11: ExtraCourse = {
     },
     {
       title: "Light & season planning",
+      objectives: [
+        "Remember — recall the light-limiting seasons for crops under cover.",
+        "Understand — explain how light levels set the crop calendar under cover.",
+        "Apply — plan a planting calendar that matches crops to the natural light curve.",
+        "Analyze — compare two crops and decide which fits the low-light window best.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -340,6 +364,12 @@ export const extraCourse11: ExtraCourse = {
     },
     {
       title: "Pests & disease under cover",
+      objectives: [
+        "Remember — list the pests and diseases that thrive under cover.",
+        "Understand — explain why an enclosed space accelerates pest build-up.",
+        "Apply — run a weekly scouting and biocontrol routine inside the structure.",
+        "Evaluate — choose between biocontrol and chemical control for a specific outbreak.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -423,6 +453,12 @@ export const extraCourse11: ExtraCourse = {
     },
     {
       title: "Structures & maintenance",
+      objectives: [
+        "Remember — list the structural parts that need seasonal checks.",
+        "Understand — explain how a failing cover or vent undermines climate control.",
+        "Apply — complete a pre-season inspection and fix list for the structure.",
+        "Create — design a seasonal maintenance calendar for the greenhouse.",
+      ],
       content: [
         {
           type: "paragraph",

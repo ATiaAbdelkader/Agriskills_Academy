@@ -25,6 +25,12 @@ export const extraCourse15: ExtraCourse = {
   modules: [
     {
       title: "Projects versus operations",
+      objectives: [
+        "Remember — define a project and its key characteristics.",
+        "Understand — explain how project work differs from routine farm operations.",
+        "Apply — classify farm activities as project or operations work.",
+        "Evaluate — judge whether an initiative should run as a project or a process.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -114,6 +120,12 @@ export const extraCourse15: ExtraCourse = {
     },
     {
       title: "Scope, goals & success criteria",
+      objectives: [
+        "Remember — state the elements of a project charter.",
+        "Understand — explain why measurable success criteria matter on a farm project.",
+        "Apply — write SMART goals and success measures for a farm project.",
+        "Analyze — spot scope-creep risks in a project description.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -203,6 +215,12 @@ export const extraCourse15: ExtraCourse = {
     },
     {
       title: "Planning: time, budget & resources",
+      objectives: [
+        "Remember — list the parts of a project plan.",
+        "Understand — explain how a work breakdown drives the schedule and budget.",
+        "Apply — build a task list with durations, dependencies, and costs.",
+        "Create — produce a milestone schedule with a budget for a real project.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -292,6 +310,12 @@ export const extraCourse15: ExtraCourse = {
     },
     {
       title: "Executing & tracking",
+      objectives: [
+        "Remember — name the core tracking tools: task board, progress report, and log.",
+        "Understand — explain why early variance signals need a fast response.",
+        "Apply — track a project weekly against plan and record deviations.",
+        "Analyze — interpret schedule and budget variance and choose corrective action.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -381,6 +405,12 @@ export const extraCourse15: ExtraCourse = {
     },
     {
       title: "Risk & change management",
+      objectives: [
+        "Remember — define a project risk and a change request.",
+        "Understand — explain why changes should go through control rather than happen informally.",
+        "Apply — log and score risks and route requested changes through a simple approval step.",
+        "Evaluate — judge which risks to accept, mitigate, or avoid.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -470,6 +500,12 @@ export const extraCourse15: ExtraCourse = {
     },
     {
       title: "Closing, handover & lessons",
+      objectives: [
+        "Remember — list the steps to close a project properly.",
+        "Understand — explain why capturing lessons matters for future projects.",
+        "Apply — run a close-out review and handover checklist.",
+        "Create — write lessons learned that improve the next project.",
+      ],
       content: [
         {
           type: "paragraph",

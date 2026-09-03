@@ -355,7 +355,7 @@ export const extraCourse44: ExtraCourse = {
                 "Add more fish",
                 "Add crushed coral or calcium hydroxide to buffer KH and raise pH",
                 "Drain the entire system",
-                "Add chemical pH-up剂",
+                "Add chemical pH-up solution",
               ],
               answerIndex: 1,
             },

@@ -127,7 +127,7 @@ export const extraCourse36: ExtraCourse = {
         },
         {
           type: "paragraph",
-          text: "Key specifications to compare: flight time (20-60 minutes), payload capacity (2-20 kg), camera resolution (multispectral is essential for crop health), GPS accuracy (RTK厘米级精度 for precision agriculture), and spray width (for spraying drones).",
+          text: "Key specifications to compare: flight time (20-60 minutes), payload capacity (2-20 kg), camera resolution (multispectral is essential for crop health), GPS accuracy (RTK centimeter-level accuracy for precision agriculture), and spray width (for spraying drones).",
         },
         {
           type: "paragraph",
