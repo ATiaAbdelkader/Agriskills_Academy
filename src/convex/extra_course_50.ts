@@ -30,6 +30,12 @@ export const extraCourse50: ExtraCourse = {
   modules: [
     {
       title: "Carbon Farming Fundamentals",
+      objectives: [
+        "Remember — define carbon farming and the pools it manages.",
+        "Understand — explain how practices remove or emit carbon.",
+        "Apply — estimate which practices could make a farm a net sink.",
+        "Evaluate — judge the credibility of carbon claims.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -54,6 +60,12 @@ export const extraCourse50: ExtraCourse = {
     },
     {
       title: "Carbon Credit Protocols",
+      objectives: [
+        "Remember — list the main carbon credit protocols for agriculture.",
+        "Understand — explain how protocols set baselines, permanence, and additionality.",
+        "Apply — compare protocols for a given practice and region.",
+        "Evaluate — judge which protocol offers the best price-to-effort ratio.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -78,6 +90,12 @@ export const extraCourse50: ExtraCourse = {
     },
     {
       title: "Measurement & Verification",
+      objectives: [
+        "Remember — describe the methods used to measure soil carbon.",
+        "Understand — explain why sampling design decides credit accuracy.",
+        "Apply — plan a sampling and verification schedule for a project.",
+        "Analyze — interpret a verification report and spot red flags.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -102,6 +120,12 @@ export const extraCourse50: ExtraCourse = {
     },
     {
       title: "Carbon Farming Practices",
+      objectives: [
+        "Remember — list the practices that build soil carbon reliably.",
+        "Understand — explain how practice choice interacts with climate and soils.",
+        "Apply — select practices and estimate sequestration rates for a farm.",
+        "Evaluate — judge which practices persist without constant subsidy.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -126,6 +150,12 @@ export const extraCourse50: ExtraCourse = {
     },
     {
       title: "Building a Carbon Farming Business",
+      objectives: [
+        "Remember — describe how farmers sell carbon credits.",
+        "Understand — explain the roles of aggregators, brokers, and direct buyers.",
+        "Apply — build a simple carbon revenue model with costs included.",
+        "Create — design a go-to-market plan for a farm’s credits.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -150,6 +180,12 @@ export const extraCourse50: ExtraCourse = {
     },
     {
       title: "Future of Carbon Markets",
+      objectives: [
+        "Remember — name the trends shaping carbon markets.",
+        "Understand — explain how digital measurement and compliance markets change prices.",
+        "Apply — assess which trends affect a farm’s carbon strategy.",
+        "Evaluate — judge the long-term credibility of soil carbon credits.",
+      ],
       content: [
         {
           type: "paragraph",

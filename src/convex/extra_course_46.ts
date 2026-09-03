@@ -30,6 +30,12 @@ export const extraCourse46: ExtraCourse = {
   modules: [
     {
       title: "Vertical Farming Fundamentals",
+      objectives: [
+        "Remember — define vertical farming and controlled environment agriculture.",
+        "Understand — explain why vertical farms control every growth input.",
+        "Apply — compare vertical farming with greenhouse and field production.",
+        "Evaluate — judge which crops justify vertical farming economics.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -104,6 +110,12 @@ export const extraCourse46: ExtraCourse = {
     },
     {
       title: "LED Lighting & Energy",
+      objectives: [
+        "Remember — explain the light metrics PPFD, DLI, and spectrum.",
+        "Understand — explain why lighting dominates vertical farm energy cost.",
+        "Apply — size a lighting schedule to deliver a crop’s daily light target.",
+        "Analyze — compute the energy cost per kilogram for a crop.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -178,6 +190,12 @@ export const extraCourse46: ExtraCourse = {
     },
     {
       title: "Hydroponic Systems for Vertical Farms",
+      objectives: [
+        "Remember — list the hydroponic systems used in vertical farms.",
+        "Understand — explain how system choice interacts with crop and automation.",
+        "Apply — select a system for a crop’s root, water, and support needs.",
+        "Evaluate — judge system reliability and its failure risks.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -252,6 +270,12 @@ export const extraCourse46: ExtraCourse = {
     },
     {
       title: "Climate Control & Automation",
+      objectives: [
+        "Remember — list the climate variables controlled in a vertical farm.",
+        "Understand — explain how temperature, humidity, and CO2 interact with lighting.",
+        "Apply — set climate setpoints for a crop stage.",
+        "Analyze — diagnose environmental drift from crop symptoms.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -326,6 +350,12 @@ export const extraCourse46: ExtraCourse = {
     },
     {
       title: "Crop Selection & Production Planning",
+      objectives: [
+        "Remember — list the criteria for choosing vertical farm crops.",
+        "Understand — explain how crop cycle length drives throughput.",
+        "Apply — plan a crop schedule to maximise annual harvests per square metre.",
+        "Create — build a production plan across several crop varieties.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -400,6 +430,12 @@ export const extraCourse46: ExtraCourse = {
     },
     {
       title: "Business & Economics of Vertical Farming",
+      objectives: [
+        "Remember — list the capital and operating costs of a vertical farm.",
+        "Understand — explain why utilisation and yield per square metre decide survival.",
+        "Apply — build a simple financial model with yield, price, and energy.",
+        "Evaluate — judge when a vertical farm can compete with field supply.",
+      ],
       content: [
         {
           type: "paragraph",

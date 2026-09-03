@@ -30,6 +30,12 @@ export const extraCourse44: ExtraCourse = {
   modules: [
     {
       title: "Aquaponics Fundamentals",
+      objectives: [
+        "Remember — define aquaponics and name its three components.",
+        "Understand — explain the nitrogen cycle that links fish and plants.",
+        "Apply — sketch an aquaponic loop with fish, bacteria, and plants.",
+        "Evaluate — judge when aquaponics beats hydroponics or aquaculture alone.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -99,6 +105,12 @@ export const extraCourse44: ExtraCourse = {
     },
     {
       title: "System Design & Construction",
+      objectives: [
+        "Remember — list the main aquaponic system types: media bed, DWC, NFT, and hybrid.",
+        "Understand — explain how biofiltration and solids removal shape system design.",
+        "Apply — size a system: fish biomass, feed rate, and growing area.",
+        "Create — plan a system layout with water flow and fail-safes.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -173,6 +185,12 @@ export const extraCourse44: ExtraCourse = {
     },
     {
       title: "Water Chemistry & Biology",
+      objectives: [
+        "Remember — state the target ranges for pH, ammonia, nitrite, and nitrate.",
+        "Understand — explain how pH balances fish health and nutrient availability.",
+        "Apply — monitor and correct water chemistry safely.",
+        "Analyze — diagnose a system stuck in the nitrogen cycle or holding toxic ammonia.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -247,6 +265,12 @@ export const extraCourse44: ExtraCourse = {
     },
     {
       title: "Fish & Plant Management",
+      objectives: [
+        "Remember — describe the stocking and planting practices in aquaponics.",
+        "Understand — explain how the feed rate sets system productivity.",
+        "Apply — manage stocking density, feeding, and plant nutrition together.",
+        "Analyze — trace a plant deficiency back to the fish side of the system.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -321,6 +345,12 @@ export const extraCourse44: ExtraCourse = {
     },
     {
       title: "Common Problems & Troubleshooting",
+      objectives: [
+        "Remember — list the common failures in aquaponic systems.",
+        "Understand — explain how solids, oxygen, and temperature cascade into failures.",
+        "Apply — run a troubleshooting sequence when plants or fish decline.",
+        "Evaluate — judge which problems are emergencies versus manageable.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -395,6 +425,12 @@ export const extraCourse44: ExtraCourse = {
     },
     {
       title: "Commercial Aquaponics & Business",
+      objectives: [
+        "Remember — list the revenue streams of a commercial aquaponic farm.",
+        "Understand — explain the economics that make aquaponics succeed or fail.",
+        "Apply — build a unit-economics model with fish and crop sales.",
+        "Evaluate — judge the realistic payback of a commercial aquaponics investment.",
+      ],
       content: [
         {
           type: "paragraph",

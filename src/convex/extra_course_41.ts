@@ -29,6 +29,12 @@ export const extraCourse41: ExtraCourse = {
   modules: [
     {
       title: "Irrigation Principles & Water Requirements",
+      objectives: [
+        "Remember — define evapotranspiration and the terms ET0, Kc, and ETc.",
+        "Understand — explain how crop stage and soil type change water demand.",
+        "Apply — compute a daily crop water requirement from ET0 and Kc.",
+        "Analyze — schedule irrigations from allowable depletion and soil available water.",
+      ],
       content: [
         { type: "heading", text: "Understanding Crop Water Needs" },
         {
@@ -123,6 +129,12 @@ export const extraCourse41: ExtraCourse = {
     },
     {
       title: "Drip Irrigation Design",
+      objectives: [
+        "Remember — list the components of a drip system from source to emitter.",
+        "Understand — explain how emitter spacing, flow, and pressure decide uniformity.",
+        "Apply — design a drip block: pipe size, emitter rate, and filtration.",
+        "Evaluate — judge system uniformity from pressure and flow measurements.",
+      ],
       content: [
         { type: "heading", text: "Precision Water Delivery" },
         {
@@ -217,6 +229,12 @@ export const extraCourse41: ExtraCourse = {
     },
     {
       title: "Sprinkler & Micro-Irrigation Systems",
+      objectives: [
+        "Remember — compare sprinkler and micro-sprinkler systems.",
+        "Understand — explain how pressure, spacing, and wind affect distribution.",
+        "Apply — select sprinkler spacing and operating parameters for a crop.",
+        "Analyze — diagnose non-uniform application and fix its cause.",
+      ],
       content: [
         { type: "heading", text: "Overhead and Micro-Sprinkler Solutions" },
         {
@@ -311,6 +329,12 @@ export const extraCourse41: ExtraCourse = {
     },
     {
       title: "Surface Irrigation & Water Harvesting",
+      objectives: [
+        "Remember — describe surface irrigation methods and their layouts.",
+        "Understand — explain how slope, soil, and stream size set basin or furrow design.",
+        "Apply — design a border or furrow system with correct flow and duration.",
+        "Evaluate — judge when surface irrigation efficiency can compete with pressurised systems.",
+      ],
       content: [
         { type: "heading", text: "Traditional Methods & Rainwater Capture" },
         {
@@ -405,6 +429,12 @@ export const extraCourse41: ExtraCourse = {
     },
     {
       title: "Smart Irrigation & Automation",
+      objectives: [
+        "Remember — list the components of an automated irrigation controller.",
+        "Understand — explain how sensors and weather data automate scheduling.",
+        "Apply — configure a controller with soil-moisture or ET triggers.",
+        "Evaluate — judge the reliability of automated decisions versus manual checks.",
+      ],
       content: [
         { type: "heading", text: "Technology-Driven Water Management" },
         {
@@ -492,6 +522,96 @@ export const extraCourse41: ExtraCourse = {
                 "EQIP does not cover irrigation systems",
               ],
               answerIndex: 0,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Pumping, Energy & Whole-System Performance",
+      objectives: [
+        "Remember — list the components that consume energy in an irrigation system.",
+        "Understand — explain how flow and total dynamic head set pump energy cost.",
+        "Apply — compute the energy cost per cubic metre delivered for a system.",
+        "Evaluate — judge where an audit would find the biggest savings on a farm.",
+      ],
+      content: [
+        { type: "heading", text: "Where Irrigation Money Goes" },
+        {
+          type: "paragraph",
+          text: "After labour, energy is usually the largest operating cost of a pumped irrigation scheme — and it is the cost most farmers never measure. Two numbers decide it. Flow is the volume the system must deliver in the peak week, which comes straight from your crop water requirement work. Total dynamic head (TDH) is the total resistance the pump must overcome: the vertical lift from water source to the highest point, plus friction losses in pipes, fittings, and filters, plus the operating pressure required at the emitters. Power needed in kilowatts is roughly flow (litres/second) × TDH (metres) divided by 102 × pump efficiency.",
+        },
+        {
+          type: "paragraph",
+          text: "Friction is the hidden tax. Losses grow with pipe length and with the square of the flow velocity — double the velocity and the friction loss quadruples. That makes undersized pipes the most common silent energy waste in irrigation: a 50 mm pipe pushing 3 L/s loses far more head per metre than a 63 mm pipe doing the same job. Practical rules: keep velocity below about 1.5 m/s in suction lines and 1.8-2.0 m/s in delivery mains, and count filter losses (screen 2-5 m, disc 3-7 m, media 5-10 m) in the head calculation. Match the pump to the system: a pump that runs far from its best-efficiency point wastes 10-30% of the energy it draws, and a single big pump idling to serve a small flow is the classic example.",
+        },
+        {
+          type: "paragraph",
+          text: "The whole-system audit is simple and pays for itself. Measure flow with a flow meter or bucket test, read pressure at the pump and at the far end of the line, and compute energy per cubic metre delivered (kWh/m³) — a useful benchmark for any scheme is roughly 0.2-0.4 kWh/m³ per 30 m of head at good efficiency. Then chase the gaps: a pressure drop between two points that should not exist points to a leak, a worn impeller, or a clogged filter; pressure that is too high at the emitters is wasted energy and causes misting losses. Typical audits find 10-30% savings through pipe upgrades, pump trimming or replacement, filter maintenance, pressure regulation, and pumping during off-peak tariff hours.",
+        },
+        {
+          type: "note",
+          tone: "warn",
+          text: "Never run a pump dry and never throttle a pump by partially closing its delivery valve for long periods — both damage the pump and waste energy. Size the pump to the system, protect it with a pressure switch or variable-speed drive, and log run hours and energy use so a failing pump announces itself on the electricity bill before it fails in the field.",
+        },
+        {
+          type: "code",
+          text: "=== PUMP SIZING QUICK CALCULATION ===\n\nPower (kW) = Flow (L/s) x TDH (m) / (102 x efficiency)\n\nExample:\n  Flow required: 20 L/s (peak week demand)\n  TDH:           40 m (lift 25 + friction 8 + filter 3 + pressure 4)\n  Pump efficiency: 65% (0.65)\n  Power = 20 x 40 / (102 x 0.65) = 12.1 kW\n\n  Run time: 1,800 hours/year\n  Energy:   12.1 kW x 1,800 h = 21,800 kWh/year\n  At $0.12/kWh: $2,600/year energy cost\n  At $0.08/kWh (off-peak): $1,740/year - save 33%\n\n=== SYSTEM AUDIT CHECKLIST ===\n[ ] Measure flow at pump and at field end\n[ ] Record pressure at pump, filter, and far end\n[ ] Compute kWh per m3 delivered - compare over time\n[ ] Check pipe velocities (<1.5 m/s suction, <2 m/s delivery)\n[ ] Clean or backflush filters and log the pressure drop\n[ ] Look for leaks, worn impellers, throttled valves\n[ ] Review tariff: can pumping move to off-peak hours?\n[ ] Confirm pump operates near its best-efficiency point\n\nTypical audit savings: 10-30% of energy cost",
+        },
+        {
+          type: "list",
+          items: [
+            "Energy cost is set by flow, total dynamic head, and pump efficiency.",
+            "Friction losses rise with the square of velocity - undersized pipes waste energy silently.",
+            "Power (kW) = flow (L/s) x TDH (m) / (102 x efficiency).",
+            "A pump running far from its best-efficiency point wastes 10-30% of energy.",
+            "A whole-system audit typically finds 10-30% savings in pipes, pumps, and scheduling.",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Pumping & Energy Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What is total dynamic head (TDH)?",
+              options: [
+                "The height of the water tower only",
+                "Vertical lift plus friction losses plus operating pressure at the emitters",
+                "The depth of the well",
+                "The maximum pressure a pipe can carry",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why is an undersized delivery pipe an energy problem?",
+              options: [
+                "It is cheaper to install but bursts often",
+                "It restricts flow below the crop requirement",
+                "Friction loss rises with the square of velocity, wasting head and energy",
+                "It makes the pump run slower",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "A 12 kW pump running 1,800 hours per year uses approximately how much energy?",
+              options: [
+                "2,180 kWh",
+                "12,000 kWh",
+                "21,800 kWh",
+                "218,000 kWh",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "A pressure drop between two points where none should exist most likely indicates:",
+              options: [
+                "Higher than expected efficiency",
+                "A leak, worn impeller, or clogged filter",
+                "The pump is oversized",
+                "Cooler water temperatures",
+              ],
+              answerIndex: 1,
             },
           ],
         },

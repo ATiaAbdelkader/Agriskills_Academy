@@ -30,6 +30,12 @@ export const extraCourse42: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Black Soldier Fly",
+      objectives: [
+        "Remember — state what the black soldier fly is and why it is farmed.",
+        "Understand — explain the waste-to-protein value proposition of BSF.",
+        "Apply — list the inputs and outputs of a BSF operation.",
+        "Evaluate — judge where BSF fits in a region’s waste and feed economy.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -118,6 +124,12 @@ export const extraCourse42: ExtraCourse = {
     },
     {
       title: "BSF Biology & Lifecycle",
+      objectives: [
+        "Remember — describe the BSF life stages: egg, larva, prepupa, pupa, and adult.",
+        "Understand — explain how temperature, moisture, and light drive the lifecycle.",
+        "Apply — manage environmental conditions to keep a colony breeding.",
+        "Analyze — diagnose a stalled or crashing colony from its stage symptoms.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -210,6 +222,12 @@ export const extraCourse42: ExtraCourse = {
     },
     {
       title: "Setting Up a BSF Farm",
+      objectives: [
+        "Remember — list the components of a BSF facility.",
+        "Understand — explain how scale and climate shape the facility design.",
+        "Apply — plan a facility layout with breeding, nursery, and processing zones.",
+        "Evaluate — judge the capital cost of a BSF venture against its revenue.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -298,6 +316,12 @@ export const extraCourse42: ExtraCourse = {
     },
     {
       title: "Larval Rearing & Feeding",
+      objectives: [
+        "Remember — list the feedstocks BSF larvae can process.",
+        "Understand — explain how feedstock quality and moisture affect conversion rates.",
+        "Apply — prepare and load a rearing unit with the correct larval density and feed rate.",
+        "Analyze — troubleshoot slow growth, mortality, or foul odour in a rearing unit.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -386,6 +410,12 @@ export const extraCourse42: ExtraCourse = {
     },
     {
       title: "Harvesting & Processing",
+      objectives: [
+        "Remember — describe the harvesting steps from larvae to finished products.",
+        "Understand — explain how prepupal self-harvesting works.",
+        "Apply — run separation, drying, and processing to a marketable standard.",
+        "Evaluate — judge which products: protein meal, oil, or frass, earn the most per tonne.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -474,6 +504,12 @@ export const extraCourse42: ExtraCourse = {
     },
     {
       title: "Business & Marketing BSF Products",
+      objectives: [
+        "Remember — list the market channels for BSF products.",
+        "Understand — explain the regulatory status of insect meal for feed in different markets.",
+        "Apply — build a simple unit-economics model for a BSF facility.",
+        "Create — design a go-to-market plan for larvae, meal, or frass.",
+      ],
       content: [
         {
           type: "paragraph",

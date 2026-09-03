@@ -30,6 +30,12 @@ export const extraCourse48: ExtraCourse = {
   modules: [
     {
       title: "Agroforestry Systems Overview",
+      objectives: [
+        "Remember — define agroforestry and list its main system types.",
+        "Understand — explain how trees, crops, and animals interact productively.",
+        "Apply — match an agroforestry system to land and objectives.",
+        "Evaluate — judge the long-term trade-offs of planting trees on farmland.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -104,6 +110,12 @@ export const extraCourse48: ExtraCourse = {
     },
     {
       title: "Tree Selection & Planting",
+      objectives: [
+        "Remember — list the criteria for selecting agroforestry trees.",
+        "Understand — explain how species, spacing, and management shape outcomes.",
+        "Apply — select and plant trees for a silvopasture system.",
+        "Analyze — plan for tree-crop and tree-livestock competition.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -178,6 +190,12 @@ export const extraCourse48: ExtraCourse = {
     },
     {
       title: "Pasture Management in Agroforestry",
+      objectives: [
+        "Remember — describe how trees change pasture microclimate.",
+        "Understand — explain how shade affects forage quality and animal comfort.",
+        "Apply — manage grazing under trees with correct stocking and recovery.",
+        "Evaluate — judge the forage trade-off of tree canopy cover.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -252,6 +270,12 @@ export const extraCourse48: ExtraCourse = {
     },
     {
       title: "Economics & Carbon Markets",
+      objectives: [
+        "Remember — list the revenue streams of an agroforestry system.",
+        "Understand — explain how timber, fruit, forage, and carbon income stack.",
+        "Apply — build a long-term cash-flow model for a tree enterprise.",
+        "Evaluate — judge whether carbon payments change the planting decision.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -326,6 +350,12 @@ export const extraCourse48: ExtraCourse = {
     },
     {
       title: "Design & Implementation",
+      objectives: [
+        "Remember — state the steps of designing an agroforestry block.",
+        "Understand — explain how site, species, and layout are planned together.",
+        "Apply — produce a planting design with rows, species, and timing.",
+        "Create — write an implementation plan from site preparation to establishment.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -400,6 +430,12 @@ export const extraCourse48: ExtraCourse = {
     },
     {
       title: "Management & Long-Term Success",
+      objectives: [
+        "Remember — list the ongoing management tasks of an agroforestry system.",
+        "Understand — explain why early protection and pruning decide later value.",
+        "Apply — run a seasonal management calendar for trees and pasture.",
+        "Evaluate — review a system’s progress against its original objectives.",
+      ],
       content: [
         {
           type: "paragraph",

@@ -30,6 +30,12 @@ export const extraCourse43: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Tilapia Farming",
+      objectives: [
+        "Remember — describe tilapia and why it suits aquaculture.",
+        "Understand — explain the production systems: pond, tank, and cage.",
+        "Apply — match a system to available water, land, and market.",
+        "Evaluate — judge the main risks of a tilapia venture.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -104,6 +110,12 @@ export const extraCourse43: ExtraCourse = {
     },
     {
       title: "Pond Construction & Preparation",
+      objectives: [
+        "Remember — list the factors in siting and building a fish pond.",
+        "Understand — explain how soil, water supply, and drainage set pond design.",
+        "Apply — prepare a pond: dry, lime, fertilise, and fill.",
+        "Analyze — diagnose water loss, seepage, and bottom problems.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -178,6 +190,12 @@ export const extraCourse43: ExtraCourse = {
     },
     {
       title: "Tilapia Breeding & Hatchery",
+      objectives: [
+        "Remember — describe tilapia reproduction and mouthbrooding.",
+        "Understand — explain why all-male populations are preferred for grow-out.",
+        "Apply — run a hatchery cycle from broodstock to fry.",
+        "Evaluate — judge when to buy fingerlings versus breeding on-farm.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -252,6 +270,12 @@ export const extraCourse43: ExtraCourse = {
     },
     {
       title: "Feed Management & Nutrition",
+      objectives: [
+        "Remember — state tilapia nutrient needs at each stage.",
+        "Understand — explain how feeding rate and frequency affect growth and water quality.",
+        "Apply — feed to a schedule with correct rates and pellet size.",
+        "Analyze — calculate a feed conversion ratio and adjust management.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -326,6 +350,12 @@ export const extraCourse43: ExtraCourse = {
     },
     {
       title: "Water Quality & Disease Management",
+      objectives: [
+        "Remember — list the critical water quality parameters for tilapia.",
+        "Understand — explain how oxygen, ammonia, and temperature interact.",
+        "Apply — monitor water quality and respond to dangerous readings.",
+        "Analyze — diagnose a fish kill or disease outbreak from water and signs.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -400,6 +430,12 @@ export const extraCourse43: ExtraCourse = {
     },
     {
       title: "Harvesting, Processing & Marketing",
+      objectives: [
+        "Remember — describe harvesting and handling methods for tilapia.",
+        "Understand — explain how stress and temperature affect product quality.",
+        "Apply — harvest, chill, and process fish to market standard.",
+        "Evaluate — compare live, whole, and fillet markets for margin.",
+      ],
       content: [
         {
           type: "paragraph",

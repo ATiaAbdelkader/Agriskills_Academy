@@ -30,6 +30,12 @@ export const extraCourse49: ExtraCourse = {
   modules: [
     {
       title: "Agrivoltaics Fundamentals",
+      objectives: [
+        "Remember — define agrivoltaics and explain the dual-land-use concept.",
+        "Understand — explain how panels change light, water, and temperature for crops.",
+        "Apply — assess a site’s suitability for agrivoltaics.",
+        "Evaluate — judge the trade-offs between energy yield and crop yield.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -104,6 +110,12 @@ export const extraCourse49: ExtraCourse = {
     },
     {
       title: "System Design & Installation",
+      objectives: [
+        "Remember — list the agrivoltaic configurations: fixed, tracked, and elevated.",
+        "Understand — explain how height, spacing, and panel density set light distribution.",
+        "Apply — select a configuration for a crop and climate.",
+        "Analyze — plan for drainage, access, and maintenance under panels.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -178,6 +190,12 @@ export const extraCourse49: ExtraCourse = {
     },
     {
       title: "Crop Selection & Management",
+      objectives: [
+        "Remember — list the crops that tolerate or benefit from shade.",
+        "Understand — explain how light reduction changes water use and heat stress.",
+        "Apply — choose and manage crops under a panel array.",
+        "Evaluate — judge when agrivoltaics improves crop outcomes rather than merely tolerating them.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -252,6 +270,12 @@ export const extraCourse49: ExtraCourse = {
     },
     {
       title: "Livestock Integration",
+      objectives: [
+        "Remember — describe livestock systems under solar arrays.",
+        "Understand — explain the mutual benefits of grazing under panels.",
+        "Apply — plan stocking and infrastructure for solar grazing.",
+        "Evaluate — judge the risks of livestock around electrical infrastructure.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -326,6 +350,12 @@ export const extraCourse49: ExtraCourse = {
     },
     {
       title: "Policy & Incentives",
+      objectives: [
+        "Remember — list the policy drivers behind agrivoltaics.",
+        "Understand — explain how tariffs, subsidies, and land rules shape projects.",
+        "Apply — identify the incentives available for a project in a region.",
+        "Evaluate — judge a project’s economics with and without incentives.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -400,6 +430,12 @@ export const extraCourse49: ExtraCourse = {
     },
     {
       title: "Future Trends & Advanced Applications",
+      objectives: [
+        "Remember — name the emerging agrivoltaic technologies.",
+        "Understand — explain how storage, agrivoltaic greenhouses, and tracking will evolve.",
+        "Apply — assess which trends will change project design.",
+        "Create — sketch a future integrated energy-farm system.",
+      ],
       content: [
         {
           type: "paragraph",

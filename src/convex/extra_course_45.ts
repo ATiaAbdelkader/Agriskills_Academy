@@ -30,6 +30,12 @@ export const extraCourse45: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Mushroom Cultivation",
+      objectives: [
+        "Remember — describe the main cultivated mushroom species.",
+        "Understand — explain how fungi differ from plants in their nutrition.",
+        "Apply — select a species for a grower’s climate and market.",
+        "Evaluate — judge which species suit beginners versus experienced growers.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -104,6 +110,12 @@ export const extraCourse45: ExtraCourse = {
     },
     {
       title: "Substrate Preparation",
+      objectives: [
+        "Remember — list the substrates used for common mushrooms.",
+        "Understand — explain how carbon, nitrogen, moisture, and pH set substrate quality.",
+        "Apply — prepare and pasteurise or sterilise a substrate correctly.",
+        "Analyze — diagnose contamination by its colour, smell, and timing.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -178,6 +190,12 @@ export const extraCourse45: ExtraCourse = {
     },
     {
       title: "Spawn Production & Inoculation",
+      objectives: [
+        "Remember — define spawn and the forms it takes.",
+        "Understand — explain why sterile technique decides spawn success.",
+        "Apply — inoculate substrate at the correct spawn rate with good mixing.",
+        "Analyze — troubleshoot spawn that fails to colonise.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -252,6 +270,12 @@ export const extraCourse45: ExtraCourse = {
     },
     {
       title: "Colonization & Fruiting",
+      objectives: [
+        "Remember — state the environmental needs of colonisation versus fruiting.",
+        "Understand — explain how CO2, light, and humidity trigger fruiting.",
+        "Apply — manage a fruiting room through pinning, growth, and harvest.",
+        "Analyze — diagnose stalled pins, leggy stems, or aborted fruits.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -326,6 +350,12 @@ export const extraCourse45: ExtraCourse = {
     },
     {
       title: "Harvesting & Processing",
+      objectives: [
+        "Remember — describe when and how to harvest each mushroom type.",
+        "Understand — explain how handling and the cold chain set shelf life.",
+        "Apply — harvest, grade, pack, and store mushrooms to specification.",
+        "Evaluate — choose between fresh, dried, and value-added products.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -400,6 +430,12 @@ export const extraCourse45: ExtraCourse = {
     },
     {
       title: "Mushroom Business & Marketing",
+      objectives: [
+        "Remember — list the market channels for mushrooms.",
+        "Understand — explain the cost structure of a mushroom farm.",
+        "Apply — price a product with full production cost and margin.",
+        "Create — design a small-scale mushroom business plan.",
+      ],
       content: [
         {
           type: "paragraph",

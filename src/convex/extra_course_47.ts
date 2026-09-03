@@ -30,6 +30,12 @@ export const extraCourse47: ExtraCourse = {
   modules: [
     {
       title: "Regenerative Agriculture Principles",
+      objectives: [
+        "Remember — state the core principles of regenerative agriculture.",
+        "Understand — explain how the principles rebuild soil and ecosystem function.",
+        "Apply — assess a farm against the regenerative principles.",
+        "Evaluate — judge which principle gives the fastest measurable improvement.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -104,6 +110,12 @@ export const extraCourse47: ExtraCourse = {
     },
     {
       title: "No-Till Farming",
+      objectives: [
+        "Remember — define no-till and describe its equipment needs.",
+        "Understand — explain how no-till builds structure, biology, and water holding.",
+        "Apply — plan a no-till transition field by field.",
+        "Analyze — troubleshoot compaction, residue, and nutrient stratification.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -178,6 +190,12 @@ export const extraCourse47: ExtraCourse = {
     },
     {
       title: "Cover Crops & Green Manures",
+      objectives: [
+        "Remember — list the functions of cover crops.",
+        "Understand — explain how species choice and termination timing drive results.",
+        "Apply — select and manage cover crops within a cash crop rotation.",
+        "Create — design a multi-species cover crop mix for a farm goal.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -252,6 +270,12 @@ export const extraCourse47: ExtraCourse = {
     },
     {
       title: "Composting & Soil Amendments",
+      objectives: [
+        "Remember — list the amendment options in regenerative systems.",
+        "Understand — explain how compost and soil biology interact to feed crops.",
+        "Apply — match an amendment program to soil test and biology goals.",
+        "Evaluate — compare compost, manure, and biological products on cost and effect.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -326,6 +350,12 @@ export const extraCourse47: ExtraCourse = {
     },
     {
       title: "Holistic Grazing & Livestock Integration",
+      objectives: [
+        "Remember — describe holistic planned grazing.",
+        "Understand — explain how animal impact cycles nutrients and builds soil.",
+        "Apply — plan a grazing rotation with density, duration, and recovery.",
+        "Evaluate — judge how livestock integration changes the whole farm system.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -400,6 +430,12 @@ export const extraCourse47: ExtraCourse = {
     },
     {
       title: "Economics & Transition to Regenerative",
+      objectives: [
+        "Remember — list the costs and benefits of transitioning.",
+        "Understand — explain why yields may dip before they rise.",
+        "Apply — build a transition budget across three to five years.",
+        "Evaluate — judge the payback of regenerative practices with and without premiums.",
+      ],
       content: [
         {
           type: "paragraph",
