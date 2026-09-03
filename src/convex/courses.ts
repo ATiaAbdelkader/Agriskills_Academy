@@ -253,6 +253,12 @@ const seedCatalog: SeedCourse[] = [
     modules: [
       {
         title: "How the academy works",
+        objectives: [
+          "Remember — describe how every academy course is structured (modules → quiz → next module → certificate).",
+          "Understand — explain why each module ends with a quiz and what passing it unlocks.",
+          "Apply — locate your module progress and see what you earn when you finish the final quiz.",
+          "Evaluate — pick the right starting course for your learning goal.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -313,6 +319,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Your account & profile",
+        objectives: [
+          "Remember — name the parts of your account (profile, email, settings, learning record).",
+          "Understand — explain why an up-to-date profile keeps your bookings, certificates, and records accurate.",
+          "Apply — update your name, email, and preferences in the settings area.",
+          "Analyze — identify which of your account details are private versus shown on public pages.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -372,6 +384,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Booking your first session",
+        objectives: [
+          "Remember — list what a session is, where the schedule appears, and what happens after you book.",
+          "Understand — explain the difference between free and paid sessions and how the waitlist works.",
+          "Apply — book a session from a course page and find your confirmation and calendar entry.",
+          "Evaluate — choose a session time that fits your week and know how to free a seat if plans change.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -428,6 +446,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Working through the material",
+        objectives: [
+          "Remember — describe the lesson blocks you will meet (reading, video, notes, quizzes).",
+          "Understand — explain how the reader remembers your furthest module so you can resume.",
+          "Apply — use resume, note-taking, and offline reading on a real course.",
+          "Evaluate — plan a simple weekly rhythm that gets you through a module a week.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -484,6 +508,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Getting help & support",
+        objectives: [
+          "Remember — name the help channels available (study assistant, course comments, support).",
+          "Understand — explain when to ask in course comments versus contacting support directly.",
+          "Apply — ask a question that includes the course, module, and what you tried.",
+          "Evaluate — choose the fastest path to resolve common issues like logins, bookings, or quiz results.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -543,6 +573,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Your learning record & certificates",
+        objectives: [
+          "Remember — list where your progress, bookings, and certificates are stored.",
+          "Understand — explain what earns a certificate and how certificate verification works.",
+          "Apply — view and download a certificate after passing your final quiz.",
+          "Evaluate — decide what to check first if a completed course has not issued its certificate.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -615,6 +651,12 @@ const seedCatalog: SeedCourse[] = [
     modules: [
       {
         title: "Setting up your operation",
+        objectives: [
+          "Remember — list the fields that describe an operation (name, location, enterprise type, units).",
+          "Understand — explain why a clean, consistent operation setup makes every later record comparable.",
+          "Apply — create your operation and enter its basic details in the setup flow.",
+          "Analyze — check whether your unit choices (hectares, acres, kg, heads) match how you record in the field.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -671,6 +713,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Linking your products",
+        objectives: [
+          "Remember — name the product types and devices that can be linked to an operation.",
+          "Understand — explain what linking achieves: data flows from the product into your logging workspace.",
+          "Apply — link a product or device to your operation and confirm it appears as linked.",
+          "Analyze — troubleshoot a link that is not syncing data.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -730,6 +778,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "The daily logging rhythm",
+        objectives: [
+          "Remember — state the minimum daily log habit (same time, same fields, complete entries).",
+          "Understand — explain why small daily entries beat occasional catch-up logging for data quality.",
+          "Apply — log a complete daily entry using the app's guided form.",
+          "Evaluate — judge which of your tasks genuinely need logging versus which add noise.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -786,6 +840,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Event types & clean data",
+        objectives: [
+          "Remember — list the standard event types (application, planting, harvest, observation, maintenance).",
+          "Understand — explain how mislabeled or incomplete events degrade trends and reports.",
+          "Apply — record each event with the right type, date, and units.",
+          "Analyze — spot and correct messy entries (duplicates, typos, wrong event type) in a log.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -842,6 +902,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Syncing & exporting",
+        objectives: [
+          "Remember — describe the sync options and export formats available.",
+          "Understand — explain when syncing happens and why offline entries queue until reconnected.",
+          "Apply — export your records and open the file to verify it looks right.",
+          "Evaluate — choose the export that suits your use case (backup, advisor, spreadsheet analysis).",
+        ],
         content: [
           {
             type: "paragraph",
@@ -901,6 +967,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Reading trend views",
+        objectives: [
+          "Remember — name the chart types used in the trend views and what each one plots.",
+          "Understand — explain how a trend line is built from your log entries over time.",
+          "Apply — read a trend view and state what changed on your operation this month.",
+          "Evaluate — judge when a trend is real versus an artifact of missing or inconsistent records.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -970,6 +1042,12 @@ const seedCatalog: SeedCourse[] = [
     modules: [
       {
         title: "Why guides are reference documents",
+        objectives: [
+          "Remember — explain what a reference document is and how it differs from a tutorial.",
+          "Understand — describe why guides are structured for look-up (scan, find, apply) rather than front-to-back reading.",
+          "Apply — find the section of a guide that answers a specific question you have.",
+          "Evaluate — judge when you need the guide versus when you can rely on memory or experience.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -1029,6 +1107,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "The scan → read → review loop",
+        objectives: [
+          "Remember — restate the three steps of the loop: scan the structure, read the relevant section, review your action.",
+          "Understand — explain why scanning first makes reading faster and safer.",
+          "Apply — run the scan → read → review loop on a real product guide.",
+          "Analyze — compare your result before and after following the loop to see what you missed by skipping steps.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -1085,6 +1169,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Reading safety sections first",
+        objectives: [
+          "Remember — list the safety topics guides typically cover (hazards, PPE, first steps, shutdown).",
+          "Understand — explain why the safety section is non-optional reading before any hands-on task.",
+          "Apply — locate and paraphrase the safety warnings for a task before starting it.",
+          "Evaluate — assess whether you have the right training and protective measures for the task.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -1141,6 +1231,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Tables, diagrams & specs",
+        objectives: [
+          "Remember — identify the common spec formats: tables, diagrams, torque/flow charts, and part lists.",
+          "Understand — explain how to read a spec row and convert it into a field decision.",
+          "Apply — pull the correct specification (pressure, rate, clearance) for your equipment from a table.",
+          "Analyze — cross-check two sources (guide table vs product label) that disagree.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -1197,6 +1293,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Keeping a personal field manual",
+        objectives: [
+          "Remember — describe what belongs in a personal field manual (settings, contacts, key specs, lessons).",
+          "Understand — explain how a personal manual turns generic guides into operation-specific knowledge.",
+          "Apply — create or update your field manual with at least three working notes.",
+          "Create — design a simple manual structure you can actually maintain in the field.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -1256,6 +1358,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Applying the loop for real",
+        objectives: [
+          "Remember — recall the full loop and where to find guides for your products.",
+          "Understand — connect each loop step to a real scenario (setup, calibration, troubleshooting).",
+          "Apply — complete a guided practice: diagnose a simple problem using only the guide and the loop.",
+          "Evaluate — reflect on which step you naturally skip and what it costs you.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -1325,6 +1433,12 @@ const seedCatalog: SeedCourse[] = [
     modules: [
       {
         title: "Why soil health comes first",
+        objectives: [
+          "Remember — list the main reasons soil health drives yields, water use, and input costs.",
+          "Understand — explain how healthy soil (structure, biology, chemistry) supports everything above ground.",
+          "Apply — assess your own fields: which soil factor is most likely limiting performance today.",
+          "Evaluate — rank your fields by soil-health risk to set monitoring priorities.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -1384,6 +1498,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "The four indicators",
+        objectives: [
+          "Remember — name the four indicator groups you can check without a lab (structure, biology, chemistry, moisture).",
+          "Understand — explain what each indicator tells you and how they interact.",
+          "Apply — score one indicator in the field using the quick checks in this module.",
+          "Analyze — interpret a low score: which other indicators should you check next to find the cause.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -1444,6 +1564,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Structure & biology",
+        objectives: [
+          "Remember — describe what good soil structure looks like (aggregates, porosity, rooting depth).",
+          "Understand — explain how soil organisms build structure and cycle nutrients.",
+          "Apply — perform a simple structure test (spade slice, slake test) and a biology check (worm count).",
+          "Analyze — connect a compaction or crusting symptom to its management cause.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -1500,6 +1626,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Chemistry & moisture",
+        objectives: [
+          "Remember — name the core chemistry checks (pH, salts/EC) and how moisture interacts with them.",
+          "Understand — explain why chemistry results are only useful with consistent moisture conditions.",
+          "Apply — take a consistent chemistry and moisture reading at the right time and depth.",
+          "Evaluate — judge whether a chemistry result reflects the soil or a sampling mistake.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -1556,6 +1688,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Sampling the same way every time",
+        objectives: [
+          "Remember — state the fixed elements of a comparable sample (location, depth, timing, method).",
+          "Understand — explain why changing any sampling element makes results impossible to compare over time.",
+          "Apply — follow the standard sampling pattern for a field and log it.",
+          "Analyze — spot why two results from the same field disagreed (depth, wetness, or location drift).",
+        ],
         content: [
           {
             type: "paragraph",
@@ -1615,6 +1753,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "Reading your trend line",
+        objectives: [
+          "Remember — describe how a soil-health trend is charted from repeated samples over seasons.",
+          "Understand — explain the difference between a real trend and noise from inconsistent sampling.",
+          "Apply — read your trend view and summarize whether each field is stable, improving, or declining.",
+          "Evaluate — decide which management change deserves credit or blame from the trend evidence.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -1684,6 +1828,12 @@ const seedCatalog: SeedCourse[] = [
     modules: [
       {
         title: "What a soil test is for",
+        objectives: [
+          "Remember — list what a standard soil test reports (pH, CEC, macro and micronutrients, OM).",
+          "Understand — explain what a soil test can and cannot tell you about your fields.",
+          "Apply — locate each reported value on a real lab report.",
+          "Evaluate — decide when a soil test is worth taking versus when a cheaper check answers the question.",
+        ],
         content: [
           {
             type: "paragraph",
@@ -1743,6 +1893,12 @@ const seedCatalog: SeedCourse[] = [
       },
       {
         title: "pH — the master switch",
+        objectives: [
+          "Remember — state the target pH range for common crops and the scale used.",
+          "Understand — explain why pH controls nutrient availability more than any other single factor.",
+          "Apply — interpret a pH result and identify whether lime or acidification is indicated.",
+          "Analyze — diagnose a deficiency symptom that is actually a pH problem in disguise.",
+        ],
         content: [
           {
             type: "paragraph",

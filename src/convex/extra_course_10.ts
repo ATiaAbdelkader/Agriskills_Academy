@@ -25,6 +25,12 @@ export const extraCourse10: ExtraCourse = {
   modules: [
     {
       title: "Why calibration comes first",
+      objectives: [
+        "Remember — state why calibration comes before any application: label rates assume a calibrated machine.",
+        "Understand — explain how a small output error compounds across hectares into wasted product and failed control.",
+        "Apply — identify the early warning signs that a sprayer is out of calibration.",
+        "Evaluate — rank calibration against other tasks when time is short before a spray window.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -109,6 +115,12 @@ export const extraCourse10: ExtraCourse = {
     },
     {
       title: "The calibration math",
+      objectives: [
+        "Remember — list the four numbers a calibration needs: forward speed, nozzle spacing, output per nozzle, and target rate.",
+        "Understand — explain why every value must share the same units before you do the arithmetic.",
+        "Apply — compute the water volume your machine must deliver per hectare for a given label rate.",
+        "Analyze — recompute the result when speed or nozzle size changes between passes.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -183,6 +195,12 @@ export const extraCourse10: ExtraCourse = {
     },
     {
       title: "Nozzle selection & wear",
+      objectives: [
+        "Remember — name the main nozzle types and the jobs each one suits (fine, medium, coarse, air-induction).",
+        "Understand — explain why nozzle wear raises flow 10%+ before it becomes visible and how that shifts the rate.",
+        "Apply — test nozzles and apply the 10% replacement rule.",
+        "Evaluate — choose the right nozzle for a product, target, and drift-risk situation.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -262,6 +280,12 @@ export const extraCourse10: ExtraCourse = {
     },
     {
       title: "Drift & the weather",
+      objectives: [
+        "Remember — list the weather factors that drive drift: wind speed and direction, temperature, humidity, and inversions.",
+        "Understand — explain why fine droplets travel farther and why inversions trap them at ground level.",
+        "Apply — read the conditions on the day and decide spray versus no-spray with buffer logic.",
+        "Evaluate — judge your responsibility and options when a neighbour or sensitive crop is downwind.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -331,6 +355,12 @@ export const extraCourse10: ExtraCourse = {
     },
     {
       title: "PPE & mixing safely",
+      objectives: [
+        "Remember — list the PPE and equipment required for mixing, loading, and cleaning.",
+        "Understand — explain why closed transfer and proper order (water first, product second, agitate) cut exposure and incompatibility.",
+        "Apply — follow the safe mixing sequence for a tank fill and the triple-rinse rinse procedure.",
+        "Analyze — respond correctly to a spill, splash, or contamination event.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -415,6 +445,12 @@ export const extraCourse10: ExtraCourse = {
     },
     {
       title: "Record keeping & verification",
+      objectives: [
+        "Remember — list what every application record must capture: date, field, product, rate, weather, machine.",
+        "Understand — explain why records are both legal evidence and the proof that an investment worked.",
+        "Apply — complete a full application record for one job.",
+        "Analyze — spot the mismatch when planned rate, tank mix, and logged area do not add up.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -489,6 +525,12 @@ export const extraCourse10: ExtraCourse = {
     },
     {
       title: "Practical Calibration Challenges",
+      objectives: [
+        "Remember — state the scoring rules: accuracy, speed, and decision quality under time pressure.",
+        "Apply — solve the five calibration scenarios end to end within the challenge time.",
+        "Analyze — identify which failure each scenario targets (speed error, wear, drift, mixing, records).",
+        "Evaluate — review your challenge results and name the one habit that would have saved the most points.",
+      ],
       content: [
         {
           type: "paragraph",
