@@ -29,6 +29,12 @@ export const extraCourse39: ExtraCourse = {
   modules: [
     {
       title: "Climate Change & Agriculture",
+      objectives: [
+        "Remember — list the main climate hazards facing farms.",
+        "Understand — explain how warming shifts seasons, pests, and water availability.",
+        "Apply — assess which hazards threaten a specific farm most.",
+        "Analyze — connect a local weather trend to crop risk.",
+      ],
       content: [
         { type: "heading", text: "Understanding the Climate-Agriculture Nexus" },
         {
@@ -127,6 +133,12 @@ export const extraCourse39: ExtraCourse = {
     },
     {
       title: "Carbon Farming & Soil Carbon",
+      objectives: [
+        "Remember — define carbon farming and name its main practices.",
+        "Understand — explain how soil carbon is built and lost.",
+        "Apply — select practices that sequester carbon on a farm.",
+        "Evaluate — judge carbon credit schemes for real additionality.",
+      ],
       content: [
         { type: "heading", text: "Using Farms as Carbon Sinks" },
         {
@@ -221,6 +233,12 @@ export const extraCourse39: ExtraCourse = {
     },
     {
       title: "Climate-Resilient Crop Varieties",
+      objectives: [
+        "Remember — name the traits that make crop varieties resilient.",
+        "Understand — explain how breeding and selection respond to climate stress.",
+        "Apply — choose varieties for heat, drought, or flood risk.",
+        "Evaluate — compare resilient variety costs against expected loss reduction.",
+      ],
       content: [
         { type: "heading", text: "Choosing Crops That Survive and Thrive" },
         {
@@ -315,6 +333,12 @@ export const extraCourse39: ExtraCourse = {
     },
     {
       title: "Water Management Under Climate Change",
+      objectives: [
+        "Remember — list the water risks of a changing climate.",
+        "Understand — explain how soil, storage, and scheduling reduce drought impact.",
+        "Apply — design a water resilience plan: capture, store, and use efficiently.",
+        "Analyze — size water storage to a dry-year demand scenario.",
+      ],
       content: [
         { type: "heading", text: "Smarter Water Use in a Changing Climate" },
         {
@@ -409,6 +433,12 @@ export const extraCourse39: ExtraCourse = {
     },
     {
       title: "Reducing Farm Greenhouse Gas Emissions",
+      objectives: [
+        "Remember — name the main farm emission sources.",
+        "Understand — explain how management reduces methane, nitrous oxide, and carbon dioxide.",
+        "Apply — estimate a farm’s emission hotspots.",
+        "Evaluate — prioritise reduction actions by cost and impact.",
+      ],
       content: [
         { type: "heading", text: "Lowering Your Farm's Carbon Footprint" },
         {
@@ -496,6 +526,96 @@ export const extraCourse39: ExtraCourse = {
                 "Burning biomass for electricity",
               ],
               answerIndex: 0,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Climate-Smart Planning & the Farm Adaptation Roadmap",
+      objectives: [
+        "Remember — list the steps of a farm adaptation plan.",
+        "Understand — explain the no-regret principle in adaptation choices.",
+        "Apply — rank adaptation actions by risk, cost, and benefit.",
+        "Create — draft a three-horizon adaptation roadmap for a farm.",
+      ],
+      content: [
+        { type: "heading", text: "From Climate Risk to a Written Plan" },
+        {
+          type: "paragraph",
+          text: "Climate-smart planning turns general concern into a ranked, costed list of actions. The sequence is: (1) assess — identify which climate hazards (heat, drought, flood, storm, shifting seasons) actually threaten your enterprises, using local records and the projections for your region; (2) prioritise — score each hazard by likelihood and impact on your specific crops and livestock; (3) respond — choose actions that cut the biggest risks first; and (4) review — revisit the plan every year as weather records and projections update.",
+        },
+        {
+          type: "paragraph",
+          text: "The organising principle is no-regret: prefer actions that pay for themselves even if the climate changes less than feared. Building soil organic matter, capturing and storing water, diversifying enterprises, and choosing resilient varieties all improve the farm in normal years and protect it in bad ones. Regret actions — big irrigation dams, expensive structures built for one extreme scenario — wait until the risk is demonstrated. Insurance and safety nets sit alongside physical measures: index insurance and diversified contracts do not stop a drought, but they keep a bad year from becoming a farm-ending year.",
+        },
+        {
+          type: "paragraph",
+          text: "A practical roadmap works in three horizons. Horizon one (now to three years) holds low-cost, high-certainty steps: soil testing and organic-matter building, cover cropping, water harvesting on existing surfaces, resilient variety trials on part of the area, and subscribing to agro-advisories and seasonal forecasts. Horizon two (three to ten years) holds infrastructure: expanded water storage, irrigation efficiency upgrades, shelterbelts and shade, and drainage improvements. Horizon three (ten years and beyond) holds strategic shifts — changing enterprises, relocating vulnerable plantings, or entering new markets. Review the whole roadmap each year against the season that just passed, and record what worked.",
+        },
+        {
+          type: "note",
+          tone: "info",
+          text: "Agro-advisories are the cheapest adaptation tool available: seasonal forecasts and pest or heat alerts, delivered by SMS or radio, let a farmer shift a planting date or a spray day at near-zero cost. In one multi-country study, farmers using seasonal forecasts changed decisions in most years and avoided losses worth several times the cost of the service.",
+        },
+        {
+          type: "code",
+          text: "ADAPTATION ROADMAP TEMPLATE\n-----------------------------\nSTEP 1 - ASSESS\n  Hazard         Likelihood   Impact on farm\n  Late-season heat   High      Grain fill losses\n  Mid-season drought Medium    Yield cut 20-40%\n  Flooding           Low       Loss of low fields\n\nSTEP 2 - PRIORITISE (score = likelihood x impact)\n  Rank actions by score, then by cost:\n  Action               Cost      Risk cut\n  Drought-tolerant var  Low      Medium\n  Soil OM building      Low      High\n  Water storage         High     High\n  Shade/shelterbelt     Medium   Medium\n\nSTEP 3 - THREE HORIZONS\n  Now-3y:  varieties, OM, cover crops, water catch,\n           agro-advisories, insurance review\n  3-10y:   storage, irrigation upgrades, shelter, drainage\n  10y+:    enterprise shift, market change, relocation\n\nSTEP 4 - REVIEW ANNUALLY\n  What happened this season? What would have helped?\n  Update likelihoods with the newest records and forecasts.",
+        },
+        {
+          type: "list",
+          items: [
+            "Plan in four steps: assess hazards, prioritise by risk, respond, and review yearly.",
+            "No-regret actions pay for themselves even if the climate changes less than feared.",
+            "Soil organic matter, water capture, and diversity protect in bad years and pay in good ones.",
+            "Agro-advisories and seasonal forecasts are the cheapest adaptation tools available.",
+            "Run the roadmap in three horizons: quick steps now, infrastructure mid-term, strategic shifts later.",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Adaptation Planning Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What is a no-regret adaptation action?",
+              options: [
+                "An action that only pays off if the worst climate scenario happens",
+                "An action that pays for itself even if the climate changes less than expected",
+                "An action with no cost at all",
+                "An action that reverses climate change",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why review the adaptation roadmap annually?",
+              options: [
+                "Because insurance premiums change every year",
+                "Because the plan is legally required",
+                "To update likelihoods with the newest weather records and forecasts",
+                "To satisfy lenders",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "Which of these belongs in the first horizon (now to three years)?",
+              options: [
+                "A new irrigation dam",
+                "Relocating the whole farm",
+                "Low-cost steps such as resilient variety trials and agro-advisories",
+                "Buying additional land",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "How do index insurance and contracts help with climate risk?",
+              options: [
+                "They stop the drought from happening",
+                "They replace the need for any physical adaptation",
+                "They are only available to large farms",
+                "They keep a bad year from becoming a farm-ending year",
+              ],
+              answerIndex: 3,
             },
           ],
         },

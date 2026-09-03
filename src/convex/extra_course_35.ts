@@ -29,6 +29,12 @@ export const extraCourse35: ExtraCourse = {
   modules: [
     {
       title: "Why Prompt Quality Matters in Agriculture",
+      objectives: [
+        "Remember — define a prompt and its role in AI output quality.",
+        "Understand — explain why vague prompts produce unreliable agronomic advice.",
+        "Apply — rewrite a vague farm question into a specific prompt.",
+        "Evaluate — judge an AI answer and spot where a better prompt would have helped.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -119,6 +125,12 @@ export const extraCourse35: ExtraCourse = {
     },
     {
       title: "The 9-Dimension Intent Framework",
+      objectives: [
+        "Remember — list the nine dimensions of the intent framework.",
+        "Understand — explain what each dimension does to focus the answer.",
+        "Apply — write a prompt that sets role, context, constraints, and output format.",
+        "Analyze — compare two prompts and identify which dimensions are missing.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -209,6 +221,12 @@ export const extraCourse35: ExtraCourse = {
     },
     {
       title: "Crop Recommendation Prompts",
+      objectives: [
+        "Remember — list the data a crop recommendation prompt needs.",
+        "Understand — explain why location, season, and market context change recommendations.",
+        "Apply — compose a recommendation prompt with full field context.",
+        "Evaluate — judge a model’s crop suggestion against local agronomy.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -295,6 +313,12 @@ export const extraCourse35: ExtraCourse = {
     },
     {
       title: "Plant Disease Diagnosis Prompts",
+      objectives: [
+        "Remember — state what a good diagnosis prompt must describe.",
+        "Understand — explain why symptom details and photos matter for accuracy.",
+        "Apply — write a structured prompt for image-based disease diagnosis.",
+        "Analyze — critique a diagnosis prompt that omits key symptoms.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -381,6 +405,12 @@ export const extraCourse35: ExtraCourse = {
     },
     {
       title: "Soil Analysis & Fertilization Prompts",
+      objectives: [
+        "Remember — list the soil test values a fertilization prompt requires.",
+        "Understand — explain how pH, organic matter, and target crop change fertilizer advice.",
+        "Apply — build a prompt that turns a soil report into a draft plan.",
+        "Evaluate — verify a model’s fertilizer rate before applying it.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -467,6 +497,12 @@ export const extraCourse35: ExtraCourse = {
     },
     {
       title: "Advanced Prompt Techniques for Farmers",
+      objectives: [
+        "Remember — name the advanced techniques: chain-of-thought, few-shot, and personas.",
+        "Understand — explain how step-by-step reasoning improves farm answers.",
+        "Apply — use few-shot examples to get consistent structured outputs.",
+        "Create — design a reusable prompt library for the farm’s recurring questions.",
+      ],
       content: [
         {
           type: "paragraph",

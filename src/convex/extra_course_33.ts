@@ -29,6 +29,12 @@ export const extraCourse33: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Smart Agriculture Systems",
+      objectives: [
+        "Remember — list the layers of a smart agriculture system.",
+        "Understand — explain how devices, data, and applications connect end to end.",
+        "Apply — map farm hardware and software onto the system layers.",
+        "Evaluate — judge which layer fails first when a system breaks.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -117,6 +123,12 @@ export const extraCourse33: ExtraCourse = {
     },
     {
       title: "Microservice Design Patterns",
+      objectives: [
+        "Remember — define microservices and contrast them with a monolith.",
+        "Understand — explain why farm systems benefit from small independent services.",
+        "Apply — decompose a farm platform into bounded services.",
+        "Analyze — identify coupling between services that causes cascading failures.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -205,6 +217,12 @@ export const extraCourse33: ExtraCourse = {
     },
     {
       title: "Authentication & Security",
+      objectives: [
+        "Remember — name the core security concerns for farm platforms.",
+        "Understand — explain why device and API security matter beyond user passwords.",
+        "Apply — secure an API with authentication, roles, and rate limits.",
+        "Evaluate — judge the risk of an insecure IoT device on the farm network.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -293,6 +311,12 @@ export const extraCourse33: ExtraCourse = {
     },
     {
       title: "Cloud Deployment & DevOps",
+      objectives: [
+        "Remember — list the pieces of a cloud deployment: compute, storage, CI/CD, and monitoring.",
+        "Understand — explain how infrastructure as code makes deployments repeatable.",
+        "Apply — plan a deployment pipeline for a farm application.",
+        "Evaluate — compare cloud, edge, and on-premises hosting for cost and reliability.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -381,6 +405,12 @@ export const extraCourse33: ExtraCourse = {
     },
     {
       title: "Mobile App Development for Agriculture",
+      objectives: [
+        "Remember — list the features a farm app needs: offline mode, sensors, and maps.",
+        "Understand — explain why offline-first design matters in areas of poor connectivity.",
+        "Apply — design an app flow for a field worker collecting data.",
+        "Analyze — choose between native, hybrid, and web approaches for a use case.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -469,6 +499,12 @@ export const extraCourse33: ExtraCourse = {
     },
     {
       title: "Scaling & Production Operations",
+      objectives: [
+        "Remember — name the scaling levers: load, data, and team.",
+        "Understand — explain how bottlenecks move as a system grows.",
+        "Apply — plan capacity and monitoring for a growing user base.",
+        "Evaluate — judge when to scale vertically, horizontally, or redesign.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -557,6 +593,12 @@ export const extraCourse33: ExtraCourse = {
     },
     {
       title: "Satellite Data Integration for Smart Agriculture",
+      objectives: [
+        "Remember — list the satellite data sources used in agriculture: Sentinel, Landsat, and MODIS.",
+        "Understand — explain the pipeline from raw imagery to vegetation indices.",
+        "Apply — select an index such as NDVI or NDWI for a specific farm question.",
+        "Analyze — interpret a time series of an index to detect field problems.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -647,6 +689,12 @@ export const extraCourse33: ExtraCourse = {
     },
     {
       title: "Open-Source Agriculture Tools & Datasets",
+      objectives: [
+        "Remember — name the main open-source farm tools and datasets.",
+        "Understand — explain the trade-offs of building on open tools versus commercial platforms.",
+        "Apply — pick an open tool such as FarmOS, QGIS, or PlantVillage for a task.",
+        "Evaluate — judge when an open-source stack beats a commercial subscription.",
+      ],
       content: [
         {
           type: "paragraph",

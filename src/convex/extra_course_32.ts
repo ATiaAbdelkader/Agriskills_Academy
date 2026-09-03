@@ -29,6 +29,12 @@ export const extraCourse32: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Plant Disease Detection",
+      objectives: [
+        "Remember — state why early detection matters for plant disease control.",
+        "Understand — explain how image-based detection fits into field scouting.",
+        "Apply — describe a detection workflow from field photo to alert.",
+        "Evaluate — judge the limits of automated detection versus human diagnosis.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -117,6 +123,12 @@ export const extraCourse32: ExtraCourse = {
     },
     {
       title: "Convolutional Neural Networks for Images",
+      objectives: [
+        "Remember — name the layers that make up a convolutional neural network.",
+        "Understand — explain how convolution extracts features from leaf images.",
+        "Apply — describe how filters, pooling, and dense layers produce a prediction.",
+        "Analyze — interpret what a CNN has learned from its activations and errors.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -205,6 +217,12 @@ export const extraCourse32: ExtraCourse = {
     },
     {
       title: "Transfer Learning with EfficientNet",
+      objectives: [
+        "Remember — define transfer learning and pretrained models.",
+        "Understand — explain why pretrained models beat training from scratch on small datasets.",
+        "Apply — fine-tune a pretrained backbone for a plant disease task.",
+        "Evaluate — judge when transfer learning is appropriate and when it fails.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -293,6 +311,12 @@ export const extraCourse32: ExtraCourse = {
     },
     {
       title: "Training Pipeline in PyTorch",
+      objectives: [
+        "Remember — list the steps of a PyTorch training loop.",
+        "Understand — explain the role of batches, loss, and optimisation.",
+        "Apply — set up data loaders, augmentation, and checkpointing for training.",
+        "Analyze — read training curves and diagnose overfitting or underfitting.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -381,6 +405,12 @@ export const extraCourse32: ExtraCourse = {
     },
     {
       title: "Model Evaluation & Deployment",
+      objectives: [
+        "Remember — name the metrics suited to disease detection: precision, recall, and F1.",
+        "Understand — explain why recall matters when a missed disease is costly.",
+        "Apply — evaluate a model on field photos and set a confidence threshold.",
+        "Evaluate — judge deployment choices: on-device, cloud, or offline.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -473,6 +503,12 @@ export const extraCourse32: ExtraCourse = {
     },
     {
       title: "Advanced Disease Detection Techniques",
+      objectives: [
+        "Remember — list advanced approaches: segmentation, few-shot learning, and multimodal inputs.",
+        "Understand — explain how lesion segmentation improves severity estimation.",
+        "Apply — match an advanced technique to a real detection problem.",
+        "Create — propose an advanced pipeline for a disease missing from the training data.",
+      ],
       content: [
         {
           type: "paragraph",

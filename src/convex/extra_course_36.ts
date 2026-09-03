@@ -29,6 +29,12 @@ export const extraCourse36: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Agricultural Drones",
+      objectives: [
+        "Remember — list the main uses of drones in farming.",
+        "Understand — explain what drones add over ground scouting and satellite imagery.",
+        "Apply — match a drone task to the right sensor and flight.",
+        "Evaluate — judge when drones are worth their cost on a farm.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -115,6 +121,12 @@ export const extraCourse36: ExtraCourse = {
     },
     {
       title: "Drone Types & Selection",
+      objectives: [
+        "Remember — compare multirotor and fixed-wing drone designs.",
+        "Understand — explain how payload, flight time, and coverage trade off.",
+        "Apply — select a drone for mapping, spraying, or both.",
+        "Evaluate — choose between buying, hiring, or sharing drone services.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -201,6 +213,12 @@ export const extraCourse36: ExtraCourse = {
     },
     {
       title: "Flight Planning & Regulations",
+      objectives: [
+        "Remember — state the basic legal requirements for flying a drone.",
+        "Understand — explain why flight plans must respect airspace and weather.",
+        "Apply — plan a safe survey flight with altitude, overlap, and battery margin.",
+        "Analyze — respond to a no-fly zone or weather warning during a mission.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -287,6 +305,12 @@ export const extraCourse36: ExtraCourse = {
     },
     {
       title: "Crop Health Monitoring & NDVI",
+      objectives: [
+        "Remember — explain what the NDVI index measures.",
+        "Understand — explain how vegetation indices reveal stress before the eye can see it.",
+        "Apply — process a drone image into an NDVI map.",
+        "Analyze — interpret patterns on an NDVI map and ground-check them.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -373,6 +397,12 @@ export const extraCourse36: ExtraCourse = {
     },
     {
       title: "Precision Spraying & Application",
+      objectives: [
+        "Remember — state the requirements for legal drone spraying.",
+        "Understand — explain how drift and coverage differ from ground rigs.",
+        "Apply — plan a spray mission with correct rates and weather limits.",
+        "Evaluate — judge when drone spraying beats ground application.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -459,6 +489,12 @@ export const extraCourse36: ExtraCourse = {
     },
     {
       title: "Data Processing & Actionable Insights",
+      objectives: [
+        "Remember — list the steps from raw images to a field map.",
+        "Understand — explain how maps become zone-specific recommendations.",
+        "Apply — produce a treatment map for a variable-rate controller.",
+        "Create — design a season workflow: fly, process, act, and verify.",
+      ],
       content: [
         {
           type: "paragraph",

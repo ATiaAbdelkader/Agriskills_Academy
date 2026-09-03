@@ -29,6 +29,12 @@ export const extraCourse37: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Agricultural Economics",
+      objectives: [
+        "Remember — define agricultural economics and its core questions.",
+        "Understand — explain why food supply and demand are inelastic.",
+        "Apply — use the Cobweb model to anticipate a price cycle.",
+        "Analyze — interpret a price change through supply and demand.",
+      ],
       content: [
         { type: "heading", text: "Understanding Farm Economics" },
         {
@@ -122,6 +128,12 @@ export const extraCourse37: ExtraCourse = {
     },
     {
       title: "Commodity Markets & Pricing",
+      objectives: [
+        "Remember — name the main commodity markets and their benchmarks.",
+        "Understand — explain how futures, basis, and cash prices relate.",
+        "Apply — read a commodity quote and compute a local expected price.",
+        "Evaluate — judge when to sell at harvest versus store for later.",
+      ],
       content: [
         { type: "heading", text: "How Commodity Prices Are Set" },
         {
@@ -219,6 +231,12 @@ export const extraCourse37: ExtraCourse = {
     },
     {
       title: "Farm Financial Management",
+      objectives: [
+        "Remember — list the core farm financial statements.",
+        "Understand — explain the difference between profit and cash flow.",
+        "Apply — build a simple budget for one enterprise.",
+        "Analyze — use ratios to judge the financial health of a farm.",
+      ],
       content: [
         { type: "heading", text: "Managing Your Farm's Finances" },
         {
@@ -312,6 +330,12 @@ export const extraCourse37: ExtraCourse = {
     },
     {
       title: "Value Chain Analysis",
+      objectives: [
+        "Remember — define a value chain and name its stages.",
+        "Understand — explain how margins divide across chain players.",
+        "Apply — map a product’s chain and find margin opportunities.",
+        "Evaluate — judge where adding value on-farm actually pays.",
+      ],
       content: [
         { type: "heading", text: "From Farm to Fork: The Value Chain" },
         {
@@ -406,6 +430,12 @@ export const extraCourse37: ExtraCourse = {
     },
     {
       title: "Agricultural Policy & Subsidies",
+      objectives: [
+        "Remember — name the main policy tools that affect farms.",
+        "Understand — explain how subsidies and trade rules shift farm decisions.",
+        "Apply — assess how a policy change affects a specific enterprise.",
+        "Evaluate — judge the trade-offs of subsidy dependence.",
+      ],
       content: [
         { type: "heading", text: "Government Policies Affecting Farm Income" },
         {
@@ -497,6 +527,96 @@ export const extraCourse37: ExtraCourse = {
                 "The government never changes agricultural policy",
               ],
               answerIndex: 0,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Price Risk Management & the Marketing Plan",
+      objectives: [
+        "Remember — list the price-risk tools: cash, forward, futures, and options.",
+        "Understand — explain basis and how it sets the local price you receive.",
+        "Apply — build a marketing plan with price targets and staggered sales.",
+        "Evaluate — choose the right risk tool for a farm’s cost structure.",
+      ],
+      content: [
+        { type: "heading", text: "Locking in Prices Without Guessing" },
+        {
+          type: "paragraph",
+          text: "Price risk is the second great risk of farming after production risk. Because food demand is inelastic, a small surplus or shortage can swing prices 30-50%, and the Cobweb cycle means the market price at your harvest may have little to do with the price when you planted. The goal of a marketing plan is not to predict prices but to remove the gamble: decide in advance what prices are acceptable and use the tools available to lock them in.",
+        },
+        {
+          type: "paragraph",
+          text: "The price-risk ladder starts at the simplest tool. A cash sale at harvest pays today’s price with no obligation beyond delivery. A forward contract agrees a price and quantity with a buyer before harvest — you give up upside for certainty, and the buyer takes the risk of supply. Deferred pricing delivers the crop now but prices it later, useful when you believe prices will rise. Futures contracts standardise delivery at an exchange; hedging with futures locks a price by taking an opposite position. Options are the flexible tool: buying a put option sets a price floor while leaving the upside open — you pay a premium for that insurance.",
+        },
+        {
+          type: "paragraph",
+          text: "Basis is the bridge between futures and your farm gate: local cash price = futures price − basis. Basis is normally negative (your local price sits below the exchange) and reflects freight, handling, and local supply and demand. It widens at harvest when supply floods in and narrows later in the season. A farmer who understands basis can decide whether to store: if futures are flat but basis is expected to narrow by $0.15, storing for three months can add that margin. A simple example: futures at $4.50, expected basis −$0.30 gives an expected cash price of $4.20. Buying a $4.20 put at a $0.15 premium sets a floor of $4.05 while keeping any rally above the strike.",
+        },
+        {
+          type: "note",
+          tone: "info",
+          text: "A marketing plan does not have to use futures at all. Many small farms manage risk with forward contracts to a local buyer, staggered sales, and a written price floor they refuse to sell below. The tools should fit the farm — a plan you will not follow is worse than no plan.",
+        },
+        {
+          type: "code",
+          text: "MARKETING PLAN TEMPLATE\n------------------------\n1. Know your breakeven (from your enterprise budget)\n   Minimum acceptable price = breakeven + required margin\n2. Set three targets per crop:\n   [floor]  below this you store or forward-contract\n   [target] covers costs + planned profit — sell a third here\n   [dream]  exceptional price — sell another third if reached\n3. Sell in 3-5 tranches, not all at once\n4. Write the triggers and dates on a calendar\n5. Review monthly and after every major market move\n\nBASIS EXAMPLE\n-------------\nFutures (harvest month)      $4.50/bu\nExpected basis               -$0.30/bu\nExpected local cash price    $4.20/bu\nPut option strike $4.20      premium $0.15\nPrice floor after premium    $4.05/bu (upside open)\n\nTool          Certainty   Upside     Complexity\nCash sale     Full        None       Lowest\nForward       Full        None       Low\nFutures hedge Full        None       Medium\nPut option    Floor only  Open       Medium\nDeferred      None        Open       Low",
+        },
+        {
+          type: "list",
+          items: [
+            "Price risk is managed by locking acceptable prices, not by predicting markets.",
+            "Forward contracts and cash sales trade upside for certainty.",
+            "A put option sets a floor while leaving upside open — you pay a premium for it.",
+            "Basis (futures minus local price) decides whether storing grain pays.",
+            "A written plan with price targets and staggered sales removes emotional selling.",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Price Risk Management Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What is basis?",
+              options: [
+                "The difference between local cash price and futures price",
+                "The cost of growing a crop",
+                "The government support price",
+                "The premium paid for organic grain",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "A put option protects a farmer by:",
+              options: [
+                "Guaranteeing the highest price of the season",
+                "Setting a price floor while leaving upside open",
+                "Eliminating the need to deliver the crop",
+                "Removing all production risk",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why would a farmer sell in tranches rather than all at once?",
+              options: [
+                "It is required by the exchange",
+                "It averages the price across the season and avoids selling everything at one low point",
+                "It reduces storage costs automatically",
+                "It guarantees the highest possible price",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "If futures are $4.50 and your basis is -$0.30, your expected local price is:",
+              options: [
+                "$4.80",
+                "$4.50",
+                "$4.20",
+                "$3.90",
+              ],
+              answerIndex: 2,
             },
           ],
         },

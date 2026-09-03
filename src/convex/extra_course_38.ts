@@ -29,6 +29,12 @@ export const extraCourse38: ExtraCourse = {
   modules: [
     {
       title: "Animal Nutrition Fundamentals",
+      objectives: [
+        "Remember — name the six nutrient classes animals need.",
+        "Understand — explain how energy, protein, and fibre drive performance.",
+        "Apply — match feedstuffs to the nutrient needs of an animal class.",
+        "Analyze — read a feed analysis and identify its limiting nutrient.",
+      ],
       content: [
         { type: "heading", text: "The Science of Animal Feeding" },
         {
@@ -122,6 +128,12 @@ export const extraCourse38: ExtraCourse = {
     },
     {
       title: "Feed Types & Quality Assessment",
+      objectives: [
+        "Remember — compare forages, grains, and protein feeds.",
+        "Understand — explain how quality measures such as dry matter, protein, and energy guide feeding.",
+        "Apply — assess a feed’s quality by sight, smell, and test results.",
+        "Evaluate — judge when a cheap feed is actually poor value.",
+      ],
       content: [
         { type: "heading", text: "Understanding Feed Ingredients" },
         {
@@ -220,6 +232,12 @@ export const extraCourse38: ExtraCourse = {
     },
     {
       title: "Feed Formulation & Ration Balancing",
+      objectives: [
+        "Remember — state what a balanced ration must supply.",
+        "Understand — explain the Pearson square and least-cost principles.",
+        "Apply — balance a simple ration for a target weight gain or milk yield.",
+        "Analyze — adjust a ration when a feed ingredient changes.",
+      ],
       content: [
         { type: "heading", text: "Creating Balanced Rations" },
         {
@@ -313,6 +331,12 @@ export const extraCourse38: ExtraCourse = {
     },
     {
       title: "Pasture Management & Grazing Systems",
+      objectives: [
+        "Remember — compare continuous and rotational grazing.",
+        "Understand — explain how stocking rate and rest periods drive pasture health.",
+        "Apply — set stocking rate and rotation length for a paddock system.",
+        "Evaluate — judge pasture condition and adjust grazing pressure.",
+      ],
       content: [
         { type: "heading", text: "Maximizing Pasture Productivity" },
         {
@@ -404,6 +428,186 @@ export const extraCourse38: ExtraCourse = {
                 "1 acre of pasture",
               ],
               answerIndex: 0,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Feed Storage, Preservation & Safety",
+      objectives: [
+        "Remember — state the moisture targets for stored grain, hay, and silage.",
+        "Understand — explain how mould, heat, and mycotoxins develop in stored feed.",
+        "Apply — store and manage hay and silage to minimise dry-matter losses.",
+        "Evaluate — judge when a stored feed is unsafe to feed to livestock.",
+      ],
+      content: [
+        { type: "heading", text: "Protecting Feed Quality After Harvest" },
+        {
+          type: "paragraph",
+          text: "Feed is at its highest quality the moment it is harvested; everything after that is loss prevention. Grain must be dry before storage — corn below 14% moisture, soybeans below 12% — because moisture above these levels lets moulds and insects multiply and heat the bin. Hay should be baled at 15-18% moisture; wetter hay heats in the stack and can reach spontaneous-combustion temperatures. Silage is the opposite: it must be wet enough (30-35% dry matter) to pack and ferment anaerobically. Getting moisture right at storage time is the single highest-leverage act in feed management.",
+        },
+        {
+          type: "paragraph",
+          text: "Silage quality is decided in the first 48 hours after chopping. The crop must be cut at the right stage, chopped to the right length (about 1-2 cm), packed to exclude air (at least 240 kg of dry matter per cubic metre), and sealed immediately. Lactic-acid bacteria then ferment the sugars, driving pH down to 3.8-4.2, which preserves the feed. Errors show up as losses: slow or poor packing leaves air pockets that allow yeasts and moulds to burn feed (visible as heating and a sweet, mouldy smell); a torn cover lets oxygen back in at the face. Feed out at least 15-30 cm per day across the face and reseal after every removal to keep the exposed surface small.",
+        },
+        {
+          type: "paragraph",
+          text: "Moulds do more than waste feed — several produce mycotoxins that poison livestock. Aflatoxin (from Aspergillus in warm, damp storage) damages the liver and contaminates milk; fusarium toxins reduce intake and fertility. Testing is the only reliable way to know: send a representative sample to a lab when you suspect a problem, and never feed visibly mouldy or heating feed to pregnant or lactating animals. Buy feed on quality, not just price — a cheap, low-quality lot can cost more in lost production than the saving at purchase.",
+        },
+        {
+          type: "note",
+          tone: "warn",
+          text: "Never feed mouldy hay or silage to livestock, especially breeding stock. The visible mould is the least of the problem — invisible mycotoxins can cause abortions, liver damage, and sudden death at levels far below what you can smell or see.",
+        },
+        {
+          type: "code",
+          text: "STORAGE MOISTURE TARGETS\n-------------------------\nGrain (corn)         < 14% moisture\nGrain (soybean)      < 12% moisture\nHay (small bale)     15-18% moisture\nHay (large bale)     14-16% moisture\nSilage (grass)       25-35% dry matter\nSilage (maize)       30-35% dry matter\n\nSILAGE CHECKLIST\n----------------\n[ ] Harvest at correct crop stage\n[ ] Chop length 1-2 cm\n[ ] Pack: 240+ kg DM per m3\n[ ] Seal within 24 hours\n[ ] Weight down covers and repair tears\n[ ] Feed out 15-30 cm per day\n[ ] Reseal face after each removal\n\nMYCOTOXIN ALERT\nAflatoxin: warm, damp grain — liver damage, milk contamination\nFusarium: field and store — intake and fertility losses\nErgot: infected grasses — gangrene and nervous signs\nAlways test suspect feed; never feed it to breeding stock",
+        },
+        {
+          type: "list",
+          items: [
+            "Grain must be dry (corn <14%, soybeans <12%) before storage or it heats and moulds.",
+            "Silage quality is decided in the first 48 hours: chop, pack, and seal fast.",
+            "Lactic-acid fermentation to pH 3.8-4.2 preserves silage by excluding oxygen.",
+            "Feed out 15-30 cm per day from the silage face and reseal after each removal.",
+            "Moulds can produce invisible mycotoxins — test suspect feed before feeding breeding stock.",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Feed Storage Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "Why must silage be packed tightly and sealed within 24 hours?",
+              options: [
+                "To keep it cool in summer",
+                "To exclude oxygen so lactic-acid bacteria ferment it instead of moulds",
+                "To make it easier to load out",
+                "To increase its moisture content",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Corn stored above 14% moisture is at risk of:",
+              options: [
+                "Losing protein content only",
+                "Heating, mould growth, and insect damage in the bin",
+                "Becoming too dry for livestock",
+                "Freezing solid in winter",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why are mycotoxins more dangerous than visible mould?",
+              options: [
+                "They smell worse",
+                "They colour the feed green",
+                "They are invisible and can cause liver damage, abortions, and death at low levels",
+                "They only affect poultry",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "The recommended feed-out rate from a silage face is:",
+              options: [
+                "1-5 cm per week",
+                "15-30 cm per day",
+                "The whole face in one day, once a month",
+                "Whatever is convenient regardless of the face size",
+              ],
+              answerIndex: 1,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Body Condition & Nutrition Troubleshooting",
+      objectives: [
+        "Remember — describe body condition scoring for the main livestock species.",
+        "Understand — explain why condition at key stages drives reproduction and health.",
+        "Apply — score animals and adjust rations across production stages.",
+        "Analyze — trace a herd symptom such as poor milk or low fertility back to nutrition.",
+      ],
+      content: [
+        { type: "heading", text: "Reading the Animal, Adjusting the Ration" },
+        {
+          type: "paragraph",
+          text: "Body condition scoring (BCS) turns a visual judgement into a repeatable measurement. Dairy and beef cattle are scored 1-9 (1 emaciated, 9 obese), sheep and goats 1-5, and pigs 1-5. You assess fat cover over the loin, ribs, and tail head by feel, not just sight. Condition at key moments drives the whole production cycle: cows that calve at BCS 3.0-3.5 (on the 1-9 scale) cycle sooner and conceive better; ewes that lamb at 3.0 (on 1-5) rear stronger lambs. Animals that calve too thin take months to recover fertility; animals that calve too fat are prone to metabolic disease and difficult births.",
+        },
+        {
+          type: "paragraph",
+          text: "Nutritional needs move through the production cycle, and the ration must move with them. A lactating dairy cow needs two to three times the energy of a dry cow, plus more calcium and phosphorus; a ewe in late pregnancy carries most of the lamb's growth and needs a rising plane of nutrition through the last six weeks. Adjust in steps, not jumps: change the ration gradually over 7-10 days so rumen microbes adapt, and rebalance whenever a feed ingredient changes. The transition period around calving deserves the most care — over-conditioned cows that drop intake are the classic path to ketosis and milk fever.",
+        },
+        {
+          type: "paragraph",
+          text: "When a herd shows a pattern of symptoms, nutrition is usually the first suspect. Poor milk fat points to too little effective fibre or too fine a chop; laminitis and acidosis follow excess starch; low fertility and poor coats often trace to energy deficit or mineral gaps; white muscle disease in lambs and calves signals selenium and vitamin E deficiency. Work from the most common cause first — check intake and feed quality before reaching for supplements — and confirm with feed and blood tests before spending on treatments.",
+        },
+        {
+          type: "note",
+          tone: "info",
+          text: "Body condition is a lagging indicator: it reflects the last month of feeding, not today's. Score a sample of animals monthly, keep the records, and you will see problems coming three months before they cost you a calving or a lactation.",
+        },
+        {
+          type: "code",
+          text: "BODY CONDITION QUICK REFERENCE\n------------------------------\nCattle (1-9): 1-2 emaciated, 3 thin, 5 moderate,\n              7 fat, 8-9 obese\nSheep/goats (1-5): 1 emaciated, 3 moderate, 5 obese\n\nKEY STAGE TARGETS (cattle, 1-9):\nCalving:         3.0-3.5\nBreeding:        3.0+ (thin cows cycle late)\nLactation peak:  2.5-3.0 (expected loss, not a problem)\nDry period:      recover to 3.0-3.5\n\nSYMPTOM -> SUSPECT -> ACTION\nLow milk fat     Low effective fibre   Add long forage\nLaminitis/acid   Excess starch         Cut grain, add buffer\nPoor fertility   Energy deficit        Raise energy, check BCS\nWhite muscle      Se deficiency        Selenium/vitamin E\nDull coat, low    Mineral gap           Test feed and blood\nintake                                 before supplementing\n\nRULE: change rations over 7-10 days so rumen microbes adapt",
+        },
+        {
+          type: "list",
+          items: [
+            "Body condition scoring turns visual judgement into a repeatable measurement.",
+            "Condition at calving and lambing drives fertility, milk, and survival for the whole cycle.",
+            "Rations must track the production stage: lactation, late pregnancy, and the dry period all differ.",
+            "Change rations gradually over 7-10 days so the rumen microbes adapt.",
+            "Work from the most common cause: check intake and feed quality before supplementing.",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Condition & Troubleshooting Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "Why score body condition by feel rather than sight alone?",
+              options: [
+                "Feel is the only legal method",
+                "Sight is fooled by coat length and gut fill — fat cover over loin and ribs is felt, not seen",
+                "Feeling is faster than looking",
+                "Sight cannot be done at a distance",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "A cow that calves at body condition 2.5 (on the 1-9 scale) is most likely to:",
+              options: [
+                "Cycle late and conceive poorly",
+                "Produce extra milk",
+                "Have an easier birth",
+                "Need no special attention",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "The classic nutritional cause of laminitis and acidosis in dairy cows is:",
+              options: [
+                "Too little water",
+                "Too much starch and not enough effective fibre",
+                "Too much hay",
+                "Cold drinking water",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why should ration changes be introduced over 7-10 days?",
+              options: [
+                "To give the feed time to arrive",
+                "To let the animals get used to the taste",
+                "To avoid wastage",
+                "To let rumen microbes adapt to the new feed without acidosis",
+              ],
+              answerIndex: 3,
             },
           ],
         },

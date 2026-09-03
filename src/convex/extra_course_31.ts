@@ -29,6 +29,12 @@ export const extraCourse31: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Crop Recommendation AI",
+      objectives: [
+        "Remember — state what a crop recommendation system is and what inputs it uses.",
+        "Understand — explain how soil, climate, and market data combine into a recommendation.",
+        "Apply — trace one recommendation from field data to a suggested crop.",
+        "Evaluate — judge when to trust a model recommendation versus local experience.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -117,6 +123,12 @@ export const extraCourse31: ExtraCourse = {
     },
     {
       title: "Feature Engineering for Agriculture",
+      objectives: [
+        "Remember — list the feature types used in crop models: soil, weather, agronomic, and market.",
+        "Understand — explain why feature quality matters more than model choice.",
+        "Apply — prepare a clean feature set from raw farm and climate data.",
+        "Analyze — spot data leakage and redundancy risks in a feature pipeline.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -205,6 +217,12 @@ export const extraCourse31: ExtraCourse = {
     },
     {
       title: "Model Training & Evaluation",
+      objectives: [
+        "Remember — name the evaluation metrics for classification and regression models.",
+        "Understand — explain the difference between training accuracy and real-world performance.",
+        "Apply — split data correctly and read a confusion matrix or error report.",
+        "Evaluate — judge whether a model generalises beyond the fields it trained on.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -297,6 +315,12 @@ export const extraCourse31: ExtraCourse = {
     },
     {
       title: "Ensemble Methods & Stacking",
+      objectives: [
+        "Remember — define ensemble learning and list common techniques.",
+        "Understand — explain why combining models reduces prediction error.",
+        "Apply — combine base models into an ensemble for a crop task.",
+        "Analyze — compare a single model against an ensemble on the same validation data.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -389,6 +413,12 @@ export const extraCourse31: ExtraCourse = {
     },
     {
       title: "Out-of-Distribution Detection",
+      objectives: [
+        "Remember — define out-of-distribution data in an agricultural context.",
+        "Understand — explain why novel soils, climates, or practices break model assumptions.",
+        "Apply — flag inputs outside the training distribution before recommending.",
+        "Evaluate — judge when a model should abstain rather than guess.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -477,6 +507,12 @@ export const extraCourse31: ExtraCourse = {
     },
     {
       title: "Deploying Crop Recommendation Models",
+      objectives: [
+        "Remember — list the components of a deployed recommendation service.",
+        "Understand — explain how feedback loops improve or degrade deployed models.",
+        "Apply — design a deployment with monitoring, rollback, and retraining triggers.",
+        "Create — sketch an end-to-end deployment plan for a farm advisory service.",
+      ],
       content: [
         {
           type: "paragraph",

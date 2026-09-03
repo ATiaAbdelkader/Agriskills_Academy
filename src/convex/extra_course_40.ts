@@ -29,6 +29,12 @@ export const extraCourse40: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Urban Farming",
+      objectives: [
+        "Remember — define urban farming and list its forms.",
+        "Understand — explain the economics and constraints of city food production.",
+        "Apply — assess the opportunities for urban farming in a locality.",
+        "Evaluate — judge which urban model fits a given site and market.",
+      ],
       content: [
         { type: "heading", text: "Farming Without Farmland" },
         {
@@ -127,6 +133,12 @@ export const extraCourse40: ExtraCourse = {
     },
     {
       title: "Hydroponic Systems",
+      objectives: [
+        "Remember — name the main hydroponic system types.",
+        "Understand — explain how nutrient solution, oxygen, and support differ by system.",
+        "Apply — set up and manage a simple hydroponic system.",
+        "Analyze — troubleshoot pH, EC, and oxygenation problems.",
+      ],
       content: [
         { type: "heading", text: "Growing Without Soil" },
         {
@@ -225,6 +237,12 @@ export const extraCourse40: ExtraCourse = {
     },
     {
       title: "Vertical Farming & Container Farms",
+      objectives: [
+        "Remember — describe the components of vertical and container farms.",
+        "Understand — explain why lighting and climate control dominate their costs.",
+        "Apply — plan a crop cycle for a vertical system.",
+        "Evaluate — judge the energy economics of vertical farming for a crop.",
+      ],
       content: [
         { type: "heading", text: "Stacking Production to Maximize Space" },
         {
@@ -319,6 +337,12 @@ export const extraCourse40: ExtraCourse = {
     },
     {
       title: "Aeroponics & Advanced Techniques",
+      objectives: [
+        "Remember — define aeroponics and its operating principles.",
+        "Understand — explain the advantages and risks of mist-based growing.",
+        "Apply — operate an aeroponic system with correct mist and nutrient control.",
+        "Analyze — diagnose nozzle, root-zone, and disease failures.",
+      ],
       content: [
         { type: "heading", text: "Next-Generation Growing Methods" },
         {
@@ -413,6 +437,12 @@ export const extraCourse40: ExtraCourse = {
     },
     {
       title: "Urban Farm Business Models",
+      objectives: [
+        "Remember — list urban farm revenue models: sales, CSA, education, and services.",
+        "Understand — explain how location and scale shape the viable model.",
+        "Apply — build a simple revenue and cost model for an urban farm.",
+        "Evaluate — judge which model reaches profitability fastest in a city.",
+      ],
       content: [
         { type: "heading", text: "Making Money from City Farming" },
         {
@@ -504,6 +534,96 @@ export const extraCourse40: ExtraCourse = {
                 "100 restaurants at $40/week each",
               ],
               answerIndex: 0,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Urban Farm Operations, Compliance & Community",
+      objectives: [
+        "Remember — list the permits and compliance areas that apply to urban farms.",
+        "Understand — explain why water safety and food safety rules differ by site and market.",
+        "Apply — run a compliant weekly operation: water, hygiene, and records.",
+        "Create — design an operations and community plan for an urban farm.",
+      ],
+      content: [
+        { type: "heading", text: "Running a City Farm That Lasts" },
+        {
+          type: "paragraph",
+          text: "An urban farm lives closer to its neighbours and its regulators than a rural one, so compliance comes first. The common permit areas are: zoning and land use (is growing and selling allowed on the site?), water (is the supply potable or tested to a standard fit for food crops?), food safety (if you sell to restaurants or a farmers market you will need documented hygiene and traceability), structures (hoop houses and stands need building and electrical checks), and waste (compost operations and wash water have rules in built-up areas). Visit your local planning office before you build, not after — one conversation prevents months of rework.",
+        },
+        {
+          type: "paragraph",
+          text: "The weekly operating rhythm of an urban farm is tight because space and time are expensive. The essentials are: a crop plan that tracks every bed or tray from seeding to harvest, a water and fertility schedule tuned to the system (soil beds, containers, or hydroponics each differ), harvest windows set by market days, and a hygiene routine — clean harvest containers, washed and chilled produce, and records of what left the farm and where it went. Because urban farms often sell direct, quality mistakes reach the customer immediately: one bad batch can cost a restaurant account that took a year to win.",
+        },
+        {
+          type: "paragraph",
+          text: "The community is an urban farm's second harvest. Farm stands and CSA shares sell food; education programs, school visits, volunteer days, and workshops sell meaning — and they recruit customers, advocates, and labour. Many urban farms balance a commercial core (which must pay) with an educational layer (which builds the brand and the waiting list). Measure both: revenue per square metre and kilograms grown track the business; customers served, volunteers hosted, and classes run track the mission. Write both sets of numbers down and review them each quarter, then let the data decide where the next season's effort goes.",
+        },
+        {
+          type: "note",
+          tone: "warn",
+          text: "Food safety rules are not optional for direct sellers. If you sell to restaurants, caterers, or a certified market, you must be able to trace any batch of produce from harvest to sale and back. A simple log — what was picked, when, from where, and where it went — is the difference between a correctable complaint and a shutdown.",
+        },
+        {
+          type: "code",
+          text: "URBAN FARM COMPLIANCE CHECKLIST\n--------------------------------\n[ ] Zoning: growing and retail sales allowed on site\n[ ] Water: supply tested to food-crop standard\n[ ] Food safety: hygiene protocol + traceability log\n[ ] Structures: permits for hoop house, stand, electrics\n[ ] Waste: compost and wash-water rules respected\n[ ] Insurance: liability cover for visitors and sales\n\nWEEKLY OPERATIONS RHYTHM\n-------------------------\nMon: plan week, order inputs, check irrigation\nTue-Thu: plant, maintain, harvest per market calendar\nThu/Fri: wash, pack, label, log - chill produce\nSat: market or CSA pickup\nSun: clean, compost, record yields and sales\n\nMEASURE BOTH BOTTOM LINES\nCommercial: revenue/m2, kg grown, waste %\nMission: customers, volunteers, classes, food donated",
+        },
+        {
+          type: "list",
+          items: [
+            "Check zoning, water, food safety, structure, and waste rules before you build.",
+            "A documented hygiene and traceability routine protects direct-sale accounts.",
+            "Match the water and fertility schedule to the system: beds, containers, and hydroponics differ.",
+            "The community layer — classes, volunteers, school visits — builds customers and advocates.",
+            "Track the commercial and the mission bottom lines, and review both quarterly.",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Urban Operations Quiz",
+          passPercent: 70,
+          questions: [
+            {
+              question: "Why visit the planning office before building an urban farm?",
+              options: [
+                "To pay the application fee early",
+                "To reserve a market stall",
+                "To learn which zoning, water, and structure rules apply to the site",
+                "To hire inspectors",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "What does a traceability log need to record?",
+              options: [
+                "Only the total weight sold each week",
+                "What was picked, when, from where, and where it went",
+                "The names of all customers",
+                "Weather conditions each day",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why does quality failure hurt urban farms more than rural ones?",
+              options: [
+                "City customers are legally protected",
+                "Direct sales mean one bad batch reaches the customer immediately and can cost a long-held account",
+                "Urban produce spoils faster",
+                "There are more inspectors in cities",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "The education layer of an urban farm mainly helps by:",
+              options: [
+                "Replacing the need for sales",
+                "Using up surplus produce",
+                "Qualifying for farm subsidies",
+                "Building customers, advocates, and volunteer labour",
+              ],
+              answerIndex: 3,
             },
           ],
         },
