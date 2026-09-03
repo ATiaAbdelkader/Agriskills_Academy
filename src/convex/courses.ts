@@ -208,7 +208,7 @@ type SeedCourse = {
 };
 
 // Bump when seed course content changes so existing deployments upgrade.
-const SEED_CONTENT_VERSION = 9;
+const SEED_CONTENT_VERSION = 10;
 
 const seedCatalog: SeedCourse[] = [
   // Extended catalog — newest tracks first in source; canonical ordering is
@@ -2684,6 +2684,22 @@ const seedCatalog: SeedCourse[] = [
             ],
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "UC IPM - Pest Management Guidelines & monitoring",
+                url: "https://ipm.ucanr.edu/",
+                note: "The reference for crop-by-crop pest monitoring: sampling guidelines, action thresholds and management options from University of California research.",
+              },
+              {
+                label: "Crop Protection Network - Crop Scouting Basics web book",
+                url: "https://cropprotectionnetwork.org/web-books/crop-scouting-basics-for-corn-and-soybean",
+                note: "Free illustrated web book on walk patterns, scouting calendars and when to act - built for field scouts.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Routine vs response",
             passPercent: 60,
@@ -2744,6 +2760,17 @@ const seedCatalog: SeedCourse[] = [
             type: "code",
             prompt: true,
             text: "scout run --field-04 --week-12\n[ok] aphids     4 / plant   threshold 10\n[ok] mildew     trace      threshold 5% leaf\n[warn] armyworm   6 / trap    threshold 8\n[info] record     logged",
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "UW-Madison Crops & Soils - Introduction to Crop Scouting",
+                url: "https://cropsandsoils.extension.wisc.edu/articles/introduction-to-crop-scouting/",
+                note: "Webinar and write-up covering the repeatable weekly loop: pre-field prep, field pattern, data sheets and follow-up.",
+              },
+            ],
           },
           {
             type: "quiz",
@@ -2811,6 +2838,17 @@ const seedCatalog: SeedCourse[] = [
             ],
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "Introduction to Crop Scouting (UF/IFAS via MOspace)",
+                url: "https://mospace.umsystem.edu/items/a3af0ff8-deae-4e56-ab00-6f60b0181d9b",
+                note: "The classic scout-training handout: where to stop, how many stops, and sampling procedures that keep counts comparable.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Sampling method",
             passPercent: 60,
@@ -2871,6 +2909,17 @@ const seedCatalog: SeedCourse[] = [
             type: "note",
             tone: "info",
             text: "If a count jumps, re-check your method before you re-check your sprayer.",
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "UC IPM - Monitoring with Sticky Traps",
+                url: "https://ipm.ucanr.edu/agriculture/floriculture-and-ornamental-nurseries/monitoring-with-sticky-traps/",
+                note: "How to place, check and record sticky-card catches - counting by trap, not by eye.",
+              },
+            ],
           },
           {
             type: "quiz",
@@ -2935,6 +2984,17 @@ const seedCatalog: SeedCourse[] = [
             text: "Spraying below threshold costs money and kills the beneficials doing your work for free.",
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "Crop Protection Network - Insect Thresholds chapter",
+                url: "https://cropprotectionnetwork.org/web-books/crop-scouting-basics-for-corn-and-soybean?section=34-insect-thresholds",
+                note: "How an economic threshold is set and why the scouting count - not the calendar - decides whether to spray.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Thresholds",
             passPercent: 60,
@@ -2990,6 +3050,22 @@ const seedCatalog: SeedCourse[] = [
             type: "code",
             prompt: true,
             text: "scout trend --field-04 --armyworm\n[ok] week 11   2 / trap\n[ok] week 12   6 / trap\n[ok] week 13   9 / trap — threshold crossed\n[ok] action    spray, week 13",
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "farmOS - Logging events (observation logs)",
+                url: "https://farmos.org/guide/logs/",
+                note: "Log pest counts, damage ratings and spray decisions as dated observation logs - the scouting record becomes defensible evidence.",
+              },
+              {
+                label: "farmos/farmos on GitHub",
+                url: "https://github.com/farmos/farmos",
+                note: "Open-source farm record keeping used by thousands of operations; its observation logs map directly onto your scouting records.",
+              },
+            ],
           },
           {
             type: "quiz",
@@ -3065,6 +3141,17 @@ const seedCatalog: SeedCourse[] = [
             ],
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "UMN Extension - Soil Moisture Sensors for Irrigation Scheduling",
+                url: "https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/irrigation/soil-moisture-sensors-irrigation-scheduling",
+                note: "Sensor types, placement depth and reading the numbers so you apply by measurement, not by habit.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "The routine",
             passPercent: 60,
@@ -3120,6 +3207,22 @@ const seedCatalog: SeedCourse[] = [
             type: "code",
             prompt: true,
             text: "irrigation plan --field-04\n[ok] soil      clay loam\n[ok] budget    42 mm/week\n[ok] split     3 applications\n[ok] trigger   moisture < 60% available",
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "FAO Irrigation & Drainage Paper 56 - Crop Evapotranspiration",
+                url: "https://www.fao.org/4/x0490e/x0490e00.htm",
+                note: "The world standard (Penman-Monteith) for computing how much water a crop actually needs from weather data.",
+              },
+              {
+                label: "CIMIS - California Irrigation Management Information System",
+                url: "https://www.cimis.water.ca.gov/",
+                note: "Live weather stations delivering reference evapotranspiration (ETo) - the model for a measure-then-apply routine.",
+              },
+            ],
           },
           {
             type: "quiz",
@@ -3182,6 +3285,17 @@ const seedCatalog: SeedCourse[] = [
             ],
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "OSU Extension - Understanding Soil Water Content & Thresholds for Irrigation Management",
+                url: "https://extension.okstate.edu/fact-sheets/understanding-soil-water-content-and-thresholds-for-irrigation-management",
+                note: "Field capacity, wilting point and available water explained - the band your irrigation actually manages.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Water behavior",
             passPercent: 60,
@@ -3237,6 +3351,22 @@ const seedCatalog: SeedCourse[] = [
             type: "note",
             tone: "info",
             text: "Splitting is not extra water; it is the same water, timed better.",
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "NDSU - Irrigation Scheduling by the Checkbook Method",
+                url: "https://www.ndsu.edu/agriculture/extension/publications/irrigation-scheduling-checkbook-method",
+                note: "The ledger-style scheduler that splits the weekly budget into small, timely applications.",
+              },
+              {
+                label: "Clemson Land-Grant - Checkbook vs FAO-56 scheduling",
+                url: "https://lgpress.clemson.edu/publication/irrigation-scheduling-methods-checkbook-vs-fao-56/",
+                note: "Side-by-side comparison of the two scheduling methods - and why splitting beats the big weekly soak on light soil.",
+              },
+            ],
           },
           {
             type: "quiz",
@@ -3296,6 +3426,22 @@ const seedCatalog: SeedCourse[] = [
             text: "water log --field-04\n[ok] 21 jun   14 mm\n[ok] 24 jun   14 mm\n[ok] 27 jun   14 mm\n[ok] season   42 mm/week — within budget",
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "OSU Extension EM 9612 - Irrigation water: how it is delivered, how it is measured",
+                url: "https://extension.oregonstate.edu/catalog/em-9612-irrigation-water-how-its-delivered-how-its-measured",
+                note: "Flow meters and totalizers that answer the two questions that matter: how much you applied and how much you wasted.",
+              },
+              {
+                label: "OpenET - satellite evapotranspiration data",
+                url: "https://etdata.org/",
+                note: "Field-scale actual ET from satellites - check your applied records against what the crop really used.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "The record",
             passPercent: 60,
@@ -3353,6 +3499,22 @@ const seedCatalog: SeedCourse[] = [
               "Raise the budget through the growth peak.",
               "Cut it back as the crop matures.",
               "Review the whole season's log before next year's plan.",
+            ],
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "WSU Extension - Practical Use of Soil Moisture Sensors for Irrigation Scheduling",
+                url: "https://pubs.extension.wsu.edu/product/practical-use-of-soil-moisture-sensors-for-irrigation-scheduling/",
+                note: "Adjusting the schedule as the season advances: refill points, sensor trends and crop-stage changes.",
+              },
+              {
+                label: "Open-ET/openet-refet-gee on GitHub",
+                url: "https://github.com/Open-ET/openet-refet-gee",
+                note: "Open-source reference evapotranspiration (ASCE) code - compute ETo from your own weather data to fine-tune seasonal rates.",
+              },
             ],
           },
           {
@@ -3429,6 +3591,22 @@ const seedCatalog: SeedCourse[] = [
             ],
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "Penn State Extension - Farm and Equipment Maintenance",
+                url: "https://extension.psu.edu/business-and-operations/land-and-equipment/maintenance/",
+                note: "Articles on tractor maintenance, sprayer care and equipment repair - the three-tier check rhythm in practice.",
+              },
+              {
+                label: "UW-Madison Extension - Plan for Maintenance to Avoid Costly Repairs",
+                url: "https://farms.extension.wisc.edu/articles/plan-for-maintenance-to-avoid-costly-repairs-with-tractor-ownership/",
+                note: "Why scheduled maintenance runs about $0.75-$1.50 per operating hour - far cheaper than the breakdown it prevents.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "The three tiers",
             passPercent: 60,
@@ -3484,6 +3662,22 @@ const seedCatalog: SeedCourse[] = [
             type: "code",
             prompt: true,
             text: "equipment check --pre-start\n[ok] fluids    ok\n[ok] tires     ok\n[ok] guards    fitted\n[ok] ground    clean\n[ok] ready",
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "UNH Extension - Tractor Maintenance Checklist (video)",
+                url: "https://extension.unh.edu/resource/tractor-maintenance-checklist-spring-video",
+                note: "The pre-start pass: fluids, fittings, hoses, lights and the checks most failures skipped.",
+              },
+              {
+                label: "USU Extension - Daily Maintenance Procedures for Efficient Machine Performance",
+                url: "https://digitalcommons.usu.edu/cgi/viewcontent.cgi?referer=&httpsredir=1&article=1538&context=extension_curall",
+                note: "The six-minute daily routine in order - start with fluids, end with a clean machine.",
+              },
+            ],
           },
           {
             type: "quiz",
@@ -3546,6 +3740,17 @@ const seedCatalog: SeedCourse[] = [
             ],
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "University of Kentucky - Top 10 Routine Tractor Maintenance Tasks",
+                url: "https://exclusives.mgcafe.uky.edu/2023/anr/top-10-routine-tractor-maintenance-tasks",
+                note: "The deeper weekly pass: filters, coolant, brakes, linkages and steering - where small problems announce themselves.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Weekly checks",
             passPercent: 60,
@@ -3601,6 +3806,22 @@ const seedCatalog: SeedCourse[] = [
             type: "note",
             tone: "info",
             text: "Winterization is not optional either. A machine that freezes is a machine that fails in spring.",
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "Penn State Extension - Preparing and Storing Farm Equipment for Winter",
+                url: "https://extension.psu.edu/preparing-and-storing-farm-equipment-for-winter/",
+                note: "Winterize fluids, protect metal and store machines so the weather cannot undo a year of care.",
+              },
+              {
+                label: "Cornell CCE - Preparing and Storing Farm Equipment for Winter",
+                url: "https://swnydlfc.cce.cornell.edu/submission.php?id=1868&crumb=grains%7C3",
+                note: "Combine-level detail: blow out tailings and debris, open traps and prep for a clean spring start.",
+              },
+            ],
           },
           {
             type: "quiz",
@@ -3660,6 +3881,22 @@ const seedCatalog: SeedCourse[] = [
             text: "No guard removed, no lock bypassed, no speed that the manual does not allow. Ever.",
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "OSHA - Roll-over protective structures standard 1928.51",
+                url: "https://www.osha.gov/laws-regs/regulations/standardnumber/1928/1928.51",
+                note: "The regulation behind roll-over protection - and why removing safety structures is never an option.",
+              },
+              {
+                label: "WA L&I - Tractor Safety",
+                url: "https://www.lni.wa.gov/safety-health/safety-topics/topics/tractor-safety",
+                note: "Guards, PTO shielding, ROPS and the never-options at a glance - the line between a routine day and a bad one.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Safety rules",
             passPercent: 60,
@@ -3715,6 +3952,17 @@ const seedCatalog: SeedCourse[] = [
             type: "code",
             prompt: true,
             text: "maintenance log --spreader-02\n[ok] 01 mar   walkaround\n[ok] 08 mar   weekly pass\n[ok] 15 mar   walkaround\n[warn] gap    22 mar — none logged\n[info] habit   tighten it back up",
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "Penn State - Managing Machinery and Equipment",
+                url: "https://extension.psu.edu/managing-machinery-and-equipment",
+                note: "Why the maintenance log matters: repair-versus-replace decisions come from the records you keep.",
+              },
+            ],
           },
           {
             type: "quiz",
@@ -3790,6 +4038,17 @@ const seedCatalog: SeedCourse[] = [
             ],
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "UC Davis - Postharvest Research & Extension Center",
+                url: "https://postharvest.ucdavis.edu/",
+                note: "The leading source on postharvest loss prevention, handling and storage for fresh and stored crops.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Where value is lost",
             passPercent: 60,
@@ -3845,6 +4104,17 @@ const seedCatalog: SeedCourse[] = [
             type: "code",
             prompt: true,
             text: "storage preflight --silo-2\n[ok] clean      yes\n[ok] dry        within spec\n[ok] sensors    calibrated\n[ok] ready",
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "NDSU Extension - Drying & Storage topic hub",
+                url: "https://www.ndsu.edu/agriculture/ag-hub/ag-topics/crop-production/drying-storage",
+                note: "The Hellevang grain drying and storage library: moisture targets, natural-air drying limits and airflow rates.",
+              },
+            ],
           },
           {
             type: "quiz",
@@ -3907,6 +4177,22 @@ const seedCatalog: SeedCourse[] = [
             ],
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "OSU Extension - Preparing Grain Bins & Flat Storages Prior to Harvest",
+                url: "https://extension.okstate.edu/fact-sheets/preparing-grain-bins-and-flat-storages-prior-to-harvest-or-incoming-product-storage",
+                note: "The empty-bin-is-not-a-clean-bin routine: sweep, vacuum and treat before a single kernel arrives.",
+              },
+              {
+                label: "Penn State Extension - Preparing Grain Storages for Harvest",
+                url: "https://extension.psu.edu/preparing-grain-storages-for-harvest/",
+                note: "Spray timing (2-3 weeks before filling) and grain protectants for long-term storage.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Cleaning",
             passPercent: 60,
@@ -3962,6 +4248,17 @@ const seedCatalog: SeedCourse[] = [
             type: "code",
             prompt: true,
             text: "storage monitor --silo-2 --week-2\n[ok] temp      14°C — stable\n[ok] moisture  13.8% — within spec\n[ok] sensors   calibrated 1 mar\n[ok] status    holding",
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "NDSU Extension - Storage topic hub",
+                url: "https://www.ndsu.edu/agriculture/ag-hub/ag-topics/crop-production/drying-storage/storage",
+                note: "Keep stored grain cool and dry: temperature targets, moisture checks and the weekly monitoring cadence.",
+              },
+            ],
           },
           {
             type: "quiz",
@@ -4021,6 +4318,22 @@ const seedCatalog: SeedCourse[] = [
             text: "Watch that window closely. It decides what your crop is worth at the elevator.",
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "Iowa State Extension - Time to Get Your Grain Bins Ready for Harvest",
+                url: "https://crops.extension.iastate.edu/post/time-get-your-grain-bins-ready-harvest",
+                note: "What to watch when the bin is full: crusting, damp or warm spots and the spoilage signs that show up early.",
+              },
+              {
+                label: "UMN Crop News - NDSU advice on grain drying and storage",
+                url: "https://blog-crop-news.extension.umn.edu/2019/12/ndsu-offers-advice-on-grain-drying-and.html",
+                note: "Natural-air drying limits (for example 21% corn at 1 cfm per bushel) that set the spec before the first week is over.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "The first two weeks",
             passPercent: 60,
@@ -4078,6 +4391,17 @@ const seedCatalog: SeedCourse[] = [
               "Preflight the space before every load.",
               "Monitor temperature and moisture weekly.",
               "Log every check — the record is your proof.",
+            ],
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "UC Davis - Postharvest Resources library",
+                url: "https://postharvest.ucdavis.edu/postharvest-resources",
+                note: "Free postharvest PDF libraries and toolkits to print and post beside the shed door.",
+              },
             ],
           },
           {

@@ -62,6 +62,62 @@ Update this file each time new resources are found or integrated.
 | M5 Building the plan in three passes ✅ | — | UMD guide + OSU EC 1478 |
 | M6 Logging & defensible decisions ✅ | [farmos/farmos](https://github.com/farmos/farmos) | [farmOS — logging events](https://farmos.org/guide/logs/) |
 
+## Course 6 — Seasonal Scouting: Pests, Disease & Thresholds (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Why routine beats response ✅ | — | [UC IPM](https://ipm.ucanr.edu/) + [Crop Protection Network — Crop Scouting Basics web book](https://cropprotectionnetwork.org/web-books/crop-scouting-basics-for-corn-and-soybean) |
+| M2 The weekly loop ✅ | — | [UW–Madison Crops & Soils — Introduction to Crop Scouting](https://cropsandsoils.extension.wisc.edu/articles/introduction-to-crop-scouting/) |
+| M3 Where and how to sample ✅ | — | [Introduction to Crop Scouting — UF/IFAS (via MOspace)](https://mospace.umsystem.edu/items/a3af0ff8-deae-4e56-ab00-6f60b0181d9b) — sampling procedures |
+| M4 Counting without guessing ✅ | — | [UC IPM — Monitoring with Sticky Traps](https://ipm.ucanr.edu/agriculture/floriculture-and-ornamental-nurseries/monitoring-with-sticky-traps/) |
+| M5 Economic thresholds ✅ | — | [Crop Protection Network — Insect Thresholds chapter](https://cropprotectionnetwork.org/web-books/crop-scouting-basics-for-corn-and-soybean?section=34-insect-thresholds) |
+| M6 Your scouting log as evidence ✅ | [farmos/farmos](https://github.com/farmos/farmos) | [farmOS — Logging events (observation logs)](https://farmos.org/guide/logs/) — pest counts & decisions as dated logs |
+
+## Course 7 — Irrigation & Water Management (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Measure, apply, log ✅ | — | [UMN — Soil Moisture Sensors for Irrigation Scheduling](https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/irrigation/soil-moisture-sensors-irrigation-scheduling) |
+| M2 Matching application to need ✅ | — | [FAO Irrigation & Drainage Paper 56 — Crop Evapotranspiration](https://www.fao.org/4/x0490e/x0490e00.htm) + [CIMIS](https://www.cimis.water.ca.gov/) |
+| M3 Soil types & water behavior ✅ | — | [OSU Extension — Understanding Soil Water Content & Thresholds for Irrigation Management](https://extension.okstate.edu/fact-sheets/understanding-soil-water-content-and-thresholds-for-irrigation-management) |
+| M4 Splitting applications ✅ | — | [NDSU — Irrigation Scheduling by the Checkbook Method](https://www.ndsu.edu/agriculture/extension/publications/irrigation-scheduling-checkbook-method) + [Clemson Land-Grant — Checkbook vs FAO-56](https://lgpress.clemson.edu/publication/irrigation-scheduling-methods-checkbook-vs-fao-56/) |
+| M5 The water record ✅ | — | [OSU Extension EM 9612 — Irrigation water: how it's delivered, how it's measured](https://extension.oregonstate.edu/catalog/em-9612-irrigation-water-how-its-delivered-how-its-measured) + [OpenET](https://etdata.org/) |
+| M6 Seasonal adjustments ✅ | [Open-ET/openet-refet-gee](https://github.com/Open-ET/openet-refet-gee) — ASCE reference-ET code | [WSU — Practical Use of Soil Moisture Sensors for Irrigation Scheduling](https://pubs.extension.wsu.edu/product/practical-use-of-soil-moisture-sensors-for-irrigation-scheduling/) |
+
+## Course 8 — Equipment Care & Safety (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Most failures are skipped checks ✅ | — | [Penn State — Farm and Equipment Maintenance](https://extension.psu.edu/business-and-operations/land-and-equipment/maintenance/) + [UW–Madison — Plan for Maintenance to Avoid Costly Repairs](https://farms.extension.wisc.edu/articles/plan-for-maintenance-to-avoid-costly-repairs-with-tractor-ownership/) |
+| M2 The daily walkaround ✅ | — | [UNH — Tractor Maintenance Checklist (video)](https://extension.unh.edu/resource/tractor-maintenance-checklist-spring-video) + [USU — Daily Maintenance Procedures](https://digitalcommons.usu.edu/cgi/viewcontent.cgi?referer=&httpsredir=1&article=1538&context=extension_curall) |
+| M3 Weekly checks ✅ | — | [Univ. of Kentucky — Top 10 Routine Tractor Maintenance Tasks](https://exclusives.mgcafe.uky.edu/2023/anr/top-10-routine-tractor-maintenance-tasks) |
+| M4 Seasonal service & storage ✅ | — | [Penn State — Preparing and Storing Farm Equipment for Winter](https://extension.psu.edu/preparing-and-storing-farm-equipment-for-winter/) + [Cornell CCE — same topic (combine detail)](https://swnydlfc.cce.cornell.edu/submission.php?id=1868&crumb=grains%7C3) |
+| M5 Safety: guards & never-options ✅ | — | [OSHA — ROPS standard 1928.51](https://www.osha.gov/laws-regs/regulations/standardnumber/1928/1928.51) + [WA L&I — Tractor Safety](https://www.lni.wa.gov/safety-health/safety-topics/topics/tractor-safety) |
+| M6 Building the maintenance habit ✅ | — | [Penn State — Managing Machinery and Equipment](https://extension.psu.edu/managing-machinery-and-equipment) — records drive repair-vs-replace |
+
+## Course 9 — Harvest, Storage & Post-Harvest Basics (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 The crop is won in the field, lost in the shed ✅ | — | [UC Davis — Postharvest Research & Extension Center](https://postharvest.ucdavis.edu/) |
+| M2 Drying to specification ✅ | — | [NDSU — Drying & Storage topic hub](https://www.ndsu.edu/agriculture/ag-hub/ag-topics/crop-production/drying-storage) (Hellevang library) |
+| M3 Cleaning & treating the space ✅ | — | [OSU — Preparing Grain Bins & Flat Storages Prior to Harvest](https://extension.okstate.edu/fact-sheets/preparing-grain-bins-and-flat-storages-prior-to-harvest-or-incoming-product-storage) + [Penn State — Preparing Grain Storages for Harvest](https://extension.psu.edu/preparing-grain-storages-for-harvest/) |
+| M4 Monitoring temperature & moisture ✅ | — | [NDSU — Storage topic hub](https://www.ndsu.edu/agriculture/ag-hub/ag-topics/crop-production/drying-storage/storage) |
+| M5 The first two weeks ✅ | — | [Iowa State — Time to Get Your Grain Bins Ready for Harvest](https://crops.extension.iastate.edu/post/time-get-your-grain-bins-ready-harvest) + [UMN Crop News — NDSU grain drying/storage advice](https://blog-crop-news.extension.umn.edu/2019/12/ndsu-offers-advice-on-grain-drying-and.html) |
+| M6 The storage routine as a habit ✅ | — | [UC Davis — Postharvest Resources library](https://postharvest.ucdavis.edu/postharvest-resources) |
+
+## Course 10 — Sprayer Calibration & Safe Application (✅ 7/7 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Why calibration comes first ✅ | — | [Sprayers 101 — Steps to Calibrate](https://sprayers101.com/steps-calibrate/) + [NDSU — Spray Equipment and Calibration](https://www.ndsu.edu/agriculture/extension/publications/spray-equipment-and-calibration) |
+| M2 The calibration math ✅ | — | [Sprayers 101 — Boom Sprayer Calibration](https://sprayers101.com/articles/boom-sprayers/calibration/) + [LSU AgCenter — Boom Sprayer Calibration](https://www.lsuagcenter.com/topics/lawn_garden/commercial_horticulture/turfgrass/management-practices/calibration-methods/Boom-Sprayer-Calibration) |
+| M3 Nozzle selection & wear ✅ | — | [Sprayers 101 — Four Rules of Nozzle Selection](https://sprayers101.com/nozzle-choice-2/) + [NDSU — Selecting Nozzles with Drift-Reducing Technology](https://www.ndsu.edu/agriculture/extension/publications/spray-application-technology-selecting-spray-nozzles-drift-reducing) |
+| M4 Drift & the weather ✅ | — | [Pesticide Environmental Stewardship — Pesticide Drift](https://pesticidestewardship.org/pesticide-drift/) + [NPIC — Pesticide Drift](https://npic.orst.edu/reg/drift.html) |
+| M5 PPE & mixing safely ✅ | — | [NPIC — Safe Use Practices](https://npic.orst.edu/health/safeuse.html) + [NPIC — Minimizing Exposure at Work](https://npic.orst.edu/health/minwork.html) |
+| M6 Record keeping & verification ✅ | — | [USDA AMS — Understanding Federal Pesticide Recordkeeping](https://www.ams.usda.gov/rules-regulations/pesticide-records/understanding) + [Pesticide Stewardship — Private Applicator Record Requirements](https://pesticidestewardship.org/records/private-applicator-requirements/) |
+| M7 Practical Calibration Challenges ✅ | — | [Sprayers 101](https://sprayers101.com/) + [Sprayers 101 on YouTube](https://www.youtube.com/channel/UCWCRd5BT1iLg8GRB9hmNd7g) |
+
 ---
 
 ## Parked resources (researched, best fit in later courses)
@@ -69,6 +125,10 @@ Update this file each time new resources are found or integrated.
 | Resource | Fits course | Notes |
 |---|---|---|
 | [ISRIC/SoilGrids](https://github.com/ISRICWorldSoil/SoilGrids) + [soilgrids.org](https://soilgrids.org/) | 61 AI-Based Soil Analysis, 30 IoT Soil Sensing, 4–5 soil courses | Open 250 m global soil-property maps — add when those courses are integrated |
+| [farmOS observation logs](https://farmos.org/guide/logs/) | Course 6 M6 | Integrated ✅ — scouting counts as dated observations |
+| [OpenET — etdata.org](https://etdata.org/) + [Open-ET GitHub org](https://github.com/Open-ET) | Course 7 (M5/M6) + later IoT/ET courses | Integrated ✅ — satellite ET vs applied records |
+| [Sprayers 101](https://sprayers101.com/) (articles + [YouTube](https://www.youtube.com/channel/UCWCRd5BT1iLg8GRB9hmNd7g)) | Course 10 + any sprayer/applicator course | Integrated ✅ — calibration, nozzles, drift |
+| [Crop Protection Network](https://cropprotectionnetwork.org/web-books/crop-scouting-basics-for-corn-and-soybean) | Course 6 (M1, M5) + pest courses 24, 28 | Integrated ✅ — scouting web book + threshold chapter |
 | [1EdTech validator](https://github.com/1EdTech/digital-credentials-public-validator) | certificates/cert-templates work | Already used in Course 1 M6 |
 
 ## How to add resources

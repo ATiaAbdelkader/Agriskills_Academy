@@ -65,6 +65,22 @@ export const extraCourse10: ExtraCourse = {
           text: "Most drift complaints and residue violations trace back to uncalibrated equipment, not malicious intent. Documenting your calibration makes every application defensible.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Sprayers 101 - Steps to Calibrate Your Field Sprayer",
+              url: "https://sprayers101.com/steps-calibrate/",
+              note: "The professional checklist: inspect, replace nozzles worn more than 10%, then catch-test - before the season and after any change.",
+            },
+            {
+              label: "NDSU - Spray Equipment and Calibration",
+              url: "https://www.ndsu.edu/agriculture/extension/publications/spray-equipment-and-calibration",
+              note: "Publication on why calibration comes first, including the drift costs of skipping it - shielded booms cut drift by 50% or more.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Calibration mindset",
           passPercent: 70,
@@ -150,6 +166,22 @@ export const extraCourse10: ExtraCourse = {
           text: "Speed has a larger effect than most operators realize: going 10% faster applies roughly 10% less product. If your target is 100 L/ha and you drive 9 km/h instead of 8 km/h, you apply 81 L/ha — almost 20% under the rate.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Sprayers 101 - Boom Sprayer Calibration article",
+              url: "https://sprayers101.com/articles/boom-sprayers/calibration/",
+              note: "Formulas, nozzle spacing and speed checks - the worked math behind litres per hectare at field speed.",
+            },
+            {
+              label: "LSU AgCenter - Boom Sprayer Calibration",
+              url: "https://www.lsuagcenter.com/topics/lawn_garden/commercial_horticulture/turfgrass/management-practices/calibration-methods/Boom-Sprayer-Calibration",
+              note: "Step-by-step worked example: measure spacing, catch nozzle output and compute the application rate.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Calibration math",
           passPercent: 70,
@@ -227,6 +259,22 @@ export const extraCourse10: ExtraCourse = {
             "ISO colour codes standardize output rates across manufacturers.",
             "Replace nozzles as a set — mixed ages spray unevenly and create streaks.",
             "Test output from every nozzle every 100 hours of use.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Sprayers 101 - Four Rules of Nozzle Selection",
+              url: "https://sprayers101.com/nozzle-choice-2/",
+              note: "Droplet size, air-induction and pressure ranges - the four rules that pick the right tip for the job.",
+            },
+            {
+              label: "NDSU - Selecting Spray Nozzles with Drift-Reducing Technology",
+              url: "https://www.ndsu.edu/agriculture/extension/publications/spray-application-technology-selecting-spray-nozzles-drift-reducing",
+              note: "Micron-scale droplet classes and how low-drift nozzles balance coverage against drift.",
+            },
           ],
         },
         {
@@ -308,6 +356,22 @@ export const extraCourse10: ExtraCourse = {
           type: "note",
           tone: "warn",
           text: "A temperature inversion can hold fine droplets in a low layer and carry them sideways for kilometres. If the air feels still but haze hangs low, that is a red flag — wait.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Pesticide Environmental Stewardship - Pesticide Drift",
+              url: "https://pesticidestewardship.org/pesticide-drift/",
+              note: "What drift is, why it happens, and the buffers and conditions that keep product on target.",
+            },
+            {
+              label: "NPIC - Pesticide Drift",
+              url: "https://npic.orst.edu/reg/drift.html",
+              note: "Drift basics including temperature inversions - when the air says stop even if the wind does not.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -395,6 +459,22 @@ export const extraCourse10: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "NPIC - Safe Use Practices for Pesticides",
+              url: "https://npic.orst.edu/health/safeuse.html",
+              note: "Label PPE, protective gear and hygiene before, during and after the job.",
+            },
+            {
+              label: "NPIC - Minimizing Exposure at Work",
+              url: "https://npic.orst.edu/health/minwork.html",
+              note: "Mixing, loading and equipment-cleaning exposure: wear PPE, contain spills and wash up properly.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Safe mixing",
           passPercent: 70,
@@ -478,6 +558,22 @@ export const extraCourse10: ExtraCourse = {
           type: "note",
           tone: "info",
           text: "Digital records beat paper for traceability: GPS-tagged spray logs auto-capture location, and timestamps match weather station data. Simple spreadsheet templates work for small operations; dedicated farm software earns its cost above 200 hectares.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA AMS - Understanding Federal Pesticide Recordkeeping",
+              url: "https://www.ams.usda.gov/rules-regulations/pesticide-records/understanding",
+              note: "The federally required fields: product name, EPA registration number, amount, location, date and applicator.",
+            },
+            {
+              label: "Pesticide Stewardship - Private Applicator Record Requirements",
+              url: "https://pesticidestewardship.org/records/private-applicator-requirements/",
+              note: "Additional details like wind speed and temperature that make your spray log defensible in an audit.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -568,6 +664,22 @@ export const extraCourse10: ExtraCourse = {
             "Challenge 3 (Tank Mix): Order products correctly and calculate volumes — tests mixing protocol knowledge.",
             "Challenge 4 (Weather Window): Make real-time decisions about spray windows — tests risk assessment and label compliance.",
             "Challenge 5 (Audit Prep): Maintain inspection-ready documentation — tests record-keeping habits.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Sprayers 101",
+              url: "https://sprayers101.com/",
+              note: "Work the five challenges against the site's calibration, nozzle and drift references - the answers live in the articles.",
+            },
+            {
+              label: "Sprayers 101 on YouTube",
+              url: "https://www.youtube.com/channel/UCWCRd5BT1iLg8GRB9hmNd7g",
+              note: "Video walkthroughs of calibration and maintenance to study before the hands-on challenges.",
+            },
           ],
         },
         {
