@@ -29,6 +29,13 @@ export const extraCourse34: ExtraCourse = {
   modules: [
     {
       title: "ML Pipeline Overview for Agriculture",
+      objectives: [
+        "Remember — name the seven stages of a production agricultural ML pipeline and the data artifacts that flow between them.",
+        "Understand — explain why temporal non-stationarity makes farm models degrade and why monitoring beats one-time training.",
+        "Apply — map a farm question (e.g. \"when will rust appear in this field?\") onto a concrete pipeline architecture.",
+        "Analyze — compare batch retraining vs event-triggered retraining for slowly drifting crop and weather conditions.",
+        "Evaluate — judge whether a pipeline is production-ready by its reproducibility, modularity, and rollback story.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -117,6 +124,13 @@ export const extraCourse34: ExtraCourse = {
     },
     {
       title: "Data Preprocessing & Quality",
+      objectives: [
+        "Remember — list the common quality defects in farm data (missing values, outliers, bias, mislabels, duplication).",
+        "Understand — explain how sensor drift, weather-station gaps, and GPS jitter corrupt features in different ways.",
+        "Apply — choose imputation vs exclusion for missing values based on the missingness proportion and mechanism.",
+        "Analyze — diagnose label noise in a crop-disease image set using agreement heuristics and confident-learning signals.",
+        "Evaluate — set a minimum per-feature quality bar that a farm dataset must clear before training begins.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -205,6 +219,13 @@ export const extraCourse34: ExtraCourse = {
     },
     {
       title: "Model Selection & Comparison",
+      objectives: [
+        "Remember — recall the strengths and limits of linear baselines, gradient boosting, CNNs, and sequence models for ag data.",
+        "Understand — explain the bias-variance and data-efficiency trade-offs behind model choice at small farm-dataset scale.",
+        "Apply — pick a baseline plus a candidate set for a tabular yield-prediction problem with strong domain priors.",
+        "Analyze — read learning curves and residual plots to identify underfitting or overfitting before final selection.",
+        "Evaluate — compare models by agronomic usefulness (cost of an actionable error) rather than RMSE or AUC alone.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -293,6 +314,13 @@ export const extraCourse34: ExtraCourse = {
     },
     {
       title: "Hyperparameter Tuning with Optuna",
+      objectives: [
+        "Remember — define hyperparameters vs model parameters and name Optuna's core objects (study, trial, sampler).",
+        "Understand — explain why Bayesian optimization (TPE) beats random and grid search on costly agricultural pipelines.",
+        "Apply — define a sensible search space for a gradient-boosting model with early stopping and a bounded budget.",
+        "Analyze — inspect the trial history to detect overfitting of the search itself (e.g. tuning on the test set).",
+        "Create — design a tuning budget that fits the farm's compute constraints and retraining schedule.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -381,6 +409,13 @@ export const extraCourse34: ExtraCourse = {
     },
     {
       title: "Temporal & Geographic Validation",
+      objectives: [
+        "Remember — restate why random K-fold is invalid when samples share fields, seasons, or weather events.",
+        "Understand — explain the leakage paths in agriculture data: temporal autocorrelation, spatial proximity, and duplicated imagery.",
+        "Apply — implement group and time-based splits (train 2015-2021, test 2022) in an evaluation plan.",
+        "Analyze — compare block CV vs leave-location-out error estimates on a multi-season, multi-field trial dataset.",
+        "Evaluate — judge the generalization claims of ag ML papers or repos by the strength of their validation protocol.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -469,6 +504,13 @@ export const extraCourse34: ExtraCourse = {
     },
     {
       title: "Production Inference & Monitoring",
+      objectives: [
+        "Remember — list the serving components: input validation, feature store, model registry, prediction logging, and alerts.",
+        "Understand — explain why concept and covariate drift appear with seasons, new varieties, and changing farm practices.",
+        "Apply — define drift detectors (PSI/KS on predictions, distribution checks on features) with concrete alert thresholds.",
+        "Analyze — trace a bad prediction back through features, model version, and pipeline stages to find the failure point.",
+        "Create — design a retraining trigger policy that balances accuracy, compute cost, and farm-season risk.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -557,6 +599,13 @@ export const extraCourse34: ExtraCourse = {
     },
     {
       title: "Hands-On Agricultural Datasets & Exercises",
+      objectives: [
+        "Remember — name the benchmark datasets used in this module (PlantVillage, OpenSourceAgriculture, ISRIC SoilGrids, FAOSTAT) and their scale and license.",
+        "Understand — explain how each dataset's structure (image folders, CSV tables, NetCDF rasters) maps onto a modeling task.",
+        "Apply — run the guided exercises: a small leaf-disease classifier, a soil-property regressor, and a yield explorer.",
+        "Analyze — compare your model's error profile on held-out locations and classes against the published benchmark.",
+        "Create — propose a dataset collection plan (photos, sensors, logbooks) that avoids the failure modes seen in public ag datasets.",
+      ],
       content: [
         {
           type: "paragraph",

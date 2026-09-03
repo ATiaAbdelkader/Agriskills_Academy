@@ -24,6 +24,13 @@ export const extraCourse66: ExtraCourse = {
   modules: [
     {
       title: "Climate Change & Agricultural Impact",
+      objectives: [
+        "Remember — recall the quantified yield sensitivities of major crops per degree of warming (wheat 6%, maize 7.4%, rice 3.2%, soybean 3.1%).",
+        "Understand — explain the IPCC AR6 projections (temperature, precipitation, extremes) and why regional impacts vary.",
+        "Apply — estimate how projected local climate shifts would change a given farm's yield outlook and input budget.",
+        "Analyze — separate adaptation actions from mitigation actions and identify which are decision-relevant for a farm plan.",
+        "Evaluate — assess which climate risk (drought, flood, heat) dominates for a specific agro-ecosystem.",
+      ],
       content: [
         { type: "paragraph", text: "Climate change is the greatest threat to global food security. Rising temperatures, shifting rainfall patterns, and increasing extreme weather events are already reducing crop yields. AI provides the tools to predict, adapt, and build resilience." },
         { type: "paragraph", text: "Current Impacts: Global crop yields declining 2-6% per decade due to climate change. Each 1 degree C increase reduces wheat yields by 6%, rice by 3.2%, maize by 7.4%, and soybeans by 3.1%. These losses compound with extreme events." },
@@ -40,6 +47,13 @@ export const extraCourse66: ExtraCourse = {
     },
     {
       title: "AI Weather Prediction for Agriculture",
+      objectives: [
+        "Remember — name the leading AI weather models (GenCast, Pangu-Weather, FourCastNet, AIFS) and their typical forecast horizons.",
+        "Understand — explain why global 10-25 km models must be downscaled to field scale (1 km or less) before they guide farm decisions.",
+        "Apply — use seasonal and ensemble outlooks to make a crop-selection or planting-timing decision under quantified uncertainty.",
+        "Analyze — compare AI vs numerical weather prediction skill on the events that matter to farming (frost, rain windows, growing degree days).",
+        "Evaluate — judge when a forecast is reliable enough to trigger a high-stakes action such as frost protection.",
+      ],
       content: [
         { type: "paragraph", text: "Accurate weather prediction at field scale is essential for climate adaptation. AI weather models now outperform traditional numerical weather prediction for specific agricultural applications." },
         { type: "paragraph", text: "AI Weather Models: Google DeepMind's GenCast, Huawei's Pangu-Weather, NVIDIA's FourCastNet, and ECMWF's AIFS. These ML models predict global weather patterns 10x faster than traditional models with comparable or better accuracy for 1-10 day forecasts." },
@@ -56,6 +70,13 @@ export const extraCourse66: ExtraCourse = {
     },
     {
       title: "Drought Prediction & Water Management",
+      objectives: [
+        "Remember — list the standard drought indices (SPI, SPEI, PDSI) and the data each one consumes.",
+        "Understand — explain how AI fuses multiple precursors (soil moisture, snowpack, ENSO, NDVI anomaly, groundwater) into a 2-6 month early warning.",
+        "Apply — build a deficit-irrigation schedule that prioritizes critical crop growth stages under a predicted water cap.",
+        "Analyze — compare full, deficit, and regulated-deficit irrigation strategies across drought severity scenarios.",
+        "Evaluate — decide when a seasonal drought forecast should change crop choice, planted area, or insurance cover.",
+      ],
       content: [
         { type: "paragraph", text: "Drought is the most damaging climate hazard for agriculture. AI-powered drought prediction and water management help farmers prepare, adapt, and minimize losses during water scarcity." },
         { type: "paragraph", text: "Drought Indices: SPI (Standardized Precipitation Index), SPEI (Standardized Precipitation-Evapotranspiration Index), PDSI (Palmer Drought Severity Index), soil moisture deficit indices. AI combines these with satellite data for comprehensive drought assessment." },
@@ -72,6 +93,13 @@ export const extraCourse66: ExtraCourse = {
     },
     {
       title: "Flood Risk Assessment & Management",
+      objectives: [
+        "Remember — list the inputs of an AI flood forecast (rainfall, terrain, soil saturation, river levels) and the accuracy of 24-72 hour models.",
+        "Understand — explain how inundation models translate a forecast into field-level water depth, duration, and recession timing.",
+        "Apply — select flood-resilient practices (raised beds, Sub1 rice, controlled drainage, buffers) for a given flood regime.",
+        "Analyze — interpret post-flood NDVI damage maps to prioritize salvage, replanting, and soil recovery actions.",
+        "Evaluate — design a field-level flood early-warning and response plan with clear action thresholds.",
+      ],
       content: [
         { type: "paragraph", text: "Flooding causes $5 billion in agricultural losses annually. AI predicts flood risk, models inundation extent, and recommends adaptation strategies for flood-prone agricultural areas." },
         { type: "paragraph", text: "Flood Prediction: AI models combining rainfall forecasts, terrain analysis (DEM), soil saturation, river levels, and land use data to predict flood probability at field scale. Random Forest and LSTM models achieve 85-95% accuracy for 24-72 hour flood forecasts." },
@@ -88,6 +116,13 @@ export const extraCourse66: ExtraCourse = {
     },
     {
       title: "Heat Stress Management with AI",
+      objectives: [
+        "Remember — state the livestock THI stress threshold (72) and the yield loss per heat day during crop flowering (1-3%).",
+        "Understand — explain the heat-stress physiology: pollen sterility, night respiration consuming grain fill, and canopy temperature.",
+        "Apply — sequence protective actions (overhead cooling, kaolin film, shade, ventilation, timing) as a 3-7 day heat event approaches.",
+        "Analyze — compare the cost-effectiveness of crop cooling vs livestock cooling options for a specific operation.",
+        "Evaluate — judge when to accept heat risk vs spend on protection, given forecast confidence and crop stage.",
+      ],
       content: [
         { type: "paragraph", text: "Extreme heat events are increasing in frequency and intensity. AI helps predict heat stress impacts on crops and livestock and recommends protective strategies." },
         { type: "paragraph", text: "Heat Stress Impacts: Above critical thresholds, crops suffer: pollen sterility (corn above 35 degrees C during tasseling), reduced photosynthesis, accelerated senescence, and fruit drop. Each heat day during flowering can reduce yield by 1-3%." },
@@ -104,6 +139,13 @@ export const extraCourse66: ExtraCourse = {
     },
     {
       title: "Building Climate-Resilient Farming Systems",
+      objectives: [
+        "Remember — restate the three pillars of Climate-Smart Agriculture (productivity, resilience, emissions).",
+        "Understand — explain how diversification, carbon farming, and financial instruments interact to buffer climate shocks.",
+        "Apply — draft a scenario-informed diversification plan (crop mixes, agroforestry, water) for a model farm using 30-year simulations.",
+        "Analyze — critique a resilience plan's blind spots (finance, community access, equity) through the CSA lens.",
+        "Create — synthesize an integrated climate-resilience roadmap combining AI tools, policy support, and infrastructure investment.",
+      ],
       content: [
         { type: "paragraph", text: "This final module integrates AI tools into comprehensive climate resilience strategies, building farming systems that can withstand and adapt to changing climate conditions." },
         { type: "paragraph", text: "Climate-Smart Agriculture (CSA) Framework: (1) Sustainably increase productivity, (2) Enhance resilience to climate shocks, (3) Reduce greenhouse gas emissions where possible. AI supports all three pillars through precision management and decision support." },
@@ -122,6 +164,13 @@ export const extraCourse66: ExtraCourse = {
     },
     {
       title: "Satellite-Based Climate Monitoring for Farms",
+      objectives: [
+        "Remember — match key missions (MODIS, Sentinel-2, Landsat, SMAP, GRACE) to their resolution, revisit time, and measured variable.",
+        "Understand — explain how satellite indices (NDVI anomaly, LST, SPI/SPEI) expose crop stress ahead of visible symptoms.",
+        "Apply — design an Earth Engine pipeline (atmospheric correction → cloud masking → compositing → anomaly detection) for drought alerts.",
+        "Analyze — interpret a satellite-based drought warning against ground-truth checks before taking action.",
+        "Evaluate — recommend the free data stack that fits a smallholder advisory service vs a commercial monitoring product.",
+      ],
       content: [
         { type: "paragraph", text: "Satellite remote sensing provides the most powerful tool for monitoring climate impacts on agriculture at field, regional, and global scales. NASA's Earth Observation System, ESA's Copernicus program, and commercial providers offer free or low-cost access to decades of continuous climate data that, when processed through AI pipelines, reveal crop stress, drought progression, and extreme weather impacts invisible to ground-based monitoring alone." },
         { type: "paragraph", text: "Key Satellite Data Sources for Climate Adaptation: (1) MODIS (NASA, free) — 250m-1km resolution, daily revisit since 2000, 20+ years of continuous vegetation indices (NDVI, EVI, LST), essential for long-term trend analysis; (2) Sentinel-2 (ESA, free) — 10m resolution, 5-day revisit, 13 spectral bands including red-edge for precise crop health mapping; (3) Landsat 8/9 (NASA/USGS, free) — 30m resolution, thermal band for surface temperature and evapotranspiration estimation; (4) SMAP (NASA, free) — soil moisture at 9km resolution, critical for drought monitoring and irrigation scheduling; (5) GRACE/GRACE-FO (NASA, free) — measures groundwater storage changes, essential for monitoring aquifer depletion in irrigated agriculture." },

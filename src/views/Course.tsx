@@ -1101,6 +1101,27 @@ export default function Course() {
                               </span>
                             )}
                           </header>
+                          {m.objectives && m.objectives.length > 0 && (
+                            <div className="border-b border-border px-4 py-3 sm:px-6">
+                              <p className="text-[11px] font-semibold uppercase tracking-wider text-term-green">
+                                [objectives] on passing this module you will be
+                                able to
+                              </p>
+                              <ul className="mt-2 space-y-1.5">
+                                {m.objectives.map((obj, oi) => (
+                                  <li
+                                    key={oi}
+                                    className="flex items-start gap-2.5 text-[13px] leading-6 text-foreground/80"
+                                  >
+                                    <span className="mt-1 shrink-0 font-mono text-[10px] text-term-amber">
+                                      {String(oi + 1).padStart(2, "0")}
+                                    </span>
+                                    <span>{obj}</span>
+                                  </li>
+                                ))}
+                              </ul>
+                            </div>
+                          )}
                           <div className="space-y-4 px-4 py-5 sm:px-6">
                             {m.content.map((block, bi) => {
                               let quizIndex = -1;

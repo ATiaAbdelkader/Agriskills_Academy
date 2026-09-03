@@ -56,9 +56,13 @@ export const contentBlockValidator = v.union(
 export type ContentBlock = Infer<typeof contentBlockValidator>;
 
 // One module of a course: a titled section of content that ends (by
-// convention) with a quiz whose pass unlocks the next module.
+// convention) with a quiz whose pass unlocks the next module. Modules may
+// declare learning objectives (GitHub4Farms-style, mapped to Bloom's
+// taxonomy verbs) that are rendered above the content so students know
+// what they should be able to do after passing the module quiz.
 export const courseModuleValidator = v.object({
   title: v.string(),
+  objectives: v.optional(v.array(v.string())),
   content: v.array(contentBlockValidator),
 });
 export type CourseModule = Infer<typeof courseModuleValidator>;
