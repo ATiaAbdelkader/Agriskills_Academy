@@ -24,6 +24,12 @@ export const extraCourse72: ExtraCourse = {
   modules: [
     {
       title: "Vineyard Mapping, Remote Sensing & Terroir Analysis",
+      objectives: [
+        "Remember — name the main satellite and proximal sensing sources used in vineyards.",
+        "Understand — explain how NDVI and vigor maps relate to canopy and terroir variation.",
+        "Apply — create a vineyard vigor map and translate it into management zones.",
+        "Analyze — connect soil, elevation, and microclimate layers to quality patterns.",
+      ],
       content: [
         { type: "paragraph", text: "Precision viticulture treats every vine as an individual. Using GPS mapping, drone imagery, soil sensors, and historical yield data, vineyards are divided into management zones -- each receiving tailored irrigation, fertilization, and canopy management. The global precision viticulture market reached $1.8 billion in 2024, driven by labor shortages, climate volatility, and premium wine consumers demanding consistent quality. A single management zone approach wastes 20-40% of inputs on areas that do not need them while under-serving areas that do." },
         { type: "paragraph", text: "NDVI and Vegetation Indices: Normalized Difference Vegetation Index (NDVI = (NIR - Red) / (NIR + Red)) from drone or satellite imagery reveals vine vigor patterns across the vineyard. NDVI ranges: 0.2-0.4 (bare soil/sparsely vegetated), 0.4-0.6 (moderate vigor -- ideal for quality wine), 0.6-0.8 (high vigor -- may need canopy management), 0.8+ (excessive vigor -- shading risk). Additional indices: NDRE (Red Edge) for chlorophyll content, CWSI (Crop Water Stress Index) for irrigation scheduling, and GNDVI (Green NDVI) for early-season canopy assessment when NDVI saturates." },
@@ -45,6 +51,12 @@ export const extraCourse72: ExtraCourse = {
     },
     {
       title: "Harvest Timing, NIR Spectroscopy & Quality Prediction",
+      objectives: [
+        "Remember — list the berry chemistry indicators that define ripeness.",
+        "Understand — how NIR spectroscopy estimates sugar, acid, and phenolic maturity.",
+        "Apply — run a block-level sampling protocol to time harvest.",
+        "Evaluate — judge when machine pick vs hand pick serves the wine style.",
+      ],
       content: [
         { type: "paragraph", text: "Harvest timing is the single most consequential winemaking decision -- it determines the balance between sugar accumulation (potential alcohol), acid retention (freshness), tannin maturity (mouthfeel), and aromatic precursor development (complexity). These four dimensions rarely peak simultaneously, forcing winemakers to choose a style. AI models that analyze weather forecasts, historical vintage data, and real-time sensor readings now predict optimal harvest windows 7-14 days in advance with 85-90% accuracy." },
         { type: "paragraph", text: "The Ripening Timeline: Berry development follows a double-sigmoid curve. Phase 1 (set to veraison, 30-50 days): berry growth, acid accumulation (malic acid peaks), hard seeds. Veraison (color change): sugar import accelerates, acid degradation begins, anthocyanin synthesis starts. Phase 2 (veraison to harvest, 30-60 days): sugar rises 1-2 Brix/week, pH increases (0.01-0.02/week), anthocyanins peak (2-4 weeks post-veraison for many varieties), tannin polymerization continues. Optimal harvest: when multiple quality dimensions align with the desired wine style." },
@@ -65,6 +77,12 @@ export const extraCourse72: ExtraCourse = {
     },
     {
       title: "Fermentation Control, Yeast Management & Smart Winemaking",
+      objectives: [
+        "Remember — recall the key fermentation parameters (temperature, Brix, yeast health).",
+        "Understand — how yeast management and nutrient timing shape aroma and completion.",
+        "Apply — monitor fermentations and correct deviations in real time.",
+        "Analyze — diagnose stuck or sluggish fermentation causes from data.",
+      ],
       content: [
         { type: "paragraph", text: "Fermentation is the transformation of grape must into wine through yeast metabolism of sugar into ethanol and CO2. This seemingly simple biochemical process involves hundreds of intermediate reactions producing flavor compounds, aromatic precursors, and textural elements that define wine quality. Temperature control during fermentation is the most critical variable: red wines fermented too warm lose aromatic complexity; white wines fermented too hot produce flat, oxidative characters; and temperature excursions of even 3C during active fermentation can produce off-flavors that no amount of post-fermentation correction can fix." },
         { type: "paragraph", text: "Temperature Management by Wine Style: (1) Red wines: 22-28C during fermentation (warm enough for color extraction from skins, cool enough to preserve fruit character). Cold soak at 5-10C for 3-5 days pre-fermentation extracts color without tannin. Peak fermentation temperature should not exceed 30C (yeast stress, volatile acidity production). (2) White wines: 12-16C for aromatic preservation. Cool fermentation preserves thiols (tropical fruit aromas in Sauvignon Blanc) and esters (floral notes in Riesling). (3) Sparkling base: 10-14C for delicate acidity retention. (4) Rosé: 14-18C, brief skin contact (2-6 hours) at controlled temperature." },
@@ -85,6 +103,12 @@ export const extraCourse72: ExtraCourse = {
     },
     {
       title: "Zone Management, Variable-Rate Application & Canopy Optimization",
+      objectives: [
+        "Understand — how variable-rate application adjusts inputs by zone.",
+        "Apply — build zone maps from vigor, soil, and yield data.",
+        "Analyze — compare uniform vs variable-rate economics for a block.",
+        "Evaluate — decide which canopy interventions justify precision input.",
+      ],
       content: [
         { type: "paragraph", text: "Vineyards are naturally heterogeneous -- soil depth, drainage, slope aspect, and microclimate create vigor zones within a single block. Management zones are built by layering NDVI imagery, soil electrical conductivity maps, historical yield data, and topographic analysis, then clustering into 3-5 distinct zones per block. Each zone receives its own prescription for irrigation, fertilization, canopy management, and harvest timing. The goal: every vine in a zone produces fruit at the same maturity, enabling zone-by-zone harvesting and consistent quality." },
         { type: "paragraph", text: "Variable-Rate Application (VRA) in Viticulture: GPS-guided equipment adjusts input rates on-the-fly as it moves through different zones. (1) Fertigation: high-vigor zones receive reduced nitrogen (excess N promotes vegetative growth over fruit quality), low-vigor zones receive targeted micro-nutrient injections (zinc, boron, iron). Savings: 15-25% of fertilizer cost. (2) Irrigation: sand zones (low water-holding) receive 20-40% more water; clay zones receive less. Savings: 20-30% of water with no yield loss. (3) Canopy management: high-vigor rows receive aggressive hedging and leaf removal; low-vigor rows get minimal intervention. Cost savings: 10-15% of vineyard labor." },
@@ -105,6 +129,12 @@ export const extraCourse72: ExtraCourse = {
     },
     {
       title: "Water Stress Monitoring, RDI & Precision Irrigation",
+      objectives: [
+        "Understand — how water stress indicators (leaf water potential, trunk sensors, thermal) guide irrigation.",
+        "Apply — schedule regulated deficit irrigation by growth stage.",
+        "Analyze — interpret stress thresholds without harming yield or quality.",
+        "Create — a season-long precision irrigation plan for a vineyard.",
+      ],
       content: [
         { type: "paragraph", text: "Controlled water stress is a quality tool in viticulture -- mild deficit between veraison and harvest concentrates flavors by reducing berry size and increasing skin-to-juice ratio, but crossing into severe stress shuts down photosynthesis, halts ripening, and can kill fruiting buds for next year. The skill is holding the line at the edge of beneficial stress, measured precisely rather than guessed. AI irrigation systems that integrate soil moisture, vine water status, weather data, and crop models make this precision achievable at commercial scale." },
         { type: "paragraph", text: "Measuring Vine Water Status: (1) Midday stem water potential (SWP): the gold standard. Measure with a pressure chamber (Scholander bomb) on bagged leaves at solar noon. Values: -0.2 to -0.4 MPa (well-watered), -0.4 to -0.6 MPa (mild stress -- optimal for quality reds post-veraison), -0.6 to -0.8 MPa (moderate stress), <-0.8 MPa (severe stress -- damage occurring). Cost: $500-1,500 per pressure chamber. (2) Dendrometers: measure trunk diameter changes (shrinkage = water stress). Continuous, automated, but require species-specific calibration. (3) Sap flow sensors: measure transpiration rate per vine. Installed on 5-10 representative vines per zone. (4) Thermal imaging: canopy temperature elevation above air temperature indicates stomatal closure (stress). Drone-mounted thermal cameras at 2-5m resolution cover entire vineyards." },
@@ -125,6 +155,12 @@ export const extraCourse72: ExtraCourse = {
     },
     {
       title: "Smart Barrels, Wine Aging Analytics & Blending Optimization",
+      objectives: [
+        "Understand — how wine aging chemistry changes in barrel and tank.",
+        "Apply — use barrel sensors and analytics to track oxygen and temperature.",
+        "Analyze — compare lots to guide blending decisions.",
+        "Create — design a blending trial with measurable quality targets.",
+      ],
       content: [
         { type: "paragraph", text: "Barrel aging is where wine develops complexity -- micro-oxygenation through oak staves polymerizes tannins (smoothing astringency), vanillin and lactones from the wood add flavor, and slow evaporation concentrates the wine. But barrel aging is also the highest-cost phase of winemaking ($400-1,200 per barrel per 18-24 months) with the most uncertainty. Smart barrels with embedded sensors and AI aging models are transforming this from art to precision science." },
         { type: "paragraph", text: "Smart Barrel Technology: (1) Embedded sensors: temperature, humidity, oxygen ingress rate, wine volume (ullage), and liquid density sensors inside the barrel stave. Data transmitted via BLE to a barrel-ring reader. Cost: $200-400 per instrumented barrel (vs $400-1,200 for the barrel itself). (2) Oxygen management: different barrel treatments (heavy toast, medium toast, light toast,American vs French oak) transmit oxygen at different rates. Smart barrels measure actual oxygen transmission rate (OTR), enabling precise aging management. Target OTR: 2-5 mg O2/L/month for most reds. (3) Ullage monitoring: evaporation (angel's share, 2-5% per year) reduces wine volume. Smart barrels alert when ullage exceeds threshold, preventing oxidation from excessive headspace." },
@@ -145,6 +181,12 @@ export const extraCourse72: ExtraCourse = {
     },
     {
       title: "Harvest Zoning, Multi-Tier Pricing & Vineyard Business Strategy",
+      objectives: [
+        "Understand — how harvest zoning and quality mapping segment a vineyard's output.",
+        "Apply — grade blocks by quality potential before harvest.",
+        "Analyze — map quality tiers to revenue under multi-tier pricing.",
+        "Create — a harvest-and-pricing business strategy for the vintage.",
+      ],
       content: [
         { type: "paragraph", text: "The payoff of precision viticulture lands at the weighbridge: yield monitors on harvesters map kilograms per vine row-by-row, and when paired with must analysis (Brix, pH, total phenolics) per load, you build a quality map of every block that reveals which areas consistently produce premium fruit and which are better suited for entry-level wine. This data transforms a vineyard from a single-price commodity supplier into a multi-tier value extractor." },
         { type: "paragraph", text: "Selective Harvesting Economics: Instead of harvesting an entire block at once, use maturity and quality zone data to sort fruit by quality tier as it is picked: (1) Reserve tier (top 15-25% of block): highest anthocyanins, optimal Brix and pH, from the most favorable micro-zones. Sells at $4,000-6,000/ton or bottled at $40-80/bottle. (2) Premium tier (40-50% of block): good quality but not exceptional. Sells at $2,000-3,000/ton or bottled at $15-30/bottle. (3) Entry tier (25-35% of block): lower concentration, higher yields. Sells at $800-1,500/ton or bottled at $8-15/bottle. Same vineyard, same vintage, three price tiers. Weighted revenue per acre improves 30-60% compared to uniform single-pass harvesting." },

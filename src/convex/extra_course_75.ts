@@ -24,6 +24,12 @@ export const extraCourse75: ExtraCourse = {
   modules: [
     {
       title: "Aquaponics Fundamentals",
+      objectives: [
+        "Remember — recall the core aquaponics principles and the ecosystem loop.",
+        "Understand — explain how fish waste feeds plants and plants clean water for fish.",
+        "Apply — size the basic fish-to-plant balance for a starter system.",
+        "Evaluate — judge whether aquaponics fits a given market and site.",
+      ],
       content: [
         { type: "paragraph", text: "Aquaponics is the integration of aquaculture (fish farming) and hydroponics (soilless plant cultivation) into a single symbiotic system. Fish excrete ammonia-rich waste that, once converted by bacteria, becomes natural fertilizer for plants. Plants filter and clean the water before it returns to the fish tank — creating a closed-loop ecosystem that uses 90% less water than soil farming and produces both protein and vegetables from a single integrated system." },
         {
@@ -47,6 +53,12 @@ export const extraCourse75: ExtraCourse = {
     },
     {
       title: "System Design & Components",
+      objectives: [
+        "Remember — name the main system components (tanks, filters, grow beds, pumps).",
+        "Understand — how media, DWC, and NFT designs differ.",
+        "Apply — design a system layout with correct component sizing.",
+        "Analyze — troubleshoot flow and filtration bottlenecks.",
+      ],
       content: [
         { type: "paragraph", text: "System architecture determines your success more than any other design choice. The three fundamental designs — media-based, NFT, and DWC — each optimize for different scales, crops, and operator skill levels. Media-based systems use expanded clay pebbles (LECA) in grow beds that serve triple duty as plant support, mechanical filter, and biofilter. NFT systems run a thin film of nutrient water through flat-bottomed channels — ideal for leafy greens at commercial scale. DWC (Deep Water Culture) suspends plants on floating rafts over deep nutrient-rich water — highest plant density and easiest to automate." },
         {
@@ -69,6 +81,12 @@ export const extraCourse75: ExtraCourse = {
     },
     {
       title: "Operations, Troubleshooting & Business",
+      objectives: [
+        "Apply — run a daily operations checklist for feeding, water, and harvest.",
+        "Analyze — diagnose common system failures from symptoms.",
+        "Evaluate — compare production economics against standalone fish or plant farms.",
+        "Create — an operations and business plan for a commercial aquaponic unit.",
+      ],
       content: [
         { type: "paragraph", text: "Daily operations follow a rhythm: Feed fish 2-3% of total body weight daily, split into 2-3 meals. Test water parameters (pH, ammonia, nitrite, temperature) every morning. Inspect plants for nutrient deficiency symptoms and pests. Remove dead leaves and organic debris. Check pump flow rates and aeration output. A well-managed 200 m2 commercial aquaponics system requires 1-2 hours of daily labor once established." },
         {
@@ -93,6 +111,12 @@ export const extraCourse75: ExtraCourse = {
     },
     {
       title: "Water Chemistry & the Nitrogen Cycle",
+      objectives: [
+        "Remember — describe the nitrogen cycle: ammonia to nitrite to nitrate.",
+        "Understand — how bacteria, oxygen, and pH drive nitrification.",
+        "Apply — test water chemistry and correct imbalances.",
+        "Analyze — interpret water-test trends to prevent fish stress.",
+      ],
       content: [
         { type: "paragraph", text: "Water chemistry is the nervous system of aquaponics — every parameter interacts with every other, and small changes cascade through the biological filter, fish health, and plant nutrition simultaneously. Mastering water chemistry transforms aquaponics from a finicky hobby into a reliable production system. The four critical parameters to understand are pH, ammonia/nitrite/nitrate dynamics, dissolved oxygen, and temperature — and how they all influence each other." },
         {
@@ -116,6 +140,12 @@ export const extraCourse75: ExtraCourse = {
     },
     {
       title: "Fish Selection, Stocking & Welfare",
+      objectives: [
+        "Remember — list fish species suited to aquaponics and their temperature needs.",
+        "Apply — calculate stocking density for tank volume and filtration.",
+        "Analyze — read fish behavior as an early welfare indicator.",
+        "Evaluate — choose species by market, climate, and system size.",
+      ],
       content: [
         { type: "paragraph", text: "Fish selection is the most consequential decision in aquaponics system design because it determines your temperature requirements, feeding costs, growth timeline, market price, and ultimately your profit margin. The mistake most beginners make is choosing fish by market price alone without accounting for heating/cooling costs, which can exceed the fish revenue for cold-water species in warm climates. Always select species that match your ambient environmental conditions first, then optimize for market value." },
         {
@@ -139,6 +169,12 @@ export const extraCourse75: ExtraCourse = {
     },
     {
       title: "Plant Nutrition & Deficiency Diagnosis",
+      objectives: [
+        "Remember — name essential plant nutrients and their deficiency symptoms.",
+        "Understand — how iron, potassium, and calcium behave in aquaponic water.",
+        "Apply — diagnose leaf symptoms against a deficiency key.",
+        "Create — a plant nutrition and supplementation schedule.",
+      ],
       content: [
         { type: "paragraph", text: "Aquaponics water is inherently rich in nitrogen (from fish waste) but naturally deficient in potassium, iron, calcium, and magnesium — the very nutrients that drive plant growth, disease resistance, and crop quality. Understanding which nutrients are abundant, which are limiting, and how to supplement them without disrupting fish health is the advanced skill that separates thriving commercial operations from struggling hobby systems. The key insight: you are managing two nutritional ecosystems (fish and plants) through a single water column." },
         {

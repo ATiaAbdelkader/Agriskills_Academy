@@ -24,6 +24,12 @@ export const extraCourse71: ExtraCourse = {
   modules: [
     {
       title: "IoT Sensors, Wearables & Monitoring Architecture",
+      objectives: [
+        "Remember — list the main sensor and wearable types used in livestock monitoring.",
+        "Understand — explain how an on-farm IoT architecture moves data from collar to dashboard.",
+        "Apply — design a sensor layout and alert workflow for a target species and goal.",
+        "Evaluate — judge which monitoring investments pay back for a given herd size.",
+      ],
       content: [
         { type: "paragraph", text: "Modern livestock monitoring uses wearable sensors (ear tags, collars, leg bands, rumen boluses) and environmental sensors (cameras, microphones, floor load cells) to continuously track animal health and behavior. A single smart collar can monitor temperature, activity, rumination, and location 24/7. The global smart livestock farming market reached $4.2 billion in 2024 and is projected to reach $9.8 billion by 2030, driven by rising labor costs, antibiotic resistance concerns, and growing demand for animal welfare compliance." },
         { type: "paragraph", text: "Wearable Sensor Technologies by Animal: (1) Cattle: Rumen boluses (ingested, measure pH and temperature continuously, 3-5 year battery), ear tags (accelerometer + temperature + GPS, 2-3 year battery), neck collars (accelerometer for rumination, activity, feeding time), leg bands (step counters for lameness). (2) Poultry: Leg bands (accelerometer for activity), breast-mounted sensors (body temperature), environmental sensors dominate (cameras, microphones, floor load cells for flock weight). (3) Swine: Ear tags (temperature + activity), collar sensors (feeding behavior), floor load cells (individual weight tracking in group housing)." },
@@ -44,6 +50,12 @@ export const extraCourse71: ExtraCourse = {
     },
     {
       title: "AI Behavior Analysis, Estrus Detection & Feed Optimization",
+      objectives: [
+        "Remember — name the behavioral signs of heat, illness, and stress in herd animals.",
+        "Apply — configure activity-based estrus detection alerts with the right thresholds.",
+        "Analyze — interpret activity and rumination patterns to time insemination.",
+        "Create — build a feed-optimization loop from intake and weight data.",
+      ],
       content: [
         { type: "paragraph", text: "Animal behavior is the earliest and most reliable indicator of health status. A healthy cow ruminates 400-500 minutes per day, visits the feed bunk 10-14 times, lies down 10-14 times for 45-75 minutes each, and walks 2-4 km. Any significant deviation from an individual's personal baseline -- not the herd average -- signals potential illness 24-72 hours before clinical symptoms appear." },
         { type: "paragraph", text: "Behavioral Baselines and Individual Variability: Every animal has unique behavioral patterns influenced by genetics, lactation stage, age, and social rank. A high-producing Holstein naturally ruminates less than a Jerseys. A first-lactation heifer lies down differently than a mature cow. AI systems must learn individual baselines over a 14-21 day adaptation period, then flag deviations of more than 15-20% from personal norms. Population averages miss sick high producers (who may still be average) and false-alarm on naturally low-producing animals." },
@@ -64,6 +76,12 @@ export const extraCourse71: ExtraCourse = {
     },
     {
       title: "Data Integration, Predictive Analytics & Herd Management",
+      objectives: [
+        "Understand — explain how separate data streams (sensors, scales, milk meters) are integrated.",
+        "Apply — merge datasets into a single herd-management view.",
+        "Analyze — use predictive analytics to flag at-risk animals before clinical signs appear.",
+        "Create — design a herd dashboard with the metrics a manager acts on.",
+      ],
       content: [
         { type: "paragraph", text: "Raw sensor data is noise until it becomes actionable intelligence. The data integration layer connects wearable sensors, milking robots, feed systems, veterinary records, and environmental monitors into a unified platform. This single source of truth enables AI models to cross-reference signals across subsystems -- correlating rumination drops with milk conductivity changes, or activity spikes with pen-mate health events." },
         { type: "paragraph", text: "Data Platform Architecture: (1) Edge layer: barn gateway aggregates sensor data, runs lightweight inference, and buffers during connectivity loss. (2) Integration layer: API middleware connects diverse data sources (different sensor brands, milking systems, ERP software) into a standardized format (common data models like ICAR for dairy). (3) Analytics layer: machine learning models process integrated data for predictions. (4) Presentation layer: dashboards, mobile alerts, and reports for farm managers and veterinarians. Open-source stack: ThingsBoard (IoT platform), InfluxDB (time-series storage), Grafana (dashboards), TensorFlow Lite (edge ML)." },
@@ -84,6 +102,12 @@ export const extraCourse71: ExtraCourse = {
     },
     {
       title: "Computer Vision for Behavior, Lameness & Body Condition",
+      objectives: [
+        "Understand — describe how computer-vision models score behavior, gait, and body condition.",
+        "Apply — set up camera-based body condition scoring for routine checks.",
+        "Analyze — distinguish true lameness signals from normal variation.",
+        "Evaluate — compare vision-based scoring against manual scoring for accuracy and cost.",
+      ],
       content: [
         { type: "paragraph", text: "Cameras see what tired stockpeople miss at 3 AM. Overhead 3D depth cameras (Microsoft Kinect-class or Intel RealSense) track gait symmetry, back posture, step count, and lying position -- lameness scoring that traditionally required a trained veterinarian walking each cow through a chute. Systems like Nedap Cowlar and Ida report locomotion shifts 2-4 days before human-visible limping, enabling early hoof trimming that prevents progression to clinical lameness (which costs $300-500 per case in lost production + treatment)." },
         { type: "paragraph", text: "Lameness Detection Architecture: (1) Camera placement: overhead 3D cameras at walkways, water troughs, and feed bunks where cows walk naturally (no chute required). Coverage: 1 camera per 50-100 cows. (2) Gait analysis: AI extracts 20+ features per step -- step length, stride symmetry, head bob amplitude, back curvature angle, hip height variation, turning radius. (3) Locomotion scoring: 1-5 scale matching ICAR standards. AI achieves 85-92% agreement with expert veterinarians (vs 70-80% for trained farm staff). (4) Individual tracking:RFID or facial recognition links each gait assessment to the specific animal's record, enabling trend analysis over time." },
@@ -104,6 +128,12 @@ export const extraCourse71: ExtraCourse = {
     },
     {
       title: "Disease Prediction, Alert Design & Clinical Integration",
+      objectives: [
+        "Understand — how early disease prediction models combine sensor and health records.",
+        "Apply — design alert thresholds that minimize false alarms while catching real cases.",
+        "Analyze — integrate prediction outputs into veterinary treatment workflows.",
+        "Evaluate — balance sensitivity against alert fatigue on a real farm.",
+      ],
       content: [
         { type: "paragraph", text: "Multimodal prediction beats any single sensor: rumination drop + elevated ear temperature + reduced feed bunk visits together predict mastitis or metritis with 85-90% sensitivity days before clinical signs. Models fuse wearable data with milking robot metrics and even milk-line sensors measuring conductivity and LDH (lactate dehydrogenase) enzymes. The key insight: no single metric is definitive, but combinations of subtle shifts across multiple systems create reliable diagnostic signatures." },
         { type: "paragraph", text: "Disease Prediction Models by Condition: (1) Mastitis: milk conductivity increase >2% + rumination drop >15% + activity increase (restlessness) = 88% sensitivity, 92% specificity. Predicts clinical mastitis 1-3 days before visible udder changes. Early detection enables targeted treatment before milk quality degrades, saving $150-300 per case in discarded milk. (2) Metritis: reduced rumination + fever (rumen temp >39.5C) + decreased feed intake 24-48 hours post-calving = 85% sensitivity. (3) Ketosis: BCS drop + milk fat-to-protein ratio increase + rumination decline in early lactation = 82% sensitivity. (4) Respiratory disease (feedlot): ear temperature spike + activity drop + cough detection = 87% sensitivity, predicting BRD 2-4 days before nasal discharge appears." },
@@ -124,6 +154,12 @@ export const extraCourse71: ExtraCourse = {
     },
     {
       title: "Edge Deployment, Connectivity, Scalability & ROI",
+      objectives: [
+        "Understand — the connectivity options (LoRaWAN, 5G, Wi-Fi, satellite) for farm deployments.",
+        "Apply — choose edge vs cloud processing for latency- and cost-sensitive tasks.",
+        "Analyze — estimate bandwidth, power, and scalability limits of a deployment.",
+        "Evaluate — build an ROI model for a precision-livestock rollout.",
+      ],
       content: [
         { type: "paragraph", text: "Barns are connectivity deserts -- steel roofing blocks cellular signals, concrete walls attenuate Wi-Fi, and streaming video from hundreds of animals overwhelms rural broadband (often 5-25 Mbps shared). The solution is edge computing: NVIDIA Jetson-class devices or Raspberry Pi clusters in the barn run AI inference locally and send only summaries (animal ID, event type, confidence score) upstream via cellular. Design for the internet being down weekly, not never." },
         { type: "paragraph", text: "Edge Computing Architecture: (1) Sensor layer: wearables transmit via BLE or LoRaWAN to barn gateway. (2) Edge gateway: industrial PC or NVIDIA Jetson Orin ($200-500) runs TensorFlow Lite inference. Processes accelerometer data, classifies behavior, detects anomalies. Latency: <1 second for critical alerts. (3) Local storage: SQLite or InfluxDB on the edge device stores 30-90 days of data. (4) Sync manager: opportunistically uploads summaries when connectivity available. Falls back to USB data transfer if no connectivity. (5) Cloud: receives processed summaries for long-term storage, model retraining, and cross-farm analytics. Total edge setup cost: $500-2,000 per barn." },

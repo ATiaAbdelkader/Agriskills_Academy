@@ -24,6 +24,12 @@ export const extraCourse76: ExtraCourse = {
   modules: [
     {
       title: "Traditional Breeding & Seed Science",
+      objectives: [
+        "Remember — describe the fundamentals of plant breeding and key seed science terms.",
+        "Understand — explain how selection, crossing, and field trials create varieties.",
+        "Apply — design a simple breeding scheme for a target trait.",
+        "Evaluate — compare conventional breeding timelines against biotech routes.",
+      ],
       content: [
         { type: "paragraph", text: "Seed technology is the single most impactful input in agriculture — improved genetics account for 50-60% of all yield gains since the Green Revolution. From Gregor Mendel's foundational pea experiments (1866) to the International Rice Research Institute's IR8 miracle rice (1966), which doubled Asian rice yields in a decade, seed improvement has been humanity's most powerful tool for food security. The global seed market is worth $65+ billion annually." },
         {
@@ -46,6 +52,12 @@ export const extraCourse76: ExtraCourse = {
     },
     {
       title: "Molecular Breeding & Biotechnology",
+      objectives: [
+        "Understand — how markers, genomics, and gene editing accelerate breeding.",
+        "Analyze — decide when molecular tools are worth their cost.",
+        "Apply — interpret marker data in a selection decision.",
+        "Evaluate — weigh regulatory and consumer considerations of biotech varieties.",
+      ],
       content: [
         { type: "paragraph", text: "Marker-Assisted Selection (MAS) revolutionized breeding by replacing phenotype-based selection (wait for plant to grow, then evaluate) with genotype-based selection (test DNA at the seedling stage). Breeders identify DNA markers (typically SNPs — single nucleotide polymorphisms) that are physically located near genes controlling traits of interest. When the marker is present, the gene is almost certainly present too — allowing selection without waiting months or years for trait expression." },
         {
@@ -68,6 +80,12 @@ export const extraCourse76: ExtraCourse = {
     },
     {
       title: "Climate-Resilient Seeds & Seed Systems",
+      objectives: [
+        "Understand — how climate stress (heat, drought, salinity) shapes seed demand.",
+        "Apply — match resilient varieties to regional stress profiles.",
+        "Analyze — assess the role of seed systems in adapting farms to climate change.",
+        "Create — a variety-testing and seed-replacement plan for a farm.",
+      ],
       content: [
         { type: "paragraph", text: "Climate change is reshaping which crop varieties succeed — rising temperatures, shifting rainfall patterns, increased salinity, and new pest/disease pressures demand continuous genetic improvement. Drought-tolerant maize varieties developed by CIMMYT's Drought Tolerant Maize for Africa (DTMA) project deliver 20-30% yield advantage under drought stress compared to conventional varieties. Heat-tolerant wheat lines maintain yield above 35°C where conventional varieties lose 5-8% yield per degree above optimal. Flood-tolerant rice (Sub1 gene) survives 2+ weeks of complete submergence — critical for 20+ million hectares of flood-prone rice land." },
         {
@@ -90,6 +108,12 @@ export const extraCourse76: ExtraCourse = {
     },
     {
       title: "Seed Testing, Quality Standards & Certification",
+      objectives: [
+        "Remember — the standard seed-quality tests (germination, purity, vigor).",
+        "Understand — how certification standards protect buyers.",
+        "Apply — sample and submit seed for testing correctly.",
+        "Evaluate — read a lab report and decide whether to accept a seed lot.",
+      ],
       content: [
         { type: "paragraph", text: "Four laboratory tests define seed quality worldwide: purity analysis (separating seed lot into pure seed, other crop seed, weed seed, and inert matter), germination percentage (standardized 400-seed test on blotted paper at controlled temperature — results reported as percent normal seedlings), vigor testing (accelerated aging, cold test, or electrical conductivity — predicting field performance under stress), and health testing (blotter or agar plate methods detecting seed-borne pathogens like Fusarium, Alternaria, or Phoma)."},
         {
@@ -112,6 +136,12 @@ export const extraCourse76: ExtraCourse = {
     },
     {
       title: "Hybrid Seed Production & Breeding Techniques",
+      objectives: [
+        "Understand — the biology and logistics of hybrid seed production.",
+        "Apply — plan pollination control (isolation, emasculation, male sterility).",
+        "Analyze — troubleshoot low hybrid seed set and purity.",
+        "Create — a production schedule for a hybrid seed crop.",
+      ],
       content: [
         { type: "paragraph", text: "F1 hybrid seed production is one of agriculture's most precise operations. The goal: cross two genetically distinct inbred parent lines to produce F1 hybrid seed with maximum heterosis (hybrid vigor). The constraint: female parent lines must not self-pollinate — so breeders use three systems: cytoplasmic male sterility (CMS, using a non-functional pollen gene inherited through the mother), genetic male sterility (GMS, a nuclear gene causing pollen abortion), or hand emasculation (removing anthers by hand in crops like tomato and rice). Each system has tradeoffs in cost, reliability, and genetic constraints." },
         {
@@ -134,6 +164,12 @@ export const extraCourse76: ExtraCourse = {
     },
     {
       title: "Seed Storage, Germplasm & Supply Resilience",
+      objectives: [
+        "Remember — the conditions that preserve seed viability (moisture, temperature, oxygen).",
+        "Understand — why genebanks and farmer varieties matter for resilience.",
+        "Apply — store seed with correct moisture and temperature protocols.",
+        "Evaluate — design a germplasm conservation strategy for a community or region.",
+      ],
       content: [
         { type: "paragraph", text: "Seed longevity follows two fundamental equations: Harrington's rule of thumb states that seed life doubles for every 1% decrease in moisture content (within the 5-25% range) and doubles for every 5°C decrease in storage temperature. The ellipse equation (Ellis and Roberts) provides more precise modeling of seed survival curves. Orthodox seeds (most crop species) tolerate drying and cold storage — rice wheat, maize, beans, tomato. Recalcitrant seeds (cocoa, mango, avocado, coconut) lose viability when dried below 20-30% moisture and cannot survive freezing — requiring fundamentally different conservation strategies." },
         {

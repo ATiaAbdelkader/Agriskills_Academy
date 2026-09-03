@@ -24,6 +24,12 @@ export const extraCourse79: ExtraCourse = {
   modules: [
     {
       title: "Greenhouse Design & Climate Systems",
+      objectives: [
+        "Remember — name the main greenhouse climate systems (heating, vent, screen, fog).",
+        "Understand — how light, temperature, and humidity interact in a greenhouse.",
+        "Apply — size a climate system for a given structure and crop.",
+        "Evaluate — compare greenhouse designs for energy and performance.",
+      ],
       content: [
         { type: "paragraph", text: "A greenhouse is an engineered growing environment that modifies natural conditions to optimize plant production. The global greenhouse industry produces $40+ billion in annual output across 500,000+ hectares — with the Netherlands (10,000 hectares of high-tech glass) producing $12 billion in exports despite being smaller than many US states. Modern smart greenhouses integrate IoT sensors, automated climate control, and AI-driven optimization to maintain precise growing conditions 24/7, achieving 5-10x higher yields per square meter than field production." },
         {
@@ -46,6 +52,12 @@ export const extraCourse79: ExtraCourse = {
     },
     {
       title: "IoT Sensors & Automated Control",
+      objectives: [
+        "Remember — list the sensors that monitor greenhouse climate and irrigation.",
+        "Understand — how sensor networks feed automated control loops.",
+        "Apply — install and calibrate a sensor network for a compartment.",
+        "Analyze — use sensor data to spot equipment and climate faults.",
+      ],
       content: [
         { type: "paragraph", text: "IoT sensor networks are the nervous system of a smart greenhouse — continuously monitoring environmental conditions at multiple points and feeding data to automated control systems that adjust climate equipment in real-time. A well-instrumented greenhouse deploys 20-50 sensors across temperature (at 3 heights: floor/canopy/roof), humidity, PAR light, CO2, substrate moisture, nutrient EC/pH, and external weather conditions. Data flows every 30-60 seconds to the climate computer, which makes control decisions faster and more consistently than any human operator." },
         {
@@ -68,6 +80,12 @@ export const extraCourse79: ExtraCourse = {
     },
     {
       title: "Precision Irrigation & Nutrient Management",
+      objectives: [
+        "Understand — how irrigation and nutrient delivery are tuned per crop and stage.",
+        "Apply — program irrigation events from substrate moisture and drain targets.",
+        "Analyze — interpret drain EC and pH for feed adjustments.",
+        "Create — a crop-specific irrigation and nutrition schedule.",
+      ],
       content: [
         { type: "paragraph", text: "Fertigation — delivering fertilizer dissolved in irrigation water — is the universal standard in modern greenhouse production. Computer-controlled dosing systems continuously mix nutrient stock solutions (typically 2-4 concentrated tanks) to precise EC and pH targets, adjusting multiple times daily based on crop uptake, light conditions, and growth stage. A well-tuned fertigation system delivers exactly what the plant needs, when it needs it — eliminating both waste and deficiency while maintaining the precise root-zone environment that maximizes growth." },
         {
@@ -90,6 +108,12 @@ export const extraCourse79: ExtraCourse = {
     },
     {
       title: "Climate Control Algorithms & Energy Management",
+      objectives: [
+        "Understand — how control algorithms (PID, weather feedforward) regulate climate.",
+        "Apply — tune setpoints for energy-efficient climate control.",
+        "Analyze — compare energy use across heating and screening strategies.",
+        "Evaluate — design an energy management plan for a greenhouse.",
+      ],
       content: [
         { type: "paragraph", text: "Smart greenhouse climate control is fundamentally a multi-variable optimization problem: maximize plant growth (driven by light, temperature, CO2, and humidity) while minimizing energy cost (driven by heating, cooling, ventilation, and lighting). The key insight is that these variables interact — higher light allows higher temperature tolerance, more CO2 requires more ventilation management, and humidity control competes with heating for energy. Rule-based automation handles the basics; AI optimization finds the global minimum cost for target growth conditions." },
         {
@@ -112,6 +136,12 @@ export const extraCourse79: ExtraCourse = {
     },
     {
       title: "Crop Recipes & Production Scheduling",
+      objectives: [
+        "Understand — how crop recipes set light, temperature, and feed per growth stage.",
+        "Apply — build a production schedule from transplant to harvest.",
+        "Analyze — adjust recipes when climate deviates from plan.",
+        "Create — a year-round cropping calendar for a greenhouse.",
+      ],
       content: [
         { type: "paragraph", text: "A crop recipe is the complete environmental program for one crop from seed to harvest — the documented setpoint sequence that converts a greenhouse's climate control capability into consistent, repeatable crop production. Without written recipes, production depends on the memory and skill of the head grower — a critical single point of failure. With documented recipes, any trained operator can execute the same production program, quality becomes predictable, and institutional knowledge survives staff turnover. The world's leading greenhouse operations (Westland, Canada's Mucci Farms, UK's Thanet Earth) run hundreds of documented crop recipes." },
         {
@@ -134,6 +164,12 @@ export const extraCourse79: ExtraCourse = {
     },
     {
       title: "Greenhouse Economics, ROI & Labor Optimization",
+      objectives: [
+        "Remember — the main cost and revenue drivers of greenhouse production.",
+        "Apply — compute unit costs and break-even for a crop.",
+        "Analyze — model the ROI of automation and climate upgrades.",
+        "Create — a labor and expansion plan for a profitable greenhouse.",
+      ],
       content: [
         { type: "paragraph", text: "Greenhouse economics hinge on three variables: capital cost per square meter, revenue per square meter per year, and operating cost per square meter per year. A successful operation optimizes all three — investing enough in infrastructure to enable high-value production while keeping operating costs below 60-70% of revenue. The global benchmark for profitable greenhouse operations: revenue of $30-80/m2/year for mid-tech and $80-200/m2/year for high-tech glass houses, with operating costs of $15-40/m2/year." },
         {

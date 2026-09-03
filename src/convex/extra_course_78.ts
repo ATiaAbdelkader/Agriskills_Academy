@@ -24,6 +24,12 @@ export const extraCourse78: ExtraCourse = {
   modules: [
     {
       title: "Drone Types & Sensors for Agriculture",
+      objectives: [
+        "Remember — list the main drone types and sensor payloads for agriculture.",
+        "Understand — how RGB, multispectral, and thermal sensors differ in use.",
+        "Apply — match a sensor to a farm application (scouting, spraying, mapping).",
+        "Evaluate — choose the right drone platform for a given acreage and budget.",
+      ],
       content: [
         { type: "paragraph", text: "Agricultural drones fall into two fundamental architectures: multi-rotor systems (quadcopters, hexacopters, octocopters) that hover precisely and handle heavy spray payloads but fly only 15-30 minutes, and fixed-wing systems that cruise efficiently for 45-90 minutes covering 200-800 acres per flight but cannot hover or carry heavy spray tanks. VTOL (Vertical Take-Off and Landing) hybrids are emerging — lifting off like a multi-rotor then transitioning to wing-borne flight for best of both worlds. The choice depends entirely on mission profile: spraying = multi-rotor, mapping = fixed-wing, detailed scouting = multi-rotor with gimbaled camera." },
         {
@@ -46,6 +52,12 @@ export const extraCourse78: ExtraCourse = {
     },
     {
       title: "Flight Planning & Autonomous Operations",
+      objectives: [
+        "Understand — the elements of a safe and legal flight plan.",
+        "Apply — plan a mapping mission with correct altitude, overlap, and timing.",
+        "Analyze — read mission logs to fix coverage gaps and errors.",
+        "Create — a season-long flight schedule for a farm.",
+      ],
       content: [
         { type: "paragraph", text: "Flight planning transforms a drone from a gadget into a systematic data collection tool. Professional flight planning software (DJI GS Pro, Pix4Dcapture, DroneDeploy, Agisoft Metashape) automates route generation: define the field boundary, set altitude (60-120m), specify overlap requirements (70-80% front, 60-70% side for mapping), and the software generates an optimal lawnmower-pattern flight path that minimizes flight time while ensuring complete coverage. One well-planned flight replaces days of ground scouting." },
         {
@@ -68,6 +80,12 @@ export const extraCourse78: ExtraCourse = {
     },
     {
       title: "AI Image Processing & Decision Support",
+      objectives: [
+        "Understand — how AI models turn drone imagery into crop insights.",
+        "Apply — interpret weed, disease, and stress maps for field action.",
+        "Analyze — validate model outputs against ground truth.",
+        "Evaluate — decide when AI analysis justifies its cost per acre.",
+      ],
       content: [
         { type: "paragraph", text: "Drone image processing transforms thousands of individual photos into actionable agricultural intelligence through a three-stage pipeline: (1) photogrammetric stitching into georeferenced orthomosaics, (2) spectral index calculation for vegetation health mapping, and (3) AI-powered analysis for crop counting, weed detection, disease identification, and yield estimation. The entire pipeline can process 500 acres of drone imagery into actionable maps within 2-4 hours using modern software and hardware." },
         {
@@ -89,6 +107,12 @@ export const extraCourse78: ExtraCourse = {
     },
     {
       title: "Multispectral Imaging & NDVI Workflows",
+      objectives: [
+        "Remember — describe the NDVI formula and what it measures.",
+        "Understand — why vegetation indices saturate and vary by crop stage.",
+        "Apply — run a multispectral workflow from flight to index map.",
+        "Analyze — translate index zones into variable-rate prescriptions.",
+      ],
       content: [
         { type: "paragraph", text: "NDVI (Normalized Difference Vegetation Index) is the most widely used remote sensing metric in agriculture. Healthy plants absorb red light (630-690nm) for photosynthesis and strongly reflect near-infrared (760-900nm) from leaf cellular structure. NDVI = (NIR - Red) / (NIR + Red) produces values from -1 to +1: bare soil ~0.1-0.2, stressed vegetation ~0.3-0.5, healthy dense canopy ~0.7-0.9. This simple ratio has enabled precision agriculture to scale from research curiosity to commercial practice." },
         {
@@ -111,6 +135,12 @@ export const extraCourse78: ExtraCourse = {
     },
     {
       title: "Fleet Maintenance, Batteries & Safety Programs",
+      objectives: [
+        "Remember — the battery and component checks that keep drones reliable.",
+        "Apply — build a maintenance schedule and battery rotation program.",
+        "Analyze — diagnose flight-performance decline from logs.",
+        "Create — a written safety program for a drone operation.",
+      ],
       content: [
         { type: "paragraph", text: "Fleet operations live or die on battery discipline. Lithium polymer (LiPo) batteries are the most failure-prone component in agricultural drone fleets — they degrade from heat, age from calendar time, and become fire hazards when mishandled. A structured battery management program tracks charge cycles, monitors capacity degradation, enforces proper storage protocols, and retires packs before they become safety risks. Battery costs represent 15-25% of total fleet operating expense, making lifecycle optimization directly profitable." },
         {
@@ -133,6 +163,12 @@ export const extraCourse78: ExtraCourse = {
     },
     {
       title: "Regulations & Flight Operations Management",
+      objectives: [
+        "Understand — the regulatory framework (licensing, airspace, privacy) for farm drones.",
+        "Apply — keep operations compliant with current rules.",
+        "Analyze — structure operations for scalability as rules evolve.",
+        "Create — an operations management system covering crews, sites, and records.",
+      ],
       content: [
         { type: "paragraph", text: "Drone regulations are evolving rapidly and vary dramatically by country — but universally trend toward requiring more documentation, pilot competency verification, and airspace management as drone operations scale. The regulatory framework clusters by weight: sub-250g craft face minimal requirements almost everywhere (no registration in many countries), 250g-25kg (most agricultural drones) require pilot certification, registration, and operational rules, and 25kg+ require special airworthiness certification. Understanding your jurisdiction's specific rules is the operator's legal responsibility." },
         {

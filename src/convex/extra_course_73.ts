@@ -24,6 +24,12 @@ export const extraCourse73: ExtraCourse = {
   modules: [
     {
       title: "Urban Farming Models, Economics & Opportunities",
+      objectives: [
+        "Remember — list the main urban farming models (rooftop, container, vertical, community).",
+        "Understand — explain the economics and risk profile of each model.",
+        "Apply — match an urban farming model to a specific site and market.",
+        "Evaluate — judge which revenue streams make an urban farm viable.",
+      ],
       content: [
         { type: "paragraph", text: "Urban agriculture produces food within city boundaries -- on rooftops, vacant lots, in containers, vertical farms, and even basements. The global urban farming market reached $5.7 billion in 2024 and is projected to reach $12.8 billion by 2030, driven by food security concerns, supply chain disruptions, rising consumer demand for local food, and urban sustainability mandates. Urban farms reduce food miles (average grocery produce travels 1,500 miles), create green jobs, improve food access in underserved communities, and make cities more resilient to supply chain shocks." },
         { type: "paragraph", text: "Urban Farming Models Compared: (1) Rooftop farms: productive green roofs on commercial buildings. Brooklyn Grange operates 5.6 acres across NYC rooftops, producing 80,000 lbs of produce annually. Yield potential: 0.5-2 lbs/sq ft/year for vegetables, $5-15/sq ft/year revenue. (2) Container farms: retrofitted shipping containers ($40,000-120,000) with full climate control. Freight Farms' Leafy Green Machine produces the equivalent of 1 acre of lettuce in 320 sq ft. (3) Community gardens: shared plots on vacant lots, often on city-owned land ($1-5/sq ft/year lease). Detroit has 1,400+ urban gardens. (4) Vertical hydroponic towers: 20-40 plants per square meter, ideal for restaurants and homes. Payback: 12-18 months for restaurant installations. (5) Balcony/terrace farms: container and rail-mounted systems for apartment dwellers. Revenue potential: $500-2,000/year supplemental income." },
@@ -42,6 +48,12 @@ export const extraCourse73: ExtraCourse = {
     },
     {
       title: "Rooftop Farm Design, Structural Engineering & Systems",
+      objectives: [
+        "Understand — how structural loads, waterproofing, and access constrain rooftop design.",
+        "Apply — calculate basic load and drainage requirements for a roof farm.",
+        "Analyze — select growing systems that fit weight limits and climate.",
+        "Create — a rooftop farm layout with structural and system specs.",
+      ],
       content: [
         { type: "paragraph", text: "Structural assessment is the non-negotiable first step before any rooftop farm. Growing media, water, plants, containers, and equipment can weigh 80-150 lbs per square foot when saturated. Most commercial rooftops were designed for 20-30 lbs/sq ft (maintenance access only). A structural engineer ($2,000-5,000 assessment) must confirm load capacity, identify structural reinforcement needs, and determine the maximum farmable area. Skipping this step risks building collapse and liability." },
         { type: "paragraph", text: "Structural Load Calculations: Growing media saturated weight: 80-120 lbs/cu ft for soil, 40-60 lbs/cu ft for lightweight mixes (expanded shale + perlite + compost). Water adds 62.4 lbs/cu ft. A 6-inch deep growing bed weighs 25-60 lbs/sq ft (dry) and 40-100 lbs/sq ft (saturated). Container weight adds 5-15 lbs/sq ft. Structural options: (1) Lightweight extensive green roof system (2-6 inches deep, 15-30 lbs/sq ft saturated) -- limited to greens and herbs. (2) Intensive system with structural reinforcement (12-24 inches deep, 60-150 lbs/sq ft) -- supports root crops and larger plants. (3) Hydroponic/aquaponic systems (15-30 lbs/sq ft) -- lightest option, highest yield per square foot." },
@@ -62,6 +74,12 @@ export const extraCourse73: ExtraCourse = {
     },
     {
       title: "Community Impact, Food Justice & Educational Programming",
+      objectives: [
+        "Understand — how urban farms serve food access and community development.",
+        "Analyze — map food deserts and program offerings to community needs.",
+        "Evaluate — measure social impact beyond produce sales.",
+        "Create — an educational and volunteer program plan for a farm.",
+      ],
       content: [
         { type: "paragraph", text: "Food deserts -- areas without a grocery store within 1 mile -- affect 23.5 million Americans, disproportionately in low-income and minority neighborhoods. Urban farms in these communities provide fresh produce where it is most needed, but the impact extends far beyond nutrition: community gardens create social cohesion, reduce crime (vacant lot greening reduces gun violence 29% per University of Pennsylvania study), increase property values 5-30% within 500 feet, and build community self-determination over food supply." },
         { type: "paragraph", text: "Food Justice Framework: Urban agriculture intersects with social justice when it addresses systemic food access inequities. Key principles: (1) Community ownership: gardens and farms owned or governed by residents, not external organizations. (2) Cultural relevance: grow crops that reflect the community's food traditions (tropical vegetables in Caribbean neighborhoods, Asian herbs in Chinatowns). (3) Accessibility: produce pricing that serves all income levels (sliding-scale CSA, SNAP/EBT acceptance at markets, free community plots). (4) Anti-displacement: urban farms must not contribute to gentrification that pushes out the communities they serve. Advocate for community land trusts and permanent urban agriculture zoning." },
@@ -81,6 +99,12 @@ export const extraCourse73: ExtraCourse = {
     },
     {
       title: "Soil Safety, Contamination Testing & Remediation",
+      objectives: [
+        "Remember — the main soil contaminants found on urban sites (lead, PAHs, heavy metals).",
+        "Understand — how contaminant uptake and dust exposure create risk.",
+        "Apply — run a site soil-sampling and testing protocol.",
+        "Analyze — interpret results and choose remediation or growing strategy.",
+      ],
       content: [
         { type: "paragraph", text: "Urban soils carry industrial history: lead from old paint and gasoline (leaded paint was not banned until 1978, leaded gasoline until 1996), arsenic from historic pesticide use (lead arsenate was sprayed on orchards for decades), PAHs (polycyclic aromatic hydrocarbons) from coal combustion, asphalt, and vehicle exhaust, and cadmium from industrial waste. These contaminants are bioavailable -- plants can absorb them, and soil dust can be inhaled. Testing is mandatory before any food production on urban land." },
         { type: "paragraph", text: "Testing Protocol: (1) Collect 10-15 soil samples per 1,000 sq ft, mixed from 0-6 inch depth (rooting zone) and 6-12 inches (subsoil). (2) Send to certified lab for full heavy metals panel: lead, arsenic, cadmium, mercury, chromium, copper, zinc. Cost: $30-80 per composite sample. (3) Additionally test for pH, organic matter, and nutrients (N-P-K). (4) Interpret results against EPA residential screening levels: lead <400 ppm, arsenic <40 ppm, cadmium <70 ppm for residential gardens. (5) Test every 2-3 years -- contaminants can migrate from adjacent properties or infrastructure." },
@@ -100,6 +124,12 @@ export const extraCourse73: ExtraCourse = {
     },
     {
       title: "Controlled Environment Growing: Hydroponics, Vertical & Container Farms",
+      objectives: [
+        "Understand — the difference between hydroponic, vertical, and container systems.",
+        "Apply — select a controlled-environment system for the crop and budget.",
+        "Analyze — compare energy, water, and labor costs across systems.",
+        "Evaluate — decide when CEA beats soil growing for an urban site.",
+      ],
       content: [
         { type: "paragraph", text: "Space-constrained urban sites favor intensity over acreage: vertical hydroponic towers produce 20-40 plants per square meter, container farms retrofit 40-ft shipping containers into full climate-controlled growing rooms producing the equivalent of 1 acre of leafy greens, and indoor vertical farms stack growing layers 4-12 high, achieving yields 100-350x more per square foot than outdoor farming. The trade: land for electricity. LED lighting at 16-18 hours/day becomes the dominant operating cost after rent." },
         { type: "paragraph", text: "System Comparison for Urban CEA: (1) Vertical towers (ZipGrow, GreenStalk): $200-2,000, 20-40 plants per sq ft, best for herbs and leafy greens. No electricity required if placed near window. (2) NFT hydroponic channels: $5-15/sq ft setup, 4-8 plants per sq ft, continuous nutrient film flow. Best for lettuce, basil, spinach. (3) DWC (Deep Water Culture): $3-8/sq ft, roots suspended in aerated nutrient solution. Higher yield per sq ft but more water volume. (4) Container farms (Freight Farms, $40,000-120,000): complete turnkey climate-controlled environment in 320 sq ft. Produces 2,000-4,000 heads of lettuce per week year-round. (5) Indoor vertical farm (custom build): $100-500/sq ft, 4-12 tiers, $150-400K for 1,000 sq ft. Highest yield but highest capital and energy cost." },
@@ -120,6 +150,12 @@ export const extraCourse73: ExtraCourse = {
     },
     {
       title: "Urban Farm Business Models, Policy & Revenue Stacking",
+      objectives: [
+        "Understand — how policy, zoning, and incentives shape urban agriculture.",
+        "Apply — stack revenue streams (sales, CSA, education, grants, carbon).",
+        "Analyze — build a break-even model for an urban farm.",
+        "Create — a complete business plan positioning the farm for growth.",
+      ],
       content: [
         { type: "paragraph", text: "Land costs force urban farms to stack multiple revenue streams rather than relying on a single crop line. The most successful urban farms combine production sales (30-40% of revenue), education and events (20-30%), value-added products (15-25%), grants and donations (10-20%), and consulting/training (5-15%). Brooklyn Grange, the largest urban farming operation in the US, generates revenue from produce sales, apiary products, event hosting, educational programming, and consulting -- no single stream exceeds 35% of total revenue." },
         { type: "paragraph", text: "Restaurant Supply as Anchor Revenue: Chef relationships built on hyper-fresh specialty crops (microgreens, unusual herbs, edible flowers, baby vegetables) command 2-3x wholesale prices with zero food miles and same-day harvest delivery. A single strong restaurant account ($500-2,000/week) can anchor a small operation's cash flow while the farm builds additional channels. Strategy: start with 3-5 restaurants, perfect weekly delivery reliability, then expand to 10-15 accounts. Add value by providing menu consultation, seasonal availability forecasting, and exclusive variety access." },

@@ -24,6 +24,12 @@ export const extraCourse80: ExtraCourse = {
   modules: [
     {
       title: "Water Quality: The Foundation of Hydroponics",
+      objectives: [
+        "Remember — list the key water quality parameters for hydroponics.",
+        "Understand — why source water chemistry determines recipe success.",
+        "Apply — test and treat source water before mixing nutrients.",
+        "Analyze — interpret a water report to plan corrections.",
+      ],
       content: [
         { type: "paragraph", text: "In hydroponics, water IS the growing medium. Source water chemistry determines everything downstream: which nutrients you can dose, pH stability, and clogging risk. Start every system design with a full water analysis covering alkalinity, hardness, EC, chloride, sodium, boron, iron, and bicarbonates. A $30 lab test saves thousands in troubleshooting." },
         {
@@ -46,6 +52,12 @@ export const extraCourse80: ExtraCourse = {
     },
     {
       title: "Essential Elements & Recipe Design",
+      objectives: [
+        "Remember — name the essential macro and micronutrients for plants.",
+        "Understand — how chelation and ion balance affect uptake.",
+        "Apply — formulate a nutrient recipe from stock solutions.",
+        "Analyze — adjust a recipe when crop stage or climate changes.",
+      ],
       content: [
         { type: "paragraph", text: "Plants need 14 mineral elements from solution: macronutrients N, P, K, Ca, Mg, S and micronutrients Fe, Mn, B, Zn, Cu, Mo, Cl, Ni. A complete recipe specifies each element in mg/L (ppm) at a target EC — not just fertilizer amounts, but actual elemental delivery. This distinction matters because fertilizer salt concentrations differ from elemental concentrations." },
         {
@@ -67,6 +79,12 @@ export const extraCourse80: ExtraCourse = {
     },
     {
       title: "pH, EC Management and Daily Monitoring",
+      objectives: [
+        "Remember — recall the target pH and EC ranges for common crops.",
+        "Understand — how pH and EC drift with plant uptake and evaporation.",
+        "Apply — run a daily pH/EC monitoring and correction routine.",
+        "Analyze — diagnose drift causes from logs and plant response.",
+      ],
       content: [
         { type: "paragraph", text: "pH controls nutrient availability more than concentration does. The working window for most hydroponic crops is 5.5-6.5. Outside this range, specific elements become unavailable even when present in solution — iron, manganese, and phosphorus lock out above pH 7.0, while manganese and aluminum become toxic below pH 5.0. Calibrate pH meters weekly with fresh buffer solutions — drift is the number one cause of phantom deficiencies." },
         {
@@ -89,6 +107,12 @@ export const extraCourse80: ExtraCourse = {
     },
     {
       title: "System Types and Nutrient Delivery",
+      objectives: [
+        "Remember — compare main hydroponic system types (DWC, NFT, drip, aeroponics).",
+        "Understand — how system choice affects oxygen, buffering, and failure risk.",
+        "Apply — select and assemble a nutrient delivery system for a crop.",
+        "Evaluate — judge which system fits a grower's scale and reliability needs.",
+      ],
       content: [
         { type: "paragraph", text: "Each delivery method imposes its own nutrient strategy. Deep water culture (DWC) tolerates weaker solutions because roots sit in unlimited volume with high thermal mass. NFT channels need precise, low-film management — flow rate 1-2 L/min per channel and slopes of 2-4%. Dutch buckets and drip-to-drain forgive errors because waste solution flushes imbalances away. Ebb-and-flow (flood and drain) cycles create periodic aeration but require careful timing to prevent root rot." },
         {
@@ -110,6 +134,12 @@ export const extraCourse80: ExtraCourse = {
     },
     {
       title: "Deficiency Diagnosis and Troubleshooting",
+      objectives: [
+        "Remember — list the common nutrient deficiency and toxicity symptoms.",
+        "Understand — why symptoms cluster on old vs new leaves.",
+        "Apply — diagnose disorders with a symptom key and tissue testing.",
+        "Create — a troubleshooting protocol that prevents recurrence.",
+      ],
       content: [
         { type: "paragraph", text: "Diagnose systematically using the Location-Color-Pattern method: symptom location first (old vs new leaves), then color (yellow, purple, brown, white), then pattern (interveinal, marginal, uniform, spots). Older leaves showing problems point to mobile elements (N, P, K, Mg) — the plant remobilizes these from old tissue to feed new growth. New growth distorted or yellow points to immobile elements (Ca, Fe, B, Cu) that cannot relocate once deposited." },
         {
@@ -130,6 +160,12 @@ export const extraCourse80: ExtraCourse = {
     },
     {
       title: "Commercial Production and Cost Optimization",
+      objectives: [
+        "Understand — the unit economics of commercial hydroponic production.",
+        "Apply — calculate crop costs, yields, and margins per square meter.",
+        "Analyze — optimize lighting, spacing, and labor for profitability.",
+        "Create — a commercial production and expansion plan.",
+      ],
       content: [
         { type: "paragraph", text: "Fertilizer is typically 5-10% of hydroponic operating cost — small but controllable. Buy bulk fertilizer salts in 25 kg bags ($30-80 per bag depending on nutrient), store sealed and dry off concrete floors (moisture absorption degrades chelates), and mix stock solutions weekly. A 200-plant lettuce NFT system uses roughly $15-30 of nutrients per week at full production." },
         {

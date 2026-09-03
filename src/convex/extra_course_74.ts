@@ -24,6 +24,12 @@ export const extraCourse74: ExtraCourse = {
   modules: [
     {
       title: "The Agricultural Robotics Landscape & Market Drivers",
+      objectives: [
+        "Remember — list the main agricultural robot categories and their market drivers.",
+        "Understand — explain why labor scarcity and precision drive adoption.",
+        "Analyze — compare robot readiness across crop and task types.",
+        "Evaluate — judge the market timing for a robotics investment.",
+      ],
       content: [
         { type: "paragraph", text: "Agricultural labor shortages are driving rapid robot adoption across every farming sector. The global agricultural robot market reached $5.4 billion in 2024 and is projected to reach $20.6 billion by 2030, growing at 25% CAGR. In the US alone, 2.4 million farm jobs go unfilled each year, with average wages rising 15-20% annually as labor supply shrinks. Robots perform tasks 24/7 with consistent quality -- planting, weeding, spraying, harvesting, sorting, and packing -- eliminating the variability and recruitment challenges of seasonal labor." },
         { type: "paragraph", text: "Key Players and Products: (1) Blue River Technology (John Deere): See & Spray Ultimate -- camera-guided precision spraying that reduces herbicide use 60-90% by targeting individual weeds. $150,000-200,000 system. (2) Carbon Robotics: LaserWeeder -- CO2 laser-based weed elimination at 200,000 weeds/hour. No herbicide, no soil disturbance. $150,000-300,000. (3) Agrobot: SW6010 strawberry harvester with 24 robotic arms, picks alongside human workers. (4) SwarmFarm: Small autonomous weeding robots working in swarms of 10-20 units. (5) Monarch Tractor: Electric autonomous tractor with integrated spraying. $50,000-100,000. (6) Harvest CROO: Automated strawberry harvesting platform. (7) Naio Technologies: Small autonomous weeding robots for vineyards and market gardens." },
@@ -43,6 +49,12 @@ export const extraCourse74: ExtraCourse = {
     },
     {
       title: "Autonomous Navigation, GPS/RTK & Computer Vision",
+      objectives: [
+        "Understand — how GPS/RTK, odometry, and vision combine for autonomous navigation.",
+        "Apply — plan a field-mapping session with RTK base station setup.",
+        "Analyze — troubleshoot localization failures from sensor data.",
+        "Evaluate — compare navigation accuracy needs for different tasks.",
+      ],
       content: [
         { type: "paragraph", text: "GPS/RTK Navigation is the foundation of agricultural autonomy. Real-Time Kinematic GPS provides centimeter-level positioning by using a fixed base station to correct satellite signal errors in real-time. Robots navigate rows autonomously, avoiding obstacles, adjusting speed, and covering entire fields with centimeter precision -- even at night or in low visibility. RTK systems cost $3,000-8,000 for base station + receiver, with corrections broadcast via radio (2-10 km range) or cellular NTRIP service ($50-200/month)." },
         { type: "paragraph", text: "Navigation Modes for Agricultural Robots: (1) GPS-guided path following: pre-programmed row paths, centimeter accuracy. Works in open fields with clear row structure. Most common for row-crop operations. (2) Visual SLAM (Simultaneous Localization and Mapping): robot builds a map of its environment using cameras while simultaneously tracking its position within that map. Essential for GPS-denied environments (tunnels, barns, under canopy). (3) LiDAR SLAM: similar to visual SLAM but uses laser range finders for more reliable mapping in variable lighting. Range: 100m, accuracy: 1-2 cm. (4) Sensor fusion: combining GPS + IMU + wheel odometry + visual/LiDAR SLAM for robust localization. Fallback: if GPS signal is lost (under trees, near buildings), SLAM takes over seamlessly." },
@@ -62,6 +74,12 @@ export const extraCourse74: ExtraCourse = {
     },
     {
       title: "Weeding Robots, Precision Spraying & Laser Technology",
+      objectives: [
+        "Understand — the mechanisms of mechanical, spray, and laser weeding robots.",
+        "Apply — match weeding technology to crop, row spacing, and weed pressure.",
+        "Analyze — compare cost per hectare across weeding options.",
+        "Evaluate — decide when precision weeding replaces broadcast herbicide.",
+      ],
       content: [
         { type: "paragraph", text: "Weeding robots lead commercial agricultural robotics adoption because weeds are the costliest manual labor task in vegetable production, costing $1,500-4,000 per acre annually for hand weeding. Camera-guided hoes (Garford, Steketee, Essenaire) distinguish crop rows and cultivate at 3-5 km/h, cutting hand-weeding labor 70-90%. These robots work 24/7, don't complain about heat, and achieve 95%+ weed removal accuracy in row crops with uniform spacing." },
         { type: "paragraph", text: "Laser Weeding: Carbon Robotics' LaserWeeder represents a paradigm shift -- CO2 lasers at 150W vaporize individual weeds in 50-100 milliseconds, achieving 200,000+ weed kills per hour. No herbicide, no soil disturbance, works day or night (actually better at night when weed contrast against soil is highest). Cost: $150,000-300,000 system covering 100+ acres per season. Economics: at $50/acre service fee, revenue of $5,000/season. But ownership model on 200+ acres: $100/acre savings on herbicide + $500/acre labor savings = $120,000/year benefit. Payback: 1.5-2.5 seasons. Limitations: only effective on small weeds (<4 leaf stage), requires adequate contrast between weed and soil, cannot penetrate crop canopy." },
@@ -81,6 +99,12 @@ export const extraCourse74: ExtraCourse = {
     },
     {
       title: "Harvesting Robots, Soft Grippers & Post-Harvest Automation",
+      objectives: [
+        "Understand — how soft grippers and vision enable delicate crop harvesting.",
+        "Apply — size a harvesting robot deployment to crop and season.",
+        "Analyze — estimate harvest loss and throughput tradeoffs.",
+        "Evaluate — build the ROI case for robotic harvest of a perishable crop.",
+      ],
       content: [
         { type: "paragraph", text: "Harvesting is the hardest agricultural task to automate because it requires simultaneous perception (identifying ripe fruit in cluttered foliage), planning (navigating arm through branches without damage), gentle manipulation (grasping without bruising), and adaptive decision-making (harvesting only fruit at the right ripeness). Unlike weeding (binary crop/weed decision), harvesting involves continuous variation in fruit size, shape, position, and ripeness -- making it the 'holy grail' of agricultural robotics." },
         { type: "paragraph", text: "Soft Robotics and Gripper Technology: The key enabling technology for fruit harvesting is compliant grippers that conform to fruit shape without applying pressure points that cause bruising. Types: (1) Pneumatic soft grippers: silicone or rubber fingers inflated with air, conforming to any fruit shape. Maximum grip force: 5-15N (adjustable). Bruise-free for all fruits. Cost: $500-2,000 per gripper. (2) Vacuum grippers: suction cup picks fruit from above. Fast, simple, works for smooth-surfaced fruits (tomatoes, peppers, apples). Cannot pick clusters or irregular shapes. (3) Underwater/floating harvest: agitating water to detach strawberries, then collecting floating fruit. Novel approach avoiding grippers entirely. (4) Berry-Picker belts: fabric belts positioned under branches, trees shaken, fruit falls onto belts. Non-selective but efficient for blueberries, cherries." },
@@ -101,6 +125,12 @@ export const extraCourse74: ExtraCourse = {
     },
     {
       title: "Drone Swarms, Fleet Management & Autonomous Operations",
+      objectives: [
+        "Understand — how drone swarms coordinate for coverage and redundancy.",
+        "Apply — design a fleet mission plan with battery and weather constraints.",
+        "Analyze — manage comms, deconfliction, and failure recovery.",
+        "Create — a fleet operations schedule for a season of field work.",
+      ],
       content: [
         { type: "paragraph", text: "Drone swarms and multi-robot fleet management represent the frontier of agricultural automation. Instead of a single expensive robot, swarms of 10-50 smaller, cheaper robots cooperatively cover large areas. SwarmFarm (Australia) deploys 10-20 autonomous weeding robots that communicate via mesh networking, divide the field into assigned zones, and coordinate coverage without a central controller -- each robot is autonomous but aware of its neighbors." },
         { type: "paragraph", text: "Swarm Robotics Principles: (1) Decentralized control: no single point of failure. If one robot stops, others redistribute coverage. (2) Scalability: add robots proportionally to field size and time constraints. 10 robots cover 100 acres in the time 1 robot covers 10. (3) Heterogeneous swarms: mix robot types (weeding + monitoring + sampling) for multi-task coverage in a single pass. (4) Communication: mesh networking (LoRa, WiFi mesh) for robot-to-robot coordination, cellular for cloud connectivity. (5) Coverage path planning: algorithms (Boustrophedon, spiral, random) ensure complete field coverage with minimal overlap. Tools: Fields2Cover (open-source) generates optimal paths." },
@@ -121,6 +151,12 @@ export const extraCourse74: ExtraCourse = {
     },
     {
       title: "Deployment Economics, Robot-as-a-Service & Farm Integration",
+      objectives: [
+        "Understand — the Robot-as-a-Service (RaaS) model and total cost of ownership.",
+        "Apply — compare buy vs lease vs RaaS for a farm operation.",
+        "Analyze — model labor savings and uptime against service fees.",
+        "Create — a phased farm-integration roadmap for robotics.",
+      ],
       content: [
         { type: "paragraph", text: "Robotics pencils out where labor dominates costs: specialty crops spend $1,500-4,000 per acre on hand labor annually. A $150K laser weeder covering 100+ acres per season replaces roughly 300+ weeding hours per season -- payback in 2-3 seasons for most vegetable operations. But the economics vary dramatically by crop, farm size, and labor market. Row crops (corn, soy) with low per-acre labor requirements may never justify individual robot ownership -- Robot-as-a-Service (RaaS) fills this gap." },
         { type: "paragraph", text: "Robot-as-a-Service (RaaS) Model: Providers own and maintain the robots, charging per-acre fees for service delivery. Benefits: (1) No capital outlay -- convert CapEx to OpEx. (2) No maintenance, repair, or software update burden. (3) Professional operators ensure optimal performance. (4) Access to latest technology without upgrade cycles. Pricing: weeding $50-150/acre, spraying $15-30/acre, mapping/monitoring $5-15/acre. For a 200-acre vegetable farm: RaaS cost $10,000-30,000/year vs labor cost $300,000-800,000/year. Net savings: $270,000-770,000/year. This model is especially compelling for farms under 500 acres where robot ownership ROI is marginal." },

@@ -24,6 +24,12 @@ export const extraCourse77: ExtraCourse = {
   modules: [
     {
       title: "Farm Financial Management",
+      objectives: [
+        "Remember — list the core farm financial statements and their purpose.",
+        "Apply — prepare an income statement, balance sheet, and cash-flow budget.",
+        "Analyze — compute and interpret key financial ratios.",
+        "Evaluate — judge the financial health of a farm from its records.",
+      ],
       content: [
         { type: "paragraph", text: "Farm profitability sits at the intersection of production excellence and financial discipline. The USDA Economic Research Service reports that only 43% of US farms are operationally profitable before government payments — meaning 57% of farms lose money on operations and survive only through off-farm income, asset appreciation, or subsidies. Understanding your true cost of production for every crop, every livestock unit, and every value-added product is the non-negotiable foundation of farm business survival." },
         {
@@ -47,6 +53,12 @@ export const extraCourse77: ExtraCourse = {
     },
     {
       title: "Market Analysis & Pricing Strategy",
+      objectives: [
+        "Understand — how supply, demand, and seasonality shape farm prices.",
+        "Apply — run a simple market analysis for a product line.",
+        "Analyze — position a product against competitors on price and value.",
+        "Create — a pricing strategy for the coming season.",
+      ],
       content: [
         { type: "paragraph", text: "Market research is the most underinvested activity in farming. Most producers know their cost of production but have no systematic understanding of who buys their product, what price the buyer needs, what quality specifications apply, what volume they require, and what alternatives the buyer has. This knowledge gap leaves enormous value on the table — producers sell to the first buyer at the first price offered instead of negotiating from informed strength." },
         {
@@ -69,6 +81,12 @@ export const extraCourse77: ExtraCourse = {
     },
     {
       title: "Risk Management & Insurance",
+      objectives: [
+        "Remember — name the main risk categories in farming (price, yield, weather, credit).",
+        "Understand — how insurance products transfer risk.",
+        "Apply — build a risk matrix and rank exposures.",
+        "Evaluate — choose between insurance, diversification, and contracting.",
+      ],
       content: [
         { type: "paragraph", text: "Agriculture is the most risk-exposed major industry — facing production risk (weather, pests, disease), price risk (commodity volatility), financial risk (debt and cash flow), institutional risk (policy changes, trade disputes), and personal risk (health, succession). The USDA reports that average annual yield variability for major US crops ranges from 15-25%, and commodity prices can swing 30-50% in a single season. Unmanaged, these risks compound into bankruptcy — managed, they become competitive advantages as risk-resilient farms capture market share from risk-averse competitors who exit during downturns." },
         {
@@ -91,6 +109,12 @@ export const extraCourse77: ExtraCourse = {
     },
     {
       title: "Financial Statements & Access to Credit",
+      objectives: [
+        "Understand — what lenders look for in farm borrowers.",
+        "Apply — prepare a complete loan package with projections.",
+        "Analyze — assess creditworthiness using collateral, history, and cash flow.",
+        "Create — a repayment plan that keeps the operation liquid.",
+      ],
       content: [
         { type: "paragraph", text: "Three financial statements separate professional farm operators from hobby farmers: the balance sheet (a snapshot of everything you own versus everything you owe — tracking net worth growth over time), the income statement (revenue minus expenses = profit or loss for a specific period — the performance scorecard), and the cash flow statement (tracking when money actually enters and leaves the farm — the survival document). Profitable farms fail from cash gaps all the time. A farm can show $200,000 profit on the income statement while being unable to make a $50,000 loan payment because the cash is locked in unsold inventory." },
         {
@@ -113,6 +137,12 @@ export const extraCourse77: ExtraCourse = {
     },
     {
       title: "Value Chains & Export Market Access",
+      objectives: [
+        "Understand — how value chains and margins are distributed from farm to export.",
+        "Apply — map a product's value chain and identify margin opportunities.",
+        "Analyze — assess export readiness (standards, logistics, certification).",
+        "Create — a market-access plan for a target export channel.",
+      ],
       content: [
         { type: "paragraph", text: "Value chain analysis maps every step from input supply through production, aggregation, processing, distribution, and retail — revealing where margin concentrates and who captures it. In most commodity chains, farmers capture only 20-40% of the final retail price: a consumer paying $4 for a loaf of bread sees the wheat farmer receive roughly $0.25-0.50. The strategic question is not just what to grow but which value chain node to own — shifting from raw commodity production into aggregation, processing, branding, or direct retail can multiply your share of the consumer dollar." },
         {
@@ -135,6 +165,12 @@ export const extraCourse77: ExtraCourse = {
     },
     {
       title: "Policy, Subsidies & Strategic Positioning",
+      objectives: [
+        "Understand — how agricultural policy, subsidies, and trade rules affect farm decisions.",
+        "Analyze — evaluate how a policy change would shift a farm's margins.",
+        "Evaluate — weigh compliance costs against program benefits.",
+        "Create — a strategic positioning plan that uses policy to advantage.",
+      ],
       content: [
         { type: "paragraph", text: "Government policy shapes farm economics more than weather in many regions — and more consistently. Direct payments, price support programs, subsidized crop insurance, conservation program payments (EQIP, CSP, CRP in the US), trade tariffs, and environmental regulations collectively represent 20-40% of net farm income in many developed countries. Ignoring available programs is equivalent to leaving $50-200 per acre on the table annually. The farms that thrive are run by operators who treat policy engagement as a core business function, not an afterthought." },
         {
