@@ -24,6 +24,12 @@ export const extraCourse85: ExtraCourse = {
   modules: [
     {
       title: "Why Records Are a Management Tool",
+      objectives: [
+        "Understand — reframe records as a management dashboard, not an obligation.",
+        "Apply — set up the four streams: income, expenses, production, assets.",
+        "Evaluate — choose the lightest record level you will actually maintain.",
+        "Create — a simple capture routine for daily entries.",
+      ],
       content: [
         { type: "paragraph", text: "Most farm records fail for one reason: they are kept for someone else (the bank, the tax office, the auditor) instead of the farmer. Reframe records as your decision dashboard. Without them you cannot answer basic questions: which field made money? Which enterprise subsidizes another? What did that tractor really cost per hour? What was the true cost of that bumper crop year? Good records transform gut feelings into informed decisions." },
         {
@@ -44,6 +50,12 @@ export const extraCourse85: ExtraCourse = {
     },
     {
       title: "Enterprise Tracking and Cost of Production",
+      objectives: [
+        "Remember — define an enterprise and its purpose.",
+        "Apply — build an enterprise budget with revenue, direct costs, and allocated costs.",
+        "Analyze — separate variable from fixed costs in go/no-go decisions.",
+        "Apply — compute break-even price and volume for a product line.",
+      ],
       content: [
         { type: "paragraph", text: "An enterprise is any product line tracked separately: the egg business vs the vegetable stand vs the hay operation vs the agritourism activity. Each enterprise has its own costs, revenues, and margins. Without separation, a profitable enterprise can mask a money-losing one, leading to expansion decisions that actually reduce overall farm income." },
         {
@@ -65,6 +77,12 @@ export const extraCourse85: ExtraCourse = {
     },
     {
       title: "Cash Flow Planning for Seasonal Businesses",
+      objectives: [
+        "Understand — why profitable farms still fail on cash flow.",
+        "Apply — build a monthly cash flow projection for the farm year.",
+        "Analyze — distinguish cash flow from profit on real transactions.",
+        "Create — a cash-flow smoothing strategy (staggered enterprises, CSA presales, reserves).",
+      ],
       content: [
         { type: "paragraph", text: "Farms die from cash flow gaps, not unprofitability. A farm can be highly profitable on paper yet go bankrupt if income concentrates at harvest while expenses run year-round. Building a monthly cash flow projection is the single most important financial exercise for any farming operation." },
         {
@@ -86,6 +104,12 @@ export const extraCourse85: ExtraCourse = {
     },
     {
       title: "Digital Tools and Data Workflow",
+      objectives: [
+        "Understand — how tool choice scales with revenue and complexity.",
+        "Apply — pick software against selection criteria that answer your questions.",
+        "Create — a capture workflow: 48-hour entry, receipt photos, weekly categorization.",
+        "Create — a backup routine covering cloud, physical, and off-site copies.",
+      ],
       content: [
         { type: "paragraph", text: "Match tools to scale honestly: a spreadsheet plus receipt photos suffices under approximately $100K revenue; dedicated farm software (record-keeping platforms, accounting apps with bank feeds) earns its cost above that. The trap is tool-hopping — migrating systems annually destroys more information than poor software ever loses. Choose once, commit for at least 3 years, and customize within the tool rather than switching." },
         {
@@ -106,6 +130,12 @@ export const extraCourse85: ExtraCourse = {
     },
     {
       title: "Taxes, Compliance and Using Data Decisively",
+      objectives: [
+        "Remember — list farm tax strategies: income averaging, Section 179, depreciation options.",
+        "Apply — organize books so an accountant can give advice, not do archaeology.",
+        "Analyze — compute the key farm financial ratios and read them.",
+        "Create — an annual review and tax-prep routine with fixed dates.",
+      ],
       content: [
         { type: "paragraph", text: "Clean records cut tax bills legally: categorized expenses capture every legitimate deduction, capital assets get scheduled depreciation correctly, enterprise separation supports income averaging where available, and home office or vehicle deductions are documented properly. Meet your accountant twice yearly with organized books — their hourly rate buys advice, not archaeology through unsorted receipts." },
         {
@@ -122,6 +152,33 @@ export const extraCourse85: ExtraCourse = {
           { question: "When do records truly pay off?", options: ["When stored beautifully forever", "When they change management decisions and improve profitability", "At audit only", "When impressing visitors"], answerIndex: 1 },
           { question: "What does a debt-to-asset ratio above 50% indicate?", options: ["Excellent performance", "High financial risk - more than half of assets are financed by debt", "Low tax liability", "Strong cash flow"], answerIndex: 1 },
           { question: "What is income averaging and when is it most valuable?", options: ["Spreading expenses evenly", "Averaging income over 3 prior years to reduce taxes in spike-income years", "Averaging crop yields", "Splitting income between family members"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+{
+      title: "Benchmarking and the Roadmap to Top-Quartile Performance",
+      objectives: [
+        "Understand — how external benchmarks reveal gaps your own history hides.",
+        "Apply — gather benchmark data matched to region, scale, and enterprise mix.",
+        "Analyze — run a gap analysis and rank improvements by value and feasibility.",
+        "Create — a written improvement roadmap with targets and review dates.",
+      ],
+      content: [
+        { type: "paragraph", text: "Your own history tells you whether you improved; benchmarks tell you how you compare. A farm producing tomatoes at $0.99/kg may celebrate a good year — until it learns top-quartile growers produce at $0.60/kg. Benchmarking compares your yields, costs, and ratios against comparable operations, exposes the gap, and points to exactly which enterprises and practices to fix first. Farms that benchmark against external data improve faster than those that only track themselves." },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
+          caption: "Advanced techniques.",
+        },
+        { type: "code", text: "Where Benchmark Data Comes From:\n\nPUBLIC DATABASES (US examples):\n  FINBIN (Univ. of Minnesota): 4,000+ farms,\n    30+ years of enterprise financial benchmarks\n  FBFM (Illinois): whole-farm + crop benchmarks\n  Ag Census + NASS: yields, prices, costs by region\n  University extension budgets: enterprise costs\n     by state and crop\n\nCO-OP / INDUSTRY GROUPS:\n  Marketing co-ops publish member averages\n  Commodity boards: cost-of-production studies\n  Dairy Herd Improvement (DHI): milk per cow,\n    somatic cell counts by herd size\n\nWHAT TO COMPARE (choose 5-8 metrics):\n  - Yield per hectare / per animal\n  - Cost per unit produced (the master metric)\n  - Revenue per hectare / per hour of labor\n  - Return on Assets (ROA) and Return on Equity\n  - Operating profit margin\n  - Labor efficiency (hours per hectare / animal)\n  - Feed cost per kg of gain or liter of milk\n  - Overhead as % of gross revenue\n\nREQUIREMENTS FOR HONEST COMPARISON:\n  1. Same units and accounting method\n  2. Comparable region and scale band\n  3. Same enterprise mix (do not compare a\n     vegetable farm to a grain farm)\n  4. Your data must be as complete as theirs" },
+        { type: "paragraph", text: "Run the gap analysis once a year: (1) Rank your metrics against the benchmark distribution (bottom quartile, median, top quartile). (2) Pick the three largest gaps where improvement is realistic — a grain farm cannot quickly fix a yield gap caused by rainfall, but it can fix an overhead-cost gap caused by machinery duplication. (3) Estimate the value of closing each gap: a 15% yield gap on 100 hectares of $2,000/ha gross revenue is worth $30,000 a year. (4) Prioritize by value times feasibility, not by what is easiest to measure." },
+        { type: "paragraph", text: "Beware benchmark traps: comparing across regions with different climates and land costs, comparing different accounting treatments (cash vs accrual, owned vs rented land), and comparing one bad year against a five-year average. Use 3-5 year averages of your own numbers, match enterprise and scale as closely as possible, and treat benchmarks as a diagnostic — they show where to look, not what the answer must be. A low ROA on young, high-cost land is not the same problem as a low ROA on old, paid-off land." },
+        { type: "paragraph", text: "Close the loop with a written improvement roadmap: for each chosen gap, state the current number, the benchmark target, the practices that close it, the expected financial gain, and a review date. Example: Feed cost per liter of milk is $0.31 vs $0.24 top-quartile — implement ration balancing and forage testing this season, target $0.27, worth $8 per cow per month, review at dry-off. Review the roadmap every quarter, not once a year, and let each season's actuals sharpen the next benchmark comparison." },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "What does benchmarking add beyond tracking your own history?", options: ["Nothing", "External comparison that reveals gaps your own trend hides", "Tax deductions", "More paperwork"], answerIndex: 1 },
+          { question: "Which gap should you prioritize?", options: ["The easiest to measure", "The largest realistic gap by value times feasibility", "The one the neighbor mentions", "All gaps equally"], answerIndex: 1 },
+          { question: "Why use 3-5 year averages when benchmarking?", options: ["Averages are easier", "One bad weather year distorts a single-year comparison", "Labs require it", "To hide problems"], answerIndex: 1 },
+          { question: "What should a written improvement roadmap contain per gap?", options: ["Just a goal", "Current number, benchmark target, practices, expected gain, and a review date", "A chart", "Only the cost"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
     }

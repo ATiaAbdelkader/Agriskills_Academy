@@ -24,6 +24,12 @@ export const extraCourse81: ExtraCourse = {
   modules: [
     {
       title: "Tractor Fundamentals and Pre-Start Checks",
+      objectives: [
+        "Remember — list the daily pre-start checks for a tractor.",
+        "Understand — explain the systems you verify before starting (oil, coolant, tires, PTO).",
+        "Apply — run a complete pre-start inspection from memory.",
+        "Create — a daily checklist adapted to your own tractor.",
+      ],
       content: [
         { type: "paragraph", text: "The tractor is the farm's workhorse and its most dangerous machine. Every session starts with a systematic walk-around inspection: tire condition (cuts, bulges, pressure), fluid levels (engine oil, coolant, hydraulic, transmission), leaks underneath, guards in place, mirrors and lights functional, steps free of mud and grease. A 10-minute walk-around prevents most breakdowns and all avoidable accidents." },
         {
@@ -45,6 +51,12 @@ export const extraCourse81: ExtraCourse = {
     },
     {
       title: "PTO Safety and Implement Connection",
+      objectives: [
+        "Remember — recall the main PTO hazards and shaft speeds (540/1000 rpm).",
+        "Understand — why entanglement and shear points make PTO the deadliest attachment point.",
+        "Apply — connect and disconnect implements with guards and shields in place.",
+        "Analyze — spot unsafe PTO conditions before they cause an incident.",
+      ],
       content: [
         { type: "paragraph", text: "The power take-off (PTO) shaft delivers rotary power at 540 or 1,000 rpm — it can wrap clothing around itself in a fraction of a second. PTO entanglement remains one of agriculture's most gruesome and entirely preventable injury categories. Every year, approximately 100 PTO-related fatalities occur in the US alone. The guard stays on and intact, always." },
         {
@@ -65,6 +77,12 @@ export const extraCourse81: ExtraCourse = {
     },
     {
       title: "Rollover Prevention and Tractor Stability",
+      objectives: [
+        "Understand — explain how center of gravity, slope, and speed cause rollovers.",
+        "Apply — operate on slopes with safe techniques (gear down, wheels on the high side).",
+        "Analyze — assess field, road, and ditch hazards before working them.",
+        "Evaluate — judge when a slope is too dangerous to work with the available equipment.",
+      ],
       content: [
         { type: "paragraph", text: "Tractor rollovers are the leading cause of farm fatalities worldwide — approximately 130 deaths per year in the US. Two types: side rollovers (driving across slopes, sharp turns at speed, hitch loads too high) and rear rollovers (hitching above the drawbar, sudden clutch release from a stuck position, backward run down steep grades). A rear rollover can occur in less than 0.75 seconds — too fast for any human reaction." },
         {
@@ -86,6 +104,12 @@ export const extraCourse81: ExtraCourse = {
     },
     {
       title: "Field Operation and Implement Efficiency",
+      objectives: [
+        "Understand — how gear, speed, and implement settings interact.",
+        "Apply — set depth, width, and operating speed for the job and field conditions.",
+        "Analyze — read field conditions and adjust to avoid compaction and poor work.",
+        "Evaluate — compare efficiency and fuel use across operating choices.",
+      ],
       content: [
         { type: "paragraph", text: "Efficient fieldwork starts with planning: match implement width to tractor horsepower using established power requirements. Overloading burns fuel and accelerates wear; under-loading wastes passes and time. Use field maps to plan headland turns, track spacing, and obstacle avoidance before starting — mid-field problem-solving costs 15-25% of productivity." },
         {
@@ -107,6 +131,12 @@ export const extraCourse81: ExtraCourse = {
     },
     {
       title: "Hydraulics, Three-Point Hitch, and Attachments",
+      objectives: [
+        "Remember — recall how flow and pressure drive hydraulic functions.",
+        "Understand — how the three-point hitch and its categories match implements.",
+        "Apply — hitch, level, and attach implements correctly.",
+        "Analyze — diagnose common hydraulic faults from symptoms.",
+      ],
       content: [
         { type: "paragraph", text: "The hydraulic system is the tractor's muscle — powering the three-point hitch, steering, brakes, remote cylinders, and loader. Understanding hydraulic basics prevents expensive failures: hydraulic fluid operates at 150-300 bar (2,000-4,000 psi), hot fluid can cause severe burns, and a leak under pressure can inject fluid through skin requiring surgical removal." },
         {
@@ -127,6 +157,12 @@ export const extraCourse81: ExtraCourse = {
     },
     {
       title: "Maintenance Schedules and Seasonal Storage",
+      objectives: [
+        "Remember — list the maintenance intervals that keep machinery reliable.",
+        "Apply — build a seasonal maintenance schedule from the operator's manual.",
+        "Evaluate — weigh the cost of neglect against preventive maintenance.",
+        "Create — a seasonal storage plan that protects equipment between uses.",
+      ],
       content: [
         { type: "paragraph", text: "Machinery lives or dies on lubrication discipline. Grease points daily during season — a $5 grease cartridge protects a $500 bearing. Follow the manufacturer's lubrication chart exactly: different points require different grease types (lithium, molybdenum, calcium), frequencies (10-hour, 50-hour, 100-hour), and quantities (1-3 pumps). Over-greasing is almost as harmful as under-greasing — excess grease forces past seals, attracting dirt and moisture." },
         {

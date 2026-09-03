@@ -24,6 +24,12 @@ export const extraCourse83: ExtraCourse = {
   modules: [
     {
       title: "Why Food Safety Starts on the Farm",
+      objectives: [
+        "Remember — name the major foodborne pathogens associated with produce (Salmonella, E. coli, norovirus).",
+        "Understand — explain the contamination routes from field to fork.",
+        "Apply — identify the critical control points on a farm where contamination enters.",
+        "Evaluate — judge why preventing contamination on the farm beats correcting it later.",
+      ],
       content: [
         { type: "paragraph", text: "Most foodborne illness outbreaks traced to fresh produce begin at production, not in kitchens. The CDC estimates 48 million Americans get foodborne illness annually, with 128,000 hospitalizations and 3,000 deaths. E. coli O157:H7 on leafy greens, Salmonella on melons and tomatoes, Listeria monocytogenes in packing facilities — all trace back to farm-level failures. Food safety is a system of habits, not a one-time cleanup." },
         {
@@ -44,6 +50,12 @@ export const extraCourse83: ExtraCourse = {
     },
     {
       title: "Water Quality and Irrigation Safety",
+      objectives: [
+        "Remember — list the water tests required for irrigation and wash water.",
+        "Understand — how water source (well, pond, municipal) changes risk level.",
+        "Apply — set up a testing schedule matched to water use and source.",
+        "Create — a water management plan with corrective actions for test failures.",
+      ],
       content: [
         { type: "paragraph", text: "Water is the most common contamination vector because it touches everything: irrigation, spraying, washing, ice, and handwashing. The FSMA Produce Safety Rule sets a maximum of 126 CFU/100 mL for generic E. coli in agricultural water used for produce that will be consumed raw. Test sources at least seasonally (more often for surface water) and track trends over time." },
         {
@@ -64,6 +76,12 @@ export const extraCourse83: ExtraCourse = {
     },
     {
       title: "Worker Hygiene and Facility Sanitation",
+      objectives: [
+        "Understand — how worker hygiene practices protect both staff and produce.",
+        "Apply — run hand-washing and sanitation protocols that workers actually follow.",
+        "Create — a facility sanitation schedule covering surfaces, tools, and harvest bins.",
+        "Evaluate — assess training effectiveness and retention of hygiene rules.",
+      ],
       content: [
         { type: "paragraph", text: "People are the second major contamination source after water. Norovirus alone causes 19-21 million foodborne illnesses annually in the US, primarily spread by infected food handlers. Handwashing stations must exist where workers need them: field edges near harvest crews, packing areas, restrooms — with soap, running water, single-use towels, and a covered waste bin. Signs must be in workers' actual languages." },
         {
@@ -84,6 +102,12 @@ export const extraCourse83: ExtraCourse = {
     },
     {
       title: "Traceability and Record Keeping",
+      objectives: [
+        "Remember — define traceability terms: lot, batch, one-up, one-back.",
+        "Understand — why rapid traceability limits outbreak scope and liability.",
+        "Apply — build a traceability system from field label to customer delivery.",
+        "Analyze — run a mock recall to find gaps in your records.",
+      ],
       content: [
         { type: "paragraph", text: "Traceability means answering two questions fast: where did this lot come from, and where did it go? One-step-back, one-step-forward is the minimum standard. Lot codes linking harvest date, field, crew, and time turn a vague crisis into a precise recall — the difference between pulling 200 crates and destroying a whole season's inventory. In a foodborne illness investigation, every hour of recall delay increases liability and health damage." },
         {
@@ -104,6 +128,12 @@ export const extraCourse83: ExtraCourse = {
     },
     {
       title: "Animal Intrusion Prevention and Environmental Controls",
+      objectives: [
+        "Understand — how animal and wildlife intrusion spreads pathogens to crops.",
+        "Apply — use exclusion measures (fencing, netting, repellents) proportional to risk.",
+        "Analyze — assess field adjacency and wildlife pressure on contamination risk.",
+        "Evaluate — judge the right buffer strategy for each production area.",
+      ],
       content: [
         { type: "paragraph", text: "Wildlife and domestic animals are the primary source of pathogen introduction to produce fields. Deer, feral pigs, birds, rodents, and stray dogs/cats deposit feces that can contain E. coli, Salmonella, and other pathogens. FSMA requires farms to take measures to assess and minimize the risk of animal intrusion into growing areas and identify areas where animals are likely to have been." },
         {
@@ -124,6 +154,12 @@ export const extraCourse83: ExtraCourse = {
     },
     {
       title: "Audit Readiness and Continuous Improvement",
+      objectives: [
+        "Understand — how a GAP audit is conducted and what auditors verify.",
+        "Apply — assemble the documents and records an auditor will request.",
+        "Evaluate — use audit findings to prioritize corrective actions.",
+        "Create — a continuous improvement plan that keeps the farm audit-ready year-round.",
+      ],
       content: [
         { type: "paragraph", text: "Audits reward boring consistency: same procedures, done daily, written down. An auditor evaluates whether your food safety program operates every day, not just on audit day. The gap between your worst day and your best day must be small enough that the auditor sees the same system either way." },
         {

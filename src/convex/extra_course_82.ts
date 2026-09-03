@@ -24,6 +24,12 @@ export const extraCourse82: ExtraCourse = {
   modules: [
     {
       title: "Taking a Soil Sample That Means Something",
+      objectives: [
+        "Apply — zone a field and take composite samples that honestly represent it.",
+        "Analyze — avoid contamination and bias in sampling tools, timing, and handling.",
+        "Evaluate — choose sampling timing by purpose (fall for P/K/lime, spring for nitrate).",
+        "Create — a repeatable field-sampling protocol for your farm.",
+      ],
       content: [
         { type: "paragraph", text: "A soil test is only as good as the sample. One poorly taken core misrepresents an entire field and can drive thousands of dollars in wrong fertilizer spending. The goal is a composite sample that honestly represents the nutrient status of a uniform zone. A single lab report cannot be more accurate than the sampling that fed it." },
         {
@@ -44,6 +50,12 @@ export const extraCourse82: ExtraCourse = {
     },
     {
       title: "Reading the Test Report",
+      objectives: [
+        "Remember — recall what each soil test value (pH, OM, CEC, P, K) means.",
+        "Understand — why extraction methods (Olsen, Bray, Mehlich-3) make values non-comparable.",
+        "Apply — interpret a report against your lab's sufficiency ranges.",
+        "Analyze — spot red flags that override fertilizer math (low pH, high P with low yield).",
+      ],
       content: [
         { type: "paragraph", text: "A standard soil test report shows pH, organic matter, phosphorus (P), potassium (K), magnesium (Mg), calcium (Ca), and cation exchange capacity (CEC). Each number tells a specific story. Learn what each means before acting — misinterpreting a soil test is worse than not testing at all because it gives false confidence." },
         {
@@ -64,6 +76,12 @@ export const extraCourse82: ExtraCourse = {
     },
     {
       title: "Crop Nutrient Removal and Demand Curves",
+      objectives: [
+        "Remember — list nutrient removal rates for the crops you grow.",
+        "Apply — compute total crop demand from target yield and removal rates.",
+        "Analyze — match application timing to the crop's uptake curve.",
+        "Create — a fertilizer budget that subtracts soil supply, credits, and losses.",
+      ],
       content: [
         { type: "paragraph", text: "Fertilizer planning starts with removal: what did the last crop take out of the soil? Every tonne of harvested crop removes a specific quantity of nutrients. This is the fundamental starting point for any fertility budget — you must replace what you remove, then adjust for soil supply and efficiency losses." },
         {
@@ -84,6 +102,12 @@ export const extraCourse82: ExtraCourse = {
     },
     {
       title: "Fertilizer Products, Timing and Placement",
+      objectives: [
+        "Understand — how to compare products by cost per unit of nutrient.",
+        "Apply — make 4R decisions (source, rate, time, place) from the framework.",
+        "Analyze — weigh urea loss pathways and placement options for your system.",
+        "Evaluate — choose between products and timing to minimize losses and cost.",
+      ],
       content: [
         { type: "paragraph", text: "Choose products by cost per unit nutrient, not per bag or per tonne. A bag of urea at $300/tonne contains 46% nitrogen ($0.65/kg N). A bag of 10-34-0 liquid at $400/tonne contains 10% nitrogen ($4.00/kg N) but also 34% P2O5 ($1.18/kg P2O5). The cheapest nitrogen source is not always the cheapest overall solution when you need both N and P." },
         {
@@ -105,6 +129,12 @@ export const extraCourse82: ExtraCourse = {
     },
     {
       title: "Building a Multi-Year Fertility Program",
+      objectives: [
+        "Create — a multi-year rotation fertility plan that sequences crops and credits.",
+        "Analyze — track OM, pH, and nutrient trends across re-tests to validate the plan.",
+        "Evaluate — use economics to cut waste while maintaining or lifting yield.",
+        "Apply — schedule re-testing on the same zones every 3-4 years.",
+      ],
       content: [
         { type: "paragraph", text: "Think in rotations, not single seasons. A fertility program sequences crops so residues feed the following crop: legumes before cereals (nitrogen credit), deep-rooted crops breaking compaction for shallow-rooted ones, high-K-demand crops placed after K build-up years. Manure applied for one crop benefits the next two or three through residual soil reserves." },
         {
@@ -121,6 +151,34 @@ export const extraCourse82: ExtraCourse = {
           { question: "What is the biggest economic win in fertility management?", options: ["Buying in bulk only", "Not applying nutrients the soil already supplies", "Always using organic products", "Skipping lime"], answerIndex: 1 },
           { question: "How much water does each 1% of organic matter in the top 15 cm hold per hectare?", options: ["1,700 liters", "17,000 liters", "170,000 liters", "1,700,000 liters"], answerIndex: 2 },
           { question: "What is the typical N credit from a soybean crop preceding corn?", options: ["0 kg N/ha", "30-50 kg N/ha", "100-150 kg N/ha", "200+ kg N/ha"], answerIndex: 1 }
+        ], passPercent: 70 }
+      ]
+    },
+{
+      title: "Manure, Whole-Farm Nutrient Budgets and Environmental Stewardship",
+      objectives: [
+        "Remember — list the nutrient values of common manure types and why they vary.",
+        "Apply — sample manure correctly and credit its nutrients in the fertility budget.",
+        "Analyze — trace the loss pathways that waste nitrogen and phosphorus off-farm.",
+        "Create — a whole-farm nutrient budget and environmental stewardship checklist.",
+      ],
+      content: [
+        { type: "paragraph", text: "Manure is fertilizer you are already paying for — but only if you know what is in it. A tonne of fresh dairy manure averages 4-6 kg N, 2-3 kg P2O5, and 4-6 kg K2O, but values vary widely with species, bedding, moisture, and storage. Apply without a lab analysis and you are guessing: under-apply and yields suffer, over-apply and you build soil P that eventually reaches waterways. The analysis costs a fraction of the fertilizer value it protects." },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
+          caption: "Practical field application.",
+        },
+        { type: "code", text: "Manure Nutrient Value Estimator:\n\nManure Type           | N (kg/t) | P2O5 (kg/t) | K2O (kg/t)\n----------------------|----------|-------------|----------\nDairy (fresh)         | 4-6      | 2-3         | 4-6\nDairy (liquid slurry) | 3-5      | 1.5-2.5     | 3-5\nBeef (fresh)          | 5-7      | 3-5         | 5-7\nPoultry (layer, dry)  | 15-25    | 12-18       | 10-14\nPoultry (broiler)     | 25-35    | 20-30       | 18-25\nSwine (slurry)        | 4-6      | 2-4         | 3-5\nSheep/Goat            | 6-8      | 3-4         | 6-9\nComposted manure      | 1.5-3    | 2-3         | 1.5-3\n\nREALITY CHECK:\n  Only 30-50% of manure N is plant-available in year 1\n  (organic N mineralizes slowly; ammonia N is volatile).\n  P and K are nearly 100% available but P builds up\n  in soil -- never exceed the P-based limit.\n\nSAMPLING:\n  Liquid: agitate thoroughly, sample during loading\n  Solid: sample from 8-12 spots across the pile/loads\n  Send a 500g composite for N-P-K + moisture analysis\n  Test each storage unit -- manure is not uniform!" },
+        { type: "paragraph", text: "The whole-farm nutrient budget balances imports against exports: Imports: purchased fertilizer, feed (for livestock), manure brought in, compost, legume fixation, irrigation water. Exports: harvested crops, animal products, manure sold or exported, losses to air and water. A farm running a large surplus imports more nutrients than it exports — the difference accumulates in soil and eventually moves off-farm. Closing the budget is the first step to a defensible nutrient management plan." },
+        { type: "paragraph", text: "Loss pathways that waste money and harm water: (1) Nitrogen volatilization — surface-applied manure loses 20-40% of ammonia in 48 hours on warm days; incorporate within 24 hours or inject. (2) Nitrate leaching — fall-applied manure on sandy soil moves below the root zone with winter rains, threatening the 10 mg/L NO3-N drinking water standard. (3) Phosphorus runoff — P attaches to soil particles, so erosion control is P control; never apply manure to frozen or snow-covered ground. (4) Denitrification — waterlogged soils convert nitrate to inert N2 gas. Each pathway is a check you are writing to the environment instead of your crop." },
+        { type: "paragraph", text: "Regulatory reality: many regions require a written Nutrient Management Plan (NMP) once livestock density passes thresholds (for example, US CAFO rules or EU Nitrates Directive zones with 170 kg N/ha/year limits). An NMP documents: soil tests, manure analyses, application rates and timing per field, buffer distances from waterways and wells, and records of every application. Even where not mandatory, an NMP is the difference between defensible decisions and guesswork when a neighbor, regulator, or auditor asks what you applied and why." },
+        { type: "code", text: "Environmental Stewardship Checklist:\n\n[ ] Whole-farm budget: imports vs exports balanced\n[ ] Manure analyzed before every application season\n[ ] Application timed to crop demand, not storage level\n[ ] Incorporation within 24 hours (or injection)\n[ ] No applications on frozen, snow-covered, or\n    saturated ground\n[ ] P-based limits respected (never exceed crop P need)\n[ ] Buffers: 10-30 m from waterways and wells\n[ ] 3-6 m vegetated filter strips on field edges\n[ ] Erosion control: cover crops, residue, contours\n[ ] Records: date, field, rate, analysis, weather for\n    every application\n[ ] Spreader calibrated before the season starts\n[ ] Storage inspected for leaks and overflow risk" },
+        { type: "quiz", title: "Module Quiz", questions: [
+          { question: "Why must manure be laboratory-analyzed before application?", options: ["Labs need the business", "Nutrient content varies widely with species, bedding, and storage - guessing wastes money or pollutes", "It is legally required everywhere", "Manure never changes"], answerIndex: 1 },
+          { question: "What share of manure nitrogen is typically plant-available in year one?", options: ["100%", "30-50%, as organic N mineralizes slowly", "0%", "10%"], answerIndex: 1 },
+          { question: "Why should manure rates never exceed crop phosphorus need?", options: ["P is expensive to buy", "P builds up in soil and moves to waterways with erosion", "Plants hate P", "P evaporates quickly"], answerIndex: 1 },
+          { question: "What is the best way to stop phosphorus runoff from manure?", options: ["Apply more manure", "Control erosion - P travels on soil particles, plus respect buffers and timing", "Use only liquid manure", "Add lime"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
     }

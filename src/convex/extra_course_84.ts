@@ -24,6 +24,12 @@ export const extraCourse84: ExtraCourse = {
   modules: [
     {
       title: "Choosing Your System and Breeds",
+      objectives: [
+        "Remember — compare the main sheep and goat breed types (meat, dairy, fiber, hair).",
+        "Understand — how climate, labor, and markets shape system choice.",
+        "Apply — match breeds to production goals and available resources.",
+        "Evaluate — judge which production system fits your farm's constraints.",
+      ],
       content: [
         { type: "paragraph", text: "Small ruminants suit small farms remarkably well: low capital entry ($200-800 per animal vs $1,500-3,000 for cattle), fast reproduction (goats can kid twice per year; ewes lamb annually with 150-200% lambing rates in managed flocks), and multiple revenue streams — meat, milk, fiber, and land clearing services. The global goat meat market alone is worth $4.5 billion and growing 3-5% annually." },
         {
@@ -44,6 +50,12 @@ export const extraCourse84: ExtraCourse = {
     },
     {
       title: "Nutrition and Feeding Management",
+      objectives: [
+        "Remember — list the nutrient needs at each stage (maintenance, gestation, lactation, growth).",
+        "Understand — how rumen function and forage quality drive feeding decisions.",
+        "Apply — do basic ration checks using body weight, forage test, and stage.",
+        "Analyze — read body condition scores as a feeding management tool.",
+      ],
       content: [
         { type: "paragraph", text: "Sheep and goats are ruminants designed to harvest forage — grain-heavy feeding is expensive ($0.25-0.50/kg grain vs $0.05-0.10/kg good pasture) and invites acidosis, urinary calculi in wethers/rams, and enterotoxemia. Base the ration on quality forage (pasture, hay), then supplement strategically: lactating does/ewes, growing lambs/kids, and late-gestation females genuinely need more energy and protein than the maintenance flock." },
         {
@@ -65,6 +77,12 @@ export const extraCourse84: ExtraCourse = {
     },
     {
       title: "Parasite Control Done Right",
+      objectives: [
+        "Remember — describe the internal parasite lifecycle and its pasture phase.",
+        "Understand — why blanket deworming accelerates resistance.",
+        "Apply — use FAMACHA scoring and targeted selective treatment.",
+        "Analyze — design grazing and rest periods that break the parasite cycle.",
+      ],
       content: [
         { type: "paragraph", text: "Haemonchus contortus (barber pole worm) is the number one killer of sheep and goats worldwide, thriving in warm, humid conditions. A single female worm produces 5,000-10,000 eggs per day. The old calendar-deworming approach (treat every 4-6 weeks on schedule) created widespread drug resistance — many farms now face worms surviving all three available dewormer classes (benzimidazoles, levamisole, macrocyclic lactones). Resistance management IS parasite control now." },
         {
@@ -85,6 +103,12 @@ export const extraCourse84: ExtraCourse = {
     },
     {
       title: "Breeding, Kidding and Lambing",
+      objectives: [
+        "Understand — the breeding calendar, gestation lengths, and kidding/lambing signals.",
+        "Apply — prepare ewes/does and pens for a clean birthing season.",
+        "Analyze — recognize when to intervene in a difficult birth.",
+        "Create — a breeding and lambing season plan with health protocols.",
+      ],
       content: [
         { type: "paragraph", text: "Plan breeding seasons around feed availability and market demand. Ewes are seasonally polyestrous — they cycle in fall (short days) and lamb in spring when pasture growth peaks. Does are generally not seasonal and can breed year-round, but many producers target spring or fall kidding to align with market windows. Flushing (increasing nutrition 2-3 weeks pre-breeding) increases ovulation rates by 15-30% in both species." },
         {
@@ -105,6 +129,12 @@ export const extraCourse84: ExtraCourse = {
     },
     {
       title: "Health, Housing and Daily Management",
+      objectives: [
+        "Remember — list the core health problems (foot rot, mastitis, respiratory disease) and vaccines.",
+        "Understand — how housing, ventilation, and hygiene prevent disease.",
+        "Apply — run daily health checks and quarantine protocols.",
+        "Create — a daily management routine covering feed, water, shelter, and observation.",
+      ],
       content: [
         { type: "paragraph", text: "Daily observation catches problems early: an animal standing apart, not coming to feed, droopy ears, or grinding teeth is already sick — by the time clinical signs are obvious, treatment is more expensive and less effective. Develop the habit of watching the flock for 10-15 minutes at every feeding, noting behavior, appetite, and body condition. Catching an issue at FAMACHA score 4 is easier than at score 5." },
         {
@@ -125,6 +155,12 @@ export const extraCourse84: ExtraCourse = {
     },
     {
       title: "Marketing Meat, Milk and Fiber",
+      objectives: [
+        "Understand — how meat, milk, and fiber markets differ in channel and timing.",
+        "Apply — calculate the price-quality relationship for your product.",
+        "Analyze — match marketing channel to volume, season, and certification.",
+        "Create — a marketing plan for meat, milk, or fiber from your flock or herd.",
+      ],
       content: [
         { type: "paragraph", text: "Meat drives global demand — goat is the world's most-consumed red meat (70% of global sheep/goat production), and ethnic markets create reliable holiday-driven demand spikes (Easter, Eid al-Adha, Orthodox Christmas, Chinese New Year) that reward planned production calendars. Selling directly to these markets typically doubles returns versus auction barns ($3-6/kg live weight at auction vs $6-12/kg direct)." },
         {
