@@ -24,6 +24,12 @@ export const extraCourse62: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Agricultural Robotics",
+      objectives: [
+        "Remember — list the tasks agricultural robots perform.",
+        "Understand — explain why farm robots must handle unstructured environments.",
+        "Apply — match a robotic solution to a farm task and scale.",
+        "Evaluate — judge the realistic payback of farm robotics.",
+      ],
       content: [
         { type: "paragraph", text: "Agricultural robotics represents the convergence of mechanical engineering, computer vision, AI, and agronomy into systems that can perceive, decide, and act in unstructured farm environments. Unlike factory robots that operate in controlled settings, agricultural robots must handle variable terrain, unpredictable weather, irregularly-shaped biological objects, and 24/7 operational demands." },
         { type: "paragraph", text: "The Labor Crisis Driving Adoption: The FAO estimates a global shortage of agricultural workers—30% deficit in the EU, 40% in Japan, and growing in the US. Average age of farmers exceeds 55 in most developed nations. Meanwhile, food demand is projected to increase 60% by 2050. Robotics addresses this gap: a single autonomous tractor can replace 2-3 human operators, and a weeding robot can process 20 acres/day versus 0.5 acres/day for hand-weeding." },
@@ -44,6 +50,12 @@ export const extraCourse62: ExtraCourse = {
     },
     {
       title: "Navigation & Path Planning",
+      objectives: [
+        "Remember — describe the navigation technologies used by farm robots.",
+        "Understand — explain how robots localise and plan paths in fields.",
+        "Apply — plan an efficient coverage path for a field operation.",
+        "Analyze — troubleshoot navigation failures in uneven or obstructed terrain.",
+      ],
       content: [
         { type: "paragraph", text: "Navigation is the foundational capability that makes every other robot function possible. An autonomous farm robot must know where it is (localization), understand its environment (mapping), plan efficient routes (path planning), and react to unexpected obstacles (dynamic avoidance)—all while operating at field scale." },
         { type: "paragraph", text: "Localization Technologies: RTK-GPS is the primary localization method for open-field robots. The base station calculates atmospheric corrections and broadcasts them to the rover, achieving ±2cm horizontal accuracy at 10-15km range. However, GPS fails under canopy (orchards, greenhouses) or during signal obstruction. Visual-inertial odometry (VIO) fuses camera images with IMU (accelerometer + gyroscope) data to provide continuous 6-DOF pose estimation when GPS is unavailable. VIO drift is typically 1-5% of distance traveled—requiring periodic GPS or landmark relocalization." },
@@ -64,6 +76,12 @@ export const extraCourse62: ExtraCourse = {
     },
     {
       title: "Robotic Manipulation & Harvesting",
+      objectives: [
+        "Remember — describe the components of a robotic harvesting arm.",
+        "Understand — explain why perception, reach, and grip decide harvest success.",
+        "Apply — assess crop and orchard conditions for robotic harvest suitability.",
+        "Evaluate — judge which crops robotic harvesting suits first.",
+      ],
       content: [
         { type: "paragraph", text: "Harvesting robots face the hardest manipulation challenge in agriculture: picking delicate, variable-shaped produce without damage, at speeds competitive with human workers, across diverse crops and growing conditions. This module covers the full technology stack from gripper design to motion planning." },
         { type: "paragraph", text: "Gripper Technologies Ranked by Application: (1) Soft pneumatic grippers ($500-$2,000 per unit): silicone fingers with 3-4 pneumatic chambers, conform to fruit shape, apply 2-10N force. Best for: strawberries, tomatoes, peppers. (2) Vacuum grippers ($200-$800): suction cups with -60 to -80 kPa, fastest cycle time (0.5-1 second per pick). Best for: apples, potatoes, carrots. (3) Adaptive mechanical grippers ($1,000-$3,000): servo-driven fingers with force feedback, 3-finger or 2-finger configuration. Best for: varied shapes, multi-crop robots. (4) Cutting mechanisms ($300-$1,000): rotating blades or wire cutters for stem-based crops. Best for: grapes, herbs, cut flowers. Selection depends on crop fragility, required speed, and multi-crop flexibility." },
@@ -84,6 +102,12 @@ export const extraCourse62: ExtraCourse = {
     },
     {
       title: "Weeding Robots & Precision Application",
+      objectives: [
+        "Remember — list the robotic weeding approaches: mechanical, thermal, and micro-spray.",
+        "Understand — explain how robots reduce herbicide use through precision.",
+        "Apply — match a weeding robot to a crop and weed pressure.",
+        "Evaluate — compare robotic weeding economics with conventional methods.",
+      ],
       content: [
         { type: "paragraph", text: "Weeding robots represent the fastest-growing segment of agricultural robotics because they deliver immediate, measurable ROI through reduced herbicide costs. Three technological approaches dominate: mechanical cultivation, laser elimination, and targeted micro-spraying—each with distinct advantages." },
         { type: "paragraph", text: "Mechanical Weeding Robots: Physical weed removal without chemicals. Naio Technologies' Oz ($50K) operates in vegetable rows at 0.3-0.5 km/h, using cultivator tines and finger weeders. FarmWise Tillie ($150K-$300K) combines GPS guidance with computer vision for intra-row cultivation. Mechanical advantages: works on herbicide-resistant weeds, improves soil aeration, no chemical residues. Limitations: requires dry soil conditions (wet soil compacts around uprooted weeds), cannot handle weeds larger than 5cm, and must be precisely aligned with crop rows." },
@@ -104,6 +128,12 @@ export const extraCourse62: ExtraCourse = {
     },
     {
       title: "Livestock Robotics & Dairy Automation",
+      objectives: [
+        "Remember — list the robotic systems used in livestock operations.",
+        "Understand — explain how automation changes dairy and livestock labour.",
+        "Apply — plan a robotic milking or monitoring installation.",
+        "Evaluate — judge the investment case for livestock automation.",
+      ],
       content: [
         { type: "paragraph", text: "Livestock robotics has matured faster than crop robotics because animal environments are more controlled (barns vs. open fields) and the economic case is proven: robotic milking systems have been commercially deployed for over 25 years with 40,000+ installations globally." },
         { type: "paragraph", text: "Robotic Milking Systems: Lely Astronaut ($200K) and DeLaval VMS ($220K) allow cows to be milked on-demand 2-3 times daily. The robot identifies each cow via transponder, cleans teats with antimicrobial solution, attaches milking cups using laser-guided robotic arm, monitors milk flow and quality (conductivity, color, temperature, somatic cell count), and detaches when milking is complete (average 6-8 minutes per cow). Benefits: labor reduction 50-70%, milk yield increase 5-15% (cows milked more frequently), improved udder health (early mastitis detection), and cow freedom (voluntary milking reduces stress). Payback: 3-5 years for 60-120 cow herds." },
@@ -124,6 +154,12 @@ export const extraCourse62: ExtraCourse = {
     },
     {
       title: "Future of Agricultural Robotics",
+      objectives: [
+        "Remember — name the trends shaping agricultural robotics.",
+        "Understand — explain how sensing, AI, and autonomy advance together.",
+        "Apply — assess which robotic capability will reach farms next.",
+        "Create — sketch a robotics roadmap for a farm enterprise.",
+      ],
       content: [
         { type: "paragraph", text: "The next decade will see agricultural robotics evolve from individual autonomous machines to fully integrated farm systems where swarms of specialized robots coordinate with AI decision-making to manage entire crop cycles from planting to harvest with minimal human intervention." },
         { type: "paragraph", text: "Swarm Robotics Revolution: Instead of one 20-ton tractor that compacts soil across entire fields, deploy 50-200 robots each weighing <100kg. Soil compaction reduces by 80-90% because each robot exerts <10kPa ground pressure versus 150-250kPa for conventional tractors. SwarmFarm (Australia) deploys 60+ small robots for broadacre farming. Small Robot Company (UK) operates Tom (scouting), Dick (precision weeding), and Harry (seeding) as a coordinated trio. Fleet management: market-based task allocation assigns the nearest available robot to each task, achieving 95%+ field coverage efficiency." },

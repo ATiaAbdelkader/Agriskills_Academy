@@ -24,6 +24,12 @@ export const extraCourse70: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Mycology & Mushroom Biology",
+      objectives: [
+        "Remember — describe fungal biology and the main cultivated mushrooms.",
+        "Understand — explain how fungi feed, grow, and fruit.",
+        "Apply — match species to their substrate and climate needs.",
+        "Evaluate — judge the claims made about mushroom farming profitability.",
+      ],
       content: [
         { type: "paragraph", text: "Mycology is the study of fungi -- one of the most diverse and underutilized kingdoms in agriculture. Mushrooms are the fruiting bodies of fungi, and cultivating them converts agricultural waste (straw, sawdust, coffee grounds) into high-value food and medicine. The global mushroom market exceeds $60 billion and grows 8% annually, driven by rising demand for plant-based protein, functional foods, and gourmet cuisine." },
         { type: "paragraph", text: "Fungal Biology Fundamentals: Fungi are not plants -- they lack chlorophyll and cannot photosynthesize. Instead, they secrete extracellular enzymes (cellulases, laccases, lignin peroxidases) that break down complex organic matter externally, then absorb the nutrients. This makes them nature's most powerful decomposers. A single cubic inch of healthy forest soil contains 8-10 miles of mycelial threads. Mycelium grows 1mm/hour in optimal conditions, branching and exploring its substrate like a living network seeking food." },
@@ -44,6 +50,12 @@ export const extraCourse70: ExtraCourse = {
     },
     {
       title: "Spawn Production & Substrate Engineering",
+      objectives: [
+        "Remember — define spawn and describe how it is produced.",
+        "Understand — explain how substrate formulation and sterilisation set yields.",
+        "Apply — produce spawn and prepare substrate with sterile technique.",
+        "Analyze — diagnose contamination sources in spawn and substrate.",
+      ],
       content: [
         { type: "paragraph", text: "Spawn is the seed of mushroom farming -- mycelium colonized onto a carrier material (grain, sawdust, or liquid culture). Quality spawn must be contamination-free, genetically vigorous, and at the correct growth stage (active white mycelium, not elderly or stressed). You can purchase spawn from specialized suppliers or produce your own for 1/10th the cost." },
         { type: "paragraph", text: "Spawn Types and Selection: (1) Grain spawn (rye berries, millet, wheat): most common, $8-15 per 5 lb bag. Each grain kernel becomes an inoculation point. Ideal for supplemented sawdust blocks. (2) Sawdust spawn: hardwood sawdust + wheat bran, colonized in bags. Better for log inoculation and outdoor beds. $5-10 per 5 lb bag. (3) Liquid culture: mycelium suspended in nutrient broth (4% light malt extract). Fastest colonization (7-10 days to colonize grain), but harder to detect contamination visually. $10-15 per 100ml syringe. (4) Tissue culture: cloned from fruiting body tissue on agar plates. Ensures genetic consistency but requires laminar flow hood and sterile technique." },
@@ -64,6 +76,12 @@ export const extraCourse70: ExtraCourse = {
     },
     {
       title: "Fruiting, Harvesting & Post-Harvest Handling",
+      objectives: [
+        "Remember — describe the fruiting triggers for cultivated mushrooms.",
+        "Understand — explain how harvest timing and cold chain set quality.",
+        "Apply — run a fruiting room and harvest to specification.",
+        "Evaluate — choose fresh versus processed product paths.",
+      ],
       content: [
         { type: "paragraph", text: "Fruiting is triggered when fully colonized mycelium encounters specific environmental changes that signal it is time to produce mushrooms. The four critical triggers are: fresh air exchange (reducing CO2 from 5,000-10,000 ppm to below 800 ppm), temperature drop (2-5C reduction from colonization temperature), humidity increase (85-95% RH), and indirect light (500-1,000 lux, 12/12 cycle). Missing any one trigger can delay or prevent fruiting entirely." },
         { type: "paragraph", text: "Environmental Parameters by Species: (1) Oyster mushrooms: 15-21C fruiting, 85-95% RH, 600-800 ppm CO2, 500 lux. Tolerates wide ranges. (2) Shiitake: 12-18C fruiting, 80-90% RH, below 1,000 ppm CO2, needs cold shock (48 hours at 4-8C) to initiate pins. (3) Lion's Mane: 18-22C fruiting, 85-95% RH, below 800 ppm CO2, light 500-1,000 lux. Produces unique icicle-like spines that elongate in high CO2. (4) Reishi: 25-30C fruiting (unusually warm), 85-95% RH, high CO2 tolerance. Grows as shelf-like conks rather than stems. Requires 60-90 days of continuous fruiting conditions." },
@@ -84,6 +102,12 @@ export const extraCourse70: ExtraCourse = {
     },
     {
       title: "Contamination, Pest & Disease Management",
+      objectives: [
+        "Remember — list the common contaminants and pests of mushroom farms.",
+        "Understand — explain why prevention beats treatment in a grow room.",
+        "Apply — run a hygiene and monitoring routine for a facility.",
+        "Evaluate — judge when a contaminated crop must be discarded.",
+      ],
       content: [
         { type: "paragraph", text: "Contamination is the single largest cause of mushroom farm failure -- industry averages suggest 10-30% of substrates become contaminated before producing a harvest. Green mold (Trichoderma), black pin mold (Aspergillus), bacterial blotch (Pseudomonas), and cobweb mold (Dactylium) are the four major threats. Prevention is 10x more effective (and cheaper) than treatment, because once contamination establishes in a fruiting room, spores spread through air handling to infect everything." },
         { type: "paragraph", text: "Contamination Identification Guide: (1) Green mold (Trichoderma): bright green sporulation, fast-growing (covers block in 2-3 days), produces antibiotics that kill mushroom mycelium. Most aggressive and common. (2) Black pin mold (Aspergillus niger): small black sporangia that look like pinhead mushrooms, often confused with mushroom primordia. Toxic to inhale. (3) Bacterial blotch (Pseudomonas tolaasii): brown, slimy, foul-smelling lesions on caps. Spread by water splash and contaminated hands. Not systemic but ruins individual mushrooms. (4) Cobweb mold (Dactylium/Dactyliopsis): thin white/gray threads that grow over mushroom primordia, eventually suffocating them. Mistaken for healthy mycelium until too late." },
@@ -104,6 +128,12 @@ export const extraCourse70: ExtraCourse = {
     },
     {
       title: "Growing Room Environment & Automation",
+      objectives: [
+        "Remember — list the environmental controls of a mushroom grow room.",
+        "Understand — explain how CO2, temperature, and humidity set quality.",
+        "Apply — set and monitor grow room conditions through the crop cycle.",
+        "Analyze — diagnose environmental causes of poor yield or quality.",
+      ],
       content: [
         { type: "paragraph", text: "The fruiting room is where mycelium becomes mushrooms, and precise environmental control directly determines yield, quality, and contamination risk. The four controllable variables -- temperature, humidity, CO2, and light -- must be balanced simultaneously. Too much humidity without air exchange breeds bacteria; too much ventilation without humidification dries out pins. Mastering this balance is what separates hobby growers from commercial producers." },
         { type: "paragraph", text: "Temperature Control: Most gourmet mushrooms fruit best at 15-22C (60-72F). Temperature affects everything: metabolic rate (faster growth at higher temps), cap development (cool temps produce thicker caps), contamination risk (higher temps favor competitor molds), and flush interval (cooler temps between flushes promote more vigorous pinning). Cooling strategies: evaporative cooling pads ($200-500 for small rooms), mini-split AC ($500-1,500), or underground earth tubes (passive cooling in suitable climates). Heating: rarely needed in fruiting rooms -- metabolic heat from colonized blocks often provides enough warmth. If needed, thermostatically controlled heat mats under shelving ($50-100) are sufficient." },
@@ -124,6 +154,12 @@ export const extraCourse70: ExtraCourse = {
     },
     {
       title: "Value Addition, Business Models & Market Strategy",
+      objectives: [
+        "Remember — list the value-added products and market channels for mushrooms.",
+        "Understand — explain the cost structure and margins of mushroom enterprises.",
+        "Apply — price a product line with full costs and margin.",
+        "Create — design a market strategy for a mushroom business.",
+      ],
       content: [
         { type: "paragraph", text: "Fresh mushrooms are a perishable commodity with thin margins and logistical complexity. The most successful mushroom businesses diversify beyond fresh sales into value-added products that command 3-10x higher margins with dramatically longer shelf life. A pound of fresh oyster mushrooms sells for $8-15; the same mushrooms dried sell for $40-60; powdered into a blend with reishi and lion's mane, the equivalent portion sells for $80-120 as a functional food supplement." },
         { type: "paragraph", text: "Value-Addition Product Ladder (lowest to highest margin): (1) Fresh graded: $8-25/lb, 3-7 day shelf life, requires cold chain. (2) Dried whole: 5-10x fresh price per lb, shelf life 1-2 years, simple dehydrator setup ($200-500). (3) Powdered: ground dried mushrooms, 10-15x fresh price per lb, used in smoothies, coffee blends, capsules. (4) Extracts/tinctures: hot water + alcohol dual extraction, 20-40x fresh price per lb, shelf life 3+ years. (5) Capsules/supplements: encapsulated extract, 30-60x fresh price per lb. (6) Grow kits: colonized substrate block that fruits at home, $25-45 per kit, 3-4 flushes, zero cold chain needed. (7) Mushroom jerky/food products: marinated and dehydrated slices, $15-25 per 3 oz package." },

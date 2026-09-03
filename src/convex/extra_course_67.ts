@@ -24,6 +24,12 @@ export const extraCourse67: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Vertical Farming",
+      objectives: [
+        "Remember — define vertical farming and controlled environment production.",
+        "Understand — explain why vertical farms control every growth input.",
+        "Apply — compare vertical farming with greenhouse and field options.",
+        "Evaluate — judge which crops justify vertical farming economics.",
+      ],
       content: [
         { type: "paragraph", text: "Vertical farming is the practice of growing crops in vertically stacked layers within controlled indoor environments. By decoupling food production from land, climate, and season, it represents the most radical rethinking of agriculture since the Neolithic Revolution. The global vertical farming market reached $5.7 billion in 2022 and is projected to reach $35.3 billion by 2030 (26% CAGR)." },
         { type: "paragraph", text: "Why Vertical Farming Matters: Traditional agriculture consumes 70% of global freshwater withdrawals, occupies 40% of Earth's ice-free land, and contributes 23% of global greenhouse gas emissions. Vertical farms use 95% less water (closed-loop recirculation), require 99% less land (vertical stacking), eliminate pesticide use (sealed environment), reduce food miles by 80%+ (urban co-location), and operate 365 days/year regardless of outdoor weather." },
@@ -44,6 +50,12 @@ export const extraCourse67: ExtraCourse = {
     },
     {
       title: "Growing Systems: Hydroponics, Aeroponics & Aquaponics",
+      objectives: [
+        "Remember — compare hydroponic, aeroponic, and aquaponic growing systems.",
+        "Understand — explain how each system delivers water, nutrients, and oxygen.",
+        "Apply — select a growing system for a crop and facility.",
+        "Evaluate — judge system reliability and failure risks.",
+      ],
       content: [
         { type: "paragraph", text: "The growing system is the heart of any vertical farm -- it delivers water, nutrients, and oxygen to plant roots. Three primary soilless systems dominate: hydroponics (90% of commercial vertical farms), aeroponics (highest yields but most technically demanding), and aquaponics (most sustainable but requires biological management)." },
         { type: "paragraph", text: "Hydroponics Systems Deep Dive: (1) Nutrient Film Technique (NFT): thin film of nutrient solution flows continuously over roots in sloped channels. Simple, low-cost, ideal for leafy greens and herbs. Limitation: pump failure can kill crops within hours. (2) Deep Water Culture (DWC): roots float in aerated nutrient solution (6-12 inches deep). Most forgiving for beginners, excellent for lettuce. Aeration via air stones is critical -- dissolved oxygen must stay above 5 mg/L. (3) Ebb and Flow (Flood and Drain): growing trays periodically flood with nutrient solution then drain. Good for larger plants and fruiting crops. (4) Drip systems: nutrient solution dripped directly onto each plant's root zone. Most precise control, widely used in commercial tomato/pepper production. (5) Dutch bucket: individual buckets with drip irrigation, ideal for vining crops (tomatoes, cucumbers, peppers)." },
@@ -63,6 +75,12 @@ export const extraCourse67: ExtraCourse = {
     },
     {
       title: "Lighting, Climate Control & Automation",
+      objectives: [
+        "Remember — list the environmental inputs controlled in a vertical farm.",
+        "Understand — explain how lighting, HVAC, and CO2 interact.",
+        "Apply — set environmental setpoints for a crop stage.",
+        "Analyze — diagnose environmental drift from crop symptoms.",
+      ],
       content: [
         { type: "paragraph", text: "LED lighting is the single largest technology investment and operating cost in vertical farming, typically representing 25-40% of total energy use. Modern horticultural LEDs achieve 2.5-3.0 micromol/J (photosynthetic photon efficacy), an 80% improvement since 2010. The two most important wavelengths: red (630-660nm) drives photosynthesis most efficiently and promotes flowering/fruiting; blue (440-470nm) controls vegetative growth, leaf thickness, and compactness." },
         { type: "paragraph", text: "Light Recipe Engineering: Each crop has an optimal light recipe defined by spectrum, intensity (PPFD in micromol/m2/s), and photoperiod (daily light integral, DLI in mol/m2/day). Lettuce: 150-200 PPFD, 14-16h photoperiod, DLI 12-17 mol/m2/day, blue:red ratio 1:4. Basil: 200-300 PPFD, 16-18h, DLI 16-22, higher blue for essential oil production. Strawberries: 200-400 PPFD, 12-16h, DLI 17-25, far-red for flowering induction. Microgreens: 100-200 PPFD, 16-18h, DLI 10-14, broad spectrum for fast growth. UV-B exposure (280-315nm, 1-3 hours/day) increases phytonutrient content (anthocyanins, flavonoids) by 20-40% -- premium positioning for health-conscious consumers." },
@@ -83,6 +101,12 @@ export const extraCourse67: ExtraCourse = {
     },
     {
       title: "Crop Selection & Business Models",
+      objectives: [
+        "Remember — list the criteria for choosing vertical farm crops.",
+        "Understand — explain how crop cycle and price per square metre set viability.",
+        "Apply — evaluate a crop’s fit for a vertical farm business.",
+        "Create — build a crop and business plan for a facility.",
+      ],
       content: [
         { type: "paragraph", text: "Crop selection is the single most important business decision in vertical farming. The wrong crop choice can turn a profitable operation into a money pit. The golden rule: choose crops with high value per square meter, fast turnover, and proven indoor performance." },
         { type: "paragraph", text: "Tier 1 -- Highest Value (recommended for new entrants): Microgreens (7-14 days to harvest, $25-50/lb retail, $1,500-2,500/m2/year revenue). Specialty herbs (basil, cilantro, mint, micro-basil: 21-28 days, $8-15/lb, $200-600/m2/year). Baby leaf lettuce (21-35 days, $3-6/lb, $150-300/m2/year). Edible flowers (nasturtium, viola: 30-45 days, $20-40/lb, $100-250/m2/year)." },
@@ -103,6 +127,12 @@ export const extraCourse67: ExtraCourse = {
     },
     {
       title: "Nutrient Solution Management & Water Quality",
+      objectives: [
+        "Remember — state the key nutrient solution parameters: pH, EC, and ratios.",
+        "Understand — explain how water quality and solution chemistry affect yield.",
+        "Apply — monitor and adjust a nutrient solution to specification.",
+        "Analyze — trace a plant deficiency back to solution chemistry.",
+      ],
       content: [
         { type: "paragraph", text: "In hydroponics, the nutrient solution IS the soil -- get it wrong and crops fail within days. Master three fundamentals: water quality (the blank canvas), nutrient formulation (the recipe), and monitoring discipline (the quality control). A well-managed nutrient solution produces 20-40% higher yields than a poorly managed one, even with identical genetics and lighting." },
         { type: "paragraph", text: "Water Source Quality: Well water with high bicarbonate (>200 ppm) pushes pH upward continuously, requiring constant acid dosing -- adding $0.10-0.30/gallon in pH-down chemicals. Municipal water with chloramine (not chlorine) kills beneficial root zone microbes and must be neutralized with sodium thiosulfate or vitamin C (ascorbic acid). RO (reverse osmosis) filtration gives you a blank slate (EC <0.1 mS/cm) so nutrient recipes are predictable. Cost: $0.02-0.05/gallon for RO. The investment pays for itself within 3 months through reduced pH correction costs and more consistent yields." },
@@ -123,6 +153,12 @@ export const extraCourse67: ExtraCourse = {
     },
     {
       title: "Pest & Disease Control in Sealed Environments",
+      objectives: [
+        "Remember — list the pest and disease risks in sealed growing.",
+        "Understand — explain why exclusion and sanitation beat treatment indoors.",
+        "Apply — run a monitoring and hygiene program for a facility.",
+        "Evaluate — judge when biological control fits an indoor farm.",
+      ],
       content: [
         { type: "paragraph", text: "A sealed vertical farm should have zero pests -- until someone brings them in. The two entry vectors are people (clothing, hair, tools) and plant material (infected seedlings, contaminated growing media). Prevention is 100x easier and cheaper than cure. Most sealed facility operators never face a major pest outbreak if protocols are followed." },
         { type: "paragraph", text: "Biosecurity Protocol (Defense in Depth): (1) Double-door airlock entry with sticky mats at both doors. (2) Staff change into facility-only uniforms and shoe covers. (3) No outside plant material enters the growing area (including cut flowers, produce from other farms). (4) All incoming seeds/seedlings quarantined for 48-72 hours and inspected under magnification. (5) HEPA-filtered air intake (removes 99.97% of particles >0.3 microns -- captures fungal spores and insect eggs). (6) UV-C sterilization of tools between zones. (7) Weekly sticky trap monitoring (yellow for whitefly/aphids, blue for thrips) -- if traps show insects, investigate immediately." },

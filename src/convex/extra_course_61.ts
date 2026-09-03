@@ -24,6 +24,12 @@ export const extraCourse61: ExtraCourse = {
   modules: [
     {
       title: "Soil Science Fundamentals for AI",
+      objectives: [
+        "Remember — list the soil properties that matter for analysis and modelling.",
+        "Understand — explain how soil sampling and lab data relate to sensor data.",
+        "Apply — describe a soil property in the terms an AI model needs.",
+        "Evaluate — judge which soil measurements deserve lab versus sensor treatment.",
+      ],
       content: [
         { type: "paragraph", text: "Soil is not dirt—it is a living ecosystem comprising mineral particles (45%), organic matter (5%), water (25%), and air (25%) that supports all terrestrial agriculture. AI soil analysis systems must understand the physical, chemical, and biological properties that determine soil health and crop productivity." },
         { type: "paragraph", text: "Physical Properties That AI Predicts: Texture is the foundational property—sand (>0.05mm), silt (0.002-0.05mm), and clay (<0.002mm) percentages define the soil textural triangle and determine water-holding capacity, drainage, and root penetration. Bulk density (1.0-1.8 g/cm³) indicates compaction—values >1.6 g/cm³ in clay soils restrict root growth. Porosity (40-60%) controls air-water balance. Water-holding capacity ranges from 100mm/m in sandy soils to 250mm/m in clay soils. Infiltration rate determines runoff risk: sandy soils absorb 25-250mm/hr while compacted clay may absorb <5mm/hr." },
@@ -44,6 +50,12 @@ export const extraCourse61: ExtraCourse = {
     },
     {
       title: "Spectroscopic Soil Sensing",
+      objectives: [
+        "Remember — describe the spectroscopy methods used on soil: NIR, MIR, and XRF.",
+        "Understand — explain how spectral signatures relate to soil properties.",
+        "Apply — calibrate a spectroscopic reading against lab results.",
+        "Analyze — interpret spectra and spot interference from moisture or organic matter.",
+      ],
       content: [
         { type: "paragraph", text: "Spectroscopic soil sensing measures how soil interacts with electromagnetic radiation across different wavelengths. Each wavelength corresponds to specific molecular vibrations—O-H bonds (water, organic matter), C-H bonds (organic carbon), N-H bonds (nitrogen), Si-O bonds (minerals). AI models learn to translate these complex spectral patterns into quantitative soil property predictions." },
         { type: "paragraph", text: "NIR Spectroscopy (780-2500nm): Primarily detects overtone and combination bands of O-H, C-H, and N-H bonds. Excellent for organic carbon (R² 0.85-0.92), moisture (R² 0.95+), and nitrogen (R² 0.75-0.85). Limited for mineral-specific predictions because NIR bands are broad and overlapping. Portable instruments ($2,000-10,000) like the SCiO (Consumer Physics, $500) and METER SoilCares ($8,000) enable field deployment. Measurement time: 30 seconds per sample. Limitations: sensitive to moisture content, requires consistent sample preparation (air-dried, <2mm particle size)." },
@@ -64,6 +76,12 @@ export const extraCourse61: ExtraCourse = {
     },
     {
       title: "Machine Learning for Soil Property Prediction",
+      objectives: [
+        "Remember — name the model types used to predict soil properties.",
+        "Understand — explain how calibration data sets model accuracy.",
+        "Apply — train and validate a model on a soil dataset.",
+        "Evaluate — judge when a predicted value is accurate enough to act on.",
+      ],
       content: [
         { type: "paragraph", text: "The core task of AI soil analysis is building regression models that map spectral data to measured soil properties. This module covers the full algorithm spectrum—from interpretable classical methods to state-of-the-art deep learning—and the validation strategies that ensure real-world reliability." },
         { type: "paragraph", text: "PLSR (Partial Least Squares Regression): The gold standard for spectral soil analysis, used in 60%+ of published studies. PLSR decomposes high-dimensional spectra (700-2,000 wavelength variables) into 5-20 latent variables that maximize covariance with the target soil property. Advantages: handles multicollinearity between adjacent wavelengths, works with small datasets (50-200 samples), interpretable regression coefficients reveal which wavelengths drive predictions. Limitation: assumes linear relationships—misses nonlinear effects of mineral-organic interactions." },
@@ -85,6 +103,12 @@ export const extraCourse61: ExtraCourse = {
     },
     {
       title: "Digital Soil Mapping",
+      objectives: [
+        "Remember — define digital soil mapping and its inputs.",
+        "Understand — explain how terrain, climate, and legacy data predict soil across a landscape.",
+        "Apply — produce a soil property map for a field from sample points.",
+        "Analyze — interpret map uncertainty and decide where more samples are needed.",
+      ],
       content: [
         { type: "paragraph", text: "Digital Soil Mapping (DSM) creates continuous spatial predictions of soil properties across landscapes by combining point measurements with environmental covariates and spatial statistics. AI dramatically improves prediction accuracy and enables mapping at resolutions impossible with traditional methods." },
         { type: "paragraph", text: "Environmental Covariates—the Spatial Context: Digital Elevation Model (DEM) derivatives are the most powerful predictors: elevation (correlates with soil depth, drainage, temperature), slope (correlates with erosion, thickness), curvature (concave = deposition, convex = erosion), Topographic Wetness Index (TWI = ln(a/tanβ), predicts water accumulation zones), Terrain Ruggedness Index (TRI = erosion energy). Vegetation indices (NDVI, EVI from Sentinel-2) indicate biological productivity and organic matter input. Climate data (precipitation, temperature from WorldClim at 1km resolution) drives weathering and organic matter decomposition rates. Geological maps indicate parent material mineralogy." },
@@ -105,6 +129,12 @@ export const extraCourse61: ExtraCourse = {
     },
     {
       title: "Real-Time Soil Monitoring & IoT",
+      objectives: [
+        "Remember — list the sensors used for real-time soil monitoring.",
+        "Understand — explain how continuous readings differ from periodic lab tests.",
+        "Apply — place sensors and interpret live soil data streams.",
+        "Evaluate — judge which decisions benefit from real-time soil data.",
+      ],
       content: [
         { type: "paragraph", text: "While spectroscopic analysis provides snapshot soil health assessments, continuous IoT monitoring captures the dynamic changes in soil conditions that affect daily crop management decisions. AI interprets sensor streams to predict irrigation needs, nutrient events, and stress conditions in real time." },
         { type: "paragraph", text: "In-Situ Sensor Technologies: Capacitance/TDR moisture sensors (METER TEROS 12, $275) measure volumetric water content at ±2% accuracy using dielectric permittivity. Ion-Selective Electrodes (ISE) for nitrate (resolution 0.5 mg/L NO₃⁻-N, response time 30-120 seconds), potassium, and pH (±0.05 pH accuracy). Electrical conductivity sensors indicate salinity (threshold >2 dS/m = salt stress for most crops). Temperature sensors at multiple depths track soil thermal dynamics and predict frost risk. Emerging: MIR probes for continuous organic matter and nutrient monitoring (research prototypes)."},
@@ -125,6 +155,12 @@ export const extraCourse61: ExtraCourse = {
     },
     {
       title: "Advanced Soil AI & Future Technologies",
+      objectives: [
+        "Remember — name the emerging technologies in soil analysis.",
+        "Understand — explain how on-the-go sensing and satellite data converge.",
+        "Apply — assess a new soil technology for a farm use case.",
+        "Create — design an integrated soil intelligence workflow for a farm.",
+      ],
       content: [
         { type: "paragraph", text: "This final module explores frontier technologies that will transform soil science in the coming decade—from foundation models that learn general soil-landscape relationships to digital twins that simulate soil processes in real time." },
         { type: "paragraph", text: "Foundation Models for Soil: Inspired by large language models, soil foundation models are pre-trained on massive multi-source datasets (satellite time series, spectral libraries, climate data, topography) to learn general soil-landscape patterns. IBM/NASA's Prithvi model (pre-trained on 1.4TB of Harmonized Landsat-Sentinel data) can be fine-tuned for soil organic carbon prediction with as few as 50 local samples. The European Soil Digital Backbone initiative aims to build continent-scale soil models. These foundation models reduce the calibration burden: instead of 200-500 samples for a new region, 30-50 samples suffice for fine-tuning." },

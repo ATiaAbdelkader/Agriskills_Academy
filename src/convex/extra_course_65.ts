@@ -24,6 +24,12 @@ export const extraCourse65: ExtraCourse = {
   modules: [
     {
       title: "NLP Fundamentals for Agricultural Applications",
+      objectives: [
+        "Remember — define natural language processing and its core tasks.",
+        "Understand — explain how NLP handles agricultural text and speech.",
+        "Apply — identify an NLP task that fits a farm problem.",
+        "Evaluate — judge the limits of language models on technical farm language.",
+      ],
       content: [
         { type: "paragraph", text: "Natural Language Processing enables computers to understand, interpret, and generate human language. In agriculture, NLP is the critical bridge between vast agricultural knowledge bases and the 500 million smallholder farmers who need this information but lack access to extension services—and often speak local languages not served by existing digital tools." },
         { type: "paragraph", text: "The Extension Gap: The global ratio is 1 agricultural extension agent per 5,000-10,000 farmers in developing countries (vs. 1:800 in developed nations). Most extension communication happens through word-of-mouth, pamphlets in national languages, or radio broadcasts in regional languages. NLP-powered systems can deliver personalized, interactive advice 24/7 in 50+ languages at $0.01-0.05 per interaction—compared to $5-20 for a human consultation. A single well-built chatbot can serve 100,000+ farmers simultaneously." },
@@ -43,6 +49,12 @@ export const extraCourse65: ExtraCourse = {
     },
     {
       title: "Building Agricultural Chatbots",
+      objectives: [
+        "Remember — list the components of a farm advisory chatbot.",
+        "Understand — explain how retrieval and generation combine for reliable answers.",
+        "Apply — design a chatbot flow for a common farmer question.",
+        "Evaluate — judge where a chatbot should hand over to a human expert.",
+      ],
       content: [
         { type: "paragraph", text: "Agricultural chatbots provide 24/7 farmer support, answering questions about crop management, pest control, weather, market prices, and input availability. This module covers the full architecture from knowledge base creation through deployment." },
         { type: "paragraph", text: "Chatbot Architecture Comparison: (1) Rule-based: Intent matching (regex or TF-IDF similarity) → response template lookup. Fast, deterministic, zero hallucination—but limited to predefined questions. Best for FAQs and simple queries. (2) Retrieval-based: Embed farmer question, compute similarity with all knowledge base entries, return most similar answer. Uses sentence-transformers (all-MiniLM-L6-v2) for semantic search. Better generalization than rules. (3) Generative (LLM): GPT-4/LLaMA generates responses from learned knowledge. Most flexible—but hallucination risk requires guardrails. (4) Hybrid: Retrieval finds relevant knowledge → LLM generates conversational response grounded in retrieved content. Best of both worlds: factual accuracy + natural conversation. Production systems overwhelmingly use hybrid architecture." },
@@ -63,6 +75,12 @@ export const extraCourse65: ExtraCourse = {
     },
     {
       title: "Multilingual & Voice Interfaces",
+      objectives: [
+        "Remember — describe the challenges of multilingual and voice access.",
+        "Understand — explain why local language support decides adoption.",
+        "Apply — plan a voice or text interface for low-literacy users.",
+        "Evaluate — judge the trade-offs of voice versus text for farm advice.",
+      ],
       content: [
         { type: "paragraph", text: "The majority of the world's 500 million smallholder farmers speak local languages—Swahili, Hausa, Yoruba, Quechua, Khmer, Telugu—languages with limited digital resources. Voice interfaces are essential because many farmers have low literacy but own feature phones or basic smartphones. This module covers building multilingual and voice-enabled agricultural AI." },
         { type: "paragraph", text: "Speech-to-Text (STT) for Agriculture: OpenAI's Whisper (open-source, 99 languages, word error rate 5-15% for supported languages) is the current standard. For low-resource languages not in Whisper's training set, fine-tune with 100-500 hours of transcribed agricultural conversations (farmer phone calls, extension agent recordings). Vosk provides offline STT for areas without internet—runs on Android phones at <500ms latency. Google Speech-to-Text achieves highest accuracy for English, Hindi, and Swahili but is cloud-only. Agricultural vocabulary adaptation: add 500-2,000 domain-specific terms (pest names, variety names, local terminology) to the language model's vocabulary—improves recognition accuracy by 15-25% for agricultural speech." },
@@ -83,6 +101,12 @@ export const extraCourse65: ExtraCourse = {
     },
     {
       title: "Document Analysis & Knowledge Extraction",
+      objectives: [
+        "Remember — describe the document types in agriculture: labels, guides, policies.",
+        "Understand — explain how NLP extracts structured facts from unstructured text.",
+        "Apply — design an extraction task from a product label or guide.",
+        "Analyze — evaluate extraction accuracy and its error modes.",
+      ],
       content: [
         { type: "paragraph", text: "Millions of pages of agricultural knowledge exist in PDFs, research papers, government documents, and extension manuals—locked in unstructured text. NLP extracts, structures, and makes this knowledge machine-readable for automated advisory systems, knowledge graphs, and retrieval-augmented generation (RAG)." },
         { type: "paragraph", text: "PDF Document Processing Pipeline: (1) OCR (Optical Character Recognition): Tesseract 5 (open-source, supports 100+ languages) for clean scans; Google Cloud Vision or AWS Textract for complex layouts or handwritten annotations—accuracy: 95-99% for printed text, 80-90% for handwritten. (2) Layout analysis: LayoutLM (Microsoft) and Donut (Samsung) preserve document structure—distinguishing headers, body text, tables, figures, and captions. Agricultural documents frequently contain critical information in tables: chemical application rates, variety trial results, soil test interpretation guides. (3) Table extraction: Convert tabular data to structured JSON—rates, varieties, yields, statistical significance. (4) Section segmentation: Identify Introduction, Methods, Results, Discussion, Recommendations sections for targeted extraction." },
@@ -103,6 +127,12 @@ export const extraCourse65: ExtraCourse = {
     },
     {
       title: "Sentiment Analysis & Farmer Feedback",
+      objectives: [
+        "Remember — define sentiment analysis and its uses with farmer feedback.",
+        "Understand — explain how feedback mining improves services and products.",
+        "Apply — run a sentiment analysis on a set of farmer comments.",
+        "Evaluate — judge when sentiment findings justify a change.",
+      ],
       content: [
         { type: "paragraph", text: "Understanding farmer opinions, satisfaction, and emerging concerns through text analysis helps agricultural organizations improve services, detect outbreaks early, combat misinformation, and build trust with farming communities." },
         { type: "paragraph", text: "Sentiment Analysis Applications in Agriculture: (1) Product feedback: monitor farmer sentiment about seeds, fertilizers, and pesticides on social media and review platforms—detect quality issues 2-4 weeks before they appear in sales data. (2) Outbreak detection: negative sentiment spikes around crop keywords (e.g., surge in 'maize + yellow leaves + dying' messages) signal emerging pest/disease outbreaks—often 5-10 days before official reports. (3) Market intelligence: sentiment around crop prices indicates farmer stress levels—price drops below cost of production trigger 'crisis' sentiment patterns. (4) Extension effectiveness: post-training sentiment surveys reveal which topics need reinforcement. (5) Technology adoption: tracking sentiment about new agricultural technologies (drones, improved varieties) across regions." },
@@ -123,6 +153,12 @@ export const extraCourse65: ExtraCourse = {
     },
     {
       title: "Large Language Models in Agriculture",
+      objectives: [
+        "Remember — describe how large language models are applied in agriculture.",
+        "Understand — explain the risks: hallucination, bias, and outdated advice.",
+        "Apply — use an LLM with grounding and verification for farm questions.",
+        "Evaluate — judge an LLM answer before acting on it in the field.",
+      ],
       content: [
         { type: "paragraph", text: "Large Language Models (LLMs) are transforming agricultural advisory by providing natural language understanding, multi-step reasoning, and generation capabilities that traditional NLP systems cannot match. This module covers how to leverage, fine-tune, and safely deploy LLMs for farming applications." },
         { type: "paragraph", text: "LLM Capabilities for Agriculture: (1) Natural language crop advisory: 'My tomato plants have white powdery spots on leaves in a greenhouse at 28°C and 85% humidity' → diagnosis (powdery mildew), treatment (sulfur-based fungicide, 2 mL/L, apply in evening), prevention (improve ventilation, reduce humidity below 70%), and organic alternatives (milk spray 40:60 milk:water). (2) Multi-step reasoning: chains diagnosis → treatment → timing → safety → follow-up into coherent advisory flow. (3) Research summarization: reads a 20-page paper and extracts key findings in farmer-friendly language. (4) Code generation: generates Python/R scripts for yield data analysis, weather trend visualization, and economic modeling. (5) Translation: converts expert English content into simple Swahili/Hindi explanations." },

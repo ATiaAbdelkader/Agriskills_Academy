@@ -24,6 +24,12 @@ export const extraCourse68: ExtraCourse = {
   modules: [
     {
       title: "Principles of Regenerative Agriculture",
+      objectives: [
+        "Remember — state the principles of regenerative agriculture.",
+        "Understand — explain how the principles rebuild soil and ecosystem function.",
+        "Apply — assess a farm against the regenerative principles.",
+        "Evaluate — judge which principle gives the fastest measurable gain.",
+      ],
       content: [
         { type: "paragraph", text: "Regenerative agriculture goes beyond sustainability -- it actively restores and improves the land. While sustainable farming aims to maintain current conditions, regenerative farming seeks to rebuild soil health, increase biodiversity, enhance ecosystem services, and sequester atmospheric carbon. The goal is to leave the soil, water, and ecosystem in measurably better condition than you found them." },
         { type: "paragraph", text: "Five Core Principles (proven across 10,000+ farms globally): (1) Minimize soil disturbance -- reduce or eliminate tillage to preserve soil structure, fungal networks, and stored carbon. (2) Keep soil covered year-round -- use cover crops, mulch, or residue to protect against erosion, regulate temperature, and feed soil biology. (3) Maximize crop diversity -- rotations, polycultures, and cover crop mixes build diverse soil biology and break pest cycles. (4) Maintain living roots year-round -- living roots exude carbon compounds that feed soil microbes (40-60% of plant photosynthesis goes to roots). (5) Integrate livestock -- managed grazing stimulates plant growth, cycles nutrients, and mimics natural grassland ecosystems." },
@@ -44,6 +50,12 @@ export const extraCourse68: ExtraCourse = {
     },
     {
       title: "Cover Crops & Soil Health",
+      objectives: [
+        "Remember — list the functions of cover crops in soil health.",
+        "Understand — explain how species, timing, and termination drive benefits.",
+        "Apply — select and manage cover crops in a rotation.",
+        "Create — design a cover crop system for a farm goal.",
+      ],
       content: [
         { type: "paragraph", text: "Cover crops are the workhorse of regenerative agriculture -- planted between cash crop cycles to protect and improve soil. They prevent erosion, suppress weeds, fix nitrogen, add organic matter, improve water infiltration, and support the soil food web. A living root in the ground year-round feeds 1 billion bacteria and 200 million protozoa per teaspoon of healthy soil." },
         { type: "paragraph", text: "Cover Crop Categories and Functions: (1) Legumes (crimson clover, hairy vetch, field peas, cowpeas): Fix atmospheric nitrogen through rhizobial symbiosis -- 50-200 lbs N/acre depending on species and conditions. Crimson clover fixes 70-150 lbs N/acre. (2) Grasses (cereal rye, annual ryegrass, oats, sorghum-sudan): Produce massive biomass (2-6 tons dry matter/acre), excellent weed suppression through allelopathy (cereal rye), and extensive fibrous root systems that build soil structure. (3) Brassicas (tillage radish, mustard, rapeseed): Deep taproots (3-6 feet) break hardpan compaction, release glucosinolates that suppress soil pathogens, and scavenge deep nutrients. (4) Mixes (e.g., rye + crimson clover + tillage radish): Combine all benefits -- nitrogen fixation + biomass + compaction relief. Multi-species mixes with 6-8 species outperform monocultures by 20-40%." },
@@ -63,6 +75,12 @@ export const extraCourse68: ExtraCourse = {
     },
     {
       title: "No-Till Farming & Carbon Sequestration",
+      objectives: [
+        "Remember — define no-till and describe how it sequesters carbon.",
+        "Understand — explain how disturbance and residue management build soil carbon.",
+        "Apply — plan a no-till transition with correct equipment and residue handling.",
+        "Analyze — troubleshoot compaction and nutrient stratification in no-till.",
+      ],
       content: [
         { type: "paragraph", text: "No-till farming eliminates soil disturbance from plowing and disking. Seeds are planted directly into undisturbed soil with residue cover using specialized no-till planters. This preserves soil structure, fungal networks (mycorrhizae extend 100-1000x beyond root reach), and protects the carbon stored in soil aggregates. Combined with cover crops, no-till is the foundation of soil carbon sequestration." },
         { type: "paragraph", text: "Quantified Benefits: (1) Fuel costs reduced 50-80% (no tillage passes = no diesel for plowing, disking, or harrowing). (2) Tillage emissions eliminated: conventional tillage releases 1-3 tonnes CO2/ha/year from soil carbon oxidation and fuel combustion. (3) Water infiltration increases 50-100% within 3-5 years as soil structure improves and macropore networks develop (earthworm channels, old root channels, fungal hyphae). (4) Soil organic matter builds 0.1-0.4%/year (each 1% SOM increase adds 170,000 liters/ha water-holding capacity). (5) Earthworm populations increase 2-5x -- natural aeration engineers that create macropores reducing compaction." },
@@ -83,6 +101,12 @@ export const extraCourse68: ExtraCourse = {
     },
     {
       title: "Integrating Livestock & Economic Viability",
+      objectives: [
+        "Remember — describe how livestock integrate into regenerative systems.",
+        "Understand — explain how grazing cycles nutrients across the farm.",
+        "Apply — plan livestock integration that matches forage and soil needs.",
+        "Evaluate — judge the economics of adding livestock to a cropping farm.",
+      ],
       content: [
         { type: "paragraph", text: "Managed livestock grazing is the missing piece in many regenerative systems. When properly managed, livestock mimic the ecological role of wild herbivores (bison, wildebeest) that co-evolved with grasslands. Short, intense grazing followed by long recovery periods stimulates grass growth by 2-3x, cycles nutrients through manure distribution, breaks pest and disease cycles, and stimulates deep root growth for carbon sequestration." },
         { type: "paragraph", text: "Adaptive Multi-Paddock (AMP) Grazing: The core innovation is moving livestock frequently (daily or every 2-3 days) through small paddocks with high stock density. This mimics the predator-prey dynamic of wild herds: animals are bunched together for intense impact, then moved before overgrazing. Recovery periods of 30-90 days allow full regrowth. Key metrics: (1) Stock density during grazing: 100,000-300,000 lbs/acre (vs. continuous grazing at 5,000-20,000 lbs/acre). (2) Grazing period: 1-3 days per paddock. (3) Recovery period: 30-90 days (varies by season and growth rate). (4) Residual: never graze below 4 inches -- 50% removal rule preserves root energy reserves." },
@@ -102,6 +126,12 @@ export const extraCourse68: ExtraCourse = {
     },
     {
       title: "Measuring Soil Carbon & MRV",
+      objectives: [
+        "Remember — define MRV: measurement, reporting, and verification.",
+        "Understand — explain how soil carbon is sampled and quantified.",
+        "Apply — plan a sampling design for a carbon project.",
+        "Evaluate — judge the credibility of a carbon measurement claim.",
+      ],
       content: [
         { type: "paragraph", text: "You cannot sell what you cannot measure. Soil organic carbon (SOC) measurement is the foundation of carbon farming -- it establishes your baseline, tracks sequestration progress, and provides the verification that carbon credit buyers demand. Accurate measurement requires understanding sampling design, laboratory methods, and the emerging remote sensing alternatives." },
         { type: "paragraph", text: "Physical Soil Sampling Protocol: (1) Stratify fields into zones by soil type, topography, and management history (high-variability zones need more samples). (2) Collect 15-30 cores per zone at 0-30 cm depth (the primary carbon storage zone). (3) Composite 5-10 cores per sample location into one representative sample (reduces spatial variability). (4) Measure bulk density with a known-volume corer (critical for converting % carbon to tonnes/ha). (5) Air-dry, grind, and analyze by dry combustion (Dumas method) -- the gold standard, accuracy +/-0.1% C. Cost: $10-25/sample at commercial labs." },
@@ -122,6 +152,12 @@ export const extraCourse68: ExtraCourse = {
     },
     {
       title: "Carbon Markets & Transition Economics",
+      objectives: [
+        "Remember — describe how farmers sell soil carbon credits.",
+        "Understand — explain the costs, permanence rules, and price of credits.",
+        "Apply — build a transition and carbon revenue model.",
+        "Evaluate — judge whether carbon revenue changes the transition decision.",
+      ],
       content: [
         { type: "paragraph", text: "Carbon markets create financial incentives for farmers who sequester atmospheric CO2 in their soil. Two market types exist: compliance markets (regulated caps, mostly forestry today, governed by government policy) and voluntary carbon markets where corporations buy credits to offset emissions. Voluntary agricultural soil carbon credits currently price between $10-50/tCO2e depending on program rigor, co-benefits, and buyer demand." },
         { type: "paragraph", text: "Major Carbon Credit Programs for Agriculture: (1) Verra VCS + VM0042 (most widely used, 1.8B credits issued across all sectors): requires conservative quantification, 20+ year permanence commitment, and third-party verification. (2) Gold Standard (premium pricing $20-50/tCO2e): emphasizes SDG co-benefits (biodiversity, water quality, community development), strongest buyer confidence. (3) CAR (Climate Action Reserve): US-focused, specific protocols for cropland and grazing management. (4) ESMC (Ecosystem Services Market Consortium): US-focused, consortium model for aggregated credits. (5) Indigo Carbon, Nori, Regen Network: newer platforms using digital MRV to reduce verification costs." },

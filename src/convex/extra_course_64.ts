@@ -24,6 +24,12 @@ export const extraCourse64: ExtraCourse = {
   modules: [
     {
       title: "GIS Fundamentals for Agriculture",
+      objectives: [
+        "Remember — define GIS and its core data types: vector and raster.",
+        "Understand — explain how spatial data supports farm decisions.",
+        "Apply — load and view field layers in a GIS.",
+        "Analyze — interpret a layered map to answer a farm question.",
+      ],
       content: [
         { type: "paragraph", text: "Geographic Information Systems (GIS) are the spatial brain of precision agriculture—integrating field boundaries, soil properties, yield data, satellite imagery, and weather into unified spatial databases that enable site-specific management decisions. Without GIS, precision agriculture is impossible; with it, every input can be optimized at sub-field resolution." },
         { type: "paragraph", text: "Data Models: Vector data represents discrete features as points (soil sampling locations, GPS-tagged observations), lines (drainage ditches, fence rows, tramlines), and polygons (field boundaries, soil map units, management zones). Each feature has attribute data (e.g., a soil polygon has pH, texture, OM). Raster data represents continuous surfaces as regular grid cells—elevation (DEM), satellite reflectance (NDVI), yield (tons/ha at each point), soil EC. Raster resolution determines management precision: 10m Sentinel-2 pixels cover 100m² per pixel; 1m drone imagery covers 1m²." },
@@ -44,6 +50,12 @@ export const extraCourse64: ExtraCourse = {
     },
     {
       title: "Yield Mapping & Variability Analysis",
+      objectives: [
+        "Remember — describe how yield maps are produced.",
+        "Understand — explain what yield variability reveals about a field.",
+        "Apply — read a yield map and identify stable high and low zones.",
+        "Analyze — investigate the causes behind yield patterns.",
+      ],
       content: [
         { type: "paragraph", text: "Yield maps are the most valuable dataset in precision agriculture—they reveal the spatial distribution of productivity across a field, explain why certain areas underperform, and guide every subsequent management decision from soil sampling to fertilizer application." },
         { type: "paragraph", text: "Yield Monitor Technology: Modern combines use mass flow sensors (impact plate measuring grain impact force ±2% accuracy, or optical sensors using infrared beam interruption) paired with moisture sensors (capacitance-based, ±0.5% moisture accuracy). GPS (RTK ±2cm) tags each data point. Sampling rate: 1-2 readings/second at 5-10 mph produces 1 reading per 2-4 meters. A 100-hectare field generates 25,000-50,000 raw data points per harvest. Grain moisture correction is critical: uncorrected yield can be off by 10-15% when moisture varies across the field." },
@@ -64,6 +76,12 @@ export const extraCourse64: ExtraCourse = {
     },
     {
       title: "Management Zone Delineation",
+      objectives: [
+        "Remember — define a management zone.",
+        "Understand — explain how soil, yield, and elevation data define zones.",
+        "Apply — delineate management zones from multiple layers.",
+        "Evaluate — judge whether zone-based management pays for a field.",
+      ],
       content: [
         { type: "paragraph", text: "Management zones divide fields into spatially contiguous areas of similar characteristics for site-specific management. Well-designed zones enable variable rate application that matches inputs to local productivity potential—applying more where returns are highest and reducing where returns are low." },
         { type: "paragraph", text: "Data Sources for Zone Delineation: (1) Yield history (3-5 year average—most important single layer, captures 40-60% of zone variability). (2) Soil EC maps (Veris 3100 measures EC at 0-30cm and 0-90cm—correlates with texture, OM, CEC; rapid 10-15mph field scanning). (3) Topographic position (elevation, slope, TWI from LiDAR DEM—correlates with water accumulation, erosion, and depth). (4) Satellite NDVI (early-season NDVI correlates with yield potential before canopy closure—Sentinel-2 at 10m resolution). (5) Soil grid sampling (pH, P, K, OM at 2.5-acre grids—direct measurement, gold standard for nutrient zones). (6) Appearer/history (crop rotation, previous applications, drainage tiles)."},
@@ -84,6 +102,12 @@ export const extraCourse64: ExtraCourse = {
     },
     {
       title: "Variable Rate Technology (VRT)",
+      objectives: [
+        "Remember — describe variable rate application and its inputs.",
+        "Understand — explain how zone maps drive variable seeding, fertiliser, and sprays.",
+        "Apply — build a prescription map for one input.",
+        "Evaluate — judge the economic response to variable rate application.",
+      ],
       content: [
         { type: "paragraph", text: "Variable Rate Technology (VRT) is where precision agriculture delivers ROI—translating spatial analysis into actual input savings. VRT applies seed, fertilizer, lime, and chemicals at zone-specific rates using GPS-guided controllers that read prescription maps in real time." },
         { type: "paragraph", text: "VRT System Architecture: Three components must work together. (1) Prescription map: zone map with target rates per zone, formatted as ISOXML, Shapefile, or proprietary format. (2) GPS/RTK receiver: provides position with ±2cm accuracy to determine which zone the equipment is in. (3) Rate controller: adjusts application rate within 1-2 seconds of zone change (Typically hydraulic drive for granular products, PWM solenoids for liquid sprayers). ISO 11783 (ISOBUS) enables equipment from different manufacturers to communicate—the prescription map created in QGIS can be loaded into John Deere, AGCO, or CNH equipment." },
@@ -104,6 +128,12 @@ export const extraCourse64: ExtraCourse = {
     },
     {
       title: "Spatial Data Integration & Analysis",
+      objectives: [
+        "Remember — list the spatial data sources used in precision farming.",
+        "Understand — explain how data layers are aligned and combined.",
+        "Apply — integrate soil, yield, and imagery layers for analysis.",
+        "Analyze — check data quality and alignment before trusting an overlay.",
+      ],
       content: [
         { type: "paragraph", text: "The power of GIS in agriculture emerges from overlaying multiple spatial data layers to reveal relationships invisible in any single dataset. This module covers advanced spatial analysis techniques that combine terrain, soil, yield, satellite, and management data for comprehensive field understanding." },
         { type: "paragraph", text: "Terrain Analysis from DEMs: High-resolution LiDAR DEMs (1-5m) from USGS 3DEP or state programs are the foundation for terrain-derived management layers. Key derivatives: slope (steepness of incline—influences erosion, runoff, equipment access), aspect (slope direction—affects solar radiation, snow melt, frost risk), curvature (concave areas accumulate water and nutrients; convex areas lose them), Topographic Wetness Index (TWI = ln(flow accumulation / tan(slope))—predicts where water accumulates, values >10 indicate wet spots), and Stream Power Index (erosion energy). In a 100-hectare field, TWI explains 30-50% of yield variability in rainfed conditions." },
@@ -124,6 +154,12 @@ export const extraCourse64: ExtraCourse = {
     },
     {
       title: "AI-Powered Decision Support & Precision Management",
+      objectives: [
+        "Remember — describe how AI turns spatial data into recommendations.",
+        "Understand — explain the role of models in zone and prescription decisions.",
+        "Apply — design a decision workflow from data to field action.",
+        "Create — propose a precision management plan for a field.",
+      ],
       content: [
         { type: "paragraph", text: "This final module integrates all GIS analysis and spatial data into AI-powered decision support systems that generate actionable prescriptions for precision field management—from nutrient recommendations to equipment integration to ROI measurement." },
         { type: "paragraph", text: "Spatial AI Models: Geographically Weighted Regression (GWR) captures how predictor-response relationships vary across the field—for example, the effect of rainfall on yield differs between well-drained hilltops (positive correlation) and waterlogged depressions (negative correlation). Random Forest with spatial coordinates as features achieves 10-20% better prediction accuracy than non-spatial models because it automatically learns location-dependent patterns. Gradient Boosting with spatial cross-validation prevents overfitting to nearby training points. Deep learning approaches (U-Net for spatial prediction, CNN-LSTM for spatio-temporal forecasting) achieve highest accuracy with 5+ years of data." },

@@ -24,6 +24,12 @@ export const extraCourse69: ExtraCourse = {
   modules: [
     {
       title: "Blockchain Fundamentals for Agriculture",
+      objectives: [
+        "Remember — define blockchain and its core properties.",
+        "Understand — explain how distributed ledgers provide tamper-evident records.",
+        "Apply — identify where blockchain adds value in an agri supply chain.",
+        "Evaluate — judge when a simple database beats a blockchain.",
+      ],
       content: [
         { type: "paragraph", text: "Blockchain is a distributed, immutable ledger that records transactions across a network of computers. Once data is recorded in a block and added to the chain, it cannot be altered or deleted without the consensus of the network majority. This immutability makes blockchain ideal for agricultural supply chain traceability, where trust between parties is essential and data tampering is a constant risk." },
         { type: "paragraph", text: "Why Agriculture Needs Blockchain: Food fraud costs $40 billion annually worldwide -- from mislabeled olive oil to fake organic certificates. Supply chains involve 5-10 intermediaries between farm and fork, each adding opacity. A 2023 study found 30% of olive oil sold as extra virgin was adulterated. Consumers increasingly demand proof of origin, organic certification, fair trade claims, and environmental sustainability -- yet paper certificates can be forged and word-of-mouth claims are unverifiable. Blockchain provides a single, cryptographically secured, verifiable truth that all parties can trust." },
@@ -44,6 +50,12 @@ export const extraCourse69: ExtraCourse = {
     },
     {
       title: "Implementing Traceability Systems",
+      objectives: [
+        "Remember — describe how blockchain supports food traceability.",
+        "Understand — explain how lot data becomes a chain of custody record.",
+        "Apply — design a traceability flow from farm to retail.",
+        "Evaluate — judge a traceability system’s real-world practicality.",
+      ],
       content: [
         { type: "paragraph", text: "Traceability architecture connects physical agricultural products to digital records through unique identifiers at every stage. The goal: any product can be traced back to its exact origin (field, farmer, harvest date) within seconds, and forward to every destination it reached. This requires careful system design at the farm gate, during transport, at processing, and at retail." },
         { type: "paragraph", text: "Identification Technologies: (1) QR codes ($0.01-0.05 each): cheapest option, smartphone-readable, store up to 4,296 alphanumeric characters. Best for consumer-facing retail packaging. (2) RFID tags ($0.10-0.50 per tag): read without line-of-sight, batch scanning (100+ tags/second), 10-100 meter range. Best for warehouse/logistics tracking. (3) NFC chips ($0.30-2.00 per chip): tap-to-read, encrypted, harder to clone than QR codes. Best for premium product authentication. (4) GS1 Digital Link: encodes GTIN + batch + serial into a single QR code that resolves to a web URL showing full traceability data. Becoming the global standard for food traceability." },
@@ -64,6 +76,12 @@ export const extraCourse69: ExtraCourse = {
     },
     {
       title: "Smart Contracts, Certifications & Market Access",
+      objectives: [
+        "Remember — define smart contracts and their agricultural uses.",
+        "Understand — explain how certification and payment logic automate trade.",
+        "Apply — design a smart contract flow for a farm transaction.",
+        "Evaluate — judge the legal and practical limits of smart contracts.",
+      ],
       content: [
         { type: "paragraph", text: "Smart contracts are self-executing agreements coded on the blockchain that automatically enforce terms when predefined conditions are met. In agriculture, they eliminate paperwork delays, reduce disputes, and enable trustless transactions between parties who may never meet. Example: a smart contract that automatically releases payment to a farmer when IoT sensors confirm the shipment maintained cold chain (temperature <4 C for the entire journey) and the buyer's quality inspection passes -- no manual approval needed." },
         { type: "paragraph", text: "Smart Contract Use Cases in Agriculture: (1) Automated payment on delivery: payment releases when GPS confirms shipment arrival + weight verification + quality test pass. Reduces payment cycles from 30-90 days to instant. (2) Parametric crop insurance: payout triggers automatically when weather station data shows rainfall below threshold or temperature above critical level -- no claims adjuster needed, payout within 72 hours. (3) Quality-based pricing: price adjusts automatically based on measured quality (sugar content, size grade, freshness score from sensor data). (4) Certification renewal: organic/fair trade status verified on-chain; expired certifications automatically flag non-compliant products. (5) Carbon credit issuance: sequestration data from soil sensors triggers automatic credit generation when verified by oracle." },
@@ -84,6 +102,12 @@ export const extraCourse69: ExtraCourse = {
     },
     {
       title: "Blockchain Platforms & Tools for Agriculture",
+      objectives: [
+        "Remember — name the blockchain platforms used in agriculture.",
+        "Understand — explain how platform choice affects cost and interoperability.",
+        "Apply — select a platform approach for a traceability project.",
+        "Evaluate — compare permissioned and public chains for farm data.",
+      ],
       content: [
         { type: "paragraph", text: "Choosing the right blockchain platform is a critical architectural decision. Public blockchains (Ethereum, Polygon) offer maximum transparency and censorship resistance but charge per-transaction fees and have limited throughput. Enterprise frameworks (Hyperledger Fabric) provide permissioned networks where only supply chain partners participate -- faster, cheaper, and privacy-preserving. Purpose-built agricultural platforms (AgriDigital, OpenTeam) abstract blockchain complexity into farmer-friendly interfaces." },
         { type: "paragraph", text: "Platform Comparison for Agriculture: (1) Hyperledger Fabric: most widely used enterprise blockchain. Private/permissioned, 1,000+ TPS, near-zero transaction cost, channels for data privacy between competitor partners. Used by IBM Food Trust (Walmart, Carrefour, Nestle). Best for: large supply chains with known partners. (2) Polygon (Ethereum L2): public, 7,000 TPS, $0.001/transaction, inherits Ethereum security. Best for: consumer-facing transparency where public verifiability matters. (3) VeChain ToolChain: purpose-built for supply chain, 10,000+ TPS, $0.01-0.10/transaction, NFC/QR integration. Used by Walmart China, BMW. Best for: Asian markets, luxury authentication. (4) AgriDigital: Australian grain-focused platform, processed $1.6B in grain transactions. Best for: grain/commodity supply chains. (5) OpenTeam: open-source, community-governed, integrates with farmOS. Best for: smallholder cooperatives, regenerative verification." },
@@ -103,6 +127,12 @@ export const extraCourse69: ExtraCourse = {
     },
     {
       title: "IoT Oracles & Data Integrity at the Farm Edge",
+      objectives: [
+        "Remember — define an oracle in a blockchain context.",
+        "Understand — explain how sensor data moves from the farm to the ledger.",
+        "Apply — design a data integrity path from sensor to record.",
+        "Evaluate — judge the trustworthiness of sensor-sourced records.",
+      ],
       content: [
         { type: "paragraph", text: "Blockchain guarantees data cannot be changed after writing -- but it cannot guarantee the data was true going in. This is the oracle problem: bridging physical reality onto the digital chain. If a farmer manually enters 'organic' into a blockchain but used pesticides, the blockchain faithfully records the lie forever. The solution: automated data capture through IoT sensors that sign and hash readings directly to the ledger, eliminating the human falsification opportunity." },
         { type: "paragraph", text: "Trusted Oracle Architecture: (1) Sensor layer: calibrated IoT devices (temperature loggers, GPS trackers, moisture sensors, spectroscopic analyzers) capture data at the point of generation. (2) Edge gateway: local device aggregates sensor data, adds timestamps, and computes a cryptographic hash (SHA-256) of the data packet. (3) Blockchain write: the hash (not the raw data) is written to the blockchain -- proving the data existed at that time and hasn't been tampered with. (4) Off-chain storage: raw data stored in IPFS or cloud database, linked by the hash. (5) Verification: anyone can retrieve the raw data, recompute the hash, and confirm it matches the on-chain record. This creates an auditable, tamper-evident data trail." },
@@ -122,6 +152,12 @@ export const extraCourse69: ExtraCourse = {
     },
     {
       title: "Implementation Roadmap & Cost-Benefit Analysis",
+      objectives: [
+        "Remember — list the steps of a blockchain implementation.",
+        "Understand — explain the costs of building and running a traceability chain.",
+        "Apply — build a cost-benefit model for a traceability project.",
+        "Create — draft an implementation roadmap for a supply chain.",
+      ],
       content: [
         { type: "paragraph", text: "A realistic blockchain traceability rollout takes 12-18 months and follows four phases: discovery (months 1-3), digitization (months 4-8), integration (months 9-14), and optimization (months 15-18). Rushing to full deployment without proving value in a pilot is the most common cause of project failure -- 60% of blockchain supply chain projects that skip piloting are abandoned within 18 months." },
         { type: "paragraph", text: "Phase 1 -- Discovery (Months 1-3): Map your current traceability gaps. Where do you lose visibility? Which supply chain partners are most important? What data do buyers actually want? Select one high-value product line for pilot (highest margin, most traceability-demanding buyer, simplest supply chain). Define success metrics: price premium achieved, recall speed improvement, buyer onboarding time, cost per traceable unit. Budget: $5,000-15,000 (consulting + platform evaluation)." },

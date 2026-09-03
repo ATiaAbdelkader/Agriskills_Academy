@@ -24,6 +24,12 @@ export const extraCourse63: ExtraCourse = {
   modules: [
     {
       title: "The Agricultural Supply Chain",
+      objectives: [
+        "Remember — describe the stages of the agricultural supply chain.",
+        "Understand — explain how perishability and seasonality complicate agri logistics.",
+        "Apply — map a product’s chain and identify its risk points.",
+        "Evaluate — judge where in the chain value and waste are created.",
+      ],
       content: [
         { type: "paragraph", text: "The global agricultural supply chain is a $5.5 trillion system that transforms raw agricultural commodities into consumer-ready food products. Despite its scale, it loses 30-40% of all food produced—1.3 billion tons worth $1 trillion annually. AI targets every link in this chain to recover a fraction of these losses." },
         { type: "paragraph", text: "Supply Chain Architecture: Seven interconnected stages form the chain. (1) Farm gate: harvest, initial sorting, field cooling (precooling reduces produce temperature from 30°C field temperature to 4°C in 1-2 hours—critical for perishables). (2) Aggregation: collection points, cooperatives, wholesale markets where produce from multiple farms is consolidated. (3) Processing: washing, grading, packaging, and transformation (canning, freezing, juicing). (4) Cold storage: controlled atmosphere storage (2-5°C, 1-5% O₂, 1-5% CO₂) extends apple storage to 12 months. (5) Distribution: refrigerated trucking, container shipping (reefers maintain -1°C to 5°C for 30+ days). (6) Retail: display, inventory management, markdown optimization. (7) Consumer: home storage, meal preparation, disposal." },
@@ -44,6 +50,12 @@ export const extraCourse63: ExtraCourse = {
     },
     {
       title: "Post-Harvest Quality Monitoring with AI",
+      objectives: [
+        "Remember — list the quality indicators monitored after harvest.",
+        "Understand — explain how AI vision and sensors grade produce objectively.",
+        "Apply — design a quality-screening step for a packing line.",
+        "Evaluate — judge when AI grading beats manual inspection.",
+      ],
       content: [
         { type: "paragraph", text: "Post-harvest quality monitoring uses AI to assess produce condition non-destructively at commercial scale, enabling accurate sorting, grading, and spoilage prediction that minimizes waste while ensuring food safety." },
         { type: "paragraph", text: "Computer Vision Grading at Scale: Industrial sorting lines process 10-20 items per second using RGB cameras (5-20 megapixels, 60-120 fps) combined with ML classifiers. Apple grading systems detect bruises (2mm diameter minimum), skin defects (scab, russet, insect damage), size (±1mm accuracy), and color (hue angle matching to USDA standards). Tomato grading assesses ripeness stage (6-stage Breaker-to-Red scale), cracks, sunscald, and end rot. Classification accuracy: 95-99% for major defects, 85-92% for subtle defects. Throughput: 12-40 tons/hour for a single sorting line." },
@@ -64,6 +76,12 @@ export const extraCourse63: ExtraCourse = {
     },
     {
       title: "Demand Forecasting & Inventory Management",
+      objectives: [
+        "Remember — define demand forecasting and its inputs.",
+        "Understand — explain why accurate forecasts cut waste and stock-outs.",
+        "Apply — build a simple forecast for a perishable product.",
+        "Evaluate — judge forecast error and its cost to the business.",
+      ],
       content: [
         { type: "paragraph", text: "Accurate demand forecasting is the highest-impact AI application in the food supply chain because preventing overproduction eliminates waste before it enters the chain. A 10% improvement in forecast accuracy reduces inventory waste by 20-30% and improves service levels by 5-10%." },
         { type: "paragraph", text: "Demand Signal Hierarchy: (1) Historical sales data (strongest signal—retail patterns repeat weekly, annually, and across product lifecycles). (2) Weather forecasts (temperature drives 30-50% of fresh produce demand variation—ice cream sales double during heat waves, soup sales triple during cold snaps). (3) Calendar effects (holidays create 2-10× demand spikes—Thanksgiving turkey, Christmas strawberries, Super Bowl produce). (4) Promotions and pricing (promotional lifts vary from 1.5× to 5× depending on product, promotion type, and timing). (5) External events (pandemics, economic shifts, social media trends). AI models automatically learn which signals matter most for each product-location combination." },
@@ -84,6 +102,12 @@ export const extraCourse63: ExtraCourse = {
     },
     {
       title: "Logistics Optimization with AI",
+      objectives: [
+        "Remember — describe the logistics decisions in an agri supply chain.",
+        "Understand — explain how routing and scheduling models cut cost and spoilage.",
+        "Apply — plan routes and loads for a distribution problem.",
+        "Analyze — interpret an optimisation result and check its constraints.",
+      ],
       content: [
         { type: "paragraph", text: "Transportation logistics account for 15-25% of food costs and directly impact freshness—every additional day in transit reduces remaining shelf life by 10-20%. AI optimizes route planning, load efficiency, cold chain management, and last-mile delivery for perishable goods." },
         { type: "paragraph", text: "Vehicle Routing for Perishables: The Vehicle Routing Problem with Time Windows (VRPTW) is NP-hard—AI meta-heuristics find near-optimal solutions. Constraints unique to perishables: temperature requirements (refrigerated vs. ambient zones), time windows (deliver before produce spoils), priority loading (most perishable loaded last, delivered first). Genetic algorithms and ant colony optimization solve instances with 100+ delivery points in minutes. Savings: 10-20% fuel reduction, 15-25% time savings, and 30-40% reduction in cold chain breaks compared to manual routing." },
@@ -104,6 +128,12 @@ export const extraCourse63: ExtraCourse = {
     },
     {
       title: "Food Safety & Traceability Systems",
+      objectives: [
+        "Remember — state the purpose of traceability in food supply.",
+        "Understand — explain how lot codes and data flows enable recalls.",
+        "Apply — design a traceability system from farm to buyer.",
+        "Evaluate — judge a recall scenario and the data needed to respond.",
+      ],
       content: [
         { type: "paragraph", text: "AI-powered food safety systems protect consumers, reduce recall costs, and ensure regulatory compliance. The combination of blockchain for immutable records and AI for anomaly detection creates a supply chain where contamination is detected early, contained precisely, and traced instantly." },
         { type: "paragraph", text: "Contamination Risk Prediction: AI models analyze sensor data across the supply chain to predict contamination probability. Key risk factors: temperature abuse history (pathogen growth follows predictable models—e.g., Salmonella doubles every 20 minutes at 37°C), pH deviation (Listeria grows at pH 4.4+, most pathogenic bacteria at pH 6.0+), water activity (pathogens require aw >0.85), and cross-contamination indicators (co-storage with raw meat, shared equipment). Predictive models using these inputs achieve 85-92% accuracy in flagging high-risk lots before they reach consumers." },
@@ -124,6 +154,12 @@ export const extraCourse63: ExtraCourse = {
     },
     {
       title: "Reducing Food Waste with AI",
+      objectives: [
+        "Remember — quantify where food loss happens in the chain.",
+        "Understand — explain how forecasting, grading, and matching cut waste.",
+        "Apply — identify the highest-leverage waste reduction point for a product.",
+        "Create — design a waste-reduction plan using data already available.",
+      ],
       content: [
         { type: "paragraph", text: "AI-driven food waste reduction operates across three levels: preventing waste at production (better forecasting), extending usable life through better management (dynamic pricing, redistribution), and enabling informed consumer behavior (smart packaging, freshness apps)." },
         { type: "paragraph", text: "Dynamic Pricing Optimization: AI-powered markdown systems adjust prices in real-time based on: remaining shelf life (exponential decay model), current inventory levels, demand patterns (time of day, day of week), competitor pricing, and store-specific waste history. Rules: at 50% shelf life remaining, begin gradual markdown (10-15%); at 30%, aggressive markdown (25-40%); at 20%, donation-first pricing ($0.99 or free to food banks). This approach reduces waste by 30-40% while maintaining 85-90% of full-price revenue through optimized pricing curves. Retailers using AI markdown report $50-200K annual savings per store." },
