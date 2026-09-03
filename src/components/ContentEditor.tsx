@@ -31,6 +31,7 @@ const BLOCK_TYPES: ContentBlock["type"][] = [
   "paragraph",
   "code",
   "list",
+  "resources",
   "note",
   "video",
   "quiz",
@@ -48,6 +49,12 @@ function blankBlock(type: ContentBlock["type"]): ContentBlock {
       return { type: "code", text: "", prompt: false };
     case "list":
       return { type: "list", items: [""] };
+    case "resources":
+      return {
+        type: "resources",
+        title: "Go deeper",
+        items: [{ label: "", url: "" }],
+      };
     case "note":
       return { type: "note", text: "", tone: "info" };
     case "video":
@@ -74,7 +81,9 @@ function convertBlock(
         ? block.url
         : block.type === "quiz"
           ? block.title
-          : block.text;
+          : block.type === "resources"
+            ? block.items.map((i) => `${i.label} ${i.url}`).join("\n")
+            : block.text;
   switch (type) {
     case "heading":
       return { type: "heading", text };
@@ -90,6 +99,24 @@ function convertBlock(
       return {
         type: "list",
         items: text.length > 0 ? text.split("\n") : [""],
+      };
+    case "resources":
+      return {
+        type: "resources",
+        title: block.type === "resources" ? block.title : "Go deeper",
+        items:
+          block.type === "resources"
+            ? block.items
+            : text.length > 0
+              ? text.split("\n").map((line) => {
+                  const urlMatch = line.match(/https?:\/\/\S+/);
+                  const url = urlMatch ? urlMatch[0] : "";
+                  const label = urlMatch
+                    ? line.replace(urlMatch[0], "").trim()
+                    : line;
+                  return { label: label || url, url };
+                })
+              : [{ label: "", url: "" }],
       };
     case "note":
       return {
@@ -278,6 +305,96 @@ function QuizFields({
   );
 }
 
+function ResourcesFields({
+  block,
+  onChange,
+}: {
+  block: Extract<ContentBlock, { type: "resources" }>;
+  onChange: (block: ContentBlock) => void;
+}) {
+  const updateItem = (index: number, patch: Partial<{ label: string; url: string; note?: string }>) => {
+    onChange({
+      ...block,
+      items: block.items.map((it, i) =>
+        i === index ? { ...it, ...patch } : it,
+      ),
+    });
+  };
+
+  const removeItem = (index: number) => {
+    onChange({
+      ...block,
+      items: block.items.filter((_, i) => i !== index),
+    });
+  };
+
+  const addItem = () => {
+    onChange({
+      ...block,
+      items: [...block.items, { label: "", url: "" }],
+    });
+  };
+
+  return (
+    <div className="space-y-3">
+      <div className="space-y-1.5">
+        <Label>section title (optional)</Label>
+        <Input
+          value={block.title ?? ""}
+          onChange={(e) => onChange({ ...block, title: e.target.value })}
+          placeholder="Go deeper"
+        />
+      </div>
+      <div className="space-y-2">
+        <Label>links</Label>
+        {block.items.length === 0 && (
+          <p className="text-[11px] text-muted-foreground">
+            no links yet — add one below.
+          </p>
+        )}
+        {block.items.map((item, i) => (
+          <div key={i} className="space-y-2 border border-border bg-muted/40 p-2.5">
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-[11px] text-muted-foreground">link {i + 1}</span>
+              <Button
+                type="button"
+                variant="ghost"
+                size="icon-sm"
+                className="size-6 text-destructive hover:text-destructive"
+                onClick={() => removeItem(i)}
+              >
+                <Trash2 className="size-3" />
+              </Button>
+            </div>
+            <Input
+              value={item.label}
+              onChange={(e) => updateItem(i, { label: e.target.value })}
+              placeholder="Label — e.g. USDA NRCS soil health hub"
+            />
+            <Input
+              value={item.url}
+              onChange={(e) => updateItem(i, { url: e.target.value })}
+              placeholder="https://…"
+            />
+            <Input
+              value={item.note ?? ""}
+              onChange={(e) => updateItem(i, { note: e.target.value })}
+              placeholder="Why it helps (optional)"
+            />
+          </div>
+        ))}
+        <Button type="button" variant="outline" size="sm" onClick={addItem}>
+          <Plus className="size-3.5" />
+          add link
+        </Button>
+      </div>
+      <p className="text-[11px] text-muted-foreground">
+        Rendered as a clickable “go deeper” block at the end of the module.
+      </p>
+    </div>
+  );
+}
+
 function BlockFields({
   block,
   onChange,
@@ -393,6 +510,10 @@ function BlockFields({
     );
   }
 
+  if (block.type === "resources") {
+    return <ResourcesFields block={block} onChange={onChange} />;
+  }
+
   if (block.type === "quiz") {
     return <QuizFields block={block} onChange={onChange} />;
   }
@@ -426,6 +547,10 @@ function blockSummary(block: ContentBlock): string {
     const count = block.items.filter((i) => i.trim().length > 0).length;
     return `${count} item${count === 1 ? "" : "s"}`;
   }
+  if (block.type === "resources") {
+    const count = block.items.filter((i) => i.url.trim().length > 0).length;
+    return `${count} link${count === 1 ? "" : "s"}`;
+  }
   if (block.type === "video") {
     return block.url.trim().length > 0 ? "video link" : "empty";
   }
@@ -449,6 +574,21 @@ function cleanBlocks(blocks: ContentBlock[]): ContentBlock[] {
         .filter((item) => item.length > 0);
       if (items.length > 0) {
         cleaned.push({ type: "list", items });
+      }
+    } else if (block.type === "resources") {
+      const items = block.items
+        .map((item) => ({
+          label: item.label.trim(),
+          url: item.url.trim(),
+          note: item.note?.trim() || undefined,
+        }))
+        .filter((item) => item.label.length > 0 && item.url.length > 0);
+      if (items.length > 0) {
+        cleaned.push({
+          type: "resources",
+          title: block.title?.trim() || undefined,
+          items,
+        });
       }
     } else if (block.type === "video") {
       const url = block.url.trim();

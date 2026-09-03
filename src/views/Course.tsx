@@ -126,6 +126,47 @@ function VideoBlock({
   );
 }
 
+function ResourcesBlock({
+  block,
+}: {
+  block: Extract<ContentBlock, { type: "resources" }>;
+}) {
+  return (
+    <div className="mt-6 rounded-lg border border-term-green/25 bg-term-green/[0.04]">
+      <div className="flex items-center gap-2 border-b border-term-green/20 px-3 py-2">
+        <span className="text-term-green">[resources]</span>
+        <span className="text-xs font-semibold uppercase tracking-wider text-foreground/70">
+          {block.title ?? "Go deeper"}
+        </span>
+      </div>
+      <ul className="space-y-2.5 px-3 py-3">
+        {block.items.map((item, i) => (
+          <li key={i} className="flex items-start gap-2.5 text-sm leading-6">
+            <span className="mt-0.5 shrink-0 text-[11px] text-term-green">
+              [{String(i + 1).padStart(2, "0")}]
+            </span>
+            <div className="min-w-0">
+              <a
+                href={item.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-term-green underline decoration-term-green/40 underline-offset-2 hover:decoration-term-green"
+              >
+                {item.label}
+              </a>
+              {item.note ? (
+                <p className="text-xs leading-5 text-foreground/60">
+                  {item.note}
+                </p>
+              ) : null}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 function NoteBlock({ block }: { block: Extract<ContentBlock, { type: "note" }> }) {
   const warn = block.tone === "warn";
   return (
@@ -503,6 +544,8 @@ function BlockView({
           ))}
         </ul>
       );
+    case "resources":
+      return <ResourcesBlock block={block} />;
     case "note":
       return <NoteBlock block={block} />;
     case "video":

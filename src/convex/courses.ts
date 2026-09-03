@@ -208,7 +208,7 @@ type SeedCourse = {
 };
 
 // Bump when seed course content changes so existing deployments upgrade.
-const SEED_CONTENT_VERSION = 8;
+const SEED_CONTENT_VERSION = 9;
 
 const seedCatalog: SeedCourse[] = [
   // Extended catalog — newest tracks first in source; canonical ordering is
@@ -276,6 +276,22 @@ const seedCatalog: SeedCourse[] = [
               "Courses are ordered. Later categories assume the earlier ones.",
               "Each module ends with a quiz. Pass it to move on; retakes are free.",
               "Finish every module quiz and the course is yours to certify.",
+            ],
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "GitHub4Farms - farmer training curriculum",
+                url: "https://github.com/epicpast/github4farms",
+                note: "A complete 12-session farm training curriculum with learning objectives and facilitation scripts - see how professional farm courses are structured.",
+              },
+              {
+                label: "farmOS - open-source farm platform",
+                url: "https://farmos.org/",
+                note: "Explore a real training-support app to see how records, modules and progress fit together.",
+              },
             ],
           },
           {
@@ -468,6 +484,22 @@ const seedCatalog: SeedCourse[] = [
             text: "You can retake any quiz as many times as you like. The point is mastery, not a perfect first try.",
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "Anki - spaced repetition engine",
+                url: "https://github.com/ankitects/anki",
+                note: "Free flashcard engine that schedules review at the moment you are about to forget - pair it with module quizzes.",
+              },
+              {
+                label: "Learning How to Learn (Coursera)",
+                url: "https://www.coursera.org/learn/learning-how-to-learn",
+                note: "UC San Diego free evidence-based course on chunking, recall practice and beating procrastination.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Study flow",
             passPercent: 60,
@@ -598,6 +630,27 @@ const seedCatalog: SeedCourse[] = [
             ],
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "Open Badges 3.0 specification",
+                url: "https://github.com/1EdTech/openbadges-specification",
+                note: "The open standard behind verifiable digital credentials.",
+              },
+              {
+                label: "1EdTech - Open Badges standards page",
+                url: "https://www.1edtech.org/standards/open-badges",
+                note: "How employers and partners can verify your certificates.",
+              },
+              {
+                label: "Digital credentials public validator",
+                url: "https://github.com/1EdTech/digital-credentials-public-validator",
+                note: "Open tool to check that a credential badge is authentic.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Certificates",
             passPercent: 60,
@@ -673,6 +726,22 @@ const seedCatalog: SeedCourse[] = [
             text: "records setup --operation sunrise-farm\n[ok] operation   created\n[ok] field-01    added\n[ok] field-04    added\n[ok] unit        linked 2 devices\n[ok] team        3 members",
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "farmOS on GitHub",
+                url: "https://github.com/farmos/farmos",
+                note: "Open-source farm record keeping - study how fields, assets and areas are structured.",
+              },
+              {
+                label: "farmOS user guide",
+                url: "https://farmos.org/guide/",
+                note: "Step-by-step setup walkthrough you can follow on the live demo.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Setup check",
             passPercent: 60,
@@ -738,6 +807,22 @@ const seedCatalog: SeedCourse[] = [
             ],
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "farmOS data model",
+                url: "https://github.com/farmos/farmos",
+                note: "See how products (assets) connect to logs through taxonomy and lots.",
+              },
+              {
+                label: "OpenTEAM",
+                url: "https://openteam.community/",
+                note: "Open technology ecosystem working on interoperable farm data - why linked records matter.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Linked units",
             passPercent: 60,
@@ -800,6 +885,22 @@ const seedCatalog: SeedCourse[] = [
             text: "A log in the phone is not a record until it is synced to the cloud. Sync before you leave the field.",
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "farmOS - logging events",
+                url: "https://farmos.org/guide/logs/",
+                note: "Activity, observation and input logs map directly onto your daily rhythm.",
+              },
+              {
+                label: "farmOS user guide",
+                url: "https://farmos.org/guide/",
+                note: "Full walkthrough of the logging workflow.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Daily rhythm",
             passPercent: 60,
@@ -860,6 +961,22 @@ const seedCatalog: SeedCourse[] = [
             type: "code",
             prompt: true,
             text: "records log --field-04 --type application\n[ok] product    fert-12-12-12\n[ok] rate       180 kg/ha\n[ok] unit       spreader-01\n[ok] synced",
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "Awesome Agriculture",
+                url: "https://github.com/brycejohnston/awesome-agriculture",
+                note: "Curated index of farm data tools and standards to mine for clean-data examples.",
+              },
+              {
+                label: "OpenTEAM community",
+                url: "https://openteam.community/",
+                note: "Standards work that makes clean, comparable records possible across tools.",
+              },
+            ],
           },
           {
             type: "quiz",
@@ -927,6 +1044,22 @@ const seedCatalog: SeedCourse[] = [
             ],
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "farmOS repository",
+                url: "https://github.com/farmos/farmos",
+                note: "APIs and export options for getting records out of the system.",
+              },
+              {
+                label: "OpenTEAM",
+                url: "https://openteam.community/",
+                note: "Interoperability formats for moving data between platforms.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Sync & export",
             passPercent: 60,
@@ -987,6 +1120,22 @@ const seedCatalog: SeedCourse[] = [
             type: "code",
             prompt: true,
             text: "records trend --field-04 --water\n[ok] week 20   34mm\n[ok] week 21   28mm\n[ok] week 22   41mm\n[ok] season  avg 34mm — within plan",
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "farmOS user guide",
+                url: "https://farmos.org/guide/",
+                note: "Dashboards and log lists - how to read your records back as trends.",
+              },
+              {
+                label: "farmOS on GitHub",
+                url: "https://github.com/farmos/farmos",
+                note: "See the reporting features in action on a real open codebase.",
+              },
+            ],
           },
           {
             type: "quiz",
@@ -1067,6 +1216,22 @@ const seedCatalog: SeedCourse[] = [
             ],
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "EPA - Pesticide Labels",
+                url: "https://www.epa.gov/pesticide-labels",
+                note: "Labels are legal reference documents - start here for why they are structured the way they are.",
+              },
+              {
+                label: "Penn State - Reading a Pesticide Label",
+                url: "https://extension.psu.edu/what-you-need-to-know-about-reading-a-pesticide-label",
+                note: "Plain-language tour of the parts of a label.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Reference mindset",
             passPercent: 60,
@@ -1127,6 +1292,22 @@ const seedCatalog: SeedCourse[] = [
             type: "code",
             prompt: true,
             text: "scan()   -> read()  -> review()\nmap      -> notes    -> recall\n10% time -> 60% time -> 30% time",
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "EPA - Keep Safe: Read the Label First",
+                url: "https://www.epa.gov/pesticide-labels/keep-safe-read-label-first",
+                note: "The official scan-first habit, demonstrated.",
+              },
+              {
+                label: "Penn State - Reading a Pesticide Label",
+                url: "https://extension.psu.edu/what-you-need-to-know-about-reading-a-pesticide-label",
+                note: "A worked example of reading a label in order.",
+              },
+            ],
           },
           {
             type: "quiz",
@@ -1191,6 +1372,22 @@ const seedCatalog: SeedCourse[] = [
             text: "Safety callouts are not suggestions. When a guide says lock out, lock out.",
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "NPIC - A to Z index",
+                url: "https://npic.orst.edu/az.html",
+                note: "Jump to Reading Pesticide Labels and Safety Data Sheet databases from one page.",
+              },
+              {
+                label: "NPIC - National Pesticide Information Center",
+                url: "https://npic.orst.edu/",
+                note: "Free, science-based answers on signal words, PPE and first aid.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Safety first",
             passPercent: 60,
@@ -1251,6 +1448,22 @@ const seedCatalog: SeedCourse[] = [
             type: "code",
             prompt: true,
             text: "spec --model m-400 --clearance\n[ok] front   110 cm\n[ok] rear    95 cm\n[ok] note    check with attachment fitted",
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "EPA - Pesticide Labels hub",
+                url: "https://www.epa.gov/pesticide-labels",
+                note: "Reference for decoding the table and specification sections of a label.",
+              },
+              {
+                label: "Penn State - Reading a Pesticide Label",
+                url: "https://extension.psu.edu/what-you-need-to-know-about-reading-a-pesticide-label",
+                note: "See how rates, crop tables and specs are laid out.",
+              },
+            ],
           },
           {
             type: "quiz",
@@ -1318,6 +1531,22 @@ const seedCatalog: SeedCourse[] = [
             ],
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "farmOS user guide",
+                url: "https://farmos.org/guide/",
+                note: "Keep searchable reference notes in a real record-keeping system.",
+              },
+              {
+                label: "farmOS on GitHub",
+                url: "https://github.com/farmos/farmos",
+                note: "Notes and document features that replace loose paper manuals.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Field manual",
             passPercent: 60,
@@ -1378,6 +1607,22 @@ const seedCatalog: SeedCourse[] = [
             type: "note",
             tone: "info",
             text: "Ten minutes of loop beats an hour of cold reading — every time.",
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "NPIC - Reading Pesticide Labels",
+                url: "https://npic.orst.edu/az.html",
+                note: "Practise the full scan-read-review loop with a real label in hand.",
+              },
+              {
+                label: "farmOS - logging events",
+                url: "https://farmos.org/guide/logs/",
+                note: "Log the decision so the loop becomes an auditable record.",
+              },
+            ],
           },
           {
             type: "quiz",
@@ -1458,6 +1703,22 @@ const seedCatalog: SeedCourse[] = [
             ],
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "USDA NRCS - Soil Health",
+                url: "https://www.nrcs.usda.gov/conservation-basics/soil/soil-health",
+                note: "The national hub: principles, videos and land-type guidance.",
+              },
+              {
+                label: "NRCS - Soil Health Fact Sheets",
+                url: "https://www.nrcs.usda.gov/resources/guides-and-instructions/soil-health-fact-sheets",
+                note: "Short science sheets on every soil health indicator.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Foundations of soil health",
             passPercent: 60,
@@ -1524,6 +1785,22 @@ const seedCatalog: SeedCourse[] = [
             ],
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "NRCS - Soil Health Assessment",
+                url: "https://www.nrcs.usda.gov/conservation-basics/soil/soil-health/soil-health-assessment",
+                note: "Physical, chemical and biological indicator sheets plus scorecard guidance.",
+              },
+              {
+                label: "NRCS - Soil Health",
+                url: "https://www.nrcs.usda.gov/conservation-basics/soil/soil-health",
+                note: "Context for why indicators are measured together.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "The four indicators",
             passPercent: 60,
@@ -1586,6 +1863,22 @@ const seedCatalog: SeedCourse[] = [
             text: "soil check --profile field-04\n[ok] structure    good — crumbly, holds shape\n[ok] biology     fair — worms at 3 points\n[ok] note        add organic matter this fall",
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "NRCS - Soil Health Fact Sheets",
+                url: "https://www.nrcs.usda.gov/resources/guides-and-instructions/soil-health-fact-sheets",
+                note: "Aggregation, compaction and soil biology sheets.",
+              },
+              {
+                label: "SoilWeb",
+                url: "https://soilweb.ucdavis.edu/",
+                note: "Look up the soil series and texture under your own location.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Structure & biology",
             passPercent: 60,
@@ -1646,6 +1939,22 @@ const seedCatalog: SeedCourse[] = [
             type: "note",
             tone: "info",
             text: "Moisture is the indicator that changes fastest. Check it the same day of the week, and note the weather since the last check.",
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "NRCS - Soil Health Assessment",
+                url: "https://www.nrcs.usda.gov/conservation-basics/soil/soil-health/soil-health-assessment",
+                note: "Chemical and water indicator guides.",
+              },
+              {
+                label: "NRCS - Soil Health Fact Sheets",
+                url: "https://www.nrcs.usda.gov/resources/guides-and-instructions/soil-health-fact-sheets",
+                note: "pH, salinity and water-holding-capacity references.",
+              },
+            ],
           },
           {
             type: "quiz",
@@ -1713,6 +2022,22 @@ const seedCatalog: SeedCourse[] = [
             ],
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "Missouri Extension - Understanding Your Soil Test Report",
+                url: "https://extension.missouri.edu/publications/g9077",
+                note: "How to sample, where to send samples, and how labs report results.",
+              },
+              {
+                label: "UMD - Understanding Your Soil Test Report",
+                url: "https://extension.umd.edu/resource/understanding-your-soil-test-report",
+                note: "Consistent sampling explained for home and field.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Consistent sampling",
             passPercent: 60,
@@ -1773,6 +2098,22 @@ const seedCatalog: SeedCourse[] = [
             type: "code",
             prompt: true,
             text: "soil trend --field-04\n[ok] 2023  structure fair  biology low\n[ok] 2024  structure good biology fair\n[ok] 2025  structure good biology fair\n[ok] trend  improving — keep the routine",
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "OSU Extension - Soil Test Interpretation Guide",
+                url: "https://extension.oregonstate.edu/catalog/ec-1478-soil-test-interpretation-guide",
+                note: "How to read low/optimum/high bands and watch them move over years.",
+              },
+              {
+                label: "Missouri Extension - Soil Test Report",
+                url: "https://extension.missouri.edu/publications/g9077",
+                note: "Track the same field across seasons.",
+              },
+            ],
           },
           {
             type: "quiz",
@@ -1853,6 +2194,22 @@ const seedCatalog: SeedCourse[] = [
             ],
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "Missouri Extension - Understanding Your Soil Test Report",
+                url: "https://extension.missouri.edu/publications/g9077",
+                note: "Why test, what it measures and what it cannot tell you.",
+              },
+              {
+                label: "OSU Extension - Soil Test Interpretation Guide",
+                url: "https://extension.oregonstate.edu/catalog/ec-1478-soil-test-interpretation-guide",
+                note: "The three-way reading of low, optimum and high results.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Purpose of the test",
             passPercent: 60,
@@ -1913,6 +2270,22 @@ const seedCatalog: SeedCourse[] = [
             type: "note",
             tone: "warn",
             text: "Lime takes months to work. Correct pH a season ahead of the crop that needs it.",
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "OSU Extension - Soil Test Interpretation Guide",
+                url: "https://extension.oregonstate.edu/catalog/ec-1478-soil-test-interpretation-guide",
+                note: "pH bands and lime guidance in one place.",
+              },
+              {
+                label: "UMD - Understanding Your Soil Test Report",
+                url: "https://extension.umd.edu/resource/understanding-your-soil-test-report",
+                note: "Why pH controls every other reading on the sheet.",
+              },
+            ],
           },
           {
             type: "quiz",
@@ -1977,6 +2350,22 @@ const seedCatalog: SeedCourse[] = [
             text: "lab report --field-04 --spring\n[ok] ph      6.4    target 6.2–6.8\n[ok] cec     12.8   meq/100g — medium\n[ok] p       34     ppm    target 25–40\n[warn] k       118    ppm    low — below 140",
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "OSU Extension - Soil Test Interpretation Guide",
+                url: "https://extension.oregonstate.edu/catalog/ec-1478-soil-test-interpretation-guide",
+                note: "CEC, base saturation and what they mean for nutrient availability.",
+              },
+              {
+                label: "Missouri Extension - Understanding Your Soil Test Report",
+                url: "https://extension.missouri.edu/publications/g9077",
+                note: "CEC explained with a real report example.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "CEC",
             passPercent: 60,
@@ -2039,6 +2428,22 @@ const seedCatalog: SeedCourse[] = [
               "P and K are soil-borne — the report reflects your field.",
               "N is mobile — read it with the crop stage in mind.",
               "A 'low' band means a plan action, not a panic.",
+            ],
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "Missouri Extension - Understanding Your Soil Test Report",
+                url: "https://extension.missouri.edu/publications/g9077",
+                note: "N-P-K and secondary nutrient bands explained.",
+              },
+              {
+                label: "OSU Extension - Soil Test Interpretation Guide",
+                url: "https://extension.oregonstate.edu/catalog/ec-1478-soil-test-interpretation-guide",
+                note: "Match each nutrient to its plant-response category.",
+              },
             ],
           },
           {
@@ -2107,6 +2512,22 @@ const seedCatalog: SeedCourse[] = [
             ],
           },
           {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "UMD - Understanding Your Soil Test Report",
+                url: "https://extension.umd.edu/resource/understanding-your-soil-test-report",
+                note: "Turn the report into an order of operations.",
+              },
+              {
+                label: "OSU Extension - Soil Test Interpretation Guide",
+                url: "https://extension.oregonstate.edu/catalog/ec-1478-soil-test-interpretation-guide",
+                note: "Worked recommendation logic you can copy.",
+              },
+            ],
+          },
+          {
             type: "quiz",
             title: "Three passes",
             passPercent: 60,
@@ -2167,6 +2588,22 @@ const seedCatalog: SeedCourse[] = [
             type: "code",
             prompt: true,
             text: "application log --field-04 --spring\n[ok] product   lime, 2 t/ha\n[ok] product   k-mag, 150 kg/ha\n[ok] date      14 mar\n[ok] recorded  by j. brennan",
+          },
+          {
+            type: "resources",
+            title: "Go deeper",
+            items: [
+              {
+                label: "farmOS on GitHub",
+                url: "https://github.com/farmos/farmos",
+                note: "Record applications, soil tests and results in an auditable trail.",
+              },
+              {
+                label: "farmOS - logging events",
+                url: "https://farmos.org/guide/logs/",
+                note: "Turn a fertility plan into dated, reviewable log entries.",
+              },
+            ],
           },
           {
             type: "quiz",

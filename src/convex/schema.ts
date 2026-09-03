@@ -28,6 +28,17 @@ export const contentBlockValidator = v.union(
   }),
   v.object({ type: v.literal("list"), items: v.array(v.string()) }),
   v.object({
+    type: v.literal("resources"),
+    title: v.optional(v.string()),
+    items: v.array(
+      v.object({
+        label: v.string(),
+        url: v.string(),
+        note: v.optional(v.string()),
+      }),
+    ),
+  }),
+  v.object({
     type: v.literal("note"),
     text: v.string(),
     tone: v.union(v.literal("info"), v.literal("warn")),
