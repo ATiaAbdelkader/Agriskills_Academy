@@ -65,6 +65,22 @@ export const extraCourse11: ExtraCourse = {
           text: "Start with the simplest structure you can run well: a well-managed polytunnel beats a neglected glasshouse every time. Scale up only after the basics are routine.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Penn State Extension - High Tunnel Production",
+              url: "https://extension.psu.edu/high-tunnel-production/",
+              note: "Why covered growing pays: season extension, quality premiums, structure types and single- versus double-layer coverings.",
+            },
+            {
+              label: "eOrganic - Introduction to High Tunnels",
+              url: "https://eorganic.org/pages/18358/introduction-to-high-tunnels",
+              note: "The low-tech end of the protected-cropping spectrum - ventilation, covering and what a structure can and cannot control.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Under cover",
           passPercent: 70,
@@ -147,6 +163,17 @@ export const extraCourse11: ExtraCourse = {
           type: "note",
           tone: "warn",
           text: "Hot plus humid is the disease recipe. If condensation forms on the covering at dawn, yesterday's ventilation was not enough. Botrytis and powdery mildew both exploit this window.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "e-GRO - Electronic Grower Resources Online",
+              url: "https://www.e-gro.org/",
+              note: "Free alerts and articles from 20+ universities on greenhouse climate, humidity and crop response - sign up and read the archive.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -234,6 +261,22 @@ export const extraCourse11: ExtraCourse = {
           text: "Recirculating systems save 30-50% of water but concentrate pathogens and sodium over time. Run UV sterilization on the return line and replace the reservoir every 2-4 weeks in small systems.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Ohio CEA Center - Fertigation",
+              url: "https://ohceac.osu.edu/CEBPI-Fertigation",
+              note: "Fertilizer injectors, drip systems and the EC, pH and drain-volume checks that keep the feed on target.",
+            },
+            {
+              label: "Purdue Extension HO-251 - Commercial Greenhouse and Nursery Production",
+              url: "https://extension.purdue.edu/extmedia/HO/HO-251-W.pdf",
+              note: "Greenhouse production basics including the pH and EC tracking routine that prevents nutrient problems before they show.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Fertigation",
           passPercent: 70,
@@ -319,6 +362,22 @@ export const extraCourse11: ExtraCourse = {
           text: "Shade cloth rated by percentage of light blocked: 30% for heat-sensitive crops in peak summer, 50% for shade-loving species. Remove or retract shade in winter when every photon counts.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "MSU Floriculture - Daily light integral defined",
+              url: "https://www.canr.msu.edu/resources/daily_light_integral_defined",
+              note: "What DLI is, the 10-12 mol·m-2·d-1 target minimum inside a greenhouse, and why quality tracks average light.",
+            },
+            {
+              label: "MSU Floriculture - Increasing the daily light integral",
+              url: "https://www.canr.msu.edu/resources/increasing-dli",
+              note: "How to raise delivered light - glazing, cleaning, spacing and supplemental lighting - for darker-season crops.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Light",
           passPercent: 70,
@@ -400,6 +459,17 @@ export const extraCourse11: ExtraCourse = {
             "Act on the first hotspot immediately — do not wait for the whole house.",
             "Beneficials first; chemical sprays only when monitoring thresholds are exceeded.",
             "Screen all vents and quarantine new material before introduction.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "OSU Extension - IPM: Scouting and Monitoring for Pests in Commercial Greenhouses",
+              url: "https://extension.okstate.edu/fact-sheets/ipm-scouting-and-monitoring-for-pests-in-commercial-greenhouses",
+              note: "Sticky-trap placement, checking cadence and the record-keeping that turns a walk into a decision.",
+            },
           ],
         },
         {
@@ -494,6 +564,17 @@ export const extraCourse11: ExtraCourse = {
             "Check insect screens for dust buildup that blocks airflow.",
             "Calibrate temperature, humidity, and EC/pH sensors at least twice per season.",
             "Fix small leaks and structural damage immediately — they worsen under weather load.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "OSU Extension - High Tunnels",
+              url: "https://extension.okstate.edu/fact-sheets/high-tunnels",
+              note: "Structure types, siting and the seasonal maintenance routine that keeps the covering and frame sound.",
+            },
           ],
         },
         {

@@ -118,6 +118,61 @@ Update this file each time new resources are found or integrated.
 | M6 Record keeping & verification ✅ | — | [USDA AMS — Understanding Federal Pesticide Recordkeeping](https://www.ams.usda.gov/rules-regulations/pesticide-records/understanding) + [Pesticide Stewardship — Private Applicator Record Requirements](https://pesticidestewardship.org/records/private-applicator-requirements/) |
 | M7 Practical Calibration Challenges ✅ | — | [Sprayers 101](https://sprayers101.com/) + [Sprayers 101 on YouTube](https://www.youtube.com/channel/UCWCRd5BT1iLg8GRB9hmNd7g) |
 
+## Course 11 — Greenhouse & Protected Cropping (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Why grow under cover ✅ | — | [Penn State — High Tunnel Production](https://extension.psu.edu/high-tunnel-production/) + [eOrganic — Introduction to High Tunnels](https://eorganic.org/pages/18358/introduction-to-high-tunnels) |
+| M2 Temperature & humidity ✅ | — | [e-GRO — Electronic Grower Resources Online](https://www.e-gro.org/) — multi-university greenhouse alerts |
+| M3 Water & fertigation ✅ | — | [Ohio CEA Center — Fertigation](https://ohceac.osu.edu/CEBPI-Fertigation) + [Purdue HO-251-W — Commercial Greenhouse & Nursery Production](https://extension.purdue.edu/extmedia/HO/HO-251-W.pdf) |
+| M4 Light & season planning ✅ | — | [MSU Floriculture — Daily light integral defined](https://www.canr.msu.edu/resources/daily_light_integral_defined) + [MSU — Increasing the DLI](https://www.canr.msu.edu/resources/increasing-dli) |
+| M5 Pests & disease under cover ✅ | — | [OSU Extension — Greenhouse IPM: Scouting & Monitoring](https://extension.okstate.edu/fact-sheets/ipm-scouting-and-monitoring-for-pests-in-commercial-greenhouses) |
+| M6 Structures & maintenance ✅ | — | [OSU Extension — High Tunnels](https://extension.okstate.edu/fact-sheets/high-tunnels) |
+
+## Course 12 — Compost, Cover Crops & Building Soil Biology (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Why biology comes first ✅ | — | [NRCS — Soil Biology Primer](https://www.nrcs.usda.gov/resources/education-and-teaching-materials/soil-biology-primer) + [Ohioline ANR-0202 — Soil Health](https://ohioline.osu.edu/factsheet/anr-0202) |
+| M2 Making compost that works ✅ | — | [Cornell Composting](https://compost.css.cornell.edu/) + [Cornell — Science & Engineering of Composting](https://compost.css.cornell.edu/science.html) |
+| M3 Using compost well ✅ | — | [NC State — Compost Production & Use in Sustainable Farming](https://content.ces.ncsu.edu/compost-production-and-use-in-sustainable-farming-systems) + [OSU EM 9217 — Interpreting Compost Analyses](https://extension.oregonstate.edu/catalog/em-9217-interpreting-compost-analyses) |
+| M4 Choosing & planting cover crops ✅ | — | [Midwest Cover Crops Council — Selector Tool](https://www.midwestcovercrops.org/selector-tools/) + [SARE — Managing Cover Crops Profitably](https://www.sare.org/resources/managing-cover-crops-profitably-3rd-edition/) |
+| M5 The rotation effect ✅ | — | [Iowa State — Cover Crops Resources](https://www.extension.iastate.edu/Pages/eccrops/CoverCrops.html) |
+| M6 Measuring progress ✅ | — | [Cornell Soil Health Laboratory](https://soilhealthlab.cals.cornell.edu/) + [Cornell — CASH manual](https://soilhealth.cals.cornell.edu/manual/) |
+
+## Course 13 — Agribusiness Fundamentals (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 What agribusiness really is ✅ | — | [FAO — Developing Sustainable Food Value Chains: Guiding Principles](https://openknowledge.fao.org/handle/20.500.14283/i4284e) |
+| M2 The value chain ✅ | — | [FAO — VCA-Tool](https://www.fao.org/sustainable-food-value-chains/training-and-learning-center/details/en/c/327855/) + [FAO — Selecting Value Chains](https://openknowledge.fao.org/handle/20.500.14283/cb7623en) |
+| M3 Markets, customers & pricing ✅ | — | [AgMRC](https://www.agmrc.org/) + [USDA AMS — Market News](https://www.ams.usda.gov/market-news) |
+| M4 The farm as a business ✅ | — | [FINBIN — Farm Financial Database](https://finbin.umn.edu/) + [UMN Extension — Farm finance](https://extension.umn.edu/agriculture/farm-operations-and-systems/agricultural-business-management/farm-finance) |
+| M5 Risk & resilience ✅ | — | [USDA RMA](https://rma.usda.gov/) + [RMA — Tools & Reports](https://rma.usda.gov/tools-reports) |
+| M6 Growth, finance & partnerships ✅ | — | [USDA FSA — Beginning Farmers & Ranchers Loans](https://www.fsa.usda.gov/resources/beginning-farmers-and-ranchers-loans) + [FSA — Farm Operating Loans](https://www.fsa.usda.gov/resources/loans/farm-operating-loans) |
+
+## Course 14 — Business Model Canvas in Agriculture (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Why the canvas works ✅ | — | [Strategyzer — Business Model Canvas (official template)](https://www.strategyzer.com/library/the-business-model-canvas) |
+| M2 Customer segments & value propositions ✅ | — | [Strategyzer — Value Proposition Canvas](https://www.strategyzer.com/library/the-value-proposition-canvas) + [Strategyzer — value proposition explained](https://www.strategyzer.com/value-proposition) |
+| M3 Channels & customer relationships ✅ | — | [AgMRC — Direct Markets](https://www.agmrc.org/foodsystems/direct-markets) + [NCAT — Direct Marketing](https://www.ncat.org/publication/direct-marketing/) |
+| M4 Revenue streams & cost structure ✅ | — | [AgMRC — Value Added Agriculture](https://www.agmrc.org/value-added-agriculture) |
+| M5 Key resources, activities & partners ✅ | — | [Strategyzer — Business models: the toolkit](https://www.strategyzer.com/business-models-the-toolkit-to-design-a-disruptive-company) |
+| M6 Filling & validating your canvas ✅ | — | [Strategyzer — VPC: what customers really want](https://www.strategyzer.com/library/value-proposition-canvas-a-tool-to-understand-what-customers-really-want) |
+
+## Course 15 — Managing an Agriculture Project (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Projects versus operations ✅ | — | [PMI — What is a Project?](https://www.pmi.org/about/what-is-a-project) + [FAO — The FAO Project Cycle (course)](https://www.fao.org/in-action/fao-campus/training-activities/self-paced-courses/fao-project-cycle/en) |
+| M2 Scope, goals & success criteria ✅ | — | [PMI — What Is Project Management?](https://www.pmi.org/about/what-is-project-management) |
+| M3 Planning: time, budget & resources ✅ | — | [PMI — PMBOK Guide](https://www.pmi.org/standards/pmbok) |
+| M4 Executing & tracking ✅ | — | [FAO — Project Cycle Management Technical Guide](https://openknowledge.fao.org/handle/20.500.14283/ak211e) |
+| M5 Risk & change management ✅ | — | [PMI — Risk Management](https://www.pmi.org/learning/library/risk-management-9096) + [PMI — Risks vs. Issues](https://www.pmi.org/learning/library/risks-vs-issues-project-failure-2328) |
+| M6 Closing, handover & lessons ✅ | — | [PMI — Lessons Learned](https://www.pmi.org/learning/library/lessons-learned-next-level-Communicating-7991) + [PMI — Applying Lessons Learned](https://www.pmi.org/learning/library/applying-lessons-learned-implement-project-8344) |
+
 ---
 
 ## Parked resources (researched, best fit in later courses)
@@ -129,6 +184,12 @@ Update this file each time new resources are found or integrated.
 | [OpenET — etdata.org](https://etdata.org/) + [Open-ET GitHub org](https://github.com/Open-ET) | Course 7 (M5/M6) + later IoT/ET courses | Integrated ✅ — satellite ET vs applied records |
 | [Sprayers 101](https://sprayers101.com/) (articles + [YouTube](https://www.youtube.com/channel/UCWCRd5BT1iLg8GRB9hmNd7g)) | Course 10 + any sprayer/applicator course | Integrated ✅ — calibration, nozzles, drift |
 | [Crop Protection Network](https://cropprotectionnetwork.org/web-books/crop-scouting-basics-for-corn-and-soybean) | Course 6 (M1, M5) + pest courses 24, 28 | Integrated ✅ — scouting web book + threshold chapter |
+| [Cornell Composting](https://compost.css.cornell.edu/) + [Cornell Soil Health Lab](https://soilhealthlab.cals.cornell.edu/) | Course 12 (M2, M6) + later compost/soil-biology courses | Integrated ✅ — compost recipes + CASH measurement |
+| [Midwest Cover Crops Council](https://www.midwestcovercrops.org/selector-tools/) + [SARE Managing Cover Crops Profitably](https://www.sare.org/resources/managing-cover-crops-profitably-3rd-edition/) | Course 12 (M4) + later cover-crop/rotation courses | Integrated ✅ — selector tool + field handbook |
+| [FAO openknowledge value-chain & project-cycle guides](https://openknowledge.fao.org/) | Courses 13 (M1/M2) + 15 (M4) + any agribusiness/project course | Integrated ✅ — chain mapping + PCM technical guide |
+| [e-GRO](https://www.e-gro.org/) + [MSU Floriculture DLI](https://www.canr.msu.edu/resources/daily_light_integral_defined) | Course 11 (M2, M4) + later greenhouse/CEA courses 23, 46, 79 | Integrated ✅ — climate alerts + light planning |
+| [Strategyzer — BMC & VPC](https://www.strategyzer.com/library/the-business-model-canvas) | Course 14 + any canvas/business-model module | Integrated ✅ — official templates |
+| [PMI project pages](https://www.pmi.org/about/what-is-a-project) | Course 15 + any project-management module | Integrated ✅ — PMBOK, risk, lessons learned |
 | [1EdTech validator](https://github.com/1EdTech/digital-credentials-public-validator) | certificates/cert-templates work | Already used in Course 1 M6 |
 
 ## How to add resources

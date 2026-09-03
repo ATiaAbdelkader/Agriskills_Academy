@@ -70,6 +70,17 @@ export const extraCourse14: ExtraCourse = {
           text: "canvas --new --project smallholder-tomato\n[ok] right side (demand): 3 customer segments, 2 channels, 1 value prop\n[ok] left side (supply): 4 resources, 6 activities, 3 partners\n[warn] gap: no revenue model yet — pricing undefined\n[info] next step: interview 5 buyers before filling revenue block",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Strategyzer - Business Model Canvas (official template)",
+              url: "https://www.strategyzer.com/library/the-business-model-canvas",
+              note: "Download the original one-page canvas and the 9-block guide - the thinking tool behind this course.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Canvas basics",
           passPercent: 60,
@@ -162,6 +173,22 @@ export const extraCourse14: ExtraCourse = {
             "Use the value proposition canvas: pains, gains, and desired outcomes.",
             "Product-market fit means the buyer's need and your offer align perfectly.",
             "Start with one primary segment; expand after proving profitability.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Strategyzer - Value Proposition Canvas (official template)",
+              url: "https://www.strategyzer.com/library/the-value-proposition-canvas",
+              note: "The customer-profile side of the canvas: jobs, pains and gains matched to your offer.",
+            },
+            {
+              label: "Strategyzer - Value proposition explained",
+              url: "https://www.strategyzer.com/value-proposition",
+              note: "How to design value propositions that fit what customers actually need - before you price anything.",
+            },
           ],
         },
         {
@@ -260,6 +287,22 @@ export const extraCourse14: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "AgMRC - Direct Markets",
+              url: "https://www.agmrc.org/foodsystems/direct-markets",
+              note: "A guide to market stalls, CSAs and direct channels - reach and relationship models that work for farms.",
+            },
+            {
+              label: "NCAT - Direct Marketing",
+              url: "https://www.ncat.org/publication/direct-marketing/",
+              note: "Benefits and risks of selling direct - the channel and relationship trade-offs in one place.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Channels & relationships",
           passPercent: 60,
@@ -353,6 +396,17 @@ export const extraCourse14: ExtraCourse = {
           type: "note",
           tone: "warn",
           text: "The most dangerous cost mistake in agriculture is treating fixed costs as 'already paid' and only counting variable costs when pricing. If your fixed costs are $8,200 and you only count variable costs in your price, you are operating at a loss while thinking you are profitable.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "AgMRC - Value Added Agriculture",
+              url: "https://www.agmrc.org/value-added-agriculture",
+              note: "Premium revenue streams past the farm gate and the investment profile of value-added enterprises.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -454,6 +508,17 @@ export const extraCourse14: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Strategyzer - Business models: the toolkit",
+              url: "https://www.strategyzer.com/business-models-the-toolkit-to-design-a-disruptive-company",
+              note: "The infrastructure blocks - resources, activities and partners - and how they support the value proposition.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Resources & partners",
           passPercent: 60,
@@ -546,6 +611,17 @@ export const extraCourse14: ExtraCourse = {
             "Level 3: Pilot season — run the full model at small scale with real numbers.",
             "Most failed assumptions are on the customer side, not the production side.",
             "Update the canvas after each validation level — it is a living document.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Strategyzer - Value Proposition Canvas: what customers really want",
+              url: "https://www.strategyzer.com/library/value-proposition-canvas-a-tool-to-understand-what-customers-really-want",
+              note: "Interview and testing guidance for validating the riskiest assumption - that someone will actually pay.",
+            },
           ],
         },
         {

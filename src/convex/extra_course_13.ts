@@ -70,6 +70,17 @@ export const extraCourse13: ExtraCourse = {
           text: "agri-chain --overview\n[ok] upstream   input supply, credit, extension\n[ok] farm gate  production, harvesting, primary processing\n[ok] downstream storage, transport, processing, retail\n[ok] support    policy, finance, market info, insurance",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "FAO - Developing Sustainable Food Value Chains: Guiding Principles",
+              url: "https://openknowledge.fao.org/handle/20.500.14283/i4284e",
+              note: "The systems view of agribusiness: input supply, production, processing, distribution and retail as one chain.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Agribusiness basics",
           passPercent: 60,
@@ -161,6 +172,22 @@ export const extraCourse13: ExtraCourse = {
             "Identify 'value-add' opportunities — can you do more of the processing yourself?",
             "Understand buyer alternatives: they set your farm-gate price, not your costs.",
             "Re-map the chain annually — new technology and platforms shift the economics.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "FAO - Value Chain Analysis Tool (VCA-Tool)",
+              url: "https://www.fao.org/sustainable-food-value-chains/training-and-learning-center/details/en/c/327855/",
+              note: "Software and guidance for mapping a chain and testing where the margin really sits.",
+            },
+            {
+              label: "FAO - Selecting Value Chains for Sustainable Development",
+              url: "https://openknowledge.fao.org/handle/20.500.14283/cb7623en",
+              note: "Step-by-step method for comparing chains and choosing where to invest.",
+            },
           ],
         },
         {
@@ -259,6 +286,22 @@ export const extraCourse13: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "AgMRC - Agricultural Marketing Resource Center",
+              url: "https://www.agmrc.org/",
+              note: "Commodity dashboards, market reports and pricing tools for independent producers.",
+            },
+            {
+              label: "USDA AMS - Market News",
+              url: "https://www.ams.usda.gov/market-news",
+              note: "Free daily price and sales reports for livestock, grain and specialty crops - the market's own record.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Markets & pricing",
           passPercent: 60,
@@ -351,6 +394,22 @@ export const extraCourse13: ExtraCourse = {
             "Fixed costs are shared across enterprises; allocate them honestly.",
             "Revisit the budget every season with real numbers, not estimates.",
             "The contribution margin shows what each hectare actually contributes to profit.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "FINBIN - Farm Financial Database",
+              url: "https://finbin.umn.edu/",
+              note: "Benchmark whole-farm and enterprise financials against thousands of real operations.",
+            },
+            {
+              label: "UMN Extension - Farm finance",
+              url: "https://extension.umn.edu/agriculture/farm-operations-and-systems/agricultural-business-management/farm-finance",
+              note: "Balance sheets, income statements and the financial measures behind enterprise budgets.",
+            },
           ],
         },
         {
@@ -449,6 +508,22 @@ export const extraCourse13: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA RMA - Risk Management Agency",
+              url: "https://rma.usda.gov/",
+              note: "How crop insurance works, policy fact sheets and managing farm risk - the federal safety net explained.",
+            },
+            {
+              label: "USDA RMA - Tools & Reports",
+              url: "https://rma.usda.gov/tools-reports",
+              note: "Cost estimators and decision tools to compare coverage before you commit.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Risk management",
           passPercent: 60,
@@ -541,6 +616,22 @@ export const extraCourse13: ExtraCourse = {
             "A cooperative can unlock volume discounts, shared infrastructure, and better buyer access.",
             "Say no to expansion that the enterprise budget does not support.",
             "Maintain financial records — they are your passport to formal financing.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA FSA - Beginning Farmers and Ranchers Loans",
+              url: "https://www.fsa.usda.gov/resources/beginning-farmers-and-ranchers-loans",
+              note: "Direct and guaranteed loans sized for operators starting or expanding - down-payment help included.",
+            },
+            {
+              label: "USDA FSA - Farm Operating Loans",
+              url: "https://www.fsa.usda.gov/resources/loans/farm-operating-loans",
+              note: "Seasonal operating credit: what it covers and how to apply when commercial credit is out of reach.",
+            },
           ],
         },
         {

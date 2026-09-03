@@ -65,6 +65,22 @@ export const extraCourse12: ExtraCourse = {
           text: "Earthworm casts are 5× richer in plant-available nitrogen than surrounding soil. A healthy population moves 20-40 tonnes of soil per hectare annually — free tillage, free mixing, free drainage.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA NRCS - Soil Biology Primer",
+              url: "https://www.nrcs.usda.gov/resources/education-and-teaching-materials/soil-biology-primer",
+              note: "The living component of soil explained: the food web, bacteria, fungi and how they build structure and recycle nutrients.",
+            },
+            {
+              label: "Ohioline - Soil Health (ANR-0202)",
+              url: "https://ohioline.osu.edu/factsheet/anr-0202",
+              note: "How physical, chemical and biological properties work together - and why managing the biology manages the chemistry.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Biology first",
           passPercent: 70,
@@ -154,6 +170,22 @@ export const extraCourse12: ExtraCourse = {
           text: "compost batch --pile-3\n[ok] mix        grass 40% + straw 30% + card 20% + food 10%\n[ok] c:n ratio  ≈27:1 (target 25–30:1)\n[ok] moisture    squeeze test — damp, not dripping\n[ok] temp        62°C day-3 · thermophilic confirmed\n[warn] turn when temp drops below 45°C",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Cornell Composting",
+              url: "https://compost.css.cornell.edu/",
+              note: "The classic composting reference: recipes, C:N balance, moisture, turning and troubleshooting a stalled pile.",
+            },
+            {
+              label: "Cornell - The Science and Engineering of Composting",
+              url: "https://compost.css.cornell.edu/science.html",
+              note: "The microbiology and engineering behind the 25-30:1 recipe - why a wrung-out-sponge pile works.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Making compost",
           passPercent: 70,
@@ -238,6 +270,22 @@ export const extraCourse12: ExtraCourse = {
           text: "A simple quality check: crumble the compost in your hand. Good compost holds shape briefly then breaks apart, smells earthy (like forest floor), and has no recognizable feedstock fragments. If you can still identify the straw or food scraps, it is not finished.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "NC State Extension - Compost Production and Use in Sustainable Farming Systems",
+              url: "https://content.ces.ncsu.edu/compost-production-and-use-in-sustainable-farming-systems",
+              note: "Agronomic rates and what compost actually delivers - a 1-ton-per-acre application provides only a few pounds of first-year N.",
+            },
+            {
+              label: "OSU Extension EM 9217 - Interpreting Compost Analyses",
+              url: "https://extension.oregonstate.edu/catalog/em-9217-interpreting-compost-analyses",
+              note: "Reading a lab report before you spread: nutrients, salts and stability - and how they set your rate.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Using compost",
           passPercent: 70,
@@ -320,6 +368,22 @@ export const extraCourse12: ExtraCourse = {
             "Seed mixes at 60-70% of individual species rates to avoid competition.",
             "Plant early enough to establish before frost — late planting produces minimal biomass.",
             "Tillage radish winterkills in severe climates — free termination.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Midwest Cover Crops Council - Cover Crop Selector Tool",
+              url: "https://www.midwestcovercrops.org/selector-tools/",
+              note: "Pick the right species for your goal, region and rotation with this free interactive selector.",
+            },
+            {
+              label: "SARE - Managing Cover Crops Profitably",
+              url: "https://www.sare.org/resources/managing-cover-crops-profitably-3rd-edition/",
+              note: "The standard field handbook: species-by-species planting, termination and expected benefits.",
+            },
           ],
         },
         {
@@ -417,6 +481,17 @@ export const extraCourse12: ExtraCourse = {
           text: "Even simple two-crop rotations (corn-soybean) outperform continuous monoculture on every metric: yield, disease pressure, input costs, and soil organic matter. If complex rotations feel overwhelming, start with just one change.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Iowa State Extension - Cover Crops Resources",
+              url: "https://www.extension.iastate.edu/Pages/eccrops/CoverCrops.html",
+              note: "Rotation planning guides and the downloadable Managing Cover Crops Profitably text for sequencing crops and species.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Rotation",
           passPercent: 70,
@@ -499,6 +574,22 @@ export const extraCourse12: ExtraCourse = {
           type: "note",
           tone: "info",
           text: "The Haney Soil Health Test (available from some commercial labs) goes beyond standard NPK panels — it measures soil respiration (CO2 burst), water-extractable organic carbon and nitrogen, and calculates a health score. Useful for tracking biological trends when budget allows.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Cornell Soil Health Laboratory",
+              url: "https://soilhealthlab.cals.cornell.edu/",
+              note: "The Comprehensive Assessment of Soil Health - lab tests that score the biological and physical traits you are building.",
+            },
+            {
+              label: "Cornell - Comprehensive Assessment of Soil Health manual",
+              url: "https://soilhealth.cals.cornell.edu/manual/",
+              note: "The standard manual: what each indicator measures and how to interpret your score over time.",
+            },
+          ],
         },
         {
           type: "quiz",

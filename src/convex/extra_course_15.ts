@@ -70,6 +70,22 @@ export const extraCourse15: ExtraCourse = {
           text: "classify --task\n[ok] planting season          → operation (repeats annually)\n[ok] build packhouse          → project (start, end, deliverable)\n[ok] weekly irrigation check  → operation (routine)\n[ok] install drip system      → project (fixed scope, deadline)\n[warn] organic certification   → project (with ongoing operation after)",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "PMI - What is a Project?",
+              url: "https://www.pmi.org/about/what-is-a-project",
+              note: "The definition that separates a temporary project from ongoing operations - with examples and the project lifecycle.",
+            },
+            {
+              label: "FAO - The FAO Project Cycle (self-paced course)",
+              url: "https://www.fao.org/in-action/fao-campus/training-activities/self-paced-courses/fao-project-cycle/en",
+              note: "Free FAO course on the phases of an agricultural development project - identification to evaluation.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Project vs operation",
           passPercent: 60,
@@ -162,6 +178,17 @@ export const extraCourse15: ExtraCourse = {
             "Success criteria must be SMART: Specific, Measurable, Achievable, Relevant, Time-bound.",
             "Quantify everything: hectares, tonnes, days, dollars.",
             "Get the scope signed off by all stakeholders before work begins.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "PMI - What Is Project Management?",
+              url: "https://www.pmi.org/about/what-is-project-management",
+              note: "How goals, scope and success criteria are turned into requirements, plans and deliverables.",
+            },
           ],
         },
         {
@@ -260,6 +287,17 @@ export const extraCourse15: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "PMI - PMBOK Guide",
+              url: "https://www.pmi.org/standards/pmbok",
+              note: "The global standard for planning: work breakdown, sequencing, estimating and baselining.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Planning",
           passPercent: 60,
@@ -352,6 +390,17 @@ export const extraCourse15: ExtraCourse = {
             "Escalate red signals immediately — do not wait for the next meeting.",
             "Catch quality failures early: a $20 fix at the walk becomes $2,000 at commissioning.",
             "Update the plan when reality differs — and tell the owner every time.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "FAO - Project Cycle Management Technical Guide",
+              url: "https://openknowledge.fao.org/handle/20.500.14283/ak211e",
+              note: "Monitoring and evaluation in the project cycle - the practical guide for agriculture and development projects.",
+            },
           ],
         },
         {
@@ -450,6 +499,22 @@ export const extraCourse15: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "PMI - Risk Management",
+              url: "https://www.pmi.org/learning/library/risk-management-9096",
+              note: "Identifying, scoring and responding to project risks - from the source that defined the discipline.",
+            },
+            {
+              label: "PMI - Risks vs. Issues",
+              url: "https://www.pmi.org/learning/library/risks-vs-issues-project-failure-2328",
+              note: "The difference between a risk you planned for and an issue you must manage now - and how projects fail without both.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Risk & change",
           passPercent: 60,
@@ -542,6 +607,22 @@ export const extraCourse15: ExtraCourse = {
             "Provide as-built drawings, manuals, warranties, and a maintenance schedule.",
             "Capture lessons within two weeks — ask: what went well, what went wrong, what surprised us?",
             "Archive the plan, the budget, and the change log for the next project.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "PMI - Lessons Learned",
+              url: "https://www.pmi.org/learning/library/lessons-learned-next-level-Communicating-7991",
+              note: "How to capture lessons from a finished project and make the next one cheaper.",
+            },
+            {
+              label: "PMI - Applying Lessons Learned",
+              url: "https://www.pmi.org/learning/library/applying-lessons-learned-implement-project-8344",
+              note: "Turning documented lessons into actual changes - closing the loop after handover.",
+            },
           ],
         },
         {
