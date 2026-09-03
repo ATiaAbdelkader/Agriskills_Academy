@@ -30,6 +30,12 @@ export const extraCourse29: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Genetics & Biotechnology",
+      objectives: [
+        "Remember — recall the four eras of agricultural genetics and their key discoveries.",
+        "Understand — explain the difference between traditional breeding, genetic engineering, and gene editing.",
+        "Apply — compare the time, cost, and regulation of the three modification routes for a crop.",
+        "Analyze — trace how a change in DNA becomes a change in trait through the central dogma.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -118,6 +124,12 @@ export const extraCourse29: ExtraCourse = {
     },
     {
       title: "GMO Crops: Development & Science",
+      objectives: [
+        "Remember — list the stages of the GMO development pipeline.",
+        "Understand — explain the mechanism behind Bt safety and the function of each major trait class.",
+        "Apply — match a commercial GMO trait to the problem it solves.",
+        "Analyze — estimate why a single trait costs $100M+ and what that means for crop choice.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -206,6 +218,12 @@ export const extraCourse29: ExtraCourse = {
     },
     {
       title: "Benefits and Risks of GMO Technology",
+      objectives: [
+        "Remember — recall the quantified environmental and economic benefits of GMO cultivation.",
+        "Understand — explain each legitimate concern: resistant weeds, consolidation, patents, and gene flow.",
+        "Apply — weigh benefits and risks for a specific crop and region.",
+        "Evaluate — judge a GMO claim against the evidence behind it.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -294,6 +312,12 @@ export const extraCourse29: ExtraCourse = {
     },
     {
       title: "Gene Editing & CRISPR Technology",
+      objectives: [
+        "Remember — describe how CRISPR-Cas9 works step by step.",
+        "Understand — explain why gene editing differs from transgenesis in cost and regulation.",
+        "Apply — compare how different countries classify the same gene-edited crop.",
+        "Analyze — decide when a gene knockout rather than an insertion is the right approach.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -382,6 +406,12 @@ export const extraCourse29: ExtraCourse = {
     },
     {
       title: "Future of Agricultural Biotechnology",
+      objectives: [
+        "Remember — name the emerging biotechnologies reshaping agriculture.",
+        "Understand — explain the mechanism and potential of engineered nitrogen fixation in cereals.",
+        "Apply — assess which emerging technology matters most for a given farming challenge.",
+        "Evaluate — debate the ethics and governance questions raised by gene drives.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -463,6 +493,95 @@ export const extraCourse29: ExtraCourse = {
                 "Growing rice in desert climates",
               ],
               answerIndex: 1,
+            },
+          ],
+        },
+      ],
+    },
+    {
+      title: "Biotech on the Farm: Regulation, Labeling & Adoption Decisions",
+      objectives: [
+        "Remember — recall the regulatory bodies and approval steps a biotech crop faces in major markets.",
+        "Understand — explain how labeling thresholds and segregation affect market access.",
+        "Apply — run an adoption decision covering legality, market access, cost, refuge, and contracts.",
+        "Evaluate — judge when a biotech or gene-edited variety is the right choice for a farm.",
+      ],
+      content: [
+        {
+          type: "paragraph",
+          text: "Regulatory routes differ sharply by country and by technology. In the United States, three agencies share oversight: USDA-APHIS regulates field trials and environmental release, EPA regulates pesticidal traits (such as Bt) and sets refuge requirements, and FDA handles food and feed safety. The European Union applies a single strict regime: every GMO must pass an EFSA risk assessment and receive Commission authorisation, valid for 10 years and renewable, with mandatory labeling for food containing more than 0.9% approved GMO ingredients. Japan, Brazil, Argentina, and Australia each authorise specific events through their own systems. The practical consequence for a farmer is that a trait approved in one market may be unapproved in another — variety choice must follow the destination market, not just agronomy.",
+        },
+        {
+          type: "paragraph",
+          text: "Labeling and segregation define market access. Non-GMO and organic buyers require documented separation through identity-preservation (IP) contracts that specify testing, tolerance levels, and audit trails. Organic standards prohibit GMO seed entirely and require growers to show measures that prevent contamination: buffers, dedicated or cleaned equipment, and harvest records. A farmer supplying a premium non-GMO chain therefore forgoes GM traits completely, and the premium must exceed the yield or cost advantage the GM variety would bring. Meanwhile, conventional commodity buyers rarely care which event is planted as long as it is approved for their market — which is why commodity-scale farms and export-oriented growers face very different decisions.",
+        },
+        {
+          type: "paragraph",
+          text: "The adoption decision reduces to numbers plus obligations. Five questions decide it: (1) Legality — is the event approved in every market you actually sell to? (2) Fit — does the trait solve a real pest or weed problem on your farm, not a theoretical one? (3) Cost — does the seed premium plus technology fee pay back through yield gain, input savings, or labour saved? (4) Stewardship — can you plant and manage the required refuge and record-keeping? (5) Market — will any buyer reject the crop, and is the rejection risk priced in? Only when all five pass does the agronomic benefit survive contact with the market.",
+        },
+        {
+          type: "note",
+          tone: "warn",
+          text: "Refuge compliance is not optional — it is a legal stewardship condition of Bt seed. Skipping or under-planting the refuge accelerates resistance in target pests, which can invalidate the technology for every farmer in the region. Consequences include loss of access to the seed and, in some jurisdictions, regulatory penalties.",
+        },
+        {
+          type: "code",
+          text: "Adoption Decision Checklist:\n--------------------------------\n[1 legal]    Is the event approved in EVERY market you sell to?\n[2 fit]      Does the trait solve a real pest/weed problem here?\n[3 cost]     Seed premium + tech fee vs yield gain + input savings\n[4 refuge]   Can you plant and manage the required refuge?\n[5 market]   Will any buyer reject the crop (organic / non-GMO)?\n[6 records]  Can you keep the stewardship and segregation logs?\n\nIf ANY box is NO, stop and re-evaluate before buying seed.\n\nReference: EU labeling threshold = 0.9%\nBt cotton refuge (US bollworm regions) = 20% non-Bt",
+        },
+        {
+          type: "list",
+          items: [
+            "US oversight is split: USDA-APHIS (release), EPA (Bt traits and refuge), FDA (food and feed).",
+            "The EU requires EFSA risk assessment plus Commission authorisation, with 0.9% labeling threshold.",
+            "Organic and identity-preserved chains require documented segregation, not just seed choice.",
+            "A premium non-GMO channel must pay more than the GM variety's agronomic advantage.",
+            "Refuge planting is a legal stewardship duty that protects the technology for everyone.",
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Regulation and adoption",
+          passPercent: 60,
+          questions: [
+            {
+              question: "In the EU, food containing more than what share of approved GMO ingredients must be labeled?",
+              options: [
+                "0.9%",
+                "5%",
+                "10%",
+                "Any trace amount",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "Which US agency regulates Bt pesticidal traits and sets refuge requirements?",
+              options: [
+                "USDA-APHIS",
+                "EPA",
+                "FDA",
+                "FTC",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why would a farmer plant non-GMO seed even when the GM variety yields more?",
+              options: [
+                "Non-GMO seed is always cheaper",
+                "GM seed is illegal in their state",
+                "A premium non-GMO or organic channel pays more than the GM variety's yield advantage",
+                "Non-GMO varieties always taste better",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "What is the purpose of planting a non-Bt refuge alongside Bt crops?",
+              options: [
+                "To provide extra harvestable acres",
+                "To harbour beneficial insects",
+                "To comply with crop rotation rules",
+                "To delay pest resistance by maintaining susceptible insects that dilute resistant genes",
+              ],
+              answerIndex: 3,
             },
           ],
         },

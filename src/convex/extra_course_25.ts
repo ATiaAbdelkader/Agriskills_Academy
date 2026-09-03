@@ -31,6 +31,12 @@ export const extraCourse25: ExtraCourse = {
   modules: [
     {
       title: "History & Philosophy of Organic Agriculture",
+      objectives: [
+        "Remember — trace the origins and principles of organic agriculture.",
+        "Understand — explain how organic standards differ from conventional practice.",
+        "Apply — identify which practices are allowed, prohibited, or conditional.",
+        "Evaluate — judge what organic certification does and does not guarantee.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -120,6 +126,12 @@ export const extraCourse25: ExtraCourse = {
     },
     {
       title: "Organic Soil Fertility Management",
+      objectives: [
+        "Remember — list the approved organic fertility inputs.",
+        "Understand — explain how organic systems build fertility through soil biology.",
+        "Apply — plan a fertility program from compost, manures, and cover crops.",
+        "Analyze — troubleshoot nutrient shortages without using synthetic nitrogen.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -209,6 +221,12 @@ export const extraCourse25: ExtraCourse = {
     },
     {
       title: "Organic Seed Selection & Saving",
+      objectives: [
+        "Remember — state the organic seed rules and their exceptions.",
+        "Understand — explain why variety choice and seed health matter in organic systems.",
+        "Apply — select untreated, adapted seed and save seed correctly.",
+        "Create — design a seed-saving plan for an open-pollinated crop.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -298,6 +316,12 @@ export const extraCourse25: ExtraCourse = {
     },
     {
       title: "Organic Pest & Disease Management",
+      objectives: [
+        "Remember — list the approved organic pest and disease tools.",
+        "Understand — explain the prevention-first logic of organic protection.",
+        "Apply — select organic controls from monitoring data and thresholds.",
+        "Evaluate — judge which organic tools work at commercial scale.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -387,6 +411,12 @@ export const extraCourse25: ExtraCourse = {
     },
     {
       title: "Organic Marketing & Premium Pricing",
+      objectives: [
+        "Remember — describe the organic market channels and the premiums they pay.",
+        "Understand — explain what drives the size and stability of organic premiums.",
+        "Apply — estimate the premium needed to cover organic production cost increases.",
+        "Evaluate — judge whether organic conversion pays on a given farm.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -476,6 +506,12 @@ export const extraCourse25: ExtraCourse = {
     },
     {
       title: "Organic Certification Process",
+      objectives: [
+        "Remember — outline the certification steps and timeline.",
+        "Understand — explain the role of the organic system plan and its records.",
+        "Apply — prepare the records and plan required for a certification audit.",
+        "Create — build a transition-to-certification checklist for the farm.",
+      ],
       content: [
         {
           type: "paragraph",

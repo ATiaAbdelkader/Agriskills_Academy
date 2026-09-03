@@ -25,6 +25,12 @@ export const extraCourse22: ExtraCourse = {
   modules: [
     {
       title: "Water harvesting fundamentals",
+      objectives: [
+        "Remember — define water harvesting and name its main techniques.",
+        "Understand — explain how rainfall, catchment area, and storage interact.",
+        "Apply — estimate the harvestable water from a roof or field catchment.",
+        "Evaluate — judge whether a harvesting system fits a site’s rainfall pattern.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -114,6 +120,12 @@ export const extraCourse22: ExtraCourse = {
     },
     {
       title: "Tank and dam construction",
+      objectives: [
+        "Remember — list the main storage options: tank, pond, dam, and subsurface.",
+        "Understand — explain how soil type and site selection set dam feasibility.",
+        "Apply — size a storage to a farm’s dry-season demand.",
+        "Analyze — identify seepage and evaporation losses and how to reduce them.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -203,6 +215,12 @@ export const extraCourse22: ExtraCourse = {
     },
     {
       title: "Drip irrigation design and installation",
+      objectives: [
+        "Remember — list the parts of a drip system from source to emitter.",
+        "Understand — explain how pressure, filtration, and emitter spacing decide uniformity.",
+        "Apply — design a drip layout for a block of crops and install it correctly.",
+        "Evaluate — interpret pressure and flow checks to judge system performance.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -292,6 +310,12 @@ export const extraCourse22: ExtraCourse = {
     },
     {
       title: "Sprinkler and micro-sprinkler systems",
+      objectives: [
+        "Remember — compare sprinkler and micro-sprinkler characteristics.",
+        "Understand — explain how droplet size, pressure, and spacing affect uniformity and losses.",
+        "Apply — select sprinkler spacing and operating pressure for a field and crop.",
+        "Analyze — diagnose poor distribution patterns and their causes.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -381,6 +405,12 @@ export const extraCourse22: ExtraCourse = {
     },
     {
       title: "Scheduling and water efficiency",
+      objectives: [
+        "Remember — state the methods used to decide when and how much to irrigate.",
+        "Understand — explain how soil moisture, crop stage, and weather set the schedule.",
+        "Apply — build a weekly irrigation schedule using soil moisture or a water budget.",
+        "Evaluate — compare irrigation efficiency measures and find where water is wasted.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -470,6 +500,12 @@ export const extraCourse22: ExtraCourse = {
     },
     {
       title: "Greywater recycling and water conservation",
+      objectives: [
+        "Remember — define greywater and its safe uses.",
+        "Understand — explain the health and soil risks of using untreated greywater.",
+        "Apply — design a simple greywater system for non-food crops.",
+        "Evaluate — judge when greywater recycling is worth its cost and care.",
+      ],
       content: [
         {
           type: "paragraph",

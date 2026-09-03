@@ -32,6 +32,12 @@ export const extraCourse24: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Plant Pathology",
+      objectives: [
+        "Remember — define plant pathology and name the main pathogen groups.",
+        "Understand — explain the disease triangle: host, pathogen, and environment.",
+        "Apply — use the disease triangle to predict when a disease is likely to strike.",
+        "Analyze — classify a disease by its causal group from symptoms and signs.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -121,6 +127,12 @@ export const extraCourse24: ExtraCourse = {
     },
     {
       title: "Visual Disease Diagnosis",
+      objectives: [
+        "Remember — list the observation steps in a field diagnosis.",
+        "Understand — explain why symptoms alone can mislead.",
+        "Apply — follow a diagnosis key from symptom to likely cause.",
+        "Evaluate — judge when a diagnosis needs laboratory confirmation.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -210,6 +222,12 @@ export const extraCourse24: ExtraCourse = {
     },
     {
       title: "Fungal Diseases: Identification & Control",
+      objectives: [
+        "Remember — name common fungal diseases and the signs they produce.",
+        "Understand — explain why humidity and leaf wetness drive fungal epidemics.",
+        "Apply — use cultural controls such as spacing, airflow, and rotation to reduce fungal pressure.",
+        "Analyze — compare fungicide timing options for a specific disease cycle.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -299,6 +317,12 @@ export const extraCourse24: ExtraCourse = {
     },
     {
       title: "Bacterial & Viral Diseases",
+      objectives: [
+        "Remember — distinguish bacterial from viral disease symptoms.",
+        "Understand — explain how these pathogens spread through water, insects, and tools.",
+        "Apply — apply sanitation and vector-control measures against them.",
+        "Evaluate — judge when roguing and removal beat trying to treat a crop.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -388,6 +412,12 @@ export const extraCourse24: ExtraCourse = {
     },
     {
       title: "Integrated Pest Management (IPM)",
+      objectives: [
+        "Remember — state the IPM decision levels: monitoring, thresholds, and action.",
+        "Understand — explain why prevention and monitoring precede any treatment.",
+        "Apply — build an IPM plan for a crop and its main diseases.",
+        "Create — design a season-long disease management calendar.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -477,6 +507,12 @@ export const extraCourse24: ExtraCourse = {
     },
     {
       title: "Disease-Resistant Variety Selection",
+      objectives: [
+        "Remember — explain what resistance ratings on a seed label mean.",
+        "Understand — distinguish resistance, tolerance, and immunity.",
+        "Apply — select resistant varieties for the diseases present on a farm.",
+        "Evaluate — judge how resistance fits with rotations and other controls.",
+      ],
       content: [
         {
           type: "paragraph",

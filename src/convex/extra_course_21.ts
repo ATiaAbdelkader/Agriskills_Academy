@@ -25,6 +25,12 @@ export const extraCourse21: ExtraCourse = {
   modules: [
     {
       title: "Right-sizing equipment to your farm",
+      objectives: [
+        "Remember — list the key factors that determine the right equipment size for a farm.",
+        "Understand — explain how field size, timeliness windows, and budget interact in machine choice.",
+        "Apply — estimate annual usage and cost per hour for a machine at a given farm size.",
+        "Evaluate — judge whether to buy, hire, or share a machine using real utilisation numbers.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -114,6 +120,12 @@ export const extraCourse21: ExtraCourse = {
     },
     {
       title: "Hand tools and manual equipment",
+      objectives: [
+        "Remember — name the essential hand tools for small-scale production.",
+        "Understand — explain how tool quality and ergonomics affect output and injury risk.",
+        "Apply — select the right tool for a task and maintain it correctly.",
+        "Evaluate — compare hand labour versus mechanisation costs for a given task.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -203,6 +215,12 @@ export const extraCourse21: ExtraCourse = {
     },
     {
       title: "Two-wheel tractors and walk-behind equipment",
+      objectives: [
+        "Remember — state the capabilities and limits of two-wheel tractors.",
+        "Understand — explain why power, gearing, and attachments decide what a walk-behind machine can do.",
+        "Apply — match an implement to a two-wheel tractor for a specific operation.",
+        "Analyze — estimate the working width and speed needed to finish a job within its weather window.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -292,6 +310,12 @@ export const extraCourse21: ExtraCourse = {
     },
     {
       title: "Compact tractors and PTO implements",
+      objectives: [
+        "Remember — list the key specifications to compare when choosing a compact tractor.",
+        "Understand — explain how PTO power, hydraulics, and three-point lift set implement options.",
+        "Apply — match PTO implements to a tractor’s rated horsepower.",
+        "Evaluate — judge whether a compact tractor earns its cost on a given farm.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -381,6 +405,12 @@ export const extraCourse21: ExtraCourse = {
     },
     {
       title: "Equipment maintenance and safety",
+      objectives: [
+        "Remember — list the daily and seasonal maintenance tasks for common machines.",
+        "Understand — explain how skipped maintenance escalates into breakdowns and injuries.",
+        "Apply — run a pre-start check and log maintenance for a machine.",
+        "Create — design a maintenance and safety calendar for the farm’s equipment fleet.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -470,6 +500,12 @@ export const extraCourse21: ExtraCourse = {
     },
     {
       title: "Emerging technology: drones and precision tools",
+      objectives: [
+        "Remember — name the emerging precision tools available to small farms.",
+        "Understand — explain what each tool measures and which decisions it supports.",
+        "Apply — compare the cost and benefit of a drone or sensor system for a real farm.",
+        "Evaluate — judge which emerging technology pays back first at small scale.",
+      ],
       content: [
         {
           type: "paragraph",

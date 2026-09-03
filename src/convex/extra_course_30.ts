@@ -29,6 +29,12 @@ export const extraCourse30: ExtraCourse = {
   modules: [
     {
       title: "Introduction to IoT in Agriculture",
+      objectives: [
+        "Remember — define IoT and name its parts: sensor, gateway, cloud, and dashboard.",
+        "Understand — explain how IoT data improves soil and irrigation decisions.",
+        "Apply — sketch an IoT loop that answers a farm question such as when to irrigate.",
+        "Evaluate — judge which farm problems justify an IoT investment.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -117,6 +123,12 @@ export const extraCourse30: ExtraCourse = {
     },
     {
       title: "Soil Sensor Types & Measurements",
+      objectives: [
+        "Remember — list the soil properties sensors measure: moisture, EC, temperature, and nutrients.",
+        "Understand — explain the measurement principle behind each sensor and its limits.",
+        "Apply — choose a sensor for a specific question and soil type.",
+        "Analyze — interpret sensor readings against soil reality and spot errors.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -205,6 +217,12 @@ export const extraCourse30: ExtraCourse = {
     },
     {
       title: "Modbus Communication Protocol",
+      objectives: [
+        "Remember — state what Modbus is and name its two main variants.",
+        "Understand — explain how registers and addresses carry sensor data.",
+        "Apply — wire and address a Modbus sensor chain to a data logger.",
+        "Analyze — troubleshoot a sensor that returns no data or bad values.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -293,6 +311,12 @@ export const extraCourse30: ExtraCourse = {
     },
     {
       title: "Data Acquisition & Storage Pipelines",
+      objectives: [
+        "Remember — list the stages from sensor reading to stored data.",
+        "Understand — explain why timestamps, calibration, and redundancy matter.",
+        "Apply — set a logging interval and storage design that fit the question being asked.",
+        "Evaluate — judge data quality and decide what is safe to act on.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -381,6 +405,12 @@ export const extraCourse30: ExtraCourse = {
     },
     {
       title: "Real-Time Dashboards & Visualization",
+      objectives: [
+        "Remember — list the elements of an effective farm dashboard.",
+        "Understand — explain how visualization turns readings into alarms and decisions.",
+        "Apply — build a simple dashboard with thresholds and alerts.",
+        "Evaluate — judge which alerts deserve attention versus noise.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -469,6 +499,12 @@ export const extraCourse30: ExtraCourse = {
     },
     {
       title: "Deploying Field Sensor Networks",
+      objectives: [
+        "Remember — list the practical steps of a field sensor deployment.",
+        "Understand — explain how power, connectivity, and protection decide reliability.",
+        "Apply — deploy a small network covering placement, power, enclosures, and testing.",
+        "Create — design a deployment plan for a farm with a connectivity map.",
+      ],
       content: [
         {
           type: "paragraph",

@@ -30,6 +30,12 @@ export const extraCourse26: ExtraCourse = {
   modules: [
     {
       title: "Introduction to Smart Farming",
+      objectives: [
+        "Remember — define smart farming and name its core technologies.",
+        "Understand — explain how data flows from sensor to decision.",
+        "Apply — map a smart-farming stack onto a real farm operation.",
+        "Evaluate — judge which farm decisions benefit most from data.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -119,6 +125,12 @@ export const extraCourse26: ExtraCourse = {
     },
     {
       title: "IoT Sensors & Data Collection",
+      objectives: [
+        "Remember — list the main sensor types used on farms.",
+        "Understand — explain what each sensor measures and where its accuracy limits are.",
+        "Apply — place and maintain sensors to get trustworthy data.",
+        "Analyze — spot bad sensor readings and decide whether to trust them.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -208,6 +220,12 @@ export const extraCourse26: ExtraCourse = {
     },
     {
       title: "GPS Technology & Auto-Steer Systems",
+      objectives: [
+        "Remember — explain the GPS accuracy levels from recreational to RTK.",
+        "Understand — explain how auto-steer reduces overlap and compaction.",
+        "Apply — configure guidance for a field operation with correct passes.",
+        "Evaluate — compare GPS upgrade costs against measured input savings.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -297,6 +315,12 @@ export const extraCourse26: ExtraCourse = {
     },
     {
       title: "Drone Technology in Agriculture",
+      objectives: [
+        "Remember — list the farm uses of drones: mapping, scouting, and spraying.",
+        "Understand — explain how drone imagery becomes actionable maps.",
+        "Apply — plan a drone survey and interpret a vegetation index map.",
+        "Evaluate — judge when drones pay versus satellite imagery or ground scouting.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -386,6 +410,12 @@ export const extraCourse26: ExtraCourse = {
     },
     {
       title: "Data Analytics & Decision Support",
+      objectives: [
+        "Remember — distinguish data, information, and decision.",
+        "Understand — explain how yield, soil, and weather layers combine into advice.",
+        "Apply — build a simple analysis such as a zone comparison from farm data.",
+        "Create — design one data-driven decision workflow for the farm.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -475,6 +505,12 @@ export const extraCourse26: ExtraCourse = {
     },
     {
       title: "Sustainable Technology Implementation",
+      objectives: [
+        "Remember — list the practical steps to adopting farm technology.",
+        "Understand — explain why people and process decide technology success.",
+        "Apply — run a pilot, measure results, and scale a technology.",
+        "Evaluate — judge a technology investment by its payback rather than its hype.",
+      ],
       content: [
         {
           type: "paragraph",

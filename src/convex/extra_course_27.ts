@@ -30,6 +30,12 @@ export const extraCourse27: ExtraCourse = {
   modules: [
     {
       title: "Seed Biology & Germination Science",
+      objectives: [
+        "Remember — describe the parts of a seed and the stages of germination.",
+        "Understand — explain the conditions that trigger or block germination.",
+        "Apply — set temperature, moisture, and light for a species’ germination.",
+        "Analyze — troubleshoot poor germination from seed or environment causes.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -118,6 +124,12 @@ export const extraCourse27: ExtraCourse = {
     },
     {
       title: "Seed Treatment & Preparation",
+      objectives: [
+        "Remember — list common seed treatments and their purposes.",
+        "Understand — explain the difference between treating, priming, and coating seed.",
+        "Apply — prepare and treat seed for sowing at the correct rates.",
+        "Evaluate — judge when a treatment is necessary rather than optional.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -206,6 +218,12 @@ export const extraCourse27: ExtraCourse = {
     },
     {
       title: "Nursery Design & Management",
+      objectives: [
+        "Remember — list the components of a functional nursery.",
+        "Understand — explain how the propagation environment drives success.",
+        "Apply — lay out nursery zones for germination, growth, and hardening to match a crop plan.",
+        "Create — plan nursery capacity to match a planting schedule.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -294,6 +312,12 @@ export const extraCourse27: ExtraCourse = {
     },
     {
       title: "Propagation Techniques",
+      objectives: [
+        "Remember — compare seed, cuttings, grafting, and tissue culture.",
+        "Understand — explain how each technique preserves or changes genetics.",
+        "Apply — propagate a crop by the method that fits its biology and scale.",
+        "Evaluate — choose between propagation routes by cost, speed, and uniformity.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -382,6 +406,12 @@ export const extraCourse27: ExtraCourse = {
     },
     {
       title: "Transplanting & Field Establishment",
+      objectives: [
+        "Remember — state the conditions for successful transplanting.",
+        "Understand — explain why hardening off decides field survival.",
+        "Apply — run a hardening schedule and transplant at the right stage.",
+        "Analyze — diagnose transplant shock and take corrective action.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -470,6 +500,12 @@ export const extraCourse27: ExtraCourse = {
     },
     {
       title: "Nursery Business Management",
+      objectives: [
+        "Remember — list the cost and revenue lines of a nursery business.",
+        "Understand — explain how sale timing and quality set nursery prices.",
+        "Apply — price a tray of seedlings with full costs and margin included.",
+        "Evaluate — judge which crops make a nursery profitable at local scale.",
+      ],
       content: [
         {
           type: "paragraph",

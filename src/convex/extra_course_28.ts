@@ -30,6 +30,12 @@ export const extraCourse28: ExtraCourse = {
   modules: [
     {
       title: "Pest Identification & Monitoring",
+      objectives: [
+        "Remember — distinguish pest groups and the damage each one causes.",
+        "Understand — explain why correct identification comes before any control.",
+        "Apply — set up traps and scouting for the main pests of a crop.",
+        "Analyze — interpret counts against thresholds and decide whether to act.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -118,6 +124,12 @@ export const extraCourse28: ExtraCourse = {
     },
     {
       title: "Biological Control Methods",
+      objectives: [
+        "Remember — name the main natural enemy groups.",
+        "Understand — explain how predators, parasitoids, and pathogens regulate pests.",
+        "Apply — release and conserve natural enemies effectively.",
+        "Evaluate — compare biocontrol with chemical control on cost and reliability.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -206,6 +218,12 @@ export const extraCourse28: ExtraCourse = {
     },
     {
       title: "Cultural Control Practices",
+      objectives: [
+        "Remember — list cultural controls: rotation, sanitation, timing, and resistant varieties.",
+        "Understand — explain how each practice disrupts the pest life cycle.",
+        "Apply — build a rotation and hygiene plan that prevents pest build-up.",
+        "Create — design a cultural-control strategy for a persistent pest.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -294,6 +312,12 @@ export const extraCourse28: ExtraCourse = {
     },
     {
       title: "Botanical & Organic Pesticides",
+      objectives: [
+        "Remember — name common botanical pesticides and their targets.",
+        "Understand — explain their selectivity, persistence, and risks.",
+        "Apply — use a botanical product correctly with proper timing and coverage.",
+        "Evaluate — judge when botanicals are appropriate rather than ineffective.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -382,6 +406,12 @@ export const extraCourse28: ExtraCourse = {
     },
     {
       title: "Pest Resistance Management",
+      objectives: [
+        "Remember — explain how pest resistance to pesticides evolves.",
+        "Understand — explain why rotating modes of action slows resistance.",
+        "Apply — build a spray program that alternates modes of action.",
+        "Create — design a resistance-management plan with refuges and thresholds.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -470,6 +500,12 @@ export const extraCourse28: ExtraCourse = {
     },
     {
       title: "Integrated Pest Management (IPM) Implementation",
+      objectives: [
+        "Remember — state the full IPM pyramid from prevention to rescue treatments.",
+        "Understand — explain how the IPM levels combine into one system.",
+        "Apply — implement IPM for one crop across a full season.",
+        "Create — write a complete IPM plan with monitoring, thresholds, and actions.",
+      ],
       content: [
         {
           type: "paragraph",

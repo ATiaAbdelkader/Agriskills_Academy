@@ -31,6 +31,12 @@ export const extraCourse23: ExtraCourse = {
   modules: [
     {
       title: "Understanding Plant Varieties & Cultivars",
+      objectives: [
+        "Remember — distinguish variety, cultivar, hybrid, and landrace.",
+        "Understand — explain how breeding goals shape a variety’s traits.",
+        "Apply — read a seed catalogue entry and interpret its traits and suitability.",
+        "Evaluate — choose between hybrid and open-pollinated seed for a purpose.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -123,6 +129,12 @@ export const extraCourse23: ExtraCourse = {
     },
     {
       title: "USDA Hardiness Zones & Climate Adaptation",
+      objectives: [
+        "Remember — explain what a hardiness zone number means.",
+        "Understand — explain why zone alone is not enough: frost dates, heat, and moisture matter.",
+        "Apply — match crops to a site’s zone and microclimate.",
+        "Analyze — adapt a variety choice when local climate norms shift.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -212,6 +224,12 @@ export const extraCourse23: ExtraCourse = {
     },
     {
       title: "Companion Planting Science",
+      objectives: [
+        "Remember — give examples of tested companion plant effects.",
+        "Understand — explain the mechanisms: repellency, trap cropping, and habitat support.",
+        "Apply — plan companion placements that are supported by evidence.",
+        "Evaluate — separate evidence-based companion claims from folklore.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -301,6 +319,12 @@ export const extraCourse23: ExtraCourse = {
     },
     {
       title: "Plant Nutrition & Soil Requirements",
+      objectives: [
+        "Remember — list the macro and micronutrients plants need.",
+        "Understand — explain how soil pH and organic matter control nutrient supply.",
+        "Apply — read a soil test and correct a nutrient imbalance.",
+        "Analyze — diagnose a deficiency symptom and trace it to its cause.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -390,6 +414,12 @@ export const extraCourse23: ExtraCourse = {
     },
     {
       title: "Container Gardening & Small-Space Farming",
+      objectives: [
+        "Remember — list the factors that make container growing succeed or fail.",
+        "Understand — explain how pot size, media, and water interact.",
+        "Apply — set up a container system for a crop with correct media and feeding.",
+        "Analyze — diagnose common container failures: root-bound, salt build-up, waterlogging.",
+      ],
       content: [
         {
           type: "paragraph",
@@ -475,6 +505,12 @@ export const extraCourse23: ExtraCourse = {
     },
     {
       title: "Season Extension & Climate Control",
+      objectives: [
+        "Remember — name the main season-extension tools: row cover, hoop house, and greenhouse.",
+        "Understand — explain how each tool shifts temperature and frost risk.",
+        "Apply — choose an extension tool for a crop and season window.",
+        "Evaluate — compare the cost of extension against the value of earlier or later produce.",
+      ],
       content: [
         {
           type: "paragraph",
