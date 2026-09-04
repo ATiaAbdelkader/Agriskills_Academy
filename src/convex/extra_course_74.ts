@@ -39,6 +39,22 @@ export const extraCourse74: ExtraCourse = {
         { type: "code", text: "AGRICULTURAL ROBOT MARKET LANDSCAPE\n\nMARKET SIZE & GROWTH\n─────────────────────\nYear │ Market Size │ Growth Rate\n─────┼─────────────┼─────────────\n2024 │ $5.4B       │ 25% CAGR\n2026 │ $8.5B       │\n2028 │ $13.3B      │\n2030 │ $20.6B      │\n\nKEY PLAYERS & PRODUCTS\n──────────────────────\nCompany          │ Product       │ Cost     │ Task\n─────────────────┼───────────────┼──────────┼─────────────\nBlue River/Deere │ See & Spray   │ $150-200K│ Precision spray\nCarbon Robotics   │ LaserWeeder   │ $150-300K│ Laser weeding\nAgrobot          │ SW6010        │ $200K+   │ Strawberry pick\nSwarmFarm        │ SwarmBot      │ $25-50K ea│ Weeding\nMonarch Tractor  │ MK-V          │ $50-100K │ Auto tractor\nHarvest CROO     │ Berry Picker  │ $250K+   │ Strawberry\nNaio             │ Oz/Dino       │ $30-80K  │ Garden weeding\n\nROI BY ROBOT TYPE (100-acre vegetable farm)\n────────────────────────────────────────────\nRobot Type      │ Cost     │ Annual Save│ Payback\n────────────────┼──────────┼────────────┼────────\nWeeding robot   │ $150K    │ $45-75K    │ 2-3 yrs\nLaser weeder    │ $200K    │ $50-90K    │ 2-3 yrs\nPrecision spray │ $150K    │ $30-60K    │ 3-5 yrs\nAuto tractor    │ $80K     │ $20-40K    │ 2-4 yrs\nSorting/grading │ $100K    │ $40-60K    │ 2-3 yrs\n\nTECHNOLOGY STACK\n─────────────────\nPerception: RGB + Multispectral + LiDAR\nNavigation: RTK-GPS + Visual SLAM + IMU\nProcessing: NVIDIA Jetson (15-275 TOPS)\nActuation: Servo + Pneumatic + Soft grippers\nSoftware: ROS + TensorFlow Lite + OpenCV" },
         { type: "video", caption: "Introduction and overview.", url: "https://www.youtube.com/watch?v=0N8hZBa0vGo" },
         { type: "video", caption: "Watch: Farm Robots in Action -- How autonomous machines are transforming agriculture.", url: "https://www.youtube.com/watch?v=t_vRkzAjt5Q" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "MDPI — Systematic Review of 59 Field Robots for Agriculture",
+              url: "https://www.mdpi.com/2073-4395/15/9/2185",
+              note: "RTK-GNSS for accurate navigation and ultrasonic sensors for obstacle avoidance.",
+            },
+            {
+              label: "UGA Extension — Agribots: Autonomous Ground Robots for Specialty Crops",
+              url: "https://fieldreport.caes.uga.edu/publications/B1594/agribots-autonomous-ground-robots-for-specialty-crops/",
+              note: "Agricultural robots providing support for in-field labor-intensive tasks.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the projected global agricultural robot market size by 2030?", options: ["$1 billion", "$5 billion", "$20.6 billion -- growing at 25% CAGR driven by labor shortages and rising wages", "$100 billion"], answerIndex: 2 },
           { question: "How much herbicide can See & Spray precision spraying reduce compared to broadcast application?", options: ["5-10%", "20-30%", "60-90% -- by targeting individual weeds with camera-guided precision", "No reduction"], answerIndex: 2 },
@@ -64,6 +80,22 @@ export const extraCourse74: ExtraCourse = {
         { type: "note", tone: "info", text: "The most common failure mode for agricultural computer vision is training data mismatch. A model trained on California lettuce fields may fail on Florida sandy soil. Always collect 500-1,000 images from YOUR specific field conditions (soil color, weed species, lighting) and fine-tune the base model before deployment. Data collection cost: $500-2,000 (student workers with phones + labeling tool)." },
         { type: "code", text: "AUTONOMOUS NAVIGATION TECH STACK\n\nGPS/RTK ACCURACY COMPARISON\n─────────────────────────────\nMode              │ Accuracy   │ Cost      │ Best For\n──────────────────┼────────────┼───────────┼──────────\nStandard GPS      │ 2-5 meters │ $200      │ Mapping\nDGPS              │ 30-50 cm   │ $500      │ Basic guidance\nRTK (radio)       │ 1-3 cm     │ $3-8K     │ Precision ag\nRTK (NTRIP/cell)  │ 1-3 cm     │ $200/mo   │ Mobile ops\nPPP (Satellite)   │ 5-10 cm    │ $3-5K     │ Remote areas\n\nVISION MODEL PERFORMANCE\n──────────────────────────\nModel        │ Speed   │ Accuracy │ Use Case\n─────────────┼─────────┼──────────┼─────────────\nYOLO v8 nano │ 30 FPS  │ 92% mAP  │ Real-time weed\nYOLO v8 large│ 15 FPS  │ 96% mAP  │ High accuracy\nMask R-CNN   │ 8 FPS   │ 94% mIoU  │ Pixel segmentation\nEfficientDet │ 20 FPS  │ 93% mAP  │ Balanced speed\n\nLIDAR SPECIFICATIONS\n─────────────────────\nScan lines: 16-128\nRange: 100-300m\nPoints/sec: 300,000+\nAccuracy: 1-2 cm\nCost: $1,000-8,000\nWeight: 0.5-2 kg\n\nEDGE COMPUTING OPTIONS\n────────────────────────\nDevice           │ TOPS  │ Power │ Cost\n─────────────────┼───────┼───────┼──────\nJetson Orin Nano │ 40    │ 15W   │ $250\nJetson AGX Orin  │ 275   │ 60W   │ $1-2K\nIntel NUC+Arc    │ 100+  │ 65W   │ $500\n\nBattery: 1-2 kWh = 4-8 hr runtime" },
         { type: "video", caption: "Hands-on demonstration.", url: "https://www.youtube.com/watch?v=BkV1HjY2NPg" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Grand View Research — Agricultural Robots Market Report",
+              url: "https://www.grandviewresearch.com/industry-analysis/agricultural-robots-market",
+              note: "Market size estimated at 4.74B in 2024, projected to reach 8.06B by 2030.",
+            },
+            {
+              label: "Gil 2023 — Why Low Adoption of Robotics in Farms? (ScienceDirect)",
+              url: "https://www.sciencedirect.com/science/article/pii/S277237552200034X",
+              note: "Critical aspects of field robot incorporation: design specs, economics, and adoption barriers.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How accurate is RTK GPS positioning compared to standard GPS?", options: ["Standard GPS is more accurate", "RTK GPS achieves 1-3 cm accuracy vs 2-5 meters for standard GPS -- essential for autonomous row following", "They are the same", "RTK accuracy is 10 meters"], answerIndex: 1 },
           { question: "Why is training data mismatch the most common computer vision failure mode on farms?", options: ["Models are always wrong", "A model trained on one region's soil, weed species, and lighting may fail in different conditions -- always collect 500-1,000 images from YOUR field", "Farms have no weeds", "Cameras cannot see plants"], answerIndex: 1 },
@@ -89,6 +121,22 @@ export const extraCourse74: ExtraCourse = {
         { type: "note", tone: "warn", text: "Laser weeding has a critical limitation: it only kills weeds smaller than the 4-leaf stage. If weeds grow larger before the robot passes, they survive. This requires precise scheduling -- the robot must pass every 7-10 days during the critical weed-free period. Missing a single pass allows weeds to outgrow the laser's capability, requiring herbicide fallback. Plan scheduling as carefully as herbicide application timing." },
         { type: "code", text: "WEEDING ROBOT TECHNOLOGY COMPARISON\n\nTechnology        │ Speed    │ Weed Size │ Cost      │ Herbicide\n──────────────────┼──────────┼───────────┼───────────┼───────────\nCamera hoe        │ 3-5 km/h │ Any       │ $50-100K  │ None\nLaser weeder      │ 8 km/h   │ <4 leaf   │ $150-300K │ None\nSee & Spray       │ 10 km/h  │ Any       │ $150-200K │ 60-90% less\nFinger weeder     │ 5 km/h   │ <2 inch   │ $10-25K   │ None\nFlame weeder      │ 3 km/h   │ Seedling  │ $5-15K    │ None\nBrush weeder      │ 4 km/h   │ Small     │ $15-30K   │ None\n\nLASER WEEDER ECONOMICS (Carbon Robotics)\n──────────────────────────────────────────\nSystem cost:        $150,000-300,000\nCapacity:           100+ acres/season\nWeed kills/hour:    200,000+\nHerbicide savings:  $10-25/acre\nLabor savings:      $500/acre\nTotal benefit/acre: $510-525\n\nOwnership (200 acres):\n  Benefit: $100,000-105,000/year\n  Payback: 1.5-2.5 seasons\n\nService model:\n  Fee: $50-100/acre\n  Profit: $25-50/acre\n\nMULTI-METHOD WEEDING STRATEGY\n───────────────────────────────\nStage          │ Method        │ Timing\n───────────────┼───────────────┼──────────\nPre-emergence │ Flame weeder  │ Before crop emergence\nPost-emerge #1│ Mechanical hoe│ 2-3 weeks after emergence\nPost-emerge #2│ Camera hoe    │ 4-5 weeks after emergence\nEscape control│ Targeted spray│ As needed\n\nCombining 2-3 methods achieves 95-99% weed control" },
         { type: "video", caption: "Practical field application.", url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Agritecture — Robotics in Agriculture: Types, Uses & Examples",
+              url: "https://www.agritecture.com/blog/exploring-the-future-of-agriculture-a-deep-dive-into-robots",
+              note: "Robots autonomously gather crop info and complete tasks in farming.",
+            },
+            {
+              label: "Springer — Soft Autonomous Mobile Manipulators in Agriculture",
+              url: "https://www.emerald.com/ir/article/53/2/376/1301790/Soft-autonomous-mobile-manipulators-in",
+              note: "Review of soft robots for harvesting and crop monitoring tasks.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the critical limitation of laser weeding technology?", options: ["It requires sunlight", "It only kills weeds smaller than the 4-leaf stage -- requiring the robot to pass every 7-10 days or larger weeds survive", "It damages crops", "It only works at night"], answerIndex: 1 },
           { question: "How does See & Spray achieve 60-90% herbicide reduction compared to broadcast application?", options: ["Uses less water", "36 cameras per section detect individual weeds in real time, triggering individual nozzles to target only weed plants while leaving crops untouched", "Sprays at night", "Uses organic herbicides"], answerIndex: 1 },
@@ -115,6 +163,22 @@ export const extraCourse74: ExtraCourse = {
         { type: "note", tone: "info", text: "If you are considering a harvesting robot, start with the most structured environment possible. Greenhouse or high-wire production is 30-50% easier for robots than open-field. The robot industry is converging on 'field preparation' -- modifying crop architecture to suit machines -- as the path to commercial viability. Co-design your trellis and training system with your robot vendor before purchasing." },
         { type: "code", text: "HARVESTING ROBOT TECHNOLOGY\n\nGRIPPER TYPES\n──────────────\nType          │ Force    │ Best For        │ Cost\n──────────────┼──────────┼─────────────────┼─────────\nPneumatic soft│ 5-15N    │ All fruits      │ $500-2K\nVacuum        │ 5-10N    │ Smooth fruit    │ $200-500\nUnderwater     │ None     │ Strawberries    │ System\nBerry belt     │ None     │ Blueberry/cherry│ $10-30K\n\nHARVESTING ROBOT PERFORMANCE\n─────────────────────────────\nRobot            │ Crop       │ Speed    │ Success\n─────────────────┼────────────┼──────────┼─────────\nAgrobot SW6010   │ Strawberry │ 1.2s/berry│ 85%+\nHarvest CROO     │ Strawberry │ 1 acre/8hr│ 80%+\nDogtooth         │ Tomato     │ 1 fruit/3s│ 85%+\nAppHarvest       │ Tomato     │ 1 fruit/2s│ 90%+\nShake-and-catch  │ Almond     │ 100%/pass│ N/A\n\nPOST-HARVEST AUTOMATION\n────────────────────────\nMachine          │ Speed      │ Accuracy │ Cost\n─────────────────┼────────────┼──────────┼─────────\nOptical sorter   │ 10-40K/hr  │ 99%+     │ $100K-1M\nDelta packer     │ 120-150/min│ 98%+     │ $50-200K\nPalletizing robot│ 10-15/min  │ 99%+     │ $30-80K\nHyperspectral QC │ 5-10K/hr   │ 95%+     │ $50-300K\n\nECONOMICS (replacing hand harvest)\n───────────────────────────────────\nCrop       │ Robot Cost │ Labor Saved/yr │ Payback\n───────────┼────────────┼────────────────┼─────────\nStrawberry │ $200K      │ $120-200K      │ 1-2 yrs\nApple      │ $300K      │ $150-200K      │ 2-3 yrs\nTomato     │ $250K      │ $100-180K      │ 2-3 yrs\nLettuce    │ $150K      │ $80-120K       │ 1.5-2 yrs\n\nNote: robots achieve 80-90% of human speed,\nso they supplement rather than fully replace." },
         { type: "video", caption: "Advanced techniques.", url: "https://www.youtube.com/watch?v=NEFGxu2sVYc" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "ScienceDirect — Review of Robotic Approaches for Weed Management",
+              url: "https://www.sciencedirect.com/science/article/pii/S2666154325008877",
+              note: "Laser weeding robots reducing herbicide dependency with precise weed eradication.",
+            },
+            {
+              label: "MDPI — UAV Swarm Control Methods for Agriculture",
+              url: "https://www.mdpi.com/2073-4395/13/10/2499",
+              note: "Comparative analysis of swarm control for crop monitoring and precision spraying.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why is harvesting the hardest agricultural task to automate?", options: ["It is too slow", "It requires simultaneous perception, planning, gentle manipulation, and adaptive decision-making with continuous variation in fruit size, shape, position, and ripeness", "Robots cannot see fruit", "Fruit is too heavy for robots"], answerIndex: 1 },
           { question: "Why do greenhouse or high-wire environments produce 30-50% better robot performance than open-field?", options: ["Greenhouses are warmer", "Structured crop architecture (single-stem trellises, consistent height) simplifies machine vision and arm navigation versus unstructured open-field layouts", "Robots prefer indoor spaces", "There are no weeds in greenhouses"], answerIndex: 1 },
@@ -141,6 +205,22 @@ export const extraCourse74: ExtraCourse = {
         { type: "note", tone: "info", text: "The biggest mistake in farm robotics adoption is trying to automate everything at once. Start with ONE task on ONE field: auto-steer for planting (easiest entry point), then camera-guided weeding on your most labor-intensive crop, then expand. Each phase teaches lessons about data infrastructure, operator training, and field preparation that make the next phase smoother." },
         { type: "code", text: "DRONE SWARM & FLEET MANAGEMENT\n\nSWARM ROBOTICS PRINCIPLES\n───────────────────────────\nPrinciple          │ Description\n───────────────────┼────────────────────────────\nDecentralized      │ No single point of failure\nScalable           │ Add robots linearly\nHeterogeneous      │ Mix task types per field\nMesh communication │ Robot-to-robot coordination\nCoverage planning  │ Boustrophedon/spiral paths\n\nFLEET SIZING GUIDE\n───────────────────\nFarm Size  │ Robots Needed │ Coverage Time\n───────────┼───────────────┼──────────────\n10 acres   │ 2-3           │ 1 day\n50 acres   │ 5-8           │ 1-2 days\n100 acres  │ 10-15         │ 1-2 days\n500 acres  │ 20-30         │ 2-3 days\n1,000+ acres│ 30-50        │ 3-5 days\n\nDATA VOLUME PER ROBOT\n───────────────────────\nSensor          │ Data/Day   │ Use\n────────────────┼────────────┼─────────────────\nRGB cameras     │ 50-100 GB  │ Weed/pest mapping\nLiDAR           │ 10-20 GB   │ Plant measurement\nGPS/IMU         │ 100 MB     │ Navigation logs\nSoil sensors    │ 1 MB       │ Moisture/nutrients\n────────────────┼────────────┼─────────────────\nTotal           │ 60-120 GB  │ After compression:\n                │            │ 1-5 GB summaries\n\nDATA FLYWHEEL VALUE\n─────────────────────\nSeason 1: Data collection + basic automation\nSeason 2: Pattern recognition (weed timing, zones)\nSeason 3: Predictive management (prescriptions)\nSeason 4+: Continuous optimization + ROI growth\n\nOPEN-SOURCE TOOLS\n──────────────────\nTool              │ Function        │ Cost\n──────────────────┼─────────────────┼──────\nAgOpenGPS         │ Auto-steer       │ Free\nFarmBot           │ Garden robot    │ $3-5K kit\nROS Agriculture   │ Robot framework  │ Free\nFields2Cover      │ Path planning   │ Free\nPlantCV           │ Plant vision    │ Free" },
         { type: "video", caption: "Tools and equipment.", url: "https://www.youtube.com/watch?v=KkED3kFPvTc" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "ScienceDirect — AI-based Autonomous UAV Swarm for Weed Detection",
+              url: "https://www.sciencedirect.com/science/article/pii/S2542660524003597",
+              note: "Autonomous fleet management with multiple UAV swarms operating concurrently.",
+            },
+            {
+              label: "Missouri DAREC — UAV Swarm Management for Smart Agriculture",
+              url: "https://darec.missouri.edu/project-2/",
+              note: "Intelligent scheduling and task management for massive drone swarms in agriculture.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the primary advantage of swarm robotics over single large robots?", options: ["Swarms are cheaper per unit", "Decentralized control means no single point of failure, scalability is linear (10 robots cover 100 acres in the time 1 covers 10), and redundancy ensures continuous operation", "Swarms look more impressive", "Single robots are obsolete"], answerIndex: 1 },
           { question: "Why is the data generated by farm robots often more valuable than the labor replacement?", options: ["Data is heavier", "Millions of data points per pass reveal temporal weed patterns, spatial soil variability, and management effectiveness -- creating a data flywheel that makes the robot more valuable every season", "Data replaces all farm inputs", "Robots generate free data"], answerIndex: 1 },
@@ -167,6 +247,22 @@ export const extraCourse74: ExtraCourse = {
         { type: "note", tone: "info", text: "Robotics costs decrease 15-20% annually as technology matures and scale increases. If current economics do not justify investment, revisit annually. A system costing $150,000 today may cost $80,000 in 3 years with improved capabilities. Meanwhile, labor costs rise 5-10% annually, making the economics increasingly favorable over time." },
         { type: "code", text: "DEPLOYMENT DECISION FRAMEWORK\n\nBUY vs RaaS vs COOPERATIVE\n─────────────────────────────\nFactor          │ Buy       │ RaaS      │ Cooperative\n────────────────┼───────────┼───────────┼────────────\nFarm size       │ 200+ acres│ 50-500    │ 20-100\nAnnual use      │ 200+ days │ Seasonal  │ <60 days\nCapital needed  │ $100-300K │ $0        │ $5-15K/yr\nMaintenance     │ In-house  │ Provider  │ Shared\nExpertise needed│ High      │ Low       │ Medium\nROI timeline    │ 1-3 yrs   │ Immediate │ 1-2 yrs\n\n5-YEAR TCO EXAMPLE (200-acre organic vegetables)\n──────────────────────────────────────────────────\nCost Category          │ Year 0 │ Annual  │ 5-Year\n───────────────────────┼────────┼─────────┼────────\nRobot purchase         │ $150K  │ --      │ $150K\nFarm preparation       │ $10K   │ --      │ $10K\nTraining               │ $3K    │ --      │ $3K\nMaintenance            │ --     │ $5-8K   │ $25-40K\nSoftware               │ --     │ $2-5K   │ $10-25K\nInsurance              │ --     │ $1-2K   │ $5-10K\nEnergy                 │ --     │ $1-2K   │ $5-10K\n───────────────────────┼────────┼─────────┼────────\nTotal cost             │ $163K  │ $9-17K  │ $208-248K\n\n5-YEAR BENEFITS\n────────────────\nHerbicide savings      │ $20-25/acre x 200 = $20-25K/yr\nLabor savings          │ $500/acre x 200 = $100K/yr\n───────────────────────┼──────────────────┼─────────\nTotal annual benefit   │ $120-125K/yr     │\n5-year total benefit   │                   │ $600-625K\n\n5-YEAR NET: $352-417K  |  ROI: 170-200%\n\nCOST TREND\n───────────\nYear │ Robot Cost │ Labor Cost\n─────┼────────────┼───────────\n2024 │ $150K      │ $20K/yr\n2026 │ $100K (-33%)│ $24K (+20%)\n2028 │ $70K (-53%) │ $29K (+45%)\n2030 │ $50K (-67%) │ $35K (+75%)" },
         { type: "video", caption: "Troubleshooting and tips.", url: "https://www.youtube.com/watch?v=pqVMBWhb2dY" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "ScienceDirect — Low Adoption of Robotics: Design and Economics",
+              url: "https://www.sciencedirect.com/science/article/pii/S277237552200034X",
+              note: "Three critical aspects: design specs, economic analysis, and adoption barriers.",
+            },
+            {
+              label: "Strategic Market Research — Agricultural Robotics and Farm Economics",
+              url: "https://www.strategicmarketresearch.com/blogs/agricultural-robotics-farm-economics",
+              note: "Capital-intensive investments with ROI driven by labor cost savings and productivity.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "When should a farm choose Robot-as-a-Service over ownership?", options: ["Always", "When farming 50-500 acres, wanting to avoid capital outlay, preferring professional operation, or needing seasonal robot access -- RaaS provides immediate cost savings with no CapEx", "Never -- ownership is always better", "Only for organic farms"], answerIndex: 1 },
           { question: "What is the 5-year ROI for a $150K weeding robot on a 200-acre organic vegetable farm?", options: ["50%", "170-200% -- generating $352,417K net benefit through $20-25/acre herbicide savings and $500/acre labor savings", "0% -- robots never pay back", "500%"], answerIndex: 1 },

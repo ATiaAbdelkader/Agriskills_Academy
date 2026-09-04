@@ -43,6 +43,22 @@ export const extraCourse75: ExtraCourse = {
         { type: "code", text: "FISH SPECIES COMPARISON FOR AQUAPONICS\n=======================================\n\nSpecies      | Temp (°C) | Growth   | FCR  | Harvest Time | Market Price\n-------------|-----------|----------|------|-------------|-------------\nTilapia      | 22-32     | Fast     | 1.6  | 6-9 months  | $3-6/kg\nCatfish      | 18-30     | Moderate | 1.8  | 8-12 months | $4-7/kg\nTrout        | 12-18     | Moderate | 1.5  | 12-18 mo    | $8-15/kg\nPerch        | 15-25     | Slow     | 1.7  | 12-14 mo    | $10-18/kg\nKoi/Ornament | 15-28     | Slow     | N/A  | Ongoing     | $5-50/fish\n\nFCR = Feed Conversion Ratio (kg feed per kg weight gain)\nLower FCR = more efficient conversion" },
         { type: "paragraph", text: "Plant Selection: Leafy greens dominate aquaponic production — lettuce, kale, Swiss chard, and basil thrive in the nitrogen-rich, slightly acidic water. Compact herbs (cilantro, mint, parsley) fetch premium prices per kg. Fruiting crops (tomatoes, peppers, cucumbers) require supplemental potassium and calcium, as fish waste alone provides insufficient levels for heavy fruiting. Strawberries and microgreens are emerging high-value crops." },
         { type: "note", tone: "info", text: "Key insight: Aquaponics produces 2-6x more food per square meter than conventional farming, but the real advantage is dual revenue streams — protein and vegetables from the same water, space, and labor input." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Extension OKState — Nitrification and Maintenance in Media Bed Aquaponics",
+              url: "https://extension.okstate.edu/fact-sheets/nitrification-and-maintenance-in-media-bed-aquaponics",
+              note: "Nitrogen cycling with and without fish in aquaponic systems.",
+            },
+            {
+              label: "NMSU CR680 — Important Water Quality Parameters in Aquaponics",
+              url: "https://pubs.nmsu.edu/_circulars/CR680/",
+              note: "Ammonia excreted by fish transformed to nitrate by nitrifying bacteria.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the core biological process that makes aquaponics work?", options: ["Photosynthesis", "The nitrogen cycle via nitrifying bacteria", "Fermentation of organic matter", "Direct nutrient absorption from soil"], answerIndex: 1 },
           { question: "How much water does aquaponics use compared to conventional soil farming?", options: ["About the same amount", "50% less water", "90% less water", "More water due to evaporation"], answerIndex: 2 },
@@ -71,6 +87,22 @@ export const extraCourse75: ExtraCourse = {
         { type: "code", text: "SYSTEM SIZING CALCULATOR\n========================\n\nInputs:\n- Fish tank volume: 1,000 liters\n- Stocking density: 20 kg/m3 (moderate) = 20 kg total fish\n- Feed rate: 2% body weight/day = 0.4 kg feed/day\n\nOutputs:\n- Grow bed area needed: 4-6 m2 (media) or 6-8 m2 (NFT/DWC)\n- Water pump: circulate full volume every 1-2 hours = 500-1000 L/hr\n- Aeration: 2-4 air stones, 4-8 LPM total airflow\n- Biofilter volume: 200-300 liters (if separate)\n- Daily water loss: 2-5% from evaporation/transpiration\n- Harvest yield: 15-25 kg fish per 6-9 months\n- Plant yield: 200-400 kg leafy greens per year\n\nRevenue estimate:\n  Fish: 20 kg x $5/kg = $100 per harvest cycle (2x/year)\n  Plants: 300 kg x $4/kg = $1,200/year\n  Total: ~$2,600/year from 1,000L system" },
         { type: "paragraph", text: "Critical Components: Fish tanks must be food-grade and opaque — UV exposure promotes algae growth that competes with plants for nutrients. Water pump sizing: circulate the entire tank volume 1-2 times per hour. Aeration is non-negotiable — dissolved oxygen must stay above 5 mg/L at all times; fish die below 3 mg/L. Plumbing should use food-grade PVC with unions at every connection for easy maintenance. A sump tank equalizes water levels and provides easy access for water quality testing." },
         { type: "note", tone: "warn", text: "Never use copper pipes, fittings, or algaecides in aquaponics — copper is toxic to fish at concentrations above 0.01 mg/L. Use food-grade PVC, PEX, or stainless steel 316L for all plumbing and structural components." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Extension OKState — Principles of Small-Scale Aquaponics",
+              url: "https://extension.okstate.edu/fact-sheets/principles-of-small-scale-aquaponics",
+              note: "Overview of principles and practices for small-scale aquaponic systems.",
+            },
+            {
+              label: "Wongkiew 2017 — Nitrogen Transformations in Aquaponics (ScienceDirect)",
+              url: "https://www.sciencedirect.com/science/article/abs/pii/S0144860916301510",
+              note: "Major factors affecting nitrogen: pH, dissolved oxygen, hydraulic loading rate.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the recommended fish stocking density for commercial aquaponics?", options: ["5 kg per 1000 liters", "20 kg per 1000 liters (20 kg/m3)", "100 kg per 1000 liters", "1 kg per 1000 liters"], answerIndex: 1 },
           { question: "What is the minimum dissolved oxygen level required for aquaponics fish?", options: ["1 mg/L", "3 mg/L", "5 mg/L", "10 mg/L"], answerIndex: 2 },
@@ -101,6 +133,22 @@ export const extraCourse75: ExtraCourse = {
         { type: "paragraph", text: "Business Models: Direct-to-restaurant sales command 30-50% premiums for ultra-fresh, zero-mile, pesticide-free produce. Farmers market sales ($4-8/kg for mixed greens, $8-15/kg for specialty herbs). CSA subscriptions ($25-40/week for mixed fish + greens box). Educational tours and workshops ($25-50/person). Value-added products include fresh fish fillets ($10-15/kg vs $5/kg whole), processed pesto, and dried herbs. A well-run 200 m2 system generates $15-40 per square meter per year." },
         { type: "code", text: "COMMERCIAL AQUAPONICS FINANCIAL MODEL\n======================================\n\nStartup Costs (200 m2 greenhouse):\n  Fish tanks (4 x 2000L)           $2,000\n  Grow beds / NFT channels          $4,500\n  Pumps, plumbing, fittings         $2,500\n  Greenhouse structure              $8,000\n  Aeration system                   $1,200\n  Water test kits (initial)           $300\n  Fish fingerlings (200)              $400\n  Seeds and growing media             $500\n  Electrical installation            $1,500\n  Contingency (15%)                  $3,180\n  TOTAL STARTUP                   $24,080\n\nAnnual Operating Costs:\n  Fish feed (730 kg @ $1.50/kg)     $1,095\n  Electricity (12,000 kWh @ $0.12)  $1,440\n  Seeds and replacements              $600\n  Water (municipal makeup)            $240\n  Packaging and marketing             $800\n  Labor (10 hrs/wk x $15 x 52)     $7,800\n  TOTAL ANNUAL OPERATING           $11,975\n\nAnnual Revenue:\n  Fish (4 harvests x 40 kg x $5)    $800\n  Leafy greens (2,000 kg x $5)     $10,000\n  Herbs (200 kg x $12)             $2,400\n  Tours/workshops                     $2,000\n  TOTAL ANNUAL REVENUE            $15,200\n\n  NET PROFIT (Year 1)              $3,225\n  Payback period: ~7.5 years" },
         { type: "note", tone: "info", text: "Profitability improves dramatically when you optimize crop selection toward high-value greens (microgreens at $50-150/kg, specialty herbs at $15-30/kg) rather than commodity lettuce. A 200 m2 system focused on premium herbs can generate $25,000-40,000 annual revenue." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Frontiers — Integrated Nutrient and Feeding Optimization in Aquaponics",
+              url: "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2025.1681782/full",
+              note: "Plants absorb biological nutrient wastes including ammonia, nitrite, and nitrate.",
+            },
+            {
+              label: "PMC — Plant and Fish Production in Aquaponic Systems",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10579355/",
+              note: "Study measuring water temperature, pH, EC, and dissolved oxygen in aquaponic systems.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How much revenue can a well-run commercial aquaponics system generate per square meter per year?", options: ["$1-5 per m2/year", "$15-40 per m2/year", "$100-200 per m2/year", "$500+ per m2/year"], answerIndex: 1 },
           { question: "Why are conventional pesticides prohibited in aquaponics?", options: ["They are too expensive for the scale", "They kill fish, beneficial bacteria, and contaminate the closed-loop water", "Plants in aquaponics never get pests", "Regulations specifically ban them"], answerIndex: 1 },
@@ -130,6 +178,22 @@ export const extraCourse75: ExtraCourse = {
         { type: "code", text: "DISSOLVED OXYGEN MANAGEMENT\n===========================\n\nOxygen saturation by temperature (at sea level):\n  15°C: 10.1 mg/L    20°C: 9.1 mg/L\n  25°C: 8.3 mg/L     30°C: 7.5 mg/L\n\nMinimum requirements:\n  Fish:           > 5 mg/L (stress below 4, lethal below 2)\n  Nitrifying bacteria: > 2 mg/L (slow below 4)\n  Plants (roots): > 4 mg/L (root rot below 3)\n\nOxygen sources vs consumers:\n  SOURCES:                CONSUMERS:\n  - Surface agitation      - Fish respiration\n  - Air stones/diffusers   - Bacterial nitrification\n  - Waterfalls/weirs       - Plant root respiration (night)\n  - Plant photosynthesis   - Decomposing organic matter\n  - Water movement         - Algae\n\nCritical window: 2-6 AM when no photosynthesis occurs\nand all biological processes consume oxygen.\nAlways maintain aeration at full capacity overnight." },
         { type: "paragraph", text: "pH is the balancing act between three biological communities: fish prefer 6.5-8.0, plants absorb nutrients best at 5.5-6.5, and nitrifying bacteria work optimally at 7.0-8.0 but slow dramatically below 7.0. The practical compromise is 6.8-7.2. Natural acidification occurs because nitrification releases hydrogen ions — expect pH to drift down 0.1-0.2 per week in new systems. Correction strategy: use calcium hydroxide (Ca(OH)2) for slow, steady increases while adding calcium; use potassium hydroxide (KOH) for faster corrections while adding potassium — both are nutrients the plants need anyway." },
         { type: "note", tone: "warn", text: "Never use sodium bicarbonate (baking soda) as a long-term pH buffer in aquaponics. It raises sodium levels to toxic concentrations over time. Always use calcium carbonate, calcium hydroxide, or potassium hydroxide — these provide beneficial nutrients while buffering pH." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Texas A&M — Aquaponics Fish Species Selection",
+              url: "https://mytexas.ag.tamu.edu/publications/aquaponics-fish-species-selection/",
+              note: "Tilapia adapts well to tanks and tolerates high stocking densities.",
+            },
+            {
+              label: "MDPI — Fish Welfare in Aquaponic Systems",
+              url: "https://www.mdpi.com/2073-4441/9/1/13",
+              note: "Review of fish welfare in relation to water quality, feed, and waste.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "At pH 8.0 and 25°C, approximately what percentage of total ammonia is in the highly toxic NH3 form?", options: ["0.3%", "8.2%", "23%", "53%"], answerIndex: 1 },
           { question: "Why is the pre-dawn period (2-6 AM) the most dangerous time for dissolved oxygen in aquaponics?", options: ["Fish are most active at night", "No photosynthesis occurs while biological consumption continues", "Water temperature drops to minimum", "Bacteria stop working at night"], answerIndex: 1 },
@@ -159,6 +223,22 @@ export const extraCourse75: ExtraCourse = {
         { type: "code", text: "FISH HEALTH MONITORING GUIDE\n============================\n\nBehavioral Indicators:\n  Normal:     Active, eating eagerly, distributed in tank\n  Warning:    Reduced appetite, lethargic at surface\n  Critical:   Gasping, flashing, sitting on bottom, clamped fins\n\nVisual Health Signs:\n  Healthy:    Bright color, intact fins, clear eyes, no lesions\n  Concern:    Faded color, fin erosion, cloudy eyes\n  Disease:    White spots (ich), red sores, fungal tufts, pop-eye\n\nFeeding Response Test:\n  Feed expected amount, time how long to consume:\n  < 2 min:   Fish healthy, possibly underfed\n  2-5 min:   Normal healthy response\n  5-15 min:  Reduced appetite — check water quality\n  > 15 min:  Refusing food — investigate immediately\n\nQuarantine Protocol for New Fish:\n  Week 1: Separate tank, observe for disease\n  Week 2: Treat prophylactically (freshwater dip for marine)\n  Week 3: Monitor for stress indicators\n  Week 4: Integrate into main system if healthy" },
         { type: "paragraph", text: "Disease management in aquaponics is uniquely constrained because antibiotics and chemicals that treat fish can kill plants and beneficial bacteria. Prevention through quarantine, biosecurity, and excellent water quality is 10x more effective than treatment. The most common aquaponics fish diseases are ich (Ichthyophthirius multifiliis — white spots, treat with temperature increase to 30°C + 0.3% salt for 10 days), columnaris (bacterial — treat with potassium permanganate at 2 mg/L in isolated tank), and fungal infections (usually secondary to injury — improve water quality and add salt at 0.1%)." },
         { type: "note", tone: "info", text: "The most cost-effective disease prevention strategy is biosecurity: foot baths at greenhouse entries, dedicated nets per tank, no wild fish contact, quarantine for all new arrivals, and never sharing water between systems. One outbreak can wipe out an entire fish stock in 48-72 hours." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "ScienceDirect — Stocking Density Effects on Tilapia-Lettuce Aquaponics",
+              url: "https://www.sciencedirect.com/science/article/pii/S2468550X21000381",
+              note: "How stocking density affects growth performance and water quality in aquaponics.",
+            },
+            {
+              label: "PMC — Optimization of Plant Nutrition in Aquaponics",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10821075/",
+              note: "Effect of nutrient solution with microbial inoculum on plant growth and mineral composition.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the first and most important factor in selecting fish species for aquaponics?", options: ["Market price per kilogram", "Matching species temperature requirements to your climate and energy budget", "How fast the fish grows", "How many fish you can fit in one tank"], answerIndex: 1 },
           { question: "What happens when aquaponics systems are overstocked beyond the biofilter capacity?", options: ["Plants grow faster due to more nutrients", "Ammonia spikes and oxygen crashes stress or kill fish", "Nothing measurable happens", "The water becomes cleaner faster"], answerIndex: 1 },
@@ -187,6 +267,22 @@ export const extraCourse75: ExtraCourse = {
         { type: "code", text: "PLANT DEFICIENCY DIAGNOSIS GUIDE\n=================================\n\nSymptom                          | Nutrient  | Fix\n---------------------------------|-----------|-----------------------------\nInterveinal yellowing (new leaf) | Iron      | Chelated iron DTPA, 2 mg/L\nYellow margins (older leaves)    | Potassium | KOH buffer or K2SO4\nBlossom end rot (tomatoes)       | Calcium   | CaCO3 buffer, consistent\n                                 |           | watering, airflow\nTip burn (lettuce edges)         | Calcium   | Improve airflow, reduce\n                                 |           | temperature swings\nPurple leaf undersides           | Phosphorus| Check pH (locks out at pH<5.5\n                                 |           | or >7.5), add bone meal\nGeneral yellowing (older leaves) | Nitrogen  | Increase fish stocking or\n                                 |           | reduce plant density\nBrown/dry leaf edges             | Potassium | K2SO4 or KOH supplementation\nWhite deposits on leaves         | Excess    | Reduce calcium, increase\n                                 | calcium   | aeration to boost transpiration\n\nPrevention: Test weekly for K, Ca, Fe, Mg.\nSupplement proactively rather than reacting to deficiency symptoms." },
         { type: "paragraph", text: "Crop selection and nutritional matching: Leafy greens (lettuce, kale, chard, bok choy) and herbs (basil, cilantro, mint) thrive on standard aquaponic water profiles because their nitrogen demand aligns with fish waste output. Fruiting crops (tomatoes, peppers, cucumbers, strawberries) demand 2-3x more potassium and calcium during fruit development — making them viable only with dedicated supplementation programs. Microgreens and sprouts require minimal nutrition and produce the highest revenue per square meter ($100-300/m2/year vs $20-50 for lettuce). Match your crop portfolio to your supplementation capacity and market demand." },
         { type: "note", tone: "warn", text: "Never add copper sulfate directly to aquaponics systems for plant supplementation — copper is extremely toxic to fish at concentrations above 0.01 mg/L. If copper deficiency appears in plants (rare), treat with tiny doses of copper glycinate chelate in a separate mixing tank first, and only add to the main system after dilution and testing." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "GoGreen — Managing Plant Nutrient Deficiencies in Aquaponics",
+              url: "https://gogreenaquaponics.com/blogs/news/how-to-manage-plant-nutrient-deficiency-in-aquaponics",
+              note: "Tips on identifying and balancing nutrient issues in aquaponic systems.",
+            },
+            {
+              label: "Atlas Scientific — Detect, Analyze, and Treat Nutrient Deficiencies",
+              url: "https://atlas-scientific.com/blog/nutrient-deficiency-in-plants/",
+              note: "Plant nutrient deficiencies from pH issues and environmental factors.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Which nutrient is most commonly deficient in aquaponics systems despite abundant fish waste?", options: ["Nitrogen", "Potassium, iron, and calcium", "Phosphorus", "Carbon dioxide"], answerIndex: 1 },
           { question: "What does interveinal yellowing on new leaves indicate in aquaponics?", options: ["Potassium deficiency", "Iron deficiency", "Nitrogen excess", "pH too high"], answerIndex: 1 },

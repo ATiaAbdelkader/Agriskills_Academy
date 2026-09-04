@@ -40,6 +40,22 @@ export const extraCourse71: ExtraCourse = {
         { type: "code", text: "LIVESTOCK SENSOR COMPARISON\n\nSensor Type       │ Metrics          │ Battery  │ Cost/Animal │ Best For\n──────────────────┼──────────────────┼──────────┼─────────────┼──────────\nRumen bolus       │ Temp + pH        │ 3-5 yrs  │ $50-100     │ Metabolic\nSmart ear tag     │ Accel + temp +GPS│ 2-3 yrs  │ $25-50      │ General\nNeck collar       │ Accel + mic      │ 3-5 yrs  │ $30-60      │ Rumination\nLeg band (poultry)│ Accelerometer    │ 6-12 mo  │ $5-15       │ Activity\nCamera (thermal)  │ Visual + thermal │ N/A      │ $200-1,000  │ Behavior\n\nCOMMUNICATION PROTOCOLS\n───────────────────────\nProtocol  │ Range   │ Speed   │ Power   │ Best For\n──────────┼─────────┼─────────┼─────────┼─────────────\nLoRaWAN   │ 2-10 km │ 1 kbps  │ Ultra-low│ Pastures\nBLE       │ 10-50m  │ 1 Mbps  │ Low     │ Barns\nZigbee    │ 10-100m │ 250 kbps│ Low     │ Dense barns\nNB-IoT    │ Cellular│ 100 kbps│ Medium  │ Remote areas\nWi-Fi     │ 50-100m │ 50 Mbps │ High    │ Cameras\n\nDATA VOLUME (200-cow dairy)\n────────────────────────────\nData Type    │ Raw/day    │ After Edge │ Reduction\n─────────────┼────────────┼────────────┼───────────\nWearable     │ 50 MB      │ 1 MB       │ 98%\nCamera       │ 500 MB     │ 4 MB       │ 99%\nTotal        │ 550 MB     │ 5 MB       │ 99%\n\nUpload via cellular (5 MB/day) = $2-5/month" },
         { type: "video", caption: "Introduction and overview.", url: "https://www.youtube.com/watch?v=0N8hZBa0vGo" },
         { type: "video", caption: "Watch: Smart Livestock -- How IoT sensors and AI are revolutionizing animal health management.", url: "https://www.youtube.com/watch?v=qBZG3leMZMY" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "PMC — Wearable device for real-time cattle health monitoring",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11617366/",
+              note: "Design and evaluation of a wearable continuous health monitoring device for cattle.",
+            },
+            {
+              label: "Ferreira 2025 — Emerging sensors for livestock",
+              url: "https://www.sciencedirect.com/science/article/pii/S1751731125001107",
+              note: "Review of collars, ear tags, and miniaturized electronic systems for cattle health.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why must livestock monitoring systems process data at the edge rather than streaming raw data to the cloud?", options: ["Clouds are too expensive", "A 200-cow dairy generates 550 MB/day of raw data; edge processing reduces this to 5 MB of summaries, making cellular upload feasible at $2-5/month", "Edge devices are faster", "Cloud processing is illegal for farm data"], answerIndex: 1 },
           { question: "Which sensor provides the most diagnostic value per dollar for cattle metabolic disease monitoring?", options: ["Smart ear tag", "Rumen bolus -- measures pH and temperature continuously with 3-5 year battery life at $50-100 per animal", "Thermal camera", "GPS collar"], answerIndex: 1 },
@@ -66,6 +82,22 @@ export const extraCourse71: ExtraCourse = {
         { type: "note", tone: "info", text: "The single most common mistake in AI livestock monitoring is setting static thresholds instead of learning individual baselines. A threshold of 'alert if rumination drops below 350 minutes' will miss a high-producing cow whose normal is 480 and alert on a Jerseys cow whose normal is 380. Always use individual baselines with percentage-based deviation thresholds (e.g., alert if rumination drops 20% below individual average for 2+ consecutive days)." },
         { type: "code", text: "BEHAVIORAL BASELINES AND ALERT THRESHOLDS\n\nHEALTHY CATTLE BEHAVIORAL NORMS\n─────────────────────────────────\nBehavior        │ Normal Range    │ Alert Threshold\n────────────────┼─────────────────┼────────────────────\nRumination      │ 400-500 min/day │ <350 or >550 min\nFeed bunk visits│ 10-14 times/day │ <7 or >18 times\nLying time      │ 10-14 hrs/day   │ <8 or >16 hrs\nLying bouts     │ 10-14 bouts/day │ <7 or >18 bouts\nStanding time   │ 10-14 hrs/day   │ <8 or >16 hrs\nSteps           │ 2,000-4,000/day │ <1,000 or >6,000\n\nNOTE: Always learn individual baselines over 14-21 days,\nthen alert on 15-20% deviation from personal norms.\n\nESTRUS DETECTION ACCURACY\n──────────────────────────\nMethod               │ Accuracy  │ Cost/Year\n─────────────────────┼───────────┼─────────────\nVisual observation   │ 50-60%    │ $2,000-5,000\nPedometer/activity   │ 70-80%    │ $5,000-10,000\nAI camera + accel    │ 90-95%    │ $8,000-15,000\nMulti-sensor fusion  │ 93-97%    │ $12,000-20,000\n\nECONOMIC IMPACT (200-cow dairy)\n────────────────────────────────\nMetric                │ Visual   │ AI (95%)\n──────────────────────┼──────────┼──────────\nHeats detected        │ 130/yr   │ 185/yr\nMissed heats          │ 55/yr    │ 10/yr\nCost of missed heats  │ $55,000  │ $10,000\nCost of AI system     │ $0       │ $12,000/yr\nNet benefit           │ baseline │ +$33,000/yr\n\nFEED CONVERSION EFFICIENCY\n───────────────────────────\nLivestock   │ Average FCR │ With AI Precision\n────────────┼─────────────┼──────────────────\nBeef cattle │ 6-8:1       │ 5.5-7:1 (-8%)\nDairy       │ 1.4-1.6:1   │ 1.2-1.4:1 (-12%)\nBroilers    │ 1.8-2.0:1   │ 1.6-1.8:1 (-10%)\nSwine       │ 2.8-3.2:1   │ 2.5-2.9:1 (-10%)" },
         { type: "video", caption: "Hands-on demonstration.", url: "https://www.youtube.com/watch?v=BkV1HjY2NPg" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "arXiv — LoRa-IoT Framework with ML for Remote Livestock",
+              url: "https://arxiv.org/html/2510.07322v1",
+              note: "Modular scalable IoT design for both small farms and large-scale livestock operations.",
+            },
+            {
+              label: "Semtech LoRa Smart Agriculture",
+              url: "https://www.semtech.com/lora/lora-applications/smart-agriculture",
+              note: "Low power consumption and extended battery life for IoT sensors in agriculture.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why do AI livestock monitoring systems need to learn individual baselines rather than using population averages?", options: ["Computers are lazy", "A high-producing Holstein naturally ruminates less than a Jersey; individual baselines catch deviations that population averages miss, reducing false alerts by 40-60%", "Population averages are illegal", "Individual baselines look more impressive"], answerIndex: 1 },
           { question: "How much can accurate AI estrus detection improve economics for a 200-cow dairy?", options: ["About $100/year", "$33,000/year through 30-35 additional detected heats at $250+ each minus $12,000 system cost", "Nothing -- heat detection is free", "$500,000/year"], answerIndex: 1 },
@@ -92,6 +124,22 @@ export const extraCourse71: ExtraCourse = {
         { type: "note", tone: "warn", text: "Never fully automate treatment decisions based on AI alerts alone. AI excels at detection and recommendation, but final treatment decisions must involve qualified veterinary judgment. The goal is faster, better-informed human decisions -- not replacing the veterinarian. Document AI-assisted diagnoses to build a validation dataset that improves model accuracy over time." },
         { type: "code", text: "DATA INTEGRATION ARCHITECTURE\n\nLAYER 1: EDGE (Barn)\n─────────────────────\nSensors -> Gateway -> Edge ML Inference\n  - Process locally (NVIDIA Jetson / Raspberry Pi)\n  - Buffer during outages (72+ hours)\n  - Send summaries only (1-5 MB/day)\n  - Detect anomalies in real-time (<1 second)\n\nLAYER 2: INTEGRATION\n─────────────────────\nMultiple data sources -> Standardized format\n  - Wearables (sensor brand API)\n  - Milking robots (ICAR data model)\n  - Feed systems (bunk sensors)\n  - Environmental (weather station)\n  - Veterinary records (digital SOAP notes)\n\nLAYER 3: ANALYTICS\n───────────────────\nStandardized data -> ML Models -> Predictions\n  - Disease risk scoring (hourly update)\n  - Production forecasting (daily)\n  - Feed optimization (real-time)\n  - Mortality risk (hourly)\n\nLAYER 4: PRESENTATION\n──────────────────────\nPredictions -> Dashboards + Alerts\n  - Manager dashboard (herd overview)\n  - Individual animal cards\n  - Mobile push alerts (critical)\n  - Veterinary interface\n\nPREDICTIVE ANALYTICS PERFORMANCE\n─────────────────────────────────\nUse Case            │ Prediction Window │ Accuracy\n────────────────────┼───────────────────┼──────────\nMastitis detection  │ 2-3 days before   │ 85-90%\nMetritis detection  │ 1-2 days before   │ 80-85%\nKetosis prediction  │ 1-3 days before   │ 82-88%\nLameness detection  │ 2-4 days before   │ 85-92%\nEstrus detection    │ 12-24 hours before│ 90-95%\nMortality risk      │ 24-48 hours before│ 78-85%\n\nIMPLEMENTATION PHASES\n──────────────────────\nPhase │ Timeline │ Scope              │ Budget\n──────┼──────────┼────────────────────┼────────\n1     │ Months 1-3  │ 30-50 sensors,   │ $15-30K\n      │             │ baseline data     │\n2     │ Months 4-6  │ Add cameras,      │ $20-40K\n      │             │ milking integration│\n3     │ Months 7-12 │ Custom ML models,  │ $25-50K\n      │             │ predictive analytics│\n4     │ Year 2+     │ Full scale,        │ $30-60K\n      │             │ automated response │" },
         { type: "video", caption: "Advanced techniques.", url: "https://www.youtube.com/watch?v=NEFGxu2sVYc" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Frontiers — Estrus detection in dairy cattle: updated review",
+              url: "https://www.frontiersin.org/journals/veterinary-science/articles/10.3389/fvets.2026.1807199/full",
+              note: "AI-aided data analyses with biomarker-based chemical sensors and activity-based wearables.",
+            },
+            {
+              label: "Schmeling 2021 — ML Model for Estrus Detection (Animals)",
+              url: "https://www.mdpi.com/2076-2615/11/9/2660",
+              note: "Training and validating ML models for automated estrus detection in dairy cows.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why should AI livestock monitoring augment rather than replace veterinary decisions?", options: ["Veterinarians are too expensive to replace", "AI excels at detection and recommendation, but treatment decisions require qualified clinical judgment -- the goal is faster, better-informed human decisions", "AI cannot make treatment decisions", "Veterinarians refuse to use AI"], answerIndex: 1 },
           { question: "What is the most important principle for livestock data privacy?", options: ["Share all data freely", "Read data ownership clauses carefully -- some platforms claim rights to use your data commercially, so negotiate terms and prefer local storage or federated learning", "Data privacy does not matter for farms", "Always use the cheapest platform"], answerIndex: 1 },
@@ -118,6 +166,22 @@ export const extraCourse71: ExtraCourse = {
         { type: "note", tone: "info", text: "The highest-ROI computer vision application for most dairy farms is automated lameness detection. Early hoof trimming ($50-100 per case) prevents clinical lameness ($300-500 per case), and a single camera system monitoring 100 cows detects 20-30 additional cases per year that would otherwise be missed -- saving $6,000-15,000 annually on a $3,000-5,000 investment." },
         { type: "code", text: "COMPUTER VISION FOR LIVESTOCK\n\nLAMENESS DETECTION FEATURES\n─────────────────────────────\nGait Feature       │ Normal          │ Lameness Indication\n───────────────────┼─────────────────┼──────────────────────\nStep length        │ Symmetric       │ Shortened on affected\nHead bob           │ Minimal         │ Increased amplitude\nBack curvature     │ Flat/mild arch  │ Pronounced hunch\nHip height         │ Even            │ Uneven, dropping\nTurning radius     │ Smooth          │ Wide, cautious\nLying transitions  │ Frequent        │ Reluctant, delayed\n\nBCS MONITORING VIA DEPTH CAMERAS\n─────────────────────────────────\nBCS Score │ Body Description           │ Camera Signal\n──────────┼────────────────────────────┼────────────────\n1.0       │ Emaciated, prominent spine  │ High depth angle\n2.0       │ Thin, visible transverse    │ Moderate angle\n2.5       │ Ideal for most dairy cows   │ Flat rump profile\n3.0       │ Moderate cover              │ Rounded rump\n3.5+      │ Over-conditioned            │ Bulging rump\n\nWeekly BCS drops >0.5 points in 2 weeks = KETOSIS RISK\n\nPOULTRY FLOCK WEIGHT ESTIMATION\n─────────────────────────────────\nMethod         │ Accuracy    │ Speed    │ Cost\n───────────────┼─────────────┼──────────┼─────────\nManual sample  │ +/-10%      │ 30 min   │ Labor\nCamera (top)   │ +/-5%       │ Real-time│ $300-500/cam\nLoad cells     │ +/-2%       │ Real-time│ $500-1,500\n\nCAMERA DEPLOYMENT SPECIFICATIONS\n──────────────────────────────────\nComponent          │ Specification     │ Cost\n───────────────────┼───────────────────┼──────────\n3D depth camera    │ Intel RealSense   │ $300-500\nHousing            │ IP67, wash-down   │ $100-200\nMounting           │ Overhead, 3m high │ $50-100\nLighting           │ LED, consistent   │ $50-200\nEdge computer      │ NVIDIA Jetson Nano│ $150-300\nStorage            │ 7-30 day retention│ $10-50/mo\nCoverage           │ 1 per 50-100 cows │ Total: $700-1,350\n\nROI: Early detection saves $250-400/case" },
         { type: "video", caption: "Practical field application.", url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Yu 2024 — Intelligent wearable device for real-time cattle monitoring",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11617366/",
+              note: "Comprehensive sensor fusion approach for continuous herd health data streams.",
+            },
+            {
+              label: "SARE — Early Prediction of Heat Stress Using AI",
+              url: "https://projects.sare.org/sare_project/gnc22-354/",
+              note: "Precise personalized cattle monitoring using AI and computer vision for early heat stress detection.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How early can 3D camera systems detect lameness compared to human observation?", options: ["The same day", "2-4 days before human-visible limping, enabling preventive hoof trimming that saves $250-400 per case", "Months before", "Cameras cannot detect lameness"], answerIndex: 1 },
           { question: "What BCS change over 2 weeks should trigger a ketosis risk alert?", options: ["Any change at all", "A drop of more than 0.5 points from individual baseline indicates negative energy balance", "Only if BCS drops below 1.0", "BCS changes do not predict ketosis"], answerIndex: 1 },
@@ -144,6 +208,22 @@ export const extraCourse71: ExtraCourse = {
         { type: "note", tone: "warn", text: "Alert fatigue is the most common cause of livestock AI system abandonment. If farmers receive more than 5-8 actionable alerts per day, they stop checking the system within 2-4 weeks. Design alerts with strict suppression logic: batch non-urgent notifications into daily summaries, suppress alerts on animals already under treatment, and calibrate sensitivity to achieve a maximum of 3-5 actionable alerts per day across the entire herd." },
         { type: "code", text: "DISEASE PREDICTION MODELS\n\nMULTI-MODAL FUSION ACCURACY\n─────────────────────────────\nCondition    │ Best Single │ Multi-Modal │ Predict Window\n─────────────┼─────────────┼─────────────┼───────────────\nMastitis     │ 72%         │ 88-92%      │ 1-3 days\nMetritis     │ 68%         │ 85%         │ 1-2 days\nKetosis      │ 70%         │ 82-88%      │ 1-3 days\nLameness     │ 75%         │ 85-92%      │ 2-4 days\nBRD (feedlot)│ 60%         │ 87%         │ 2-4 days\nEstrus       │ 70%         │ 90-95%      │ 12-24 hrs\n\nALERT TIER SYSTEM\n──────────────────\nTier   │ Criteria                    │ Action Required\n───────┼─────────────────────────────┼──────────────────\nGreen  │ All metrics normal          │ None\nYellow │ Single metric deviation     │ Monitor closely\nOrange │ Compound signal deviation   │ Diagnostic protocol\nRed    │ Multiple critical deviations│ Immediate vet\n\nALERT DESIGN RULES\n───────────────────\n1. Max 3-5 actionable alerts/day per farm\n2. Include: animal ID, metrics, baseline comparison,\n   suggested protocol\n3. Suppress: known treatments, transitions, VWP\n4. Batch less urgent into daily summary\n5. Track false positive rate -- target <20%\n\nSUPERVISED LEARNING LOOP\n─────────────────────────\nAlert -> Staff confirms/denies -> Label recorded\n-> Monthly retrain on accumulated labels\n-> Accuracy improves 10-15% over 12-18 months\n\nBRD ECONOMIC IMPACT (5,000-head feedlot)\n─────────────────────────────────────────\nMetric              │ Without AI │ With AI\n────────────────────┼────────────┼─────────\nDetection rate      │ 60%        │ 87%\nDetection timing    │ Late       │ 2-4 days early\nTreatment cost/case │ $200-300   │ $100-200\nMortality           │ 8-12%      │ 5-8%\nAnnual savings      │ baseline   │ $150-300K" },
         { type: "video", caption: "Tools and equipment.", url: "https://www.youtube.com/watch?v=KkED3kFPvTc" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Nature — Cattle lameness detection using depth image and deep learning",
+              url: "https://www.nature.com/articles/s41598-026-40780-4",
+              note: "End-to-end deep learning framework for 24/7 lameness monitoring using top-down depth images.",
+            },
+            {
+              label: "MDPI — Keypoint Tracking-Based Cow Lameness Scoring",
+              url: "https://www.mdpi.com/2306-7381/12/3/218",
+              note: "Novel cow lameness scoring method based on keypoint localization and temporal information.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why does multi-sensor fusion outperform any single sensor for disease prediction?", options: ["More sensors means more data volume", "No single metric is definitive, but combinations of subtle shifts across rumination, temperature, activity, and feeding create reliable diagnostic signatures with 85-92% accuracy", "Single sensors are banned", "Multi-sensor systems are cheaper"], answerIndex: 1 },
           { question: "What is alert fatigue and why does it kill AI adoption?", options: ["Animals becoming tired of alerts", "Farmers receiving more than 5-8 actionable alerts per day stop checking the system within 2-4 weeks -- strict suppression logic is essential to maintain trust", "Sensors running out of battery", "Software bugs in alert systems"], answerIndex: 1 },
@@ -170,6 +250,22 @@ export const extraCourse71: ExtraCourse = {
         { type: "note", tone: "info", text: "The ROI math varies enormously by operation. A 200-cow dairy with high mastitis incidence (15-20 cases/month) sees payback in 8-12 months. A 50-cow low-intensity beef operation may never justify the investment. Calculate your own numbers: count your annual disease events, multiply by cost-per-case, add feed waste reduction and labor savings, and compare to system costs. If the total benefit exceeds system cost by 2x within 18 months, proceed with a pilot." },
         { type: "code", text: "ROI ANALYSIS: 200-COW DAIRY\n\nANNUAL COSTS\n─────────────\nComponent           │ Year 1  │ Year 2-3 (annual)\n────────────────────┼─────────┼───────────────────\nSensors (amortized) │ $7,500  │ $2,500\nEdge computing      │ $2,000  │ $1,500\nPlatform/subscription│ $3,000  │ $3,000\nConnectivity (cell) │ $600    │ $600\nReplacement sensors │ $500    │ $1,000\n────────────────────┼─────────┼───────────────────\nTotal annual cost   │ $13,600 │ $8,600\n\nANNUAL BENEFITS\n───────────────\nBenefit                     │ Value\n────────────────────────────┼──────────\nMastitis early detection    │ $6,000\n(30 cases x $200 saved)     │\nImproved estrus detection   │ $6,250\n(25 pregnancies x $250)     │\nFeed waste reduction        │ $6,400\n(8% of $80,000 feed bill)   │\nLabor savings               │ $3,650\n(30 min/day x $20/hr x 365)│\n────────────────────────────┼──────────\nTotal annual benefit        │ $22,300\n\nNET BENEFIT\n────────────\nYear 1:  $22,300 - $13,600 = $8,700\nYear 2:  $22,300 - $8,600  = $13,700\nYear 3:  $22,300 - $8,600  = $13,700\n\n3-Year Total: $36,100 net benefit\nPayback: 15-18 months\n3-Year ROI: 135%\n\nFAILURE MODE PREVENTION\n─────────────────────────\nFailure Mode      │ Impact │ Prevention\n──────────────────┼────────┼────────────────────\nSensor loss        │ 5-10%  │ Check during handling\nAlert fatigue      │ High   │ Calibrate baselines\nConnectivity loss  │ Medium │ Edge caching\nStaff resistance   │ High   │ Involve in validation\nModel drift        │ Medium │ Quarterly retraining" },
         { type: "video", caption: "Troubleshooting and tips.", url: "https://www.youtube.com/watch?v=pqVMBWhb2dY" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "PMC — AI-Driven Multimodal Sensing for Early Health Detection",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12896773/",
+              note: "Multimodal AI framework for real-time health monitoring in dairy cows integrating physiological data.",
+            },
+            {
+              label: "MDPI — AI-Powered Early Detection of Cattle Diseases",
+              url: "https://www.mdpi.com/2673-2688/7/4/137",
+              note: "Integrated image classification approach for early detection of cattle diseases.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why must livestock AI systems be designed for weekly internet outages rather than assuming constant connectivity?", options: ["Internet is always reliable on farms", "Steel roofing blocks cellular, rural broadband is shared and limited, and edge computing with store-and-forward caching handles 72+ hours of outage gracefully", "Outages are illegal", "Edge devices cannot store data"], answerIndex: 1 },
           { question: "What is the 3-year ROI for a 200-cow dairy AI monitoring system?", options: ["50%", "135% -- generating $36,100 in net benefits over 3 years against $13,600 first-year cost declining to $8,600/year", "0% -- it never pays back", "500%"], answerIndex: 1 },

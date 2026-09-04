@@ -38,6 +38,22 @@ export const extraCourse73: ExtraCourse = {
         { type: "note", tone: "info", text: "Start with the most profitable crop per square foot: microgreens ($20-50/lb, 7-14 day cycle, 10-20 cents of seed per tray) and edible flowers ($50-100/lb). These high-value, fast-turnover crops fund expansion into larger-scale production. A 100 sq ft microgreen operation can generate $2,000-4,000/month in revenue -- enough to fund a full urban farm startup." },
         { type: "code", text: "URBAN FARMING MODEL COMPARISON\n\nModel            │ Startup Cost │ Space Need  │ Revenue/yr │ Difficulty\n─────────────────┼──────────────┼─────────────┼────────────┼───────────\nRooftop farm     │ $50-200K     │ 1,000+ sqft │ $40-150K   │ Hard\nContainer farm   │ $40-120K     │ 320 sqft    │ $50-100K   │ Medium\nCommunity garden │ $1-5K        │ 200-2000sf  │ $5-20K     │ Easy\nVertical tower   │ $5-25K       │ 50-200 sqft │ $15-50K    │ Medium\nBalcony farm     │ $200-2K      │ 20-100 sqft │ $0.5-2K    │ Easy\n\nPREMIUM PRICING (urban vs wholesale)\n─────────────────────────────────────\nProduct          │ Wholesale    │ Urban Farm    │ Premium\n─────────────────┼──────────────┼───────────────┼─────────\nSpecialty greens │ $3-5/lb      │ $15-30/lb     │ 3-6x\nMicrogreens      │ $15-25/lb    │ $30-50/lb     │ 2x\nEdible flowers   │ $25-40/lb    │ $50-100/lb    │ 2-3x\nHerbs (bunch)    │ $1-2/bunch   │ $3-6/bunch    │ 2-3x\n\nREVENUE STACKING (1/10-acre rooftop)\n─────────────────────────────────────\nStream                │ Annual Revenue\n──────────────────────┼────────────────\nCSA (30 members)      │ $39,000-62,400\nRestaurant sales      │ $15,000-30,000\nFarmers market        │ $10,000-20,000\nWorkshops/tours       │ $5,000-15,000\nValue-added products  │ $5,000-10,000\nFarm-to-table events  │ $3,000-8,000\n──────────────────────┼────────────────\nTotal                 │ $77,000-145,400" },
         { type: "video", caption: "Introduction and overview.", url: "https://www.youtube.com/watch?v=BkV1HjY2NPg" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA NAL — Urban Agriculture Resources",
+              url: "https://www.nal.usda.gov/farms-and-agricultural-production-systems/urban-agriculture",
+              note: "Guide for producers navigating programs that support urban farming.",
+            },
+            {
+              label: "NE2401 — Urban Agriculture Innovation Multistate Project",
+              url: "https://nimss.org/projects/view/mrp/outline/19111",
+              note: "Assess impact and improve outcomes of urban ag on environmental quality and socioeconomic factors.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the most profitable crop per square foot for a new urban farm to start with?", options: ["Tomatoes", "Microgreens at $20-50/lb with 7-14 day cycle, generating $2,000-4,000/month from 100 sq ft", "Corn", "Potatoes"], answerIndex: 1 },
           { question: "At what lead contamination level should urban growers avoid planting in native soil?", options: ["100 ppm", "400 ppm -- use raised beds with imported clean media or switch to hydroponics", "1,000 ppm", "Lead never matters in urban farming"], answerIndex: 1 },
@@ -64,6 +80,22 @@ export const extraCourse73: ExtraCourse = {
         { type: "note", tone: "warn", text: "Never begin rooftop farm construction without a structural engineer's written assessment. If the building was not designed for green roof loads, the saturated weight of growing media and water can exceed roof capacity, causing structural failure, building damage, and legal liability. The $2,000-5,000 assessment cost is trivial compared to the risk." },
         { type: "code", text: "ROOFTOP STRUCTURAL LOAD GUIDE\n\nLOAD CAPACITY BY ROOF TYPE\n───────────────────────────\nRoof Type          │ Typical Capacity │ Farmable?\n────────────────────┼──────────────────┼───────────\nResidential (flat)  │ 20-30 lbs/sqft   │ Extensive only\nCommercial (flat)   │ 30-50 lbs/sqft   │ Extensive +\nIndustrial          │ 50-100 lbs/sqft  │ Intensive\nNew construction    │ 80-150 lbs/sqft  │ Full intensive\n(designed for green)\n\nGROWING MEDIA WEIGHTS (per cu ft, saturated)\n─────────────────────────────────────────────\nMedia                    │ Dry    │ Saturated\n─────────────────────────┼────────┼──────────\nStandard soil            │ 55 lbs │ 80-120 lbs\nLightweight mix          │ 30 lbs │ 40-60 lbs\n(expanded shale/perlite) │        │\nPerlite/compost blend    │ 20 lbs │ 30-40 lbs\nHydroponic (NFT/DWC)     │ N/A    │ 15-30 lbs\n\n6-INCH RAISED BED WEIGHT PER SQFT\n───────────────────────────────────\nMedia Type     │ Dry      │ Saturated\n───────────────┼──────────┼──────────\nStandard soil  │ 27 lbs   │ 40-60 lbs\nLightweight    │ 15 lbs   │ 20-30 lbs\nHydroponic     │ N/A      │ 8-15 lbs\n\nWATER HARVESTING POTENTIAL\n───────────────────────────\nRoof Area  │ 1-inch rain │ Annual (40in)\n───────────┼──────────────┼──────────────\n500 sqft   │ 300 gallons  │ 12,000 gal\n1,000 sqft │ 600 gallons  │ 24,000 gal\n2,000 sqft │ 1,200 gallons│ 48,000 gal\n\nIBC tote (275 gal) costs $50-100" },
         { type: "video", caption: "Hands-on demonstration.", url: "https://www.youtube.com/watch?v=NEFGxu2sVYc" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "CAFS — Urban Ag and Innovative Production: Local Policy Guide",
+              url: "https://cafs.vermontlaw.edu/resource-library/urban-agriculture-and-innovative-production-a-guide-to-local-policy",
+              note: "How local governments across the U.S. shape laws and regulations impacting urban farms.",
+            },
+            {
+              label: "APA — Urban Agriculture Knowledge Base",
+              url: "https://www.planning.org/knowledgebase/urbanagriculture/",
+              note: "Economic development goals and financing tools for urban agriculture development.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why must a structural engineer assess the roof before farming?", options: ["It is optional for new farms", "Saturated growing media can weigh 80-150 lbs/sq ft, far exceeding most roofs designed for 20-30 lbs/sq ft -- risking collapse and liability", "Structural engineers are required for gardening", "Roofs never need assessment"], answerIndex: 1 },
           { question: "What is the lightest rooftop growing system option?", options: ["Soil raised beds", "Hydroponic NFT/DWC systems at 15-30 lbs/sq ft, yielding the highest produce per square foot", "Concrete planters", "Wooden raised beds with native soil"], answerIndex: 1 },
@@ -89,6 +121,22 @@ export const extraCourse73: ExtraCourse = {
         { type: "note", tone: "info", text: "Apply for USDA Community Food Projects (CFP) grants ($10,000-400,000 over 1-4 years) specifically designed for urban food access projects. The grants fund production, distribution, education, and capacity building. Application deadline is typically February. Pair with local community foundation grants for maximum funding." },
         { type: "code", text: "COMMUNITY IMPACT METRICS\n\nFOOD ACCESS IMPACT\n───────────────────\nMetric                          │ Annual Target\n────────────────────────────────┼───────────────\nProduce to food-insecure families│ 5,000+ lbs\nSNAP/EBT transactions            │ 200+\nVolunteer hours                  │ 1,000+\nEducational participants         │ 500+\nJobs created (FTE)               │ 2-5\nVacant lots transformed          │ 1-3\nFood miles eliminated            │ 10,000+\n\nGRANT FUNDING OPPORTUNITIES\n────────────────────────────\nSource                    │ Amount      │ Focus\n──────────────────────────┼─────────────┼──────────────\nUSDA CFP                  │ $10-400K    │ Food access\nLocal community foundation│ $5-25K      │ Community dev\nCorporate CSR             │ $10-100K    │ Sustainability\nState agriculture grants  │ $5-50K      │ Urban ag\nCrowdfunding (Kiva, GCF)  │ $5-50K      │ General\n\nEDUCATIONAL PROGRAM REVENUE\n─────────────────────────────\nProgram           │ Price       │ Sessions/yr │ Revenue\n──────────────────┼─────────────┼─────────────┼─────────\nSchool partnerships│ $500-2K/sem│ 5-10 schools│ $5-20K\nWorkforce training │ $2-10K/grant│ 2-4 grants  │ $8-40K\nSummer camps       │ $200-400/kid│ 20-40 kids  │ $8-16K\nCorporate events   │ $1.5-5K/ev │ 8-12 events │ $12-60K\nFarm-to-table      │ $75-150/person│ 4 events   │ $6-18K\n──────────────────┼─────────────┼─────────────┼─────────\nTotal education rev│             │             │ $39-154K" },
         { type: "video", caption: "Advanced techniques.", url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Penn State Extension — Green Roofs: Benefits and Design",
+              url: "https://extension.psu.edu/green-roofs-benefits-and-design-considerations/",
+              note: "Green roofs as effective stormwater management for improving urban sustainability.",
+            },
+            {
+              label: "Whittinghill 2012 — Role of Green Roof Technology in Urban Agriculture",
+              url: "https://www.cambridge.org/core/journals/renewable-agriculture-and-food-systems/article/role-of-green-roof-technology-in-urban-agriculture/DBF55A3247A3270F8F790C3C8CF302C8",
+              note: "Green roofs reduce use of contaminated land in urban agriculture.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How does vacant lot greening affect neighborhood safety according to research?", options: ["No measurable effect", "University of Pennsylvania study found 29% reduction in gun violence within 500 feet of greened vacant lots", "It increases crime", "It only affects property values"], answerIndex: 1 },
           { question: "Why is community ownership important in urban food justice farming?", options: ["It is cheaper", "Community-owned farms ensure the people who benefit control the resource, preventing external organizations from extracting value or contributing to gentrification", "It is required by law", "Ownership does not matter"], answerIndex: 1 },
@@ -114,6 +162,22 @@ export const extraCourse73: ExtraCourse = {
         { type: "note", tone: "warn", text: "Lead contamination is the most common and dangerous urban soil issue. Even at 200-400 ppm (below EPA screening levels), lead can accumulate in leafy greens and root crops. Always test, always wash produce, and always add phosphate to bind lead. For gardens near old buildings (pre-1978), assume lead contamination until tested otherwise." },
         { type: "code", text: "URBAN SOIL CONTAMINATION GUIDE\n\nEPA RESIDENTIAL SCREENING LEVELS\n──────────────────────────────────\nContaminant │ Screen Level │ Source\n────────────┼──────────────┼─────────────────────\nLead        │ 400 ppm      │ Paint, gasoline, dust\nArsenic     │ 40 ppm       │ Pesticides, CCA wood\nCadmium     │ 70 ppm       │ Industrial waste\nMercury     │ 23 ppm       │ Coal combustion\nChromium    │ 230 ppm      │ Industrial\n\nREMEDIATION BY CONTAMINATION LEVEL\n────────────────────────────────────\nLevel          │ Strategy               │ Cost/sqft\n───────────────┼────────────────────────┼──────────\nBelow screening│ Amend with compost     │ $0.50-2\n1.5-3x screen  │ Raised bed + 12in clean│ $3-8\n>3x screen     │ Hydroponics/containers │ $5-15\n               │ or 18in+ clean media   │\n\nLEAD MANAGEMENT IN RAISED BEDS\n────────────────────────────────\n1. Barrier fabric on bottom/sides\n2. 6+ inches clean fill between native soil\n3. Add phosphate (bone meal) to bind lead\n4. Never till native soil into beds\n5. Wash all produce thoroughly\n6. Cover bare soil to prevent dust\n\nPhosphate binding reduces lead\nbioavailability by 30-60%" },
         { type: "video", caption: "Practical field application.", url: "https://www.youtube.com/watch?v=pqVMBWhb2dY" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "CBCF — Urban Farming and AI for Food Insecurity",
+              url: "https://www.cbcfinc.org/capstones/economic-opportunity/fields-of-opportunity-exploring-the-intersection-of-urban-farming-and-ai-solutions-for-food-insecurities-in-black-communities/",
+              note: "Soil testing ensures appropriate measures for contaminated soils in urban farming.",
+            },
+            {
+              label: "MSU Extension — Cost of Soil Testing for Urban Agriculture",
+              url: "https://www.canr.msu.edu/news/the_high_cost_of_soil_testing_for_urban_agriculture_makes_financial_sustain",
+              note: "Testing protocol with 95% certainty of detection of lead in urban soils.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the EPA residential soil screening level for lead?", options: ["50 ppm", "400 ppm -- above this, use raised beds with imported clean media or complete soil avoidance", "1,000 ppm", "5,000 ppm"], answerIndex: 1 },
           { question: "How does adding phosphate fertilizer help with lead-contaminated soil?", options: ["It removes lead from the soil", "Phosphate binds lead into insoluble lead phosphate, reducing bioavailability by 30-60% and making it less available for plant uptake", "It increases lead absorption", "Phosphate does not affect lead"], answerIndex: 1 },
@@ -140,6 +204,22 @@ export const extraCourse73: ExtraCourse = {
         { type: "note", tone: "info", text: "For urban growers evaluating container farms: Freight Farms charges $40,000-120,000 for a complete turnkey container, but DIY conversions using a used shipping container ($2,000-5,000), basic insulation ($1,000-2,000), LED grow lights ($2,000-5,000), and hydroponic system ($1,000-3,000) can achieve 80% of the commercial system's output for 30% of the cost. The trade: no tech support, warranty, or automated climate control." },
         { type: "code", text: "URBAN CEA ECONOMICS\n\nSYSTEM COMPARISON\n──────────────────\nSystem        │ Cost/sqft │ Yield          │ Electricity\n──────────────┼───────────┼────────────────┼─────────────\nVertical tower│ $5-20     │ 20-40 plants/m2│ Minimal\nNFT channels  │ $5-15     │ 4-8 plants/sf  │ Pump only\nDWC reservoir │ $3-8      │ 4-10 plants/sf │ Pump + air\nContainer farm│ $125-375  │ 1 acre equiv   │ $400-800/mo\nIndoor vertical│ $150-500 │ 100-350x outdoor│ $800-3K/mo\n\nENERGY IMPACT ON PROFITABILITY\n────────────────────────────────\nElec. Cost  │ Cost/Head │ Margin    │ ROI Period\n─────────────┼───────────┼───────────┼────────────\n$0.08/kWh    │ $1.20-1.80│ $1.50-3.00│ 2-3 years\n$0.12/kWh    │ $1.80-2.50│ $1.00-2.20│ 3-4 years\n$0.15/kWh    │ $2.00-3.00│ $0.50-1.50│ 4-5 years\n$0.20/kWh    │ $2.80-4.00│ $0.00-0.70│ 5-7 years\n$0.25/kWh    │ $3.50-5.00│ -$0.50-0.20│ Never\n\nLED EFFICACY BY CROP\n─────────────────────\nCrop       │ PPFD     │ Hours │ kWh/sf/yr │ Cost\n───────────┼──────────┼───────┼───────────┼──────\nLettuce    │ 200-400  │ 14-16 │ 8-12      │ $1-2\nHerbs      │ 200-300  │ 12-16 │ 6-10      │ $0.75-1.50\nMicrogreens│ 200-300  │ 12-14 │ 5-8       │ $0.50-1.20\nTomatoes   │ 400-800  │ 14-18 │ 20-35     │ $3-5\n\nREVENUE PER SQFT/YEAR\n──────────────────────\nCrop         │ Revenue/sf/yr │ Best For\n─────────────┼───────────────┼──────────────────\nMicrogreens  │ $100-300      │ Highest ROI crop\nLettuce      │ $20-50        │ Consistent demand\nHerbs        │ $40-100       │ Restaurant supply\nEdible flowers│ $150-400     │ Premium niche\nTomatoes     │ $10-30        │ Outdoor better" },
         { type: "video", caption: "Tools and equipment.", url: "https://www.youtube.com/watch?v=KkED3kFPvTc" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UCANR — Soils in Urban Agriculture: Testing and Remediation",
+              url: "https://ucanr.edu/?legacy-file=197207.pdf&legacy-file-path=sites/UrbanAg/files/",
+              note: "Risks of swallowing or inhaling contaminated soil and dust for urban farmers.",
+            },
+            {
+              label: "EPA — Brownfields and Urban Agriculture FAQ",
+              url: "https://www.epa.gov/brownfields/frequent-questions-about-brownfields-and-urban-agriculture",
+              note: "Brownfields assessment grants for community-wide and property-specific contamination reviews.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the breakeven electricity price for profitable indoor leafy green production?", options: ["$0.05/kWh", "$0.18-0.22/kWh -- above this threshold, indoor production becomes unprofitable for leafy greens", "$0.50/kWh", "Electricity cost does not affect profitability"], answerIndex: 1 },
           { question: "Which crop generates the highest revenue per square foot in indoor urban farming?", options: ["Tomatoes", "Microgreens at $100-300/sq ft/year with 7-14 day cycle and $20-50/lb pricing", "Potatoes", "Corn"], answerIndex: 1 },
@@ -165,6 +245,22 @@ export const extraCourse73: ExtraCourse = {
         { type: "note", tone: "info", text: "Start with the revenue stream that has the lowest barrier to entry and fastest cash flow: farmers market sales ($50-200/day, same-day cash) or restaurant direct sales (weekly invoicing). Once this anchors cash flow, layer in education, events, and value-added products. Apply for grants in year 2-3 once you have measurable impact data to support the application." },
         { type: "code", text: "URBAN FARM REVENUE STACKING MODEL\n\n1/10-ACRE ROOFTOP FARM ANNUAL REVENUE\n───────────────────────────────────────\nStream              │ Low Est   │ High Est\n────────────────────┼───────────┼──────────\nCSA (30 members)    │ $39,000   │ $62,400\nRestaurant sales    │ $15,000   │ $30,000\nFarmers market      │ $10,000   │ $20,000\nWorkshops/tours     │ $8,000    │ $23,000\nSchool partnerships │ $5,000    │ $10,000\nFarm-to-table events│ $3,000    │ $8,000\nValue-added products│ $5,000    │ $10,000\nGrants/funding      │ $10,000   │ $50,000\nCorporate events    │ $5,000    │ $15,000\n────────────────────┼───────────┼──────────\nTotal Revenue       │ $100,000  │ $238,400\n\nOPERATING COSTS\n────────────────\nLabor (2-3 FTE)     │ $30,000   │ $60,000\nSupplies/seed       │ $5,000    │ $10,000\nRent/lease          │ $5,000    │ $15,000\nUtilities/water     │ $3,000    │ $8,000\nInsurance           │ $1,000    │ $3,000\nMarketing/admin     │ $2,000    │ $5,000\nEquipment/maint.    │ $4,000    │ $8,000\n────────────────────┼───────────┼──────────\nTotal Costs         │ $50,000   │ $109,000\n\nNet Income          │ $50,000   │ $129,400\n\nPOLICY INCENTIVES\n──────────────────\nCity          │ Program               │ Benefit\n──────────────┼───────────────────────┼──────────\nDetroit       │ Land Bank lots        │ $100-1K\nNYC           │ Tax assessment        │ 10-30% reduction\nChicago       │ Green Healthy Lots    │ Free lots\nPortland      │ Urban farm zone       │ Permitting ease\nUSDA          │ Urban Ag grants       │ $10-400K" },
         { type: "video", caption: "Troubleshooting and tips.", url: "https://www.youtube.com/watch?v=0N8hZBa0vGo" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Extension OKState — Principles of Small-Scale Aquaponics",
+              url: "https://extension.okstate.edu/fact-sheets/principles-of-small-scale-aquaponics",
+              note: "Overview of principles and practices for small-scale aquaponic systems.",
+            },
+            {
+              label: "NMSU CR680 — Water Quality Parameters in Aquaponics",
+              url: "https://pubs.nmsu.edu/_circulars/CR680/",
+              note: "Ammonia excreted by fish removed by nitrifying bacteria in aquaponic systems.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What percentage of revenue does the largest US urban farming operation (Brooklyn Grange) derive from its single largest revenue stream?", options: ["80-90%", "No single stream exceeds 35% -- revenue is diversified across produce, events, education, apiary, and consulting", "100% from produce sales", "50% from one stream"], answerIndex: 1 },
           { question: "What is the recommended first revenue stream for a new urban farm?", options: ["Grant writing", "Farmers market sales or restaurant direct sales for lowest barrier to entry and fastest cash flow", "Online courses", "Corporate consulting"], answerIndex: 1 },

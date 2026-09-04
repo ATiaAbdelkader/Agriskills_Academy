@@ -41,6 +41,22 @@ export const extraCourse72: ExtraCourse = {
         { type: "code", text: "VINEYARD MAPPING DATA STACK\n\nDATA LAYER       │ Source              │ Resolution │ Cost/Acre\n─────────────────┼─────────────────────┼────────────┼───────────\nNDVI vigor       │ Drone/satellite     │ 0.5-5m     │ $3-15\nSoil EC texture  │ Veris/EM38          │ 1-5m       │ $15-30\nTopography/LiDAR │ Drone/survey        │ 0.5-1m     │ $10-25\nSoil nutrients   │ Grid sampling       │ 0.5-1 ha   │ $8-15\nYield map        │ Harvester GPS       │ Per row    │ Included\nHistorical yield │ 3-5 year average    │ Per row    │ Free\n\nNDVI INTERPRETATION FOR VINEYARDS\n──────────────────────────────────\nNDVI Range │ Vigor Level     │ Action Required\n───────────┼─────────────────┼───────────────────────\n0.2-0.3    │ Bare soil       │ Planting/investigate\n0.3-0.4    │ Very low vigor  │ Fertigation, review\n0.4-0.6    │ Moderate (ideal)│ Standard management\n0.6-0.8    │ High vigor      │ Canopy thinning\n0.8+       │ Excessive       │ Aggressive management\n\nMANAGEMENT ZONE CONSTRUCTION\n─────────────────────────────\nStep 1: Collect 3+ years NDVI, soil EC, yield data\nStep 2: Layer in GIS (QGIS, free or ArcGIS)\nStep 3: K-means cluster into 3-5 zones\nStep 4: Verify zones against visual inspection\nStep 5: Create VRA prescriptions per zone\nStep 6: Revisit zones every 3-5 years\n\nZONE MANAGEMENT RESULTS\n────────────────────────\nMetric                │ Uniform Mgmt │ Zone Mgmt\n──────────────────────┼───────────────┼──────────\nInput waste           │ 20-40%        │ 5-10%\nHarvest uniformity    │ +/-3 Brix     │ +/-1 Brix\nQuality tier captures │ 1 tier        │ 2-3 tiers\nAnnual input savings  │ baseline      │ +$50-200/acre" },
         { type: "video", caption: "Introduction and overview.", url: "https://www.youtube.com/watch?v=0N8hZBa0vGo" },
         { type: "video", caption: "Watch: Precision Viticulture -- How technology is transforming vineyard management from guesswork to data-driven decisions.", url: "https://www.youtube.com/watch?v=PXjktKz9n3k" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "MDPI — Sustainable and Precision Viticulture: Systematic Insights",
+              url: "https://www.mdpi.com/2077-0472/16/13/1370",
+              note: "NDVI and remote sensing for monitoring vine vigor and water status.",
+            },
+            {
+              label: "Bramley 2020 — Precision Viticulture Approaches to Terroir",
+              url: "https://oeno-one.eu/article/view/3858",
+              note: "Quantitative spatial analysis methods for terroir analysis at regional scale.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What NDVI range is ideal for quality wine grape production?", options: ["0.8-1.0 -- maximum vigor", "0.4-0.6 -- moderate vigor where flavor concentration is balanced", "0.1-0.2 -- stressed vines produce best wine", "NDVI is not useful for vineyards"], answerIndex: 1 },
           { question: "How much input waste does zone-based management reduce compared to uniform block management?", options: ["About 5%", "20-40% reduction in wasted inputs by applying treatments only where needed", "Zone management wastes more inputs", "There is no difference"], answerIndex: 1 },
@@ -67,6 +83,22 @@ export const extraCourse72: ExtraCourse = {
         { type: "note", tone: "info", text: "The most common harvest timing mistake is chasing sugar alone. Brix 25 does not guarantee quality if tannins are green, anthocyanins have degraded, or acids are too low. Always measure at least three quality dimensions (sugar, pH/TA, and one phenolic metric) before making harvest decisions. NIR spectroscopy makes multi-dimensional assessment practical at commercial scale." },
         { type: "code", text: "HARVEST TIMING DECISION FRAMEWORK\n\nRIPENING TIMELINE (post-veraison)\n──────────────────────────────────\nWeek  │ Brix  │ pH    │ Anthocyanins │ Tannin Maturity\n──────┼───────┼───────┼──────────────┼────────────────\n1     │ +2    │ +0.02 │ Rising       │ Seeds green\n2     │ +2    │ +0.02 │ Peak         │ Seeds browning\n3     │ +1    │ +0.01 │ Stable       │ Polymerizing\n4     │ +1    │ +0.01 │ Declining    │ Fully mature\n\nNote: Anthocyanins peak 2-4 weeks post-veraison,\nthen decline. Harvesting too late loses color.\n\nQUALITY METRICS BY WINE STYLE\n──────────────────────────────\nStyle         │ Brix  │ pH    │ Anthocyanins │ Tannin\n──────────────┼───────┼───────┼──────────────┼────────\nRed Bordeaux  │ 24-26 │ 3.4-3.6│ >400 mg/L  │ >3.0 AU\nRed Burgundy │ 23-25 │ 3.3-3.5│ >350 mg/L  │ Moderate\nWhite Chard.  │ 21-23 │ 3.1-3.3│ N/A        │ N/A\nSparkling base│ 17-19 │ <3.1  │ N/A        │ N/A\n\nNIR SPECTROSCOPY SPECS\n───────────────────────\nDevice       │ Accuracy  │ Speed      │ Cost\n─────────────┼───────────┼────────────┼──────────\nHandheld     │ +/-0.5 Bx │ 1-2 sec/pt │ $15-30K\nDrone-mounted│ +/-0.8 Bx │ 50-100/min │ $40-80K\nSatellite    │ +/-2 Bx   │ 5-day rev  │ $2-5K/yr\n\nSELECTIVE HARVEST ECONOMICS (per acre)\n───────────────────────────────────────\nTier      │ % of Block │ Price/Ton │ Revenue/Acre\n──────────┼────────────┼───────────┼─────────────\nReserve   │ 20%        │ $4,000-6K │ $800-1,200\nPremium   │ 50%        │ $2,000-3K │ $1,000-1,500\nEntry     │ 30%        │ $800-1.5K │ $240-450\n──────────┼────────────┼───────────┼─────────────\nTotal     │ 100%       │           │ $2,040-3,150\nvs Single-pass (all entry): $1,200-1,800/acre\n\nImprovement: +30-60% revenue per acre" },
         { type: "video", caption: "Hands-on demonstration.", url: "https://www.youtube.com/watch?v=BkV1HjY2NPg" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Elements — Remote Sensing Applications for Viticultural Terroir",
+              url: "https://pubs.geoscienceworld.org/msa/elements/article/14/3/185/531530",
+              note: "Spatial variability in environmental conditions drives significant quality differences.",
+            },
+            {
+              label: "EOSDA — Remote Sensing Technologies in Viticulture",
+              url: "https://eos.com/blog/how-remote-sensing-technologies-help-in-viticulture/",
+              note: "Benefits of remote sensing for grape growers and winemakers.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why should winemakers not harvest based on Brix alone?", options: ["Brix does not matter", "Brix 25 does not guarantee quality if tannins are green, anthocyanins have degraded, or acids are too low -- always measure at least three quality dimensions", "Brix measurement is unreliable", "Sugar does not affect wine"], answerIndex: 1 },
           { question: "How much more revenue per acre does selective multi-pass harvesting generate compared to single-pass?", options: ["About 5% more", "30-60% more by allocating 20% of the block to reserve tier ($4,000-6,000/ton) while capturing premium and entry tiers from the rest", "The same revenue", "Selective harvesting generates less revenue"], answerIndex: 1 },
@@ -93,6 +125,22 @@ export const extraCourse72: ExtraCourse = {
         { type: "note", tone: "warn", text: "The most expensive fermentation mistake is temperature excursions during active fermentation. A red wine fermented at 32C instead of 26C produces elevated volatile acidity (vinegar character), cooked fruit aromas, and reduced aging potential. These faults cannot be corrected post-fermentation. Invest in reliable temperature control -- jacketed tanks with glycol cooling ($5,000-20,000 per tank) pay for themselves in quality preservation." },
         { type: "code", text: "FERMENTATION MANAGEMENT GUIDE\n\nTEMPERATURE RANGES BY WINE STYLE\n──────────────────────────────────\nStyle           │ Primary Temp │ Cold Soak  │ Peak Allowed\n─────────────────┼──────────────┼────────────┼──────────────\nRed Bordeaux     │ 25-28C       │ 5-10C 3-5d │ 30C maximum\nRed Burgundy    │ 22-25C       │ 5-10C 3-5d │ 28C maximum\nWhite Chardonnay │ 12-16C       │ None       │ 18C maximum\nSauvignon Blanc  │ 10-14C       │ None       │ 16C maximum\nRosé             │ 14-18C       │ Brief      │ 20C maximum\nSparkling base   │ 10-14C       │ None       │ 16C maximum\n\nAI FERMENTATION CONTROL BENEFITS\n─────────────────────────────────\nMetric              │ Manual    │ AI-Controlled\n────────────────────┼───────────┼───────────────\nTemperature precision│ +/-2-3C  │ +/-0.5C\nStuck fermentation  │ 5-8%      │ <1%\nNutrient dosing     │ Schedule  │ Demand-based\nQuality consistency │ Variable  │ Measurably improved\n\nYEAST NUTRITION PROTOCOL\n─────────────────────────\nAddition        │ Timing           │ Rate\n────────────────┼──────────────────┼─────────────\nDAP              │ 1/3 sugar depletion│ 250 mg/L\nFermaid-O (orgN) │ 1/3 + 2/3         │ 200 mg/L total\nYeast hulls      │ At inoculation   │ 250 mg/L\nThiamine         │ At inoculation   │ 30 mg/L\n\nSTUCK FERMENTATION RECOVERY\n─────────────────────────────\n1. Verify temperature (adjust to 20-25C)\n2. Add yeast nutrient (DAP 200 mg/L)\n3. Re-inoculate with fresh ADY (1.5x normal rate)\n4. Aerate must gently (introduce 5-8 mg/L O2)\n5. Monitor daily (Brix drop, CO2 evolution)\n\nMLF MONITORING\n───────────────\nL-malic target: <0.1 g/L (complete)\nOptimal temp: 18-22C\nOptimal pH: >3.2\nTimeline: 4-8 weeks\nPrevent in whites: sulfite to 25-30 mg/L free SO2" },
         { type: "video", caption: "Advanced techniques.", url: "https://www.youtube.com/watch?v=NEFGxu2sVYc" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Spectroscopy Online — Prediction of Harvest Time Using NIR",
+              url: "https://www.spectroscopyonline.com/view/prediction-of-the-harvest-time-of-cabernet-sauvignon-grapes-using-near-infrared-spectroscopy",
+              note: "Identification of harvest time of grape clusters using NIR spectroscopy.",
+            },
+            {
+              label: "Power 2019 — From Lab to Vineyard: NIR Evolution (PMC)",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6966591/",
+              note: "NIR spectroscopy as screening tool for rapid analysis of glycosylated compounds.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How does AI-controlled fermentation improve on manual temperature management?", options: ["It eliminates the need for temperature control", "AI maintains +/-0.5C precision (vs +/-2-3C manual), reducing stuck fermentation from 5-8% to <1% and improving wine quality consistency", "AI is less accurate than manual control", "Temperature does not matter for fermentation"], answerIndex: 1 },
           { question: "What is the most expensive fermentation mistake in red winemaking?", options: ["Using the wrong yeast strain", "Temperature excursions above 30C during active fermentation produce volatile acidity and cooked fruit aromas that cannot be corrected post-fermentation", "Fermenting too slowly", "Using stainless steel tanks"], answerIndex: 1 },
@@ -119,6 +167,22 @@ export const extraCourse72: ExtraCourse = {
         { type: "note", tone: "info", text: "The single most impactful canopy management practice for most vineyards is fruit zone leaf removal 2-3 weeks post-veraison. The cost is $50-100/acre (manual) or $30-50/acre (mechanical), and the return is 20-40% improvement in anthocyanin content, 30-50% reduction in Botrytis risk, and measurably higher wine quality scores. This is the highest-ROI canopy practice in viticulture." },
         { type: "code", text: "ZONE MANAGEMENT ECONOMICS (100-acre vineyard)\n\nVRA INPUT SAVINGS\n─────────────────\nInput        │ Uniform │ VRA Zone    │ Savings\n─────────────┼─────────┼─────────────┼─────────\nFertilizer   │ $25/ac  │ $15-20/ac   │ 15-25%\nWater/irrig. │ $50/ac  │ $35-40/ac   │ 20-30%\nCanopy labor │ $200/ac │ $170-180/ac │ 10-15%\n\nSELECTIVE HARVEST REVENUE GAIN\n──────────────────────────────\nTier      │ % Block │ $/Ton    │ Revenue/Acre\n──────────┼─────────┼──────────┼─────────────\nReserve   │ 20%     │ $5,000   │ $1,000\nPremium   │ 50%     │ $2,500   │ $1,250\nEntry     │ 30%     │ $1,200   │ $360\n──────────┼─────────┼──────────┼─────────────\nTotal     │ 100%    │          │ $2,610\nvs Single-pass: $1,600/acre\nGain: +$1,010/acre\n\nCANOPY MANAGEMENT PRESCRIPTIONS\n─────────────────────────────────\nZone Vigor │ Leaf Removal │ Hedging  │ Shoot Thin\n───────────┼──────────────┼──────────┼───────────\nLow        │ Skip         │ None     │ Minimal\nModerate   │ Fruit zone   │ Standard │ Standard\nHigh       │ Full fruit + │ Aggressive│ Aggressive\n           │ upper canopy │          │\n\nFRUIT ZONE LEAF REMOVAL ROI\n────────────────────────────\nCost:        $30-100/acre\nBenefit:     +20-40% anthocyanins\n             -30-50% Botrytis risk\n             +$200-500/acre quality\nROI:         200-500%\nHighest-ROI canopy practice" },
         { type: "video", caption: "Practical field application.", url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "MDPI — Winnie: Sensor-Based System for Real-Time Wine Monitoring",
+              url: "https://www.mdpi.com/2076-3417/15/21/11317",
+              note: "Modular low-cost IoT system for remote monitoring of wine fermentation parameters.",
+            },
+            {
+              label: "PMC — SmartBarrel System for Wine Fermentation Monitoring",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12252443/",
+              note: "IoT-based sensory system that monitors and forecasts wine fermentation processes.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the target winter pruning weight for quality wine grape production?", options: ["10-20 grams per vine", "35-45 grams per vine -- below 30g indicates declining health, above 50g indicates excessive vigor", "100+ grams per vine", "Pruning weight does not matter"], answerIndex: 1 },
           { question: "Why is fruit zone leaf removal the highest-ROI canopy practice?", options: ["It is free", "At $30-100/acre cost, it delivers 20-40% anthocyanin improvement, 30-50% Botrytis risk reduction, and $200-500/acre quality gain (200-500% ROI)", "It reduces yield the most", "It is required by regulation"], answerIndex: 1 },
@@ -145,6 +209,22 @@ export const extraCourse72: ExtraCourse = {
         { type: "note", tone: "warn", text: "The danger of RDI is overshooting the stress threshold. Once SWP drops below -0.8 MPa (for most varieties), stomata close completely, photosynthesis stops, and the vine begins cannibalizing stored carbohydrates. Recovery requires 2-3 weeks of full irrigation, and the damage to current fruit quality and next year's bud fruitfulness is irreversible. Always irrigate proactively when approaching the stress threshold -- it is far cheaper to maintain mild stress than to recover from severe stress." },
         { type: "code", text: "WATER STRESS MONITORING GUIDE\n\nSTEM WATER POTENTIAL (SWP) SCALE\n──────────────────────────────────\nSWP (MPa)  │ Stress Level      │ Action\n───────────┼────────────────────┼─────────────\n-0.2 to -0.4│ Well-watered      │ Reduce irrig\n-0.4 to -0.6│ Mild stress       │ Ideal (reds post-V)\n-0.6 to -0.8│ Moderate stress   │ Monitor closely\n< -0.8     │ Severe stress     │ Irrigate immediately\n< -1.2     │ Lethal            │ Permanent damage\n\nRDI PROTOCOL (Quality Red Wine)\n─────────────────────────────────\nStage          │ Duration       │ Irrigation\n───────────────┼────────────────┼────────────\nBudbreak-set   │ 4-6 weeks      │ 100% ETc\nSet-veraison   │ 6-8 weeks      │ 50-70% ETc\nVeraison-harv  │ 4-6 weeks      │ 40-60% ETc\nPost-harvest   │ 4-8 weeks      │ 60-80% ETc\n\nETc = Crop evapotranspiration\nTarget SWP: -0.4 to -0.6 MPa (never <-0.7)\n\nPRECISION IRRIGATION ECONOMICS\n───────────────────────────────\nMetric               │ Traditional │ Precision RDI\n─────────────────────┼─────────────┼──────────────\nWater use            │ 24-36 ac-in │ 16-24 ac-in\nWater cost/ac        │ $500-800    │ $500-800\nWater savings        │ baseline    │ 30-40%\nWine quality premium │ baseline    │ +$5-15/bottle\nRevenue impact (200t)│ baseline    │ +$200-600K/yr\nTotal annual benefit │ baseline    │ +$204-610K\nInvestment           │ $0          │ $40K + $5K/yr\nPayback              │             │ <6 months" },
         { type: "video", caption: "Tools and equipment.", url: "https://www.youtube.com/watch?v=KkED3kFPvTc" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "MDPI — Grape Quality Zoning and Selective Harvesting",
+              url: "https://www.mdpi.com/2077-0472/12/6/852",
+              note: "Economic efficiency of selective harvesting for small wineries producing super-premium wines.",
+            },
+            {
+              label: "Finco 2022 — Precision Viticulture and Irrigation (MDPI)",
+              url: "https://www.mdpi.com/2073-4441/14/9/1493",
+              note: "Decision-oriented vine water balance model for optimizing precision irrigation.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What stem water potential (SWP) range is ideal for quality red wine production post-veraison?", options: ["-0.1 to -0.2 MPa -- well-watered vines produce best wine", "-0.4 to -0.6 MPa -- mild stress concentrates flavors without halting photosynthesis", "-0.8 to -1.0 MPa -- stressed vines always produce better wine", "SWP does not matter for wine quality"], answerIndex: 1 },
           { question: "Why is it critical never to let SWP drop below -0.8 MPa?", options: ["The vine looks ugly", "Stomata close completely, photosynthesis stops, and recovery requires 2-3 weeks of full irrigation with permanent damage to current fruit and next year's bud fruitfulness", "It wastes water", "The soil becomes too dry to measure"], answerIndex: 1 },
@@ -171,6 +251,22 @@ export const extraCourse72: ExtraCourse = {
         { type: "note", tone: "info", text: "For wineries not yet ready for smart barrels, start with one simple investment: a $300 digital density meter (Anton Paar DMA35 or equivalent) for regular must and wine density measurements. Accurate density tracking (which correlates to sugar/alcohol) during fermentation and aging provides 60% of the analytical value at 5% of the smart barrel investment." },
         { type: "code", text: "SMART BARREL & BLENDING GUIDE\n\nSMART BARREL SENSOR SPECS\n───────────────────────────\nSensor         │ Measurement    │ Accuracy   │ Cost/Barrel\n───────────────┼────────────────┼────────────┼────────────\nTemperature    │ Wine temp      │ +/-0.2C    │ $50-100\nOxygen (OTR)   │ O2 ingress     │ +/-0.5 mg/L│ $80-150\nUllage         │ Wine volume    │ +/-5mm     │ $40-80\nDensity        │ Sugar/alcohol  │ +/-0.5 g/L │ $30-60\nHumidity       │ Ambient RH     │ +/-2%      │ $20-40\n               │                │ Total      │ $200-400\n\nOAK SELECTION BY WINE STYLE\n─────────────────────────────\nStyle           │ Origin   │ Age    │ Toast  │ Cost\n────────────────┼──────────┼────────┼────────┼──────\nBordeaux reserve │ French   │ New-2yr│ Med-Hi │ $1,000+\nPinot Noir      │ French   │ 1yr    │ Medium │ $800-1K\nFruit Cabernet  │ American │ Neutral│ Light  │ $400-600\nValue red       │ Mixed    │ 2yr+   │ Light  │ $300-500\n\nBLENDING OPTIMIZATION\n──────────────────────\nTraditional:  2-3 weeks, intuition-based\nAI-assisted:  2-3 days, data-driven\nImprovement:  +$2-5/bottle consistency premium\n              +10-15% better oak utilization\n              -5-8% over-aging waste\n\nFINANCIAL IMPACT (5,000-barrel winery)\n──────────────────────────────────────\nBenefit                    │ Annual Value\n───────────────────────────┼─────────────\nOak utilization savings    │ $30,000-60K\nReduced over-aging waste   │ $10,000-25K\nBlending labor efficiency  │ $15,000-30K\nQuality premium ($2-5/btl) │ $120,000-300K\n───────────────────────────┼─────────────\nTotal annual benefit       │ $160,000-385K\nInvestment                 │ $100-200K + $10-20K/yr\nPayback                    │ 8-18 months" },
         { type: "video", caption: "Troubleshooting and tips.", url: "https://www.youtube.com/watch?v=pqVMBWhb2dY" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "ScienceDirect — CWSI-Based IoT Decision Support for Wine Grape",
+              url: "https://www.sciencedirect.com/science/article/pii/S2772375523000321",
+              note: "IoT DSS for precision irrigation of wine grape in commercial vineyards under semiarid conditions.",
+            },
+            {
+              label: "CropX — AI-Powered Vision: Measuring Vineyard Water Stress",
+              url: "https://cropx.com/2026/03/24/ai-powered-cropx-vision-measuring-vineyard-water-stress/",
+              note: "Monitor vine water stress more frequently and across larger areas than traditional methods.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the optimal oxygen transmission rate (OTR) for most red wine barrel aging?", options: ["0 mg/L -- completely sealed", "2-5 mg O2 per liter per month, providing controlled micro-oxygenation that polymerizes tannins and develops complexity", "20-30 mg/L -- high oxygen for fast aging", "OTR does not matter for barrel aging"], answerIndex: 1 },
           { question: "How does AI blending optimization improve on traditional trial blending?", options: ["AI cannot blend wine", "AI reduces blending time from weeks to days, improves vintage-to-vintage consistency, and optimizes reserve allocation, translating to $2-5/bottle premium", "AI eliminates the need for tasting", "Traditional blending is always superior"], answerIndex: 1 },
@@ -197,6 +293,22 @@ export const extraCourse72: ExtraCourse = {
         { type: "note", tone: "info", text: "Wine quality maps are intellectual property. Multi-year data showing consistent quality zones, vine water status history, and yield patterns are valuable negotiating tools when discussing grape contracts with wineries. Treat your vineyard data as a business asset -- document it, store it, and leverage it in pricing discussions. Growers who provide data command 10-20% price premiums over those who sell on variety and appellation alone." },
         { type: "code", text: "SELECTIVE HARVEST ECONOMICS\n\nTIER REVENUE COMPARISON (per acre, 4-ton yield)\n──────────────────────────────────────────────────\nTier     │ % Yield │ $/Ton   │ $/Acre  │ Bottles/Acre\n─────────┼─────────┼─────────┼─────────┼─────────────\nReserve  │ 20%     │ $5,000  │ $400    │ 53 (at $60)\nPremium  │ 50%     │ $2,500  │ $500    │ 167 (at $20)\nEntry    │ 30%     │ $1,200  │ $144    │ 60 (at $12)\n─────────┼─────────┼─────────┼─────────┼─────────────\nTotal    │ 100%    │         │ $1,044  │ 280 bottles\n\nvs Single-pass (all at $1,800/ton): $720/acre\nImprovement: +45% revenue per acre\n\nMULTI-YEAR MAP DECISIONS\n──────────────────────────\nPattern                 │ Decision\n────────────────────────┼──────────────────────\nConsistently low yield  │ Replant with new rootstock\nConsistently high qual. │ Designate reserve zone\nIncreasing variability  │ Investigate soil/irrigation\nVintage-stable zones    │ Blend for consistency\n\nTECHNOLOGY STACK ROI (200-acre premium vineyard)\n──────────────────────────────────────────────────\nInvestment (annual)     │ Returns (annual)\n───────────────────────┼──────────────────────────\nNDVI/soil EC: $1-3K    │ Input savings: $4-10K\nZone sampling: $2-3K   │ Selective harvest: $100-300K\nNIR amortized: $5-10K  │ Quality contracts: $4-10K\nPrecision irrig: $2-4K │\nSmart barrels: $5-10K  │\n───────────────────────┼──────────────────────────\nTotal: $15-40K/yr      │ Total: $108-320K/yr\nNet ROI: 270-800%" },
         { type: "video", caption: "Troubleshooting and tips.", url: "https://www.youtube.com/watch?v=pqVMBWhb2dY" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "PMC — SmartBarrel for Wine Fermentation Monitoring",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12252443/",
+              note: "IoT-based sensory system for wine fermentation process monitoring and forecasting.",
+            },
+            {
+              label: "NCD.io — IoT in the Barrel-Aged Spirits Industry",
+              url: "https://ncd.io/blog/iot-in-the-barrel-aged-spirits-industry/",
+              note: "Sensors for measuring temperature, humidity, pressure, and air quality in barrels.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How much additional revenue per acre does selective multi-tier harvesting generate compared to single-pass harvesting?", options: ["About 5% more", "30-60% more by sorting fruit into reserve ($5,000/ton), premium ($2,500/ton), and entry ($1,200/ton) tiers from the same block", "Selective harvesting generates less revenue", "The same revenue"], answerIndex: 1 },
           { question: "What do multi-year quality maps reveal that single-season maps cannot?", options: ["Nothing additional", "Persistent patterns that justify capital investment: consistently underperforming zones needing replanting, high-quality zones for reserve designation, and vintage-independent zone rankings", "Current weather conditions", "Soil type only"], answerIndex: 1 },
