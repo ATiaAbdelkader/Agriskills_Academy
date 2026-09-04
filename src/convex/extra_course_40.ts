@@ -83,6 +83,22 @@ export const extraCourse40: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "USDA Farmers.gov - Urban Grower Resources",
+            url: "https://www.farmers.gov/your-business/urban-growers",
+            note: "Programs, grants and services USDA directs specifically at urban producers.",
+          },
+          {
+            label: "USDA AMS - Urban Agriculture and Innovative Production",
+            url: "https://www.ams.usda.gov/services/local-regional/food-sector/urban-agriculture",
+            note: "The Office of Urban Agriculture - planning and implementation grant support.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Urban Farming Basics",
           passPercent: 70,
@@ -187,6 +203,22 @@ export const extraCourse40: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Virginia Tech SPES-464 - Hydroponic Production: Deep Water Culture",
+            url: "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html",
+            note: "DWC design: ponds, rafts, pumps and oxygenation for leafy greens.",
+          },
+          {
+            label: "USDA National Agricultural Library - Hydroponics",
+            url: "https://www.nal.usda.gov/farms-and-agricultural-production-systems/hydroponics",
+            note: "Definition, system types and a bibliography to go deeper on soilless growing.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Hydroponic Systems Quiz",
           passPercent: 70,
@@ -287,6 +319,22 @@ export const extraCourse40: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Cornell - Controlled Environment Agriculture (CEA)",
+            url: "https://cea.cals.cornell.edu/",
+            note: "Cornell's CEA program - research on greenhouses, warehouses and vertical farms.",
+          },
+          {
+            label: "Virginia Tech SPES-751 - What is Controlled Environment Agriculture?",
+            url: "https://pubs.ext.vt.edu/SPES/spes-751.html",
+            note: "System types, energy and economic realities of indoor production.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Vertical Farming Quiz",
           passPercent: 70,
@@ -384,6 +432,22 @@ export const extraCourse40: ExtraCourse = {
             "Tower Garden: $500-$600, 20-30 plant sites, pays back in 3-6 months",
             "AI monitoring detects deficiencies 3-5 days before visible symptoms",
             "AI integration reduces labor 30-50% and increases yields 10-25%",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "NASA - Indoor Farming Spinoff",
+            url: "https://www.nasa.gov/technology/tech-transfer-spinoffs/nasa-research-launches-a-new-generation-of-indoor-farming/",
+            note: "How NASA plant research seeded commercial aeroponic and indoor systems.",
+          },
+          {
+            label: "NASA Spinoff 2006 - Progressive Plant Growing",
+            url: "https://spinoff.nasa.gov/Spinoff2006/er_2.html",
+            note: "The original aeroponics spinoff story - mist-grown roots and commercial licensing.",
+          },
           ],
         },
         {
@@ -491,6 +555,22 @@ export const extraCourse40: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "USDA Urban Agriculture Tool Kit (PDF)",
+            url: "https://www.nrcs.usda.gov/sites/default/files/2022-10/USDA-UrbanAg-Toolkit.pdf",
+            note: "Business planning, capital, land access and market development for urban farms.",
+          },
+          {
+            label: "NCAT ATTRA - Direct Marketing",
+            url: "https://www.ncat.org/publication/direct-marketing/",
+            note: "Sales channels from farmers markets to CSAs - the revenue side of the model.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Urban Farm Business Quiz",
           passPercent: 70,
@@ -578,6 +658,22 @@ export const extraCourse40: ExtraCourse = {
             "Match the water and fertility schedule to the system: beds, containers, and hydroponics differ.",
             "The community layer — classes, volunteers, school visits — builds customers and advocates.",
             "Track the commercial and the mission bottom lines, and review both quarterly.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "USDA Climate Hub (Northeast) - USDA Urban Agriculture Toolkit",
+            url: "https://www.climatehubs.usda.gov/hubs/northeast/tools/usda-urban-agriculture-toolkit",
+            note: "Operational elements urban farmers face: soils, water, zoning and compliance.",
+          },
+          {
+            label: "USDA FSA - Urban Agriculture and Innovative Production grants",
+            url: "https://www.fsa.usda.gov/news-events/news/06-01-2021/usda-announces-grants-urban-agriculture-innovative-production-2",
+            note: "Funded project examples - food access, education, community partnerships and start-up costs.",
+          },
           ],
         },
         {

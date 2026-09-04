@@ -78,6 +78,22 @@ export const extraCourse37: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "USDA ERS - Farm Sector Income & Finances",
+            url: "https://www.ers.usda.gov/topics/farm-economy/farm-sector-income-finances",
+            note: "The big picture: national and state farm income, costs and the forces behind them.",
+          },
+          {
+            label: "AgMRC - Agricultural Marketing Resource Center",
+            url: "https://www.agmrc.org/",
+            note: "Commodity-by-commodity economics, margins and market structure reference.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Agricultural Economics Basics",
           passPercent: 70,
@@ -181,6 +197,22 @@ export const extraCourse37: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "USDA AMS - Market News",
+            url: "https://www.ams.usda.gov/market-news",
+            note: "Official daily and weekly prices for grains, livestock, produce and more.",
+          },
+          {
+            label: "USDA ERS - Farm & Commodity Policy",
+            url: "https://www.ers.usda.gov/topics/farm-economy/farm-commodity-policy",
+            note: "How markets, reference prices and government programs interact.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Commodity Markets Quiz",
           passPercent: 70,
@@ -277,6 +309,22 @@ export const extraCourse37: ExtraCourse = {
             "Cash flow timing: 6-7 months of expenses before harvest revenue",
             "Financial ratios: Current ratio, debt-to-asset, operating expense ratio",
             "Working capital and managing operating lines of credit",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "FINBIN - Farm Financial Database",
+            url: "https://finbin.umn.edu/",
+            note: "Benchmark whole-farm financials from thousands of real farms - compare your numbers.",
+          },
+          {
+            label: "farmdoc daily - University of Illinois",
+            url: "https://farmdocdaily.illinois.edu/",
+            note: "Weekly research-based analysis of farm financial health, margins and management.",
+          },
           ],
         },
         {
@@ -377,6 +425,22 @@ export const extraCourse37: ExtraCourse = {
             "Processing and manufacturing (value addition)",
             "Distribution, retail, and direct-to-consumer channels",
             "Consumer markets and willingness to pay premiums",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "FAO - Developing Sustainable Food Value Chains: Guiding Principles",
+            url: "https://openknowledge.fao.org/handle/20.500.14283/i4284e",
+            note: "The FAO framework for mapping chain actors, margins and upgrading opportunities.",
+          },
+          {
+            label: "AgMRC - Value Added Agriculture",
+            url: "https://www.agmrc.org/value-added-agriculture",
+            note: "Where margins accumulate - and how farms capture more of the chain.",
+          },
           ],
         },
         {
@@ -484,6 +548,22 @@ export const extraCourse37: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "USDA ERS - Farm Bill Spending",
+            url: "https://www.ers.usda.gov/topics/farm-economy/farm-commodity-policy/farm-bill-spending",
+            note: "How commodity programs, crop insurance and conservation split farm bill outlays.",
+          },
+          {
+            label: "USDA ERS - Title I Crop Commodity Program Provisions",
+            url: "https://www.ers.usda.gov/topics/farm-economy/farm-commodity-policy/title-i-crop-commodity-program-provisions",
+            note: "PLC/ARC mechanics - payment yields, reference prices and how support reaches farms.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Farm Policy Quiz",
           passPercent: 70,
@@ -571,6 +651,22 @@ export const extraCourse37: ExtraCourse = {
             "A put option sets a floor while leaving upside open — you pay a premium for it.",
             "Basis (futures minus local price) decides whether storing grain pays.",
             "A written plan with price targets and staggered sales removes emotional selling.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "USDA RMA - Risk Management Agency",
+            url: "https://rma.usda.gov/",
+            note: "Crop insurance products that anchor a farm's price and yield risk strategy.",
+          },
+          {
+            label: "farmdoc daily - University of Illinois",
+            url: "https://farmdocdaily.illinois.edu/",
+            note: "Marketing, crop-insurance decision and price-analysis articles to ground a written plan.",
+          },
           ],
         },
         {

@@ -83,6 +83,22 @@ export const extraCourse39: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "USDA Climate Hubs",
+            url: "https://www.climatehubs.usda.gov/",
+            note: "Regional science on how a changing climate hits farms - the hub for adaptation facts.",
+          },
+          {
+            label: "USDA - Climate Change Adaptation",
+            url: "https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/office-energy-and-environmental-policy/climate-change/climate-change-adaptation",
+            note: "How USDA agencies deliver climate tools and support to producers.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Climate & Agriculture Quiz",
           passPercent: 70,
@@ -180,6 +196,22 @@ export const extraCourse39: ExtraCourse = {
             "Biochar provides permanent carbon storage (100-1,000+ years)",
             "Each 1% organic matter increase holds 20,000-30,000 gallons more water/acre",
             "Carbon farming simultaneously builds fertility and drought resilience",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "USDA Climate Hub (California) - Soil Health, Amendments and Carbon Farming",
+            url: "https://www.climatehubs.usda.gov/hubs/california/topic/soil-health-soil-amendments-and-carbon-farming",
+            note: "The practice list: compost, biochar, cover crops, reduced tillage and their carbon effects.",
+          },
+          {
+            label: "NRCS - Climate-Smart Mitigation Activities",
+            url: "https://www.nrcs.usda.gov/conservation-basics/climate/climate-smart-mitigation-activities",
+            note: "Conservation practices recognized for sequestering carbon and cutting emissions.",
+          },
           ],
         },
         {
@@ -283,6 +315,22 @@ export const extraCourse39: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Scoping review - Adoption of Climate-Resilient Crops (open access)",
+            url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7553851/",
+            note: "What climate-resilient varieties are, evidence on uptake, and barriers farmers face.",
+          },
+          {
+            label: "USDA ARS - Climate-Resilient Germplasm Research Project",
+            url: "https://www.ars.usda.gov/research/project/?accnNo=443543",
+            note: "How public breeding programs develop germplasm for heat, drought and stress.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Resilient Varieties Quiz",
           passPercent: 70,
@@ -380,6 +428,22 @@ export const extraCourse39: ExtraCourse = {
             "Rainwater harvesting: 1 inch of rain on 1,000 sq ft = 620 gallons",
             "Identify critical growth stages for full irrigation, deficit elsewhere",
             "Water scarcity projected to become agriculture's defining challenge",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "NDSU - Irrigation Scheduling by the Checkbook Method",
+            url: "https://www.ndsu.edu/agriculture/extension/publications/irrigation-scheduling-checkbook-method",
+            note: "A water-budget method that adapts week to week as climate shifts rainfall and heat.",
+          },
+          {
+            label: "CIMIS - California Irrigation Management Information System",
+            url: "https://www.cimis.water.ca.gov/",
+            note: "Reference evapotranspiration data for applying water to actual crop demand.",
+          },
           ],
         },
         {
@@ -483,6 +547,22 @@ export const extraCourse39: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "US EPA - Agriculture Sector Emissions",
+            url: "https://www.epa.gov/ghgemissions/agriculture-sector-emissions",
+            note: "Where farm emissions come from - enteric methane, soils, manure - with reduction leads.",
+          },
+          {
+            label: "US EPA - Sources of Greenhouse Gas Emissions",
+            url: "https://www.epa.gov/ghgemissions/sources-greenhouse-gas-emissions",
+            note: "National inventory context and the share each farm source contributes.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Farm Emissions Quiz",
           passPercent: 70,
@@ -570,6 +650,22 @@ export const extraCourse39: ExtraCourse = {
             "Soil organic matter, water capture, and diversity protect in bad years and pay in good ones.",
             "Agro-advisories and seasonal forecasts are the cheapest adaptation tools available.",
             "Run the roadmap in three horizons: quick steps now, infrastructure mid-term, strategic shifts later.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "USDA Climate Hub (Northeast) - Adaptation Resources for Agriculture",
+            url: "https://www.climatehubs.usda.gov/hubs/northeast/topic/adaptation-resources-agriculture-responding-climate-variability-and-change",
+            note: "A self-guided workbook: identify impacts, assess options, write farm-level actions.",
+          },
+          {
+            label: "USDA Climate Hubs - Partners",
+            url: "https://www.climatehubs.usda.gov/usda-climate-hub-partners",
+            note: "Regional hub network - find the team and tools for your area's adaptation roadmap.",
+          },
           ],
         },
         {

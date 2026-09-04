@@ -78,6 +78,22 @@ export const extraCourse38: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Penn State Extension - Dairy Cattle Nutrition and Feeding",
+            url: "https://extension.psu.edu/animals-and-livestock/dairy/nutrition-and-feeding",
+            note: "Requirements, feed management and water - the core nutrition topic library.",
+          },
+          {
+            label: "UW-Madison Division of Extension Dairy - Understanding Dry Matter",
+            url: "https://dairy.extension.wisc.edu/articles/understanding-dry-matter-a-key-to-better-dairy-feeding-management/",
+            note: "Why every ration decision starts with dry matter - measuring and managing it.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Nutrition Fundamentals",
           passPercent: 70,
@@ -182,6 +198,22 @@ export const extraCourse38: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "OSU Ohioline ANR-0149 - Forage Testing for Beef Cattle",
+            url: "https://ohioline.osu.edu/factsheet/anr-0149",
+            note: "Sampling hay and silage, lab analysis and using RFV to rank quality.",
+          },
+          {
+            label: "Oklahoma State - Forage Quality Interpretations",
+            url: "https://extension.okstate.edu/fact-sheets/forage-quality-interpretations",
+            note: "Reading lab reports: RFV, ADF, NDF and what each number means for feeding.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Feed Quality Quiz",
           passPercent: 70,
@@ -278,6 +310,22 @@ export const extraCourse38: ExtraCourse = {
             "Total Mixed Ration (TMR) improves feed efficiency by 5-15%",
             "Seasonal ration adjustments based on forage quality changes",
             "Always balance for protein AND energy AND minerals together",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Penn State - Total Mixed Rations for Dairy Cows",
+            url: "https://extension.psu.edu/total-mixed-rations-for-dairy-cows/",
+            note: "Building and checking a TMR - nutrient targets, mixing and dry matter consistency.",
+          },
+          {
+            label: "Penn State - Dairy Sense: Predicting Dry Matter Intake",
+            url: "https://extension.psu.edu/dairy-sense-predicting-dry-matter-intake-comparing-new-versus-old-approaches/",
+            note: "Estimating intake from the 2021 nutrient requirements - the anchor for ration balancing.",
+          },
           ],
         },
         {
@@ -385,6 +433,22 @@ export const extraCourse38: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Virginia Tech SPES-707 - Designing a Rotational Grazing System",
+            url: "https://www.pubs.ext.vt.edu/SPES/spes-707/spes-707.html",
+            note: "Paddock layout, stocking density and rest periods for flexible rotational systems.",
+          },
+          {
+            label: "NC State - Pasture Grazing Heights for Rotational Stocking",
+            url: "https://content.ces.ncsu.edu/pasture-grazing-heights-for-rotational-stocking",
+            note: "Graze-and-rest height rules that protect pasture regrowth and animal intake.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Grazing Management Quiz",
           passPercent: 70,
@@ -475,6 +539,22 @@ export const extraCourse38: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Penn State - Preliminary Results of the Feed Assessment",
+            url: "https://extension.psu.edu/preliminary-results-of-the-penn-state-extension-feed-assessment/",
+            note: "What spoiled, improperly packed silage does to intake, milk and herd health.",
+          },
+          {
+            label: "OSU Ohioline ANR-0149 - Forage Testing for Beef Cattle",
+            url: "https://ohioline.osu.edu/factsheet/anr-0149",
+            note: "Sampling stored feed correctly - the check that catches storage problems before they cost you.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Feed Storage Quiz",
           passPercent: 70,
@@ -562,6 +642,22 @@ export const extraCourse38: ExtraCourse = {
             "Rations must track the production stage: lactation, late pregnancy, and the dry period all differ.",
             "Change rations gradually over 7-10 days so the rumen microbes adapt.",
             "Work from the most common cause: check intake and feed quality before supplementing.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Missouri Extension G2230 - Body Condition Scoring of Beef Cattle",
+            url: "https://extension.missouri.edu/publications/g2230",
+            note: "The 1-9 scoring system and how BCS links to rebreeding and health.",
+          },
+          {
+            label: "Oklahoma State - Body Condition Scoring of Cows",
+            url: "https://extension.okstate.edu/fact-sheets/body-condition-scoring-of-cows",
+            note: "Sorting and feeding cows by score - the practical troubleshooting workflow.",
+          },
           ],
         },
         {

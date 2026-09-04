@@ -73,6 +73,22 @@ export const extraCourse32: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "PlantVillage Dataset (GitHub)",
+            url: "https://github.com/spmohanty/plantvillage-dataset",
+            note: "54,306 images of healthy and diseased leaves in 38 classes - the classic benchmark for this field.",
+          },
+          {
+            label: "TensorFlow Datasets - plant_village catalog entry",
+            url: "https://www.tensorflow.org/datasets/catalog/plant_village",
+            note: "Load PlantVillage directly into a training pipeline through TensorFlow Datasets.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Plant Disease Detection Basics",
           passPercent: 60,
@@ -164,6 +180,22 @@ export const extraCourse32: ExtraCourse = {
             "3×3 filters stacked three times create an effective 7×7 receptive field with fewer parameters than a single 7×7 filter.",
             "Batch normalization stabilizes training and allows higher learning rates — critical for deep disease detection networks.",
             "Global average pooling replaces fully connected layers, reducing parameters from 10M+ to under 2M while maintaining accuracy.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Stanford CS231n - Convolutional Neural Networks notes",
+            url: "https://cs231n.github.io/convolutional-networks/",
+            note: "The standard introduction to how convolutional layers see images - architecture, pooling, stacking.",
+          },
+          {
+            label: "PyTorch tutorial - Training a Classifier (CIFAR10)",
+            url: "https://pytorch.org/tutorials/beginner/blitz/cifar10_tutorial.html",
+            note: "First end-to-end CNN training loop: data loaders, loss, optimizer and accuracy check.",
+          },
           ],
         },
         {
@@ -261,6 +293,22 @@ export const extraCourse32: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "EfficientNet: Rethinking Model Scaling for CNNs (arXiv)",
+            url: "https://arxiv.org/abs/1905.11946",
+            note: "The paper behind compound scaling - balancing depth, width and resolution to beat bigger CNNs.",
+          },
+          {
+            label: "Google Research blog - EfficientNet",
+            url: "https://research.google/blog/efficientnet-improving-accuracy-and-efficiency-through-automl-and-model-scaling/",
+            note: "Plain-language account of how EfficientNet was built and why it wins on accuracy per parameter.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Transfer Learning",
           passPercent: 60,
@@ -352,6 +400,22 @@ export const extraCourse32: ExtraCourse = {
             "Mixed precision training (float16) provides 2× speedup and 40% memory reduction with negligible accuracy loss.",
             "Early stopping with patience=10 prevents overfitting by restoring best weights when validation loss stops improving.",
             "num_workers=4-8 keeps the GPU fed — too few causes idle time, too many causes CPU context switching overhead.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "PyTorch (GitHub)",
+            url: "https://github.com/pytorch/pytorch",
+            note: "Source, examples and issues for the framework the module's training loop is built on.",
+          },
+          {
+            label: "PyTorch tutorial - Transfer Learning for Computer Vision",
+            url: "https://pytorch.org/tutorials/beginner/transfer_learning_tutorial.html",
+            note: "Fine-tuning a pretrained CNN for a custom dataset - exactly the leaf-disease workflow.",
+          },
           ],
         },
         {
@@ -453,6 +517,22 @@ export const extraCourse32: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "TorchServe - PyTorch model serving",
+            url: "https://pytorch.org/serve/",
+            note: "Official serving tool: package a trained disease classifier behind a production API.",
+          },
+          {
+            label: "PyTorch tutorial - Saving and Loading Models",
+            url: "https://pytorch.org/tutorials/beginner/saving_loading_models.html",
+            note: "Checkpointing state dicts, exporting and restoring models for evaluation and redeployment.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Evaluation & Deployment",
           passPercent: 60,
@@ -548,6 +628,22 @@ export const extraCourse32: ExtraCourse = {
             "Prototypical networks enable rare disease classification from just 5 labeled examples through embedding-space clustering.",
             "Domain adversarial training learns features invariant to camera type, lighting, and background differences.",
             "IoT sensor integration improves accuracy by 3-8% by disambiguating diseases with similar visual symptoms.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "PlantDoc Dataset (GitHub)",
+            url: "https://github.com/pratikkayal/PlantDoc-Dataset",
+            note: "2,598 in-field images over 13 species - the harder, real-world benchmark beyond lab leaves.",
+          },
+          {
+            label: "PlantDoc: A Dataset for Visual Plant Disease Detection (arXiv)",
+            url: "https://arxiv.org/abs/1911.10317",
+            note: "The paper describing PlantDoc and why in-field detection differs from controlled photos.",
+          },
           ],
         },
         {

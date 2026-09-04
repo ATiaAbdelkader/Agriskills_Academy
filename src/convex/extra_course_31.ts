@@ -73,6 +73,22 @@ export const extraCourse31: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "GitHub Topics - Crop Recommendation (project gallery)",
+            url: "https://github.com/topics/crop-recommendation",
+            note: "Reference implementations of crop recommendation systems - study their features, data and model choices.",
+          },
+          {
+            label: "Mendeley Data - Crop Recommendation Using Soil Properties and Weather dataset",
+            url: "https://data.mendeley.com/datasets/8v757rr4st",
+            note: "A ready-to-use dataset of soil and weather factors for building your own recommendation model.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Crop Recommendation Basics",
           passPercent: 60,
@@ -164,6 +180,22 @@ export const extraCourse31: ExtraCourse = {
             "Soil drainage mapping links texture to water behavior, capturing constraints like Black soil's poor drainage (ideal for rice, disastrous for groundnut).",
             "Moisture-rain ratio indicates drainage efficiency — high ratio means soil retains water well, low ratio means rapid drainage.",
             "One-hot encoding for unordered categories (soil type), label encoding for ordered categories (drainage class).",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "ISRIC - SoilGrids: Global gridded soil information",
+            url: "https://soilgrids.org/",
+            note: "Open 250 m soil-property maps (pH, texture, organic carbon) - a goldmine of input features.",
+          },
+          {
+            label: "SoilGrids (GitHub)",
+            url: "https://github.com/ISRICWorldSoil/SoilGrids",
+            note: "Code and methodology behind the global soil data layers you can pull as features.",
+          },
           ],
         },
         {
@@ -265,6 +297,22 @@ export const extraCourse31: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "scikit-learn - Cross-validation: evaluating estimator performance",
+            url: "https://scikit-learn.org/stable/modules/cross_validation.html",
+            note: "The canonical guide to splitting data and scoring models honestly.",
+          },
+          {
+            label: "scikit-learn - Supervised learning user guide",
+            url: "https://scikit-learn.org/stable/supervised_learning.html",
+            note: "From linear models to trees and neighbors - the algorithms crop recommenders typically start from.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Model Training & Evaluation",
           passPercent: 60,
@@ -363,6 +411,22 @@ export const extraCourse31: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "scikit-learn - Ensembles: gradient boosting, forests, bagging, voting, stacking",
+            url: "https://scikit-learn.org/stable/modules/ensemble.html",
+            note: "The user-guide reference for the ensemble methods that win crop prediction contests.",
+          },
+          {
+            label: "scikit-learn example - Combine predictors using stacking",
+            url: "https://scikit-learn.org/stable/auto_examples/ensemble/plot_stack_predictors.html",
+            note: "Worked stacking example: base models feeding a meta-model on out-of-fold predictions.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Ensemble Methods",
           passPercent: 60,
@@ -454,6 +518,22 @@ export const extraCourse31: ExtraCourse = {
             "Ensemble disagreement (variance across Random Forest trees) flags uncertain predictions — high entropy = unfamiliar input.",
             "Conformal prediction at α=0.10 guarantees the true crop is in the prediction set with at least 90% probability.",
             "Wider prediction sets honestly communicate uncertainty — a set of 5 crops means 'I am not sure' in mathematical terms.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Generalized Out-of-Distribution Detection: A Survey (arXiv)",
+            url: "https://arxiv.org/abs/2110.11334",
+            note: "The reference survey - why models must know when an input is outside their training world.",
+          },
+          {
+            label: "Awesome Out-of-Distribution Detection (GitHub)",
+            url: "https://github.com/huytransformer/Awesome-Out-Of-Distribution-Detection",
+            note: "Curated papers and methods for flagging novel crops, soils or conditions the model never saw.",
+          },
           ],
         },
         {
@@ -552,6 +632,22 @@ export const extraCourse31: ExtraCourse = {
             "Champion-challenger approach: new models must improve macro-F1 by ≥0.3% to replace production models.",
             "Graceful degradation ensures farmers always receive at least a conservative recommendation — never an error.",
             "Prediction distribution monitoring catches silent model degradation — KL divergence >0.1 triggers alerts.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "MLflow (GitHub)",
+            url: "https://github.com/mlflow/mlflow",
+            note: "Open-source platform for tracking experiments, packaging models and running the model registry.",
+          },
+          {
+            label: "MLflow - Open-source AI/ML platform",
+            url: "https://mlflow.org/",
+            note: "Docs and guides for moving a trained crop recommender from notebook to production service.",
+          },
           ],
         },
         {

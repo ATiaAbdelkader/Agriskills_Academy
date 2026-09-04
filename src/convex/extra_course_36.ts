@@ -71,6 +71,22 @@ export const extraCourse36: ExtraCourse = {
           text: "The Resolution Advantage — Drone multispectral cameras capture 5-10 cm/pixel resolution, revealing individual plant stress. Satellite imagery at 10-30 m/pixel can only detect field-level patterns. For precision agriculture, drone resolution is essential.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Iowa State Crop News - Legally Operating a Drone in Agriculture",
+            url: "https://crops.extension.iastate.edu/cropnews/2020/03/legally-operating-drone-agriculture-industry",
+            note: "What drones actually do on farms plus the rules that apply the day you start flying.",
+          },
+          {
+            label: "University of Arizona - Drone Safety on Farms and Ranches",
+            url: "https://extension.arizona.edu/publication/drone-safety-farms-and-ranches",
+            note: "Scouting, imaging and spraying use cases with certification and safety fundamentals.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Drone Fundamentals",
           passPercent: 60,
@@ -161,6 +177,22 @@ export const extraCourse36: ExtraCourse = {
           type: "note",
           tone: "info",
           text: "RTK GPS Matters — Standard GPS gives 2-5 meter accuracy. RTK (Real-Time Kinematic) GPS gives 1-2 cm accuracy. For precision spraying and mapping, RTK is essential — it ensures the drone follows exact flight paths and that NDVI maps align with previous flights for time-series comparison.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "University of Arizona - Drone Safety on Farms and Ranches",
+            url: "https://extension.arizona.edu/publication/drone-safety-farms-and-ranches",
+            note: "Fixed-wing vs multirotor trade-offs, sensor payloads and choosing by farm job.",
+          },
+          {
+            label: "FAA - Dispensing Chemicals and Agricultural Products",
+            url: "https://www.faa.gov/uas/advanced_operations/dispensing_chemicals",
+            note: "FAA overview of agricultural aircraft classes - including which drone category fits spraying.",
+          },
+          ],
         },
         {
           type: "quiz",
@@ -255,6 +287,22 @@ export const extraCourse36: ExtraCourse = {
           text: "Always Check Local Regulations — Drone laws vary significantly by country and region. Many countries require specific pilot licenses for agricultural spraying, restrict flights near airports and populated areas, and mandate insurance. Violating regulations can result in heavy fines or criminal charges.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Ohio State Farm Office - Part 107 (drone rules blog)",
+            url: "https://farmoffice.osu.edu/blog-tags/part-107",
+            note: "Legal analysis of the Part 107 small-UAS rule written for farm operators.",
+          },
+          {
+            label: "FAA - Unmanned Aircraft Systems",
+            url: "https://www.faa.gov/uas",
+            note: "The official hub: registration, remote pilot certificate and airspace rules.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Flight Planning",
           passPercent: 60,
@@ -345,6 +393,22 @@ export const extraCourse36: ExtraCourse = {
           type: "note",
           tone: "info",
           text: "NDVI Saturates in Dense Crops — When corn reaches tasseling stage, NDVI values cluster around 0.8-0.9 regardless of health differences. Switch to NDRE for meaningful discrimination between healthy and stressed plants in mature, dense canopies.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "NASA Earth Observatory - Measuring Vegetation (NDVI & EVI)",
+            url: "https://science.nasa.gov/earth/earth-observatory/measuring-vegetation-ndvi-evi/",
+            note: "What NDVI measures and how to read greenness maps - the theory behind the index.",
+          },
+          {
+            label: "NASA Earthdata - Normalized Difference Vegetation Index",
+            url: "https://www.earthdata.nasa.gov/topics/land-surface/normalized-difference-vegetation-index-ndvi",
+            note: "Data products and definitions for computing NDVI from imagery, drone or satellite.",
+          },
+          ],
         },
         {
           type: "quiz",
@@ -439,6 +503,22 @@ export const extraCourse36: ExtraCourse = {
           text: "Never Spray in High Wind — Drift from aerial application can carry chemicals 500+ meters in moderate wind, contaminating neighboring crops, water sources, and communities. Always verify wind conditions at flight altitude (not just ground level) before starting spray operations.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "FAA - Dispensing Chemicals and Agricultural Products (Part 137)",
+            url: "https://www.faa.gov/uas/advanced_operations/dispensing_chemicals",
+            note: "The certification and operating rules for drones that spray or dispense products.",
+          },
+          {
+            label: "Sprayers 101",
+            url: "https://sprayers101.com/",
+            note: "Practical application science - nozzle choice, drift and coverage that apply to aerial work.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Precision Spraying",
           passPercent: 60,
@@ -529,6 +609,22 @@ export const extraCourse36: ExtraCourse = {
           type: "note",
           tone: "info",
           text: "Track Results Over Time — The most valuable drone data comes from repeated flights over the same field. A single flight shows current status. Multiple flights reveal trends — is the crop recovering after treatment? Are stress zones expanding? This temporal comparison is what turns drone data into farming intelligence.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "OpenDroneMap - ODM (GitHub)",
+            url: "https://github.com/opendronemap/ODM",
+            note: "Turn overlapping drone photos into orthomosaics and NDVI-ready maps - free and open source.",
+          },
+          {
+            label: "QGIS - free open-source GIS",
+            url: "https://qgis.org/",
+            note: "The standard tool for overlaying drone maps, drawing zones and extracting field insights.",
+          },
+          ],
         },
         {
           type: "quiz",

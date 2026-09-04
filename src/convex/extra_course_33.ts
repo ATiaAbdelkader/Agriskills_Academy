@@ -73,6 +73,22 @@ export const extraCourse33: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "FAO - Digital Agriculture and AI",
+            url: "https://www.fao.org/innovation/digital-agriculture-and-ai-innovation/en",
+            note: "The UN agency's framework for connected farm systems - sensors, data and services together.",
+          },
+          {
+            label: "awesome-agriculture (GitHub) - open-source agriculture index",
+            url: "https://github.com/brycejohnston/awesome-agriculture",
+            note: "Survey the open farm-software landscape your architecture will integrate with.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Smart Agriculture Systems",
           passPercent: 60,
@@ -164,6 +180,22 @@ export const extraCourse33: ExtraCourse = {
             "Event-driven communication enables loose coupling — services publish events, others subscribe independently.",
             "Database-per-Service lets each microservice evolve its schema independently without breaking others.",
             "CQRS separates write (sensor ingestion) from read (dashboard queries) for optimized performance.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Microservices.io - A pattern language for microservices",
+            url: "https://microservices.io/patterns/",
+            note: "The catalog: decomposition, communication, data and deployment patterns with trade-offs.",
+          },
+          {
+            label: "Microservices.io - Pattern: Microservice Architecture",
+            url: "https://microservices.io/patterns/microservices.html",
+            note: "Core pattern page - services per capability and how it compares to the monolith.",
+          },
           ],
         },
         {
@@ -261,6 +293,22 @@ export const extraCourse33: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Keycloak - open-source identity and access management",
+            url: "https://www.keycloak.org/",
+            note: "Self-hosted SSO, OAuth/OIDC and user management for protecting farm data services.",
+          },
+          {
+            label: "OWASP - API Security Project",
+            url: "https://owasp.org/www-project-api-security/",
+            note: "The reference list of API vulnerabilities (broken auth, object-level authorization) to design against.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Authentication & Security",
           passPercent: 60,
@@ -352,6 +400,22 @@ export const extraCourse33: ExtraCourse = {
             "Sensor data staleness alerting: warning at 5 min, critical at 15 min — stale data produces wrong recommendations.",
             "Seasonal scaling saves 30-40%: 2 instances off-season → 8 instances during planting peak.",
             "Blue-green deployment enables instant rollback — critical when a failed update during planting season affects thousands of farmers.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Kubernetes Documentation",
+            url: "https://kubernetes.io/docs/home/",
+            note: "The official docs - concepts, workloads and operators for running containerized ag services.",
+          },
+          {
+            label: "Kubernetes - Production environment setup",
+            url: "https://kubernetes.io/docs/setup/production-environment/",
+            note: "Hardening and deployment guidance for running clusters in production, not just locally.",
+          },
           ],
         },
         {
@@ -449,6 +513,22 @@ export const extraCourse33: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "React Native - official documentation",
+            url: "https://reactnative.dev/",
+            note: "Cross-platform mobile framework for building farm apps from one codebase.",
+          },
+          {
+            label: "Flutter - official documentation",
+            url: "https://docs.flutter.dev/",
+            note: "Alternative cross-platform toolkit - widgets, state and device sensor integration.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Mobile Development",
           passPercent: 60,
@@ -540,6 +620,22 @@ export const extraCourse33: ExtraCourse = {
             "GPU auto-scaling: 1-8 ML containers based on utilization — scale down 60% during off-season for cost savings.",
             "Blue-green deployment enables instant rollback — critical when failed updates during planting affect thousands of farmers.",
             "Always fail gracefully: return cached recommendations, show staleness warnings, and provide emergency agronomist contacts.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Grafana (GitHub)",
+            url: "https://github.com/grafana/grafana",
+            note: "Open-source dashboards and alerting used to watch service health and field-sensor pipelines.",
+          },
+          {
+            label: "Prometheus - open-source monitoring",
+            url: "https://prometheus.io/",
+            note: "Time-series metrics and alerting - the standard backbone for production farm platforms.",
+          },
           ],
         },
         {
@@ -639,6 +735,22 @@ export const extraCourse33: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "ESA Copernicus - Sentinel Data Access",
+            url: "https://sentinels.copernicus.eu/sentinel-data-access",
+            note: "Free and open access to Sentinel-1/2 imagery - the satellite data layer for crop monitoring.",
+          },
+          {
+            label: "Google Earth Engine - developers site",
+            url: "https://developers.google.com/earth-engine",
+            note: "Planetary-scale analysis platform: pull NDVI and land data straight into your pipeline.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Satellite Data Integration",
           passPercent: 70,
@@ -732,6 +844,22 @@ export const extraCourse33: ExtraCourse = {
             "PlantVillage (50K+ images) and OpenCrop (80K+ images) are the go-to datasets for training crop disease detection models.",
             "ISRIC SoilGrids provides global soil property maps at 250m resolution — essential for crop recommendation systems.",
             "ESPHome + OpenMQTTGateway enables building field sensor networks for under $100 per node.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "awesome-agriculture (GitHub)",
+            url: "https://github.com/brycejohnston/awesome-agriculture",
+            note: "The curated index of open farm software, data formats and tools to reuse.",
+          },
+          {
+            label: "Kaggle - Datasets",
+            url: "https://www.kaggle.com/datasets",
+            note: "Searchable public datasets for agriculture ML - from crop yields to disease images.",
+          },
           ],
         },
         {

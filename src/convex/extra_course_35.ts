@@ -75,6 +75,22 @@ export const extraCourse35: ExtraCourse = {
           text: "Common mistakes that reduce prompt effectiveness include: asking multiple unrelated questions in one prompt, not specifying output format, forgetting to mention constraints (budget, organic-only, equipment available), and not providing numerical data when you have it.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "OpenAI - Prompt engineering guide",
+            url: "https://developers.openai.com/api/docs/guides/prompt-engineering",
+            note: "Official best practices - clear instructions, structure and examples that change model output.",
+          },
+          {
+            label: "DAIR.AI - Prompt Engineering Guide (web)",
+            url: "https://www.promptingguide.ai/",
+            note: "The community standard introduction: techniques, papers and worked prompt examples.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Prompt Quality Basics",
           passPercent: 60,
@@ -171,6 +187,22 @@ export const extraCourse35: ExtraCourse = {
           text: "Example: Instead of 'What fertilizer should I use?', try: 'I am a smallholder farmer in [location] growing maize on clay soil with pH 5.8. My last soil test showed low nitrogen and adequate phosphorus. Budget is limited. Recommend a fertilization plan for the upcoming rainy season, formatted as a weekly schedule with quantities per hectare.'",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "dair-ai/Prompt-Engineering-Guide (GitHub)",
+            url: "https://github.com/dair-ai/prompt-engineering-guide",
+            note: "Comprehensive lessons on zero-shot, few-shot and structured prompting the framework builds on.",
+          },
+          {
+            label: "OpenAI Help - Best practices for prompt engineering",
+            url: "https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-openai-api",
+            note: "Concrete prompt recipes: role, goal, context, constraints - dimensions you will formalize.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Intent Framework",
           passPercent: 60,
@@ -261,6 +293,22 @@ export const extraCourse35: ExtraCourse = {
           type: "note",
           tone: "info",
           text: "The Portfolio Approach — Experienced market farmers grow 5-10 crops, not 1. A portfolio extends your market season, reduces catastrophic loss risk, and improves soil health. Always ask AI for a complementary set rather than a single 'best crop.'",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Utah State Vegetable Guide - Varietal Selection",
+            url: "https://extension.usu.edu/vegetableguide/production/varietal-selection",
+            note: "The agronomic facts (day length, maturity, climate) a good recommendation prompt must ask about.",
+          },
+          {
+            label: "USDA - Plant Hardiness Zone Map",
+            url: "https://planthardiness.ars.usda.gov/home",
+            note: "Zone data your prompts should request so the model recommends crops that survive local winters.",
+          },
+          ],
         },
         {
           type: "quiz",
@@ -355,6 +403,22 @@ export const extraCourse35: ExtraCourse = {
           text: "AI Diagnosis Is Not a Substitute for Expert Confirmation — AI disease diagnosis can be 85-95% accurate for common diseases but struggles with rare conditions, mixed infections, and nutrient deficiencies that mimic disease. Use AI as a first-pass screening tool, then confirm with a local extension agent or lab test before applying expensive treatments to large areas.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Cornell Vegetables - General Tips on Identifying Plant Diseases",
+            url: "https://www.vegetables.cornell.edu/pest-management/disease-factsheets/general-tips-on-identifying-plant-diseases/",
+            note: "Symptom patterns (spots, wilts, rots) to instruct the model to collect before judging.",
+          },
+          {
+            label: "APS - The Disease Triangle",
+            url: "https://www.apsnet.org/edcenter/learningPP/Pages/DiseaseTriangle.aspx",
+            note: "Host, pathogen, environment - the diagnostic dimensions a strong disease prompt must cover.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Disease Diagnosis Prompts",
           passPercent: 60,
@@ -447,6 +511,22 @@ export const extraCourse35: ExtraCourse = {
           text: "Organic Matter Building Takes Time — A realistic target is 0.1-0.3% organic matter increase per year with consistent cover cropping and compost. At 1 inch of compost per application (roughly 2.5 tons/acre), you can expect about 0.1% OM increase. Plan AI prompts to reflect this multi-year reality.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "OSU Extension EC 1478 - Soil Test Interpretation Guide",
+            url: "https://extension.oregonstate.edu/catalog/ec-1478-soil-test-interpretation-guide",
+            note: "Give the model real interpretation logic: pH, CEC and nutrient ranges for soil prompts.",
+          },
+          {
+            label: "Missouri Extension G9077 - How to Get a Good Soil Sample",
+            url: "https://extension.missouri.edu/publications/g9077",
+            note: "Sampling context (depth, timing, field zones) your soil prompts should request for valid answers.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Soil Analysis Prompts",
           passPercent: 60,
@@ -537,6 +617,22 @@ export const extraCourse35: ExtraCourse = {
           type: "note",
           tone: "info",
           text: "The Iteration Mindset — Treat AI conversations like consultations with an agronomist — you wouldn't expect a perfect plan in one sentence. Start broad, then refine. Each follow-up prompt should narrow the output. Most farmers see dramatically better results by turn 3-4 of a conversation.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "dair-ai - Prompts Advanced Usage guide (GitHub)",
+            url: "https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/guides/prompts-advanced-usage.md",
+            note: "Chain-of-thought, self-consistency and agents - next-level techniques beyond single prompts.",
+          },
+          {
+            label: "DAIR.AI Academy - Introduction to Prompt Engineering (course)",
+            url: "https://academy.dair.ai/courses/introduction-prompt-engineering",
+            note: "Structured practice turning the techniques into dependable farm-facing assistants.",
+          },
+          ],
         },
         {
           type: "quiz",

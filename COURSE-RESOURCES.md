@@ -338,6 +338,119 @@ Update this file each time new resources are found or integrated.
 | M5 Real-time dashboards ✅ | [Grafana (grafana/grafana)](https://github.com/grafana/grafana) | [Grafana — AgriTech farm-wide dashboards](https://grafana.com/success/agritech/) + [Grafana Blog — IoT plant monitoring build](https://grafana.com/blog/how-i-built-a-monitoring-system-for-my-avocado-plant-with-arduino-and-grafana-cloud/) |
 | M6 Deploying field sensor networks ✅ | — | [Semtech — LoRa Applications for Smart Agriculture](https://www.semtech.com/lora/lora-applications/smart-agriculture) + [Wireless sensor network for soil moisture (open access)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8587686/) |
 
+## Course 31 — AI Crop Recommendation Systems (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Intro to crop recommendation AI ✅ | [crop-recommendation GitHub topic gallery](https://github.com/topics/crop-recommendation) | [Mendeley — Crop Recommendation dataset (soil + weather)](https://data.mendeley.com/datasets/8v757rr4st) |
+| M2 Feature engineering for agriculture ✅ | [ISRICWorldSoil/SoilGrids](https://github.com/ISRICWorldSoil/SoilGrids) | [SoilGrids — global 250 m soil property maps](https://soilgrids.org/) *(from parked list — now integrated)* |
+| M3 Model training & evaluation ✅ | — | [scikit-learn — Cross-validation](https://scikit-learn.org/stable/modules/cross_validation.html) + [scikit-learn — Supervised learning guide](https://scikit-learn.org/stable/supervised_learning.html) |
+| M4 Ensembles & stacking ✅ | — | [scikit-learn — Ensembles user guide](https://scikit-learn.org/stable/modules/ensemble.html) + [scikit-learn — Combine predictors using stacking](https://scikit-learn.org/stable/auto_examples/ensemble/plot_stack_predictors.html) |
+| M5 Out-of-distribution detection ✅ | [huytransformer/Awesome-Out-Of-Distribution-Detection](https://github.com/huytransformer/Awesome-Out-Of-Distribution-Detection) | [Generalized OOD Detection: A Survey (arXiv 2110.11334)](https://arxiv.org/abs/2110.11334) |
+| M6 Deploying crop recommendation models ✅ | [mlflow/mlflow](https://github.com/mlflow/mlflow) | [MLflow — docs & model registry](https://mlflow.org/) |
+
+## Course 32 — Plant Disease Detection with Deep Learning (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Intro to plant disease detection ✅ | [spMohanty/PlantVillage-Dataset](https://github.com/spmohanty/plantvillage-dataset) | [TensorFlow Datasets — plant_village](https://www.tensorflow.org/datasets/catalog/plant_village) |
+| M2 Convolutional neural networks ✅ | — | [Stanford CS231n — CNN notes](https://cs231n.github.io/convolutional-networks/) + [PyTorch — CIFAR10 classifier tutorial](https://pytorch.org/tutorials/beginner/blitz/cifar10_tutorial.html) |
+| M3 Transfer learning with EfficientNet ✅ | — | [EfficientNet paper (arXiv 1905.11946)](https://arxiv.org/abs/1905.11946) + [Google Research — EfficientNet blog](https://research.google/blog/efficientnet-improving-accuracy-and-efficiency-through-automl-and-model-scaling/) |
+| M4 Training pipeline in PyTorch ✅ | [pytorch/pytorch](https://github.com/pytorch/pytorch) | [PyTorch — Transfer Learning tutorial](https://pytorch.org/tutorials/beginner/transfer_learning_tutorial.html) |
+| M5 Model evaluation & deployment ✅ | — | [TorchServe — model serving](https://pytorch.org/serve/) + [PyTorch — Saving & Loading Models](https://pytorch.org/tutorials/beginner/saving_loading_models.html) |
+| M6 Advanced disease detection ✅ | [pratikkayal/PlantDoc-Dataset](https://github.com/pratikkayal/PlantDoc-Dataset) | [PlantDoc paper (arXiv 1911.10317)](https://arxiv.org/abs/1911.10317) — in-field detection benchmark |
+
+## Course 33 — Smart Agriculture System Architecture (✅ 8/8 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Intro to smart agriculture systems ✅ | [brycejohnston/awesome-agriculture](https://github.com/brycejohnston/awesome-agriculture) *(shared with course 2/30)* | [FAO — Digital Agriculture & AI](https://www.fao.org/innovation/digital-agriculture-and-ai-innovation/en) |
+| M2 Microservice design patterns ✅ | — | [Microservices.io — pattern language](https://microservices.io/patterns/) + [Microservices.io — Microservice Architecture pattern](https://microservices.io/patterns/microservices.html) |
+| M3 Authentication & security ✅ | [keycloak/keycloak](https://github.com/keycloak/keycloak) | [Keycloak.org](https://www.keycloak.org/) + [OWASP — API Security Project](https://owasp.org/www-project-api-security/) |
+| M4 Cloud deployment & DevOps ✅ | — | [Kubernetes docs](https://kubernetes.io/docs/home/) + [Kubernetes — Production environment](https://kubernetes.io/docs/setup/production-environment/) |
+| M5 Mobile app development ✅ | — | [React Native docs](https://reactnative.dev/) + [Flutter docs](https://docs.flutter.dev/) |
+| M6 Scaling & production operations ✅ | [grafana/grafana](https://github.com/grafana/grafana) | [Prometheus](https://prometheus.io/) — metrics & alerting backbone |
+| M7 Satellite data integration ✅ | — | [ESA Copernicus — Sentinel Data Access](https://sentinels.copernicus.eu/sentinel-data-access) + [Google Earth Engine](https://developers.google.com/earth-engine) |
+| M8 Open-source tools & datasets ✅ | [brycejohnston/awesome-agriculture](https://github.com/brycejohnston/awesome-agriculture) | [Kaggle — Datasets](https://www.kaggle.com/datasets) |
+
+## Course 34 — Machine Learning Pipeline for Agriculture (✅ 7/7 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 ML pipeline overview ✅ | [kedro-org/kedro](https://github.com/kedro-org/kedro) | [Kedro](https://kedro.org/) — reproducible data & ML pipelines |
+| M2 Data preprocessing & quality ✅ | — | [scikit-learn — Preprocessing data](https://scikit-learn.org/stable/modules/preprocessing.html) + [pandas](https://pandas.pydata.org/) |
+| M3 Model selection & comparison ✅ | — | [scikit-learn — Cross-validation](https://scikit-learn.org/stable/modules/cross_validation.html) + [scikit-learn — Ensemble examples](https://scikit-learn.org/stable/auto_examples/ensemble/index.html) |
+| M4 Hyperparameter tuning with Optuna ✅ | [optuna/optuna](https://github.com/optuna/optuna) | [Optuna](https://optuna.org/) |
+| M5 Temporal & geographic validation ✅ | — | [scikit-learn — TimeSeriesSplit](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html) + [scikit-learn — Cross-validation (time-series section)](https://scikit-learn.org/stable/modules/cross_validation.html) |
+| M6 Production inference & monitoring ✅ | [mlflow/mlflow](https://github.com/mlflow/mlflow) | [MLflow — Model Registry](https://mlflow.org/docs/latest/ml/model-registry/) |
+| M7 Hands-on agricultural datasets ✅ | — | [Kaggle — Datasets](https://www.kaggle.com/datasets) + [TensorFlow Datasets — plant_village](https://www.tensorflow.org/datasets/catalog/plant_village) |
+
+## Course 35 — AI Prompt Writing for Agriculture (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Why prompt quality matters ✅ | — | [OpenAI — Prompt engineering guide](https://developers.openai.com/api/docs/guides/prompt-engineering) + [DAIR.AI — Prompt Engineering Guide](https://www.promptingguide.ai/) |
+| M2 The 9-dimension intent framework ✅ | [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/prompt-engineering-guide) | [OpenAI Help — Best practices for prompt engineering](https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-openai-api) |
+| M3 Crop recommendation prompts ✅ | — | [Utah State — Varietal Selection](https://extension.usu.edu/vegetableguide/production/varietal-selection) + [USDA Plant Hardiness Zone Map](https://planthardiness.ars.usda.gov/home) *(grounding data prompts should request)* |
+| M4 Plant disease diagnosis prompts ✅ | — | [Cornell — Identifying Plant Diseases](https://www.vegetables.cornell.edu/pest-management/disease-factsheets/general-tips-on-identifying-plant-diseases/) + [APS — Disease Triangle](https://www.apsnet.org/edcenter/learningPP/Pages/DiseaseTriangle.aspx) |
+| M5 Soil analysis & fertilization prompts ✅ | — | [OSU EC 1478 — Soil Test Interpretation](https://extension.oregonstate.edu/catalog/ec-1478-soil-test-interpretation-guide) + [Missouri G9077](https://extension.missouri.edu/publications/g9077) |
+| M6 Advanced prompt techniques ✅ | [dair-ai/Prompt-Engineering-Guide — advanced usage](https://github.com/dair-ai/Prompt-Engineering-Guide/blob/main/guides/prompts-advanced-usage.md) | [DAIR.AI Academy — Intro to Prompt Engineering](https://academy.dair.ai/courses/introduction-prompt-engineering) |
+
+## Course 36 — Drone Technology in Agriculture (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Intro to agricultural drones ✅ | — | [Iowa State — Legally Operating a Drone in Ag](https://crops.extension.iastate.edu/cropnews/2020/03/legally-operating-drone-agriculture-industry) + [Univ. of Arizona — Drone Safety on Farms](https://extension.arizona.edu/publication/drone-safety-farms-and-ranches) *(shared with course 21)* |
+| M2 Drone types & selection ✅ | — | [Univ. of Arizona — Drone Safety (payload/type guidance)](https://extension.arizona.edu/publication/drone-safety-farms-and-ranches) + [FAA — Dispensing Chemicals & Ag Products](https://www.faa.gov/uas/advanced_operations/dispensing_chemicals) |
+| M3 Flight planning & regulations ✅ | — | [Ohio State Farm Office — Part 107 blog](https://farmoffice.osu.edu/blog-tags/part-107) + [FAA — Unmanned Aircraft Systems](https://www.faa.gov/uas) |
+| M4 Crop health monitoring & NDVI ✅ | — | [NASA Earth Observatory — Measuring Vegetation (NDVI & EVI)](https://science.nasa.gov/earth/earth-observatory/measuring-vegetation-ndvi-evi/) + [NASA Earthdata — NDVI](https://www.earthdata.nasa.gov/topics/land-surface/normalized-difference-vegetation-index-ndvi) |
+| M5 Precision spraying & application ✅ | — | [FAA — Part 137 dispensing](https://www.faa.gov/uas/advanced_operations/dispensing_chemicals) + [Sprayers 101](https://sprayers101.com/) *(shared with course 10)* |
+| M6 Data processing & actionable insights ✅ | [OpenDroneMap/ODM](https://github.com/opendronemap/ODM) | [QGIS](https://qgis.org/) — orthomosaics → NDVI maps → field insight |
+
+## Course 37 — Agricultural Economics & Market Analysis (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Intro to agricultural economics ✅ | — | [USDA ERS — Farm Sector Income & Finances](https://www.ers.usda.gov/topics/farm-economy/farm-sector-income-finances) + [AgMRC](https://www.agmrc.org/) |
+| M2 Commodity markets & pricing ✅ | — | [USDA AMS — Market News](https://www.ams.usda.gov/market-news) + [USDA ERS — Farm & Commodity Policy](https://www.ers.usda.gov/topics/farm-economy/farm-commodity-policy) |
+| M3 Farm financial management ✅ | — | [FINBIN](https://finbin.umn.edu/) + [farmdoc daily (Univ. of Illinois)](https://farmdocdaily.illinois.edu/) |
+| M4 Value chain analysis ✅ | — | [FAO — Sustainable Food Value Chains: Guiding Principles](https://openknowledge.fao.org/handle/20.500.14283/i4284e) + [AgMRC — Value Added Agriculture](https://www.agmrc.org/value-added-agriculture) |
+| M5 Agricultural policy & subsidies ✅ | — | [USDA ERS — Farm Bill Spending](https://www.ers.usda.gov/topics/farm-economy/farm-commodity-policy/farm-bill-spending) + [USDA ERS — Title I Commodity Provisions](https://www.ers.usda.gov/topics/farm-economy/farm-commodity-policy/title-i-crop-commodity-program-provisions) |
+| M6 Price risk & marketing plan ✅ | — | [USDA RMA](https://rma.usda.gov/) + [farmdoc daily](https://farmdocdaily.illinois.edu/) — marketing & crop-insurance decisions |
+
+## Course 38 — Livestock Nutrition & Feed Science (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Animal nutrition fundamentals ✅ | — | [Penn State — Dairy Cattle Nutrition & Feeding](https://extension.psu.edu/animals-and-livestock/dairy/nutrition-and-feeding) + [UW–Madison Dairy — Understanding Dry Matter](https://dairy.extension.wisc.edu/articles/understanding-dry-matter-a-key-to-better-dairy-feeding-management/) |
+| M2 Feed types & quality assessment ✅ | — | [OSU Ohioline ANR-0149 — Forage Testing for Beef Cattle](https://ohioline.osu.edu/factsheet/anr-0149) + [Oklahoma State — Forage Quality Interpretations](https://extension.okstate.edu/fact-sheets/forage-quality-interpretations) |
+| M3 Feed formulation & ration balancing ✅ | — | [Penn State — Total Mixed Rations for Dairy Cows](https://extension.psu.edu/total-mixed-rations-for-dairy-cows/) + [Penn State — Dairy Sense: Predicting DMI](https://extension.psu.edu/dairy-sense-predicting-dry-matter-intake-comparing-new-versus-old-approaches/) |
+| M4 Pasture management & grazing ✅ | — | [Virginia Tech SPES-707 — Rotational Grazing Design](https://www.pubs.ext.vt.edu/SPES/spes-707/spes-707.html) + [NC State — Pasture Grazing Heights](https://content.ces.ncsu.edu/pasture-grazing-heights-for-rotational-stocking) |
+| M5 Feed storage, preservation & safety ✅ | — | [Penn State — Feed Assessment (spoiled silage)](https://extension.psu.edu/preliminary-results-of-the-penn-state-extension-feed-assessment/) + [OSU Ohioline ANR-0149 — Forage Testing](https://ohioline.osu.edu/factsheet/anr-0149) |
+| M6 Body condition & troubleshooting ✅ | — | [Missouri G2230 — Body Condition Scoring of Beef Cattle](https://extension.missouri.edu/publications/g2230) + [Oklahoma State — BCS of Cows](https://extension.okstate.edu/fact-sheets/body-condition-scoring-of-cows) |
+
+## Course 39 — Climate-Smart Agriculture (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Climate change & agriculture ✅ | — | [USDA Climate Hubs](https://www.climatehubs.usda.gov/) + [USDA — Climate Change Adaptation](https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/office-energy-and-environmental-policy/climate-change/climate-change-adaptation) |
+| M2 Carbon farming & soil carbon ✅ | — | [USDA Climate Hub (CA) — Soil Health & Carbon Farming](https://www.climatehubs.usda.gov/hubs/california/topic/soil-health-soil-amendments-and-carbon-farming) + [NRCS — Climate-Smart Mitigation Activities](https://www.nrcs.usda.gov/conservation-basics/climate/climate-smart-mitigation-activities) |
+| M3 Climate-resilient crop varieties ✅ | — | [Adoption of Climate-Resilient Crops review (open access)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7553851/) + [USDA ARS — Climate-Resilient Germplasm project](https://www.ars.usda.gov/research/project/?accnNo=443543) |
+| M4 Water management under climate change ✅ | — | [NDSU — Irrigation Scheduling by the Checkbook Method](https://www.ndsu.edu/agriculture/extension/publications/irrigation-scheduling-checkbook-method) + [CIMIS](https://www.cimis.water.ca.gov/) *(shared with course 7)* |
+| M5 Reducing farm GHG emissions ✅ | — | [US EPA — Agriculture Sector Emissions](https://www.epa.gov/ghgemissions/agriculture-sector-emissions) + [US EPA — Sources of Greenhouse Gas Emissions](https://www.epa.gov/ghgemissions/sources-greenhouse-gas-emissions) |
+| M6 Planning & the adaptation roadmap ✅ | — | [USDA Climate Hub (NE) — Adaptation Resources for Agriculture](https://www.climatehubs.usda.gov/hubs/northeast/topic/adaptation-resources-agriculture-responding-climate-variability-and-change) + [USDA Climate Hubs — Partners](https://www.climatehubs.usda.gov/usda-climate-hub-partners) |
+
+## Course 40 — Urban Farming & Hydroponics (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Intro to urban farming ✅ | — | [USDA Farmers.gov — Urban Grower Resources](https://www.farmers.gov/your-business/urban-growers) + [USDA AMS — Urban Agriculture & Innovative Production](https://www.ams.usda.gov/services/local-regional/food-sector/urban-agriculture) |
+| M2 Hydroponic systems ✅ | — | [Virginia Tech SPES-464 — Deep Water Culture](https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html) + [USDA NAL — Hydroponics](https://www.nal.usda.gov/farms-and-agricultural-production-systems/hydroponics) |
+| M3 Vertical farming & container farms ✅ | — | [Cornell — Controlled Environment Agriculture](https://cea.cals.cornell.edu/) + [Virginia Tech SPES-751 — What is CEA?](https://pubs.ext.vt.edu/SPES/spes-751.html) |
+| M4 Aeroponics & advanced techniques ✅ | — | [NASA — Indoor Farming spinoff](https://www.nasa.gov/technology/tech-transfer-spinoffs/nasa-research-launches-a-new-generation-of-indoor-farming/) + [NASA Spinoff 2006 — Aeroponics](https://spinoff.nasa.gov/Spinoff2006/er_2.html) |
+| M5 Urban farm business models ✅ | — | [USDA Urban Agriculture Tool Kit (PDF)](https://www.nrcs.usda.gov/sites/default/files/2022-10/USDA-UrbanAg-Toolkit.pdf) + [NCAT ATTRA — Direct Marketing](https://www.ncat.org/publication/direct-marketing/) |
+| M6 Operations, compliance & community ✅ | — | [USDA Climate Hub (NE) — Urban Agriculture Toolkit](https://www.climatehubs.usda.gov/hubs/northeast/tools/usda-urban-agriculture-toolkit) + [USDA FSA — Urban Ag & Innovative Production grants](https://www.fsa.usda.gov/news-events/news/06-01-2021/usda-announces-grants-urban-agriculture-innovative-production-2) |
+
 ---
 
 ## Parked resources (researched, best fit in later courses)
@@ -367,6 +480,15 @@ Update this file each time new resources are found or integrated.
 | [Grafana — AgriTech dashboards](https://grafana.com/success/agritech/) + [thingsboard/thingsboard](https://github.com/thingsboard/thingsboard) | Course 30 M5 + any dashboard/IoT-visualization module | Integrated ✅ |
 | [US GAO — Precision Agriculture Technology Assessment](https://www.gao.gov/products/gao-24-105962) | Course 26 M6 + any adoption-economics module | Integrated ✅ — benefits & adoption barriers |
 | [National Academies — GE Crops report](https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report) | Course 29 M3 + any GMO evidence module | Integrated ✅ — landmark evidence review |
+| [MLflow](https://github.com/mlflow/mlflow) + [Optuna](https://github.com/optuna/optuna) + [Kedro](https://github.com/kedro-org/kedro) | Courses 31/34 + any MLOps module | Integrated ✅ — experiment tracking, tuning, pipelines |
+| [microservices.io](https://microservices.io/patterns/) + [Keycloak](https://www.keycloak.org/) + [OWASP API Security](https://owasp.org/www-project-api-security/) | Course 33 + any system-architecture module | Integrated ✅ — patterns, IAM, API risk |
+| [scikit-learn — TimeSeriesSplit](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html) | Course 34 M5 + any temporal-validation module | Integrated ✅ — leakage-safe splits |
+| [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/prompt-engineering-guide) + [OpenAI prompt guide](https://developers.openai.com/api/docs/guides/prompt-engineering) | Course 35 + any LLM/prompt module | Integrated ✅ — prompting techniques & recipes |
+| [NASA — NDVI explainer](https://science.nasa.gov/earth/earth-observatory/measuring-vegetation-ndvi-evi/) + [OpenDroneMap/ODM](https://github.com/opendronemap/ODM) + [QGIS](https://qgis.org/) | Course 36 + any drone/remote-sensing module | Integrated ✅ — vegetation indices + photogrammetry/GIS |
+| [PlantVillage Dataset](https://github.com/spmohanty/plantvillage-dataset) + [PlantDoc Dataset](https://github.com/pratikkayal/PlantDoc-Dataset) | Courses 32/34 + any crop-vision module | Integrated ✅ — the two standard disease benchmarks |
+| [USDA Climate Hubs](https://www.climatehubs.usda.gov/) + [NRCS Climate-Smart Mitigation](https://www.nrcs.usda.gov/conservation-basics/climate/climate-smart-mitigation-activities) | Course 39 + any climate/adaptation module | Integrated ✅ — regional adaptation + practice list |
+| [Penn State — Dairy nutrition hub](https://extension.psu.edu/animals-and-livestock/dairy/nutrition-and-feeding) + [Missouri G2230 — Beef BCS](https://extension.missouri.edu/publications/g2230) | Course 38 + any livestock-nutrition module | Integrated ✅ |
+| [Cornell CEA](https://cea.cals.cornell.edu/) + [USDA Urban Ag Toolkit](https://www.nrcs.usda.gov/sites/default/files/2022-10/USDA-UrbanAg-Toolkit.pdf) | Course 40 + any urban/CEA module | Integrated ✅ |
 
 ## How to add resources
 

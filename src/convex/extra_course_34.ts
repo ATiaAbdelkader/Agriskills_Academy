@@ -74,6 +74,22 @@ export const extraCourse34: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Kedro - open-source framework for data and ML pipelines",
+            url: "https://kedro.org/",
+            note: "Reproducible, modular pipeline structure - loading, cleaning, modelling and catalog in one project.",
+          },
+          {
+            label: "Kedro (GitHub)",
+            url: "https://github.com/kedro-org/kedro",
+            note: "Source, examples and templates for production-ready data science pipelines.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "ML Pipeline Basics",
           passPercent: 60,
@@ -166,6 +182,22 @@ export const extraCourse34: ExtraCourse = {
             "Forward-fill for time-series gaps carries last known value forward up to 4 hours — beyond that, flag as missing.",
             "The preprocessing audit trail enables tracing any model error back through every transformation to the raw data.",
             "Never auto-delete outliers — unusual readings often contain the most valuable agricultural information.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "scikit-learn - Preprocessing data",
+            url: "https://scikit-learn.org/stable/modules/preprocessing.html",
+            note: "Scaling, encoding and missing-value handling - the standard preprocessing toolbox.",
+          },
+          {
+            label: "pandas - official documentation",
+            url: "https://pandas.pydata.org/",
+            note: "Data cleaning and quality checks - the first stop for messy field and sensor records.",
+          },
           ],
         },
         {
@@ -264,6 +296,22 @@ export const extraCourse34: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "scikit-learn - Cross-validation: evaluating estimator performance",
+            url: "https://scikit-learn.org/stable/modules/cross_validation.html",
+            note: "Honest comparison protocol: splits, scoring and the pitfalls of data leakage.",
+          },
+          {
+            label: "scikit-learn - Ensemble examples gallery",
+            url: "https://scikit-learn.org/stable/auto_examples/ensemble/index.html",
+            note: "Side-by-side worked examples comparing forests, boosting and related models.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Model Selection",
           passPercent: 60,
@@ -356,6 +404,22 @@ export const extraCourse34: ExtraCourse = {
             "MedianPruner stops unpromising trials early — a trial performing below median at epoch 10 is unlikely to improve.",
             "Never tune on the test set — it must remain completely unseen for unbiased final evaluation.",
             "Early stopping after 10 consecutive non-improving trials saves compute without sacrificing result quality.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Optuna (GitHub)",
+            url: "https://github.com/optuna/optuna",
+            note: "Automatic hyperparameter optimization with define-by-run search spaces.",
+          },
+          {
+            label: "Optuna - official site",
+            url: "https://optuna.org/",
+            note: "Installation, quickstart and best practices for efficient trial-based tuning.",
+          },
           ],
         },
         {
@@ -454,6 +518,22 @@ export const extraCourse34: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "scikit-learn - TimeSeriesSplit",
+            url: "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+            note: "The temporal splitter that keeps future data out of training - essential for time-ordered ag data.",
+          },
+          {
+            label: "scikit-learn - Cross-validation module (time-series section)",
+            url: "https://scikit-learn.org/stable/modules/cross_validation.html",
+            note: "Why shuffling time series leaks information, and the split patterns that avoid it.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Validation Strategy",
           passPercent: 60,
@@ -546,6 +626,22 @@ export const extraCourse34: ExtraCourse = {
             "Each inference step is logged — enabling debugging of any incorrect recommendation back through the pipeline.",
             "Model degradation is silent — without monitoring, accuracy drops accumulate for months before anyone notices.",
             "Quarterly retraining and continuous drift monitoring are essential, not optional, for maintaining farmer trust.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "MLflow (GitHub)",
+            url: "https://github.com/mlflow/mlflow",
+            note: "Track models from experiment to registry, then serve or deploy them consistently.",
+          },
+          {
+            label: "MLflow - Model Registry docs",
+            url: "https://mlflow.org/docs/latest/ml/model-registry/",
+            note: "Versioning, staging and monitoring models in production through the registry.",
+          },
           ],
         },
         {
@@ -643,6 +739,22 @@ export const extraCourse34: ExtraCourse = {
             "ISRIC SoilGrids provides global soil properties at 250m resolution — adding soil features improves crop models by 15-25%.",
             "FAOSTAT offers 50+ years of global production data — essential for training time-series yield prediction models.",
             "The Crop Recommendation dataset (2,200 samples) is ideal for practicing the full ML pipeline from preprocessing to production.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Kaggle - Datasets (agriculture ML)",
+            url: "https://www.kaggle.com/datasets",
+            note: "Public datasets to practise on: crop yields, soil properties, weather and disease images.",
+          },
+          {
+            label: "TensorFlow Datasets - plant_village",
+            url: "https://www.tensorflow.org/datasets/catalog/plant_village",
+            note: "A ready-to-load leaf disease benchmark for end-to-end pipeline exercises.",
+          },
           ],
         },
         {
