@@ -70,6 +70,22 @@ export const extraCourse21: ExtraCourse = {
           text: "The total cost of tractor ownership (TCO) includes purchase price, fuel, maintenance, insurance, and depreciation. A $25,000 compact tractor costs approximately $3,500/year to own and operate — that is $290/month or $9.50/day whether you use it or not.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Iowa State Ag Decision Maker - Farm Machinery Selection (A3-28)",
+            url: "https://www.extension.iastate.edu/agdm/crops/html/a3-28.html",
+            note: "Decision tool for matching tractor and implement size to acreage - the classic extension reference for right-sizing.",
+          },
+          {
+            label: "UKY Ag Econ - Machinery Costs Are Climbing: Is Your Equipment Strategy Keeping Pace?",
+            url: "https://agecon.mgcafe.uky.edu/articles/machinery-costs-are-climbing-your-equipment-strategy-keeping-pace",
+            note: "Breaks machinery costs into operating vs ownership (fixed) categories - the framework for sizing decisions.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Right-sizing",
           passPercent: 60,
@@ -163,6 +179,22 @@ export const extraCourse21: ExtraCourse = {
           type: "code",
           prompt: true,
           text: "tool-quality-guide\n[steel]     high-carbon · holds edge 3–5× longer · re-sharpenable\n[handle]    ash/hickory (shock-absorbing) or fiberglass (indestructible)\n[ferrule]   seamless metal band · riveted = failure point\n[cost]      quality 2–3× more · lasts 20+ yrs → cheaper per year\n\nbroadfork-performance\n[area]      100 m² in 15 minutes\n[vs spade]  45 min for same area (3× slower)\n[vs dig]    2 hrs by hand (8× slower)\n[benefit]   no-till · preserves fungal networks · full-body workout",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "NCAT ATTRA - Equipment and Tools for Small-Scale Intensive Crop Production",
+            url: "https://www.ncat.org/publication/equipment-and-tools-for-small-scale-intensive-crop-production/",
+            note: "Field-by-field tool kit: broadforks, hoes, harvest tools and when each pays for itself on a small farm.",
+          },
+          {
+            label: "The Market Gardener - 30+ Must-Have Small Farm Tools",
+            url: "https://themarketgardener.com/tools/30-must-have-tools-for-small-regenerative-farms-and-market-gardens/",
+            note: "Practical list of hand and manual tools for biointensive market gardens, with use notes per tool.",
+          },
+          ],
         },
         {
           type: "quiz",
@@ -260,6 +292,22 @@ export const extraCourse21: ExtraCourse = {
           text: "Cheap belt-drive two-wheel tractors may seem like a bargain at $300–500, but replacement belts are often unavailable after the manufacturer discontinues the model. A $1,500 gear-driven BCS with available parts for 30+ years is cheaper per year of service.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "UMN Fruit & Vegetable News - Walk-Behind Tractors: A Low-Cost Way to Mechanize",
+            url: "https://blog-fruit-vegetable-ipm.extension.umn.edu/2024/11/walk-behind-tractors-low-cost-way-to.html",
+            note: "Real grower economics on walk-behind tractors for tillage, cultivation and transport on small farms.",
+          },
+          {
+            label: "OSU Ohioline AEX-79036 - Rototillers and Two-Wheeled Tractors",
+            url: "https://ohioline.osu.edu/factsheet/aex-79036",
+            note: "Types, capabilities and safe operation of walk-behind machines from small tillers to larger two-wheel tractors.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Two-wheel tractors",
           passPercent: 60,
@@ -353,6 +401,22 @@ export const extraCourse21: ExtraCourse = {
           type: "note",
           tone: "warn",
           text: "Never replace a shear bolt with a standard bolt of the same size. The shear bolt is intentionally designed to break under excess load to protect the tractor's transmission from catastrophic damage. A $2 bolt replacement prevents $5,000+ in transmission repairs.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "OSU Ohioline AEX-79032 - Compact Utility Tractor Safety",
+            url: "https://ohioline.osu.edu/factsheet/aex-79032",
+            note: "Setup, rollover protection, and PTO shielding for compact tractors - the safety baseline before hitching up.",
+          },
+          {
+            label: "Penn State Extension - Power Take-Off (PTO) Safety",
+            url: "https://extension.psu.edu/power-take-off-pto-safety/",
+            note: "How to position the drawbar, guard drivelines and work safely around rotating PTO shafts and implements.",
+          },
+          ],
         },
         {
           type: "quiz",
@@ -450,6 +514,22 @@ export const extraCourse21: ExtraCourse = {
           caption: "Farm robotics revolutionizing agriculture.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Penn State Extension - Farm and Equipment Maintenance",
+            url: "https://extension.psu.edu/business-and-operations/land-and-equipment/maintenance/",
+            note: "Maintenance hub: daily checks, service intervals and repair-vs-replace for farm equipment.",
+          },
+          {
+            label: "OSHA Standard 1928.51 - Rollover Protective Structures (ROPS)",
+            url: "https://www.osha.gov/laws-regs/regulations/standardnumber/1928/1928.51",
+            note: "The federal ROPS requirement that protects operators when machines roll - know what your tractor must carry.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Maintenance and safety",
           passPercent: 60,
@@ -543,6 +623,22 @@ export const extraCourse21: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=AApfdEQKiQs",
           caption: "Amazing farm technology robots and machinery.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Iowa State Crop News - Legally Operating a Drone in the Agriculture Industry",
+            url: "https://crops.extension.iastate.edu/cropnews/2020/03/legally-operating-drone-agriculture-industry",
+            note: "Key FAA Part 107 rules every farmer-pilot must follow before flying a drone over the farm.",
+          },
+          {
+            label: "University of Arizona - Drone Safety on Farms and Ranches",
+            url: "https://extension.arizona.edu/publication/drone-safety-farms-and-ranches",
+            note: "Agricultural drone uses, certification, registration and safe operating practices on working land.",
+          },
+          ],
         },
         {
           type: "quiz",

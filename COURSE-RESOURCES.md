@@ -228,6 +228,116 @@ Update this file each time new resources are found or integrated.
 | M5 Storage systems and pest management ✅ | — | [Purdue — PICS hermetic bags](https://www.purdue.edu/newsroom/archive/releases/2018/Q1/chemical-free,-low-cost-crop-storage-bags-that-preserve-food-longer-now-commercially-available.html) + [PLOS ONE — Maize storage in PICS bags](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0168624) |
 | M6 Market preparation and value addition ✅ | — | [USDA AMS — Grades and Standards](https://www.ams.usda.gov/grades-standards) + [USDA AMS — Vegetable Grade Standards](https://www.ams.usda.gov/grades-standards/vegetables) |
 
+## Course 21 — Farm Equipment & Machinery Basics (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Right-sizing equipment to your farm ✅ | — | [Iowa State Ag Decision Maker — Farm Machinery Selection (A3-28)](https://www.extension.iastate.edu/agdm/crops/html/a3-28.html) — match machine size to acres + [UKY Ag Econ — Machinery Costs Are Climbing](https://agecon.mgcafe.uky.edu/articles/machinery-costs-are-climbing-your-equipment-strategy-keeping-pace) — operating vs ownership costs |
+| M2 Hand tools & manual equipment ✅ | — | [NCAT ATTRA — Equipment & Tools for Small-Scale Intensive Crop Production](https://www.ncat.org/publication/equipment-and-tools-for-small-scale-intensive-crop-production/) + [The Market Gardener — 30+ Must-Have Small Farm Tools](https://themarketgardener.com/tools/30-must-have-tools-for-small-regenerative-farms-and-market-gardens/) |
+| M3 Two-wheel tractors & walk-behind ✅ | — | [UMN — Walk-Behind Tractors: A Low-Cost Way to Mechanize](https://blog-fruit-vegetable-ipm.extension.umn.edu/2024/11/walk-behind-tractors-low-cost-way-to.html) + [OSU Ohioline AEX-79036 — Rototillers & Two-Wheeled Tractors](https://ohioline.osu.edu/factsheet/aex-79036) |
+| M4 Compact tractors & PTO implements ✅ | — | [OSU Ohioline AEX-79032 — Compact Utility Tractor Safety](https://ohioline.osu.edu/factsheet/aex-79032) + [Penn State — PTO Safety](https://extension.psu.edu/power-take-off-pto-safety/) |
+| M5 Equipment maintenance & safety ✅ | — | [Penn State — Farm & Equipment Maintenance](https://extension.psu.edu/business-and-operations/land-and-equipment/maintenance/) *(shared with course 8)* + [OSHA 1928.51 — ROPS](https://www.osha.gov/laws-regs/regulations/standardnumber/1928/1928.51) *(shared with course 8)* |
+| M6 Drones & precision tools ✅ | — | [Iowa State — Legally Operating a Drone in Ag](https://crops.extension.iastate.edu/cropnews/2020/03/legally-operating-drone-agriculture-industry) + [Univ. of Arizona — Drone Safety on Farms & Ranches](https://extension.arizona.edu/publication/drone-safety-farms-and-ranches) |
+
+## Course 22 — Water Harvesting & Irrigation Systems (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Water harvesting fundamentals ✅ | — | [Texas A&M — Rainwater Harvesting](https://rainwaterharvesting.tamu.edu/) + [TAMU — RWH Publications](https://rainwaterharvesting.tamu.edu/publications/) — planning, first-flush, storage sizing |
+| M2 Tank & dam construction ✅ | — | [Missouri G9474 — Managing Ponds & Lakes](https://extension.missouri.edu/publications/g9474) + [Cornell — Pond Management Resources](http://pond.dnr.cornell.edu/otherresources.htm) — site selection, design surveys, construction |
+| M3 Drip irrigation design & installation ✅ | — | [Colorado State — Drip Irrigation for Home Gardens](https://extension.colostate.edu/resource/drip-irrigation-for-home-gardens/) *(shared with course 16)* + [WSU — Drip Irrigation for Yard & Garden](https://pubs.extension.wsu.edu/product/drip-irrigation-for-the-yard-and-garden/) |
+| M4 Sprinkler & micro-sprinkler systems ✅ | — | [NDSU — Selecting a Sprinkler Irrigation System](https://www.ndsu.edu/agriculture/extension/publications/selecting-sprinkler-irrigation-system) + [NC State — Stationary Sprinkler Systems](https://content.ces.ncsu.edu/stationary-sprinkler-irrigation-system-1) |
+| M5 Scheduling & water efficiency ✅ | — | [OSU EM 9612 — Irrigation water: delivered & measured](https://extension.oregonstate.edu/catalog/em-9612-irrigation-water-how-its-delivered-how-its-measured) + [CIMIS ETo weather data](https://www.cimis.water.ca.gov/) *(both shared with course 7)* |
+| M6 Greywater recycling & conservation ✅ | — | [Virginia Tech BSE-114 — Greywater Reuse](https://pubs.ext.vt.edu/BSE/BSE-114/BSE-114.html) + [WA State DOH — Greywater Reuse](https://doh.wa.gov/community-and-environment/wastewater-management/greywater-reuse) — rules for seasonal irrigation systems |
+
+## Course 23 — Crop Science & Variety Selection (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Varieties & cultivars ✅ | — | [Utah State Vegetable Guide — Varietal Selection](https://extension.usu.edu/vegetableguide/production/varietal-selection) + [UW–Madison — Heirloom Vegetables](https://hort.extension.wisc.edu/articles/heirloom-vegetables/) |
+| M2 USDA hardiness zones & climate ✅ | — | [USDA Plant Hardiness Zone Map](https://planthardiness.ars.usda.gov/home) (2023 update) + [USDA PHZM — How to Use the Maps](https://planthardiness.ars.usda.gov/pages/how-to-use-the-maps) |
+| M3 Companion planting science ✅ | — | [WSU — Gardening with Companion Plants](https://pubs.extension.wsu.edu/product/gardening-with-companion-plants-home-garden-series/) + [UMN — Companion Planting](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens) *(both shared with course 16)* |
+| M4 Plant nutrition & soil requirements ✅ | — | [OSU EC 1478 — Soil Test Interpretation](https://extension.oregonstate.edu/catalog/ec-1478-soil-test-interpretation-guide) + [Missouri G9077](https://extension.missouri.edu/publications/g9077) *(shared with courses 4–5)* |
+| M5 Container gardening & small-space ✅ | — | [Clemson HGIC — Container Vegetable Gardening](https://hgic.clemson.edu/factsheet/container-vegetable-gardening/) + [UGA C787 — Gardening in Containers](https://fieldreport.caes.uga.edu/publications/C787/gardening-in-containers/) |
+| M6 Season extension & climate control ✅ | — | [Penn State — High Tunnel Production](https://extension.psu.edu/high-tunnel-production/) + [eOrganic — Introduction to High Tunnels](https://eorganic.org/pages/18358/introduction-to-high-tunnels) *(both shared with course 11)* |
+
+## Course 24 — Plant Disease Identification & Management (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Intro to plant pathology ✅ | — | [APS — The Disease Triangle](https://www.apsnet.org/edcenter/learningPP/Pages/DiseaseTriangle.aspx) + [OSU Ohioline PLPATH-GEN-1 — Plants Get Sick Too!](https://ohioline.osu.edu/factsheet/plpath-gen-1) |
+| M2 Visual disease diagnosis ✅ | — | [Cornell Vegetables — General Tips on Identifying Plant Diseases](https://www.vegetables.cornell.edu/pest-management/disease-factsheets/general-tips-on-identifying-plant-diseases/) + [NC State PDIC — How to Submit a Sample](https://pdic.ces.ncsu.edu/how-to-submit/) |
+| M3 Fungal diseases ✅ | — | [MSU — Signs & Symptoms: Fungal, Viral or Bacterial?](https://www.canr.msu.edu/news/signs_and_symptoms_of_plant_disease_is_it_fungal_viral_or_bacterial) + [UMD — Fungal & Bacterial Diseases of Vegetables](https://extension.umd.edu/resource/fungal-and-bacterial-diseases-vegetables) |
+| M4 Bacterial & viral diseases ✅ | — | [Missouri MG13 — Preventing & Managing Plant Diseases](https://extension.missouri.edu/publications/mg13) + [APS — Plant Disease Management Strategies](https://www.apsnet.org/edcenter/sites/EpidemiologyTemporal/Pages/ManagementStrategies.aspx) |
+| M5 IPM ✅ | — | [UC IPM](https://ipm.ucanr.edu/) *(shared with course 6)* + [US EPA — IPM Principles](https://www.epa.gov/safepestcontrol/integrated-pest-management-ipm-principles) |
+| M6 Disease-resistant varieties ✅ | — | [Cornell — Disease-Resistant Vegetable Varieties](https://www.vegetables.cornell.edu/pest-management/disease-factsheets/disease-resistant-vegetable-varieties/) + [Nebraska G1896 — Selected Vegetable Cultivars](https://extensionpubs.unl.edu/publication/g1896/na/html/view) — how to read VF/PM codes |
+
+## Course 25 — Organic Agriculture Practices (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 History & philosophy ✅ | — | [Rodale Institute — Our Story](https://rodaleinstitute.org/about/our-story/) + [USDA NAL — Organic Production](https://www.nal.usda.gov/farms-and-agricultural-production-systems/organic-production) |
+| M2 Organic soil fertility ✅ | — | [eOrganic — Organic Soil Fertility](https://eorganic.org/node/1471) + [Penn State — Using Organic Nutrient Sources](https://extension.psu.edu/using-organic-nutrient-sources) |
+| M3 Organic seed selection & saving ✅ | [OSSI pledge ecosystem](https://osseeds.org/) | [OSSI home](https://osseeds.org/) + [OSSI — the Four Seed Freedoms](https://osseeds.org/about/) |
+| M4 Organic pest & disease management ✅ | — | [OMRI — Organic Materials Review Institute](https://www.omri.org/) + [NCAT ATTRA — Organic Pest Management tipsheet](https://www.ncat.org/publication/tipsheet-organic-pest-management/) |
+| M5 Organic marketing & premiums ✅ | — | [USDA ERS — Organic Agriculture](https://www.ers.usda.gov/topics/natural-resources-environment/organic-agriculture) + [NCAT ATTRA — Understanding Organic Pricing & Costs](https://www.ncat.org/publication/understanding-organic-pricing-and-costs-of-production/) |
+| M6 Organic certification process ✅ | — | [USDA AMS — Becoming a Certified Operation](https://www.ams.usda.gov/services/organic-certification/becoming-certified) (the 5 steps) + [USDA AMS — Organic Certification & Accreditation](https://www.ams.usda.gov/services/organic-certification) |
+
+## Course 26 — Smart Farming & Data-Driven Agriculture (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Intro to smart farming ✅ | — | [FAO — Digital Agriculture & AI](https://www.fao.org/innovation/digital-agriculture-and-ai-innovation/en) + [OpenTEAM](https://openteam.community/) *(shared with course 2)* |
+| M2 IoT sensors & data collection ✅ | — | [UMN — Soil Moisture Sensors for Irrigation Scheduling](https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/irrigation/soil-moisture-sensors-irrigation-scheduling) *(shared with course 7)* + [Low-cost IoT agrometeorological stations (open access)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12526549/) |
+| M3 GPS & auto-steer ✅ | — | [Nebraska EC706 — Satellite-Based Auto-Guidance](https://extensionpubs.unl.edu/publication/ec706/na/pdf/view) + [Clemson Precision Ag — Extension Guides](https://www.clemson.edu/extension/precision-agriculture/extensionguides.html) |
+| M4 Drone technology ✅ | — | [Iowa State — Legally Operating a Drone in Ag](https://crops.extension.iastate.edu/cropnews/2020/03/legally-operating-drone-agriculture-industry) + [Univ. of Arizona — Drone Safety on Farms & Ranches](https://extension.arizona.edu/publication/drone-safety-farms-and-ranches) *(both shared with course 21 M6)* |
+| M5 Data analytics & decision support ✅ | [brandonhimpfen/awesome-agricultural-data-analytics](https://github.com/brandonhimpfen/awesome-agricultural-data-analytics) | [Purdue — The Value of Data & Payoff of Precision Farming](https://ag.purdue.edu/commercialag/home/resource/2021/02/the-value-of-data-information-and-the-payoff-of-precision-farming/) |
+| M6 Sustainable tech implementation ✅ | — | [US GAO — Precision Agriculture: Benefits & Challenges for Adoption](https://www.gao.gov/products/gao-24-105962) + [USDA ERS — Most Row-Crop Acreage Uses Auto-Steer](https://www.ers.usda.gov/amber-waves/2023/april/most-row-crop-acreage-managed-using-auto-steer-and-guidance-systems) |
+
+## Course 27 — Seed Science & Nursery Technology (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Seed biology & germination ✅ | — | [OSU Seed Lab — Viability Seed Testing](https://seedlab.oregonstate.edu/viability-seed-testing) (AOSA 400-seed test) + [ISTA — International Rules for Seed Testing](https://www.seedtest.org/en/publications/international-rules-seed-testing.html) |
+| M2 Seed treatment & preparation ✅ | — | [Nebraska CropWatch — Safe Handling of Treated Seed](https://cropwatch.unl.edu/2020/safe-handling-treated-seed/) + [UMN MN Crop News — Safe Handling of Treated Seed](https://blog-crop-news.extension.umn.edu/2019/04/safe-handling-of-treated-seed.html) |
+| M3 Nursery design & management ✅ | — | [UF/IFAS EP034 — Wholesale Container Nursery Layout](https://ask.ifas.ufl.edu/publication/EP034) + [Virginia Tech — Nursery Production Options](https://vtechworks.lib.vt.edu/bitstreams/5e8ca1e3-2713-4268-b4ea-2adc80c6b0de/download) |
+| M4 Propagation techniques ✅ | — | [NC State Extension Gardener Handbook — Ch. 13 Propagation](https://content.ces.ncsu.edu/extension-gardener-handbook/13-propagation) + [Purdue HO-37-W — New Plants From Cuttings](https://www.purdue.edu/hla/sites/yardandgarden/extpub/new-plants-from-cuttings-text-only/) *(both shared with course 17)* |
+| M5 Transplanting & field establishment ✅ | — | [Utah State — Starting Vegetable Seeds Indoors: Germination](https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-germination) + [Nebraska — Hardening Off Transplants](https://lancaster.unl.edu/hardening-transplants/) *(latter shared with course 17)* |
+| M6 Nursery business management ✅ | — | [NC State Nursery Crops — Management & Budget Templates](https://nurserycrops.ces.ncsu.edu/nurserycrops-management/) + [MSU — Nursery Cost of Production Calculator](https://www.canr.msu.edu/resources/nursery-cost-of-production-calculator-25-crops) |
+
+## Course 28 — Sustainable Pest Management (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Pest ID & monitoring ✅ | — | [UC IPM](https://ipm.ucanr.edu/) + [Crop Protection Network — Crop Scouting Basics](https://cropprotectionnetwork.org/web-books/crop-scouting-basics-for-corn-and-soybean) *(both shared with course 6)* |
+| M2 Biological control ✅ | — | [UC IPM — Biological Control & Natural Enemies](https://ipm.ucanr.edu/home-and-landscape/biological-control-and-natural-enemies-of-invertebrates/) + [Xerces — Conservation Biological Control](https://www.xerces.org/pesticides/ecological-pest-management/conservation-biological-control) |
+| M3 Cultural control ✅ | — | [UW–Madison Veg Entomology — Cultural Control](https://vegento.russell.wisc.edu/ipm/cultural-control/) + [eOrganic — Cultural Practices for Managing Insect Pests](https://eorganic.org/pages/18909/cultural-practices-for-managing-insect-pests) |
+| M4 Botanical & organic pesticides ✅ | — | [Texas A&M Landscape IPM — Botanical Insecticides](https://landscapeipm.tamu.edu/types-of-pest-control/chemical-control/organic/botanical/) + [UF/IFAS IN197 — Natural Products for Garden Pests](https://ask.ifas.ufl.edu/publication/IN197) |
+| M5 Pest resistance management ✅ | — | [IRAC — Mode of Action Classification](https://irac-online.org/documents/moa-classification/) + [UF/IFAS PI299 — Understanding RACs](https://ask.ifas.ufl.edu/publication/PI299) |
+| M6 IPM implementation ✅ | — | [US EPA — IPM Principles](https://www.epa.gov/safepestcontrol/integrated-pest-management-ipm-principles) + [FAO — How to Practice IPM](https://www.fao.org/agriculture/crops/thematic-sitemap/theme/spi/scpi-home/managing-ecosystems/integrated-pest-management/ipm-how/en/) |
+
+## Course 29 — Agricultural Biotechnology & GMOs (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Genetics & biotech intro ✅ | — | [USDA — Agricultural Biotechnology FAQs](https://www.usda.gov/farming-and-ranching/plants-and-crops/biotechnology/biotechnology-faqs) + [USDA NIFA — Plant Breeding](https://www.nifa.usda.gov/topics/plant-breeding) |
+| M2 GMO development & science ✅ | — | [OSU Ohioline HYG-5058 — Understanding GMO Foods](https://ohioline.osu.edu/factsheet/HYG-5058) + [FDA — How GMOs Are Regulated](https://www.fda.gov/food/agricultural-biotechnology/how-gmos-are-regulated-united-states) |
+| M3 Benefits & risks ✅ | — | [National Academies — GE Crops: Experiences & Prospects](https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report) + [FDA — How GMO Crops Impact Our World](https://www.fda.gov/food/agricultural-biotechnology/how-gmo-crops-impact-our-world) |
+| M4 Gene editing & CRISPR ✅ | — | [UF/IFAS HS1334 — CRISPR-Cas9 in Crops: Status & Regulation](https://ask.ifas.ufl.edu/publication/HS1334) + [UC Davis CLEAR — What CRISPR Can Do for Ag](https://clear.ucdavis.edu/explainers/what-crispr-can-do-agriculture-and-livestock-production) |
+| M5 Future of ag biotech ✅ | — | [FAO — Agricultural Biotechnology to 2030](https://www.fao.org/4/y4252e/y4252e13a.htm) + [Agricultural Biotechnology for Sustainable Food Security (open access)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9881846/) |
+| M6 Regulation, labeling & adoption ✅ | — | [USDA AMS — Bioengineered Food Disclosure Standard](https://www.ams.usda.gov/rules-regulations/be) + [USDA — Regulation of Biotech Plants](https://www.usda.gov/farming-and-ranching/plants-and-crops/biotechnology/regulation-biotech-plants) |
+
+## Course 30 — IoT Soil Sensing & Smart Data Collection (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Intro to IoT in agriculture ✅ | [brycejohnston/awesome-agriculture](https://github.com/brycejohnston/awesome-agriculture) *(shared with course 2)* | [FAO — Digital Agriculture & AI](https://www.fao.org/innovation/digital-agriculture-and-ai-innovation/en) |
+| M2 Soil sensor types & measurements ✅ | — | [UMN — Soil Moisture Sensors for Irrigation Scheduling](https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/irrigation/soil-moisture-sensors-irrigation-scheduling) + [OSU OK — Soil Water Content & Thresholds](https://extension.okstate.edu/fact-sheets/understanding-soil-water-content-and-thresholds-for-irrigation-management) *(both shared with course 7)* |
+| M3 Modbus communication protocol ✅ | — | [Modbus Organization — Specifications](https://www.modbus.org/modbus-specifications) (official protocol spec) + [Modbus — Introduction to Modbus](https://www.modbus.org/introduction-to-modbus) |
+| M4 Data pipelines & storage ✅ | [farmos/farmos](https://github.com/farmos/farmos) + [thingsboard/thingsboard](https://github.com/thingsboard/thingsboard) | — |
+| M5 Real-time dashboards ✅ | [Grafana (grafana/grafana)](https://github.com/grafana/grafana) | [Grafana — AgriTech farm-wide dashboards](https://grafana.com/success/agritech/) + [Grafana Blog — IoT plant monitoring build](https://grafana.com/blog/how-i-built-a-monitoring-system-for-my-avocado-plant-with-arduino-and-grafana-cloud/) |
+| M6 Deploying field sensor networks ✅ | — | [Semtech — LoRa Applications for Smart Agriculture](https://www.semtech.com/lora/lora-applications/smart-agriculture) + [Wireless sensor network for soil moisture (open access)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8587686/) |
+
 ---
 
 ## Parked resources (researched, best fit in later courses)
@@ -250,6 +360,13 @@ Update this file each time new resources are found or integrated.
 | [UNH colony rental expectations](https://extension.unh.edu/resource/what-grower-should-expect-colonies-rented-pollination) + [USDA ERS pollination market report](https://www.ers.usda.gov/sites/default/files/_laserfiche/outlooks/37059/49131_special-article-september_-pollinator-service-market-4-.pdf?v=98973) | Course 19 M6 + any pollination module | Integrated ✅ (UNH in module; ERS report parked for economics deep-dive) |
 | [UC Davis Postharvest cooling library](https://postharvest.ucdavis.edu/publication-category/cooling) + [Purdue PICS](https://www.purdue.edu/newsroom/archive/releases/2018/Q1/chemical-free,-low-cost-crop-storage-bags-that-preserve-food-longer-now-commercially-available.html) | Course 20 M2/M5 + later postharvest courses 63 | Integrated ✅ — cooling + hermetic storage |
 | [1EdTech validator](https://github.com/1EdTech/digital-credentials-public-validator) | certificates/cert-templates work | Already used in Course 1 M6 |
+| [IRAC Mode of Action Classification](https://irac-online.org/documents/moa-classification/) | Course 28 M5 + any pesticide/chem course | Integrated ✅ — resistance management & rotations |
+| [OMRI](https://www.omri.org/) + [NCAT organic pest tipsheet](https://www.ncat.org/publication/tipsheet-organic-pest-management/) | Course 25 M4 + any organic-input module | Integrated ✅ — approved inputs + prevention toolbox |
+| [USDA AMS — Bioengineered Food Disclosure](https://www.ams.usda.gov/rules-regulations/be) | Course 29 M6 + any labeling/regulatory module | Integrated ✅ — national BE labeling standard |
+| [Modbus Organization — specs](https://www.modbus.org/modbus-specifications) | Course 30 M3 + any sensor-protocol module | Integrated ✅ — official protocol spec |
+| [Grafana — AgriTech dashboards](https://grafana.com/success/agritech/) + [thingsboard/thingsboard](https://github.com/thingsboard/thingsboard) | Course 30 M5 + any dashboard/IoT-visualization module | Integrated ✅ |
+| [US GAO — Precision Agriculture Technology Assessment](https://www.gao.gov/products/gao-24-105962) | Course 26 M6 + any adoption-economics module | Integrated ✅ — benefits & adoption barriers |
+| [National Academies — GE Crops report](https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report) | Course 29 M3 + any GMO evidence module | Integrated ✅ — landmark evidence review |
 
 ## How to add resources
 

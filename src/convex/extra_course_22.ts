@@ -70,6 +70,22 @@ export const extraCourse22: ExtraCourse = {
           text: "In many arid regions, a single rainwater tank can provide 100% of a family's drinking water needs. The World Health Organisation estimates that 1,000 liters per person per year is the minimum for drinking and cooking — easily captured from 25 m² of metal roof in a 400 mm rainfall zone.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Texas A&M AgriLife - Rainwater Harvesting",
+            url: "https://rainwaterharvesting.tamu.edu/",
+            note: "The national reference for rainwater harvesting: catchments, first-flush, storage sizing and water quality.",
+          },
+          {
+            label: "Texas A&M - Rainwater Harvesting Publications",
+            url: "https://rainwaterharvesting.tamu.edu/publications/",
+            note: "Free manuals on system planning, landscape methods and soil-storage infiltration design.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Harvesting basics",
           passPercent: 60,
@@ -163,6 +179,22 @@ export const extraCourse22: ExtraCourse = {
           type: "note",
           tone: "warn",
           text: "An earthen dam without a clay liner will leak through sandy or porous soil within weeks. The minimum clay content for an effective liner is 15–20%. Test your soil's clay content before building — a simple jar test (soil + water, shake, settle) reveals the proportion of sand, silt, and clay.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Missouri Extension G9474 - Managing Ponds and Lakes",
+            url: "https://extension.missouri.edu/publications/g9474",
+            note: "Site selection, design and construction of watershed ponds - what to check before you dig.",
+          },
+          {
+            label: "Cornell Ponds - Other Pond Management Resources",
+            url: "http://pond.dnr.cornell.edu/otherresources.htm",
+            note: "Annotated guide to pond planning, design surveys, site selection and drainage-area sizing.",
+          },
+          ],
         },
         {
           type: "quiz",
@@ -260,6 +292,22 @@ export const extraCourse22: ExtraCourse = {
           text: "Pressure-compensating (PC) emitters maintain uniform flow across a range of pressures — essential for sloped fields where gravity increases pressure at the downhill end. Without PC emitters, downhill plants receive 20–40% more water than uphill plants on the same lateral.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Colorado State - Drip Irrigation for Home Gardens",
+            url: "https://extension.colostate.edu/resource/drip-irrigation-for-home-gardens/",
+            note: "Emitter spacing, pressure, filtration and layout for drip systems - the design step-by-step.",
+          },
+          {
+            label: "WSU Extension - Drip Irrigation for the Yard and Garden",
+            url: "https://pubs.extension.wsu.edu/product/drip-irrigation-for-the-yard-and-garden/",
+            note: "Component-by-component setup guide with benefits, costs and common mistakes for small drip systems.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Drip irrigation",
           passPercent: 60,
@@ -353,6 +401,22 @@ export const extraCourse22: ExtraCourse = {
           type: "note",
           tone: "warn",
           text: "Sprinklers on clay soil must run at low precipitation rates — if water arrives faster than soil absorbs it, runoff carries topsoil downhill. A simple test: place a tuna can in the sprinkler pattern and time how long it takes to fill 1 cm. If it fills in under 3 minutes (20 mm/hour), you are likely exceeding clay soil infiltration.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "NDSU - Selecting a Sprinkler Irrigation System",
+            url: "https://www.ndsu.edu/agriculture/extension/publications/selecting-sprinkler-irrigation-system",
+            note: "How to choose between center pivot, linear move, side-roll and hand-move sprinklers for your field.",
+          },
+          {
+            label: "NC State - Stationary Sprinkler Irrigation System",
+            url: "https://content.ces.ncsu.edu/stationary-sprinkler-irrigation-system-1",
+            note: "Step-by-step guidelines for spacing, discharge and acreage of stationary (solid-set) sprinklers.",
+          },
+          ],
         },
         {
           type: "quiz",
@@ -450,6 +514,22 @@ export const extraCourse22: ExtraCourse = {
           text: "Watering before dawn (4–6am) is optimal because wind is lowest, temperature is coolest, and humidity is highest — all three factors minimise evaporation losses. Evening watering is second-best but increases overnight leaf wetness, promoting fungal disease. Midday watering wastes 30–40% to evaporation.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "OSU Extension EM 9612 - Irrigation Water: How It's Delivered, How It's Measured",
+            url: "https://extension.oregonstate.edu/catalog/em-9612-irrigation-water-how-its-delivered-how-its-measured",
+            note: "Flow measurement and water accounting - the foundation of scheduling and efficiency records.",
+          },
+          {
+            label: "CIMIS - California Irrigation Management Information System",
+            url: "https://www.cimis.water.ca.gov/",
+            note: "Free reference evapotranspiration (ETo) data from weather stations - plug into any scheduling method.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Scheduling",
           passPercent: 60,
@@ -543,6 +623,22 @@ export const extraCourse22: ExtraCourse = {
           type: "note",
           tone: "warn",
           text: "Never use greywater on root vegetables that contact the soil directly (carrots, radishes, beets). Use only on fruit trees, ornamentals, or surface-drip on raised beds where fruit does not contact the soil. The subsurface delivery principle is non-negotiable for food safety.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Virginia Tech BSE-114 - Greywater Reuse",
+            url: "https://pubs.ext.vt.edu/BSE/BSE-114/BSE-114.html",
+            note: "What greywater is, what to avoid (no toilet or kitchen water), and safe subsurface irrigation design.",
+          },
+          {
+            label: "Washington State DOH - Greywater Reuse",
+            url: "https://doh.wa.gov/community-and-environment/wastewater-management/greywater-reuse",
+            note: "Regulatory framework, system types and permitting for seasonal greywater irrigation systems.",
+          },
+          ],
         },
         {
           type: "quiz",

@@ -75,6 +75,22 @@ export const extraCourse26: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "FAO - Digital Agriculture and AI",
+            url: "https://www.fao.org/innovation/digital-agriculture-and-ai-innovation/en",
+            note: "The UN food agency's framework tying precision farming, data and market access together.",
+          },
+          {
+            label: "OpenTEAM - Open Technology Ecosystem for Agricultural Management",
+            url: "https://openteam.community/",
+            note: "The open interoperability community connecting farm data tools - a map of the smart-farm landscape.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Smart Farming Basics",
           passPercent: 60,
@@ -167,6 +183,22 @@ export const extraCourse26: ExtraCourse = {
             "Humidity sensors above 85% trigger disease risk alerts for fungal pathogens.",
             "DIY Arduino/LoRaWAN sensor nodes cost under $50 per node for farm-wide monitoring.",
             "Hybrid architecture — edge for immediate action, cloud for strategic analysis — is most efficient.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "UMN Extension - Soil Moisture Sensors for Irrigation Scheduling",
+            url: "https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/irrigation/soil-moisture-sensors-irrigation-scheduling",
+            note: "How sensor types work, where to place them and how to turn readings into irrigation decisions.",
+          },
+          {
+            label: "Low-Cost IoT-Enabled Agrometeorological Stations (open access)",
+            url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12526549/",
+            note: "Field evaluation of affordable weather/soil stations - what cheap IoT hardware can and can't do.",
+          },
           ],
         },
         {
@@ -265,6 +297,22 @@ export const extraCourse26: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Nebraska Extension EC706 - Satellite-Based Auto-Guidance",
+            url: "https://extensionpubs.unl.edu/publication/ec706/na/pdf/view",
+            note: "How GPS auto-guidance works, accuracy levels and the components that steer the machine.",
+          },
+          {
+            label: "Clemson Extension Precision Agriculture - Extension Guides",
+            url: "https://www.clemson.edu/extension/precision-agriculture/extensionguides.html",
+            note: "GPS guidance basics plus in-field tips for getting started with guidance systems.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "GPS & Auto-Steer",
           passPercent: 60,
@@ -357,6 +405,22 @@ export const extraCourse26: ExtraCourse = {
             "NDVI values above 0.6 indicate healthy vegetation; below 0.4 indicates significant stress.",
             "Drone spraying reduces chemical use by 30-50% by targeting affected areas only.",
             "Always check and comply with local drone regulations before flying agricultural operations.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Iowa State Crop News - Legally Operating a Drone in the Agriculture Industry",
+            url: "https://crops.extension.iastate.edu/cropnews/2020/03/legally-operating-drone-agriculture-industry",
+            note: "Part 107 certification, registration and flight rules for using a drone on the farm.",
+          },
+          {
+            label: "University of Arizona - Drone Safety on Farms and Ranches",
+            url: "https://extension.arizona.edu/publication/drone-safety-farms-and-ranches",
+            note: "Scouting, NDVI imaging and spraying with drones - plus the safety and legal checklist.",
+          },
           ],
         },
         {
@@ -455,6 +519,22 @@ export const extraCourse26: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Purdue Commercial Ag - The Value of Data & the Payoff of Precision Farming",
+            url: "https://ag.purdue.edu/commercialag/home/resource/2021/02/the-value-of-data-information-and-the-payoff-of-precision-farming/",
+            note: "Turning yield and sensor data into decisions - where the payoff actually shows up.",
+          },
+          {
+            label: "awesome-agricultural-data-analytics (GitHub)",
+            url: "https://github.com/brandonhimpfen/awesome-agricultural-data-analytics",
+            note: "Curated list of tools, platforms and datasets for farm data analytics - a starting index.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Data Analytics",
           passPercent: 60,
@@ -547,6 +627,22 @@ export const extraCourse26: ExtraCourse = {
             "Combined smart farming technologies can save $17,500-$32,500/year on a 500-acre farm.",
             "Open-source tools (AgOpenGPS, QGIS, Farm-Data-Relay) make precision farming accessible at all scales.",
             "Start with one problem, prove the value, then expand — incremental implementation is most successful.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "US GAO - Precision Agriculture: Benefits and Challenges for Technology Adoption",
+            url: "https://www.gao.gov/products/gao-24-105962",
+            note: "Independent assessment of what precision tech does for profitability - and what blocks adoption.",
+          },
+          {
+            label: "USDA ERS - Most Row Crop Acreage Managed Using Auto-Steer and Guidance Systems",
+            url: "https://www.ers.usda.gov/amber-waves/2023/april/most-row-crop-acreage-managed-using-auto-steer-and-guidance-systems",
+            note: "Real adoption rates and the farmer economics behind who uses smart technology and why.",
+          },
           ],
         },
         {

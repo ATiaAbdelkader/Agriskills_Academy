@@ -77,6 +77,22 @@ export const extraCourse24: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "APS - The Disease Triangle: A Plant Pathological Paradigm",
+            url: "https://www.apsnet.org/edcenter/learningPP/Pages/DiseaseTriangle.aspx",
+            note: "Host x pathogen x environment - the mental model every disease decision starts from.",
+          },
+          {
+            label: "OSU Ohioline PLPATH-GEN-1 - Plants Get Sick Too!",
+            url: "https://ohioline.osu.edu/factsheet/plpath-gen-1",
+            note: "Symptoms vs signs, abiotic vs biotic causes, and the basic disease triangle for beginners.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Plant Pathology Basics",
           passPercent: 60,
@@ -169,6 +185,22 @@ export const extraCourse24: ExtraCourse = {
             "White powdery coating on leaves is powdery mildew — the most recognizable fungal symptom.",
             "Mosaic patterns (mottled light/dark green) signal viral infection — no cure exists.",
             "Always examine multiple plants across the field before confirming a diagnosis.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Cornell Vegetables - General Tips on Identifying Plant Diseases",
+            url: "https://www.vegetables.cornell.edu/pest-management/disease-factsheets/general-tips-on-identifying-plant-diseases/",
+            note: "Pattern-matching guide: leaf spots, wilts, rots and the questions that separate look-alikes.",
+          },
+          {
+            label: "NC State Plant Disease & Insect Clinic - How to Submit a Sample",
+            url: "https://pdic.ces.ncsu.edu/how-to-submit/",
+            note: "Collecting and packaging a sample correctly - the step that decides whether a lab can help you.",
+          },
           ],
         },
         {
@@ -267,6 +299,22 @@ export const extraCourse24: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "MSU Extension - Signs and Symptoms of Plant Disease: Is It Fungal, Viral or Bacterial?",
+            url: "https://www.canr.msu.edu/news/signs_and_symptoms_of_plant_disease_is_it_fungal_viral_or_bacterial",
+            note: "Quick keys to tell fungal problems (~85% of plant disease) from bacterial and viral ones.",
+          },
+          {
+            label: "University of Maryland - Fungal and Bacterial Diseases of Vegetables",
+            url: "https://extension.umd.edu/resource/fungal-and-bacterial-diseases-vegetables",
+            note: "How foliar diseases progress plus practical cultural and product controls for each group.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Fungal Diseases",
           passPercent: 60,
@@ -359,6 +407,22 @@ export const extraCourse24: ExtraCourse = {
             "Insect vectors (aphids, whiteflies, thrips) spread most plant viruses between plants.",
             "Use drip irrigation to keep foliage dry and reduce bacterial spread via water splash.",
             "Remove and destroy infected plants immediately — especially suspected viral infections.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Missouri Extension MG13 - Preventing and Managing Plant Diseases",
+            url: "https://extension.missouri.edu/publications/mg13",
+            note: "Prevention-first management: clean stock, sanitation and rotation before any treatment.",
+          },
+          {
+            label: "APS - Plant Disease Management Strategies",
+            url: "https://www.apsnet.org/edcenter/sites/EpidemiologyTemporal/Pages/ManagementStrategies.aspx",
+            note: "The classic four strategies - avoidance, exclusion, eradication, protection - applied to disease.",
+          },
           ],
         },
         {
@@ -457,6 +521,22 @@ export const extraCourse24: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "UC IPM - University of California Statewide IPM Program",
+            url: "https://ipm.ucanr.edu/",
+            note: "Monitoring, thresholds and decision guides - the reference IPM framework for nearly every crop.",
+          },
+          {
+            label: "US EPA - Integrated Pest Management (IPM) Principles",
+            url: "https://www.epa.gov/safepestcontrol/integrated-pest-management-ipm-principles",
+            note: "The official IPM staircase: prevention, monitoring, thresholds, then least-risk control.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Integrated Pest Management",
           passPercent: 60,
@@ -549,6 +629,22 @@ export const extraCourse24: ExtraCourse = {
             "Match resistance genes to the 2-3 diseases most common in YOUR specific region.",
             "Single R-genes can be overcome — gene pyramiding (multiple R-genes) provides more durable protection.",
             "Always combine resistant varieties with crop rotation and sanitation for layered defense.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Cornell Vegetables - Disease-Resistant Vegetable Varieties",
+            url: "https://www.vegetables.cornell.edu/pest-management/disease-factsheets/disease-resistant-vegetable-varieties/",
+            note: "Crop-by-crop list of varieties and the diseases each is bred to resist.",
+          },
+          {
+            label: "Nebraska Extension G1896 - Selected Vegetable Cultivars",
+            url: "https://extensionpubs.unl.edu/publication/g1896/na/html/view",
+            note: "Cultivar tables with disease-resistance codes (e.g. VF, PM) - learn to read the letters on seed packs.",
+          },
           ],
         },
         {

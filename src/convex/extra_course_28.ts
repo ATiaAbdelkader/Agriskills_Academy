@@ -74,6 +74,22 @@ export const extraCourse28: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "UC IPM - University of California Statewide IPM Program",
+            url: "https://ipm.ucanr.edu/",
+            note: "Photo keys, life cycles and monitoring guides for identifying pests before they build up.",
+          },
+          {
+            label: "Crop Protection Network - Crop Scouting Basics",
+            url: "https://cropprotectionnetwork.org/web-books/crop-scouting-basics-for-corn-and-soybean",
+            note: "The scouting web book: when to walk fields, how to sample and how to record counts.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Pest Identification",
           passPercent: 60,
@@ -165,6 +181,22 @@ export const extraCourse28: ExtraCourse = {
             "Trichogramma wasps parasitize moth eggs — 50K-100K/ha reduces corn borer damage by 70-80%.",
             "Plant flowering borders (alyssum, buckwheat, phacelia) to sustain beneficial insect populations.",
             "Don't aim for zero pests — beneficials need 1 prey per 20 predator ratio to maintain populations.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "UC IPM - Biological Control and Natural Enemies of Invertebrates",
+            url: "https://ipm.ucanr.edu/home-and-landscape/biological-control-and-natural-enemies-of-invertebrates/",
+            note: "Predators, parasitoids and pathogens - and how to conserve the ones already in your field.",
+          },
+          {
+            label: "Xerces Society - Conservation Biological Control",
+            url: "https://www.xerces.org/pesticides/ecological-pest-management/conservation-biological-control",
+            note: "Designing habitat so beneficial insects do the pest suppression work for you.",
+          },
           ],
         },
         {
@@ -262,6 +294,22 @@ export const extraCourse28: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "UW-Madison Vegetable Entomology - Cultural Control",
+            url: "https://vegento.russell.wisc.edu/ipm/cultural-control/",
+            note: "Rotation, planting dates, tillage timing and sanitation as first-line pest tools.",
+          },
+          {
+            label: "eOrganic - Cultural Practices for Managing Insect Pests",
+            url: "https://eorganic.org/pages/18909/cultural-practices-for-managing-insect-pests",
+            note: "Organic cultural toolbox: trap crops, host resistance and habitat manipulation.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Cultural Control",
           passPercent: 60,
@@ -353,6 +401,22 @@ export const extraCourse28: ExtraCourse = {
             "Diatomaceous earth kills by physical damage (microscopic sharp edges) — effective only on crawling insects.",
             "OMRI-listed does not mean harmless — copper accumulates in soil, pyrethrin is toxic to fish.",
             "Always rotate chemical classes between applications to prevent pest resistance.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Texas A&M Landscape IPM - Botanical Insecticides",
+            url: "https://landscapeipm.tamu.edu/types-of-pest-control/chemical-control/organic/botanical/",
+            note: "Pyrethrins, neem/azadirachtin and other plant-derived products - what each actually does.",
+          },
+          {
+            label: "UF/IFAS IN197 - Natural Products for Managing Landscape and Garden Pests",
+            url: "https://ask.ifas.ufl.edu/publication/IN197",
+            note: "Modes of action, residual life and realistic expectations for natural pest products.",
+          },
           ],
         },
         {
@@ -450,6 +514,22 @@ export const extraCourse28: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "IRAC - Mode of Action Classification Scheme",
+            url: "https://irac-online.org/documents/moa-classification/",
+            note: "The official insecticide MoA groups - rotate across groups to slow resistance.",
+          },
+          {
+            label: "UF/IFAS PI299 - Understanding Resistance Action Committees (RACs)",
+            url: "https://ask.ifas.ufl.edu/publication/PI299",
+            note: "IRAC/FRAC/HRAC group codes explained and how to use labels to plan rotations.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Resistance Management",
           passPercent: 60,
@@ -541,6 +621,22 @@ export const extraCourse28: ExtraCourse = {
             "First step is always accurate pest identification — misidentification leads to wrong and wasted treatments.",
             "IPM preserves beneficial insect populations that provide $100-500/ha in free pest control services.",
             "Farmer networks sharing pest data are 30-40% more effective than individual farm programs.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "US EPA - Integrated Pest Management (IPM) Principles",
+            url: "https://www.epa.gov/safepestcontrol/integrated-pest-management-ipm-principles",
+            note: "The official IPM decision ladder - prevention, monitoring, thresholds, least-risk action.",
+          },
+          {
+            label: "FAO - How to Practice Integrated Pest Management",
+            url: "https://www.fao.org/agriculture/crops/thematic-sitemap/theme/spi/scpi-home/managing-ecosystems/integrated-pest-management/ipm-how/en/",
+            note: "Field-level IPM practice from crop rotation to natural enemy conservation.",
+          },
           ],
         },
         {

@@ -76,6 +76,22 @@ export const extraCourse25: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Rodale Institute - Our Story",
+            url: "https://rodaleinstitute.org/about/our-story/",
+            note: "From J.I. Rodale in 1947 to the long-running Farming Systems Trial - the birthplace of the movement.",
+          },
+          {
+            label: "USDA National Agricultural Library - Organic Production",
+            url: "https://www.nal.usda.gov/farms-and-agricultural-production-systems/organic-production",
+            note: "History, key figures and regulations behind organic production, from the library's collection.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Organic History & Philosophy",
           passPercent: 60,
@@ -168,6 +184,22 @@ export const extraCourse25: ExtraCourse = {
             "Vermicompostings contain 5× more nitrogen, 7× more phosphorus, and 11× more potassium than surrounding soil.",
             "Multi-species cover crop mixes feed a wider range of soil microorganisms than monoculture covers.",
             "Mycorrhizal networks extend root nutrient access by 700× — tillage and excess phosphorus destroy them.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "eOrganic - Organic Soil Fertility",
+            url: "https://eorganic.org/node/1471",
+            note: "Build-the-soil approach: rotations, green manures, compost and mineral amendments for organic N and P.",
+          },
+          {
+            label: "Penn State - Using Organic Nutrient Sources",
+            url: "https://extension.psu.edu/using-organic-nutrient-sources",
+            note: "Interpreting soil-test recommendations with organic materials instead of synthetic fertilizer.",
+          },
           ],
         },
         {
@@ -266,6 +298,22 @@ export const extraCourse25: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Open Source Seed Initiative",
+            url: "https://osseeds.org/",
+            note: "The OSSI Pledge and four seed freedoms - saving, sharing, studying and breeding seed freely.",
+          },
+          {
+            label: "OSSI - About: The Four Open Source Seed Freedoms",
+            url: "https://osseeds.org/about/",
+            note: "Why open-source licensing protects the right to save seed - the legal side of seed saving.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Organic Seed Selection & Saving",
           passPercent: 60,
@@ -358,6 +406,22 @@ export const extraCourse25: ExtraCourse = {
             "Ladybugs eat 50-100 aphids per day; lacewing larvae are generalist predators.",
             "Plant flowering borders (alyssum, cilantro, dill) to sustain beneficial insect populations.",
             "Resistant varieties are the single most effective and economical disease prevention tool.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "OMRI - Organic Materials Review Institute",
+            url: "https://www.omri.org/",
+            note: "Independent review of inputs allowed in certified organic systems - check products before you buy.",
+          },
+          {
+            label: "NCAT ATTRA - Tipsheet: Organic Pest Management",
+            url: "https://www.ncat.org/publication/tipsheet-organic-pest-management/",
+            note: "Prevention-first toolbox: habitat, biocontrol, trap crops and approved products in one sheet.",
+          },
           ],
         },
         {
@@ -456,6 +520,22 @@ export const extraCourse25: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "USDA ERS - Organic Agriculture",
+            url: "https://www.ers.usda.gov/topics/natural-resources-environment/organic-agriculture",
+            note: "Market data on organic production and retail price premiums - 20%+ premiums on most products.",
+          },
+          {
+            label: "NCAT ATTRA - Understanding Organic Pricing and Costs of Production",
+            url: "https://www.ncat.org/publication/understanding-organic-pricing-and-costs-of-production/",
+            note: "What premiums actually cover and how to price organic products against real costs.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Organic Marketing",
           passPercent: 60,
@@ -548,6 +628,22 @@ export const extraCourse25: ExtraCourse = {
             "Annual on-site inspections verify ongoing compliance with organic standards.",
             "Records must be retained for 5 years — input purchases, harvest records, rotation maps, pest logs.",
             "USDA cost-share programs reimburse up to 50-75% of certification and transition costs.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "USDA AMS - Becoming a Certified Operation",
+            url: "https://www.ams.usda.gov/services/organic-certification/becoming-certified",
+            note: "The five steps to certification: practices, certifier, application, inspection, decision.",
+          },
+          {
+            label: "USDA AMS - Organic Certification and Accreditation",
+            url: "https://www.ams.usda.gov/services/organic-certification",
+            note: "Why certification exists, what it allows you to sell, and the national standards behind it.",
+          },
           ],
         },
         {

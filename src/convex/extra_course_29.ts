@@ -74,6 +74,22 @@ export const extraCourse29: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "USDA - Agricultural Biotechnology FAQs",
+            url: "https://www.usda.gov/farming-and-ranching/plants-and-crops/biotechnology/biotechnology-faqs",
+            note: "Plain-language answers on what biotechnology is and how it differs from traditional breeding.",
+          },
+          {
+            label: "USDA NIFA - Plant Breeding",
+            url: "https://www.nifa.usda.gov/topics/plant-breeding",
+            note: "How breeders maximize positive genetic traits - the foundation biotech builds on.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Genetics Basics",
           passPercent: 60,
@@ -165,6 +181,22 @@ export const extraCourse29: ExtraCourse = {
             "A single GMO trait costs $100-150M and takes 10-15 years from gene discovery to market.",
             "Hawaii's papaya industry was saved from ringspot virus destruction through GMO virus resistance.",
             "Over 3,000 studies across 25+ years confirm no evidence of harm from approved GMO foods.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "OSU Ohioline HYG-5058 - Understanding Genetically Modified Foods",
+            url: "https://ohioline.osu.edu/factsheet/HYG-5058",
+            note: "How a GMO is made - gene insertion, what traits exist and how it differs from breeding.",
+          },
+          {
+            label: "FDA - How GMOs Are Regulated in the United States",
+            url: "https://www.fda.gov/food/agricultural-biotechnology/how-gmos-are-regulated-united-states",
+            note: "The coordinated FDA/EPA/USDA oversight each engineered crop passes before market.",
+          },
           ],
         },
         {
@@ -262,6 +294,22 @@ export const extraCourse29: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "National Academies - Genetically Engineered Crops: Experiences and Prospects",
+            url: "https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report",
+            note: "The landmark evidence review of GE crop benefits, risks and regulation gaps.",
+          },
+          {
+            label: "FDA - How GMO Crops Impact Our World",
+            url: "https://www.fda.gov/food/agricultural-biotechnology/how-gmo-crops-impact-our-world",
+            note: "What today's GMO crops are engineered to do and how that reaches the food supply.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Benefits & Risks",
           passPercent: 60,
@@ -353,6 +401,22 @@ export const extraCourse29: ExtraCourse = {
             "CRISPR can edit genes without introducing foreign DNA, qualifying for lighter regulation in many countries.",
             "US, Japan, Brazil, and others treat non-transgenic CRISPR edits as conventional breeding, not GMO.",
             "CRISPR applications include disease-resistant cacao, low-gluten wheat, and compact tomato plants.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "UF/IFAS HS1334 - CRISPR-Cas9 in Crops: Research, Regulation and Future Status",
+            url: "https://ask.ifas.ufl.edu/publication/HS1334",
+            note: "How CRISPR gene editing works in plants and the patchwork of global regulation around it.",
+          },
+          {
+            label: "UC Davis CLEAR Center - What CRISPR Can Do for Agriculture",
+            url: "https://clear.ucdavis.edu/explainers/what-crispr-can-do-agriculture-and-livestock-production",
+            note: "Plain-language explainer: editing traits like disease resistance and nutrition without foreign DNA.",
+          },
           ],
         },
         {
@@ -450,6 +514,22 @@ export const extraCourse29: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "FAO - Agricultural Biotechnology to 2030",
+            url: "https://www.fao.org/4/y4252e/y4252e13a.htm",
+            note: "FAO outlook on biotechnology potential, risks and likely benefits over the coming decades.",
+          },
+          {
+            label: "Agricultural Biotechnology for Sustainable Food Security (open access)",
+            url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9881846/",
+            note: "Review of where genome editing, speed breeding and biotech are heading next.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Future Biotechnology",
           passPercent: 60,
@@ -536,6 +616,22 @@ export const extraCourse29: ExtraCourse = {
             "Organic and identity-preserved chains require documented segregation, not just seed choice.",
             "A premium non-GMO channel must pay more than the GM variety's agronomic advantage.",
             "Refuge planting is a legal stewardship duty that protects the technology for everyone.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "USDA AMS - Bioengineered (BE) Food Disclosure Standard",
+            url: "https://www.ams.usda.gov/rules-regulations/be",
+            note: "The national labeling standard for bioengineered foods - what must be disclosed and how.",
+          },
+          {
+            label: "USDA - Regulation of Biotech Plants",
+            url: "https://www.usda.gov/farming-and-ranching/plants-and-crops/biotechnology/regulation-biotech-plants",
+            note: "How USDA APHIS, FDA and EPA divide oversight - the rules a farmer hits at adoption.",
+          },
           ],
         },
         {

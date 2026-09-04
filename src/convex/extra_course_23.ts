@@ -79,6 +79,22 @@ export const extraCourse23: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Utah State Vegetable Production Guide - Varietal Selection",
+            url: "https://extension.usu.edu/vegetableguide/production/varietal-selection",
+            note: "Heirloom vs open-pollinated vs hybrid vs GMO seed categories and how to pick for your goals.",
+          },
+          {
+            label: "UW-Madison Horticulture - Heirloom Vegetables",
+            url: "https://hort.extension.wisc.edu/articles/heirloom-vegetables/",
+            note: "What makes a variety an heirloom, why it matters, and how heirlooms fit variety selection.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Variety Selection Basics",
           passPercent: 60,
@@ -171,6 +187,22 @@ export const extraCourse23: ExtraCourse = {
             "Growing season length (days between frost dates) is as important as zone for annual crops.",
             "Succession planting maximizes short seasons by sowing at regular intervals.",
             "Disease-resistant varieties are essential for humid climates within any zone.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "USDA Plant Hardiness Zone Map",
+            url: "https://planthardiness.ars.usda.gov/home",
+            note: "The official interactive map - enter your ZIP code to find your zone (2023 update).",
+          },
+          {
+            label: "USDA PHZM - How to Use the Maps",
+            url: "https://planthardiness.ars.usda.gov/pages/how-to-use-the-maps",
+            note: "How zones are calculated and their limits - zones are minimum-temperature guides, not full climate advice.",
+          },
           ],
         },
         {
@@ -269,6 +301,22 @@ export const extraCourse23: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "WSU - Gardening with Companion Plants",
+            url: "https://pubs.extension.wsu.edu/product/gardening-with-companion-plants-home-garden-series/",
+            note: "Evidence-based look at which companion-plant claims hold up and which are folklore.",
+          },
+          {
+            label: "UMN Extension - Companion Planting in Home Gardens",
+            url: "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens",
+            note: "Why diversity, spacing and timing - not magical pairings - drive real companion benefits.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Companion Planting",
           passPercent: 60,
@@ -364,6 +412,22 @@ export const extraCourse23: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "OSU Extension EC 1478 - Soil Test Interpretation Guide",
+            url: "https://extension.oregonstate.edu/catalog/ec-1478-soil-test-interpretation-guide",
+            note: "Read your soil test: pH, CEC and nutrient ranges - the master key for crop nutrition planning.",
+          },
+          {
+            label: "Missouri Extension G9077 - How to Get a Good Soil Sample",
+            url: "https://extension.missouri.edu/publications/g9077",
+            note: "Sampling the same way every time so your fertility decisions rest on comparable numbers.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Nutrition & Soil",
           passPercent: 60,
@@ -452,6 +516,22 @@ export const extraCourse23: ExtraCourse = {
             "Containers dry out 2-3× faster than in-ground beds — check moisture daily.",
             "Trellis vining crops upward to multiply usable growing space by 2-3×.",
             "Add slow-release fertilizer at planting and supplement with liquid feed after 4 weeks.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Clemson HGIC - Container Vegetable Gardening",
+            url: "https://hgic.clemson.edu/factsheet/container-vegetable-gardening/",
+            note: "Potting mixes, container sizes, watering and fertilizing for vegetables grown in pots.",
+          },
+          {
+            label: "UGA Extension C787 - Gardening in Containers",
+            url: "https://fieldreport.caes.uga.edu/publications/C787/gardening-in-containers/",
+            note: "Container selection, planting depth, drainage and feeding - small-space production made reliable.",
+          },
           ],
         },
         {
@@ -547,6 +627,22 @@ export const extraCourse23: ExtraCourse = {
             "Low tunnels (hoops + plastic) provide 8-15°F of frost protection — the most cost-effective method.",
             "Always ventilate enclosed structures when inside temperature exceeds 60°F to prevent overheating.",
             "Map your microclimates with thermometers before deciding where to place extension structures.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Penn State Extension - High Tunnel Production",
+            url: "https://extension.psu.edu/high-tunnel-production/",
+            note: "How high tunnels extend the season, manage temperature and protect crops - the main season-extension tool.",
+          },
+          {
+            label: "eOrganic - Introduction to High Tunnels",
+            url: "https://eorganic.org/pages/18358/introduction-to-high-tunnels",
+            note: "Planning a tunnel: siting, structure choices, ventilation and the microclimate you create.",
+          },
           ],
         },
         {

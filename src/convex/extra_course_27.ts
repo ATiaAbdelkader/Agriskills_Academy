@@ -74,6 +74,22 @@ export const extraCourse27: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "OSU Seed Laboratory - Viability Seed Testing",
+            url: "https://seedlab.oregonstate.edu/viability-seed-testing",
+            note: "AOSA germination testing on 400 seeds - how labs measure the viability you rely on at planting.",
+          },
+          {
+            label: "ISTA - International Rules for Seed Testing",
+            url: "https://www.seedtest.org/en/publications/international-rules-seed-testing.html",
+            note: "The global standard methods behind germination, purity and vigour testing.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Seed Biology",
           passPercent: 60,
@@ -165,6 +181,22 @@ export const extraCourse27: ExtraCourse = {
             "Primed seeds germinate 2-5 days faster with 15-25% greater uniformity.",
             "Inoculate legume seeds with Rhizobium bacteria for nitrogen fixation (nodules fix 50-300 kg N/ha).",
             "Hot water treatment at 122°F for 25 minutes also kills many seed-borne pathogens.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Nebraska CropWatch - Safe Handling of Treated Seed",
+            url: "https://cropwatch.unl.edu/2020/safe-handling-treated-seed/",
+            note: "PPE, dust control and spill response when planting treated seed - protect yourself and pollinators.",
+          },
+          {
+            label: "UMN Minnesota Crop News - Safe Handling of Treated Seed",
+            url: "https://blog-crop-news.extension.umn.edu/2019/04/safe-handling-of-treated-seed.html",
+            note: "Practical rules for handling insecticide- and fungicide-treated seed at planting time.",
+          },
           ],
         },
         {
@@ -262,6 +294,22 @@ export const extraCourse27: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "UF/IFAS EP034 - Layout and Design Considerations for a Wholesale Container Nursery",
+            url: "https://ask.ifas.ufl.edu/publication/EP034",
+            note: "Production-area layout, roads and irrigation zones - design the nursery before you build it.",
+          },
+          {
+            label: "Virginia Tech - Nursery Production Options",
+            url: "https://vtechworks.lib.vt.edu/bitstreams/5e8ca1e3-2713-4268-b4ea-2adc80c6b0de/download",
+            note: "Field vs container production areas: beds, irrigation and drainage planning.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Nursery Design",
           passPercent: 60,
@@ -353,6 +401,22 @@ export const extraCourse27: ExtraCourse = {
             "Grafting requires aligning the cambium layers of scion and rootstock — this is the single most critical step.",
             "Tissue culture produces thousands of identical plants from tiny explants in sterile labs.",
             "Layering roots stems while attached to the parent — slow but nearly 100% success rate.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "NC State Extension Gardener Handbook - Ch. 13 Propagation",
+            url: "https://content.ces.ncsu.edu/extension-gardener-handbook/13-propagation",
+            note: "Seed, cuttings, division, grafting and layering - the full propagation methods reference.",
+          },
+          {
+            label: "Purdue HO-37-W - New Plants From Cuttings",
+            url: "https://www.purdue.edu/hla/sites/yardandgarden/extpub/new-plants-from-cuttings-text-only/",
+            note: "Why cuttings fail or root - media, humidity, hormone and timing for vegetative propagation.",
+          },
           ],
         },
         {
@@ -450,6 +514,22 @@ export const extraCourse27: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Utah State - Starting Vegetable Seeds Indoors: Germination",
+            url: "https://extension.usu.edu/yardandgarden/research/starting-vegetable-seeds-indoors-germination",
+            note: "Temperature and light needs for germination - the first step to transplants that establish fast.",
+          },
+          {
+            label: "Nebraska Extension - Hardening Off Transplants",
+            url: "https://lancaster.unl.edu/hardening-transplants/",
+            note: "The week-long hardening process that prevents transplant shock at field establishment.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Transplanting",
           passPercent: 60,
@@ -541,6 +621,22 @@ export const extraCourse27: ExtraCourse = {
             "FIFO (First In, First Out) prevents root-bound, unsaleable seedlings.",
             "Plan production backward from target sales dates — a 10% seed buffer covers germination losses.",
             "The #1 pricing mistake is underestimating labour — seeding 5,000 plugs takes 20-30 hours.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "NC State Nursery Crops - Management and Budget Templates",
+            url: "https://nurserycrops.ces.ncsu.edu/nurserycrops-management/",
+            note: "Budget worksheets and cost tracking for nursery crops - price plants on real costs.",
+          },
+          {
+            label: "MSU - Nursery Cost of Production Calculator (25 Crops)",
+            url: "https://www.canr.msu.edu/resources/nursery-cost-of-production-calculator-25-crops",
+            note: "Workbook that builds per-crop production costs - the backbone of nursery pricing.",
+          },
           ],
         },
         {

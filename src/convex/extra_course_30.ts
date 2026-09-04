@@ -73,6 +73,22 @@ export const extraCourse30: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "awesome-agriculture (GitHub) - Open-source agriculture index",
+            url: "https://github.com/brycejohnston/awesome-agriculture",
+            note: "Curated map of open farm software, sensors and data platforms - orient yourself in IoT ag.",
+          },
+          {
+            label: "FAO - Digital Agriculture and AI",
+            url: "https://www.fao.org/innovation/digital-agriculture-and-ai-innovation/en",
+            note: "Why connected sensors and data pipelines are central to modern farm systems.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "IoT in Agriculture Basics",
           passPercent: 60,
@@ -164,6 +180,22 @@ export const extraCourse30: ExtraCourse = {
             "Capacitive moisture sensors are most popular for agriculture due to durability and low cost ($10-50).",
             "Soil-type-specific calibration is essential — clay and sand have different dielectric baselines.",
             "Multi-depth installations (3 depths per location) reveal water movement and root uptake patterns.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "UMN Extension - Soil Moisture Sensors for Irrigation Scheduling",
+            url: "https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/irrigation/soil-moisture-sensors-irrigation-scheduling",
+            note: "Tensiometers vs capacitance vs granular sensors - measurement principles and placement.",
+          },
+          {
+            label: "OSU Extension - Understanding Soil Water Content & Thresholds",
+            url: "https://extension.okstate.edu/fact-sheets/understanding-soil-water-content-and-thresholds-for-irrigation-management",
+            note: "Field capacity, wilting point and available water - the numbers your sensors report.",
+          },
           ],
         },
         {
@@ -261,6 +293,22 @@ export const extraCourse30: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Modbus Organization - Modbus Specifications",
+            url: "https://www.modbus.org/modbus-specifications",
+            note: "The official application protocol spec - function codes, registers and data framing.",
+          },
+          {
+            label: "Modbus Organization - Introduction to Modbus",
+            url: "https://www.modbus.org/introduction-to-modbus",
+            note: "Master/slave request-response model and how sensor registers are read - beginner orientation.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Modbus Communication",
           passPercent: 60,
@@ -355,6 +403,22 @@ export const extraCourse30: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "farmOS (GitHub)",
+            url: "https://github.com/farmos/farmos",
+            note: "Open-source farm data platform: log sensor observations and export records via API/CSV.",
+          },
+          {
+            label: "ThingsBoard (GitHub)",
+            url: "https://github.com/thingsboard/thingsboard",
+            note: "Open-source IoT platform for collecting, storing and forwarding device telemetry at scale.",
+          },
+          ],
+        },
+        {
           type: "quiz",
           title: "Data Pipelines",
           passPercent: 60,
@@ -446,6 +510,22 @@ export const extraCourse30: ExtraCourse = {
             "Alert fatigue is a real risk — implement escalation (visual → push → SMS) and zone-based grouping.",
             "Heat maps enable variable-rate application by showing spatial soil variability across the field.",
             "Grafana is the most popular free dashboard platform for agricultural IoT with native PostgreSQL support.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Grafana - AgriTech Success Story: Farm-wide Sensor Dashboards",
+            url: "https://grafana.com/success/agritech/",
+            note: "Real farm deployment: temperature, humidity and soil sensors visualized in one dashboard.",
+          },
+          {
+            label: "Grafana Blog - Building an IoT Plant Monitoring System",
+            url: "https://grafana.com/blog/how-i-built-a-monitoring-system-for-my-avocado-plant-with-arduino-and-grafana-cloud/",
+            note: "End-to-end walkthrough: sensor, data collection and live dashboard - a template to copy.",
+          },
           ],
         },
         {
@@ -544,6 +624,22 @@ export const extraCourse30: ExtraCourse = {
             "IP67-rated enclosures are mandatory — dustproof and waterproof to 1 m submersion for 30 minutes.",
             "Rodent and cable damage is the #1 deployment failure — budget 10-15% of cost for armored conduit.",
             "Seasonal maintenance: spring recalibration, summer panel cleaning, autumn seal inspection, winter heating check.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+          {
+            label: "Semtech - LoRa Applications for Smart Agriculture",
+            url: "https://www.semtech.com/lora/lora-applications/smart-agriculture",
+            note: "Why LoRaWAN fits field sensors: long range, low power and how farm networks are built.",
+          },
+          {
+            label: "Wireless Sensor Network for Soil Moisture Monitoring (open access)",
+            url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8587686/",
+            note: "Deployed low-cost soil-moisture sensor network - node design, range and field results.",
+          },
           ],
         },
         {
