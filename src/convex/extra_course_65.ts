@@ -39,6 +39,22 @@ export const extraCourse65: ExtraCourse = {
         { type: "note", tone: "info", text: "The most impactful agricultural NLP systems are not the most technically sophisticated—they are the ones that reach farmers through familiar channels (WhatsApp, SMS, voice) in familiar languages. A simple rule-based chatbot on WhatsApp in Hausa reaching 100,000 farmers has more impact than a GPT-4-class system accessible only through a web interface in English." },
         { type: "code", text: "AGRICULTURAL NLP TASK STACK\n═══════════════════════════════════════════════════════\n\nTask                │ Model               │ Accuracy │ Data Needed\n────────────────────┼─────────────────────┼──────────┼─────────────\nIntent classification│ DistilBERT fine-tune│ 85-95%   │ 2-5K examples\nNER (entities)       │ spaCy / BERT-NER    │ 88-93%   │ 1-3K annotated\nSentiment analysis   │ BERT fine-tune      │ 85-92%   │ 2-5K labeled\nMachine translation  │ NLLB / mBART        │ BLEU 25-35│ Parallel corpus\nText generation      │ LLaMA / GPT-4      │ 85-95%*  │ Instruction tuning\nSpeech-to-text       │ Whisper             │ 95-99%   │ 100+ hrs audio\nText-to-speech       │ Bark / Coqui       │ Natural  │ 50+ hrs audio\n\n*With RAG and guardrails; without: hallucination risk\n\nAGRICULTURAL ENTITY TYPES\n──────────────────────────\nEntity Type    │ Examples                    │ Extraction Method\n───────────────┼─────────────────────────────┼──────────────────\nCrop           │ Maize, Cassava, Wheat       │ Dictionary + NER\nVariety        │ KAT/MD-2, Veltex 114        │ Custom NER\nPest/Disease   │ Fall armyworm, BLB          │ NER + ontology\nSymptom        │ Yellow leaves, wilting      │ Symptom lexicon\nChemical       │ Cypermethrin, Mancozeb      │ Drug/chemical NER\nApplication     │ 2 mL/L, 1.5 kg/ha          │ Regex + NER\nLocation       │ Nakuru, Ward 14, Rift Valley│ GeoNER\nGrowth stage   │ V6, flowering, tasseling    │ Stage lexicon\n\nLOW-RESOURCE LANGUAGE STRATEGIES\n─────────────────────────────────\nStrategy                │ Min Data │ Impact\n────────────────────────┼──────────┼─────────────────\nCross-lingual XLM-R      │ 100-500  │ High (best start)\nBack-translation augment. │ 500+     │ Medium (+10-15%)\nActive learning           │ 50+      │ High (targeted)\nCommunity data collection │ 1000+    │ Very High (long-term)\nMultilingual mT5 fine-tune│ 200-1000│ High (generative)\n\nTEXT PREPROCESSING PIPELINE\n────────────────────────────\n1. Raw text: \"my maiz leafz ar yelo yesterday\"\n   ↓\n2. Normalization: \"my maize leaves are yellow yesterday\"\n   ↓\n3. Tokenization (domain-aware): [my, maize, leaves, are, ...]\n   ↓\n4. Lemmatization: [my, maize, leaf, be, yellow, yesterday]\n   ↓\n5. Entity recognition: [crop: maize, symptom: yellow leaf]\n   ↓\n6. Intent classification: [pest_or_disease_query]\n   ↓\n7. Ready for response generation" },
         { type: "video", caption: "Watch: NLP for Farmer Support — How natural language processing can deliver agricultural advice to 500 million smallholder farmers in their own language.", url: "https://www.youtube.com/watch?v=t_vRkzAjt5Q" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Farmer.Chat AI-Powered Ag Services",
+        url: "https://arxiv.org/html/2409.08916v2",
+        note: "Generative AI chatbot for agricultural extension.",
+        },
+        {
+        label: "NLP Multilingual Chatbots for Farmer Advisory",
+        url: "https://www.researchgate.net/publication/396355395",
+        note: "Design and effectiveness of multilingual chatbots.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How many smallholder farmers globally lack access to agricultural extension services?", options: ["50 million", "100 million", "500 million—served by only 1 extension agent per 5,000-10,000 farmers", "1 billion"], answerIndex: 2 },
           { question: "Why is the most impactful agricultural NLP system often not the most technically sophisticated?", options: ["Simpler models are more accurate", "Impact depends on reaching farmers through familiar channels (WhatsApp, SMS, voice) in familiar languages—a simple Hausa chatbot serving 100,000 farmers beats a GPT-4 system in English only", "Advanced NLP models cannot understand agricultural terms", "Farmer phones cannot run complex AI"], answerIndex: 1 },
@@ -65,6 +81,22 @@ export const extraCourse65: ExtraCourse = {
         { type: "note", tone: "warn", text: "Never allow an LLM to generate pesticide recommendations without template verification. LLMs hallucinate chemical names, rates, and application intervals. A hallucinated recommendation of 10× the correct rate could kill crops and create legal liability. Always constrain chemical recommendations to verified template responses." },
         { type: "code", text: "AGRICULTURAL CHATBOT ARCHITECTURE\n═══════════════════════════════════════════════════════\n\nFARMER MESSAGE → [WhatsApp/SMS/Voice]\n   ↓\n1. PREPROCESSING\n   Language detection → Transliteration (if needed)\n   Normalization → Entity extraction → Intent classification\n   ↓\n2. RETRIEVAL (Hybrid Architecture)\n   Semantic search over knowledge base\n   Top-5 relevant passages retrieved\n   ↓\n3. SAFETY GATE\n   Is this a chemical/pesticide question?\n   YES → Template-only response (no LLM generation)\n   NO  → LLM-generated response grounded in retrieved docs\n   ↓\n4. RESPONSE FORMATTING\n   Add confidence score + source citation\n   Add disclaimer for safety-critical topics\n   Translate to farmer's language if needed\n   ↓\n5. DELIVERY\n   Text response via WhatsApp / SMS\n   Voice response via TTS if farmer prefers\n   → Farmer receives response in <5 seconds\n\nINTENT CLASSIFICATION CATEGORIES\n─────────────────────────────────\nIntent               │ Priority │ Response Type\n─────────────────────┼──────────┼───────────────────\nPest identification  │ High     │ Template + images\nDisease diagnosis    │ High     │ Decision tree + expert\nFertilizer rec.      │ Critical │ Template only (safety)\nWeather query        │ Medium   │ API integration\nMarket prices        │ Medium   │ Real-time data feed\nPlanting advice      │ High     │ Region-specific template\nIrrigation guidance  │ High     │ Sensor data integration\nInput availability   │ Low      │ Directory lookup\nLivestock health     │ High     │ Decision tree + expert\n\nKNOWLEDGE BASE STRUCTURE\n─────────────────────────\nEntry Type  │ Count    │ Source           │ Update Freq\n────────────┼──────────┼──────────────────┼────────────\nFAQ pairs    │ 5,000+   │ Extension manuals│ Quarterly\nDecision tree│ 50-100   │ Expert interviews│ Annually\nFact sheets  │ 200-500  │ Research papers  │ Semi-annual\nCrop guides  │ 50-100   │ Government dept. │ Annually\nPest profiles│ 100-300  │ IPPC / FAO       │ As updated\nMarket rules │ 20-50    │ Trade regulation │ Quarterly\n\nSAFETY GUARDRAILS\n──────────────────\n1. Chemical recs: TEMPLATE ONLY (LLM forbidden)\n2. Confidence <0.75: 'I'm not certain—consult an expert'\n3. Every recommendation includes: rate, timing, safety\n4. Escalation path for unresolvable queries\n5. Full audit log of all responses (liability)\n6. Weekly expert review of flagged low-confidence logs" },
         { type: "video", caption: "Watch: Building a Crop Disease Chatbot — From knowledge base creation through intent classification to farmer-facing conversation interface.", url: "https://www.youtube.com/watch?v=Qx_Rzk08YWU" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "NVIDIA AI Chatbot for African Farmers",
+        url: "https://developer.nvidia.com/blog/ai-chatbot-delivers-multilingual-support-to-african-farmers/",
+        note: "Text, voice notes and photo recognition for ag queries.",
+        },
+        {
+        label: "Analytics Vidhya Agri Bot",
+        url: "https://www.analyticsvidhya.com/blog/2025/02/agri-bot-ai-for-farmers/",
+        note: "Real-time agricultural insights via multiple data sources.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Which chatbot architecture provides the best balance of accuracy and flexibility for agriculture?", options: ["Pure rule-based—fast but too limited", "Pure generative (LLM)—flexible but hallucination risk", "Hybrid (retrieval + LLM)—factual accuracy from knowledge retrieval + natural conversation from LLM generation", "Random response generation"], answerIndex: 2 },
           { question: "What is the recommended minimum size of an agricultural knowledge base for comprehensive chatbot coverage?", options: ["100-500 Q&A pairs", "500-1,000 Q&A pairs", "5,000-10,000 Q&A pairs covering all major crops, pests, and management practices", "100,000+ Q&A pairs"], answerIndex: 2 },
@@ -91,6 +123,22 @@ export const extraCourse65: ExtraCourse = {
         { type: "note", tone: "info", text: "WhatsApp is the dominant farmer-facing platform in 80+ countries. For agricultural chatbot deployment, WhatsApp Business API ($0.00-0.05 per message) provides the fastest path to farmer reach. Most farmers already use WhatsApp daily—no app download or new behavior required." },
         { type: "code", text: "MULTILINGUAL VOICE INTERFACE STACK\n═══════════════════════════════════════════════════════\n\nPLATFORM COMPARISON FOR FARMER DEPLOYMENT\n──────────────────────────────────────────\nPlatform  │ Reach    │ Capability     │ Internet │ Cost\n──────────┼──────────┼────────────────┼──────────┼─────────\nWhatsApp  │ 2B users │ Text+voice+img │ Required │ $0-0.05/msg\nUSSD      │ Any phone│ Menu-driven    │ No       │ $0.01/session\nIVR       │ Any phone│ Voice menus    │ No       │ $0.02/min\nSMS       │ Any phone│ 160-char text  │ No       │ $0.01/msg\nTelegram  │ 800M     │ Bot+media      │ Required │ Free\nApp       │ Smart    │ Full capability│ Optional │ Hosting\n\nSTT MODEL COMPARISON\n─────────────────────\nModel         │ Languages │ Offline │ Accuracy  │ Latency\n──────────────┼───────────┼─────────┼───────────┼─────────\nWhisper       │ 99        │ Yes     │ 95-99%    │ 2-5s\nVosk          │ 20+       │ Yes     │ 85-92%    │ <500ms\nGoogle STT    │ 125+      │ No      │ 96-99%    │ 1-2s\nAWS Transcribe│ 40+       │ No      │ 94-98%    │ 1-3s\nWhisper fine  │ Any (100+hr)│ Yes    │ 90-97%    │ 2-5s\n\nTTS FOR AGRICULTURE\n────────────────────\nModel      │ Languages │ Quality │ Offline │ Speed\n───────────┼───────────┼─────────┼─────────┼────────\nBark       │ 13+       │ Good    │ Yes     │ Slow\nCoqui TTS  │ Any (cloned)│ Good  │ Yes     │ Med\nGoogle Wavenet│ 40+     │ Best    │ No      │ Fast\nWhisper TTS│ 99+       │ Good    │ Yes     │ Med\n\nLOW-RESOURCE LANGUAGE PIPELINE\n───────────────────────────────\n1. Start with XLM-R zero-shot (English-trained model → target lang)\n   Accuracy: 60-70% (baseline)\n2. Add 100-500 labeled agricultural examples\n   Accuracy: 75-85% (+15-25%)\n3. Back-translate 5,000 English ag sentences to target language\n   Accuracy: 80-88% (+5-8%)\n4. Active learning: label highest-uncertainty examples first\n   Accuracy: 85-92% (+5-7%)\n5. Community validation with local extension agents\n   Final accuracy: 88-95%\n\nWHATSAPP BOT INTERACTION FLOW\n──────────────────────────────\nFarmer: [voice message in Swahili]\n   ↓\nSystem: Whisper STT → text\n   ↓\nLanguage detection: Swahili (sw)\n   ↓\nIntent: disease_diagnosis (confidence: 0.89)\nEntities: crop=maize, symptom=yellow leaves\n   ↓\nRetrieval: top-3 matching knowledge base entries\n   ↓\nResponse generated (template for safety-critical)\n   ↓\nTranslation: English → Swahili (if needed)\n   ↓\nTTS: Convert to voice message in Swahili\n   ↓\nFarmer receives: [voice message + text summary]\nTotal latency: 3-8 seconds" },
         { type: "video", caption: "Watch: Multilingual Farmer AI — Building voice-enabled, multilingual agricultural chatbots using WhatsApp and low-bandwidth technologies.", url: "https://www.youtube.com/watch?v=AApfdEQKiQs" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "IJRASET AI-Based Multilingual Ag Chatbot",
+        url: "https://www.ijraset.com/research-paper/an-ai-based-multilingual-chatbot-for-agricultural-assistance",
+        note: "NLP, voice and cloud-based LLMs for smart agriculture.",
+        },
+        {
+        label: "Scribd Multilingual AI Advisory for Farmers",
+        url: "https://www.scribd.com/document/869221310/NLP-Farming-Advisor-Synopsis-Presentation",
+        note: "Conversational advisory overcoming language barriers.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Which speech-to-text model currently supports the most languages and is open-source for agricultural deployment?", options: ["Siri (English only)", "OpenAI Whisper (99 languages, open-source, can be fine-tuned for agricultural vocabulary)", "Alexa (limited languages)", "Cortana (discontinued)"], answerIndex: 1 },
           { question: "What is the most common farmer-facing platform in developing countries for agricultural chatbot deployment?", options: ["Twitter (limited smartphone penetration)", "Facebook (news feed, not conversational)", "WhatsApp (2 billion users, supports text/voice/images, most farmers already use it daily)", "LinkedIn (professional network)"], answerIndex: 2 },
@@ -117,6 +165,22 @@ export const extraCourse65: ExtraCourse = {
         { type: "note", tone: "info", text: "FAO's AGRIS database contains 4.5 million bibliographic records on agricultural research—freely accessible via API. For building agricultural knowledge bases, AGRIS provides a structured starting point with metadata (title, abstract, crop, country, subject) that can be ingested directly into RAG systems." },
         { type: "code", text: "AGRICULTURAL DOCUMENT ANALYSIS PIPELINE\n═══════════════════════════════════════════════════════\n\nPDF → STRUCTURED KNOWLEDGE\n───────────────────────────\n1. INGESTION\n   PDF → OCR (Tesseract/Google Vision) → raw text\n   Layout analysis (LayoutLM) → structured sections\n   Table extraction → JSON/tabular format\n\n2. INFORMATION EXTRACTION\n   NER (fine-tuned RoBERTa) → entities:\n     Crop, Pest, Chemical, Rate, Timing, Location\n   Relation extraction → triples:\n     (Maize, susceptible_to, Fall_Armyworm)\n   Assertion extraction → facts:\n     (Bt_spray, effective_against, FA, rate=1.5kg/ha)\n\n3. KNOWLEDGE GRAPH\n   Nodes: 50K-200K (crops, pests, chemicals, practices)\n   Edges: 200K-500K (relationships with metadata)\n   Query: Multi-hop reasoning across graph\n\n4. RAG SYSTEM\n   Chunking: 200-500 token passages\n   Embedding: all-MiniLM-L6-v2 (384-dim vectors)\n   Vector DB: ChromaDB / Pinecone / Weaviate\n   Retrieval: Top-5 similarity search\n   Generation: LLM + retrieved context + citations\n\nEXTRACTION ACCURACY BENCHMARKS\n──────────────────────────────\nEntity Type   │ Model        │ F1 Score │ Data Needed\n──────────────┼──────────────┼──────────┼────────────\nCrop          │ RoBERTa-NER  │ 92-95%   │ 1-2K annotated\nPest/Disease  │ RoBERTa-NER  │ 88-93%   │ 1-2K annotated\nChemical      │ RoBERTa-NER  │ 90-94%   │ 500-1K annotated\nRate (regex)  │ Rule-based   │ 95-99%   │ Pattern defs\nLocation      │ GeoNER       │ 85-92%   │ 500-1K annotated\n\nRAG vs LLM-ONLY COMPARISON\n───────────────────────────\nMetric          │ LLM Only │ RAG-Grounded │ Improvement\n────────────────┼──────────┼──────────────┼─────────────\nFactual accuracy│ 75-85%   │ 92-97%       │ +15-20%\nHallucination   │ 15-25%   │ 3-8%         │ -60-80%\nSource citation │ 0%       │ 95%+         │ New\nUp-to-date info │ Stale    │ Current      │ New\nDomain specificity│ Generic│ Expert-level │ +20-30%\n\nAGRIS DATABASE ACCESS\n──────────────────────\nAPI: https://agris.fao.org/api/v1\nRecords: 4.5M bibliographic records\nMetadata: Title, abstract, crop, country, year\nFormats: JSON, XML\nFree access: Yes (FAO open data)" },
         { type: "video", caption: "Watch: Building an Agricultural Knowledge Graph — Extracting structured knowledge from research papers and extension documents for AI-powered advisory.", url: "https://www.youtube.com/watch?v=E6wqU-2i_Os" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Farmer.Chat Knowledge Extraction",
+        url: "https://arxiv.org/html/2409.08916v2",
+        note: "Retrieval and summarization of agricultural knowledge.",
+        },
+        {
+        label: "NLP Multilingual Chatbots Document Analysis",
+        url: "https://www.researchgate.net/publication/396355395",
+        note: "Text processing for agricultural recommendations.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is Retrieval-Augmented Generation (RAG) and why is it critical for agricultural advisory?", options: ["Generating random agricultural content from memory", "Combining LLMs with a searchable knowledge base to provide source-grounded answers—reducing hallucination from 15-25% to 3-8% for agricultural facts", "A farming technique for crop rotation", "A type of irrigation scheduling system"], answerIndex: 1 },
           { question: "What does an agricultural knowledge graph enable that a flat knowledge base cannot?", options: ["Faster text search", "Multi-hop reasoning—e.g., traversing Mazen→susceptible_to→Fall Armyworm→controlled_by→organic options filtered by region", "Simpler data storage", "Voice message processing"], answerIndex: 1 },
@@ -143,6 +207,22 @@ export const extraCourse65: ExtraCourse = {
         { type: "note", tone: "info", text: "The most valuable sentiment signal in agriculture is the 'emerging keyword spike.' When a specific pest/disease name appears in farmer messages 3-5× more frequently than the trailing 30-day average, it indicates an active outbreak—often detectable 5-10 days before official surveillance catches it. Set up automated alerts for keyword frequency anomalies." },
         { type: "code", text: "FARMER SENTIMENT ANALYSIS SYSTEM\n═══════════════════════════════════════════════════════\n\nDATA SOURCES\n─────────────\nPlatform    │ Access       │ Volume    │ Value\n────────────┼──────────────┼───────────┼─────────────\nTwitter/X   │ API (paid)   │ High      │ Real-time events\nFB Groups   │ Manual/scrape│ Medium    │ Peer advice quality\nWhatsApp    │ Business API │ High      │ Most farmer dialog\nForums      │ Web scrape   │ Low-Med   │ Expert discussions\nChatbot logs│ Direct       │ High      │ Direct farmer needs\n\nSENTIMENT CLASSIFICATION\n─────────────────────────\nModel            │ Accuracy │ Speed  │ Languages\n─────────────────┼──────────┼────────┼───────────\nVADER (rule)     │ 70-75%   │ Fast   │ English\nTextBlob (lexicon)│ 72-78%   │ Fast   │ English\nBERT fine-tune   │ 85-92%   │ Medium │ Any (fine-tuned)\nXLM-R fine-tune  │ 80-88%   │ Medium │ Multilingual\nLLM zero-shot    │ 78-85%   │ Slow   │ Any\n\nASPECT-BASED SENTIMENT OUTPUT\n──────────────────────────────\nMessage: \"The new variety yields well but needs\ntoo much water and the seed was expensive\"\n\nAspect          │ Sentiment │ Confidence │ Action\n────────────────┼───────────┼────────────┼─────────\nYield (product)  │ Positive  │ 0.92       │ Promote\nWater requirement│ Negative  │ 0.87       │ Investigate\nPrice            │ Negative  │ 0.89       │ Review pricing\n\nEMERGING OUTBREAK DETECTION\n────────────────────────────\nMetric: Keyword frequency vs. 30-day trailing avg\n\nNormal: \"fall armyworm\" = 5 mentions/day\nAlert:  \"fall armyworm\" = 18 mentions/day (3.6× spike)\n→ Automated alert to extension service\n→ Investigation within 48 hours\n→ Official advisory if confirmed\nTypical detection advantage: 5-10 days before official reports\n\nMISINFORMATION DETECTION PIPELINE\n───────────────────────────────────\n1. Claim extraction from social media post\n2. Entity resolution (product name → database match)\n3. Fact-check against knowledge graph\n4. Cross-reference with official registries\n5. Expert consensus check (5+ sources)\n6. Confidence scoring: 0.85-0.90 for clear falsehoods\n7. Response: flag + counter-narrative from verified source" },
         { type: "video", caption: "Watch: Farmer Sentiment Analytics — Using NLP to understand farmer opinions, detect outbreaks from social media, and combat agricultural misinformation.", url: "https://www.youtube.com/watch?v=A_j0rFi-gBY" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "NLP Multilingual Chatbots Feedback Analysis",
+        url: "https://www.researchgate.net/publication/396355395",
+        note: "Sentiment analysis from advisory interactions.",
+        },
+        {
+        label: "Farmer.Chat User Interaction Patterns",
+        url: "https://arxiv.org/html/2409.08916v2",
+        note: "Analysis of farmer engagement and question patterns.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is aspect-based sentiment analysis and why is it more useful than overall sentiment for agriculture?", options: ["Analyzing the total word count of farmer messages", "Extracting sentiment toward specific aspects (product quality: positive, price: negative, delivery: negative) within the same text—providing actionable per-topic insights", "Counting positive vs. negative words", "Translating farmer feedback to English"], answerIndex: 1 },
           { question: "How can NLP-based sentiment analysis detect crop disease outbreaks earlier than traditional surveillance?", options: ["By analyzing satellite imagery", "Keyword frequency spikes (e.g., 'fall armyworm' appearing 3-5× more than the 30-day average) signal emerging outbreaks 5-10 days before official reports", "By counting farmer phone calls", "By monitoring crop prices"], answerIndex: 1 },
@@ -169,6 +249,22 @@ export const extraCourse65: ExtraCourse = {
         { type: "note", tone: "warn", text: "Never deploy an agricultural LLM without a safety classifier reviewing outputs. In testing, unconstrained LLMs produced dangerous pesticide recommendations in 8-15% of queries—recommending wrong rates, banned chemicals, or application during unsafe growth stages. The safety classifier reduces this to <1% by catching and substituting template-verified responses." },
         { type: "code", text: "AGRICULTURAL LLM DEPLOYMENT ARCHITECTURE\n═══════════════════════════════════════════════════════\n\nMODEL COMPARISON\n─────────────────\nModel              │ Params │ Quality │ Cost/Query │ Offline\n───────────────────┼────────┼─────────┼────────────┼─────────\nGPT-4               │ 1.8T   │ Best    │ $0.05-0.10 │ No\nClaude 3 Opus       │ 2T     │ Best    │ $0.05-0.15 │ No\nLLaMA 3 70B        │ 70B    │ Very Good│ $0.01-0.03│ No\nLLaMA 3 8B         │ 8B     │ Good    │ $0.001-0.01│ Yes\nMistral 7B         │ 7B     │ Good    │ $0.001-0.01│ Yes\nGemma 2B           │ 2B     │ Fair    │ Free       │ Yes\n──────────────────────────────────────────────────────\nAgricultural fine-tuning adds +15-20% accuracy to any model\n\nFINE-TUNING DATA SOURCES\n─────────────────────────\nSource              │ Pairs    │ Quality │ Cost\n────────────────────┼──────────┼─────────┼─────────\nExtension Q&A logs  │ 5-20K    │ High    │ Already have\nFAO/CABI entries    │ 10-50K   │ Very High│ Free\nPaper conclusions   │ 5-20K    │ High    │ Crawl+process\nExpert interviews   │ 2-5K     │ Highest │ $5-10K\n──────────────────────────────────────────────────────\nTotal for fine-tuning: 20-100K instruction-response pairs\n\nSAFETY GUARDRAIL STACK\n───────────────────────\n1. Input classifier: Is this a safety-critical query?\n   YES → restricted mode (templates only)\n   NO  → normal mode (LLM allowed)\n\n2. LLM generates response\n   ↓\n3. Output safety classifier (fine-tuned BERT)\n   Flags: chemical names, rates, banned substances\n   → Flagged items substituted with template data\n   ↓\n4. Confidence check (<0.80 → 'consult expert')\n   ↓\n5. Source citation verification\n   ↓\n6. Final response + audit log\n\nDEPLOYMENT COST COMPARISON (10K QUERIES/DAY)\n──────────────────────────────────────────────\nApproach          │ Monthly Cost │ Quality │ Offline\n──────────────────┼──────────────┼─────────┼─────────\nGPT-4 cloud API   │ $15-30K      │ Best    │ No\nSelf-hosted LLaMA │ $2-5K        │ Good    │ No\nEdge (llamafile)  │ $0 (hardware)│ Fair    │ Yes\nHybrid edge+cloud │ $3-8K        │ Very Good│ Partial\n──────────────────────────────────────────────────────\nEdge + cloud hybrid achieves 90%+ quality at 20% cloud cost\n\nIMPACT METRICS\n───────────────\nMetric                  │ LLM System │ Human Agent\n────────────────────────┼────────────┼──────────────\nQuestions/day capacity  │ 100,000+   │ 20-50\nResponse time           │ 3-8 sec    │ Hours-days\nLanguages supported     │ 50+        │ 1-3\nOperating hours         │ 24/7       │ 8hr/5day\nCost per interaction    │ $0.01-0.05 │ $5-20\nFarmer satisfaction     │ 85-95%     │ 90-95%\nFollow-up capability    │ Instant    │ Scheduled" },
         { type: "video", caption: "Watch: Deploying LLMs for Agricultural Advisory — Fine-tuning, prompt engineering, and safety guardrails for reliable farmer-facing AI systems.", url: "https://www.youtube.com/watch?v=bxasOHtn3r4" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Sawant 2026 RAG for Ag Advisory (7 cit.)",
+        url: "https://www.agroengineering.org/jae/article/view/1908",
+        note: "Retrieval augmented generation for expert advisory.",
+        },
+        {
+        label: "AgroLLM Connecting Farmers (11 cit.)",
+        url: "https://www.mdpi.com/2624-7402/8/1/38",
+        note: "Domain-governed RAG framework for agriculture.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the most critical safety requirement when deploying LLMs for agricultural advisory?", options: ["Maximum response length under 100 words", "A safety classifier reviewing every output + template-locking for pesticide recommendations to prevent hallucinated dangerous advice (8-15% error rate without guardrails)", "Requiring farmer registration before use", "Limiting to 10 queries per farmer per day"], answerIndex: 1 },
           { question: "What is the cost advantage of LLM advisory compared to human extension services?", options: ["$0.01-0.05 per interaction vs. $5-20 for human consultation—while serving 100,000+ queries/day vs. 20-50 for a human agent", "Same cost but faster", "LLM is more expensive due to GPU requirements", "Cost depends on farmer location only"], answerIndex: 0 },

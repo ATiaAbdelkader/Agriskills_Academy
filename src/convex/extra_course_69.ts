@@ -40,6 +40,22 @@ export const extraCourse69: ExtraCourse = {
         { type: "code", text: "BLOCKCHAIN TYPES FOR AGRICULTURE\n\nType              │ TPS    │ Cost/Tx   │ Privacy │ Best For\n──────────────────┼────────┼───────────┼─────────┼──────────\nPublic (Ethereum) │ 15-30  │ $0.01-0.50│ None    │ Consumer trust\nPublic (Polygon)  │ 7,000  │ $0.001    │ None    │ Low-cost public\nPrivate (Fabric)  │ 1,000+ │ $0.001    │ Full    │ Enterprise\nConsortium        │ 500+   │ $0.005    │ Partial │ Industry group\nAgri-specific     │ 100+   │ $0.002    │ Config  │ Agriculture\n\nFOOD FRAUD AND TRUST DEFICIT\n──────────────────────────────\nProblem              │ Annual Cost  │ How Blockchain Helps\n─────────────────────┼──────────────┼─────────────────────\nFood fraud (global)  │ $40 billion  │ Immutable origin proof\nCertification fraud  │ $5-8 billion │ On-chain verification\nRecall inefficiency  │ $10 billion  │ Instant batch tracking\nSupply chain opacity │ $15 billion  │ End-to-end visibility\nTraceability gaps    │ $8 billion   │ Complete chain of custody\n\nIBM FOOD TRUST IMPACT (Walmart case study)\n──────────────────────────────────────────\nMetric                │ Before      │ After Blockchain\n──────────────────────┼─────────────┼─────────────────\nMango trace time      │ 7 days      │ 2.2 seconds\nRecall scope          │ Whole store │ Specific batch\nConsumer trust        │ Low         │ High (QR verification)\nSupplier onboarding   │ 12 months   │ 3 months" },
         { type: "video", caption: "Introduction and overview.", url: "https://www.youtube.com/watch?v=0N8hZBa0vGo" },
         { type: "video", caption: "Watch: Blockchain in Agriculture -- How distributed ledgers create transparent food supply chains.", url: "https://www.youtube.com/watch?v=1oxrstEe8YQ" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "UNDP Blockchain for Agri-Food Traceability",
+        url: "https://www.undp.org/publications/blockchain-agri-food-traceability",
+        note: "Blockchain potential for SDGs in agri-food sector.",
+        },
+        {
+        label: "Yao 2022 Ethereum Traceability (91 cit.)",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9103666/",
+        note: "Recording and tracing data in the supply chain.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How much does food fraud cost globally per year, and what types of fraud are most common?", options: ["$4 billion -- mainly expiration date tampering", "$40 billion annually -- mislabeled olive oil, fake organic certificates, adulterated spices, origin fraud", "$400 billion -- mostly grain trading fraud", "$4 trillion -- all food is fraudulent"], answerIndex: 1 },
           { question: "What is the key difference between public and private blockchain for agricultural supply chains?", options: ["Public is always better", "Public is fully transparent but has higher costs and lower throughput; private/permissioned is faster, cheaper, and privacy-preserving for business supply chains", "Private chains are illegal", "They are identical"], answerIndex: 1 },
@@ -66,6 +82,22 @@ export const extraCourse69: ExtraCourse = {
         { type: "note", tone: "info", text: "Start with a proof of concept on one high-value product line before scaling to your full operation. Use a free blockchain explorer (Etherscan for Ethereum/Polygon, Hyperledger Explorer for Fabric) to create test records. A 3-month pilot on 100 units teaches more about your specific traceability challenges than any amount of planning." },
         { type: "code", text: "TRACEABILITY SYSTEM ARCHITECTURE\n\nFARM GATE (data input)\n──────────────────────\n1. QR code/NFC tag generated per batch\n2. Harvest data recorded: field GPS, date, farmer, crop, weight\n3. Quality test results attached (Brix, moisture, pesticide screen)\n4. Photo evidence of harvest conditions\n\nTRANSPORT (automated capture)\n──────────────────────────────\n1. GPS tracker on vehicle (location every 5 min)\n2. Temperature logger (every 15 min, alert on excursion)\n3. Humidity sensor (continuous)\n4. ETA calculated and shared with buyer\n\nPROCESSING (quality verification)\n──────────────────────────────────\n1. Receiving weight verified against shipment record\n2. Quality re-test (NIR scan, lab analysis)\n3. Batch split events recorded\n4. Processing conditions logged (wash, sort, pack)\n\nRETAIL (consumer interface)\n─────────────────────────────\n1. QR code scan shows complete journey\n2. Interactive timeline with photos\n3. Blockchain verification badge\n4. Environmental metrics (food miles, carbon)\n\nDATA STANDARDS (GS1/EPCIS)\n─────────────────────────────\nGTIN: Global Trade Item Number (product identity)\nBatch/Lot: Production batch identifier\nSerial: Individual unit identifier\nEvent: What + When + Where + Why\n\nINTEGRATION MAP\n─────────────────\nFarm SW --> REST API --> Traceability Platform\nIoT Sensors --> MQTT/Cellular --> Data Lake --> Blockchain\nQuality Lab --> LIMS API --> Verification Layer\nRetail POS --> Inventory API --> Consumer Portal" },
         { type: "video", caption: "Hands-on demonstration.", url: "https://www.youtube.com/watch?v=BkV1HjY2NPg" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Mokgomola 2024 Smart Contracts for Ag SC (21 cit.)",
+        url: "https://www.sciencedirect.com/science/article/pii/S1877050924011657",
+        note: "Ethereum-based framework for agri-food supply chains.",
+        },
+        {
+        label: "Ellahi 2023 Blockchain Frameworks (292 cit.)",
+        url: "https://www.mdpi.com/2304-8158/12/16/3026",
+        note: "IoT layer with RFID and sensors for traceability data.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What identification technology is most cost-effective for consumer-facing retail packaging?", options: ["RFID tags ($0.10-0.50 each)", "QR codes ($0.01-0.05 each) -- cheapest, smartphone-readable, storing full traceability URLs", "NFC chips ($0.30-2.00 each)", "Barcodes (no blockchain link)"], answerIndex: 1 },
           { question: "What global data standard is required by the FDA's FSMA Rule 204 for high-risk food traceability?", options: ["ISO 9001 quality standard", "GS1/EPCIS format -- provides globally recognized product identification and standardized event recording", "CSV spreadsheet format", "Blockchain-native format only"], answerIndex: 1 },
@@ -92,6 +124,22 @@ export const extraCourse69: ExtraCourse = {
         { type: "code", text: "SMART CONTRACT EXAMPLE: COLD CHAIN PAYMENT\n\nContract Logic (simplified):\nIF shipment.arrival_confirmed\n  AND temp_logger.max_temp <= 4C throughout transit\n  AND temp_logger.min_temp >= 0C throughout transit\n  AND quality_test.passed == true\n  AND buyer.inspection.approved == true\nTHEN\n  release_payment(farmer_wallet, amount)\n  emit PaymentReleased(farmer_id, batch_id, amount)\nELSE IF temp_excursion_detected\n  THEN calculate_deduction(excursion_severity)\n  release_payment(farmer_wallet, amount - deduction)\n  flag_batch_for_review(batch_id)\n\nSMART CONTRACT USE CASES\n──────────────────────────\nUse Case             │ Trigger           │ Outcome\n─────────────────────┼───────────────────┼─────────────\nPayment on delivery  │ GPS + weight + QA │ Instant payment\nParametric insurance │ Weather data      │ Auto-payout\nQuality pricing      │ NIR/scanner data  │ Dynamic price\nCertification check  │ Audit record      │ Status verify\nCarbon credit        │ Soil sensor data  │ Auto-issuance\n\nCERTIFICATION FRAUD REDUCTION\n\nMarket          │ Fraud Rate (pre) │ Fraud Rate (post-chain)\n────────────────┼──────────────────┼────────────────────────\nOrganic labels  │ 20-30%           │ <2%\nFair trade      │ 15-20%           │ <3%\nOrigin claims   │ 25-35%           │ <5%\nQuality grades  │ 10-15%           │ <2%" },
         { type: "video", caption: "Advanced techniques.", url: "https://www.youtube.com/watch?v=NEFGxu2sVYc" },
         { type: "video", caption: "Watch: Smart Contracts for Agriculture -- Automating payments and verification in supply chains.", url: "https://www.youtube.com/watch?v=1oxrstEe8YQ" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "ResearchGate Smart Contract-Based SC Traceability",
+        url: "https://www.researchgate.net/publication/348361939",
+        note: "Consortium and smart contracts tracking workflow.",
+        },
+        {
+        label: "Wiley Secure Decentralized Agri-Food SC",
+        url: "https://onlinelibrary.wiley.com/doi/10.1002/ett.70188",
+        note: "Private Ethereum 2.0 for transparent agri-food supply chain.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is a smart contract in the context of agricultural supply chains?", options: ["A paper contract scanned into a computer", "A self-executing agreement coded on blockchain that automatically releases payment when IoT sensors confirm conditions are met", "A contract with a blockchain lawyer", "A software license for farm equipment"], answerIndex: 1 },
           { question: "How does blockchain reduce certification fraud in organic and fair trade markets?", options: ["It doesn't reduce fraud", "Certifications recorded on-chain become tamper-proof and instantly verifiable -- reducing organic label fraud from 20-30% to under 2%", "It makes certifications more expensive", "It replaces all certifications with blockchain"], answerIndex: 1 },
@@ -117,6 +165,22 @@ export const extraCourse69: ExtraCourse = {
         { type: "note", tone: "info", text: "The best platform is the one your buyers already accept. If your retail buyers use IBM Food Trust, join that ecosystem. If your export buyers require VeChain verification, use VeChain. Technical elegance matters less than commercial adoption -- a slightly inferior platform with 10x more buyer recognition will generate more value." },
         { type: "code", text: "BLOCKCHAIN PLATFORM COMPARISON\n\nPlatform        │ Type      │ TPS   │ Cost/Tx │ Privacy │ Best For\n────────────────┼───────────┼───────┼─────────┼─────────┼──────────\nHyperledger     │ Permission│ 1,000+│ ~$0     │ Full    │ Enterprise\nFabric          │           │       │         │         │ supply chain\n\nPolygon         │ Public L2 │ 7,000 │ $0.001  │ None    │ Consumer\n(Ethereum)      │           │       │         │         │ transparency\n\nVeChain         │ Consensus │10,000+│ $0.01   │ Config  │ Asian markets\nToolChain       │           │       │ -0.10   │         │ luxury auth\n\nAgriDigital     │ Consortium│ 500+  │ $0.005  │ Partial │ Grain trade\n\nOpenTeam        │ Open-src  │ Varies│ Minimal │ Full    │ Smallholder\n                │           │       │         │         │ cooperatives\n\nPLATFORM COST ANALYSIS (1,000 batches/year)\n──────────────────────────────────────────────\nCost Component    │ Range      │ Notes\n──────────────────┼────────────┼──────────────\nSetup/integration │ $5-50K     │ One-time\nPer-transaction   │ $1-500/yr  │ Volume dependent\nSubscription      │ $2.4-24K/yr│ SaaS platforms\nTotal annual      │ $3-15K     │ After year 1\n\nEXPECTED ROI\n──────────────\nBenefit                │ Annual Value\n───────────────────────┼─────────────\nPremium pricing (10-20%)│ $10-50K\nWaste reduction (5-15%)│ $5-20K\nNew market access      │ $20-100K\nRecall cost reduction  │ $5-15K\nTotal benefit          │ $40-185K\nPayback period         │ 12-18 months" },
         { type: "video", caption: "Practical field application.", url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "GitHub AgriChain Smart Contract Platform",
+        url: "https://github.com/ac12644/Supply-Chain-Smart-Contract",
+        note: "Production-ready blockchain for ag SC management.",
+        },
+        {
+        label: "MDPI Blockchain-Enabled IIoT Architecture",
+        url: "https://www.mdpi.com/2076-3417/16/12/6119",
+        note: "Smart-contract approach for food and agricultural industries.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why might a food cooperative choose Hyperledger Fabric over Ethereum for supply chain traceability?", options: ["It is older and therefore more proven", "Permissioned network: cheaper per transaction, faster throughput (1,000+ TPS), privacy-preserving for business-sensitive data", "It has no features compared to Ethereum", "Public blockchains are illegal for food traceability"], answerIndex: 1 },
           { question: "What is the most important factor when selecting a blockchain platform for your agricultural supply chain?", options: ["Newest technology available", "Whether your buyers recognize and accept the platform -- commercial adoption matters more than technical elegance", "Lowest possible cost regardless of features", "Open-source code availability"], answerIndex: 1 },
@@ -142,6 +206,22 @@ export const extraCourse69: ExtraCourse = {
         { type: "note", tone: "warn", text: "Never claim blockchain traceability if your data input is manual. A blockchain that records manually-entered data is just an expensive spreadsheet -- it cannot verify truth, only immutability. The value of blockchain for agriculture comes entirely from automated, sensor-based data capture that eliminates the human falsification opportunity." },
         { type: "code", text: "IoT ORACLE ARCHITECTURE FOR AGRICULTURE\n\nDATA FLOW: Physical Reality -> Blockchain\n\n1. SENSOR LAYER (data generation)\n   Temperature logger: -18 to +60C, +-0.1C accuracy\n   GPS tracker: 2.5m accuracy, 5-min intervals\n   Moisture sensor: 0-100% VWC, +-2% accuracy\n   NIR analyzer: 900-1700nm, Brix/moisture/protein\n\n2. EDGE GATEWAY (data processing)\n   Aggregate sensor readings every 5-15 min\n   Add timestamp + device ID + location\n   Compute SHA-256 hash of data packet\n   Sign with device private key (non-repudiation)\n   Cache locally if offline (up to 72 hrs)\n\n3. BLOCKCHAIN WRITE (immutable record)\n   Store hash on-chain (not raw data)\n   Store raw data on IPFS/cloud (linked by hash)\n   Gas fee: $0.001-0.10 per write\n   Confirmation: 2-15 seconds depending on chain\n\n4. VERIFICATION (anyone can audit)\n   Retrieve raw data from IPFS/cloud\n   Recompute SHA-256 hash\n   Compare with on-chain hash\n   Match = data integrity confirmed\n\nDATA INTEGRITY THREATS & MITIGATIONS\n\nThreat            │ Risk    │ Mitigation\n──────────────────┼─────────┼───────────────────────\nSensor drift      │ Medium  │ Quarterly calibration\nPower failure     │ High    │ Battery backup + cache\nPhysical damage   │ Medium  │ IP67 enclosures + redundant\nHuman override    │ High    │ Tamper-evident + alerts\nNetwork gaps      │ Medium  │ Store-and-forward + satellite\n\nINVESTMENT PRIORITY (budget allocation)\n───────────────────────────────────────\nCategory              │ % of Budget │ Why\n──────────────────────┼─────────────┼──────────────\nPeople & training     │ 40-60%      │ Biggest failure point\nSensor hardware       │ 15-25%      │ Data quality foundation\nPlatform/software     │ 10-20%      │ Running costs\nConnectivity          │ 5-10%       │ Rural access\nContingency           │ 5-10%       │ Unexpected issues" },
         { type: "video", caption: "Tools and equipment.", url: "https://www.youtube.com/watch?v=KkED3kFPvTc" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Liu 2025 AI+IoT+Blockchain Traceability",
+        url: "https://www.sciencedirect.com/science/article/abs/pii/S0924224425000615",
+        note: "Integration enhancing food traceability systems.",
+        },
+        {
+        label: "Kolokas 2026 Blockchain IIoT for SC",
+        url: "https://www.mdpi.com/2076-3417/16/12/6119",
+        note: "IIoT architecture with smart contracts for food industries.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the oracle problem in blockchain-based agricultural traceability?", options: ["Blockchains predict crop prices", "Ensuring the data written to the chain accurately reflects real-world truth -- blockchain guarantees immutability, not accuracy of input data", "Slow internet in rural areas", "QR codes fading in sunlight"], answerIndex: 1 },
           { question: "What is the strongest defense against false data entry in a blockchain traceability system?", options: ["Longer blockchains for more security", "Automated IoT sensor capture with cryptographic signing -- eliminating the human falsification opportunity", "More intermediaries reviewing the data", "Trusting all participants without verification"], answerIndex: 1 },
@@ -168,6 +248,22 @@ export const extraCourse69: ExtraCourse = {
         { type: "note", tone: "info", text: "The FDA's FSMA Rule 204 takes effect January 2026 and requires digital traceability for high-risk foods (leafy greens, tomatoes, tropical fruits, nut butters, certain cheeses). If you supply any of these products to the US market, blockchain traceability is not optional -- it is a regulatory requirement. Starting now gives you 18 months of lead time." },
         { type: "code", text: "18-MONTH IMPLEMENTATION ROADMAP\n\nPHASE 1: DISCOVERY (Months 1-3)\n──────────────────────────────────\nActivities:\n  [ ] Map current traceability gaps\n  [ ] Identify key buyer requirements\n  [ ] Select pilot product line\n  [ ] Evaluate 3 blockchain platforms\n  [ ] Define success metrics\nBudget: $5,000-15,000\n\nPHASE 2: DIGITIZATION (Months 4-8)\n─────────────────────────────────────\nActivities:\n  [ ] Deploy QR/NFC tagging at farm gate\n  [ ] Install IoT sensors (temp, GPS)\n  [ ] Build consumer QR scan experience\n  [ ] Pilot with 1-3 buyer partners\n  [ ] Test end-to-end data flow\nBudget: $15,000-40,000\n\nPHASE 3: INTEGRATION (Months 9-14)\n─────────────────────────────────────\nActivities:\n  [ ] Onboard all supply chain partners\n  [ ] Connect ERP/farm management systems\n  [ ] Implement smart contracts\n  [ ] Achieve GS1/EPCIS compliance\n  [ ] Train all staff on protocols\nBudget: $20,000-60,000\n\nPHASE 4: OPTIMIZATION (Months 15-18)\n──────────────────────────────────────\nActivities:\n  [ ] Analyze pilot data, fix bottlenecks\n  [ ] Scale to additional product lines\n  [ ] Implement advanced features\n  [ ] Negotiate premium contracts\n  [ ] Join industry consortiums\nBudget: $10,000-30,000\n\nCOST-BENEFIT SUMMARY\n─────────────────────\nTotal Investment (18 months): $50,000-145,000\nAnnual Returns:\n  Premium pricing:     $20,000-100,000\n  Waste reduction:     $10,000-40,000\n  New market access:   $30,000-150,000\n  Recall cost savings: $5,000-20,000\n  ─────────────────────────────────\n  Total annual benefit: $65,000-310,000\n  Payback period:       8-18 months\n\nREGULATORY DEADLINES\n─────────────────────\nFSMA Rule 204 (US):   January 2026\nEU Farm to Fork:       2030\nCodex Alimentarius:    Under development\nStart now for 18-month lead time" },
         { type: "video", caption: "Troubleshooting and tips.", url: "https://www.youtube.com/watch?v=pqVMBWhb2dY" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Preprints Blockchain in Agriculture",
+        url: "https://www.preprints.org/manuscript/202409.1443",
+        note: "Transparency and traceability in agricultural food SC.",
+        },
+        {
+        label: "TracEx Blockchain Traceability",
+        url: "https://tracextech.com/blockchain-for-food-traceability/",
+        note: "Immutable records for food safety and transparency.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Where does most traceability project effort actually go, and why do 60% of projects that skip this fail?", options: ["Writing smart contracts -- the code is the hardest part", "People: training staff, onboarding partners, and establishing data quality protocols -- technology is only 40% of the project", "Buying servers and sensors", "Designing logos and marketing materials"], answerIndex: 1 },
           { question: "How does blockchain traceability reduce recall costs compared to traditional methods?", options: ["Recalls never happen with blockchain", "Affected batches are identified in hours (specific field, harvest date, transport route) instead of weeks, reducing recall scope by 40-70%", "Insurance becomes free with blockchain", "Recalls are eliminated entirely"], answerIndex: 1 },

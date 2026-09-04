@@ -40,6 +40,22 @@ export const extraCourse62: ExtraCourse = {
         { type: "note", tone: "info", text: "The most successful robotics adoption follows a progression: start with GPS guidance (auto-steer), add section control (variable-rate), then autonomous operation. Skipping directly to full autonomy without intermediate steps often fails due to infrastructure and operator readiness gaps." },
         { type: "code", text: "AGRICULTURAL ROBOT MARKET LANDSCAPE (2024-2030)\n═══════════════════════════════════════════════════════\n\nRobot Category     │ Market Size │ CAGR  │ Key Players\n───────────────────┼─────────────┼───────┼─────────────────\nAutonomous tractors│ $2.1B       │ 24%   │ John Deere, CNH\nWeeding robots     │ $1.2B       │ 28%   │ Naio, Carbon, FarmWise\nHarvesting robots  │ $0.8B       │ 26%   │ Agrobot, Abundant\nLivestock robots   │ $0.6B       │ 18%   │ Lely, DeLaval\nScouting/monitoring│ $0.4B       │ 22%   │ Small Robot Co.\nSwarm robots       │ $0.3B       │ 35%   │ SwarmFarm, Arugga\n═══════════════════════════════════════════════════════\n\nADOPTION PROGRESSION PATH\n─────────────────────────\nLevel 1: GPS Auto-Steer ($5K-15K)\n  └─ Straight rows, sub-inch accuracy\n  └─ ROI: 5-10% input savings, reduced fatigue\n\nLevel 2: Section Control ($15K-30K)\n  └─ Variable-rate application\n  └─ ROI: 15-25% input savings\n\nLevel 3: Supervised Autonomy ($50K-150K)\n  └─ Robot follows GPS path, human supervises\n  └─ ROI: 30-50% labor reduction\n\nLevel 4: Full Autonomy ($150K-500K)\n  └─ Unsupervised operation with remote monitoring\n  └─ ROI: 60-80% labor reduction\n\nECONOMIC COMPARISON: HUMAN vs ROBOT\n───────────────────────────────────\nTask           │ Human/Day │ Robot/Day │ Savings\n───────────────┼───────────┼───────────┼─────────\nWeeding        │ 0.5 ha    │ 8 ha      │ 80-90%\nScouting       │ 20 ha     │ 100 ha    │ 70-80%\nSpraying       │ 40 ha     │ 80 ha     │ 40-50%\nFruit picking  │ 100 kg    │ 200 kg    │ 50-60%\n(Depends on crop density and robot model)" },
         { type: "video", caption: "Watch: The Rise of Agricultural Robots — How autonomous machines are transforming farming operations worldwide.", url: "https://www.youtube.com/watch?v=BHofwN6lrFM" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Mansur 2025 Mapping for Ag Robot Navigation (24 cit.)",
+        url: "https://www.mdpi.com/2077-0472/15/8/882",
+        note: "Accurate maps for efficient robot route planning.",
+        },
+        {
+        label: "Yao 2023 Agricultural Machinery Navigation (92 cit.)",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10827555/",
+        note: "Review of navigation and path planning technologies.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the primary driver of agricultural robotics adoption?", options: ["Farmer preference for technology", "Global labor shortages, rising costs, and the need to produce 60% more food by 2050", "Government mandates requiring automation", "Decreasing robot prices alone"], answerIndex: 1 },
           { question: "What does RTK GPS provide for autonomous farm vehicles?", options: ["1-meter accuracy for field mapping", "Centimeter-level (±2cm) positioning accuracy for precision operations", "1-kilometer accuracy for regional navigation", "Weather data integration"], answerIndex: 1 },
@@ -66,6 +82,22 @@ export const extraCourse62: ExtraCourse = {
         { type: "note", tone: "warn", text: "GPS-denied environments (dense orchards, greenhouses, tunnels) require supplemental localization. Solutions: UWB (Ultra-Wideband) beacons at field edges ($50-100/beacon, ±30cm accuracy), visual fiducial markers (AprilTags, QR codes on poles), or pre-mapped LiDAR feature maps. Without these, robots cannot navigate reliably under canopy." },
         { type: "code", text: "ROBOT NAVIGATION TECHNOLOGY STACK\n═══════════════════════════════════════════════════════\n\nLOCALIZATION\n────────────\nTechnology    │ Accuracy  │ Range   │ Cost    │ Best For\n──────────────┼───────────┼─────────┼─────────┼──────────────\nRTK-GPS       │ ±2cm      │ 15km    │ $3K     │ Open fields\nVisual-Inertial│ ±5cm     │ 100m    │ $1K     │ Under canopy\nUWB beacons   │ ±30cm     │ 50m     │ $50/bea │ Greenhouses\nLiDAR SLAM    │ ±5cm      │ 50m     │ $3K     │ Complex env.\n\nPATH PLANNING EFFICIENCY\n────────────────────────\nPattern              │ Efficiency │ Best For\n─────────────────────┼────────────┼─────────────\nBoustrophedon        │ 93-96%     │ Rectangular fields\nContour following    │ 90-94%     │ Hilly terrain\nSpiral               │ 85-90%     │ Circular fields\nSector decomposition │ 91-95%     │ Irregular shapes\n\nDYNAMIC OBSTACLE AVOIDANCE PIPELINE\n────────────────────────────────────\n1. LiDAR scan (10-20 Hz, 300,000 points/sec)\n   ↓\n2. Ground plane removal (RANSAC)\n   ↓\n3. Clustering (Euclidean, min 10 points)\n   ↓\n4. Camera classification (MobileNet, 50ms)\n   ↓\n5. Motion prediction (Kalman filter)\n   ↓\n6. Local planner (DWA/TEB, 20Hz update)\n   ↓\n7. Velocity commands → motor controllers\n\nFLEET COORDINATION\n──────────────────\nFleet Size │ Coverage/Day │ Communication │ Use Case\n───────────┼──────────────┼───────────────┼──────────\n2-5 robots │ 16-40 ha     │ WiFi mesh     │ Medium farm\n5-10       │ 40-80 ha     │ 5G            │ Large farm\n10-50      │ 80-400 ha    │ 5G + edge     │ Enterprise\n50+        │ 400+ ha      │ Private 5G    │ Contracting" },
         { type: "video", caption: "Watch: Robot Navigation in Farm Fields — How autonomous robots find their way through rows, around obstacles, and across entire fields.", url: "https://www.youtube.com/watch?v=LEnjAR6AwOo" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Singh 2026 Autonomous Navigation in Ag",
+        url: "https://www.sciencedirect.com/science/article/pii/S2772375526003394",
+        note: "Optimal path identification and precise localization.",
+        },
+        {
+        label: "Polania Control System for Ag Robot Navigation",
+        url: "https://onlinelibrary.wiley.com/doi/full/10.1002/rob.70199",
+        note: "GPS and camera integration for autonomous field inspection.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What does SLAM stand for in robot navigation?", options: ["Sensor-Laser Array Mapping", "Simultaneous Localization and Mapping—building maps while navigating unknown areas", "System-Level Area Monitoring", "Standard Land Assessment Method"], answerIndex: 1 },
           { question: "Why must RTK-GPS be supplemented with UWB beacons or LiDAR SLAM in orchard environments?", options: ["RTK-GPS is too expensive for orchards", "Dense tree canopy blocks GPS signals, making RTK-GPS unreliable under canopy", "UWB is more accurate than RTK-GPS everywhere", "LiDAR cannot work outdoors"], answerIndex: 1 },
@@ -92,6 +124,22 @@ export const extraCourse62: ExtraCourse = {
         { type: "note", tone: "info", text: "Most harvesting robots are currently slower than skilled human pickers for strawberries (1-2 seconds vs 1 second) and apples (2-3 seconds vs 1-2 seconds). However, robots operate 16-20 hours/day vs 6-8 hours for humans, and the labor shortage means robots pick fruit that would otherwise go unharvested—making the economic case even when robots are individually slower." },
         { type: "code", text: "GRIPPER TECHNOLOGY SELECTION GUIDE\n═══════════════════════════════════════════════════════\n\nGripper Type     │ Force │ Speed  │ Best Crops        │ Cost\n─────────────────┼───────┼────────┼───────────────────┼─────────\nSoft pneumatic    │ 2-10N │ Med    │ Strawberry, tomato│ $500-2K\nVacuum suction   │ 5-20N │ Fast   │ Apple, potato     │ $200-800\nAdaptive mech.   │ 5-30N │ Med    │ Multi-crop        │ $1K-3K\nCutting blade    │ N/A   │ Fast   │ Grape, herbs      │ $300-1K\nGecko adhesive   │ 1-5N  │ Slow   │ Smooth-skinned    │ $200-500\n═══════════════════════════════════════════════════════\n\nHARVEST CYCLE TIMING\n────────────────────\nPhase              │ Duration    │ Notes\n───────────────────┼─────────────┼─────────────────────\nFruit detection    │ 100-300ms   │ Stereo camera + ML\nPath planning      │ 50-100ms    │ RRT-Connect/CHOMP\nArm reach          │ 500-1500ms  │ Obstacle avoidance\nGrasp/cut          │ 100-300ms   │ Force-controlled\nRetract            │ 500ms       │ Collision-free\nDeposit in bin     │ 200-500ms   │ Stack carefully\n─────────────────────────────────────────────────────\nTotal per fruit:   │ 1.5-3.5s    │ vs 1-3s for humans\nDaily capacity:    │ 1,000-5,000 │ vs 5,000-15,000\n  (but robot works 16-20h vs human 6-8h)\n\nROI BREAKDOWN (STRAWBERRY)\n────────────────────────────\nStartup: Robot $250K + infrastructure $50K = $300K\nAnnual savings:\n  Labor (2 pickers × $35K)    │ $70,000\n  Reduced waste (10% → 3%)    │ $21,000\n  Extended harvest window      │ $15,000\n  Quality premium              │ $8,000\nTotal annual benefit          │ $114,000\nSimple payback: 2.6 years" },
         { type: "video", caption: "Watch: Harvesting Robots in Action — From strawberry pickers to apple harvesters, how robots handle delicate produce with precision and care.", url: "https://www.youtube.com/watch?v=kAXmDQ8zXfM" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Tufail 2026 AI-Powered Berry Harvesting",
+        url: "https://www.mdpi.com/2077-0472/16/7/769",
+        note: "Deep learning perception with autonomous harvesting.",
+        },
+        {
+        label: "Wang 2023 Biomimetic Soft Fruit Harvesting (29 cit.)",
+        url: "https://link.springer.com/article/10.1007/s11119-023-10000-4",
+        note: "Full perception-action loop for strawberry harvesting.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Which gripper technology is best for delicate berries like strawberries?", options: ["Mechanical steel gripper with force feedback", "Soft pneumatic silicone gripper applying 2-10N force that conforms to fruit shape", "High-speed vacuum gripper", "Rotating blade cutter"], answerIndex: 1 },
           { question: "How does a multi-modal ripeness detection system determine when fruit is ready to harvest?", options: ["By weight alone", "Combining RGB color analysis, NIR sugar content estimation, and 3D size measurement achieving 93-98% accuracy", "By temperature measurement", "By fragrance sensors"], answerIndex: 1 },
@@ -118,6 +166,22 @@ export const extraCourse62: ExtraCourse = {
         { type: "note", tone: "info", text: "Laser weeding cost per acre has dropped 60% from 2022 to 2024—from $8-10/acre to $3-5/acre—driven by laser efficiency improvements and higher processing speeds. At current trajectory, laser weeding will be cost-competitive with herbicide application by 2026 for most row crops." },
         { type: "code", text: "WEEDING TECHNOLOGY COMPARISON\n═══════════════════════════════════════════════════════\n\nTechnology     │ Cost/Acre │ Speed  │ Herbicide  │ Soil Dist.\n───────────────┼───────────┼────────┼────────────┼───────────\nMechanical     │ $3-6      │ Slow   │ 0%         │ Yes\nLaser          │ $3-5      │ Fast   │ 0%         │ No\nMicro-spray    │ $5-12     │ Fast   │ 77% less   │ No\nBroadcast herb │ $8-20     │ Fast   │ 100%       │ No\nHand weeding   │ $50-200   │ Very slow│ 0%       │ Minimal\n═══════════════════════════════════════════════════════\n\nWEED DETECTION PERFORMANCE\n───────────────────────────\nStage              │ Weed Size │ Detection │ Kill Rate\n───────────────────┼───────────┼───────────┼──────────\nPre-emergence      │ <2mm      │ Not viable│ 80-90% thermal\nEarly seedling     │ 1-4 leaf  │ 85-95%    │ 90-95%\nEstablished        │ 5-15cm    │ 95-99%    │ 95-99%\nMature (competitive)│ >15cm    │ 98-99%    │ 85-90%\n\nINTEGRATED WEED MANAGEMENT STRATEGY\n─────────────────────────────────────\n1. Pre-emergence: Thermal/flame treatment (70% weed seed kill)\n   ↓\n2. Post-emergence early: Mechanical cultivation (90% kill)\n   ↓\n3. Mid-season: Laser or targeted spray (95% kill)\n   ↓\n4. Rescue treatment: Broadcast herbicide only if needed\n   ↓\nResult: 80-100% herbicide reduction, $15-40/acre savings\n\nCARBON ROBOTICS LASERWEEDER SPECS\n───────────────────────────────────\nLaser power:     150W CO₂\nProcessing rate: 200,000 weeds/hour\nBoom width:      60 feet (18.3m)\nCrop damage:     <0.5%\nPower source:    Diesel generator (20kW)\nOperating cost:  $3-5/acre\nCapital cost:    $300K-$400K" },
         { type: "video", caption: "Watch: Laser Weeding Robots — How Carbon Robotics' LaserWeeder eliminates 200,000 weeds per hour without chemicals.", url: "https://www.youtube.com/watch?v=6NX7k5H2Ong" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "NC State AI-Enabled Robotic Weeders",
+        url: "https://content.ces.ncsu.edu/artificial-intelligence-ai-enabled-robotic-weeders-in-precision-agriculture",
+        note: "Introduction to AI-enabled robotic weeders benefits.",
+        },
+        {
+        label: "MDPI Precision Weed Control Review",
+        url: "https://www.mdpi.com/2073-4395/15/8/1954",
+        note: "Comprehensive review of precision weed control tech.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How many weeds per hour can the Carbon Robotics LaserWeeder process?", options: ["1,000", "10,000", "100,000", "200,000"], answerIndex: 3 },
           { question: "How much herbicide reduction does See & Spray targeted micro-spraying achieve compared to broadcast application?", options: ["10-20%", "30-40%", "50-60%", "77%"], answerIndex: 3 },
@@ -144,6 +208,22 @@ export const extraCourse62: ExtraCourse = {
         { type: "note", tone: "info", text: "The most profitable dairy farms combine robotic milking with precision feeding and health monitoring—not milking alone. The integrated system generates 20-30% more profit than any single technology because the data from each system amplifies the value of the others (e.g., feeding adjustments based on real-time milk yield data)."},
         { type: "code", text: "LIVESTOCK ROBOTH TECHNOLOGY COMPARISON\n═══════════════════════════════════════════════════════\n\nSystem              │ Cost     │ Payback │ Labor Saved │ ROI/Year\n────────────────────┼──────────┼─────────┼─────────────┼──────────\nRobotic milking     │ $200-250K│ 3-5 yr  │ 50-70%      │ $40-60K\nAuto feeding (TMR)  │ $60-150K │ 2-4 yr  │ 30-50%      │ $20-40K\nFeed push-up robot  │ $30-50K  │ 1.5-3 yr│ 20-30%      │ $10-20K\nHealth monitoring   │ $30-60K  │ 1-2 yr  │ N/A         │ $25-40K\nAuto manure scraper │ $20-40K  │ 2-3 yr  │ 40-60%      │ $10-15K\n═══════════════════════════════════════════════════════\n\nDISEASE DETECTION TIMELINE\n───────────────────────────\nDisease       │ Sensor      │ Advance Notice │ Alert Accuracy\n──────────────┼─────────────┼────────────────┼────────────────\nMastitis      │ Rumination  │ 24-48 hours    │ 90-95%\nKetosis       │ Activity    │ 12-24 hours    │ 85-90%\nLameness      │ Pedometer   │ 7-14 days      │ 80-90%\nMetritis      │ Temp + act  │ 12-24 hours    │ 85-92%\nDispl. abomas.│ Milk yield  │ 24-48 hours    │ 88-93%\n\nHEALTH SENSOR SPECIFICATIONS\n─────────────────────────────\nSensor Type       │ Data           │ Battery │ Cost\n──────────────────┼────────────────┼─────────┼──────\nCollar accelerometer│ Activity, rum.│ 2-3 yr  │ $50-150\nEar tag temp.     │ Body temp      │ 3-5 yr  │ $30-80\nPedometer         │ Steps, lying   │ 2-3 yr  │ $40-100\nCamera (barn)     │ Behavior, body │ N/A     │ $500-2K\nInline milk sensor│ SCC, fat, prot.│ N/A     │ $10K-30K" },
         { type: "video", caption: "Watch: Robotic Dairy Farming — How Lely Astronaut milking robots and sensor networks transformed the modern dairy operation.", url: "https://www.youtube.com/watch?v=skFJkB8n_C0" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "IEEE Spectrum Lely Dairy Robots",
+        url: "https://spectrum.ieee.org/lely-dairy-robots",
+        note: "Autonomous milking: cow comfort, production and labor.",
+        },
+        {
+        label: "UMD Robotic Milking System",
+        url: "https://extension.umd.edu/resource/robotic-milking-system",
+        note: "Sensors recording health and milk data for production.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How much labor can integrated robotic dairy systems (milking + feeding + health monitoring) reduce?", options: ["10-20%", "30-40%", "50-70%", "90-100%"], answerIndex: 2 },
           { question: "Why is rumination time the most sensitive indicator of cow health?", options: ["Cows always ruminate the same amount", "Healthy cows ruminate 400-500 minutes/day; reduction to <300 minutes signals illness 24-48 hours before visible symptoms", "Rumination is easy to measure", "Other indicators are unreliable"], answerIndex: 1 },
@@ -171,6 +251,22 @@ export const extraCourse62: ExtraCourse = {
         { type: "note", tone: "info", text: "The agricultural robotics industry estimates that by 2030, 50% of broadacre crop operations in developed nations will involve at least one autonomous robot. Full autonomy (no human in the field) is projected for 10-15% of operations by 2035, concentrated in large-scale grain and dairy farms." },
         { type: "code", text: "FUTURE OF AGRICULTURAL ROBOTICS ROADMAP\n═══════════════════════════════════════════════════════\n\n2024-2026: INTEGRATION ERA\n───────────────────────────\n• Autonomous tractors at $300K-500K (mainstream adoption)\n• Laser weeding cost drops to $2-3/acre\n• Dairy robots achieve 95%+ health detection accuracy\n• RaaS models cover 30% of robot deployment\n\n2026-2030: SWARM ERA\n───────────────────────────\n• 100+ robot fleets per farm (swarm coordination)\n• Under-canopy robots for 80% of specialty crops\n• Drone sprayers replace 50% of manned aircraft\n• Autonomous harvest for strawberry, apple, citrus\n\n2030+: AUTONOMY ERA\n───────────────────────────\n• Dark farms: 2000-acre operations with 2-3 human overseers\n• Self-repairing robot networks (predictive maintenance)\n• Bio-hybrid sensing systems\n• Quantum-optimized multi-robot coordination\n\nCAREER TRANSITION PATHWAYS\n───────────────────────────\nDisplaced Role          │ New Role              │ Training\n────────────────────────┼───────────────────────┼─────────────\nFarm laborer            │ Robot technician       │ 6-12 months\nTractor operator        │ Fleet supervisor       │ 3-6 months\nDairy milker            │ Precision dairy analyst│ 3-6 months\nManual weeder           │ AI data annotator      │ 1-3 months\nField scout             │ Drone pilot + analyst  │ 2-4 months\n\nGLOBAL ROBOT ADOPTION PROJECTIONS\n──────────────────────────────────\nYear │ Broadacre Autonomy │ Dairy Automation │ Specialty\n─────┼────────────────────┼──────────────────┼──────────\n2024 │ 5-10%              │ 20-25%           │ 2-5%\n2027 │ 20-30%             │ 40-50%           │ 10-15%\n2030 │ 40-50%             │ 60-70%           │ 25-35%\n2035 │ 60-70%             │ 80-90%           │ 45-55%" },
         { type: "video", caption: "Watch: The Autonomous Farm of 2035 — Swarms of small robots, flying systems, and AI coordination working together to farm without human labor.", url: "https://www.youtube.com/watch?v=qBZG3leMZMY" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Xia 2026 Fruit/Veg Harvesting Robots Review",
+        url: "https://www.sciopen.com/article/10.11975/j.issn.1002-6819.202509297",
+        note: "Systematic review of harvesting robot trends.",
+        },
+        {
+        label: "Harvest CROO Robotics",
+        url: "https://www.harvestcroorobotics.com/",
+        note: "Commercial autonomous harvesting and packing service.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the key advantage of swarm robotics over single large tractors for soil health?", options: ["Lower AI requirements", "Each small robot exerts <10kPa ground pressure vs 150-250kPa for tractors, reducing soil compaction by 80-90%", "Simpler mechanical design", "Better weather resistance"], answerIndex: 1 },
           { question: "What does 'RaaS' stand for and how does it accelerate adoption?", options: ["Robotics as a Sensor—sensor-only robots are cheaper", "Robotics as a Service—charging $15-25/acre instead of $150K-$500K purchase removes cost barriers", "Remote Access and Sync—cloud-based control", "Robot Autonomous System—self-driving package"], answerIndex: 1 },

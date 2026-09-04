@@ -40,6 +40,22 @@ export const extraCourse68: ExtraCourse = {
         { type: "code", text: "REGENERATIVE AGRICULTURE: THE EVIDENCE\n\n5 CORE PRINCIPLES AND THEIR MECHANISMS\n\nPrinciple                │ Mechanism                │ Measurable Impact\n─────────────────────────┼──────────────────────────┼──────────────────\nMinimize soil disturbance │ Preserve soil structure  │ -90% erosion\n                         │ Protect fungal networks   │ +50-200% water infil.\nKeep soil covered        │ Reduce erosion/temperature│ -50-80% erosion\n                         │ Feed soil biology          │ +0.4-1.2% SOM/yr\nMaximize crop diversity   │ Break pest cycles         │ -30-50% pest pressure\n                         │ Diverse root exudates     │ +40-60% microbial biomass\nMaintain living roots    │ Feed soil biology year-round│ +0.3-1.0 tC/ha/yr\n                         │ Hold soil in place        │ -60-80% erosion\nIntegrate livestock      │ Mimic natural grasslands  │ +2-3x pasture productivity\n                         │ Cycle nutrients            │ Reduce fertilizer 30-50%\n\nRODALE INSTITUTE 40-YEAR TRIAL RESULTS\n\nMetric              │ Conventional │ Organic Regen │ Difference\n────────────────────┼──────────────┼───────────────┼─────────────\nCorn yield (avg)     │ 156 bu/acre  │ 148 bu/acre   │ -5% (closing)\nSoybean yield        │ 45 bu/acre   │ 43 bu/acre    │ -4% (closing)\nEnergy use           │ 100%         │ 45%           │ -55%\nProfit margin        │ 100%         │ 300-600%      │ +200-500%\nSoil organic matter  │ Declining    │ +0.3%/year    │ Improving\nWater infiltration   │ 100%         │ 150-200%      │ +50-100%\n\nCARBON SEQUESTRATION BY PRACTICE\n\nPractice               │ C Sequestered (tCO2e/ha/yr)\n───────────────────────┼──────────────────────────────\nNo-till only           │ 0.2-0.5\nCover crops only       │ 0.3-0.8\nNo-till + cover crops  │ 0.5-1.2\n+ Compost application  │ 0.8-2.0\n+ Managed grazing      │ 1.0-3.0\nFull regenerative stack│ 1.5-4.0\n\nECONOMIC COMPARISON (US Midwest, per acre)\n\nMetric              │ Conventional │ Regenerative  │ Savings/Gain\n────────────────────┼──────────────┼───────────────┼─────────────\nSeed + fertilizer   │ $180         │ $80-120       │ $60-100\nPesticides          │ $50          │ $0-15         │ $35-50\nFuel (tillage)      │ $35          │ $5-10         │ $25-30\nYield (corn)        │ $624 (160bu) │ $560-620      │ -$0-64\nCarbon credits      │ $0           │ $15-75        │ +$15-75\nPremium branding    │ $0           │ $0-200        │ +$0-200\n───────────────────────────────────────────────────────────\nNet income/acre     │ $356         │ $500-865      │ +$144-509" },
         { type: "video", caption: "Introduction and overview.", url: "https://www.youtube.com/watch?v=0N8hZBa0vGo" },
         { type: "video", caption: "Watch: Regenerative Agriculture in Action -- How farms are rebuilding soil and profitability.", url: "https://www.youtube.com/watch?v=qBZG3leMZMY" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "NRCS Regenerative Pilot Program",
+        url: "https://www.nrcs.usda.gov/programs-initiatives/regenerative-pilot-program",
+        note: "USDA working definition of regenerative agriculture.",
+        },
+        {
+        label: "Oklahoma State Regenerative Intro",
+        url: "https://extension.okstate.edu/fact-sheets/regenerative-agriculture-an-introduction-and-overview",
+        note: "Soil-cover and minimal-disturbance principles.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How many core principles does regenerative agriculture have, and what is the key difference from sustainable farming?", options: ["3 principles; same as sustainable", "5 principles -- regenerative actively RESTORES and IMPROVES land, while sustainable aims to maintain current conditions", "7 principles; regenerative requires organic certification", "10 principles; requires government approval"], answerIndex: 1 },
           { question: "How much CO2 can full regenerative practices sequester per hectare per year?", options: ["0.05-0.3 tonnes", "0.5-3 tonnes through the combined stack of no-till, cover crops, diverse rotations, and managed grazing", "10-20 tonnes", "50-100 tonnes"], answerIndex: 1 },
@@ -65,6 +81,22 @@ export const extraCourse68: ExtraCourse = {
         { type: "note", tone: "info", text: "Start with a simple cereal rye cover crop -- it is the most reliable, cheapest ($15-25/acre seed cost), and easiest to manage of all cover crops. It establishes in almost any condition, tolerates late planting, produces abundant biomass, and terminates easily with roller-crimper or frost. Add complexity (legumes, brassicas, multi-species mixes) as you gain 1-2 years of experience." },
         { type: "code", text: "COVER CROP SELECTION GUIDE\n\nSpecies         │ Type    │ N Fixed │ Biomass │ Taproot │ Best For\n────────────────┼─────────┼─────────┼─────────┼─────────┼───────────\nCrimson clover  │ Legume  │ 70-150  │ Medium  │ Shallow │ N fixation\nHairy vetch     │ Legume  │ 90-200  │ Medium  │ Medium  │ N + mulch\nField peas      │ Legume  │ 50-150  │ Medium  │ Shallow │ Quick cover\nCereal rye      │ Grass   │ None    │ 3-6 T   │ Fibrous │ Biomass + weed suppr.\nAnnual ryegrass │ Grass   │ None    │ 2-4 T   │ Deep    │ Compaction relief\nOats            │ Grass   │ None    │ 2-4 T   │ Shallow │ Quick, winterkill\nTillage radish  │ Brassica│ None    │ 1-2 T   │ 3-6 ft  │ Deep compaction\nMustard         │ Brassica│ None    │ 1-3 T   │ 2-4 ft  │ Biofumigation\n\nMULTI-SPECIES MIX RECIPES\n───────────────────────────\nMix Name        │ Species                        │ Seeding Rate\n────────────────┼────────────────────────────────┼──────────────\nQuick Start     │ Rye + Crimson Clover            │ 60 + 8 lbs/ac\nDeep Builder    │ Rye + Radish + Crimson Clover   │ 50 + 4 + 8 lbs\nFull Spectrum    │ Rye + Vetch + Radish + Mustard  │ 40 + 10 + 3 + 2 lbs\nSummer Mix      │ Sorghum-Sudan + Cowpeas + Sunnhemp│ 15 + 8 + 10 lbs\n\nTERMINATION METHODS COMPARISON\n\nMethod         │ Cost/acre │ Timing        │ Residue │ Organic?\n───────────────┼───────────┼───────────────┼─────────┼─────────\nRoller-crimper │ $5-10     │ At flowering  │ Mulch   │ Yes\nHerbicide      │ $8-15     │ Any time      │ None    │ No\nWinterkill     │ $0        │ After frost   │ Mulch   │ Yes\nGrazing        │ -$20-50*  │ Flexible      │ Short   │ Yes\n*Net income from animal weight gain" },
         { type: "video", caption: "Hands-on demonstration.", url: "https://www.youtube.com/watch?v=BkV1HjY2NPg" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "MCCC Selector Tools",
+        url: "https://www.midwestcovercrops.org/selector-tools/",
+        note: "Species selection by region and rotation goals.",
+        },
+        {
+        label: "SARE Managing Cover Crops",
+        url: "https://www.sare.org/resources/managing-cover-crops-profitably-3rd-edition/",
+        note: "Establishment, termination and rotation integration.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How many bacteria are in one teaspoon of healthy soil, and what do cover crops feed them with?", options: ["1 million bacteria; they eat fertilizer", "1 billion bacteria; they are fed by root exudates -- 20-40% of plant photosynthesis is released as carbon compounds into the rhizosphere", "1 trillion bacteria; they eat dead leaves", "10 billion bacteria; they need sunlight"], answerIndex: 1 },
           { question: "What do legume cover crops provide that grass cover crops do not?", options: ["More biomass", "Nitrogen fixation -- 50-200 lbs N/acre through rhizobial symbiosis in root nodules", "Better weed suppression", "Deeper root systems"], answerIndex: 1 },
@@ -91,6 +123,22 @@ export const extraCourse68: ExtraCourse = {
         { type: "code", text: "NO-TILL TRANSITION TIMELINE\n\nYear │ Soil Changes                          │ Yield Impact │ Actions\n─────┼───────────────────────────────────────┼──────────────┼─────────────\n1    │ Surface residue accumulates            │ -5 to -10%   │ Plant cover crops\n     │ Earthworm activity begins              │              │ Calibrate planter\n2    │ Fungal networks expanding              │ -3 to -8%    │ Add multi-species mix\n     │ Aggregate formation starts             │              │ Monitor compaction\n3    │ Water infiltration improving           │ 0 to -5%     │ Planting green\n     │ Nutrient cycling accelerating          │              │ Reduce fertilizer\n4    │ SOM measurably increasing              │ 0 to +5%     │ Full cover crop program\n     │ Root channels developing               │              │ Carbon baseline sample\n5+   │ Soil biology thriving                  │ +0 to +10%   │ Carbon credit enrollment\n     │ Self-regulating nutrient cycling        │              │ Reduced inputs 30-50%\n\nCARBON CREDIT ECONOMICS (500-hectare farm)\n\nRevenue Stream           │ Annual Income │ 10-Year Total\n─────────────────────────┼───────────────┼──────────────\nCarbon credits (0.8 t/ha)│ $6,000-12,000 │ $60-120K\nInput cost savings       │ $15,000-30,000│ $150-300K\nPremium branding         │ $0-25,000     │ $0-250K\nYield stability (drought)│ $5,000-15,000 │ $50-150K\n──────────────────────────────────────────────────────\nTotal annual benefit     │ $26,000-82,000│ $260-820K\nTransition cost          │ -$10,000-20K  │ -$20-40K (one-time)\nMonitoring cost          │ -$2,500-5,000 │ -$25-50K\n──────────────────────────────────────────────────────\nNet 10-year benefit      │               │ $215-730K" },
         { type: "video", caption: "Advanced techniques.", url: "https://www.youtube.com/watch?v=NEFGxu2sVYc" },
         { type: "video", caption: "Watch: No-Till Transition -- A 3-year timeline of soil health improvement.", url: "https://www.youtube.com/watch?v=qBZG3leMZMY" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Penn State No-Till & Healthy Soils",
+        url: "https://extension.psu.edu/no-till-farming-and-healthy-soils-work-hand-in-hand/",
+        note: "Residue and biology replacing tillage.",
+        },
+        {
+        label: "NC State No-Till Management",
+        url: "https://soilmanagement.ces.ncsu.edu/tillage-management/no-till/",
+        note: "OM structure and microbial benefits.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How long does the no-till yield transition period typically last, and what causes the initial yield dip?", options: ["6 months -- just equipment adjustment", "2-3 years with 5-15% yield dip as soil biology rebuilds and root-zone moisture dynamics adjust", "5-10 years -- always a major loss", "Immediate results -- no transition period"], answerIndex: 1 },
           { question: "How much CO2/ha/year does no-till eliminate from tillage emissions, and why does it sequester carbon?", options: ["0.1-0.5 tonnes -- because roots grow deeper", "1-3 tonnes from eliminated fuel + oxidation; carbon is preserved in soil aggregates protected from decomposition", "10-20 tonnes -- because plants grow bigger", "50 tonnes -- because of photosynthesis"], answerIndex: 1 },
@@ -116,6 +164,22 @@ export const extraCourse68: ExtraCourse = {
         { type: "note", tone: "info", text: "The 50% residual rule is non-negotiable for successful managed grazing. Never graze below 4 inches (or 50% of vegetation height). Overgrazing (removing >60%) kills root systems, exposes soil, and triggers weed invasion. Recovery time is more important than grazing intensity -- a well-recovered pasture supports more total animal days per year than one that is continuously grazed." },
         { type: "code", text: "AMP GRAZING MANAGEMENT PROTOCOL\n\nKEY PARAMETERS\n──────────────\nParameter          │ Target           │ Why\n───────────────────┼──────────────────┼─────────────────\nStock density      │ 100-300K lbs/acre│ Intense impact\nGrazing period     │ 1-3 days/paddock │ Prevent overgrazing\nRecovery period    │ 30-90 days       │ Full root regrowth\nResidual height    │ >4 inches (50%)  │ Preserve root energy\nPaddock size       │ 1-5 acres        │ Daily move frequency\n\nGRAZING SEQUENCE (stacked enterprises)\n──────────────────────────────────────\nWeek 1-2: Cattle graze cover crop (fall/winter)\nWeek 3-4: Chickens follow (scatter manure, eat insects)\nWeek 5+:  Rest period (soil biology recovery)\nSpring:   Plant cash crop into mulch + manure residue\n\nREVENUE STACKING (per acre, annual)\n──────────────────────────────────────\nRevenue Source          │ Conventional │ Regenerative\n────────────────────────┼──────────────┼─────────────\nCash crop               │ $350-500     │ $300-480\nLivestock feed value    │ $0           │ $20-50\nEggs (pasture-raised)   │ $0           │ $30-60\nCarbon credits          │ $0           │ $15-75\nPremium branding        │ $0           │ $50-200\n────────────────────────┼──────────────┼─────────────\nTotal revenue           │ $350-500     │ $415-865\nInput costs             │ $250-350     │ $100-175\nNet income              │ $100-150     │ $315-690\n\nINPUT COST REDUCTIONS (3-5 year transition)\n─────────────────────────────────────────────\nInput Category │ Savings/acre │ Mechanism\n───────────────┼──────────────┼───────────────────────\nNitrogen       │ $30-60       │ Cover crop N + manure\nFuel (no-till) │ $25-40       │ Eliminated tillage passes\nPesticides     │ $15-30       │ Beneficial insect habitat\nHerbicides     │ $10-25       │ Cover crop mulch suppression\n───────────────┼──────────────┼───────────────────────\nTotal savings  │ $80-155/acre │ Compounds over time" },
         { type: "video", caption: "Practical field application.", url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Johnson 2022 AMP Grazing Soil Food Webs",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9306548/",
+        note: "Adaptive multi-paddock vs continuous: biological effects.",
+        },
+        {
+        label: "USDA ARS AMP Rotational Grazing",
+        url: "https://www.ars.usda.gov/ARSUserFiles/30123025/Publications/2023/Augustine%20et%20al.%202023%20AEE_AMP%20alters%20foraging%20behavior%20and%20grazing%20distribution.pdf",
+        note: "Ranch-scale comparison of management on distribution.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How much can regenerative farms reduce input costs within 3-5 years, and through what mechanisms?", options: ["5-10% from smaller equipment", "30-50% from reduced fertilizer (cover crop N + manure), fuel (no-till), pesticides (beneficial insects), and herbicides (cover crop mulch)", "No reduction -- regenerative always costs more", "50-70% by going organic"], answerIndex: 1 },
           { question: "What is the '50% residual rule' in managed grazing and why is it non-negotiable?", options: ["Animals must eat 50% of their body weight daily", "Never remove more than 50% of vegetation height -- overgrazing kills root systems, exposes soil, and triggers weed invasion", "Feed animals 50% concentrate and 50% forage", "Grazing paddocks must be 50% of total farm area"], answerIndex: 1 },
@@ -142,6 +206,22 @@ export const extraCourse68: ExtraCourse = {
         { type: "note", tone: "info", text: "The most common mistake in soil carbon measurement is sampling without bulk density. A soil with 3% organic matter and bulk density 1.0 g/cm3 stores LESS carbon per hectare than the same 3% with bulk density 1.4 g/cm3 (because the denser soil has more total mass per volume). Always measure bulk density alongside SOC%." },
         { type: "code", text: "SOIL CARBON MEASUREMENT PROTOCOL\n\nSAMPLING DESIGN\n────────────────\nZone by: soil type, topography, management history\nSamples per zone: 15-30 cores (5-10 composited per location)\nDepth: 0-30 cm (primary storage zone)\nSpacing: 1 per 2-5 hectares\nGPS-tag every sample location\n\nCARBON STOCK CALCULATION\n─────────────────────────\nSOC stock (tC/ha) = SOC% x Bulk Density x Depth x 0.1\nExample: 2.5% x 1.35 g/cm3 x 30cm x 0.1 = 10.1 tC/ha\nCO2e: 10.1 x 3.67 = 37.1 tCO2e/ha\n\nSEQUESTRATION RATE\n───────────────────\n(SOC final - SOC baseline) / years = rate (tC/ha/yr)\nExample: (12.5 - 10.1) / 5 = 0.48 tC/ha/yr = 1.76 tCO2e/ha/yr\n\nMEASUREMENT METHODS COMPARISON\n\nMethod         │ Cost    │ Accuracy │ Speed    │ Scale\n───────────────┼─────────┼──────────┼──────────┼─────────\nDry combustion │ $10-25  │ Gold std.│ 3-5 days │ Single\nMIR scan       │ $3-8    │ 85-92%   │ 30 sec   │ Lab\nPortable NIR   │ $0.10   │ 80-90%   │ 10 sec   │ Field\nSatellite ML  │ Free    │ 60-75%   │ Real-time│ Global\nEddy covariance│ $100K+  │ Flux     │ Continuous│ Site\n\nMRV PROCESS (3-5 year cycle)\n\nStep 1: Baseline sampling + lab analysis ($5-15/ha)\nStep 2: Practice-change documentation (farm records)\nStep 3: Modeling (COMET-Farm, DayCent) for expected sequestration\nStep 4: Resampling at 3-5 year intervals ($3-10/ha)\nStep 5: Third-party verification audit ($3-10K per project)\nStep 6: Credit issuance (verified tonnes x market price)\n\nCOST REDUCTION STRATEGIES\n───────────────────────────\nStrategy              │ Cost Reduction\n──────────────────────┼────────────────\nGroup verification    │ 60-80% per farm\nRemote sensing tiers  │ 40-60% monitoring\nStratified sampling   │ 30-50% sampling\nDigital MRV platforms │ 20-40% labor" },
         { type: "video", caption: "Tools and equipment.", url: "https://www.youtube.com/watch?v=KkED3kFPvTc" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Brummitt 2024 MRV from Carbon Credit Issuances",
+        url: "https://www.sciencedirect.com/science/article/pii/S0301479724022709",
+        note: "Solutions and insights for agricultural MRV.",
+        },
+        {
+        label: "ESA SatMRV Satellite SOC Monitoring",
+        url: "https://business.esa.int/projects/satmrv",
+        note: "Scalable SOC sampling plans and maps.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What does MRV stand for in carbon farming, and why is it required?", options: ["Maximum Return Value -- required by tax law", "Measurement, Reporting, and Verification -- required by carbon credit programs to prove sequestration claims are accurate and additional", "Minimum Required Volume -- crop production standard", "Multi-Region Validation -- environmental monitoring"], answerIndex: 1 },
           { question: "Why must bulk density always be measured alongside soil organic carbon percentage?", options: ["Bulk density measures soil color", "A soil with 3% C and bulk density 1.4 stores MORE carbon per hectare than 3% C at bulk density 1.0, because denser soil has more total mass per volume", "Bulk density measures water content", "It is only required for regulatory compliance"], answerIndex: 1 },
@@ -167,6 +247,22 @@ export const extraCourse68: ExtraCourse = {
         { type: "note", tone: "warn", text: "Do NOT make regenerative transition decisions based solely on carbon credit revenue. Carbon markets are volatile ($10-50/tCO2e range), programs have high fees (20-40%), and permanence requirements lock you in for 10-25 years. The strongest economic case for regenerative agriculture is the stack of input savings + yield resilience + premium branding -- with carbon credits as a welcome bonus, not the foundation." },
         { type: "code", text: "CARBON MARKET COMPARISON\n\nProgram     │ Price/tCO2e │ Fees    │ Commitment │ Best For\n────────────┼─────────────┼─────────┼────────────┼──────────\nVerra VCS   │ $10-25      │ 25-40%  │ 20+ years  │ Largest market\nGold Std.   │ $20-50      │ 20-35%  │ 20+ years  │ Premium buyers\nCAR         │ $15-30      │ 25-35%  │ 20+ years  │ US-focused\nIndigo/Nori │ $15-30      │ 20-30%  │ 10-20 years│ Digital MRV\nRegen Network│ $15-40     │ 15-25%  │ 10+ years  │ Blockchain verified\n\nCONTRACT TERMS CHECKLIST\n──────────────────────────\n[ ] Platform fee percentage (target: <30%)\n[ ] Commitment length (target: <20 years)\n[ ] Reversal liability (understand penalties)\n[ ] Permanence buffer deduction (10-20% held in reserve)\n[ ] Additionality requirements (2-year lookback)\n[ ] Stacking restrictions (can you receive EQIP too?)\n[ ] Payment schedule (upfront vs. annual vs. milestone)\n\nSTACKED ECONOMIC BENEFITS (per acre/year)\n──────────────────────────────────────────\nBenefit               │ Low Estimate │ High Estimate\n──────────────────────┼──────────────┼──────────────\nInput cost reduction  │ $80          │ $155\nCarbon credits        │ $15          │ $75\nPremium pricing       │ $50          │ $200\nDrought resilience    │ $50          │ $200\nYield stability       │ $25          │ $100\n──────────────────────┼──────────────┼──────────────\nTotal stacked benefit │ $220         │ $730\n\nDIGITAL MRV COST COMPARISON\n────────────────────────────\nMethod              │ Cost/ha/yr │ Accuracy │ Scale\n────────────────────┼────────────┼──────────┼─────────\nTraditional sampling│ $5-15      │ Gold std.│ Farm\nGroup verification  │ $1-3       │ Good     │ Cluster\nDigital MRV platform│ $1-3       │ Good     │ Landscape\nSatellite only      │ $0.10-0.50 │ Fair     │ Global" },
         { type: "video", caption: "Troubleshooting and tips.", url: "https://www.youtube.com/watch?v=pqVMBWhb2dY" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Verra VM0042 Improved Ag Land Management",
+        url: "https://verra.org/methodologies/vm0042-improved-agricultural-land-management-v2-2/",
+        note: "Leading global soil-carbon credit methodology.",
+        },
+        {
+        label: "CAR US Soil Enrichment Protocol",
+        url: "https://climateactionreserve.org/how/protocols/ncs/soil-enrichment/",
+        note: "US protocol for monitoring and verifying soil-carbon projects.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What should farmers scrutinize hardest in a carbon credit contract?", options: ["The logo colors and marketing materials", "Fees (20-40%), commitment length (10-25 years), reversal liability, permanence buffers, and stacking restrictions", "Number of pages in the agreement", "The company's office location"], answerIndex: 1 },
           { question: "Why should carbon payments NOT be the primary financial reason for transitioning to regenerative agriculture?", options: ["Carbon credits are illegal", "Carbon payments ($15-75/ha) are modest compared to stacked benefits (input savings $80-155/acre + premiums $50-200 + drought resilience $50-200) that total 3-5x the carbon payment alone", "Carbon markets don't exist yet", "Carbon credits only apply to forestry"], answerIndex: 1 },

@@ -40,6 +40,22 @@ export const extraCourse67: ExtraCourse = {
         { type: "code", text: "VERTICAL FARMING vs TRADITIONAL AGRICULTURE\n\nMetric              │ Traditional │ Vertical Farm │ Advantage\n────────────────────┼─────────────┼───────────────┼──────────\nWater use           │ 100%        │ 5%            │ 95% less\nLand use            │ 100%        │ 1%            │ 99% less\nPesticide use       │ 100%        │ 0%            │ Eliminated\nGrowing cycles/yr   │ 1-3         │ 12-15         │ 5-10x\nDays to harvest     │ 60-90       │ 28-35         │ 2x faster\nFood miles          │ 1500+ miles │ <50 miles     │ 97% less\nYield (lettuce kg/m2)│ 3-5        │ 80-120        │ 20-40x\nFood safety risk    │ Moderate    │ Very low      │ Higher\nWeather dependence  │ Total       │ None          │ Eliminated\n\nGLOBAL MARKET PROJECTIONS\n──────────────────────────\nYear │ Market Size │ Growth Rate │ Key Driver\n─────┼─────────────┼─────────────┼──────────────\n2022 │ $5.7B       │ --          │ Post-COVID investment\n2025 │ $12-15B     │ 26% CAGR    │ Unit economics improve\n2030 │ $35.3B      │ 26% CAGR    │ Urban food demand\n2035 │ $80-100B    │ 20%+ CAGR   │ Technology maturity\n\nCAPITAL COSTS BY SCALE\n───────────────────────\nScale              │ Cost       │ Production    │ Payback\n───────────────────┼────────────┼───────────────┼─────────\nHome/small hobby   │ $2-10K     │ 50-200 plants │ N/A\nContainer farm     │ $80-150K   │ 1-2 acres eq. │ 2-4 yrs\nSmall commercial   │ $500K-2M   │ 5-10 acres eq.│ 2-3 yrs\nLarge commercial   │ $5-20M     │ 20-100 acres  │ 3-5 yrs\nMega facility      │ $50M+      │ 100+ acres    │ 4-7 yrs" },
         { type: "video", caption: "Introduction and overview.", url: "https://www.youtube.com/watch?v=BkV1HjY2NPg" },
         { type: "video", caption: "Watch: The Future of Farming -- How vertical farms are transforming urban food production.", url: "https://www.youtube.com/watch?v=NtnV_gviDfY" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "OSU Ohioline What Is CEA",
+        url: "https://ohioline.osu.edu/factsheet/hyg-5819",
+        note: "CEA manipulates light, nutrients and CO2 for optimal growth.",
+        },
+        {
+        label: "NCAT Vertical Farming",
+        url: "https://www.ncat.org/publication/vertical-farming/",
+        note: "Hydroponic, aeroponic and aquaponic soil-free systems.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How much less water do vertical farms use compared to conventional farming?", options: ["50% less", "75% less", "95% less through closed-loop recirculation", "Same amount"], answerIndex: 2 },
           { question: "Why is vertical farming currently uneconomical for staple grains like wheat and rice?", options: ["Grains cannot grow indoors", "Grains require massive scale at low margins, which cannot justify the premium infrastructure costs of vertical farming", "Vertical farms cannot provide enough sunlight", "Grains need soil to grow"], answerIndex: 1 },
@@ -65,6 +81,22 @@ export const extraCourse67: ExtraCourse = {
         { type: "note", tone: "warn", text: "Aeroponic systems can fail catastrophically within 15-30 minutes if misting stops (power outage, pump failure, nozzle clog). Always install backup power, redundant pumps, and alarm systems. Hydroponic systems tolerate 2-4 hours of pump failure; DWC systems tolerate 4-8 hours. Plan your backup systems based on your growing system's failure tolerance." },
         { type: "code", text: "HYDROPONIC SYSTEM COMPARISON\n\nSystem    │ Complexity │ Water Use │ Best Crops        │ Failure Tolerance\n──────────┼────────────┼───────────┼───────────────────┼─────────────\nNFT       │ Low        │ Lowest    │ Leafy greens, herbs│ 2-4 hours\nDWC       │ Very Low   │ Low       │ Lettuce, basil     │ 4-8 hours\nEbb/Flow  │ Medium     │ Medium    │ Larger plants      │ 4-6 hours\nDrip      │ Medium     │ Medium    │ Tomatoes, peppers  │ 6-12 hours\nDutch Bkt │ Medium     │ Medium    │ Vining crops       │ 6-12 hours\nAeroponic│ High       │ Lowest    │ All (highest yield)│ 15-30 min!\nAquaponic│ Very High  │ Low       │ Greens + fish      │ 2-4 hours\n\nAEROPONIC MISTING SPECIFICATIONS\n──────────────────────────────────\nParameter         │ Optimal Range │ Why It Matters\n──────────────────┼───────────────┼───────────────────\nDroplet size      │ 5-50 microns  │ Fine mist = max O2 absorption\nMisting interval  │ Every 3-5 min │ Prevents root drying\nMist duration     │ 3-10 seconds  │ Enough to coat, not flood\nAir pressure      │ 60-80 PSI     │ Consistent droplet size\nNozzle cleaning   │ Weekly        │ Prevents clogging\n\nAQUAPONICS NITROGEN CYCLE\n──────────────────────────\nFish waste (NH3) -> Nitrosomonas -> Nitrite (NO2)\n  -> Nitrobacter -> Nitrate (NO3) -> Plants absorb\n  -> Clean water returns to fish tank\n\nTarget levels: NH3 <0.5 ppm, NO2 <0.5 ppm, NO3 20-80 ppm\nCycle time: 4-6 weeks to establish bacterial colonies" },
         { type: "video", caption: "Hands-on demonstration.", url: "https://www.youtube.com/watch?v=NEFGxu2sVYc" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "ClearComfort CEA Types & Requirements",
+        url: "https://clearcomfort.com/guide-controlled-environment-agriculture-cea-types-requirements/",
+        note: "Stacked hydroponic/aeroponic layers in vertical farms.",
+        },
+        {
+        label: "VF Blog CEA vs Hydroponics vs Aeroponics",
+        url: "https://verticalfarming.blog/cea-hydroponics-aeroponics-vertical-farming-2026/",
+        note: "Which system suits water-scarce and premium crop markets.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Which soilless system uses the least water overall?", options: ["Deep Water Culture", "Aeroponics (98% less than soil, 40% less than hydroponics)", "NFT hydroponics", "Aquaponics"], answerIndex: 1 },
           { question: "Why is aeroponic failure tolerance only 15-30 minutes compared to 4-8 hours for DWC?", options: ["Aeroponics uses weaker pumps", "Roots suspended in air dry out within minutes without misting, while DWC roots are already submerged in oxygenated water", "Aeroponic plants are weaker", "DWC systems have bigger tanks"], answerIndex: 1 },
@@ -91,6 +123,22 @@ export const extraCourse67: ExtraCourse = {
         { type: "code", text: "LIGHT RECIPE GUIDE BY CROP\n\nCrop       │ PPFD      │ Hours │ DLI     │ Spectrum     │ Notes\n───────────┼───────────┼───────┼─────────┼──────────────┼──────────\nLettuce    │ 150-200   │ 14-16 │ 12-17   │ Blue:Red 1:4 │ Low light OK\nBasil      │ 200-300   │ 16-18 │ 16-22   │ Higher blue  │ More oil\nStrawberry │ 200-400   │ 12-16 │ 17-25   │ Add far-red   │ Flowering\nMicrogreens│ 100-200   │ 16-18 │ 10-14   │ Broad/white  │ Fast growth\nTomato     │ 300-600   │ 14-18 │ 20-30   │ High red     │ High light\nCannabis   │ 400-800   │ 12-18 │ 30-50   │ Tunable      │ Max yield\n\nENERGY COST BREAKDOWN (typical vertical farm)\n──────────────────────────────────────────────\nComponent         │ % of Total │ Optimization Target\n──────────────────┼────────────┼─────────────────────\nLighting (LEDs)   │ 25-40%     │ <25% with 2.8 umol/J\nHVAC/dehumidify   │ 20-35%     │ Waste heat recovery\nPumps/circulation  │ 5-10%      │ Variable-speed drives\nAutomation/robots  │ 5-10%      │ Efficient motors\nOffice/other      │ 5-10%      │ LED office lighting\n──────────────────────────────────────────────\nTotal target: <$0.15/kWh blended for viability\n\nAUTOMATION LEVELS\n──────────────────\nLevel │ Description        │ Worker/sq ft  │ Investment\n──────┼────────────────────┼───────────────┼────────────\n1     │ Manual             │ 1:2-5K        │ $10-30/sqft\n2     │ Semi-automated     │ 1:5-15K       │ $30-60/sqft\n3     │ Automated          │ 1:15-50K      │ $60-120/sqft\n4     │ Fully automated    │ 1:50-100K+    │ $120-200/sqft" },
         { type: "video", caption: "Advanced techniques.", url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA" },
         { type: "video", caption: "Watch: LED Lighting for Vertical Farms -- Understanding light spectra and energy optimization.", url: "https://www.youtube.com/watch?v=NtnV_gviDfY" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Agritecture Mushroom Farming Climate Control",
+        url: "https://www.agritecture.com/blog/mushroom-farming-thrives-with-advanced-climate-control",
+        note: "Automated environmental control boosting yields.",
+        },
+        {
+        label: "UC Davis Controlled Environment Agriculture",
+        url: "https://caes.ucdavis.edu/research/initiative/controlled-environment-agriculture",
+        note: "Optimal conditions for indoor crop production.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What percentage of operating costs do HVAC and dehumidification systems typically represent in a vertical farm?", options: ["10-15%", "20-35% -- the second largest cost after lighting", "60-70%", "5%"], answerIndex: 1 },
           { question: "At what CO2 concentration does photosynthesis increase by approximately 30-50% above ambient levels?", options: ["420 ppm (normal air)", "800-1200 ppm -- the optimal enrichment range", "2000-3000 ppm", "CO2 has no measurable effect on indoor crop growth"], answerIndex: 1 },
@@ -117,6 +165,22 @@ export const extraCourse67: ExtraCourse = {
         { type: "note", tone: "warn", text: "Never start a vertical farm with only a business plan and investor money. Start with a small pilot (container farm or spare room, $15-30K) to prove you can grow the crop, sell the crop, and make a margin. Many vertical farm failures came from scaling before unit economics were proven." },
         { type: "code", text: "CROP ECONOMICS COMPARISON\n\nCrop         │ Days │ $/lb    │ $/m2/yr  │ Cycles │ Margin\n─────────────┼──────┼─────────┼──────────┼────────┼────────\nMicrogreens  │ 7-14 │ 25-50   │ 1500-2500│ 25-50  │ 60-70%\nSpecialty herb│21-28│ 8-15    │ 200-600  │ 12-18  │ 50-60%\nBaby lettuce │21-35 │ 3-6     │ 150-300  │ 10-15  │ 40-55%\nStrawberries │60-90 │ 4-8     │ 120-250  │ 4-6    │ 35-50%\nCherry tomato│90-120│ 3-6     │ 100-200  │ 3-4    │ 30-45%\nBell pepper  │90-120│ 2-5     │ 80-160   │ 3-4    │ 25-40%\nCannabis*    │60-90 │ 1500-3K/lb│ 5000+  │ 4-6    │ 50-65%\n*Where legal\n\nBUSINESS MODEL COMPARISON\n──────────────────────────\nModel           │ Margin │ Volume   │ Risk   │ Best For\n────────────────┼────────┼──────────┼────────┼──────────\nB2B Restaurant  │ 30-40% │ High     │ Low    │ Stable cash\nDirect/Subscription│50-65%│ Medium │ Medium │ Premium brand\nFarmers Market  │ 40-55% │ Low-Med  │ Medium │ Local brand\nFood Service    │ 15-25% │ Very High│ Low    │ Volume play\nContract Growing│ 20-30% │ High     │ Low    │ Hands-off\n\n10,000 SQ FT FINANCIAL MODEL\n─────────────────────────────\nRevenue (lettuce + herbs @ $150/m2):  $1,400,000\nOperating costs:                      $400,000\nGross profit:                         $1,000,000\nGross margin:                         71%\nNet margin (after dep. + overhead):   30-45%\nBreak-even:                           18-30 months\nCash-on-cash return at maturity:      25-40%" },
         { type: "video", caption: "Practical field application.", url: "https://www.youtube.com/watch?v=pqVMBWhb2dY" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "USDA ERS EIB-264 CEA Trends",
+        url: "https://www.ers.usda.gov/sites/default/files/_laserfiche/publications/108221/EIB-264.pdf?v=46165",
+        note: "Industry trends, crop categories and production data.",
+        },
+        {
+        label: "ClearComfort CEA Business Models",
+        url: "https://clearcomfort.com/guide-controlled-environment-agriculture-cea-types-requirements/",
+        note: "Energy, labor and revenue for CEA operations.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How many days does it take microgreens to reach harvest, and what is their typical revenue per square meter per year?", options: ["28-35 days, $150-300/m2/year", "60-90 days, $120-250/m2/year", "7-14 days to harvest, $1,500-2,500/m2/year -- the highest-value vertical farm crop", "120+ days, $50-100/m2/year"], answerIndex: 2 },
           { question: "Why should new vertical farm operators start with a small pilot before scaling?", options: ["Pilots are required by law", "To prove they can grow the crop, sell the crop, and make a margin before committing large capital -- many failures came from scaling before unit economics were proven", "Small farms are more profitable", "Investors require pilot data"], answerIndex: 1 },
@@ -143,6 +207,22 @@ export const extraCourse67: ExtraCourse = {
         { type: "note", tone: "info", text: "The single most common beginner mistake is not checking pH daily. A lettuce crop growing perfectly at pH 5.8 can show severe nutrient deficiency within 48 hours if pH drifts to 7.0 -- even though all nutrients are present in the solution. pH is the gatekeeper of nutrient availability." },
         { type: "code", text: "NUTRIENT SOLUTION MANAGEMENT CHEAT SHEET\n\nTARGET RANGES BY GROWTH STAGE\n─────────────────────────────\nStage        │ EC (mS/cm) │ pH     │ Temp (C) │ DO (mg/L)\n─────────────┼────────────┼────────┼──────────┼──────────\nSeedling     │ 0.8-1.2    │ 5.8-6.2│ 20-22    │ >6\nVegetative   │ 1.2-1.8    │ 5.8-6.2│ 18-22    │ >6\nFlowering    │ 1.8-2.5    │ 6.0-6.5│ 18-22    │ >6\nFruiting     │ 2.0-3.0    │ 6.0-6.5│ 18-20    │ >6\n\nMACRONUTRIENT TARGETS (lettuce, ppm)\n─────────────────────────────────────\nN: 150-250 │ P: 30-60 │ K: 150-300\nCa: 150-250 │ Mg: 40-80 │ S: 30-70\n\nWATER QUALITY BENCHMARKS\n─────────────────────────\nParameter │ Ideal      │ Acceptable │ Problem If\n──────────┼────────────┼────────────┼───────────\nEC        │ <0.3 mS/cm │ <0.8       │ >1.0 (too many salts)\npH        │ 6.5-7.5    │ 6.0-8.0    │ Drifts in solution\nBicarb.   │ <50 ppm    │ <150       │ >200 (pH instability)\nChloramine│ 0 ppm      │ <0.5       │ >1.0 (kills microbes)\nIron      │ <0.3 ppm   │ <1.0       │ >2.0 (staining)\n\nTROUBLESHOOTING QUICK GUIDE\n────────────────────────────\nSymptom               │ Likely Cause        │ Fix\n──────────────────────┼─────────────────────┼──────────────\nYellow lower leaves   │ Low N or low pH     │ Check N, raise pH\nBrown leaf tips       │ High EC or low Ca   │ Dilute, add Ca\nPurple stems/leaves   │ Low P or cool roots │ Check P, temp\nInterveinal yellowing │ Low Fe (high pH)    │ Lower pH, add Fe\nSlow growth           │ Low DO or high temp │ Aerate, cool\nSlimy roots           │ Pythium (warm + low │ Lower temp, H2O2\n                      │  O2)                │" },
         { type: "video", caption: "Tools and equipment.", url: "https://www.youtube.com/watch?v=KkED3kFPvTc" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "UF/IFAS Hydroponic Nutrient Management",
+        url: "https://ask.ifas.ufl.edu/publication/HS388",
+        note: "Water and nutrient delivery for hydroponic production.",
+        },
+        {
+        label: "OSU Ohioline CEA Environmental Parameters",
+        url: "https://ohioline.osu.edu/factsheet/hyg-5819",
+        note: "CO2, temperature and humidity targets for growth.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What pH range keeps nutrients available for most hydroponic crops, and why does pH matter more than nutrient concentration?", options: ["4.0-4.5 -- acidic is always better", "5.5-6.5 -- pH is the gatekeeper of nutrient availability; all 16 essential elements are soluble only in this range", "7.0-7.5 -- neutral is safest", "8.0-8.5 -- alkaline prevents disease"], answerIndex: 1 },
           { question: "Why must nutrient solution temperature be kept below 20 C?", options: ["To save electricity on cooling", "Warm water holds less dissolved oxygen (below 5 mg/L) and dramatically increases Pythium root rot risk", "Plants grow faster in warm water", "It only affects the taste of herbs"], answerIndex: 1 },
@@ -168,6 +248,22 @@ export const extraCourse67: ExtraCourse = {
         { type: "note", tone: "warn", text: "NEVER use persistent chemical pesticides in a vertical farm. They contaminate recirculating nutrient solution, accumulate in plant tissue, create chemical residue on produce, and kill beneficial biocontrol organisms. If you cannot control a pest with biological methods and sanitation in a sealed facility, something is fundamentally wrong with your biosecurity protocol." },
         { type: "code", text: "INDOOR PEST & DISEASE MANAGEMENT\n\nBIOSECURITY CHECKLIST\n─────────────────────\n[ ] Double-door airlock entry\n[ ] Staff-only uniforms + shoe covers\n[ ] No outside plant material\n[ ] HEPA-filtered air intake\n[ ] UV-C tool sterilization\n[ ] Weekly sticky trap monitoring\n[ ] Seedling quarantine (48-72 hrs)\n\nBIOLOGICAL CONTROL AGENTS\n───────────────────────────\nAgent                  │ Target           │ Rate        │ Establish\n───────────────────────┼──────────────────┼─────────────┼──────────\nPhytoseiulus persimilis│ Spider mites     │ 2-3/leaf    │ 2 weeks\nEncarsia formosa       │ Whitefly          │ 1-2/plant   │ 2-3 weeks\nHypoaspis miles        │ Fungus gnat larvae│ 25/m2       │ 1 week\nSteinernema feltiae    │ Thrips larvae     │ 250K/m2     │ 1-2 weeks\nBti (mosquito dunks)   │ Fungus gnat larvae│ 1/4 puck/50L│ Immediate\n\nCOMMON PROBLEMS & SOLUTIONS\n─────────────────────────────\nProblem      │ Cause            │ Prevention        │ Treatment\n─────────────┼──────────────────┼───────────────────┼──────────────\nBotrytis     │ High RH + dense  │ 50-65% RH, airflow│ Remove + ventilate\nPowdery mild.│ High RH + still  │ Airflow, spacing  │ K bicarb spray\nTip burn     │ Rapid growth     │ Airflow, mod light│ Reduce light 10%\nPythium      │ Warm solution    │ 18-20C, DO >6mg/L │ H2O2 dip 3%\nAphids       │ Entry via person │ Biosecurity       │ ladybugs/Bti\n\nSANITATION BETWEEN CYCLES (3-5 days)\n──────────────────────────────────────\nDay 1: Remove debris, pre-wash\nDay 2: PAA soak (40-80ppm, 30 min)\nDay 3: Rinse, inspect, dry\nDay 4-5: Final inspection, replant\nNever use: bleach (corrodes), quats (residue)" },
         { type: "video", caption: "Troubleshooting and tips.", url: "https://www.youtube.com/watch?v=0N8hZBa0vGo" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "UC IPM Integrated Pest Management",
+        url: "https://ipm.ucanr.edu/",
+        note: "Monitoring and managing pests in enclosed environments.",
+        },
+        {
+        label: "Penn State Greenhouse IPM Scouting",
+        url: "https://extension.okstate.edu/fact-sheets/ipm-scouting-and-monitoring-for-pests-in-commercial-greenhouses",
+        note: "Systematic scouting for protected crop environments.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What are the two main pest entry routes into a sealed vertical farm?", options: ["Wind and rain -- always present", "People (clothing, tools) and incoming plant material -- the only entry vectors in a sealed facility", "Soil contamination", "LED lighting attracts insects"], answerIndex: 1 },
           { question: "Why does biological pest control work better indoors than outdoors?", options: ["Indoor pests are weaker", "No wind to blow predators away, no rain to wash them off, and no competing wild populations -- predators stay where released", "Indoor temperatures kill pests faster", "Biocontrol does not work indoors"], answerIndex: 1 },

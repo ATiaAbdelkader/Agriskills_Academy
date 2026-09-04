@@ -40,6 +40,22 @@ export const extraCourse61: ExtraCourse = {
         { type: "note", tone: "info", text: "The relationship between soil organic matter and CEC is approximately: CEC = mineral CEC + (organic matter% × 2.5). This means adding 1% organic matter increases CEC by ~2.5 cmol/kg, substantially improving nutrient retention in sandy soils." },
         { type: "code", text: "SOIL PROPERTY TARGETS FOR AI MODELS\n═══════════════════════════════════════════════════════\n\nPHYSICAL PROPERTIES\n───────────────────\nProperty              │ Optimal Range     │ AI Predictability\n──────────────────────┼───────────────────┼──────────────────\nClay content (%)      │ 10-35%            │ R² 0.85-0.95\nSand content (%)      │ 20-60%            │ R² 0.85-0.95\nBulk density (g/cm³)  │ 1.0-1.4 (topsoil) │ R² 0.75-0.85\nWater-holding (mm/m)  │ 150-250           │ R² 0.80-0.90\nInfiltration (mm/hr)  │ 25-100            │ R² 0.70-0.80\n\nCHEMICAL PROPERTIES\n───────────────────\npH                    │ 6.0-7.5           │ R² 0.90-0.97\nOrganic matter (%)     │ 2-5%              │ R² 0.85-0.95\nCEC (cmol/kg)         │ 10-30             │ R² 0.80-0.92\nAvailable P (mg/kg)   │ 20-40             │ R² 0.70-0.85\nExchangeable K (mg/kg)│ 120-200           │ R² 0.75-0.88\n\nBIOLOGICAL PROPERTIES\n───────────────────\nMicrobial biomass C   │ 200-600 mg/kg     │ R² 0.60-0.75\nSoil respiration       │ 10-40 mg CO₂/g/d │ R² 0.55-0.70\n\nECONOMIC IMPACT OF AI SOIL ANALYSIS\n────────────────────────────────────\nCost per sample: Traditional $15-50 | AI+spectral $1-5\nResult time:     Traditional 3-14 days | AI 30 seconds\nProperties:      Traditional 8-12 | AI 15-20 simultaneously\nFrequency:       Traditional 1-2×/year | AI 4-6×/year\n\n500-hectare farm, 1 sample/ha:\n  Traditional: $7,500-25,000/year (2×)\n  AI+spectral: $1,000-5,000/year (4×)\n  Savings: $6,500-20,000/year with better data" },
         { type: "video", caption: "Watch: Soil Properties That Matter for AI Analysis — Understanding the physical, chemical, and biological properties that AI models predict from spectral data.", url: "https://www.youtube.com/watch?v=1oxrstEe8YQ" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "ISRIC SoilGrids 2.0",
+        url: "https://soil.copernicus.org/articles/7/217/2021/",
+        note: "250m global soil property maps using state-of-the-art ML.",
+        },
+        {
+        label: "Hengl 2017 SoilGrids250m (5148 cit.)",
+        url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0169748",
+        note: "Foundational paper on global digital soil mapping with ML.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What does CEC (Cation Exchange Capacity) measure?", options: ["Soil temperature", "Soil's ability to hold and exchange nutrient cations, determined by clay type and organic matter content", "Soil water content", "Soil depth"], answerIndex: 1 },
           { question: "Which soil property most directly affects nutrient availability across the widest range of elements?", options: ["Bulk density", "Soil pH", "Sand content", "Infiltration rate"], answerIndex: 1 },
@@ -66,6 +82,22 @@ export const extraCourse61: ExtraCourse = {
         { type: "note", tone: "info", text: "The same soil looks different spectroscopically when wet versus dry. If field measurements are taken on moist soil, develop a separate moisture correction model or use the instrument's built-in moisture normalization. MIR is less sensitive to moisture than NIR because fundamental vibrations are stronger than overtone bands." },
         { type: "code", text: "SPECTROSCOPIC METHOD COMPARISON\n═══════════════════════════════════════════════════════════\n\nMethod │ Range        │ Cost     │ Best Properties    │ Field?\n───────┼──────────────┼──────────┼────────────────────┼────────\nNIR    │ 780-2500nm   │ $2-10K   │ OM, moisture, N    │ Yes\nMIR    │ 2500-25000nm │ $15-25K  │ Clay minerals, OM  │ Lab\nVis-NIR│ 350-2500nm   │ $12-35K  │ All-purpose        │ Yes\nHypers.│ 350-2500nm   │ $30-80K  │ Spatial mapping    │ Drone\n═══════════════════════════════════════════════════════════\n\nSPECTRAL PREPROCESSING DECISION GUIDE\n──────────────────────────────────────\nProperty         │ Recommended Pipeline\n─────────────────┼─────────────────────\nOrganic carbon   │ Raw → SNV → 1st derivative\nClay content     │ Raw → SNV → Continuum removal\npH               │ Raw → MSC → 2nd derivative\nAvailable P      │ Raw → SNV → 1st derivative\nMoisture         │ Raw (minimal preprocessing)\nCEC              │ Raw → SNV → 1st derivative\n\nSAMPLE PREPARATION PROTOCOL\n────────────────────────────\n1. Collect 200g from 0-20cm depth (5 subsamples mixed)\n2. Air-dry at 35°C for 48h (not oven-dry—preserves OM)\n3. Grind to <2mm (remove roots, stones, debris)\n4. Sub-sample 50g for fine grinding (<0.2mm for MIR)\n5. Store in airtight container (prevents moisture reabsorption)\n6. Measure within 30 days (degradation after 60 days)" },
         { type: "video", caption: "Watch: Spectroscopic Soil Sensing in Practice — From handheld NIR devices to laboratory MIR analysis, how spectral data captures soil properties.", url: "https://www.youtube.com/watch?v=9k66ld_Vlg4" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Shin 2025 Vis-NIR SOC prediction (41 cit.)",
+        url: "https://www.mdpi.com/1424-8220/25/16/5045",
+        note: "Improving SOC prediction accuracy with ML on spectral data.",
+        },
+        {
+        label: "Bulan 2022 Vis-NIR + ML soil prediction (36 cit.)",
+        url: "https://www.sciencedirect.com/science/article/pii/S2666016422000901",
+        note: "Near-infrared spectroscopy with chemometric methods for soil.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why is NIR spectroscopy particularly useful for predicting soil organic matter?", options: ["It measures soil temperature directly", "NIR detects C-H and O-H bond vibrations from organic carbon and moisture", "It counts soil organisms", "It measures soil depth"], answerIndex: 1 },
           { question: "What is the purpose of Standard Normal Variate (SNV) correction in spectral preprocessing?", options: ["To increase spectral resolution", "To correct for particle size and light scattering effects that obscure the true soil signal", "To change the wavelength range", "To calibrate the instrument"], answerIndex: 1 },
@@ -93,6 +125,22 @@ export const extraCourse61: ExtraCourse = {
         { type: "note", tone: "warn", text: "Never evaluate model performance on the same samples used for training. Spectral autocorrelation (nearby samples have similar spectra) inflates apparent accuracy by 10-25% if random cross-validation is used on spatially clustered data. Always use spatial block cross-validation with blocks ≥500m apart." },
         { type: "code", text: "ML ALGORITHM COMPARISON FOR SOIL SPECTRAL ANALYSIS\n═══════════════════════════════════════════════════════════\n\nAlgorithm  │ Min Data │ OM R²  │ Clay R² │ Speed  │ Interpretable\n───────────┼──────────┼────────┼─────────┼────────┼──────────────\nPLSR       │ 50       │ 0.82   │ 0.85    │ Fast   │ Yes\nSVR        │ 100      │ 0.85   │ 0.87    │ Medium │ Partial\nRandom For.│ 100      │ 0.89   │ 0.91    │ Medium │ Yes (FI)\nXGBoost    │ 100      │ 0.91   │ 0.92    │ Medium │ Yes (SHAP)\n1D-CNN     │ 500      │ 0.93   │ 0.94    │ Slow   │ No\nAutoencoder│ 300      │ 0.90   │ 0.91    │ Slow   │ Partial\n═══════════════════════════════════════════════════════════\n\nRPD QUALITY CLASSIFICATION\n───────────────────────────\nRPD Range │ Quality   │ Use Case\n──────────┼───────────┼─────────────────────────────────\n> 2.0     │ Excellent │ Quantitative property prediction\n1.5-2.0   │ Good      │ Qualitative classification\n1.0-1.5   │ Fair      │ Screening / high/low grouping\n< 1.0     │ Poor      │ Model needs improvement\n\nXGBOOST HYPERPARAMETER GUIDE\n─────────────────────────────\nParameter      │ Range         │ Soil Spectral Default\n───────────────┼───────────────┼───────────────────────\nlearning_rate  │ 0.01-0.3      │ 0.05\nmax_depth      │ 3-10          │ 6\nn_estimators   │ 100-2000      │ 800\nsubsample      │ 0.6-1.0       │ 0.8\ncolsample_bytree│ 0.6-1.0      │ 0.8\nreg_alpha      │ 0-10          │ 1\nreg_lambda     │ 0-10          │ 5\n\nTRANSFER LEARNING PROTOCOL\n───────────────────────────\nStep 1: Start with global library (LUCAS 20K, or ISRIC)\nStep 2: Collect 30-50 local calibration samples\nStep 3: Fine-tune global model on local data (10-20 epochs)\nStep 4: Evaluate with spatial block CV on local validation set\nResult: 80-90% of full local calibration accuracy" },
         { type: "video", caption: "Watch: Building Soil Property Prediction Models — From PLSR to deep learning, comparing algorithms for spectral soil analysis.", url: "https://www.youtube.com/watch?v=c61LZAptj6c" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Hosseini 2024 Vis-NIR for soil biology",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11423984/",
+        note: "Spectral reflectance for biological soil attributes.",
+        },
+        {
+        label: "Tagore 2026 Soil property prediction Vis-NIR+ML",
+        url: "https://www.tandfonline.com/doi/full/10.1080/10106049.2026.2656536",
+        note: "Estimating pH, EC and SOC using spectroscopy with ML.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What does RPD > 2.0 indicate in soil spectral prediction?", options: ["Poor prediction quality", "Good prediction for classification only", "Excellent prediction quality suitable for quantitative analysis", "The model is overfitting"], answerIndex: 2 },
           { question: "Which algorithm is the recommended first choice for new soil spectroscopy laboratories with fewer than 200 samples?", options: ["Deep Neural Network", "PLSR (Partial Least Squares Regression)", "XGBoost", "Convolutional Autoencoder"], answerIndex: 1 },
@@ -119,6 +167,22 @@ export const extraCourse61: ExtraCourse = {
         { type: "note", tone: "info", text: "The most common error in digital soil mapping is overfitting to the training area. Always validate with an independent test set from locations not used in model development. Leave-location-out cross-validation (holding out entire fields or farms) provides the most realistic accuracy estimate." },
         { type: "code", text: "DIGITAL SOIL MAPPING WORKFLOW\n═══════════════════════════════════════════════════════\n\n1. DATA COLLECTION\n──────────────────\n• Soil samples: 100-500 per project (1-5 per ha)\n• DEM: 1-30m resolution (SRTM 30m free, LiDAR 1m)\n• Climate: WorldClim 1km, or local station data\n• Vegetation: Sentinel-2 NDVI (10m, 5-day)\n• Geology: National geological survey maps\n\n2. FEATURE ENGINEERING (from DEM)\n──────────────────\n• Elevation (m)\n• Slope (degrees)\n• Plan/Profile curvature\n• TWI = ln(flow accumulation / tan(slope))\n• TRI (Terrain Ruggedness Index)\n• Distance to river/stream\n• Hillshade (solar radiation proxy)\n\n3. MODEL SELECTION\n──────────────────\nSamples    │ Best Method              │ Expected R²\n< 100      │ PLSR + Kriging            │ 0.5-0.7\n100-500    │ RF + residual kriging     │ 0.7-0.85\n500-2000   │ XGBoost + spatial CV      │ 0.8-0.92\n> 2000     │ Deep learning + ensemble  │ 0.85-0.95\n\n4. VALIDATION PROTOCOL\n──────────────────\n□ Spatial block CV (blocks >500m apart)\n□ Leave-location-out CV (hold entire fields)\n□ Independent test set (20% of samples)\n□ Report: R², RMSE, RPD, bias\n□ Include uncertainty layer\n\n5. OUTPUT PRODUCTS\n──────────────────\n• Continuous property maps (pH, OM, clay, P, K)\n• Management zone maps (3-5 zones per property)\n• Uncertainty/confidence maps\n• Variable rate prescription maps\n• Annual monitoring comparison maps" },
         { type: "video", caption: "Watch: Digital Soil Mapping Workflow — From field sampling through spatial prediction to continuous soil property maps for precision agriculture.", url: "https://www.youtube.com/watch?v=zL3Dc9Pkvfc" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "SoilGrids Documentation",
+        url: "https://docs.isric.org/globaldata/soilgrids/",
+        note: "API access for global 250m soil property predictions.",
+        },
+        {
+        label: "Nozari 2024 Digital soil mapping ML",
+        url: "http://swr.agriculturejournals.cz/artkey/swr-202401-0003",
+        note: "ML algorithms with environmental covariates for SOC maps.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why is spatial cross-validation critical for digital soil mapping accuracy assessment?", options: ["It is computationally faster", "Nearby soil samples are spatially correlated, so random splits cause data leakage inflating accuracy by 10-25%", "It requires fewer samples than random CV", "It only works for clay content prediction"], answerIndex: 1 },
           { question: "What does TWI (Topographic Wetness Index) predict in soil mapping?", options: ["Soil color from satellite imagery", "Water accumulation zones that correlate with soil moisture and organic matter content", "Soil temperature throughout the year", "Root zone depth for crop selection"], answerIndex: 1 },
@@ -145,6 +209,22 @@ export const extraCourse61: ExtraCourse = {
         { type: "note", tone: "warn", text: "Soil sensors drift over time—typically 5-10% per year for EC sensors and 2-5% for moisture sensors. Schedule annual field calibration: compare sensor readings with laboratory analysis of co-located samples. Unaddressed drift leads to systematically wrong recommendations within 2-3 years." },
         { type: "code", text: "IOT SOIL MONITORING NETWORK DESIGN\n═══════════════════════════════════════════════════════\n\nSENSOR SELECTION BY PROPERTY\n────────────────────────────\nProperty  │ Sensor           │ Cost   │ Accuracy  │ Interval\n──────────┼──────────────────┼────────┼───────────┼──────────\nMoisture  │ TEROS 12         │ $275   │ ±2% VWC   │ 15 min\nTemperature│ 107 Thermistor  │ $50    │ ±0.2°C    │ 15 min\nEC (salin.)│ TEROS 12 EC     │ $275   │ ±3%       │ 15 min\npH        │ Skye PH1         │ $400   │ ±0.05 pH  │ 60 min\nNO₃⁻     │ NO₃⁻ ISE         │ $600   │ ±0.5 mg/L │ 30 min\nNitrogen  │ POGO Portable    │ $3,000 │ ±2 mg/kg  │ On-demand\n\nNETWORK ARCHITECTURE\n────────────────────\n┌─────────────────────────────────────────────────┐\n│ SENSOR NODES (3-10 per management zone)         │\n│  Moisture + Temp + EC at 3 depths (10/30/60cm)  │\n│  → LoRaWAN transmission every 15 min           │\n├─────────────────────────────────────────────────┤\n│ EDGE GATEWAY (1 per 50 nodes)                  │\n│  Aggregation + anomaly detection + cellular     │\n│  → Cloud sync every 1 hour (or real-time)      │\n├─────────────────────────────────────────────────┤\n│ CLOUD PLATFORM                                 │\n│  Time series DB + AI models + recommendation   │\n│  → Predictions updated every 6 hours           │\n├─────────────────────────────────────────────────┤\n│ FARMER INTERFACE                               │\n│  Mobile dashboard + alerts + prescription maps │\n│  → Push alerts for critical conditions         │\n└─────────────────────────────────────────────────┘\n\nAI NUTRIENT MANAGEMENT DECISIONS\n─────────────────────────────────\nInput Data              │ AI Output              │ Action\n────────────────────────┼────────────────────────┼─────────\nMoisture trend + rain   │ Leaching risk score    │ Skip fert.\nTemp + moisture + OM    │ N mineralization rate  │ Adjust rate\nEC spike + moisture     │ Salt accumulation      │ Leach/flush\n3-day weather forecast  │ Application window    │ Schedule app\nSensor drift detected   │ Calibration alert      │ Field check\n\nANNUAL SENSOR MAINTENANCE CALENDAR\n────────────────────────────────────\nMonth │ Task\n──────┼───────────────────────────────────\nJan   │ Download annual data, assess drift\nMar   │ Field calibration (compare to lab)\nApr   │ Pre-season: check all connections\nJul   │ Mid-season: verify sensor placement\nOct   │ Post-season: remove/protect for winter\nNov   │ Lab analysis: 1 sample per sensor zone" },
         { type: "video", caption: "Watch: Building a Real-Time Soil Monitoring System — IoT sensors, AI interpretation, and automated nutrient recommendations for precision soil management.", url: "https://www.youtube.com/watch?v=1oxrstEe8YQ" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "InSoil MRV Technology",
+        url: "https://insoil.com/mrv-technology/",
+        note: "Remote sensing and sampling for field-level SOC estimation.",
+        },
+        {
+        label: "Piccoli 2023 Open-source GIS for soil data",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10143508/",
+        note: "Software for collecting, visualizing and analyzing soil data.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why is sensor fusion important for soil monitoring?", options: ["It reduces the number of sensors needed", "Kalman filters combine measurements with different accuracies and time resolutions into a best estimate with quantified uncertainty", "It eliminates the need for field calibration", "It only works for moisture monitoring"], answerIndex: 1 },
           { question: "What factors does an AI nutrient recommendation engine consider beyond basic soil test results?", options: ["Only soil test results and crop type", "Real-time moisture/temperature trends, weather forecasts, mineralization rates, leaching risk, and application timing", "Only fertilizer price and crop value", "Only the farmer's preference"], answerIndex: 1 },
@@ -172,6 +252,22 @@ export const extraCourse61: ExtraCourse = {
         { type: "note", tone: "info", text: "The biggest near-term commercial opportunity in soil AI is carbon credit verification. Farmers can earn $15-50/tonne CO₂e for verified soil carbon increases. AI + spectroscopy provides the cost-effective measurement that makes small-farm carbon credits economically viable at $1-3/tonne verification cost versus $15-30 for traditional methods." },
         { type: "code", text: "FUTURE SOIL AI TECHNOLOGY ROADMAP\n═══════════════════════════════════════════════════════\n\n2024-2026: CURRENT FRONTIER\n─────────────────────────────\n• Foundation models for soil (Prithvi, SoilNet)\n• Commercial spectral soil analysis ($1-3/sample)\n• Carbon credit verification via AI + spectroscopy\n• Real-time IoT sensor networks with AI interpretation\n\n2026-2030: NEAR FUTURE\n─────────────────────────────\n• Digital twin soils for scenario planning\n• Microbiome-based soil health scoring\n• Autonomous soil sampling robots ($50K target)\n• Hyperspectral drone mapping at 1m resolution\n• Global soil carbon monitoring (4 per 1000)\n\n2030+: VISION\n─────────────────────────────\n• Self-calibrating sensor networks\n• Predictive soil models (10-year forecasts)\n• Synthetic biology for soil restoration\n• Soil-plant-microbiome co-optimization\n• Carbon-negative agriculture at scale\n\nTECHNOLOGY IMPACT PROJECTION\n─────────────────────────────\nTechnology         │ Year  │ Impact on Farm Profit\n───────────────────┼───────┼──────────────────────\nSpectral AI        │ Now   │ +$5-15/ha (precise fert.)\nIoT monitoring     │ Now   │ +$20-60/ha (water savings)\nCarbon credits     │ 2025  │ +$15-50/tonne CO₂e\nDigital twins      │ 2027  │ +$10-30/ha (risk reduction)\nMicrobiome scoring │ 2028  │ +$15-40/ha (reduced inputs)\nAutonomous sampling│ 2030  │ -70% monitoring costs\n\nSOIL HEALTH SCORE INTERPRETATION\n─────────────────────────────────\nScore Range │ Rating     │ Action Required\n────────────┼────────────┼─────────────────────\n80-100      │ Excellent  │ Maintain current practices\n60-79       │ Good       │ Minor improvements\n40-59       │ Fair       │ Significant intervention\n20-39       │ Poor       │ Major restoration needed\n0-19        │ Critical   │ Emergency rehabilitation" },
         { type: "video", caption: "Watch: The Future of AI Soil Science — From foundation models to digital twins to autonomous soil robots, the technologies that will transform soil management.", url: "https://www.youtube.com/watch?v=9k66ld_Vlg4" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "de Sousa 2020 SoilGrids 2.0 (125 cit.)",
+        url: "https://soil.copernicus.org/articles/7/217/2021/",
+        note: "Global soil information with quantified spatial uncertainty.",
+        },
+        {
+        label: "Lilburne 2024 Evaluating SoilGrids 2.0 (41 cit.)",
+        url: "https://www.sciencedirect.com/science/article/pii/S0016706124002817",
+        note: "Evaluation of global soil mapping accuracy.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is a Digital Twin of soil?", options: ["A photograph of soil profile", "A real-time virtual replica simulating physical, chemical, and biological soil processes for scenario testing", "A soil museum exhibit with digital labels", "A soil classification database"], answerIndex: 1 },
           { question: "How does the 4 per 1000 initiative relate to AI soil monitoring?", options: ["It doesn't—it's unrelated to technology", "AI monitoring provides cost-effective measurement to track the goal of increasing global soil organic carbon by 0.4% annually", "It's an AI startup company", "It focuses on soil temperature monitoring only"], answerIndex: 1 },

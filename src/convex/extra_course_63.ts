@@ -40,6 +40,22 @@ export const extraCourse63: ExtraCourse = {
         { type: "note", tone: "info", text: "The highest-impact AI intervention in the agricultural supply chain is demand forecasting. Accurate demand prediction prevents overproduction at the source—reducing waste before it enters the supply chain. A 10% improvement in forecast accuracy reduces inventory waste by 20-30%." },
         { type: "code", text: "AGRICULTURAL SUPPLY CHAIN LOSS MAP\n═══════════════════════════════════════════════════════\n\nStage              │ Loss %  │ Key Cause          │ AI Solution\n───────────────────┼─────────┼────────────────────┼─────────────\nFarm harvest       │ 5-10%   │ Mechanical damage  │ Robot harvest\nPost-harvest       │ 15-25%  │ No cold chain      │ IoT monitoring\nProcessing         │ 5-10%   │ Quality rejection  │ Vision grading\nCold storage       │ 3-8%    │ Temperature abuse  │ AI control\nTransport          │ 5-15%   │ Cold chain breaks  │ Real-time track\nRetail             │ 10-15%  │ Overstocking       │ Demand forecast\nConsumer           │ 15-25%  │ Over-purchasing    │ Smart packaging\n─────────────────────────────────────────────────────\nTotal (developing) │ 40-50%  │                    │\nTotal (developed)  │ 20-30%  │                    │\nGlobal average     │ 30-40%  │ = 1.3B tons/year   │\n\nCOLD CHAIN TEMPERATURE IMPACT\n──────────────────────────────\nProduce   │ Optimal │ Shelf Life │ Per °C Above\n──────────┼─────────┼────────────┼─────────────\nStrawberry│ 0°C     │ 10-14 days │ -12% shelf\nLeafy green│ 2°C    │ 7-10 days  │ -15% shelf\nTomato    │ 12°C    │ 7-14 days  │ -10% shelf\nBanana    │ 13°C    │ 14-21 days │ -8% shelf\nMango     │ 10°C    │ 14-21 days │ -11% shelf\n\nAI SUPPLY CHAIN INTERVENTION ROI\n─────────────────────────────────\nIntervention          │ Waste Reduction │ Annual Savings\n──────────────────────┼─────────────────┼────────────────\nDemand forecasting     │ 20-30%          │ $50 billion\nCold chain monitoring  │ 15-20%          │ $25 billion\nDynamic pricing       │ 30-40%          │ $40 billion\nTraceability/recall   │ 40-70% (recall) │ $10 billion\nTotal                 │                 │ $125 billion+" },
         { type: "video", caption: "Watch: The Global Food Loss Challenge — Understanding where and why food is lost across the supply chain and how AI provides solutions.", url: "https://www.youtube.com/watch?v=qBZG3leMZMY" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Kearney AI Demand Forecasting in Supply Chain",
+        url: "https://www.kearney.com/service/digital-analytics/article/the-role-of-artificial-intelligence-to-improve-demand-forecasting-in-supply-chain-management",
+        note: "How AI transforms demand forecasting with diverse data.",
+        },
+        {
+        label: "ResearchGate AI-Driven Forecasting for Food Security",
+        url: "https://www.researchgate.net/publication/385136289",
+        note: "Review of ML, DL and time-series for food security.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What percentage of food is lost between harvest and consumption globally?", options: ["10-15%", "20-25%", "30-40%—1.3 billion tons worth $1 trillion annually", "50-60%"], answerIndex: 2 },
           { question: "How does each 1°C above optimal temperature affect perishable shelf life?", options: ["No measurable effect", "Reduces shelf life by 1-5%", "Reduces shelf life by 10-15% following the Arrhenius equation for biological decay", "Reduces shelf life by 50%"], answerIndex: 2 },
@@ -66,6 +82,22 @@ export const extraCourse63: ExtraCourse = {
         { type: "note", tone: "warn", text: "Hyperspectral quality assessment models must be trained on produce from the same variety, growing region, and harvest season. Models trained on Washington State apples may predict Brix with R² 0.90 on Washington fruit but drop to R² 0.65 on New Zealand fruit due to different growing conditions. Always retrain or fine-tune with 50-100 local samples." },
         { type: "code", text: "POST-HARVEST AI QUALITY ASSESSMENT METHODS\n═══════════════════════════════════════════════════════\n\nMethod           │ Properties     │ Accuracy │ Speed    │ Cost\n─────────────────┼────────────────┼──────────┼──────────┼─────────\nRGB Vision       │ Size, color,   │ 95-99%   │ 20/sec   │ $5K-20K\n                 │ external defects│         │          │\nNIR hyperspectral│ Brix, firmness,│ 88-95%   │ 5-10/sec │ $30-80K\n                 │ internal browning│        │          │\nMIR spectroscopy │ All chemical   │ 90-97%   │ 1-2/sec  │ $15-30K\n                 │ properties     │          │ (contact)│\nX-ray imaging    │ Internal voids,│ 92-98%   │ 5-10/sec │ $50-150K\n                 │ insect damage  │          │          │\nElectronic nose  │ Volatile       │ 80-90%   │ 3-5/sec  │ $5K-15K\n                 │ compounds      │          │          │\n═══════════════════════════════════════════════════════\n\nSHELF LIFE PREDICTION MODEL INPUTS\n───────────────────────────────────\nInput Feature         │ Source          │ Impact\n──────────────────────┼────────────────┼─────────────\nTemperature history   │ IoT sensors     │ High (60%)\nProduce variety       │ Database        │ Medium (15%)\nHarvest maturity      │ Vision system   │ Medium (10%)\nEthylene exposure     │ Gas sensors     │ Medium (8%)\nHumidity              │ IoT sensors     │ Low (5%)\nPhysical damage score │ Vision system   │ Low (2%)\n\nETHYLENE MANAGEMENT STRATEGIES\n───────────────────────────────\nMethod               │ Removal Rate │ Cost      │ Best For\n─────────────────────┼──────────────┼───────────┼─────────────\nCatalytic oxidation  │ 95-99%       │ $5K-15K   │ Large storage\nActivated carbon     │ 80-90%       │ $2-5/kg   │ Medium rooms\nKMnO₄ sachets        │ 60-80%       │ $0.10-0.50│ Small lots\nVentilation          │ 30-50%       │ Minimal   │ Low ethylene\n1-MCP (SmartFresh)   │ 99%+ inhibit │ $0.02/kg  │ Pre-storage" },
         { type: "video", caption: "Watch: AI Quality Grading Systems — How computer vision and hyperspectral imaging sort and grade produce at commercial scale.", url: "https://www.youtube.com/watch?v=PXjktKz9n3k" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Liu 2025 AI+IoT+Blockchain Food Traceability (106 cit.)",
+        url: "https://www.sciencedirect.com/science/article/abs/pii/S0924224425000615",
+        note: "Integration enhancing food traceability reliability.",
+        },
+        {
+        label: "Yin 2025 AI-Powered Food Safety (55 cit.)",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12154576/",
+        note: "AI with detection, IoT and blockchain for food authenticity.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What can hyperspectral imaging detect that RGB cameras cannot?", options: ["Size and shape of produce", "Internal quality attributes like browning, sugar content (Brix), and firmness without cutting the fruit", "Number of items per bin", "Packaging integrity"], answerIndex: 1 },
           { question: "How accurate is AI-based dynamic shelf life prediction when incorporating temperature history and ethylene data?", options: ["±1 week", "±1-2 days compared to static best-before dates", "±1 month", "±1 hour"], answerIndex: 1 },
@@ -92,6 +124,22 @@ export const extraCourse63: ExtraCourse = {
         { type: "note", tone: "info", text: "For perishable goods, forecast accuracy should be measured by WAPE (Weighted Absolute Percentage Error) rather than MAPE, because MAPE is distorted by low-volume items with small denominators. A WAPE of 15-20% is good for fresh produce; 25-30% is acceptable for highly seasonal items." },
         { type: "code", text: "DEMAND FORECASTING MODEL COMPARISON\n═══════════════════════════════════════════════════════\n\nModel          │ Min Data │ Accuracy │ Interpretable │ Best For\n───────────────┼──────────┼──────────┼───────────────┼──────────\nNaive/Seasonal │ 1 year   │ 25-35%   │ Yes           │ Stable items\nARIMA/SARIMA   │ 2 years  │ 18-25%   │ Yes           │ Univariate\nProphet        │ 1 year   │ 15-22%   │ Yes           │ Holiday effects\nLightGBM       │ 1 year   │ 12-18%   │ Yes (SHAP)    │ Rich features\nLSTM/GRU       │ 2 years  │ 12-20%   │ No            │ Long sequences\nTFT            │ 2 years  │ 10-16%   │ Yes (attn.)   │ Many covariates\n═══════════════════════════════════════════════════════\n  (WAPE values for fresh produce at store level)\n\nDEMAND SIGNAL IMPACT BY CATEGORY\n─────────────────────────────────\nSignal          │ Produce │ Dairy  │ Meat   │ Bread\n────────────────┼─────────┼────────┼────────┼───────\nHistorical base │ 40%     │ 60%    │ 50%    │ 55%\nWeather         │ 30%     │ 10%    │ 5%     │ 10%\nCalendar/holiday│ 10%     │ 15%    │ 25%    │ 15%\nPromotions      │ 10%     │ 10%    │ 10%    │ 10%\nExternal events │ 10%     │ 5%     │ 10%    │ 10%\n\nPERISHABLE INVENTORY RULES\n────────────────────────────\nShelf Life │ Safety Stock │ Reorder Point │ Markdown Start\n───────────┼──────────────┼────────────────┼───────────────\n3 days     │ 0.5 day avg  │ When stock < 1d│ 1 day before\n7 days     │ 1.5 day avg  │ When stock < 2d│ 2 days before\n14 days    │ 3 day avg    │ When stock < 3d│ 3 days before\n30+ days   │ 5 day avg    │ When stock < 5d│ 5 days before\n\nAUTOMATED REPLENISHMENT BENEFITS\n─────────────────────────────────\nMetric                  │ Before  │ After AI │ Improvement\n────────────────────────┼─────────┼──────────┼─────────────\nOut-of-stock rate       │ 8-12%   │ 3-6%     │ 50-60%\nFood waste (expired)    │ 10-15%  │ 5-8%     │ 40-50%\nManual ordering time    │ 4 hrs/day│ 30 min   │ 85-90%\nForecast accuracy (WAPE)│ 25-30%  │ 14-18%  │ 35-45%" },
         { type: "video", caption: "Watch: AI Demand Forecasting for Fresh Produce — Building models that account for perishability, weather, and seasonal patterns to reduce food waste.", url: "https://www.youtube.com/watch?v=EWDGy0bMCL0" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Concurrency AI Demand Planning Case Study",
+        url: "https://concurrency.com/case-study/ai-demand-planning-helped-agriculture-supply-chain-company-forecast-commodity-availability-reduce-carrying-costs-improve-supply-chain-efficiency/",
+        note: "LSTM deep neural networks for inventory optimization.",
+        },
+        {
+        label: "Ahamed AI-Driven Food Supply Chain ML",
+        url: "https://www.semanticscholar.org/paper/AI-Driven-Food-Supply-Chain-Management-with-Machine-Ahamed-P.Kanimozhi/a3aa5818be07592e58821b6a02443ba83a07a59f",
+        note: "RF, SVM, KNN and XGBoost for demand and inventory.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Which forecasting model is currently state-of-the-art for fresh produce demand prediction with many covariates?", options: ["Linear Regression", "Prophet", "Temporal Fusion Transformer (TFT)—handles 100+ covariates with attention-based interpretability", "Naive seasonal model"], answerIndex: 2 },
           { question: "How much can automated AI replenishment reduce out-of-stock events for fresh produce?", options: ["5-10%", "10-20%", "30-50%", "70-90%"], answerIndex: 2 },
@@ -118,6 +166,22 @@ export const extraCourse63: ExtraCourse = {
         { type: "note", tone: "info", text: "The single most impactful logistics optimization is load consolidation. A refrigerated truck running at 65% capacity uses the same fuel as one at 95% capacity. Consolidating loads across three trucks into two saves 33% in fuel, emissions, and driver costs while delivering the same total volume." },
         { type: "code", text: "PERISHABLE LOGISTICS OPTIMIZATION\n═══════════════════════════════════════════════════════\n\nROUTING OPTIMIZATION\n────────────────────\nMetric              │ Manual │ AI-Optimized │ Savings\n────────────────────┼────────┼──────────────┼─────────\nFuel consumption     │ 100%   │ 80-90%       │ 10-20%\nDelivery time        │ 100%   │ 75-85%       │ 15-25%\nCold chain breaks    │ 100%   │ 60-70%       │ 30-40%\nOn-time delivery     │ 80%    │ 95%+         │ 15-20%\n\nLOAD OPTIMIZATION\n──────────────────\nTruck Type       │ Manual Load │ AI Load │ Extra Capacity\n─────────────────┼─────────────┼─────────┼───────────────\n20ft reefer      │ 65-70%      │ 85-92%  │ +20-25%\n40ft reefer      │ 70-75%      │ 88-95%  │ +15-20%\nMulti-temp truck │ 55-60%      │ 78-85%  │ +20-25%\n\nCOLD CHAIN MONITORING THRESHOLDS\n─────────────────────────────────\nAlert Level   │ Condition              │ Response\n──────────────┼────────────────────────┼─────────────\nInfo          │ ±1°C from target       │ Log only\nWarning       │ ±2°C for >15 min       │ Notify driver\nCritical      │ ±3°C for >5 min        │ Immediate fix\nEmergency     │ ±5°C or door open >10m │ Stop & inspect\n\nCOST BREAKDOWN (100-MILE REFRIGERATED DELIVERY)\n─────────────────────────────────────────────────\nComponent         │ Cost    │ AI Savings │ New Cost\n──────────────────┼─────────┼────────────┼──────────\nFuel              │ $120    │ 15%        │ $102\nDriver            │ $250    │ 10%        │ $225\nVehicle/depreciat.│ $180    │ 5%         │ $171\nCold chain energy │ $60     │ 20%        │ $48\nFood waste (spoil)│ $80     │ 50%        │ $40\nTotal             │ $690    │            │ $586\nNet savings per delivery: $104 (15%)" },
         { type: "video", caption: "Watch: AI Logistics for Perishables — Optimizing cold chain transportation from farm to retail with real-time monitoring and smart routing.", url: "https://www.youtube.com/watch?v=6NX7k5H2Ong" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "ReFED Three Ways AI Reduces Food Waste",
+        url: "https://refed.org/articles/three-ways-ai-is-driving-reductions-in-food-loss-and-waste/",
+        note: "Winnow AI tracking, shelf-life prediction, smarter ordering.",
+        },
+        {
+        label: "Ever.AG Data Science for Food Waste",
+        url: "https://ever.ag/blog/harnessing-the-power-of-data-science-to-combat-food-waste",
+        note: "Data science platform for waste reduction.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What percentage of total food logistics cost does last-mile delivery typically account for?", options: ["5-10%", "15-25%", "40-50%", "70-80%"], answerIndex: 2 },
           { question: "How much can AI load optimization improve truck volume utilization compared to manual loading?", options: ["From 50% to 60%", "From 65-75% to 85-95%—effectively eliminating one in every four trucks", "From 90% to 100%", "No improvement possible"], answerIndex: 1 },
@@ -144,6 +208,22 @@ export const extraCourse63: ExtraCourse = {
         { type: "note", tone: "warn", text: "Blockchain traceability is only as reliable as the data entered at each node. 'Garbage in, garbage out' applies—blockchain ensures data immutability but not data accuracy. The most critical investment is at the farm gate and processing facility: accurate, automated data capture (IoT sensors, not manual entry) is essential for trustworthy traceability." },
         { type: "code", text: "FOOD SAFETY & TRACEABILITY SYSTEM ARCHITECTURE\n═══════════════════════════════════════════════════════\n\nBLOCKCHAIN TRACEABILITY DATA MODEL\n───────────────────────────────────\nEvent           │ Data Captured            │ Verification\n────────────────┼─────────────────────────┼─────────────\nFarm harvest    │ GPS, date, handler ID,   │ IoT sensors\n                │ variety, field conditions│\nProcessing      │ Wash params, test results│ Automated\n                │ facility ID, batch #     │ lab integration\nTransport       │ Temp log (15-min),       │ IoT gateway\n                │ door events, route GPS   │\nRetail receipt  │ Time, temp, condition    │ RFID scan\n                │ shelf placement          │\nConsumer sale   │ Date, dynamic shelf life │ POS + e-label\n\nRECALL PRECISION COMPARISON\n────────────────────────────\nMethod                │ Scope    │ Time    │ Cost\n──────────────────────┼──────────┼─────────┼──────────\nTraditional (no trace)│ All brand│ Weeks   │ $10-100M\nBatch-level trace     │ 1 batch  │ Days    │ $1-10M\nBlockchain + AI trace │ Specific │ Hours   │ $100K-1M\n  lots/pathways       │ lots     │         │\n\nPATHOGEN GROWTH MODELS\n────────────────────────\nPathogen    │ Min Temp │ Optimal  │ Doubling │ Key Risk\n────────────┼──────────┼──────────┼──────────┼──────────\nSalmonella  │ 6°C      │ 37°C     │ 20 min   │ Poultry\nE. coli O157│ 7°C      │ 37°C     │ 20 min   │ Leafy greens\nListeria    │ -0.4°C   │ 37°C     │ 60 min   │ Soft cheese\nClostridium │ 10°C     │ 37°C     │ 30 min   │ Vacuum-packed\n─────────────────────────────────────────────────────\n(At optimal temperature, 1 bacterium → 1 billion in 10 hrs)\n\nHACCP AUTOMATION WORKFLOW\n──────────────────────────\n1. Hazard identification → AI scans new products/ingredients\n2. Critical control points → IoT monitors continuously\n3. Monitoring procedures → Automated sensor readings\n4. Corrective actions → AI recommends + alerts when CCP exceeded\n5. Verification → AI cross-checks records vs. standards\n6. Record-keeping → Auto-generated compliance documentation" },
         { type: "video", caption: "Watch: Blockchain + AI Food Safety — From farm to fork traceability and predictive contamination prevention systems.", url: "https://www.youtube.com/watch?v=YLTZBnAUGGA" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Ellahi 2023 Blockchain Food Traceability (292 cit.)",
+        url: "https://www.mdpi.com/2304-8158/12/16/3026",
+        note: "IoT layer with RFID and sensors for traceability data.",
+        },
+        {
+        label: "TracEx Blockchain Food Traceability",
+        url: "https://tracextech.com/blockchain-for-food-traceability/",
+        note: "Immutable records for food safety and transparency.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How does blockchain + AI improve food safety recalls compared to traditional methods?", options: ["It prevents all contamination events", "Reduces recall tracing from weeks to hours by providing immutable records, and narrows recall scope by 40-70% through precise lot/pathway identification", "Eliminates the need for any recalls", "Only works for organic food products"], answerIndex: 1 },
           { question: "What does HACCP stand for?", options: ["Hazard Analysis Critical Control Points—a systematic preventive approach to food safety", "Health and Crop Control Protocol", "Harvest Assessment and Certification Program", "High Accuracy Crop Classification Process"], answerIndex: 0 },
@@ -170,6 +250,22 @@ export const extraCourse63: ExtraCourse = {
         { type: "note", tone: "info", text: "The most cost-effective food waste intervention is dynamic pricing—it generates positive ROI from day one through increased revenue on discounted items plus reduced waste disposal costs. A typical supermarket spends $50-100K/year on waste disposal; AI markdown systems reduce this by 30-40% while generating additional revenue from otherwise-wasted product." },
         { type: "code", text: "AI FOOD WASTE REDUCTION STRATEGIES\n═══════════════════════════════════════════════════════\n\nDYNAMIC PRICING MODEL\n─────────────────────\nShelf Life │ Discount │ Expected Sales │ Revenue Capture\n───────────┼──────────┼─────────────────┼─────────────────\n100-50%    │ 0%       │ 70-80%          │ Full price\n50-30%     │ 10-25%   │ 80-90%          │ 75-90% of full\n30-20%     │ 25-40%   │ 85-95%          │ 60-75% of full\n20-0%      │ 50-90%   │ 90-100%         │ 10-50% of full\n\nWASTE REDUCTION IMPACT BY INTERVENTION\n───────────────────────────────────────\nIntervention          │ Waste Red. │ ROI   │ Implementation\n──────────────────────┼────────────┼───────┼───────────────\nDynamic pricing       │ 30-40%     │ +$50K │ 3-6 months\nSurplus redistribution│ 10-20%     │ +$20K │ 1-3 months\nSmart packaging       │ 15-25%     │ -$5K  │ 6-12 months\nUgly produce channel  │ 15-25%     │ +$10K │ 3-6 months\nWaste analytics       │ 15-25%     │ +$30K │ 1-2 months\n\nANNUAL WASTE SAVINGS (SUPERMARKET)\n───────────────────────────────────\nMetric                │ Before AI │ After AI\n──────────────────────┼───────────┼──────────\nWaste (% of sales)    │ 8-12%     │ 4-7%\nDisposal costs        │ $80K/yr   │ $45K/yr\nRevenue from markdowns│ $20K/yr   │ $85K/yr\nDonation tax benefit  │ $5K/yr    │ $25K/yr\nNet improvement        │           │ +$35-55K\n\nIMPACT IF FULLY ADOPTED GLOBALLY\n──────────────────────────────────\n• Prevent 1.3 billion tons of food waste/year\n• Save $600 billion in economic value\n• Feed 2 billion people\n• Reduce food-related GHG by 20% (880 Mt CO₂e)\n• Free up 1.4 billion hectares of farmland" },
         { type: "video", caption: "Watch: AI Solutions for Food Waste — Dynamic pricing, surplus redistribution, and smart packaging technologies reducing waste across the supply chain.", url: "https://www.youtube.com/watch?v=skFJkB8n_C0" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "SupplyChainBrain Three Ways AI Reduces Food Waste",
+        url: "https://www.supplychainbrain.com/articles/43959-three-ways-that-ai-can-help-to-reduce-food-waste",
+        note: "Smarter ordering, shelf-life and dynamic routing.",
+        },
+        {
+        label: "TraxTech Prevents $250B Food Waste",
+        url: "https://www.traxtech.com/ai-in-supply-chain/predictive-intelligence-prevents-250b-in-annual-food-waste",
+        note: "AI for measurable waste reduction in food manufacturing.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How much can AI-powered dynamic pricing reduce retail food waste?", options: ["5-10%", "15-20%", "30-40% while maintaining 85-90% of full-price revenue through optimized pricing curves", "60-70%"], answerIndex: 2 },
           { question: "What is the global economic value of food that could be saved with full adoption of AI waste solutions?", options: ["$50 billion", "$150 billion", "$600 billion", "$1 trillion"], answerIndex: 2 },

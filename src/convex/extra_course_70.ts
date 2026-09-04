@@ -40,6 +40,22 @@ export const extraCourse70: ExtraCourse = {
         { type: "code", text: "MUSHROOM SPECIES COMPARISON\n\nSpecies      │ Temp (C) │ Cycle   │ BE%   │ Price/lb │ Difficulty\n─────────────┼──────────┼─────────┼───────┼──────────┼───────────\nOyster       │ 18-24    │ 14-21d  │ 25-35 │ $8-15    │ Beginner\nShiitake     │ 12-20    │ 45-90d  │ 65-75 │ $12-20   │ Intermediate\nLions Mane   │ 18-22    │ 21-35d  │ 30-45 │ $15-25   │ Intermediate\nReishi       │ 25-30    │ 60-90d  │ 15-25 │ $20-40d  │ Advanced\nWine Cap     │ 15-25    │ 60-90d  │ 20-30 │ $10-18   │ Beginner\n\nBIOLOGICAL EFFICIENCY CALCULATION\n─────────────────────────────────\nBE = (Fresh mushroom weight / Dry substrate weight) x 100\n\nExample: 10 lb dry straw block yields 3.2 lb oyster mushrooms\nBE = (3.2 / 10) x 100 = 32% (good for oysters)\n\nBenchmark Ranges:\n  Oyster:   25-35% (excellent >40%)\n  Shiitake:  65-75% (excellent >80%)\n  Lions Mane: 30-45% (excellent >50%)\n  Reishi:   15-25% (excellent >30%)" },
         { type: "video", caption: "Introduction and overview.", url: "https://www.youtube.com/watch?v=0N8hZBa0vGo" },
         { type: "video", caption: "Watch: Mushroom Farming Basics -- The lifecycle and why fungi are the future of sustainable protein.", url: "https://www.youtube.com/watch?v=pxLmIz8PVw8" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Gea 2021 Fungal Disease Control in Mushrooms (111 cit.)",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8000694/",
+        note: "Hygiene procedures during substrate transport and production.",
+        },
+        {
+        label: "NCAT Mushroom Cultivation",
+        url: "https://www.ncat.org/publication/mushroom-cultivation/",
+        note: "Life cycle, environment control and contamination response.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why are fungi classified differently from plants in agriculture?", options: ["They grow faster than plants", "They lack chlorophyll and cannot photosynthesize -- they absorb nutrients by externally digesting organic matter with secreted enzymes", "They are smaller than plants", "They grow only indoors"], answerIndex: 1 },
           { question: "What does a Biological Efficiency (BE) of 32% mean for oyster mushroom cultivation?", options: ["32% of the mushrooms survived", "The mushrooms yielded 32% of the dry substrate weight as fresh fruiting bodies -- a solid benchmark for oyster species", "32% of spores germinated", "The farm operated at 32% capacity"], answerIndex: 1 },
@@ -66,6 +82,22 @@ export const extraCourse70: ExtraCourse = {
         { type: "note", tone: "warn", text: "Never use recycled coffee grounds from cafes unless you can verify they have not sat out for more than 24 hours. Coffee grounds become a bacterial breeding ground within hours of brewing. Bacterial contamination (sour rot) is the #1 cause of spawn failure with coffee substrates. If sourcing from cafes, collect within 2 hours of brewing and use immediately." },
         { type: "code", text: "SUBSTRATE FORMULATION GUIDE\n\nSTRAW (Oyster Mushrooms)\n─────────────────────────\nChop to 2-4 inch pieces\nPasteurize: 65C water bath for 1 hour\nOR Cold-chem: 2% hydrated lime, 18-24 hours\nDrain to 60-65% moisture (squeeze test: 1-2 drops)\nInoculate at 5-8% spawn by weight\n\nHARDCODED SAWDUST + BRAN (Shiitake/Lion's Mane)\n──────────────────────────────────────────────────\nRatio: 80% hardwood sawdust + 20% wheat bran\nMoisture: 60-65% (squeeze test)\nSterilize: 121C, 15 PSI, 90-120 minutes\nInoculate at 10-15% spawn by weight\n\nMOISTURE SQUEEZE TEST\n──────────────────────\nGrab handful of substrate, squeeze firmly:\n  No water drops = too dry (add water)\n  1-2 drops = perfect (60-65% moisture)\n  Stream of water = too wet (add dry material)\n\nSPAWN RATE ECONOMICS\n─────────────────────\nSubstrate Type      │ Spawn Rate │ Colonization │ Risk\n────────────────────┼────────────┼──────────────┼──────\nPasteurized straw   │ 5-8%       │ 10-14 days   │ Low\nSupplemented sawdust│ 10-15%     │ 14-21 days   │ Medium\nLogs (plug spawn)   │ 20-30%     │ 6-12 months  │ Low\n\nCOST COMPARISON (per 5 lb spawn bag)\n──────────────────────────────────────\nPurchase commercial:  $8-15\nDIY grain spawn:      $0.50-1.00\nDIY sawdust spawn:    $0.30-0.75\nSavings at scale:     85-95%" },
         { type: "video", caption: "Hands-on demonstration.", url: "https://www.youtube.com/watch?v=BkV1HjY2NPg" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Penn State Mushroom Spawn Preparation",
+        url: "https://plantpath.psu.edu/about/facilities/mushroom/cultures-spawn/spawn-preparation",
+        note: "Mycelium-to-grain spawn scale-up process.",
+        },
+        {
+        label: "NCAT Mushroom Cultivation (substrate)",
+        url: "https://www.ncat.org/publication/mushroom-cultivation/",
+        note: "Substrate preparation and growing media options.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why must supplemented substrates (containing wheat bran or soy) be sterilized rather than pasteurized?", options: ["Sterilization is cheaper", "The extra nutrients make contamination far more likely, so the substrate must be completely sterile before inoculation", "Pasteurization damages supplemented substrates", "Sterilization produces better flavor"], answerIndex: 1 },
           { question: "What does the moisture squeeze test indicate when 1-2 drops of water are released?", options: ["The substrate is too wet", "The substrate is at ideal moisture content (60-65%)", "The substrate is too dry", "The test is inconclusive"], answerIndex: 1 },
@@ -92,6 +124,22 @@ export const extraCourse70: ExtraCourse = {
         { type: "note", tone: "info", text: "The single most impactful investment in a mushroom growing room is CO2 monitoring. A $50 CO2 meter reveals the invisible enemy: when CO2 exceeds 800-1,000 ppm, mushrooms produce long stems with tiny caps (trying to reach fresh air). Adding a simple exhaust fan on a timer that exchanges room air every 2-3 hours typically increases yields 15-25% and dramatically improves cap quality." },
         { type: "code", text: "HARVEST TIMING GUIDE\n\nSpecies      │ Harvest When              │ Too Early            │ Too Late\n─────────────┼──────────────────────────┼──────────────────────┼──────────────────\nOyster       │ 70-90% cap opened        │ Underweight, tiny    │ Edges curl up,\n             │                           │                      │ spore drop\nShiitake     │ Veil cracking, 80% open  │ Tight cap, poor      │ Flat cap,\n             │                           │ expansion            │ spore cloud\nLions Mane   │ Spines 1-2 cm, white     │ Small nub, no spines │ Yellow/brown\n             │                           │                      │ tips\nReishi       │ White growing edge gone, │ Thin, white edges    │ May still be\n             │ full reddish-brown       │                      │ growing (OK)\n\nFLUSH YIELD DISTRIBUTION\n─────────────────────────\nFlush 1:  40-50% of total yield\nFlush 2:  25-30% of total yield\nFlush 3:  15-20% of total yield\nFlush 4:   5-10% of total yield\n\nPost-Flush Protocol:\n  1. Let substrate rest 7-10 days\n  2. Rehydrate: soak 12-24 hrs (oyster)\n             OR mist heavily (shiitake logs)\n  3. Return to fruiting conditions\n  4. Expect 20-30% less yield per flush\n\nPOST-HARVEST COOLING IMPACT\n────────────────────────────\nTemperature │ Respiration Rate │ Shelf Life\n────────────┼──────────────────┼───────────\nRoom temp   │ 100% (baseline)  │ 1-2 days\n10C         │ 40%              │ 3-5 days\n4C          │ 20%              │ 5-10 days\n0C (crisp)  │ 10%              │ 7-14 days\n\nAlways cool within 30 minutes of harvest" },
         { type: "video", caption: "Advanced techniques.", url: "https://www.youtube.com/watch?v=NEFGxu2sVYc" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "UC Davis Postharvest Mushroom Facts",
+        url: "https://postharvest.ucdavis.edu/produce-facts-sheets/mushroom",
+        note: "Optimal 1.5C storage and 5-7 day shelf life.",
+        },
+        {
+        label: "PMC Fresh Mushroom Preservation",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8465629/",
+        note: "Handling, cooling and packaging for quality extension.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What are the four critical triggers that initiate mushroom fruiting from colonized mycelium?", options: ["Water, fertilizer, heat, and darkness", "Fresh air exchange, temperature drop, high humidity, and indirect light", "Sunlight, wind, rain, and soil", "CO2 increase, darkness, dryness, and cold"], answerIndex: 1 },
           { question: "Why must mushrooms be cooled within 30 minutes of harvest?", options: ["To prevent color fading", "They continue respiring post-harvest; cooling to 4C reduces respiration rate by 80%, extending shelf life from 1-2 days to 5-10 days", "To make them heavier for sale", "Cooling is optional for mushrooms"], answerIndex: 1 },
@@ -118,6 +166,22 @@ export const extraCourse70: ExtraCourse = {
         { type: "note", tone: "warn", text: "If contamination rate exceeds 15% across multiple production cycles, the problem is systemic -- likely pasteurization/sterilization failure, contaminated spawn, or poor inoculation hygiene. Stop production and conduct a full facility audit before wasting more substrate. Document every batch's pasteurization time, temperature, and outcome to identify the root cause." },
         { type: "code", text: "CONTAMINATION IDENTIFICATION & RESPONSE\n\nContaminant       │ Appearance             │ Speed    │ Action\n──────────────────┼────────────────────────┼──────────┼──────────────────\nGreen mold        │ Bright green spots,    │ Very     │ Bag, remove,\n(Trichoderma)     │ white border, powdery  │ fast     │ bleach surfaces\n\nBlack pin mold   │ Tiny black spheres,    │ Medium   │ Bag, remove,\n(Aspergillus)     │ looks like mushroom pins│         │ HEPA filter\n\nBacterial blotch  │ Brown slimy lesions,   │ Slow     │ Remove affected\n(Pseudomonas)     │ foul smell             │          │ mushrooms, dry out\n\nCobweb mold       │ Thin white/gray threads│ Fast     │ Remove block,\n(Dactylium)       │ growing over pins      │          │ increase FAE\n\nDEFENSE-IN-LAYER CHECKLIST\n───────────────────────────\n[ ] Spawn tested on agar (contamination-free)\n[ ] Pasteurization at 65C for 1 hour (verified)\n[ ] Sterilization at 121C for 90 min (supplemented)\n[ ] Inoculation in clean environment (SAB or flow hood)\n[ ] Humidity 85-95% (hygrometer verified)\n[ ] Air exchange every 2-3 hours (CO2 <800 ppm)\n[ ] Sanitation: bleach between all production cycles\n[ ] No food/drink in growing areas\n[ ] Workers wear gloves, hairnets, face masks\n\nPEST MANAGEMENT (NO CHEMICALS)\n───────────────────────────────\nPest               │ Prevention              │ Control\n───────────────────┼─────────────────────────┼─────────────────\nFungus gnats        │ 1mm mesh screens, door   │ Bti mosquito dunks\n                   │ sweeps, sticky traps     │ in irrigation water\n\nPhorid flies       │ Screen all openings, no  │ Sticky traps,\n                   │ spent substrate nearby   │ dry periods\n\nMites               │ Cleanliness, no organic  │ Remove affected\n                   │ debris                   │ blocks" },
         { type: "video", caption: "Tools and equipment.", url: "https://www.youtube.com/watch?v=KkED3kFPvTc" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Penn State IPM in Mushroom Production",
+        url: "https://extension.psu.edu/ipm-in-mushroom-production-exclusion-techniques-for-pest-control/",
+        note: "Exclusion techniques preventing pest organisms.",
+        },
+        {
+        label: "Gea 2021 Fungal Disease Control",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8000694/",
+        note: "Complex hygiene procedures for disease outbreak prevention.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why is prevention more effective than treatment for mushroom contamination?", options: ["Treatment chemicals are expensive", "Once contamination establishes in a fruiting room, spores spread through air handling to infect everything -- prevention avoids losses entirely while treatment is rarely complete", "Contamination cannot be treated at all", "Prevention is less effective but cheaper"], answerIndex: 1 },
           { question: "What does a sour smell in colonized substrate indicate?", options: ["Healthy mycelium growth", "Substrate is too wet, pasteurization was insufficient, or bacterial contamination has established", "The mushrooms are about to fruit", "The temperature is too high"], answerIndex: 1 },
@@ -144,6 +208,22 @@ export const extraCourse70: ExtraCourse = {
         { type: "note", tone: "info", text: "The cheapest automation investment with the highest ROI is a $30 CO2 meter with a $40 exhaust fan on a timer. Monitoring CO2 for one week reveals invisible environmental problems that directly suppress yield. Many growers discover their CO2 levels are 2-3x higher than they assumed, and simply adding timed ventilation increases yields 15-25% with zero additional substrate cost." },
         { type: "code", text: "GROWING ROOM ENVIRONMENT SPECIFICATIONS\n\nOPTIMAL RANGES BY SPECIES\n──────────────────────────\nSpecies      │ Temp (C) │ RH (%)  │ CO2 (ppm) │ Light (lux)\n─────────────┼──────────┼─────────┼───────────┼────────────\nOyster       │ 15-21    │ 85-95   │ <800      │ 500-1,000\nShiitake     │ 12-18    │ 80-90   │ <1,000    │ 500-1,000\nLions Mane   │ 18-22    │ 85-95   │ <800      │ 500-1,000\nReishi       │ 25-30    │ 85-95   │ >1,000*   │ 500-1,000\n*Reishi tolerates high CO2, prefers warm temps\n\nAUTOMATION LEVELS\n─────────────────\nLevel │ Equipment              │ Cost     │ Labor\n──────┼────────────────────────┼──────────┼──────────────\n0     │ Manual misting, doors  │ $0       │ 60+ min/day\n1     │ Timers (mist, FAE, LED)│ $100-200 │ 15 min/day\n2     │ Sensor controllers     │ $300-800 │ 5 min/day\n3     │ IoT integrated system  │ $1-3K    │ 2 min/day\n\nROI OF AUTOMATION (100-block operation)\n──────────────────────────────────────────\nImprovement         │ Without │ With Lvl 2 │ Delta\n────────────────────┼─────────┼────────────┼──────\nContamination rate  │ 20%     │ 8%         │ -12%\nYield per block     │ 1.5 lb  │ 2.0 lb     │ +33%\nLabor (hours/week)  │ 14 hrs  │ 3.5 hrs    │ -75%\nAnnual labor cost   │ $7,280  │ $1,820     │ -$5,460\nAnnual yield revenue│ $18,000 │ $24,000    │ +$6,000\nTotal annual benefit│         │            │ +$11,460\nPayback on Lvl 2    │         │            │ 3-6 months" },
         { type: "video", caption: "Practical field application.", url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Agritecture Mushroom Farming Climate Control",
+        url: "https://www.agritecture.com/blog/mushroom-farming-thrives-with-advanced-climate-control",
+        note: "Advanced climate control boosting yields and quality.",
+        },
+        {
+        label: "Badoni 2025 Metamorphosis of Mushroom Production",
+        url: "https://link.springer.com/article/10.1007/s42452-025-07517-w",
+        note: "Vertical farming techniques through automated control systems.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why is CO2 monitoring considered the highest-ROI investment for a mushroom growing room?", options: ["CO2 sensors are very expensive so they must provide value", "High CO2 causes elongated stems and tiny caps; a $30 meter + $40 fan reveals invisible problems that suppress yield 15-25%", "CO2 monitoring prevents all contamination", "It is required by law for food production"], answerIndex: 1 },
           { question: "What humidity range should most gourmet mushroom fruiting rooms maintain?", options: ["50-60%", "65-75%", "85-90% RH -- below 80% pins abort, above 95% bacteria grow on wet surfaces", "98-100%"], answerIndex: 2 },
@@ -169,6 +249,22 @@ export const extraCourse70: ExtraCourse = {
         { type: "note", tone: "info", text: "The highest-margin product in mushroom farming is not fresh mushrooms -- it is lion's mane extract. Lion's mane tincture sells for $20-40 per 2 oz bottle, requires only $2-4 in raw material, and has 18+ months shelf life. Combined with emerging research on nerve growth factor (NGF) stimulation, lion's mane extract is the fastest-growing segment of the medicinal mushroom market. Consider starting here if targeting health-conscious consumers." },
         { type: "code", text: "MUSHROOM BUSINESS MODEL COMPARISON\n\nModel              │ Startup  │ Monthly Rev │ Margin │ Difficulty\n───────────────────┼──────────┼─────────────┼────────┼───────────\nFarmers market     │ $0-500   │ $2-8K       │ 50-60% │ Easy\nRestaurant supply  │ $500-2K  │ $4-20K      │ 40-55% │ Medium\nGrow kit e-comm    │ $2-5K    │ $2-10K      │ 55-70% │ Medium\nValue-added goods  │ $5-15K   │ $3-15K      │ 60-80% │ Medium\nCommercial farm    │ $15-50K  │ $10-50K     │ 35-50% │ Hard\n\nVALUE ADDITION PRICE LADDER\n────────────────────────────\nProduct          │ Price/lb equiv │ Margin  │ Shelf Life\n─────────────────┼────────────────┼─────────┼────────────\nFresh graded     │ $8-25          │ 50-60%  │ 3-7 days\nDried whole      │ $40-60         │ 65-75%  │ 1-2 years\nPowdered blend   │ $80-120        │ 70-80%  │ 1-2 years\nExtract/tincture │ $200-400       │ 75-85%  │ 3+ years\nCapsules         │ $300-600       │ 80-90%  │ 2+ years\nGrow kit         │ $25-45/kit     │ 55-70%  │ N/A (ship)\n\nFINANCIAL PROJECTION (200 blocks/week)\n────────────────────────────────────────\nRevenue:\n  Fresh sales (60%):     $8,000-12,000/mo\n  Dried/powdered (25%):  $3,000-5,000/mo\n  Grow kits (15%):       $2,000-3,000/mo\n  Total monthly:         $13,000-20,000\n\nCosts:\n  Substrate + spawn:      $1,200-2,000/mo\n  Utilities:              $400-600/mo\n  Packaging:              $300-500/mo\n  Labor (part-time):      $800-1,500/mo\n  Total monthly:          $2,700-4,600/mo\n\n  Monthly profit:         $8,000-15,000\n  Annual net:             $96,000-180,000\n  Break-even:             3-6 months\n  3-year ROI:             200-400%" },
         { type: "video", caption: "Troubleshooting and tips.", url: "https://www.youtube.com/watch?v=pqVMBWhb2dY" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "NCAT Mushroom Cultivation (business)",
+        url: "https://www.ncat.org/publication/mushroom-cultivation/",
+        note: "Market strategy and value addition for mushroom products.",
+        },
+        {
+        label: "Mushroom Media Online Economics",
+        url: "https://mushroommediaonline.com/economics-of-mushroom-farming/",
+        note: "Revenue streams, marketing channels and profitability.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why is value-added processing more profitable than selling fresh mushrooms?", options: ["Processing is free", "Dried mushrooms sell for 5-10x fresh price per pound with shelf life of years instead of days, enabling sales during gluts and into distant markets", "Fresh mushrooms are always in demand", "Value-added products are easier to grow"], answerIndex: 1 },
           { question: "What makes lion's mane extract the highest-margin mushroom product?", options: ["It is the cheapest to produce", "It sells for $20-40 per 2 oz bottle with $2-4 raw material cost, 18+ months shelf life, and growing demand from NGF research", "It is the most popular species", "Extracts require no equipment"], answerIndex: 1 },

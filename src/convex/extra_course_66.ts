@@ -39,6 +39,22 @@ export const extraCourse66: ExtraCourse = {
         { type: "paragraph", text: "Adaptation vs. Mitigation: Adaptation = adjusting farming to survive changed conditions (this course). Mitigation = reducing agriculture's greenhouse gas emissions (cover crops, reduced tillage, efficient inputs). Both are essential." },
         { type: "paragraph", text: "AI's Role: (1) Predict climate impacts at field scale, (2) Recommend adaptation strategies, (3) Optimize water and input use under stress, (4) Model crop-climate interactions, (5) Support climate-smart agriculture decision-making." },
         { type: "video", caption: "Watch: Agriculture in a Changing Climate -- Understanding how climate change affects crops and why AI-powered adaptation is essential for food security.", url: "https://www.youtube.com/watch?v=qBZG3leMZMY" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Adikari 2021 AI Flood/Drought Forecasting (163 cit.)",
+        url: "https://www.sciencedirect.com/science/article/abs/pii/S1364815221001791",
+        note: "Three AI approaches compared for flood and drought prediction.",
+        },
+        {
+        label: "Climate Smart Farming Tools",
+        url: "http://climatesmartfarming.org/",
+        note: "Growing Degree Days and climatological context for farming.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "By how much does each 1 degree C temperature increase reduce wheat yields?", options: ["1-2%", "3-4%", "6%", "10-15%"], answerIndex: 2 },
           { question: "What is the difference between climate adaptation and mitigation?", options: ["They are the same thing", "Adaptation adjusts farming to survive changes; mitigation reduces greenhouse gas emissions", "Mitigation is more important", "Adaptation only applies to animals"], answerIndex: 1 }
@@ -62,6 +78,22 @@ export const extraCourse66: ExtraCourse = {
         { type: "paragraph", text: "Seasonal Forecasting: Extended outlooks (1-6 months) using climate models, ocean temperatures (ENSO, IOD), and ML pattern recognition. Seasonal forecasts guide: crop selection, planting timing, water allocation, and input purchasing decisions months in advance." },
         { type: "paragraph", text: "Frost Prediction: AI models combining temperature, humidity, wind, cloud cover, and terrain data predict frost probability at field level. Alert systems with 6-12 hour lead time enable protective measures: irrigation, covers, smudge pots, wind machines." },
         { type: "video", caption: "Watch: AI Weather for Farms -- How machine learning weather models provide field-scale forecasts that guide critical farming decisions.", url: "https://www.youtube.com/watch?v=PXjktKz9n3k" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "UChicago AI Weather for Farmers",
+        url: "https://innovationcommission.uchicago.edu/entities/weather/",
+        note: "AI revolution in weather forecasting for agriculture.",
+        },
+        {
+        label: "The Conversation AI Weather Forecasting",
+        url: "https://theconversation.com/ai-is-transforming-weather-forecasting-and-that-could-be-a-game-changer-for-farmers-around-the-world-263030",
+        note: "AI impacts on planting, fertilizer and farm decisions.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How much faster are AI weather models compared to traditional numerical weather prediction?", options: ["2x faster", "5x faster", "10x faster", "100x faster"], answerIndex: 2 },
           { question: "Why is downscaling important for agricultural weather forecasting?", options: ["It makes forecasts cheaper", "Global models have 10-25km resolution, but farming decisions need field-level (1km or less) resolution", "It's required by regulation", "It only works for rain forecasts"], answerIndex: 1 }
@@ -85,6 +117,22 @@ export const extraCourse66: ExtraCourse = {
         { type: "paragraph", text: "Deficit Irrigation Strategy: During drought, AI optimizes limited water allocation: prioritize highest-value crops, target critical growth stages, schedule irrigation for minimum evaporation loss (night/early morning), and implement regulated deficit irrigation." },
         { type: "paragraph", text: "Water Banking: AI identifies opportunities for underground water storage during wet periods (managed aquifer recharge) and optimal extraction timing during dry periods. Models balance current needs with long-term aquifer sustainability." },
         { type: "video", caption: "Watch: AI Drought Management -- Predicting, preparing for, and managing drought conditions with AI-powered water optimization.", url: "https://www.youtube.com/watch?v=BHofwN6lrFM" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Adikari 2021 AI Drought Prediction",
+        url: "https://www.sciencedirect.com/science/article/abs/pii/S1364815221001791",
+        note: "Fluvial flood and drought prediction using AI.",
+        },
+        {
+        label: "Salient Predictions AI for Agriculture",
+        url: "https://www.salientpredictions.com/blog/embracing-ai-powered-predictive-technologies-for-agriculture-in-an-era-of-volatile-weather",
+        note: "ML for seasonal drought prediction.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What lead time can AI drought early warning systems provide?", options: ["1-2 days", "1-2 weeks", "2-6 months", "1-2 years"], answerIndex: 2 },
           { question: "When is the optimal time to irrigate during drought conditions to minimize water loss?", options: ["Midday", "Afternoon", "Night or early morning", "Evening"], answerIndex: 2 }
@@ -108,6 +156,22 @@ export const extraCourse66: ExtraCourse = {
         { type: "paragraph", text: "Post-Flood Recovery: AI assesses crop damage from satellite imagery (NDVI drop analysis), recommends salvage operations (emergency harvesting, replanting), estimates economic losses for insurance, and plans soil recovery (compaction remediation, nutrient replenishment)." },
         { type: "paragraph", text: "Climate-Smart Drainage: AI optimizes drainage system design for changing precipitation patterns. Models balance drainage speed (flood prevention) with water retention (drought buffer). Controlled drainage structures adjust outlet levels based on AI recommendations." },
         { type: "video", caption: "Watch: AI Flood Management -- Predicting agricultural flood risk, modeling inundation, and implementing flood-resilient farming practices.", url: "https://www.youtube.com/watch?v=6NX7k5H2Ong" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Adikari 2021 AI Flood Assessment",
+        url: "https://www.sciencedirect.com/science/article/abs/pii/S1364815221001791",
+        note: "Three AI approaches for fluvial flood forecasting.",
+        },
+        {
+        label: "UChicago AI Weather Risk Management",
+        url: "https://innovationcommission.uchicago.edu/entities/weather/",
+        note: "Empowering farmers to prepare for weather risks.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the Sub1 rice variety?", options: ["A fast-growing variety", "A flood-tolerant variety that survives 2 weeks submerged", "An organic variety", "A cold-tolerant variety"], answerIndex: 1 },
           { question: "How do AI flood models achieve prediction accuracy?", options: ["By tracking individual raindrops", "By combining rainfall forecasts, terrain analysis, soil saturation, and river levels with ML algorithms", "By counting clouds", "By measuring wind speed only"], answerIndex: 1 }
@@ -131,6 +195,22 @@ export const extraCourse66: ExtraCourse = {
         { type: "paragraph", text: "Livestock Heat Stress: Temperature-Humidity Index (THI) above 72 causes stress in dairy cattle. AI monitors barn conditions, recommends ventilation adjustments, and triggers cooling systems (fans, misters). Reduces heat-related mortality and maintains milk production." },
         { type: "paragraph", text: "Night Temperature Importance: High nighttime temperatures (above 20 degrees C for rice, 25 degrees C for corn) increase respiration, reducing grain fill. AI models that predict nighttime temperature minima help farmers optimize irrigation timing for evaporative cooling during critical nights." },
         { type: "video", caption: "Watch: AI Heat Stress Management -- Predicting extreme heat events and implementing protective strategies for crops and livestock.", url: "https://www.youtube.com/watch?v=YLTZBnAUGGA" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "IJECC Integrated AI Weather Forecasting",
+        url: "https://journalijecc.com/index.php/IJECC/article/view/5137",
+        note: "AI for rainfall, temperature and extreme events.",
+        },
+        {
+        label: "Climate Prediction Systems with AI",
+        url: "https://en.engormix.com/feed-machinery/feed-industry/climate-prediction-systems-artificial_a56411/",
+        note: "AI climate forecasts in precision farming platforms.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How much can overhead irrigation reduce canopy temperature during heat events?", options: ["1-2 degrees C", "3-4 degrees C", "5-8 degrees C", "15-20 degrees C"], answerIndex: 2 },
           { question: "Why do high nighttime temperatures reduce grain fill?", options: ["They prevent pollination", "Increased respiration at night consumes stored carbohydrates that would go to grain", "They attract pests", "They reduce soil moisture"], answerIndex: 1 }
@@ -156,6 +236,22 @@ export const extraCourse66: ExtraCourse = {
         { type: "paragraph", text: "Community Resilience: AI-powered early warning systems serve farming communities, not just individual farms. Shared infrastructure (community weather stations, cooperative water management), knowledge sharing networks, and collective insurance schemes all benefit from AI coordination." },
         { type: "video", caption: "Watch: Building Climate-Resilient Farms -- Integrating AI tools into comprehensive climate adaptation strategies for long-term farming sustainability.", url: "https://www.youtube.com/watch?v=skFJkB8n_C0" },
         { type: "paragraph", text: "The Path Forward: AI alone won't solve climate change in agriculture. It must be combined with policy support (subsidies for adaptation, climate insurance), infrastructure investment (irrigation, storage, connectivity), farmer training, and equitable technology access. AI is a tool -- people make the difference." },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Climate Smart Farming Adaptation",
+        url: "http://climatesmartfarming.org/",
+        note: "GDD prediction and climatological context.",
+        },
+        {
+        label: "Salient Predictions Predictive Technologies",
+        url: "https://www.salientpredictions.com/blog/embracing-ai-powered-predictive-technologies-for-agriculture-in-an-era-of-volatile-weather",
+        note: "Seasonal drought prediction for proactive management.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What are the three pillars of Climate-Smart Agriculture (CSA)?", options: ["Profit, productivity, popularity", "Increase productivity, enhance resilience, reduce emissions", "Soil, water, air", "Seeds, fertilizer, water"], answerIndex: 1 },
           { question: "How much can carbon credits earn farmers through climate-smart practices?", options: ["$1-5/ton", "$10-15/ton", "$20-50/ton CO2e", "$100+/ton"], answerIndex: 2 }
@@ -179,6 +275,22 @@ export const extraCourse66: ExtraCourse = {
         { type: "paragraph", text: "Practical Application: Drought Early Warning. Combine SMAP soil moisture (daily), CHIRPS precipitation (daily), MODIS NDVI (16-day), and ERA5 temperature (hourly) in an ML model trained on historical yield data. The model predicts yield impact 2-6 months before harvest, enabling preemptive decisions: switch to drought-tolerant varieties, reduce planting area, secure emergency irrigation, or activate crop insurance claims. Systems using satellite-based early warning have reduced drought-related losses by 20-40% in pilot programs across Sub-Saharan Africa and South Asia." },
         { type: "paragraph", text: "Open Data Platforms: (1) Google Earth Engine — server-side processing of petabytes, free for research and non-commercial use; (2) Microsoft Planetary Computer — STAC-compliant access to petabytes of environmental data with Python API; (3) FAO SEPAL — cloud-based platform specifically designed for forest and agricultural monitoring in developing countries; (4) NASA Earthdata — unified access to all NASA Earth science data with free account registration. These platforms eliminate the need for local data storage and processing infrastructure." },
         { type: "video", caption: "Watch: Satellite Climate Monitoring -- Using NASA and ESA satellite data with AI to monitor crop drought stress and predict climate impacts at field scale.", url: "https://www.youtube.com/watch?v=PXjktKz9n3k" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "NASA Earth Observatory NDVI & EVI",
+        url: "https://science.nasa.gov/earth/earth-observatory/measuring-vegetation-ndvi-evi/",
+        note: "Satellite vegetation monitoring for climate assessment.",
+        },
+        {
+        label: "ESA Copernicus Sentinel Data Access",
+        url: "https://sentinels.copernicus.eu/sentinel-data-access",
+        note: "Free satellite data for climate monitoring at field scale.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why is SMAP soil moisture data critical for drought monitoring?", options: ["It measures rainfall", "SMAP provides direct measurements of root-zone soil moisture at 9km resolution — the water actually available to crops, not just surface precipitation", "It tracks cloud cover", "It measures wind speed"], answerIndex: 1 },
           { question: "What advantage does SPEI have over SPI for drought assessment under climate change?", options: ["SPEI is faster to compute", "SPEI combines precipitation AND temperature, capturing the effect of warming on crop water demand — SPI only uses precipitation", "SPEI uses satellite data", "SPEI is required by law"], answerIndex: 1 },

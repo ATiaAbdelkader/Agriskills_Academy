@@ -40,6 +40,22 @@ export const extraCourse64: ExtraCourse = {
         { type: "note", tone: "info", text: "QGIS is the most powerful free GIS tool available. For precision agriculture, install the 'Processing' toolbox and the 'Raster' menu plugins. Key agricultural plugins: 'Digitizing Tools' for field boundaries, 'Profile Tool' for terrain cross-sections, and 'TimeManager' for temporal yield analysis. QGIS can read Shapefiles, GeoTIFFs, KML, and connect directly to PostGIS databases." },
         { type: "code", text: "PRECISION AGRICULTURE GIS DATA STACK\n═══════════════════════════════════════════════════════\n\nData Layer       │ Format      │ Resolution │ Source        │ Cost\n─────────────────┼─────────────┼────────────┼──────────────┼──────\nField boundaries │ Shapefile   │ 1cm-1m     │ GPS/digitize │ Free\nSoil survey      │ Polygon     │ 1:24000    │ NRCS WebSS   │ Free\nGrid soil sample │ Point       │ 1-2.5 acre │ Lab analysis │ $15-30/pt\nTopography (DEM) │ GeoTIFF     │ 1-5m       │ USGS 3DEP    │ Free\nYield map        │ ISOXML/SHV  │ 2-10m      │ Combine      │ Equipment\nSentinel-2 NDVI  │ GeoTIFF     │ 10m/5-day  │ ESA/Copernicus│ Free\nPlanet imagery   │ GeoTIFF     │ 3m/daily   │ Planet Labs  │ $0.10-0.50/mo\nDrone imagery    │ GeoTIFF     │ 2-5cm      │ DJI/senseFly │ $500-2K/flight\nEC map           │ Shapefile   │ 10-15ft    │ Veris/EM38   │ $8-12K/scan\nWeather (grid)   │ NetCDF      │ 4km/daily  │ NOAA/PRISM   │ Free\n\nCOORDINATE REFERENCE SYSTEMS\n─────────────────────────────\nCRS              │ Accuracy   │ Best For          │ Units\n─────────────────┼────────────┼───────────────────┼──────────\nWGS84            │ ±5-10m     │ GPS global pos.   │ Degrees\nUTM Zone         │ ±0.01%     │ Field analysis    │ Meters\nState Plane NAD83│ ±0.001%    │ Regional survey   │ Meters/ft\n──────────────────────────────────────────────────────────────\nAlways convert to UTM before calculating areas, rates, or yields\n\nOPEN-SOURCE GIS TOOLKIT\n────────────────────────\nTask              │ Tool              │ Cost\n──────────────────┼───────────────────┼──────────\nDesktop mapping   │ QGIS              │ Free\nVector analysis   │ GeoPandas + Python│ Free\nRaster analysis   │ Rasterio + numpy  │ Free\nSpatial ML        │ scikit-learn      │ Free\nDatabase          │ PostGIS           │ Free\nCloud analysis    │ Google Earth Eng. │ Free*\nData conversion   │ GDAL/OGR CLI      │ Free\n*Free for research; commercial use requires license" },
         { type: "video", caption: "Watch: GIS for Precision Farming — Understanding spatial data, coordinate systems, and essential map layers for data-driven agriculture.", url: "https://www.youtube.com/watch?v=qBZG3leMZMY" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "QGIS Open Source GIS",
+        url: "https://qgis.org/",
+        note: "Free GIS platform for spatial analysis and mapping.",
+        },
+        {
+        label: "McGill QGIS Precision Agriculture Tutorial",
+        url: "https://adamchukpa.mcgill.ca/qgis/index.html",
+        note: "Step-by-step open-source GIS for agriculture.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What does vector data represent in agricultural GIS?", options: ["Continuous surfaces like elevation and NDVI", "Discrete features like field boundaries, soil sampling points, and drainage ditches", "Time-series weather data only", "Crop yield trends over decades"], answerIndex: 1 },
           { question: "Why must agricultural spatial data be converted from WGS84 to a metric CRS (UTM) before analysis?", options: ["WGS84 is more accurate than UTM", "WGS84 uses angular coordinates (degrees) that produce inaccurate distance and area measurements—UTM provides metric results accurate to 0.01%", "UTM is required by all government regulations", "WGS84 cannot store attribute data"], answerIndex: 1 },
@@ -66,6 +82,22 @@ export const extraCourse64: ExtraCourse = {
         { type: "note", tone: "warn", text: "Never use a single year of yield data for management decisions. Research shows that 40-60% of yield variability in any single year is due to weather, not spatial factors. A minimum of 3 years of yield data is needed to identify stable management zones. Two years is the absolute minimum, but zone reliability drops significantly." },
         { type: "code", text: "YIELD DATA ANALYSIS PIPELINE\n═══════════════════════════════════════════════════════\n\n1. DATA COLLECTION\n──────────────────\nSensors:  Impact plate ±2% (grain flow)\n          Capacitance ±0.5% (moisture)\n          RTK-GPS ±2cm (position)\nRate:     1-2 readings/sec = 1 per 2-4m\nVolume:   25,000-50,000 points per 100 ha\n\n2. DATA CLEANING\n──────────────────\n□ Remove start/end of row artifacts\n□ Filter stationary readings (speed <1 mph)\n□ Moisture calibration (10+ lab samples)\n□ Remove out-of-bound GPS points\n□ AI outlier detection (Isolation Forest)\n→ Typically removes 5-15% of raw points\n\n3. INTERPOLATION\n──────────────────\nMethod        │ Speed │ Accuracy │ Uncertainty\n──────────────┼───────┼──────────┼─────────────\nIDW (power=2) │ Fast  │ Moderate │ No\nOrdinary Kriging│ Med │ High     │ Yes\nUniversal Kriging│ Slow│ Highest  │ Yes\nGaussian Process│ Very slow│ Highest│ Yes\n→ Grid resolution: 5-10m for most applications\n\n4. STATISTICAL ANALYSIS\n──────────────────\nMetric              │ Threshold │ Implication\n────────────────────┼───────────┼───────────────\nCV > 20%            │ Yes       │ Strong VRT candidate\nMoran's I > 0.3     │ Yes       │ Non-random spatial pattern\nZone stability > 0.6│ Yes       │ Stable zones for VRT\n\n5. MANAGEMENT ZONE OUTPUT\n──────────────────\nHigh-yield zones: Optimize for maximum production\n  → Higher seeding rates, full fertility\nMedium-yield zones: Balance input vs. return\n  → Moderate rates, standard management\nLow-yield zones: Diagnose cause before investing\n  → Soil test, drainage assessment, root zone analysis\n\nYIELD VARIABILITY BENCHMARKS\n─────────────────────────────\nCrop     │ Avg Yield │ CV (typical) │ VRT Savings\n─────────┼───────────┼──────────────┼─────────────\nCorn     │ 10-12 t/ha│ 12-20%       │ $30-80/ha\nSoybean  │ 3-4 t/ha  │ 10-18%       │ $20-50/ha\nWheat    │ 4-6 t/ha  │ 8-15%        │ $15-40/ha\nCotton   │ 1.5-2 t/ha│ 15-25%       │ $25-60/ha\nRice     │ 8-10 t/ha │ 10-20%       │ $20-50/ha" },
         { type: "video", caption: "Watch: Creating and Analyzing Yield Maps — From combine sensor data to actionable spatial variability insights for field management.", url: "https://www.youtube.com/watch?v=PXjktKz9n3k" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Precision Zones QGIS Plugin (MDPI)",
+        url: "https://www.mdpi.com/2624-7402/7/12/420",
+        note: "Reproducible workflow bridging spatial analysis and PA.",
+        },
+        {
+        label: "Piccoli 2023 Open-source GIS for Soil Data",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10143508/",
+        note: "Collection, visualization and spatial analysis of soil data.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why is multi-year yield averaging (3-5 years) critical before making management zone decisions?", options: ["It saves data storage space", "40-60% of yield variability in any single year is due to weather, not spatial factors—averaging separates true productivity patterns from year-specific weather noise", "It increases GPS accuracy", "It is required by federal law"], answerIndex: 1 },
           { question: "What does Moran's I statistic tell you about yield patterns in a field?", options: ["The total yield per hectare", "Whether yield patterns are clustered (I > 0.3 = non-random, VRT justified) or randomly distributed (I near 0 = VRT may not help)", "The optimal seeding rate", "The soil organic matter content"], answerIndex: 1 },
@@ -92,6 +124,22 @@ export const extraCourse64: ExtraCourse = {
         { type: "note", tone: "info", text: "The simplest zone delineation approach often performs nearly as well as complex AI clustering: overlay 3-5 year average yield maps and divide into high (top 33%), medium (middle 34%), and low (bottom 33%) tertiles. This 'yield tertile' approach captures 70-80% of the benefit of sophisticated multi-layer clustering and requires no specialized GIS skills." },
         { type: "code", text: "MANAGEMENT ZONE DELINEATION METHODS\n═══════════════════════════════════════════════════════\n\nMETHOD COMPARISON\n──────────────────\nMethod           │ Zones │ Accuracy │ Skill  │ Best For\n─────────────────┼───────┼──────────┼────────┼──────────\nYield tertiles   │ 3     │ Good     │ Low    │ Quick start\nYield quartiles  │ 4     │ Good     │ Low    │ Simple VRT\nEC-based         │ 3-5   │ Good     │ Medium │ Texture/OM\nMulti-layer K-means│3-6  │ High     │ Medium │ Comprehensive\nSupervised RF    │ 3-8   │ Highest  │ High   │ With ground truth\nFuzzy c-means    │ 3-6   │ High     │ High   │ Gradual boundaries\n═══════════════════════════════════════════════════════\n\nZONE OPTIMALITY GUIDELINES\n───────────────────────────\nZones │ Operational │ Precision │ Recommendation\n──────┼─────────────┼───────────┼─────────────────\n1-2   │ Very easy    │ Low       │ Minimum viable\n3-4   │ Easy         │ Good      │ Most farms\n5-6   │ Moderate     │ High      │ Complex fields\n7-8   │ Difficult    │ Very high │ Only with auto-RT\n9+    │ Impractical  │ Diminishing│ Not recommended\n\nMULTI-LAYER WEIGHTING GUIDE\n───────────────────────────\nLayer             │ Weight Range │ Rationale\n──────────────────┼──────────────┼─────────────────\nYield history (3yr)│ 30-50%      │ Strongest predictor\nSoil EC            │ 15-25%      │ Texture/OM proxy\nTopography (TWI)   │ 10-20%      │ Water dynamics\nSatellite NDVI     │ 10-20%      │ Current crop vigor\nSoil grid samples  │ 10-20%      │ Direct measurement\n─────────────────────────────────────────────────────\nWeights vary by field—use Random Forest feature importance\nfor data-driven weight optimization\n\nZONE VALIDATION PROTOCOL\n─────────────────────────\nStep 1: Collect 5-15 soil samples per zone (stratified random)\nStep 2: Measure pH, OM, P, K, texture for each sample\nStep 3: Calculate within-zone CV (target <15%)\nStep 4: Calculate between-zone CV (target >20%)\nStep 5: ANOVA test: between-zone variation must be significant\nStep 6: If within-zone CV >25%, subdivide the zone\nStep 7: Document zone boundaries and update every 3-5 years" },
         { type: "video", caption: "Watch: AI-Powered Management Zone Creation — Using clustering algorithms and multi-layer analysis to define optimal management zones.", url: "https://www.youtube.com/watch?v=BHofwN6lrFM" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "McGill QGIS Tutorial (zones)",
+        url: "https://adamchukpa.mcgill.ca/qgis/index.html",
+        note: "Yield map processing and variability zone identification.",
+        },
+        {
+        label: "Melo 2025 Precision Zones Plugin",
+        url: "https://www.mdpi.com/2624-7402/7/12/420",
+        note: "Management zone delineation from yield data.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the recommended number of management zones per field for most agricultural operations?", options: ["1-2 zones", "3-6 zones—balancing precision with operational practicality", "10-15 zones", "20-30 zones"], answerIndex: 1 },
           { question: "How often should management zones be re-evaluated with updated data?", options: ["Every year", "Every 3-5 years—zones are typically 70-85% stable over 5-year periods", "Every 10-15 years", "Never once established"], answerIndex: 1 },
@@ -118,6 +166,22 @@ export const extraCourse64: ExtraCourse = {
         { type: "note", tone: "info", text: "VRT investment follows a priority order: (1) Lime VRT first—cheapest to implement, fastest visible results, biggest pH correction benefit. (2) Nitrogen VRT second—highest dollar value per acre of savings. (3) Seeding VRT third—moderate savings but operational benefits. (4) Chemical VRT last—requires real-time sensing infrastructure." },
         { type: "code", text: "VARIABLE RATE TECHNOLOGY COMPARISON\n═══════════════════════════════════════════════════════\n\nVRT Application │ Data Source       │ Savings/Acre │ ROI\n────────────────┼───────────────────┼──────────────┼─────────\nLime             │ Soil pH grid      │ $20-40       │ 3-5×\nNitrogen         │ Soil NO₃⁻ + yield │ $20-60       │ 4-8×\nPhosphorus       │ Soil P grid       │ $10-30       │ 3-6×\nPotassium        │ Soil K grid       │ $8-25        │ 3-5×\nSeeding          │ Yield history     │ $5-15        │ 2-4×\nHerbicide        │ Weed maps/sensors │ $10-30       │ 2-5×\nFungicide        │ Disease risk maps │ $8-25        │ 2-4×\n═══════════════════════════════════════════════════════\n\nVRT PRESCRIPTION MAP WORKFLOW\n──────────────────────────────\n1. Data collection (yield, soil, imagery, EC)\n   ↓\n2. Zone delineation (3-6 zones)\n   ↓\n3. Zone-specific target rates\n   (AI optimization: soil test × yield goal × economics)\n   ↓\n4. Prescription map generation\n   (QGIS/Trimble/Deere Operations Center)\n   ↓\n5. Format conversion (ISOXML for ISOBUS compatibility)\n   ↓\n6. Load to equipment controller via USB/network\n   ↓\n7. Auto-steer + rate controller applies in-field\n   ↓\n8. As-applied map recorded for compliance/analysis\n\nVRT EQUIPMENT REQUIREMENTS\n────────────────────────────\nComponent               │ Cost       │ Essential?\n────────────────────────┼────────────┼───────────\nRTK GPS receiver        │ $3-5K      │ Yes\nRate controller (liquid)│ $3-8K      │ Yes for spray\nRate controller (granular)│ $5-12K   │ Yes for seed\nISOBUS terminal         │ $2-5K      │ Yes\nField computer          │ $2-5K      │ Recommended\nWireless data transfer  │ $1-2K      │ Optional\n─────────────────────────────────────────────────────\nTotal VRT retrofit: $15-35K (payback in 1-3 years)" },
         { type: "video", caption: "Watch: Variable Rate Application in Practice — Creating prescription maps and calibrating VRT equipment for precision input application.", url: "https://www.youtube.com/watch?v=EWDGy0bMCL0" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "UF/IFAS AE607 Variable Rate Technology",
+        url: "https://ask.ifas.ufl.edu/publication/AE607",
+        note: "Map-based and sensor-based VRT methods.",
+        },
+        {
+        label: "PTX Understanding VRA and VRT",
+        url: "https://www.ptxag.com/us/en/resources/articles/understanding-VRA-and-VRT.html",
+        note: "VRT decisions based on GPS, sensors and prescription maps.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How much can VRT nitrogen application save compared to uniform rates while maintaining yield?", options: ["1-5%", "5-10%", "15-30% ($20-60/acre) through soil test + yield-based optimization", "50-70%"], answerIndex: 2 },
           { question: "What is the recommended priority order for adopting VRT applications on a farm?", options: ["Chemicals first, then fertilizer, then seeding", "Lime first (cheapest, fastest results), then nitrogen (highest value), then seeding, then chemicals", "All applications simultaneously", "Start with the most expensive technology"], answerIndex: 1 },
@@ -144,6 +208,22 @@ export const extraCourse64: ExtraCourse = {
         { type: "note", tone: "info", text: "The USGS 3DEP program provides free high-resolution LiDAR DEMs for most of the contiguous US at 1-3m resolution. Access via the National Map (tnmaccess.nationalmap.gov). These DEMs are accurate enough for precision agriculture terrain analysis without purchasing expensive survey-grade data." },
         { type: "code", text: "SPATIAL ANALYSIS TECHNIQUES FOR AGRICULTURE\n═══════════════════════════════════════════════════════\n\nTERRAIN ANALYSIS FROM DEM\n──────────────────────────\nLayer              │ What It Reveals      │ VRT Use\n───────────────────┼──────────────────────┼─────────────\nSlope              │ Erosion risk         │ Cover crop priority\nAspect             │ Solar radiation      │ Variety selection\nCurvature          │ Water accumulation   │ Drainage needs\nTWI                │ Wet spots            │ Tile drainage ROI\nStream Power Index │ Erosion energy       │ Buffer placement\n\nPROXIMITY ANALYSIS\n──────────────────\nFeature            │ Buffer Distance      │ Management\n───────────────────┼──────────────────────┼─────────────\nWaterway           │ 30m (regulatory)     │ No-spray zone\nTree line          │ 50-100m              │ Shade-adjusted rates\nRoad/entrance      │ 50-100m              │ Compaction relief\nNeighboring field  │ 10-20m               │ Drift prevention\n\nTIME-SERIES CHANGE DETECTION\n─────────────────────────────\nMethod              │ What It Detects      │ Action Trigger\n───────────────────┼──────────────────────┼─────────────\nNDVI difference map │ Vegetation decline   │ Field investigation\nYield trend (MK)    │ Long-term direction  │ Management change\nAcceleration test   │ Accelerating decline │ Urgent intervention\nAnomaly detection   │ Unusual years        │ Weather vs. management\n\nSPATIAL CORRELATION MATRIX (TYPICAL CORN FIELD)\n─────────────────────────────────────────────────\nVariable  │ Yield │ TWI  │ Elev │ OM   │ EC   │ Slope\n──────────┼───────┼──────┼──────┼──────┼──────┼──────\nYield     │ 1.00  │ 0.45 │-0.32 │ 0.58 │ 0.41 │-0.38\nTWI       │ 0.45  │ 1.00 │-0.72 │ 0.35 │ 0.28 │-0.55\nElevation │-0.32  │-0.72 │ 1.00 │-0.20 │-0.15 │ 0.68\nOrganic M.│ 0.58  │ 0.35 │-0.20 │ 1.00 │ 0.62 │-0.25\nEC        │ 0.41  │ 0.28 │-0.15 │ 0.62 │ 1.00 │-0.18\nSlope     │-0.38  │-0.55 │ 0.68 │-0.25 │-0.18 │ 1.00\n\nGWR vs GLOBAL REGRESSION\n─────────────────────────\nApproach        │ R²   │ Captures Spatial Non-Stationarity\n────────────────┼──────┼──────────────────────────────────\nGlobal OLS      │ 0.55 │ No (single coefficient for entire field)\nGlobal Ridge    │ 0.62 │ No (regularized, still global)\nGWR             │ 0.78 │ Yes (local coefficients vary across field)\nRF with spatial │ 0.82 │ Yes (handles non-linear, interactions)\nTFT (spatial)   │ 0.85 │ Yes (attention + temporal + spatial)" },
         { type: "video", caption: "Watch: Multi-Layer Spatial Analysis — Integrating terrain, soil, yield, and satellite data for comprehensive field understanding.", url: "https://www.youtube.com/watch?v=kAXmDQ8zXfM" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "Farmonaut NDVI in QGIS",
+        url: "https://farmonaut.com/remote-sensing/ndvi-imaging-in-qgis-top-7-satellite-agriculture-trends",
+        note: "Satellite NDVI integration with QGIS for crop monitoring.",
+        },
+        {
+        label: "QGIS for Precision Agriculture",
+        url: "https://www.bio-conferences.org/articles/bioconf/full_html/2018/01/bioconf_wipie2018_01018/bioconf_wipie2018_01018.html",
+        note: "Yield mapping and spatial analysis in GIS.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What does the Topographic Wetness Index (TWI) predict in agricultural fields?", options: ["Soil temperature at different elevations", "Where water accumulates—TWI >10 indicates wet spots that may need drainage, explaining 30-50% of yield variability in rainfed conditions", "Wind speed at field edges", "Crop height based on terrain"], answerIndex: 1 },
           { question: "Why does Geographically Weighted Regression (GWR) outperform global regression for yield prediction?", options: ["GWR uses more data points", "GWR allows coefficients to vary spatially—capturing how relationships (e.g., rainfall effect on yield) differ between hilltops and valleys", "GWR requires less computation", "GWR only works with categorical data"], answerIndex: 1 },
@@ -171,6 +251,22 @@ export const extraCourse64: ExtraCourse = {
         { type: "note", tone: "info", text: "Start measuring ROI from day one of precision agriculture adoption. Install control strips (uniform management) in at least 10% of each field to provide baseline comparison. Without controls, it is impossible to prove that precision management actually improved outcomes versus natural variability." },
         { type: "code", text: "AI PRECISION AGRICULTURE DECISION SUPPORT\n═══════════════════════════════════════════════════════\n\nDIGITAL WORKFLOW: ANALYSIS → ACTION\n───────────────────────────────────\n1. GIS Analysis (QGIS/Python)\n   → Yield analysis, zone delineation, layer integration\n   ↓\n2. Prescription Map (ISOXML)\n   → Zone + rate per zone + crop + field ID\n   ↓\n3. Data Transfer (USB / Cloud)\n   → JD Operations Center, AGCO Fuse, Trimble Ag\n   ↓\n4. Equipment Controller (RTK + Rate)\n   → Position determines zone → rate adjusted in <2 sec\n   ↓\n5. As-Applied Map Recorded\n   → Verify actual vs. planned\n   ↓\n6. Outcome Analysis\n   → Yield map vs. prescription map → refine next year\n\nSPATIAL AI MODEL ACCURACY COMPARISON\n─────────────────────────────────────\nModel              │ R² (yield) │ Spatial Features │ Training Data\n───────────────────┼────────────┼──────────────────┼─────────────\nGlobal OLS         │ 0.50-0.55  │ None             │ Any\nGlobal Ridge       │ 0.55-0.62  │ None             │ Any\nGWR                │ 0.70-0.78  │ Local coords     │ 200+ points\nRF (spatial)       │ 0.75-0.82  │ XY + terrain     │ 500+ points\nXGBoost (spatial)  │ 0.78-0.85  │ XY + terrain     │ 500+ points\nU-Net CNN          │ 0.80-0.88  │ Full raster      │ 1000+ points\nCNN-LSTM           │ 0.82-0.90  │ Spatio-temporal  │ 5+ years\n\n4R NUTRIENT MANAGEMENT ECONOMICS\n─────────────────────────────────\nInput    │ Uniform Cost │ VRT Cost  │ Savings │ Yield Impact\n─────────┼──────────────┼───────────┼─────────┼─────────────\nN (corn) │ $120/acre    │ $85-100   │ $20-35  │ +2-5 bu/acre\nP (soy)  │ $40/acre     │ $30-35    │ $5-10   │ +0.5-1 bu\nK (general│ $50/acre    │ $38-45    │ $5-12   │ Maintained\nLime      │ $30/acre    │ $18-25    │ $5-12   │ +3-8 bu (2yr)\n──────────────────────────────────────────────────────\nTotal VRT savings: $35-60/acre/year\nTechnology cost: $15-35K (one-time) + $5K/year maintenance\nPayback: 1-3 years at 500+ acres\n\nROI DOCUMENTATION TEMPLATE\n───────────────────────────\nField: _________ Year: _____ Hectares: _____\n\nZone    │ VRT Rate │ Uniform Rate │ Cost Diff │ Yield Diff\n────────┼──────────┼──────────────┼───────────┼───────────\nHigh    │          │              │           │\nMedium  │          │              │           │\nLow     │          │              │           │\nControl │ uniform  │ uniform      │ baseline  │ baseline\n──────────────────────────────────────────────────────\nTotal input savings:      $____/ha\nTotal yield change:       ____ bu/ha × $____ = $____\nTechnology cost:          $____/ha\nNET BENEFIT:              $____/ha\nROI: ____%  Payback: ____ years" },
         { type: "video", caption: "Watch: From Analysis to Action — How AI-powered GIS creates precision management recommendations that integrate directly with farm equipment.", url: "https://www.youtube.com/watch?v=YLTZBnAUGGA" },
+        {
+        type: "resources",
+        title: "Go deeper",
+        items: [
+        {
+        label: "DSSAT Decision Support",
+        url: "https://dssat.net/",
+        note: "Crop growth simulation for management decisions.",
+        },
+        {
+        label: "APSIM Agricultural Production Systems",
+        url: "https://www.apsim.info/",
+        note: "Research platform for crop production and climate risk.",
+        },
+        ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What does the 4R nutrient management approach stand for?", options: ["Right seed, Right water, Right sun, Right soil", "Right source, Right rate, Right time, Right place—the AI-optimized framework for precision nutrient application", "Right field, Right farmer, Right market, Right price", "Right pH, Right NPK, Right organic matter, Right moisture"], answerIndex: 1 },
           { question: "How much can spatial AI models (GWR, Random Forest with spatial features) outperform non-spatial global regression models for yield prediction?", options: ["1-2%", "5-10%", "10-20% improvement in R² (e.g., global R² 0.55 → spatial R² 0.78)", "30-50%"], answerIndex: 2 },

@@ -734,3 +734,13 @@ Update this file each time new resources are found or integrated.
 3. Integrate: add a `resources` content block right before the module's quiz (label + url + optional note). Rendered as a `[resources]` panel by `views/Course.tsx`; editable in the admin `ContentEditor`; validated by `schema.ts`.
 4. Bump `SEED_CONTENT_VERSION` in `src/convex/courses.ts` so seeded DB rows refresh.
 5. Record: append the row here with course, module, repo + why, website + why, and flip the status to ✅.
+| [61](src/convex/extra_course_61.ts) | Soil AI & Spectroscopy | M1: Soil properties, M2: Vis-NIR SOC, M3: Vis-NIR biology, M4: SoilGrids API, M5: Field MRV, M6: Digital soil mapping | ✅ Complete |
+| [62](src/convex/extra_course_62.ts) | Agricultural Robotics | M1: Nav + GPS, M2: Harvest robots, M3: Weeding robots, M4: Livestock robots, M5: Path planning, M6: Farm automation | ✅ Complete |
+| [63](src/convex/extra_course_63.ts) | AI Supply Chain | M1: Demand forecasting, M2: Inventory optimization, M3: Logistics routing, M4: Quality inspection, M5: Traceability, M6: Warehouse automation | ✅ Complete |
+| [64](src/convex/extra_course_64.ts) | GIS & Precision Mapping | M1: GIS intro, M2: Yield mapping, M3: Variability analysis, M4: Prescription maps, M5: Remote sensing, M6: Data integration | ✅ Complete |
+| [65](src/convex/extra_course_65.ts) | NLP for Agriculture | M1: Chatbots, M2: Voice interfaces, M3: Multilingual LLM, M4: Document processing, M5: Knowledge retrieval, M6: Sentiment analysis, M7: Quality assurance | ✅ Complete |
+| [66](src/convex/extra_course_66.ts) | AI Weather & Climate | M1: AI weather forecasting, M2: Drought prediction, M3: Flood forecasting, M4: Microclimate modeling, M5: Seasonal outlook, M6: Crop-weather interaction, M7: Climate risk assessment | ✅ Complete |
+| [67](src/convex/extra_course_67.ts) | Blockchain in Agriculture | M1: Blockchain basics, M2: Traceability, M3: Smart contracts, M4: Tokenization, M5: Data integrity, M6: Adoption challenges | ✅ Complete |
+| [68](src/convex/extra_course_68.ts) | AI Regenerative Ag | M1: MRV systems, M2: Soil carbon modeling, M3: Remote sensing MRV, M4: Adaptive grazing, M5: Carbon verification, M6: Market access | ✅ Complete |
+| [69](src/convex/extra_course_69.ts) | Food Safety & Traceability | M1: FSMA rules, HACCP, M2: IoT monitoring, M3: AI inspection, M4: Blockchain traceability, M5: Recall management, M6: Training | ✅ Complete |
+| [70](src/convex/extra_course_70.ts) | AI Food Waste Reduction | M1: Supply chain waste, M2: Predictive shelf life, M3: Demand forecasting, M4: Dynamic pricing, M5: Waste analytics, M6: Redistribution platforms | ✅ Complete |
