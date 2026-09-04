@@ -453,6 +453,117 @@ Update this file each time new resources are found or integrated.
 
 ---
 
+## Course 41 — Irrigation Engineering & Design (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Irrigation Principles & Water Requirements ✅ | — | [FAO-56 Crop Evapotranspiration](https://www.fao.org/4/x0490e/x0490e00.htm) + [CIMIS](https://www.cimis.water.ca.gov/) |
+| M2 Drip Irrigation Design ✅ | — | [UF/IFAS HS388 — Drip-Irrigation Systems](https://ask.ifas.ufl.edu/publication/HS388) + [Oregon State — Intro to Drip Irrigation](https://agsci.oregonstate.edu/mes/irrigation/introduction-drip-irrigation) |
+| M3 Sprinkler & Micro-Irrigation ✅ | — | [NDSU — Selecting a Sprinkler System](https://www.ndsu.edu/agriculture/extension/publications/selecting-sprinkler-irrigation-system) + [NC State — Stationary Sprinkler Systems](https://content.ces.ncsu.edu/stationary-sprinkler-irrigation-system-1) |
+| M4 Surface Irrigation & Water Harvesting ✅ | — | [Oklahoma State — Surface Irrigation Systems](https://extension.okstate.edu/fact-sheets/surface-irrigation-systems) + [FAO — Surface Irrigation Design](https://www.fao.org/4/t0231e/t0231e04.htm) |
+| M5 Smart Irrigation & Automation ✅ | — | [UF/IFAS AE442 — Smart Irrigation Controllers](https://ask.ifas.ufl.edu/publication/AE442) + [EPA WaterSense — Soil Moisture Controllers](https://www.epa.gov/watersense/soil-moisture-based-irrigation-controllers) |
+| M6 Pumping, Energy & Performance ✅ | — | [Nebraska CropWatch — Pumping Plant Efficiency](https://cropwatch.unl.edu/your-pumping-plant-doing-all-it-can/) + [K-State MF2360 — Comparing Irrigation Energy Costs](https://bookstore.ksre.ksu.edu/download/comparing-irrigation-energy-costs_MF2360) |
+
+## Course 42 — Black Soldier Fly (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Introduction to BSF ✅ | — | [Purdue E-276 — BSF Composting Guide](https://extension.entm.purdue.edu/publications/E-276/E-276.html) + [CGIAR — BSF farming for feed & biofertilizer](https://cgspace.cgiar.org/items/e940c11d-8082-434a-bc62-a2cc44703c8d) |
+| M2 Biology & Lifecycle ✅ | — | [Sheppard 2002 — Rearing Methods](https://academic.oup.com/jme/article/39/4/695/904029) + [Chia 2018 — Threshold Temperatures](https://pmc.ncbi.nlm.nih.gov/articles/PMC6211680/) |
+| M3 Setting Up a Farm ✅ | — | [UMass — BSF Larvae Manual](https://scholarworks.umass.edu/bitstreams/57381598-8fc2-471f-b3c1-e1f4ed402287/download) + [Steady-state BSF rearing system](https://www.sciencedirect.com/science/article/pii/S0956053X25004842) |
+| M4 Larval Rearing & Feeding ✅ | — | [Siddiqui 2022 — BSFL organic waste affinity](https://www.sciencedirect.com/science/article/pii/S0956053X22000010) + [Tariq 2025 — Keystone species review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12386371/) |
+| M5 Harvesting & Processing ✅ | — | [BSF Larvae & Frass review (open access)](https://www.mdpi.com/2077-0472/16/3/309) + [ECHO — BSF Larvae Production](https://www.echocommunity.org/en/resources/86a8212a-a048-41c6-ab31-536c111e75ac) |
+| M6 Business & Marketing ✅ | — | [Munthali 2023 — Economic CBA of BSF](https://ageconsearch.umn.edu/record/338590/?ln=en) + [Wageningen UR — Profitability Potential](https://edepot.wur.nl/549892) |
+
+## Course 43 — Tilapia Farming (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Introduction ✅ | — | [SRAC — Tilapia](https://srac.msstate.edu/tilapia.html) + [AgMRC — Tilapia commodity](https://www.agmrc.org/commodities-products/aquaculture/aquaculture-fin-fish-species/tilapia) |
+| M2 Pond Construction ✅ | — | [SRAC Fact Sheets library](https://srac.msstate.edu/FactSheets.html) + [OSU South Centers — Site Selection (PDF)](https://southcenters.osu.edu/sites/southc/files/site-library/site-documents/abc/SiteSelectFacilityDesignSystemsSelect.pdf) |
+| M3 Breeding & Hatchery ✅ | — | [Texas A&M — Sex Reversal of Tilapia (PDF)](https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/Sex-Reversal-of-Tilapia-in-Earthen-Ponds.pdf) + [WorldFish — Mono-sex tilapia manual](https://digitalarchive.worldfishcenter.org/bitstreams/41268f3e-2aaa-4c20-87ad-c10c9d0113a0/download) |
+| M4 Feed Management ✅ | — | [Global Seafood Alliance — Advances in tilapia nutrition](https://www.globalseafood.org/advocate/advances-in-tilapia-nutrition-part-1/) + [Tilapia environmental factors review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9640449/) |
+| M5 Water Quality & Disease ✅ | — | [Boyd — Farm-Level Issues: Tilapia (PDF)](https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/Farm-Level-Issues-in-Aquaculture-Certification-Tilapia.pdf) + [The Fish Site — Water quality for tilapia](https://thefishsite.com/articles/how-to-maintain-good-water-quality-on-your-tilapia-farm) |
+| M6 Harvesting & Marketing ✅ | — | [FAO — Handling, processing & marketing of tilapia](https://www.fao.org/4/s4863e/s4863e09.htm) + [SEAFDEC — Farming Tilapia manual](https://www.seafdec.org.ph/tilapia/) |
+
+## Course 44 — Aquaponics (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Fundamentals ✅ | — | [NMSU CR680 — Aquaponics Water Quality Parameters](https://pubs.nmsu.edu/_circulars/CR680/) + [Oklahoma State — Principles of Small-Scale Aquaponics](https://extension.okstate.edu/fact-sheets/principles-of-small-scale-aquaponics) |
+| M2 System Design ✅ | — | [Clemson — Aquaponics: System Layout & Components](https://lgpress.clemson.edu/publication/aquaponics-system-layout-and-components/) + [FAO — Small-Scale Aquaponic Food Production](https://openknowledge.fao.org/handle/20.500.14283/i4021e) |
+| M3 Water Chemistry ✅ | — | [Oklahoma State — Nitrification & Maintenance in Media-Bed Aquaponics](https://extension.okstate.edu/fact-sheets/nitrification-and-maintenance-in-media-bed-aquaponics) + [Wongkiew 2017 — Nitrogen Transformations](https://www.sciencedirect.com/science/article/abs/pii/S0144860916301510) |
+| M4 Fish & Plant Management ✅ | — | [FAO manual — Fish & Plant Management chapters](https://openknowledge.fao.org/handle/20.500.14283/i4021e) + [Oklahoma State — Principles (feeding ratios)](https://extension.okstate.edu/fact-sheets/principles-of-small-scale-aquaponics) |
+| M5 Troubleshooting ✅ | — | [NMSU CR680 — Troubleshooting](https://pubs.nmsu.edu/_circulars/CR680/) + [pH dynamics in aquaponic systems (open access)](https://www.mdpi.com/2071-1050/15/9/7137) |
+| M6 Commercial & Business ✅ | — | [Oklahoma State — Economics of Aquaponics](https://extension.okstate.edu/fact-sheets/economics-of-aquaponics) + [SARE GS13-125 — Commercial Aquaponic Economics](https://projects.sare.org/sare_project/gs13-125/) |
+
+## Course 45 — Mushroom Cultivation (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Introduction ✅ | — | [UF/IFAS SS662 — Grow Your Own Oyster Mushrooms](https://ask.ifas.ufl.edu/publication/SS662) + [Cornell Small Farms — Specialty Mushroom Cultivation](https://smallfarms.cornell.edu/resources/specialty-mushroom-cultivation/) |
+| M2 Substrate Preparation ✅ | — | [NAMYCO — Mushroom Growing Substrates](https://namyco.org/interests/cultivation/preparation-of-mushroom-growing-substrates/) + [Pasteurization of substrates (open access)](https://office2.jmbfs.org/index.php/JMBFS/article/download/5729/491/28248) |
+| M3 Spawn Production ✅ | — | [Penn State Plant Pathology — Spawn Preparation](https://plantpath.psu.edu/about/facilities/mushroom/cultures-spawn/spawn-preparation) + [FreshCap — Making Perfect Grain Spawn](https://freshcap.com/blogs/growing/how-to-make-perfect-grain-spawn-for-growing-mushrooms-at-home) |
+| M4 Colonization & Fruiting ✅ | — | [Cornell Small Farms — Fruiting rooms](https://smallfarms.cornell.edu/resources/specialty-mushroom-cultivation/) + [Redwood — Fresh Air Exchange](https://www.redwoodmushroomsupply.com/blogs/mushroom-cultivation/fresh-air-exchange-for-mushroom-cultivation) |
+| M5 Harvest & Postharvest ✅ | — | [UC Davis Postharvest — Mushroom facts](https://postharvest.ucdavis.edu/produce-facts-sheets/mushroom) + [Fresh Mushroom Preservation (open access)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8465629/) |
+| M6 Business & Marketing ✅ | — | [Cornell — Three Sectors of Specialty Mushroom Industry](https://smallfarms.cornell.edu/resources/specialty-mushroom-cultivation/3-sectors-of-the-specialty-mushroom-industry/) + [NE SARE — Oyster Mushroom Cultivation](https://northeast.sare.org/resources/oyster-mushroom-cultivation/) |
+
+## Course 46 — Vertical Farming (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Fundamentals ✅ | — | [Virginia Tech SPES-818 — Indoor Vertical Farms](https://pubs.ext.vt.edu/SPES/spes-818-what-are-indoor-vertical-farms.html) + [Cornell — Controlled Environment Agriculture](https://cea.cals.cornell.edu/) |
+| M2 LED Lighting & Energy ✅ | — | [MSU — Daily Light Integral defined](https://www.canr.msu.edu/resources/daily_light_integral_defined) + [MSU — Increasing the DLI](https://www.canr.msu.edu/resources/increasing-dli) |
+| M3 Hydroponic Systems ✅ | — | [Virginia Tech SPES-464 — Deep Water Culture](https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html) + [USDA NAL — Hydroponics](https://www.nal.usda.gov/farms-and-agricultural-production-systems/hydroponics) |
+| M4 Climate Control ✅ | — | [MSU — Greenhouse Temperature Management](https://www.canr.msu.edu/floriculture/resources/greenhouse-temperature) + [UAF — Controlling Greenhouse Environment](https://www.uaf.edu/ces/publications/database/gardening/controlling-greenhouse-environment.php) |
+| M5 Crop Selection ✅ | — | [USDA ERS EIB-264 — Trends in CEA](https://www.ers.usda.gov/sites/default/files/_laserfiche/publications/108221/EIB-264.pdf?v=46165) + [CEA horticulture review (open access)](https://www.mdpi.com/2073-4433/13/8/1258) |
+| M6 Business & Economics ✅ | — | [Avgoustaki 2020 — Energy innovation in indoor VF](https://pmc.ncbi.nlm.nih.gov/articles/PMC7516583/) + [Miserocchi 2025 — Benchmarking VF energy](https://www.sciencedirect.com/science/article/pii/S2451904924007832) |
+
+## Course 47 — Regenerative Agriculture (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Principles ✅ | — | [USDA NRCS — Regenerative Pilot Program](https://www.nrcs.usda.gov/programs-initiatives/regenerative-pilot-program) + [Oklahoma State — Regenerative Agriculture Overview](https://extension.okstate.edu/fact-sheets/regenerative-agriculture-an-introduction-and-overview) |
+| M2 No-Till ✅ | — | [Penn State — No-Till & Healthy Soils](https://extension.psu.edu/no-till-farming-and-healthy-soils-work-hand-in-hand/) + [NC State — No-Till Management](https://soilmanagement.ces.ncsu.edu/tillage-management/no-till/) |
+| M3 Cover Crops ✅ | — | [MCCC Selector Tools](https://www.midwestcovercrops.org/selector-tools/) + [SARE — Managing Cover Crops Profitably](https://www.sare.org/resources/managing-cover-crops-profitably-3rd-edition/) |
+| M4 Composting & Amendments ✅ | — | [Cornell Composting](https://compost.css.cornell.edu/) + [NC State — Compost Production & Use](https://content.ces.ncsu.edu/compost-production-and-use-in-sustainable-farming-systems) |
+| M5 Holistic Grazing ✅ | — | [Johnson 2022 — AMP grazing & soil food webs](https://pmc.ncbi.nlm.nih.gov/articles/PMC9306548/) + [USDA ARS — AMP rotational grazing foraging](https://www.ars.usda.gov/ARSUserFiles/30123025/Publications/2023/Augustine%20et%20al.%202023%20AEE_AMP%20alters%20foraging%20behavior%20and%20grazing%20distribution.pdf) |
+| M6 Economics & Transition ✅ | — | [Rodale Institute — Farming Systems Trial](https://rodaleinstitute.org/science/farming-systems-trial/) + [Rodale — Regenerative Organic & Soil Carbon Solution](https://rodaleinstitute.org/education/resources/regenerative-agriculture-and-the-soil-carbon-solution/) |
+
+## Course 48 — Agroforestry (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Overview ✅ | — | [USDA NAC](https://www.fs.usda.gov/nac/) + [USDA — Agroforestry](https://www.usda.gov/forestry/agroforestry) |
+| M2 Tree Selection & Planting ✅ | — | [SARE — Training Manual for Applied Agroforestry](https://northcentral.sare.org/resources/training-manual-for-applied-agroforestry-practices/) + [Mississippi State — Silvopasture: Grazing Systems](https://extension.msstate.edu/publications/silvopasture-grazing-systems-can-add-value-trees) |
+| M3 Pasture Management ✅ | — | [USDA NAC — Silvopasture](https://www.fs.usda.gov/nac/practices/silvopasture.php) + [UW-Madison — Establishing Silvopasture](https://cropsandsoils.extension.wisc.edu/articles/establishing-silvopasture-by-planting-trees/) |
+| M4 Economics & Carbon ✅ | — | [Penn State — Agroforestry business & economics](https://extension.psu.edu/forests-and-wildlife/forestry-business-and-economics/agroforestry/) + [Muthuri 2023 — Livelihoods & carbon review](https://www.sciencedirect.com/science/article/pii/S266671932300064X) |
+| M5 Design & Implementation ✅ | — | [USDA NAC — Agroforestry Practices](https://www.fs.usda.gov/nac/practices/) + [USDA NAC — Publications library](https://www.fs.usda.gov/nac/resources/publications/index.php) |
+| M6 Management ✅ | — | [Agroforestry.org — Overstory #190: Silvopasture](https://agroforestry.org/the-overstory/80-overstory-190-silvopasture-an-agroforestry-practice) + [UNL — Silvopastures on Wooded Sites](https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1029&context=agroforestnotes) |
+
+## Course 49 — Agrivoltaics (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Fundamentals ✅ | — | [DOE — Agrivoltaics: Solar & Agriculture Co-Location](https://www.energy.gov/cmei/systems/agrivoltaics-solar-and-agriculture-co-location) + [USDA Climate Hubs NE — Agrivoltaics](https://www.climatehubs.usda.gov/hubs/northeast/topic/agrivoltaics-coming-soon-farm-near-you) |
+| M2 System Design ✅ | — | [Oregon State — Agrivoltaics Research](https://agsci.oregonstate.edu/agrivoltaics) + [InSPIRE — OpenEI wiki](https://openei.org/wiki/InSPIRE) |
+| M3 Crop Selection ✅ | — | [USDA Climate Hub NW — Agrivoltaics](https://www.climatehubs.usda.gov/hubs/northwest/topic/agrivoltaics-pairing-solar-power-and-agriculture-northwest) + [NCAT — Crops Suited to Agrivoltaics](https://www.ncat.org/blog/crops-uniquely-suited-to-growth-in-agrivoltaic-settings/) |
+| M4 Livestock Integration ✅ | — | [American Solar Grazing Association](https://solargrazing.org/) + [UW-Extension — Solar Grazing](https://economicdevelopment.extension.wisc.edu/reset/solar-grazing/) |
+| M5 Policy & Incentives ✅ | — | [USDA RD — REAP grants](https://www.rd.usda.gov/programs-services/energy-programs/rural-energy-america-program-renewable-energy-systems-energy-efficiency-improvement-guaranteed-loans) + [USDA ERS — Common Ground for Ag & Solar](https://www.ers.usda.gov/amber-waves/2024/april/common-ground-for-agriculture-and-solar-energy-federal-funding-supports-research-and-development-in-agrivoltaics) |
+| M6 Future Trends ✅ | — | [IEA PVPS — Dual Land Use](https://iea-pvps.org/key-topics/dual-land-use-agriculture-solar-power-production/) + [Dutta 2026 — Agrivoltaics progress & prospects](https://www.sciencedirect.com/science/article/pii/S2950409026000316) |
+
+## Course 50 — Carbon Farming & Markets (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Fundamentals ✅ | — | [CSU — Soil Carbon Solutions Center](https://www.soilcarbonsolutionscenter.com/resources-guide) + [USDA NRCS — Soil Carbon Monitoring](https://www.nrcs.usda.gov/about/priorities/inflation-reduction-act/soil-carbon-monitoring-and-research-network) |
+| M2 Carbon Credit Protocols ✅ | — | [Verra — VM0042](https://verra.org/methodologies/vm0042-improved-agricultural-land-management-v2-2/) + [Climate Action Reserve — Soil Enrichment Protocol](https://climateactionreserve.org/how/protocols/ncs/soil-enrichment/) |
+| M3 Measurement & Verification ✅ | — | [FAO — GSOC-MRV Protocol](https://openknowledge.fao.org/handle/20.500.14283/cb0509en) + [Smith 2019 — Measuring soil carbon change](https://pmc.ncbi.nlm.nih.gov/articles/PMC6973036/) |
+| M4 Carbon Farming Practices ✅ | — | [NRCS — Climate-Smart Mitigation Activities](https://www.nrcs.usda.gov/conservation-basics/climate/climate-smart-mitigation-activities) + [USDA Climate Hub CA — Soil Health & Carbon](https://www.climatehubs.usda.gov/hubs/california/topic/soil-health-soil-amendments-and-carbon-farming) |
+| M5 Business ✅ | — | [Iowa State AgDM A1-76 — Sell Carbon Credits](https://www.extension.iastate.edu/agdm/crops/html/a1-76.html) + [UNL — Carbon Credit Contract Checklist](https://cap.unl.edu/news/ag-carbon-credit-contract-checklist/) |
+| M6 Future of Carbon Markets ✅ | — | [GAO-25-107128 — Voluntary Carbon Markets](https://www.gao.gov/products/gao-25-107128) + [CRS — Carbon Credit Markets & Commodity Exchange Act](https://www.congress.gov/crs-product/R48095) |
+
+
 ## Parked resources (researched, best fit in later courses)
 
 | Resource | Fits course | Notes |
@@ -489,6 +600,20 @@ Update this file each time new resources are found or integrated.
 | [USDA Climate Hubs](https://www.climatehubs.usda.gov/) + [NRCS Climate-Smart Mitigation](https://www.nrcs.usda.gov/conservation-basics/climate/climate-smart-mitigation-activities) | Course 39 + any climate/adaptation module | Integrated ✅ — regional adaptation + practice list |
 | [Penn State — Dairy nutrition hub](https://extension.psu.edu/animals-and-livestock/dairy/nutrition-and-feeding) + [Missouri G2230 — Beef BCS](https://extension.missouri.edu/publications/g2230) | Course 38 + any livestock-nutrition module | Integrated ✅ |
 | [Cornell CEA](https://cea.cals.cornell.edu/) + [USDA Urban Ag Toolkit](https://www.nrcs.usda.gov/sites/default/files/2022-10/USDA-UrbanAg-Toolkit.pdf) | Course 40 + any urban/CEA module | Integrated ✅ |
+
+| [Purdue E-276 BSF guide](https://extension.entm.purdue.edu/publications/E-276/E-276.html) + [CGIAR BSF practical guide](https://cgspace.cgiar.org/items/e940c11d-8082-434a-bc62-a2cc44703c8d) | Course 42 + any insect farming module | Integrated — intro & setup |
+| [SRAC tilapia series](https://srac.msstate.edu/tilapia.html) + [AgMRC tilapia](https://www.agmrc.org/commodities-products/aquaculture/aquaculture-fin-fish-species/tilapia) | Course 43 + aquaculture species modules | Integrated — species overview & markets |
+| [NMSU CR680 aquaponics](https://pubs.nmsu.edu/_circulars/CR680/) + [Oklahoma State aquaponics](https://extension.okstate.edu/fact-sheets/principles-of-small-scale-aquaponics) | Course 44 + aquaponics modules | Integrated — water parameters & principles |
+| [UF/IFAS SS662 oyster mushrooms](https://ask.ifas.ufl.edu/publication/SS662) + [Cornell Specialty Mushrooms](https://smallfarms.cornell.edu/resources/specialty-mushroom-cultivation/) | Course 45 + mushroom cultivation modules | Integrated — cultivation intro & business models |
+| [VT SPES-818 Indoor Vertical Farms](https://pubs.ext.vt.edu/SPES/spes-818-what-are-indoor-vertical-farms.html) + [Cornell CEA](https://cea.cals.cornell.edu/) | Course 46 + CEA/indoor farming modules | Integrated — vertical farming definition |
+| [DOE Agrivoltaics](https://www.energy.gov/cmei/systems/agrivoltaics-solar-and-agriculture-co-location) + [InSPIRE wiki](https://openei.org/wiki/InSPIRE) | Course 49 + solar-agriculture modules | Integrated — co-location research & design tools |
+| [USDA NAC](https://www.fs.usda.gov/nac/) + [SARE Agroforestry Training Manual](https://northcentral.sare.org/resources/training-manual-for-applied-agroforestry-practices/) | Course 48 + agroforestry modules | Integrated — five practices & design |
+| [Rodale Institute FST](https://rodaleinstitute.org/science/farming-systems-trial/) + [NRCS Regenerative Pilot](https://www.nrcs.usda.gov/programs-initiatives/regenerative-pilot-program) | Course 47 + regenerative/transition modules | Integrated — 40-yr trial & USDA definition |
+| [Verra VM0042](https://verra.org/methodologies/vm0042-improved-agricultural-land-management-v2-2/) + [CAR Soil Enrichment](https://climateactionreserve.org/how/protocols/ncs/soil-enrichment/) | Course 50 + carbon credit modules | Integrated — leading soil carbon protocols |
+| [Iowa State AgDM A1-76 carbon credits](https://www.extension.iastate.edu/agdm/crops/html/a1-76.html) + [UNL contract checklist](https://cap.unl.edu/news/ag-carbon-credit-contract-checklist/) | Course 50 M5 + any carbon business module | Integrated — selling credits & contracts |
+| [GAO-25-107128 voluntary carbon markets](https://www.gao.gov/products/gao-25-107128) + [CRS R48095 carbon markets](https://www.congress.gov/crs-product/R48095) | Course 50 M6 + any carbon market policy module | Integrated — federal role & outlook |
+| [ASGA solar grazing](https://solargrazing.org/) + [UW-Extension solar grazing](https://economicdevelopment.extension.wisc.edu/reset/solar-grazing/) | Course 49 M4 + any solar-livestock module | Integrated — sheep grazing on solar arrays |
+| [IEA PVPS dual land use](https://iea-pvps.org/key-topics/dual-land-use-agriculture-solar-power-production/) + [Dutta 2026 review](https://www.sciencedirect.com/science/article/pii/S2950409026000316) | Course 49 M6 + any agrivoltaics trends module | Integrated — global outlook |
 
 ## How to add resources
 
