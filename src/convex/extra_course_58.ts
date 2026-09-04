@@ -74,6 +74,22 @@ Metrics Interpretation Guide:
   R² < 0.7:    Weak — improve features or collect more data`,
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UF/IFAS AE571 - AI For Crop Yield Forecasting",
+              url: "https://ask.ifas.ufl.edu/publication/AE571",
+              note: "Field surveys, crop models, remote sensing and ML approaches compared.",
+            },
+            {
+              label: "Crop yield prediction using ML: systematic literature review",
+              url: "https://www.sciencedirect.com/science/article/pii/S2772375524003228",
+              note: "Quick developments in ML and sensing for affordable yield estimation.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -181,6 +197,22 @@ Feature Importance for Corn Yield Prediction:
   5. Planting date:                    5-8%
   6. Total season precipitation:       5-10%
   7. Previous year yield:              3-5%`,
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Agu Advisor - ML Crop Yield Models Based on Meteorological Features",
+              url: "https://journals.ametsoc.org/view/journals/aies/1/4/AIES-D-22-0002.1.xml",
+              note: "Combining in-season imageries with meteorological and survey data.",
+            },
+            {
+              label: "EOS - Satellite Time Series: Detecting Trend and Seasonal Change",
+              url: "https://eos.com/blog/satellite-time-series/",
+              note: "Using time series of satellite images for agricultural monitoring.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -291,6 +323,22 @@ EC Survey Cost-Benefit:
   ROI:                      2-5× first year for 500+ acres`,
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "SoilWeb - UC Davis",
+              url: "https://soilweb.ucdavis.edu/",
+              note: "Soil series and texture lookup for field characterization.",
+            },
+            {
+              label: "ISRIC/SoilGrids - Global 250m soil property maps",
+              url: "https://soilgrids.org/",
+              note: "Open global soil data for feature engineering in yield models.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -397,6 +445,22 @@ Remote Sensing Feature Engineering Pipeline:
   6. Calculate AUC, max, mean, std across season
   7. Compute residuals vs 3-year baseline
   8. Add all features to ML model feature matrix`,
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Planet - Satellite Data Time Series for Agriculture",
+              url: "https://www.planet.com/pulse/seeing-signal-through-the-noise-using-satellite-data-time-series-for-agriculture/",
+              note: "High-frequency observations as yield-prediction features.",
+            },
+            {
+              label: "Karmakar 2024 - Crop monitoring by multimodal remote sensing",
+              url: "https://www.sciencedirect.com/science/article/pii/S2352938523001751",
+              note: "Optical-radar fusion for cropland features in prediction models.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -523,6 +587,22 @@ Deployment Checklist:
   □ Annual retraining pipeline scheduled`,
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UF/IFAS AE571 - AI approaches to yield prediction",
+              url: "https://ask.ifas.ufl.edu/publication/AE571",
+              note: "ML model selection and evaluation for yield forecasting.",
+            },
+            {
+              label: "GitHub - Crop yield prediction using weather and NDVI",
+              url: "https://github.com/abhiwagh95/Crop-yield-prediction-using-weather-data-and-NDVI-time-series",
+              note: "End-to-end pipeline: historical production + weather + NDVI + ML.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -633,6 +713,22 @@ Deployment Architecture:
   React/Streamlit → Farmer dashboard
   Grafana → Model monitoring dashboard
   Docker/Kubernetes → Container orchestration`,
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Hybrid Deep Learning Model for Crop Yield Prediction (open access)",
+              url: "https://www.mdpi.com/2071-1050/18/8/3806",
+              note: "LSTM-CNN architecture combining temporal and spatial features.",
+            },
+            {
+              label: "Knowledge-guided ML model with soil moisture for corn yield",
+              url: "https://arxiv.org/html/2503.16328v1",
+              note: "Integrating APSIM simulation with deep transfer learning.",
+            },
+          ],
         },
         {
           type: "quiz",

@@ -50,6 +50,22 @@ export const extraCourse53: ExtraCourse = {
           type: "paragraph",
           text: "Getting Started — Site Selection & Setup\nEssential Equipment:\n1. Wire cages: 0.9m × 0.6m × 0.5m (14-16 gauge wire, 1.9cm openings)\n2. Solid resting board or mat: Prevents sore hocks on wire floor\n3. Water system: Nipple drinkers ($1-2 each) or ceramic crocks (tip-resistant)\n4. Feeders: Wall-mounted to prevent waste ($3-10 each)\n5. Hay rack: Wire or PVC, mounted outside cage ($5-15)\n6. Nesting boxes: 30cm × 30cm × 25cm for does with kits ($5-10 each)\n7. Scale: For weighing rabbits and monitoring growth ($20-50)\n8. Record book: Breeding dates, litter sizes, weights\n\nScale Reference:\n- Starter (1 buck + 3 does): 5-10m² — $300-800 setup\n- Small farm (1 buck + 10 does): 15-25m² — $1,500-4,000 setup\n- Medium farm (5 bucks + 50 does): 80-150m² — $8,000-25,000 setup\n- Commercial (20+ bucks + 200+ does): 300m²+ — $30,000-100,000 setup\n\nSite Selection:\n- Location: Well-drained, level ground away from flood zones\n- Shelter: Protection from rain, wind, sun, and predators\n- Ventilation: Fresh air flow without direct drafts on cages\n- Access: Easy daily access for feeding, watering, and cleaning\n- Water source: Clean, reliable water supply within hose distance\n- Waste management: Plan for manure collection and composting\n\nClimate Considerations:\n- Heat sensitivity: Rabbits die above 30°C — shade/misting critical\n- Cold tolerance: Handle cold well with shelter and deep bedding\n- Optimal range: 15-25°C (59-77°F)\n- Humidity: 50-70% (avoid damp conditions — respiratory disease risk)\n- Summer management: Frozen water bottles, shade cloth, misting fans\n- Winter management: Wind breaks, deep bedding, check water isn't frozen",
         },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "NCAT - Small-Scale Sustainable Rabbit Production",
+              url: "https://www.ncat.org/publication/small-scale-sustainable-rabbit-production/",
+              note: "Complete intro to meat-rabbit production and sustainable management.",
+            },
+            {
+              label: "UMass - Rabbit Housing",
+              url: "https://www.umass.edu/agriculture-food-environment/crops-dairy-livestock-equine/fact-sheets/rabbit-housing",
+              note: "Cage, hutch and building options: make plans before you buy.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is the feed conversion ratio (FCR) for rabbits compared to other livestock?", options: ["2:1 (worse than chickens)", "4:1 (best of any livestock)", "8:1 (same as cattle)", "12:1 (worst of all livestock)"], answerIndex: 1 },
           { question: "Why are rabbits particularly sensitive to heat?", options: ["They have thick fur and few sweat glands, making thermoregulation difficult above 30°C", "They eat more in hot weather", "Heat makes them aggressive", "Heat causes immediate death at any temperature"], answerIndex: 0 },
@@ -79,6 +95,22 @@ export const extraCourse53: ExtraCourse = {
         {
           type: "paragraph",
           text: "Facility Layout & Management\n\nOutdoor Rabbitry Layout:\n- Raised cages on posts (60cm off ground) for predator protection\n- Orient: Long axis east-west for shade management\n- Shade: 50-70% shade cloth over cages in summer\n- Drainage: Slight slope away from cages (prevents flooding)\n- Predator protection: Hardware cloth (not chicken wire — raccoons tear through)\n- Access: Central aisle 1.2m wide for wheelbarrow access\n\nIndoor Rabbitry Layout:\n- Room temperature: 15-25°C (59-77°F) year-round\n- Ventilation: Fresh air exchange without drafts on cages\n  - Target: 15-20 air changes per hour in commercial facilities\n  - Fan placement: Wall-mounted exhaust, not blowing on rabbits\n- Lighting: 8-12 hours light (natural or LED), dark period for rest\n- Humidity: 50-70% (use dehumidifier in damp climates)\n- Odor: Well-ventilated rabbitries have minimal odor\n\nCommercial Facility Components:\n- Cage rows: 2-3 tiers high, central aisle 1.5m wide\n- Manure collection: Belts or trays under each row, emptied weekly\n- Feed storage: Dry, rodent-proof room with 2-4 week supply\n- Feed preparation area: Scale, mixing equipment\n- Processing area: Clean room with stainless surfaces, drainage\n- Freezer storage: -18°C, capacity for 2-4 weeks production\n- Record keeping area: Desk, computer, filing system\n\nSpace Requirements Per Rabbit:\n- Growing kits (weaned-12 weeks): 0.1m² per rabbit\n- Breeding does: 0.5m² + nesting box (0.1m²)\n- Bucks: 0.3m² per rabbit\n- Meat rabbits (finishing): 0.2m² per rabbit\n- Total for 100 meat rabbits: 20-30m² cage space + aisles = 40-60m² facility\n\nClimate Management:\n- Hot weather: Frozen water bottles in cage, misting system, shade cloth, fans\n- Cold weather: Wind breaks, deep bedding in hutches, check water isn't frozen\n- Humidity control: Ventilation is primary tool, avoid wet bedding\n- Temperature monitoring: Thermometer at rabbit level (not room level)\n- Action threshold: Move to climate-controlled space above 30°C or below 5°C",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UMass - Rabbit Housing (detail)",
+              url: "https://www.umass.edu/agriculture-food-environment/crops-dairy-livestock-equine/fact-sheets/rabbit-housing",
+              note: "Draft-free ventilation, space requirements and predator protection.",
+            },
+            {
+              label: "NCAT - Small-Scale Rabbit Production (housing section)",
+              url: "https://www.ncat.org/publication/small-scale-sustainable-rabbit-production/",
+              note: "Colony vs cage systems and equipment needs.",
+            },
+          ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "Why is hardware cloth preferred over chicken wire for rabbit housing?", options: ["It is cheaper", "Hardware cloth is stronger and prevents raccoons and predators from tearing through", "It looks better", "Rabbits prefer the taste of hardware cloth"], answerIndex: 1 },
@@ -110,6 +142,22 @@ export const extraCourse53: ExtraCourse = {
           type: "paragraph",
           text: "Kit Rearing — Week by Week Guide\n\nDay 0 (Kindling):\n- Do NOT disturb doe for first 24 hours (stress can cause kit rejection)\n- Check kit count on Day 2 (remove dead kits to prevent disease)\n- Ensure nest is clean, dry, and well-bedded\n- Verify doe is nursing: Check bellies are round and full after nursing\n- Nest temperature target: 30-33°C (use heat lamp if ambient <20°C)\n- Kit mortality normal: 10-30% in first week (predominantly from cold or starvation)\n\nDay 3-7:\n- Kits growing rapidly, gaining 5-10g per day\n- Belly check daily: Full = nursing well, flat = may need foster nursing\n- If doe rejects kits: Can foster onto another doe (max 10-12 kits total)\n- Maintain nest cleanliness (spot-clean wet bedding)\n\nDay 10-14:\n- Eyes opening around Day 10\n- Kits becoming mobile, starting to explore nest\n- Begin nibbling hay and pellets from Day 12\n- Check for mastitis in doe (hard, hot mammary glands)\n- Fur growing rapidly\n\nDay 14-21:\n- Kits actively exploring cage, very mobile\n- Continue nursing but supplementing with hay and pellets\n- Provide unlimited timothy hay\n- Start offering small amounts of leafy greens from Day 18\n- Separate doe from kits' primary nesting area if aggressive\n\nDay 21-28 (Weaning Preparation):\n- Weaning begins: Separate doe from kits for increasing periods\n- Provide grower pellets (18-20% protein)\n- Monitor weight gain: Target 100-150g per week\n- Check for diarrhea (coccidiosis risk highest at weaning)\n\nDay 28-42 (Post-Weaning):\n- Complete weaning: Does fully separated from kits\n- Separate by sex immediately (prevent unwanted breeding — sexual maturity at 4-5 months)\n- Transfer to grower cages (0.2m² per rabbit)\n- Expected weights: 1-1.5 kg at 8 weeks, 2-2.5 kg at 12 weeks\n- Monitor for: GI stasis, respiratory issues, ear mites\n\nMortality Benchmarks:\n- Kit mortality (0-8 weeks): 10-30% (normal, improves with experience)\n- Growing mortality (8-12 weeks): 2-5%\n- Overall weaning to market: 90-95% survival\n- Causes of kit mortality: Cold exposure (40%), starvation (25%), crushing (15%), disease (10%)\n\nWeaning Strategies:\n- Early weaning (Day 5): Higher doe productivity, higher kit mortality risk\n- Conventional weaning (Day 8): Best balance of productivity and survival\n- Late weaning (Day 10+): Lower doe productivity, slightly better kit survival\n- Recommended for beginners: Day 8 conventional weaning",
         },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USU - Basic Rabbit Selection and Breeding Considerations",
+              url: "https://extension.usu.edu/small-acreage-livestock/research/basic-rabbit-selection-and-breeding-consideration",
+              note: "Choosing bucks and does that will thrive and produce.",
+            },
+            {
+              label: "MSU - Rabbit Tracks: Breeding Techniques and Management",
+              url: "https://www.canr.msu.edu/resources/rabbit_tracks_breeding_techniques_and_management",
+              note: "Always take the doe to the buck: territorial mating protocol.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "Why must the doe always be brought to the buck's cage for mating, not the reverse?", options: ["Bucks are too heavy to move", "Does are territorial and will attack a buck placed in their cage", "Bucks refuse to mate in strange locations", "It doesn't matter which cage is used"], answerIndex: 1 },
           { question: "What is the primary cause of kit mortality in the first week?", options: ["Predators", "Cold exposure and starvation", "Genetic defects", "Overfeeding"], answerIndex: 1 },
@@ -139,6 +187,22 @@ export const extraCourse53: ExtraCourse = {
         {
           type: "paragraph",
           text: "Feed Cost Analysis & Management\n\nFeed Conversion Economics:\n- FCR: 4 lbs feed = 1 lb live weight\n- Market weight: 2.5 kg live (1.3 kg dressed)\n- Feed consumed to market: 10 kg per rabbit\n- Feed cost: $0.80-1.20 per kg of feed = $8-12 per rabbit feed cost\n- Revenue: 1.3 kg × $15/kg = $19.50 per dressed rabbit\n- Feed cost ratio: 40-60% of revenue (competitive with other livestock)\n\nCost-Effective Feed Sources:\n- Homegrown hay: If you have land, hay production costs $0.10-0.20/bale\n- Bulk pellet purchases: 50-100 lb bags reduce per-unit cost 20-30%\n- Garden waste: Kale, carrot tops, beet greens (free nutritional supplements)\n- Moringa leaves: Exceptional nutritional value if climate allows growth\n- Comfrey: High-protein perennial, excellent rabbit forage\n\nSigns of Good Nutrition:\n- Bright, alert behavior and active eating\n- Smooth, well-formed droppings (round, dry, consistent size)\n- Healthy coat (glossy, no fur loss)\n- Steady weight gain in growing rabbits\n- Good litter size and kit survival in does\n- Consistent appetite (not picky eating)\n\nSigns of Nutritional Problems:\n- GI stasis (no droppings): Usually from low-fiber diet — increase hay immediately\n- Diarrhea: Often from too many greens, sugary treats, or sudden diet change\n- Obesity: Reduce pellets, increase hay, limit treats\n- Poor coat/fur loss: Possible protein deficiency or mite infestation\n- Small litters/poor kit survival: Check doe nutrition during pregnancy\n- Overgrown teeth: Insufficient hay (teeth need constant wear)\n\nFoods to Avoid (Toxic or Harmful):\n- Iceberg lettuce: Contains lactucarium (laxative, causes diarrhea)\n- Potatoes, potato tops: Toxic alkaloids\n- Corn: High starch, causes GI problems\n- Chocolate, caffeine: Toxic to rabbits\n- Avocado: High fat, potentially toxic\n- Rhubarb: Toxic oxalates\n- Onions, garlic: Blood cell damage\n- Apple seeds, cherry pits: Cyanide in seeds\n- Processed human food: Salt, sugar, preservatives",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "MSU - Rabbit Tracks: Feeds and Feeding",
+              url: "https://www.canr.msu.edu/resources/rabbit_tracks_feeds_and_feeding",
+              note: "Pelleted feed nutrition, hay supplementation and water needs.",
+            },
+            {
+              label: "Merck Vet Manual - Nutrition of Rabbits",
+              url: "https://www.merckvetmanual.com/exotic-and-laboratory-animals/rabbits/nutrition-of-rabbits",
+              note: "Vitamins A, D, E requirements and ad-lib hay guidelines.",
+            },
+          ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "Why is unlimited hay the most important component of a rabbit's diet?", options: ["It provides the most protein", "It provides essential fiber for gut motility and wears down continuously growing teeth", "It is the cheapest feed option", "Rabbits prefer the taste of hay over pellets"], answerIndex: 1 },
@@ -170,6 +234,22 @@ export const extraCourse53: ExtraCourse = {
           type: "paragraph",
           text: "Preventive Health Care Program\n\nDaily Health Checks:\n- Observe behavior and appetite (any rabbit not eating = emergency)\n- Check droppings: Should be round, dry, consistent size and color\n- Monitor water intake (decreased drinking often first sign of illness)\n- Remove uneaten fresh food within 12 hours\n- Note any sneezing, nasal discharge, or eye discharge\n\nWeekly Health Checks:\n- Weigh each rabbit (weight loss >10% in a week = investigate)\n- Inspect ears for mites (dark crusty debris)\n- Check teeth for overgrowth or malocclusion\n- Examine feet for sore hocks (redness, sores)\n- Clean and sanitize water bottles and feeders\n- Check cage condition (broken wire, sharp edges)\n\nMonthly Health Tasks:\n- Deep clean entire facility (disinfect with dilute bleach or Virkon)\n- Review breeding stock body condition (thin or overweight)\n- Rotate feed stock (use oldest first)\n- Check ventilation system functioning\n- Review and update health records\n\nQuarterly Health Tasks:\n- Deworm if needed (fecal egg count test)\n- Full dental examination (molar spurs common in older rabbits)\n- Assess breeding stock productivity (cull low performers)\n- Review biosecurity protocols\n\nBiosecurity Protocol:\n- Quarantine new rabbits: 2 weeks minimum, separate facility\n- Limit visitor access to rabbitry area\n- Change clothes/boots between rabbit facilities if multi-site\n- Wash hands before handling rabbits (each time)\n- Separate sick rabbits immediately into isolation cage\n- Clean and disinfect isolation cage daily\n- Never share equipment between sick and healthy rabbits\n\nEmergency Kit (Keep at Rabbitry):\n- Critical Care for herbivores (syringe feeding formula)\n- Simethicone drops (gas relief)\n- Meloxicam (anti-inflammatory, veterinary prescribed)\n- Ivermectin (ear mites, parasites)\n- Enrofloxacin (antibiotic, veterinary prescribed)\n- Syringes (1ml, 5ml, 10ml)\n- Cotton balls, gauze, antiseptic\n- Towel for restraint\n- Scale for monitoring weight\n\nWhen to Call a Vet:\n- Not eating for >12 hours (GI stasis risk)\n- Diarrhea not resolved in 24 hours\n- Nasal discharge lasting >3 days\n- Difficulty breathing or wheezing\n- Head tilt or loss of balance\n- Swelling anywhere on body\n- Bleeding from any body opening\n- Sudden death in flock (possible RHDV2)",
         },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Szendrő 2012 - Management of Reproduction on rabbit farms",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4093116/",
+              note: "Reproductive health, disease prevention and performance at scale.",
+            },
+            {
+              label: "ProAgrimedia - Rabbit Farming: Breeding and Herd Management",
+              url: "https://www.proagrimedia.com/livestock/rabbit-farming-part-5-breeding-and-herd-management/",
+              note: "Average litter size (6 kits) and annual production planning.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is the most common emergency in rabbit health management?", options: ["Ear mites", "GI stasis (gastrointestinal hypomotility)", "Sore hocks", "Fur loss"], answerIndex: 1 },
           { question: "How long should new rabbits be quarantined before introducing to your existing herd?", options: ["1 day", "3 days", "2 weeks minimum", "No quarantine needed"], answerIndex: 2 },
@@ -199,6 +279,22 @@ export const extraCourse53: ExtraCourse = {
         {
           type: "paragraph",
           text: "Marketing & Sales Channels\n\nRabbit Meat Products & Pricing:\n| Product              | Price Range    | Margin  | Target Market              |\n|---------------------|---------------|---------|----------------------------|\n| Whole rabbit (fresh) | $8-12/kg      | 50-65%  | Restaurants, ethnic markets |\n| Cut portions (fresh) | $15-25/kg     | 60-75%  | Farmers markets, direct    |\n| Whole rabbit (organic)| $15-20/kg    | 65-80%  | Premium restaurants        |\n| Cut portions (organic)| $25-35/kg   | 70-85%  | Direct, online             |\n| Sausages (rabbit)    | $20-30/kg     | 65-80%  | Farmers markets, online    |\n| Smoked rabbit        | $25-40/kg     | 70-85%  | Specialty stores           |\n\nNon-Meat Products:\n- Fur pelts: $10-50/pelt (depending on breed and quality)\n- Angora wool: $30-60/kg (Angora breed only)\n- Breeding stock: $20-300 per rabbit (quality dependent)\n- Manure: $5-10 per 20-liter bag (excellent garden fertilizer)\n- Manure tea: Liquid fertilizer for foliar feeding\n\nTarget Customer Segments:\n1. Restaurants: French, Italian, Chinese, Portuguese, Greek cuisine\n2. Ethnic food markets: Caribbean, African, Eastern European communities\n3. Health-conscious consumers: High protein, low fat, low cholesterol\n4. Farm-to-table movement: Local, sustainable protein seekers\n5. Pet food manufacturers: Whole frozen rabbits (growing market)\n6. Fur/craft markets: Raw pelts, processed angora\n\nSales Channel Comparison:\n| Channel              | Margin | Volume  | Effort   | Startup Difficulty |\n|---------------------|--------|---------|----------|-------------------|\n| Farmers market       | 70-85% | Low     | High     | Low               |\n| Restaurant supply    | 55-70% | Medium  | Medium   | Medium            |\n| Online direct        | 65-80% | Medium  | Medium   | Medium            |\n| Wholesale            | 35-50% | High    | Low      | High (USDA req.)  |\n| Ethnic specialty     | 60-75% | Medium  | Medium   | Low               |\n\nMarketing Strategies:\n- 'Sustainable protein' branding: Highlight 4:1 FCR vs beef 8:1\n- Chef partnerships: Provide free samples, recipe development\n- Tasting events: Rabbit sausage samples at farmers markets\n- Recipe cards: Include with every sale (overcome unfamiliarity)\n- Social media: Behind-the-scenes farm content, recipe videos\n- Food shows: National Restaurant Association, Fancy Food Show\n\nChallenges & Solutions:\n1. Consumer unfamiliarity: Tastings + recipe education\n2. Cultural taboos (some markets): Focus on pet food and fur markets\n3. Processing regulations: Check state/local requirements early\n4. Shelf life: Develop reliable cold chain (refrigerated delivery)\n5. Competition from chicken: Differentiate on nutrition and sustainability",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "ProAgrimedia - Rabbit Farming: Breeding and Herd Management",
+              url: "https://www.proagrimedia.com/livestock/rabbit-farming-part-5-breeding-and-herd-management/",
+              note: "Marketing channels and harvest-to-market workflow.",
+            },
+            {
+              label: "NCAT - Small-Scale Sustainable Rabbit Production",
+              url: "https://www.ncat.org/publication/small-scale-sustainable-rabbit-production/",
+              note: "Business planning and direct-market strategies.",
+            },
+          ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is the typical dress-out yield from a live rabbit to retail cuts?", options: ["70-75%", "45-50%", "30-35%", "80-85%"], answerIndex: 1 },

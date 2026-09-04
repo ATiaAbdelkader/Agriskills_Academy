@@ -81,6 +81,22 @@ ET₀ Calculation (Simplified Penman-Monteith):
     γ  = Psychrometric constant`,
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "FAO-56 Crop Evapotranspiration",
+              url: "https://www.fao.org/4/x0490e/x0490e00.htm",
+              note: "The Penman-Monteith foundation behind all AI irrigation algorithms.",
+            },
+            {
+              label: "Moustafa 2026 - IoT-enabled smart irrigation systems review",
+              url: "https://www.sciencedirect.com/science/article/pii/S0378377426004968",
+              note: "Systematic review of IoT-integrated real-time irrigation technologies.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -181,6 +197,22 @@ Power Budget (Solar Sensor Node):
   Battery:                12V × 7Ah = 84 Wh (7 days autonomy)
   ───────────────────────────────────────
   Result: 40× energy margin — fully self-sustaining`,
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UMN - Soil Moisture Sensors for Irrigation Scheduling",
+              url: "https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/irrigation/soil-moisture-sensors-irrigation-scheduling",
+              note: "Sensor types: tensiometers, capacitance probes and TDR.",
+            },
+            {
+              label: "EPA WaterSense - Soil Moisture-Based Controllers",
+              url: "https://www.epa.gov/watersense/soil-moisture-based-irrigation-controllers",
+              note: "How sensor controllers override schedules and save water.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -284,6 +316,22 @@ Performance Comparison (100-acre corn, 5-year average):
   ML (XGBoost):           160mm applied, 182 bu/acre (27% less water)
   MPC:                    145mm applied, 184 bu/acre (34% less water)
   Hybrid MPC+ML:          135mm applied, 186 bu/acre (39% less water)`,
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Wei 2024 - Irrigation with AI: Problems, Premises and Progress",
+              url: "https://link.springer.com/article/10.1007/s44230-024-00072-4",
+              note: "97-citation review: optimizing scheduling, detecting malfunctions.",
+            },
+            {
+              label: "AI Irrigation Scheduling: 13 Advances",
+              url: "https://yenra.com/ai20/irrigation-scheduling/",
+              note: "ET, soil-moisture forecasts, telemetry and satellite signals.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -398,6 +446,22 @@ Catch Can Test Protocol:
   6. Repeat quarterly and after any system maintenance`,
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "OĞUZTÜRK 2025 - AI-driven irrigation for sustainable water",
+              url: "https://www.sciencedirect.com/science/article/pii/S2772375525002151",
+              note: "67-citation review: sensor networks, ML algorithms, adaptive systems.",
+            },
+            {
+              label: "WiseConn - AI in Agriculture: Irrigation Optimization",
+              url: "https://wiseconn.com/ai-in-agriculture-irrigation-optimization/",
+              note: "Dynamic data-driven decisions adjusting schedules in real time.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -492,6 +556,22 @@ Water Quality Sensor Budget:
   Annual calibration/maintenance:          $500-1,000
   ────────────────────────────────────────────
   Total (3 zones + 1 source):             $4,000-10,000`,
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "NMSU CR680 - Aquaponics Water Quality Parameters",
+              url: "https://pubs.nmsu.edu/_circulars/CR680/",
+              note: "DO, ammonia, pH monitoring as the basis for AI water-quality models.",
+            },
+            {
+              label: "Cheng 2022 - Anomaly Detection for IoT Time Series in Agriculture",
+              url: "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.890563/full",
+              note: "Stream-data anomaly methods applicable to water quality monitoring.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -619,6 +699,22 @@ Deficit Irrigation Strategies:
   PRD (vineyards):      Save 30-50% water, may improve quality
   Managed stress:       Save 15-25% water, 5-10% yield trade-off
   Full optimization:    Save 25-35% water, maintain full yield`,
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Moustafa 2026 - IoT smart irrigation (integration framework)",
+              url: "https://www.sciencedirect.com/science/article/pii/S0378377426004968",
+              note: "System architecture for integrating sensors, AI and valve control.",
+            },
+            {
+              label: "OĞUZTÜRK 2025 - AI irrigation conservation outcomes",
+              url: "https://www.sciencedirect.com/science/article/pii/S2772375525002151",
+              note: "Water savings, yield improvement and sustainability metrics.",
+            },
+          ],
         },
         {
           type: "quiz",

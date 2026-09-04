@@ -94,6 +94,22 @@ Revenue Projection (50 hens, pasture-raised):
   Net Profit:      $500-2,700/year`,
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Penn State - Poultry and Chicken Farming",
+              url: "https://extension.psu.edu/animals-and-livestock/poultry/",
+              note: "Adapting existing buildings and choosing breeds for your goals.",
+            },
+            {
+              label: "NDSU - Beginners Guide to Raising Chickens",
+              url: "https://www.ndsu.edu/agriculture/extension/publications/beginners-guide-raising-chickens",
+              note: "Breed selection, brooder setup and first-week care.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -202,6 +218,22 @@ Predator-Proofing Checklist:
   □ Run roof covered
   □ No gaps >2.5cm anywhere
   □ Automatic coop door lock at dusk`,
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Virginia Tech - Small-scale Poultry Housing",
+              url: "https://pubs.ext.vt.edu/2902/2902-1092/2902-1092.html",
+              note: "Design plans, ventilation and window placement for small coops.",
+            },
+            {
+              label: "Penn State - Small Scale Poultry Housing",
+              url: "https://extension.psu.edu/small-scale-poultry-housing/",
+              note: "Draft-free house design with windows for ventilation.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -313,6 +345,22 @@ FCR Comparison:
   Beef:             6.0-8.0 kg feed/kg gain`,
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Penn State - Nutrition and Feeding",
+              url: "https://extension.psu.edu/animals-and-livestock/poultry/nutrition-and-feeding/",
+              note: "Pelleted diets improve broiler efficiency: intake, weight gain, FCR.",
+            },
+            {
+              label: "UMD - Feeding the Flock",
+              url: "https://extension.umd.edu/resource/feeding-flock",
+              note: "Matching ration to bird type: pullet, layer or broiler.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -418,6 +466,22 @@ Egg Economics (50 hens):
   Gross Revenue:  $40,820/year (at premium pricing)
   Operating Cost: $8,000-12,000/year
   Net Profit:     $28,820-32,820/year`,
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Penn State - Small-Scale Egg Production",
+              url: "https://extension.psu.edu/small-scale-egg-production-organic-and-conventional/",
+              note: "USDA Grade AA/A/B standards and retail requirements.",
+            },
+            {
+              label: "USDA FSIS - Shell Eggs from Farm to Table",
+              url: "http://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
+              note: "Choose clean uncracked eggs and look for the USDA grade shield.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -541,6 +605,22 @@ Emergency Kit Checklist:
   □ Epsom salt foot soak basin`,
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UNH - Poultry Health & Management for Small Flock",
+              url: "https://extension.unh.edu/resource/poultry-health-management-small-flock",
+              note: "Preventing bacterial, viral and parasitic diseases through environment control.",
+            },
+            {
+              label: "USDA APHIS - Defend the Flock",
+              url: "https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock",
+              note: "Free biosecurity tools and resources for all poultry handlers.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -662,6 +742,22 @@ Annual Revenue Scenarios (100 hens, 24,000 eggs):
   Scenario D (premium retail): 2,000 doz × $8.00 = $16,000
 
   Marketing channel choice = 3× revenue difference!`,
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Texas A&M AgriLife - Backyard Chicken Flocks for Beginners",
+              url: "https://agrilifetoday.tamu.edu/2020/04/01/backyard-chicken-flocks-for-beginners/",
+              note: "Growing trend across rural, suburban and urban settings.",
+            },
+            {
+              label: "UF/IFAS AN239 - Raising Backyard Chickens for Eggs",
+              url: "https://ask.ifas.ufl.edu/publication/AN239",
+              note: "200-240 eggs per hen per year with breed and age considerations.",
+            },
+          ],
         },
         {
           type: "quiz",

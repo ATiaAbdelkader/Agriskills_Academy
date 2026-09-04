@@ -110,6 +110,22 @@ Startup Cost Scenarios:
     Total:              $90,000-275,000`,
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Penn State - Dairy Food Processing",
+              url: "https://extension.psu.edu/food-safety-and-quality/dairy-food-processing",
+              note: "Food safety plans for small-scale cheesemakers and processors.",
+            },
+            {
+              label: "Cornell CALS - Dairy Extension Certificate Program",
+              url: "https://cals.cornell.edu/dairy-extension/for-large-processors/certificate-program-courses",
+              note: "Core curriculum: dairy science, food safety and specialized courses.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -224,6 +240,22 @@ Batch Pasteurization Protocol:
    Target: Cool from 63°C to 4°C in under 2 hours.`,
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "PMC - Effect of Heat Pasteurization on Milk Safety",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12026572/",
+              note: "Pathogen destruction, shelf-life extension and quality impacts.",
+            },
+            {
+              label: "FDA - Food Safety and Raw Milk",
+              url: "https://www.fda.gov/food/buy-store-serve-safe-food/food-safety-and-raw-milk",
+              note: "Pasteurization as a basic public health measure since decades.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -325,6 +357,22 @@ Aging Room Requirements:
   Airflow:     Gentle, indirect circulation
   Surface:     Food-grade (stainless, tile, or food-safe wood)
   Lighting:    Dim (light degrades surface colors)`,
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "NMSU E216 - Making Homemade Cheese",
+              url: "https://pubs.nmsu.edu/_e/E216/",
+              note: "General cheesemaking process with recipes for multiple cheese types.",
+            },
+            {
+              label: "Penn State - Farmstead and Artisan Cheesemaking",
+              url: "https://extension.psu.edu/farmstead-and-artisan-cheesemaking/",
+              note: "Planning, decision-making and food safety for aspiring cheesemakers.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -449,6 +497,22 @@ Kefir vs Yogurt Comparison:
           More consistent results`,
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UAF CES - Making Yogurt at Home",
+              url: "https://www.uaf.edu/ces/publications/database/food/making-yogurt.php",
+              note: "Save 1 cup of yogurt as starter for next batch: the maintenance cycle.",
+            },
+            {
+              label: "USU - Fermented Yogurt",
+              url: "https://extension.usu.edu/preserve-the-harvest/fermented-yogurt",
+              note: "Starter culture activation, incubation and storage methods.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -561,6 +625,22 @@ Revenue per Product Line (50L cream/week):
   Annual (50 weeks):                   $72,000/year`,
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Penn State - Thinking About Value-added Dairy",
+              url: "https://extension.psu.edu/thinking-about-value-added-dairy-we-can-help/",
+              note: "Ice Cream Short Course, Cultured Products and Pasteurization training.",
+            },
+            {
+              label: "Wisconsin CIAS - Value-added Processing (PDF)",
+              url: "https://cias.wisc.edu/wp-content/uploads/sites/194/2008/07/dyw-chp7_chp8_chp91.pdf",
+              note: "Milk, cream, cheese, butter and ice cream at small scale.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -665,6 +745,22 @@ Disposal Decision Tree:
   Past date by >1 week → DISCARD
   Temperature abuse (>4°C for >2 hrs) → DISCARD
   Not sure → DISCARD (better safe than sorry)`,
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Wisconsin Cheese Makers Association - Food Safety",
+              url: "https://www.wischeesemakersassn.org/food-safety",
+              note: "FSMA-compliant templates: SOPs, Records and Support Documents.",
+            },
+            {
+              label: "USDA NAL - Safety and Quality of Milk and Cheese",
+              url: "https://www.nal.usda.gov/research-tools/food-safety-research-projects/safety-and-quality-improvement-milk-and-cheese",
+              note: "HACCP-based management and biofilm prevention on contact surfaces.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -774,6 +870,22 @@ Marketing Channel ROI:
   Online store:      $20-100/order, scalable, shipping costs
   Farm events:       $50-200/attendee, high margin, brand building
   Subscription CSA:  $20-40/week/customer, predictable revenue`,
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Penn State - Value-added Dairy (business courses)",
+              url: "https://extension.psu.edu/thinking-about-value-added-dairy-we-can-help/",
+              note: "Courses and technical assistance for dairy business development.",
+            },
+            {
+              label: "Dairy Network - Big Rewards in Small-Scale Dairy Processing",
+              url: "https://www.dairynetwork.com/doc/big-rewards-in-small-scale-dairy-processing-0001",
+              note: "Key products: milk, yogurt, cheese, ice cream and butter in niche markets.",
+            },
+          ],
         },
         {
           type: "quiz",

@@ -50,6 +50,22 @@ export const extraCourse52: ExtraCourse = {
           type: "paragraph",
           text: "Getting Started — Site Selection & Setup\nEssential Equipment:\n1. Enclosure: Wire mesh cage, greenhouse, or dedicated pen (1m high walls)\n2. Substrate: Soil + leaf litter mix (5-10cm deep, 60% soil + 40% organic matter)\n3. Shelter: Coconut shells, terracotta tiles, or PVC pipe sections (1 per 10-15 snails)\n4. Feeding trays: Shallow ceramic or plastic dishes (prevents substrate contamination)\n5. Misting system: Manual spray bottle or automated timer-based misting\n6. Thermometer/hygrometer: Monitor temperature and humidity daily\n7. Mesh/netting: Predator protection (birds, rats, toads)\n8. Calcium source: Crushed eggshells or oyster shell powder (always available)\n\nScale Reference:\n- Starter (100 snails): 1-2m² in a container or small pen — $200-500\n- Small farm (1,000 snails): 5-10m² dedicated pen — $1,000-5,000\n- Medium farm (10,000 snails): 50-100m² with greenhouse — $5,000-20,000\n- Commercial (100,000+ snails): 500m²+ with climate control — $20,000-100,000\n\nSite Selection Criteria:\n- Shaded location: Partial shade (50-70%), avoid direct afternoon sun\n- Drainage: Slight slope for water runoff (snails drown in standing water)\n- Accessibility: Easy to reach for daily feeding and monitoring\n- Predator-free: Away from poultry, ducks, rats, toads\n- Water access: For misting and cleaning\n- Odor management: Away from residential neighbors (fresh snail farms have minimal odor)\n\nClimate Requirements:\n- Optimal temperature: 20-30°C (68-86°F)\n- Humidity: 70-90% RH (relative humidity)\n- Rainfall: Adequate natural humidity or supplement with misting\n- Direct sun protection: Shade cloth (50-70% shade)\n- Frost protection: Critical — snails die below 5°C for extended periods\n\nRegulatory Considerations:\n- Check local regulations (some regions restrict Giant African Snail as invasive)\n- Food safety permits for meat sales\n- Organic certification if marketing as organic\n- Export permits for international sales",
         },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA NAL - Snail Farming",
+              url: "https://www.nal.usda.gov/farms-and-agricultural-production-systems/snail-farming",
+              note: "Heliciculture definition, species overview and nutritional value.",
+            },
+            {
+              label: "Wikibooks - Heliciculture/Farming Snails",
+              url: "https://en.wikibooks.org/wiki/Heliciculture/Farming_Snails",
+              note: "Practical guide: 59-75F, 75-95% humidity, escape-proof enclosures.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What makes snail farming one of the lowest-cost livestock operations?", options: ["Snails eat only meat", "Near-zero feed cost from vegetable waste, minimal space and water needs", "Snails require expensive equipment", "Snails need large pastures"], answerIndex: 1 },
           { question: "What is the optimal humidity range for most commercial snail species?", options: ["20-40% RH", "50-60% RH", "70-90% RH", "95-100% RH"], answerIndex: 2 },
@@ -79,6 +95,22 @@ export const extraCourse52: ExtraCourse = {
         {
           type: "paragraph",
           text: "Temperature & Light Management\n\nTemperature Requirements:\n- Optimal range: 20-30°C (68-86°F)\n- Below 15°C: Snails enter estivation (summer dormancy) or hibernation\n- Above 35°C: Heat stress, lethal within hours without shade/water\n- Daily variation: ±5°C is acceptable and natural\n- Night temperature: Can drop 3-5°C below daytime (natural rhythm)\n\nHeating for Cold Climates:\n- Heat mats: Thermostatically controlled under enclosure floor ($30-100)\n- Ceramic heat emitters: Radiation heat without light ($25-50)\n- Greenhouse heaters: Forced-air or radiant ($200-1,000)\n- Insulation: Straw bales, bubble wrap, polystyrene ($50-200)\n- Target: Maintain above 15°C during active season\n\nLighting:\n- Photoperiod: 12 hours light / 12 hours dark (natural or artificial)\n- Avoid direct sunlight (causes overheating and desiccation)\n- UVB light: Beneficial for calcium metabolism and shell strength\n- Supplemental LED: Low-cost option for indoor systems ($20-50)\n- Natural light preferred: Greenhouse or shaded outdoor pens\n\nSeasonal Management Calendar:\n- Spring (March-May): Active feeding resumes, breeding begins, increase feeding\n- Summer (June-August): Peak activity, watch for heat stress, maximum egg production\n- Autumn (September-November): Increased feeding, egg laying peaks, prepare for winter\n- Winter (December-February): Dormancy management, reduce feeding, maintain minimum temperature\n\nCold Climate Winter Strategies:\nOption A: Indoor overwintering — Move all snails to heated indoor space, maintain 18-22°C, continue breeding\nOption B: Managed dormancy — Allow natural hibernation in insulated pen at 8-12°C, snails seal shell opening with epiphragm, survive 3-4 months without food\nOption C: Seasonal production — Hatch in spring, harvest in autumn, rest farm in winter (simplest for beginners)\n\nHumidity-Temperature Balance:\n- High temp + low humidity = rapid dehydration (danger zone)\n- High humidity + low temp = fungal infection risk\n- Ideal: 22-28°C with 75-85% RH\n- Monitor daily: Thermometer + hygrometer at substrate level",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA NAL - Snail Farming (housing section)",
+              url: "https://www.nal.usda.gov/farms-and-agricultural-production-systems/snail-farming",
+              note: "Invasive-species precautions and enclosure requirements.",
+            },
+            {
+              label: "Molluscs.at - Snail Cultivation",
+              url: "https://www.molluscs.at/gastropoda/terrestrial/helix/cultivation.html",
+              note: "European species management: Cornu aspersum and Helix pomatia.",
+            },
+          ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What happens to snails when temperature drops below 15°C for extended periods?", options: ["They become more active", "They enter estivation or hibernation and stop eating", "They immediately die", "They breed more aggressively"], answerIndex: 1 },
@@ -110,6 +142,22 @@ export const extraCourse52: ExtraCourse = {
           type: "paragraph",
           text: "Hatchery Management — Maximizing Survival\n\nEgg Collection Protocol:\n- Check breeding pen soil weekly for egg clusters (look for disturbed soil)\n- Carefully excavate eggs using small spoon or brush\n- Place eggs in incubation container (do not bury — just place on moist surface)\n- Handle gently — eggs are fragile and temperature-sensitive\n- Record: Date, parent ID, clutch size, expected hatch date\n\nIncubation Setup:\n- Container: Plastic tub with mesh lid (ventilation critical)\n- Substrate: 3-5cm moist vermiculite or coconut coir (not garden soil — mold risk)\n- Moisture: Damp but not wet (squeeze test)\n- Temperature: 25-28°C optimal (hatching rate drops 20% below 20°C)\n- Duration: 14-30 days depending on temperature and species\n- Ventilation: Mesh lid prevents mold while maintaining humidity\n- Do not disturb: Opening container disrupts humidity equilibrium\n\nHatchling Rearing:\n- Container: Small plastic tubs (20cm × 30cm × 15cm high)\n- Substrate: 2-3cm moist coconut coir + crushed eggshell\n- Density: 50-100 hatchlings per tub (do not overcrowd)\n- Feed: Finely chopped cucumber, lettuce, moringa leaves\n- Feed preparation: Cut to 5mm pieces (hatchlings cannot chew large pieces)\n- Feeding frequency: Daily (small amounts, remove uneaten within 12 hours)\n- Calcium: Dust food with fine eggshell powder daily\n- Growth rate: 1mm per week in first 3 months\n- Transfer to main pen: When shell reaches 2-3cm diameter (usually 8-12 weeks)\n\nSurvival Rate Benchmarks:\n- Egg to hatchling: 70-90% (temperature and humidity critical)\n- Hatchling to juvenile (3 months): 50-70% (predation, disease, nutrition)\n- Juvenile to adult (6-8 months): 80-90% (most robust stage)\n- Overall egg-to-market: 30-55% (improves significantly with experience)\n\nBreeding Stock Selection (Selective Breeding Program):\n- Select largest, fastest-growing snails from each generation\n- Criteria: Shell size, growth rate, shell color/shape, feeding activity\n- Avoid: Cracked shells, slow growers, inactive snails\n- Maintain breeding population: 50-200 snails for a commercial farm\n- Replace breeding stock every 2-3 years (genetic vigor declines)\n- Record keeping: Track parentage, growth rates, egg production per snail\n- Genetic diversity: Maintain at least 10 unrelated bloodlines\n\nCommon Breeding Problems:\n- No egg laying: Temperature too low, insufficient calcium, snails too young\n- Low hatch rate: Humidity too low/high, temperature fluctuation, fungal infection\n- High hatchling mortality: Predation, desiccation, overfeeding (mold on food)\n- Shell deformities: Calcium deficiency, poor nutrition, overcrowding",
         },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "PMC - Standardized protocol for laboratory rearing and breeding of snails",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12558528/",
+              note: "Egg laying, hatching and survival monitoring protocols.",
+            },
+            {
+              label: "Heliciculture - Wikipedia lifecycle & reproduction",
+              url: "https://en.wikipedia.org/wiki/Heliciculture",
+              note: "Reproductive biology, hermaphroditism and egg clutch management.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "Why are snails described as hermaphroditic yet still need a partner to reproduce?", options: ["They change gender seasonally", "They have both organs but most species require cross-fertilization for viable eggs", "Only one organ functions at a time", "They need a partner for emotional reasons"], answerIndex: 1 },
           { question: "What is the optimal incubation temperature for snail eggs to maximize hatch rate?", options: ["15-18°C", "25-28°C", "32-35°C", "38-40°C"], answerIndex: 1 },
@@ -139,6 +187,22 @@ export const extraCourse52: ExtraCourse = {
         {
           type: "paragraph",
           text: "Cost-Effective Feed Production & Management\n\nGrowing Your Own Feed:\n- Moringa trees: Plant 10-20 trees, harvest leaves every 3-4 weeks, $0 cost after planting\n- Sweet potato vines: Rapid spreading, continuous leaf harvest\n- Banana plants: Leaves + peels, tropical staple\n- Compost: Kitchen waste → compost → attract insects (bonus protein)\n- Duckweed: Grows in small ponds, 25-45% protein, excellent supplement\n- Banana trunk: Cut cross-sections placed in pen — snails graze for days\n\nFeed Preparation:\n1. Wash all vegetables thoroughly (remove pesticide residue)\n2. Chop into 2-5cm pieces (snails cannot chew large pieces)\n3. Dust with crushed eggshell powder (calcium enrichment)\n4. Rotate feed types for balanced nutrition\n5. Mix moringa leaves into other feed (palatability bridge)\n\nSigns of Good Nutrition:\n✓ Active feeding — snails emerge within 30 minutes of feeding time\n✓ Healthy shell growth — smooth, strong, consistent color\n✓ Regular egg production — 2-4 clutches per year per snail\n✓ Good body color — consistent, species-typical pigmentation\n✓ Consistent growth — 1-3mm shell growth per week in juveniles\n✓ Active mating behavior during breeding season\n\nSigns of Poor Nutrition:\n✗ Thin, brittle shells — calcium deficiency (add more eggshells/limestone)\n✗ Slow growth — protein deficiency (add fish meal, moringa, spirulina)\n✗ Reduced egg production — multiple factors (temperature, nutrition, stress)\n✗ Lethargy — possible illness or environmental stress\n✗ Shell discoloration — mineral deficiency or pH imbalance\n✗ Shell erosion — acidic conditions or insufficient calcium\n\nSeasonal Feed Adjustments:\n- Summer: Increase water-rich vegetables (cucumber, watermelon), provide shade\n- Winter: Reduce feeding during dormancy, no feeding when temperature <15°C\n- Rainy season: More leafy greens (abundant, fresh)\n- Dry season: More water-rich vegetables, increase misting\n- Breeding season: Increase calcium and protein (egg production demands)\n\nFeed Cost Calculation (1,000 snails):\n- Moringa leaves (free, homegrown): $0\n- Kitchen/garden waste: $0\n- Market vegetables (supplement): $30-60/month\n- Calcium supplements: $5-10/month\n- Fish meal supplement: $10-20/month\n- Total: $45-90/month for 1,000 snails ($0.045-0.09/snail/month)\n- Revenue at harvest: 700 market snails × 30g × $20/kg = $420\n- Feed cost ratio: 10-15% of revenue (excellent for livestock)",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Rygało-Galewska 2023 - Calcium and magnesium on snail growth",
+              url: "https://www.mdpi.com/2077-0472/13/11/2055",
+              note: "Dietary calcium (10.35%) vs magnesium effects on growth and mortality.",
+            },
+            {
+              label: "Edible Snail Production in Europe (open access)",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9597773/",
+              note: "Feed composition, calcium metabolism and commercial production data.",
+            },
+          ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "Why is calcium the most critical mineral in a snail's diet?", options: ["It helps snails move faster", "40% of a snail's shell is calcium carbonate — without adequate calcium, shells become thin and brittle", "Calcium improves meat flavor", "Snails use calcium for temperature regulation"], answerIndex: 1 },
@@ -170,6 +234,22 @@ export const extraCourse52: ExtraCourse = {
           type: "paragraph",
           text: "Processing Methods & Value-Added Products\n\n1. Fresh Snail Meat (Highest Volume)\n   - Extraction: Insert fork or flat needle into shell, twist and pull meat\n   - Remove intestinal tract (dark string-like organ)\n   - Wash thoroughly: Rinse 3-4 times in clean water with salt (removes slime)\n   - Blanch: 30 seconds in boiling water ( loosens grip, cleans)\n   - Final rinse: Cold water, drain completely\n   - Fresh shelf life: 2-3 days refrigerated (2-4°C)\n   - Frozen shelf life: 6-12 months (-18°C)\n   - Price: $15-40/kg fresh, $25-50/kg frozen\n\n2. Canned Escargot (Premium Market)\n   - Process: Extract → clean → blanch → pack in garlic butter or brine\n   - Sterilize: Pressure canning at 115°C for 30-40 minutes\n   - Shelf life: 2-3 years unopened\n   - Price: $15-40 per can (6-12 snails per can)\n   - Market: French restaurants, gourmet food stores\n\n3. Snail Eggs (Ttielles — West African Delicacy)\n   - Harvest from breeding soil before hatching (7-14 days after laying)\n   - Sift through soil to separate eggs\n   - Wash gently in clean water\n   - Package in small containers with moist tissue\n   - Price: $50-150/kg (fresh), $100-250/kg (processed)\n   - Market: African and Caribbean restaurants, specialty food stores\n\n4. Snail Slime / Mucus (Highest Value per kg)\n   - Extraction method: Stress with salt/vinegar solution → collect mucus\n   - Purification: Filtration, centrifugation, preservation\n   - Drying: Spray dry or freeze dry into powder\n   - Active compounds: Glycoprotein, allantoin, glycolic acid\n   - Cosmetics use: Anti-aging creams, wound healing, skin brightening\n   - Price: $100-1,000/kg (depending on purity)\n   - Market: Cosmetics manufacturers, pharmaceutical companies\n\n5. Snail Shell Products\n   - Calcium supplement: Clean, grind, encapsulate ($5-15/kg)\n   - Craft material: Painted, decorated, jewelry ($10-30/kg)\n   - Garden amendment: Crushed shells for calcium-rich soil ($3-8/kg)\n   - Animal feed additive: Calcium supplement for poultry ($3-5/kg)\n\nValue Chain Summary:\n| Product          | Processing Level | Price Range    | Margin  | Market Difficulty |\n|-----------------|-----------------|---------------|---------|-------------------|\n| Live whole       | Minimal          | $10-20/kg     | 40-60%  | Low               |\n| Fresh meat       | Moderate         | $15-40/kg     | 50-70%  | Low-Medium        |\n| Canned escargot  | High             | $15-40/can    | 60-75%  | Medium            |\n| Snail eggs       | Moderate         | $50-150/kg    | 65-80%  | Medium            |\n| Snail slime      | High             | $100-1,000/kg | 75-90%  | High              |",
         },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "HobbyFarms - Escargot Farming, or Heliciculture",
+              url: "https://www.hobbyfarms.com/escargot-farming-or-heliciculture/",
+              note: "Harvest timing, pen design and basic processing.",
+            },
+            {
+              label: "Starting Snail Farming in the USA",
+              url: "https://www.efinancialmodels.com/starting-snail-farming-in-the-usa/",
+              note: "Species selection, climate control and market entry.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is the purpose of purging snails for 3-5 days before harvest?", options: ["To make snails grow larger", "To purge the digestive system for cleaner, better-tasting meat", "To kill parasites", "To make shells easier to remove"], answerIndex: 1 },
           { question: "What is the maximum safe temperature for storing live snails?", options: ["0-5°C", "10-15°C", "20-25°C", "30-35°C"], answerIndex: 1 },
@@ -199,6 +279,22 @@ export const extraCourse52: ExtraCourse = {
         {
           type: "paragraph",
           text: "Marketing & Sales Channels\n\nTarget Markets:\n1. Restaurants: French escargot, African cuisine, Caribbean, fusion restaurants\n2. Ethnic food markets: African, Caribbean, West Indian specialty stores\n3. Supermarkets: Packaged snail products (processed, branded)\n4. Online sales: Dried, canned, frozen products shipped nationally\n5. Export: Live snails and processed products to Europe, Middle East\n6. Farmers markets: Fresh meat, value-added products\n\nBranding Strategies:\n- 'Free-range' snails: Premium positioning (+20-40% price premium)\n- 'Organic' (if using organic feed): +40-80% premium\n- 'Locally farmed': Freshness and community connection\n- 'Sustainable protein': Environmental story (low carbon, low water)\n- 'African heritage': Cultural authenticity for diaspora markets\n- Farm story: Behind-the-scenes content, farm tours, social media\n\nSales Channel Comparison:\n| Channel           | Margin | Volume  | Effort   | Best For              |\n|------------------|--------|---------|----------|----------------------|\n| Farmers market    | 70-80% | Low     | High     | Fresh meat, brand    |\n| Restaurant supply | 50-70% | Medium  | Medium   | Consistent orders    |\n| Online store      | 60-75% | Medium  | Medium   | Processed products   |\n| Wholesale         | 30-50% | High    | Low      | Volume, canned/frozen|\n| Export             | 40-60% | High    | High     | Live snails, premium |\n\nMarketing Tactics:\n- Chef partnerships: Provide free samples, develop recipes together\n- Tasting events: Let people try before they buy (overcome unfamiliarity)\n- Recipe cards: Include with every purchase\n- Social media: Farm process videos, recipe demonstrations\n- Food trade shows: National Restaurant Association, Fancy Food Show\n- Local media: Farm features in newspapers, food blogs\n\nChallenges & Mitigation:\n1. Consumer unfamiliarity: Tastings, education, recipe development\n2. Perishability: Develop processing capability early\n3. Seasonal production: Plan for year-round supply (breed in rotation)\n4. Predators: Secure enclosures, monitor regularly\n5. Regulatory: Verify local permits, food safety requirements early\n6. Competition from imports: Differentiate on freshness, local, organic",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "HobbyFarms - Escargot Farming (business section)",
+              url: "https://www.hobbyfarms.com/escargot-farming-or-heliciculture/",
+              note: "Revenue potential and market positioning for snail products.",
+            },
+            {
+              label: "Wikibooks - Heliciculture economics",
+              url: "https://en.wikibooks.org/wiki/Heliciculture/Farming_Snails",
+              note: "Cost breakdowns and market channels.",
+            },
+          ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "Which sales channel typically offers the highest profit margin for snail products?", options: ["Wholesale to distributors", "Export to Europe", "Direct farmers market sales (70-80%)", "Online bulk sales"], answerIndex: 2 },

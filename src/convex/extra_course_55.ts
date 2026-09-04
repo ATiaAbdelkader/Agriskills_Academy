@@ -107,6 +107,22 @@ Beekeeping Calendar (Temperate Climate):
   Nov-Dec:  Leave bees alone — check stores monthly`,
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Honeybee Health Coalition - Hive Health Best Management Practices",
+              url: "https://honeybeehealthcoalition.org/resources/hive-health-best-management-practices/",
+              note: "Comprehensive BMPs compiled from multiple authoritative sources.",
+            },
+            {
+              label: "Penn State - Honey Bee Management Throughout the Seasons",
+              url: "https://extension.psu.edu/honey-bee-management-throughout-the-seasons/",
+              note: "Two-week inspection cycle and seasonal management calendar.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -216,6 +232,22 @@ Swarm Prevention Signs:
   □ Population outgrowing hive space
   □ Reduced egg-laying (queen restricting for prep)
   □ Action: Add space, split colony, or remove cells`,
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Mississippi State - Colony Growth and Seasonal Management",
+              url: "https://extension.msstate.edu/publications/colony-growth-and-seasonal-management-honey-bees",
+              note: "Swarming as the biggest March-April management challenge.",
+            },
+            {
+              label: "Penn State - Honey Bee Management (swarm prevention)",
+              url: "https://extension.psu.edu/honey-bee-management-throughout-the-seasons/",
+              note: "Adding brood frames and space to prevent swarm preparation.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -335,6 +367,22 @@ Quality Checkpoints:
   □ Labels: Source, date, weight, farm name`,
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Oklahoma State - Honey Harvest Methods & Breakeven",
+              url: "https://extension.okstate.edu/fact-sheets/beekeeping-honey-harvest-methods-costs-and-breakeven-calculations",
+              note: "Extraction methods, filtering and cost-per-jar analysis.",
+            },
+            {
+              label: "Honey moisture reduction and quality (open access)",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6133847/",
+              note: "Reducing moisture below 18% for shelf-stable honey.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -444,6 +492,22 @@ Diversified Bee Revenue (50 hives):
   Gross Revenue:                       $35,250
   Operating Cost:                      $8,000-15,000
   Net Profit:                          $20,250-27,250`,
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Penn State - Bee Products: propolis, royal jelly, beeswax",
+              url: "https://extension.psu.edu/honey-bee-management-throughout-the-seasons/",
+              note: "Beyond honey: propolis, royal jelly, beeswax and pollen.",
+            },
+            {
+              label: "Apitherapy overview (Honeybee Health Coalition)",
+              url: "https://honeybeehealthcoalition.org/resources/hive-health-best-management-practices/",
+              note: "Health applications of bee products in context of colony wellness.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -556,6 +620,22 @@ Hive Placement Guide:
   Blueberries: 1 hive per 1-2 acres (need 2+ visits)
   Cucumbers:   1 hive per 1-2 acres
   Watermelons: 1 hive per 1-2 acres`,
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UNH - What Growers Should Expect in Rented Colonies",
+              url: "https://extension.unh.edu/resource/what-grower-should-expect-colonies-rented-pollination",
+              note: "Colony strength, hive count and contract expectations.",
+            },
+            {
+              label: "SARE - Pollination Costs and Benefits: Almonds",
+              url: "https://www.sare.org/publications/managing-alternative-pollinators/chapter-one-the-business-of-pollination/pollination-costs-and-benefits-almonds/",
+              note: "Per-acre rental costs and yield response data.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -673,6 +753,22 @@ Marketing Channel Performance:
   Wholesale:       Lower margin, high volume
   Pollination:     High margin, seasonal
   Courses:         Highest margin, scalable`,
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Oklahoma State - Honey Harvest Methods (business section)",
+              url: "https://extension.okstate.edu/fact-sheets/beekeeping-honey-harvest-methods-costs-and-breakeven-calculations",
+              note: "Revenue from honey, wax, splits and pollination combined.",
+            },
+            {
+              label: "Honeybee Health Coalition - BMPs (management section)",
+              url: "https://honeybeehealthcoalition.org/resources/hive-health-best-management-practices/",
+              note: "Integrated approach to maximizing hive productivity and profit.",
+            },
+          ],
         },
         {
           type: "quiz",

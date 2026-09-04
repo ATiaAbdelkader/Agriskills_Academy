@@ -564,6 +564,118 @@ Update this file each time new resources are found or integrated.
 | M6 Future of Carbon Markets ✅ | — | [GAO-25-107128 — Voluntary Carbon Markets](https://www.gao.gov/products/gao-25-107128) + [CRS — Carbon Credit Markets & Commodity Exchange Act](https://www.congress.gov/crs-product/R48095) |
 
 
+## Course 51 — Seaweed Farming (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Introduction ✅ | — | [FAO Manual on Seaweed Farming](https://www.fao.org/4/ac416e/ac416e00.htm) + [NOAA Fisheries — Seaweed Aquaculture](https://www.fisheries.noaa.gov/national/aquaculture/seaweed-aquaculture) |
+| M2 Cultivation Techniques ✅ | — | [Evolution Road of Seaweed Aquaculture (open access)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7560192/) + [FAO — Seaweed Production Systems & SDGs](https://openknowledge.fao.org/handle/20.500.14283/cb3938en) |
+| M3 Harvesting & Processing ✅ | — | [UMaine Sea Grant — Post-harvest Processing](https://seagrant.umaine.edu/ums_research/e-17-01-sustainable-post-harvest-processing-and-value-addition-of-cultured-seaweed/) + [Effective Methods for Harvesting & Drying Seaweeds](https://agriculture.institute/fish-by-products-waste-utilization/harvesting-drying-seaweeds-methods/) |
+| M4 Microalgae Cultivation ✅ | — | [Tan 2020 — Microalgae Cultivation & Harvesting Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6999644/) + [Narala 2016 — PBR vs Open Pond](https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2016.00029/full) |
+| M5 Business & Marketing ✅ | — | [Webb 2023 — Seaweed & Food Security](https://www.sciencedirect.com/science/article/pii/S2211912423000160) + [NOAA — Seaweed Economic & Environmental Value](https://www.fisheries.noaa.gov/podcast/seaweed-miracle-macroalgae-major-economic-and-environmental-value) |
+| M6 Environmental Impact ✅ | — | [Pessarrodona 2024 — Carbon Removal by Seaweed](https://www.sciencedirect.com/science/article/pii/S0048969724006624) + [TNC — Seaweed as Climate Solution](https://www.nature.org/en-us/what-we-do/our-insights/perspectives/blue-carbon-seaweed-nature-based-climate-solution/) |
+
+## Course 52 — Heliculture / Snail Farming (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Introduction ✅ | — | [USDA NAL — Snail Farming](https://www.nal.usda.gov/farms-and-agricultural-production-systems/snail-farming) + [Wikibooks — Heliciculture](https://en.wikibooks.org/wiki/Heliciculture/Farming_Snails) |
+| M2 Housing & Environment ✅ | — | [USDA NAL — Snail Farming (housing)](https://www.nal.usda.gov/farms-and-agricultural-production-systems/snail-farming) + [Molluscs.at — Snail Cultivation](https://www.molluscs.at/gastropoda/terrestrial/helix/cultivation.html) |
+| M3 Breeding & Hatchery ✅ | — | [PMC — Standardized Protocol for Snail Rearing](https://pmc.ncbi.nlm.nih.gov/articles/PMC12558528/) + [Wikipedia — Heliciculture Lifecycle](https://en.wikipedia.org/wiki/Heliciculture) |
+| M4 Feeding & Nutrition ✅ | — | [Rygało-Galewska 2023 — Calcium & Magnesium on Growth](https://www.mdpi.com/2077-0472/13/11/2055) + [Edible Snail Production in Europe](https://pmc.ncbi.nlm.nih.gov/articles/PMC9597773/) |
+| M5 Harvesting & Processing ✅ | — | [HobbyFarms — Escargot Farming](https://www.hobbyfarms.com/escargot-farming-or-heliciculture/) + [Starting Snail Farming in the USA](https://www.efinancialmodels.com/starting-snail-farming-in-the-usa/) |
+| M6 Business & Marketing ✅ | — | [HobbyFarms — Escargot Farming (business)](https://www.hobbyfarms.com/escargot-farming-or-heliciculture/) + [Wikibooks — Heliciculture Economics](https://en.wikibooks.org/wiki/Heliciculture/Farming_Snails) |
+
+## Course 53 — Rabbit Farming (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Introduction ✅ | — | [NCAT — Small-Scale Sustainable Rabbit Production](https://www.ncat.org/publication/small-scale-sustainable-rabbit-production/) + [UMass — Rabbit Housing](https://www.umass.edu/agriculture-food-environment/crops-dairy-livestock-equine/fact-sheets/rabbit-housing) |
+| M2 Housing & Equipment ✅ | — | [UMass — Rabbit Housing (detail)](https://www.umass.edu/agriculture-food-environment/crops-dairy-livestock-equine/fact-sheets/rabbit-housing) + [NCAT — Rabbit Production (housing)](https://www.ncat.org/publication/small-scale-sustainable-rabbit-production/) |
+| M3 Breeding & Reproduction ✅ | — | [USU — Rabbit Selection & Breeding](https://extension.usu.edu/small-acreage-livestock/research/basic-rabbit-selection-and-breeding-consideration) + [MSU — Rabbit Tracks: Breeding](https://www.canr.msu.edu/resources/rabbit_tracks_breeding_techniques_and_management) |
+| M4 Feeding & Nutrition ✅ | — | [MSU — Rabbit Tracks: Feeds & Feeding](https://www.canr.msu.edu/resources/rabbit_tracks_feeds_and_feeding) + [Merck Vet Manual — Nutrition of Rabbits](https://www.merckvetmanual.com/exotic-and-laboratory-animals/rabbits/nutrition-of-rabbits) |
+| M5 Health & Disease ✅ | — | [Szendrő 2012 — Reproduction Management on Rabbit Farms](https://pmc.ncbi.nlm.nih.gov/articles/PMC4093116/) + [ProAgrimedia — Breeding & Herd Management](https://www.proagrimedia.com/livestock/rabbit-farming-part-5-breeding-and-herd-management/) |
+| M6 Harvesting & Marketing ✅ | — | [ProAgrimedia — Rabbit Farming (marketing)](https://www.proagrimedia.com/livestock/rabbit-farming-part-5-breeding-and-herd-management/) + [NCAT — Rabbit Production (business)](https://www.ncat.org/publication/small-scale-sustainable-rabbit-production/) |
+
+## Course 54 — Poultry Farming (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Introduction ✅ | — | [Penn State — Poultry and Chicken Farming](https://extension.psu.edu/animals-and-livestock/poultry/) + [NDSU — Beginners Guide to Raising Chickens](https://www.ndsu.edu/agriculture/extension/publications/beginners-guide-raising-chickens) |
+| M2 Housing & Infrastructure ✅ | — | [Virginia Tech — Small-scale Poultry Housing](https://pubs.ext.vt.edu/2902/2902-1092/2902-1092.html) + [Penn State — Small Scale Poultry Housing](https://extension.psu.edu/small-scale-poultry-housing/) |
+| M3 Nutrition & Feeding ✅ | — | [Penn State — Nutrition and Feeding](https://extension.psu.edu/animals-and-livestock/poultry/nutrition-and-feeding/) + [UMD — Feeding the Flock](https://extension.umd.edu/resource/feeding-flock) |
+| M4 Egg Production & Quality ✅ | — | [Penn State — Small-Scale Egg Production](https://extension.psu.edu/small-scale-egg-production-organic-and-conventional/) + [USDA FSIS — Shell Eggs from Farm to Table](http://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table) |
+| M5 Health & Disease ✅ | — | [UNH — Poultry Health & Management](https://extension.unh.edu/resource/poultry-health-management-small-flock) + [USDA APHIS — Defend the Flock](https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock) |
+| M6 Business & Marketing ✅ | — | [Texas A&M — Backyard Chickens for Beginners](https://agrilifetoday.tamu.edu/2020/04/01/backyard-chicken-flocks-for-beginners/) + [UF/IFAS AN239 — Raising Backyard Chickens for Eggs](https://ask.ifas.ufl.edu/publication/AN239) |
+
+## Course 55 — Beekeeping Advanced (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Introduction ✅ | — | [Honeybee Health Coalition — Hive Health BMPs](https://honeybeehealthcoalition.org/resources/hive-health-best-management-practices/) + [Penn State — Seasonal Management](https://extension.psu.edu/honey-bee-management-throughout-the-seasons/) |
+| M2 Hive Management ✅ | — | [Mississippi State — Colony Growth & Seasonal Management](https://extension.msstate.edu/publications/colony-growth-and-seasonal-management-honey-bees) + [Penn State — Swarm Prevention](https://extension.psu.edu/honey-bee-management-throughout-the-seasons/) |
+| M3 Honey Production ✅ | — | [Oklahoma State — Honey Harvest Methods & Breakeven](https://extension.okstate.edu/fact-sheets/beekeeping-honey-harvest-methods-costs-and-breakeven-calculations) + [Honey Moisture Reduction (open access)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6133847/) |
+| M4 Bee Products & Apitherapy ✅ | — | [Penn State — Bee Products: propolis, royal jelly, beeswax](https://extension.psu.edu/honey-bee-management-throughout-the-seasons/) + [Honeybee Health Coalition — Colony Wellness](https://honeybeehealthcoalition.org/resources/hive-health-best-management-practices/) |
+| M5 Pollination Services ✅ | — | [UNH — Rented Colony Expectations](https://extension.unh.edu/resource/what-grower-should-expect-colonies-rented-pollination) + [SARE — Pollination Costs: Almonds](https://www.sare.org/publications/managing-alternative-pollinators/chapter-one-the-business-of-pollination/pollination-costs-and-benefits-almonds/) |
+| M6 Business & Marketing ✅ | — | [Oklahoma State — Honey Business (breakeven)](https://extension.okstate.edu/fact-sheets/beekeeping-honey-harvest-methods-costs-and-breakeven-calculations) + [Honeybee Health Coalition — BMPs (productivity)](https://honeybeehealthcoalition.org/resources/hive-health-best-management-practices/) |
+
+## Course 56 — Dairy Processing (✅ 7/7 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Introduction ✅ | — | [Penn State — Dairy Food Processing](https://extension.psu.edu/food-safety-and-quality/dairy-food-processing) + [Cornell CALS — Dairy Extension Certificate](https://cals.cornell.edu/dairy-extension/for-large-processors/certificate-program-courses) |
+| M2 Milk Science & Pasteurization ✅ | — | [PMC — Heat Pasteurization on Milk Safety](https://pmc.ncbi.nlm.nih.gov/articles/PMC12026572/) + [FDA — Food Safety and Raw Milk](https://www.fda.gov/food/buy-store-serve-safe-food/food-safety-and-raw-milk) |
+| M3 Cheese Making ✅ | — | [NMSU E216 — Making Homemade Cheese](https://pubs.nmsu.edu/_e/E216/) + [Penn State — Farmstead & Artisan Cheesemaking](https://extension.psu.edu/farmstead-and-artisan-cheesemaking/) |
+| M4 Yogurt & Fermented ✅ | — | [UAF CES — Making Yogurt at Home](https://www.uaf.edu/ces/publications/database/food/making-yogurt.php) + [USU — Fermented Yogurt](https://extension.usu.edu/preserve-the-harvest/fermented-yogurt) |
+| M5 Butter, Ice Cream & Value-Added ✅ | — | [Penn State — Value-added Dairy](https://extension.psu.edu/thinking-about-value-added-dairy-we-can-help/) + [Wisconsin CIAS — Value-added Processing](https://cias.wisc.edu/wp-content/uploads/sites/194/2008/07/dyw-chp7_chp8_chp91.pdf) |
+| M6 Quality Control & Food Safety ✅ | — | [Wisconsin Cheese Makers — Food Safety](https://www.wischeesemakersassn.org/food-safety) + [USDA NAL — Safety & Quality of Milk and Cheese](https://www.nal.usda.gov/research-tools/food-safety-research-projects/safety-and-quality-improvement-milk-and-cheese) |
+| M7 Dairy Business & Marketing ✅ | — | [Penn State — Value-added Dairy (business)](https://extension.psu.edu/thinking-about-value-added-dairy-we-can-help/) + [Dairy Network — Big Rewards in Small-Scale Processing](https://www.dairynetwork.com/doc/big-rewards-in-small-scale-dairy-processing-0001) |
+
+## Course 57 — Crop Monitoring Technologies (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Introduction ✅ | — | [Karmakar 2024 — Multimodal Remote Sensing Review](https://www.sciencedirect.com/science/article/pii/S2352938523001751) + [NASA — Measuring Vegetation (NDVI & EVI)](https://science.nasa.gov/earth/earth-observatory/measuring-vegetation-ndvi-evi/) |
+| M2 Satellite Imagery ✅ | — | [Kanjir 2018 — Sentinel-2 Temporal Detection](https://www.mdpi.com/2220-9964/7/10/405) + [Planet — Satellite Data Time Series for Ag](https://www.planet.com/pulse/seeing-signal-through-the-noise-using-satellite-data-time-series-for-agriculture/) |
+| M3 Drone-Based Monitoring ✅ | — | [Gano 2024 — Drone Imaging for Phenotyping (188 cit.)](https://acsess.onlinelibrary.wiley.com/doi/full/10.1002/ppj2.20100) + [Zhang 2025 — UAV Multispectral Review](https://www.sciencedirect.com/science/article/pii/S2772375525006379) |
+| M4 Computer Vision ✅ | — | [Deep Learning & CV in Plant Disease (2025 review)](https://link.springer.com/article/10.1007/s10462-024-11100-x) + [GitHub Topics: crop-disease-detection](https://github.com/topics/crop-disease-detection) |
+| M5 Time-Series Analytics ✅ | — | [Wei 2025 — DL Anomaly Detection for Fields](https://pmc.ncbi.nlm.nih.gov/articles/PMC12116526/) + [Cheng 2022 — IoT Anomaly Detection in Ag](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.890563/full) |
+| M6 Decision Support ✅ | — | [DSSAT.net](https://dssat.net/) + [APSIM](https://www.apsim.info/) |
+
+## Course 58 — Yield Prediction (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Foundations ✅ | — | [UF/IFAS AE571 — AI For Crop Yield Forecasting](https://ask.ifas.ufl.edu/publication/AE571) + [Crop Yield Prediction Using ML Review](https://www.sciencedirect.com/science/article/pii/S2772375524003228) |
+| M2 Weather Data ✅ | — | [ML Crop Yield Models Based on Meteorological Features](https://journals.ametsoc.org/view/journals/aies/1/4/AIES-D-22-0002.1.xml) + [EOS — Satellite Time Series for Agriculture](https://eos.com/blog/satellite-time-series/) |
+| M3 Soil Data ✅ | — | [SoilWeb — UC Davis](https://soilweb.ucdavis.edu/) + [SoilGrids — Global Soil Properties](https://soilgrids.org/) |
+| M4 Remote Sensing ✅ | — | [Planet — Satellite Data Time Series](https://www.planet.com/pulse/seeing-signal-through-the-noise-using-satellite-data-time-series-for-agriculture/) + [Karmakar 2024 — Multimodal Remote Sensing](https://www.sciencedirect.com/science/article/pii/S2352938523001751) |
+| M5 Building ML Models ✅ | — | [UF/IFAS AE571 — AI Approaches](https://ask.ifas.ufl.edu/publication/AE571) + [GitHub — Crop Yield Prediction Pipeline](https://github.com/abhiwagh95/Crop-yield-prediction-using-weather-data-and-NDVI-time-series) |
+| M6 Advanced Techniques ✅ | — | [Hybrid DL Model for Crop Yield (open access)](https://www.mdpi.com/2071-1050/18/8/3806) + [Knowledge-Guided ML for Corn Yield](https://arxiv.org/html/2503.16328v1) |
+
+## Course 59 — AI Irrigation (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Fundamentals ✅ | — | [FAO-56 Crop Evapotranspiration](https://www.fao.org/4/x0490e/x0490e00.htm) + [Moustafa 2026 — IoT Smart Irrigation Review](https://www.sciencedirect.com/science/article/pii/S0378377426004968) |
+| M2 IoT Sensors ✅ | — | [UMN — Soil Moisture Sensors](https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/irrigation/soil-moisture-sensors-irrigation-scheduling) + [EPA WaterSense — Soil Moisture Controllers](https://www.epa.gov/watersense/soil-moisture-based-irrigation-controllers) |
+| M3 AI Algorithms ✅ | — | [Wei 2024 — Irrigation with AI (97 cit.)](https://link.springer.com/article/10.1007/s44230-024-00072-4) + [AI Irrigation Scheduling: 13 Advances](https://yenra.com/ai20/irrigation-scheduling/) |
+| M4 Variable Rate Irrigation ✅ | — | [OĞUZTÜRK 2025 — AI-Driven Irrigation (67 cit.)](https://www.sciencedirect.com/science/article/pii/S2772375525002151) + [WiseConn — AI in Agriculture](https://wiseconn.com/ai-in-agriculture-irrigation-optimization/) |
+| M5 Water Quality ✅ | — | [NMSU CR680 — Aquaponics Water Quality](https://pubs.nmsu.edu/_circulars/CR680/) + [Cheng 2022 — IoT Anomaly Detection](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.890563/full) |
+| M6 System Integration ✅ | — | [Moustafa 2026 — Smart Irrigation Architecture](https://www.sciencedirect.com/science/article/pii/S0378377426004968) + [OĞUZTÜRK 2025 — Conservation Outcomes](https://www.sciencedirect.com/science/article/pii/S2772375525002151) |
+
+## Course 60 — Plant Disease & Pest ID with AI (✅ 6/6 modules)
+
+| Module | GitHub repo | Website |
+|---|---|---|
+| M1 Introduction ✅ | — | [GitHub Topics: plant-disease-detection](https://github.com/topics/plant-disease-detection) + [GitHub Topics: crop-disease-detection](https://github.com/topics/crop-disease-detection) |
+| M2 Image Data & Datasets ✅ | — | [spMohanty/PlantVillage-Dataset](https://github.com/spmohanty/plantvillage-dataset) + [pratikkayal/PlantDoc-Dataset](https://github.com/pratikkayal/PlantDoc-Dataset) |
+| M3 Deep Learning Models ✅ | — | [Deep Learning & CV in Plant Disease (2025 review)](https://link.springer.com/article/10.1007/s10462-024-11100-x) + [ResearchGate — DL & CV Comprehensive Review](https://www.researchgate.net/publication/388105929) |
+| M4 Object Detection ✅ | — | [Ramalingam 2024 — YOLO in Agriculture Review](https://www.agroengineering.org/jae/article/view/1641/1285) + [Chinnadurai 2025 — YOLOv5 + Faster R-CNN](https://pmc.ncbi.nlm.nih.gov/articles/PMC12756223/) |
+| M5 Mobile & Edge ✅ | — | [GitHub — Leaf Disease Detection (FastAPI + Streamlit)](https://github.com/shukur-alom/leaf-diseases-detect) + [GitHub — AgriGuard AI Disease Detection](https://github.com/Rohitpawale23/AgriGaurd-AI-Crop-Disease-Detection) |
+| M6 IPM with AI ✅ | — | [Khalid 2023 — Small Pests Detection with DL](https://www.mdpi.com/2071-1050/15/8/6815) + [Springer 2025 — DL & CV Review (IPM context)](https://link.springer.com/article/10.1007/s10462-024-11100-x) |
+
+
 ## Parked resources (researched, best fit in later courses)
 
 | Resource | Fits course | Notes |

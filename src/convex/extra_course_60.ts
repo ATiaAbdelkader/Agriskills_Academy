@@ -39,6 +39,22 @@ export const extraCourse60: ExtraCourse = {
         { type: "note", tone: "info", text: "Real-world accuracy is always lower than lab accuracy. Field conditions introduce dirt, insects, mixed infections, unusual angles, and poor lighting that reduce model performance by 10-20%. Always test on field images, not just clean dataset images." },
         { type: "code", text: "DISEASE CATEGORIES & VISUAL SIGNATURES\n═══════════════════════════════════════════\n\nCategory     │ Prevalence │ Key Visual Signs              │ Chemical Control\n─────────────┼────────────┼───────────────────────────────┼──────────────────\nFungal       │ 70-80%     │ Concentric rings, powdery     │ Fungicides\n             │            │ growth, fuzzy mold, spots     │ (preventive)\n─────────────┼────────────┼───────────────────────────────┼──────────────────\nBacterial    │ 15-20%     │ Angular spots (vein-bounded), │ Copper-based\n             │            │ ooze, V-shaped wilt           │ (limited efficacy)\n─────────────┼────────────┼───────────────────────────────┼──────────────────\nViral        │ 5-10%      │ Mosaic, leaf curl, vein       │ NO cure—manage\n             │            │ clearing, stunting            │ vectors only\n─────────────┼────────────┼───────────────────────────────┼──────────────────\nPhysiological│ 5-10%      │ Uniform patterns matching     │ Correct nutrient\n             │            │ nutrient/ water deficiency    │ deficiency/stress\n═══════════════════════════════════════════\n\nEARLY DETECTION IMPACT\n─────────────────────\nDetection Week │ Crop Saved │ Treatment Efficacy │ Cost of Delay\nWeek 1         │ 80-90%     │ High               │ Baseline\nWeek 2         │ 60-70%     │ Moderate           │ +$15-25/hectare\nWeek 3         │ 30-40%     │ Low                │ +$40-60/hectare\nWeek 4+        │ <20%       │ Minimal            │ Often unviable" },
         { type: "video", caption: "Watch: The Global Crop Disease Challenge — How crop diseases impact food security and why AI-powered detection is transformative for smallholder farmers.", url: "https://www.youtube.com/watch?v=PXjktKz9n3k" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "GitHub Topics: plant-disease-detection",
+              url: "https://github.com/topics/plant-disease-detection",
+              note: "Curated open-source repos for CNN-based disease classification.",
+            },
+            {
+              label: "GitHub Topics: crop-disease-detection",
+              url: "https://github.com/topics/crop-disease-detection",
+              note: "AgriGuard (38+ diseases, 95% accuracy) and community projects.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What percentage of global crop losses are caused by diseases and pests annually?", options: ["5-10%", "20-40%", "50-60%", "70-80%"], answerIndex: 1 },
           { question: "Which disease type typically produces circular lesions with concentric rings?", options: ["Bacterial", "Viral", "Fungal", "Physiological"], answerIndex: 2 },
@@ -65,6 +81,22 @@ export const extraCourse60: ExtraCourse = {
         { type: "note", tone: "warn", text: "Always validate your dataset labels with at least two independent experts. Studies show that 8-12% of crowd-sourced agricultural disease labels are incorrect, which directly caps your model's achievable accuracy." },
         { type: "code", text: "AGRICULTURAL IMAGE DATASET BUILDING PIPELINE\n══════════════════════════════════════════════════════\n\nStep 1: COLLECTION TARGETS\n────────────────────────\nMinimum per class:     200 images (ideal: 500-1,000)\nTotal dataset:         5,000-50,000 images\nTrain/Val/Test split:  70% / 15% / 15%\nGroup split by plant:  Never same plant in train+test\n\nStep 2: DIVERSITY CHECKLIST\n────────────────────────\n□ 3+ lighting conditions (sun/overcast/shade)\n□ 3+ backgrounds (soil/mulch/other leaves)\n□ 2+ camera angles (top-down/45-degree)\n□ All severity levels (healthy to severe)\n□ Multiple crop varieties if applicable\n□ Multiple geographic regions if possible\n\nStep 3: ANNOTATION PROTOCOL\n────────────────────────\nType              │ Time/Image │ Accuracy │ Use Case\nImage-level       │ 5-10 sec   │ ~98%     │ Screening apps\nBounding box      │ 30-120 sec │ ~95%     │ Pest counting\nPixel segmentation│ 5-30 min   │ ~92%     │ Severity scoring\n\nStep 4: AUGMENTATION PIPELINE\n────────────────────────\nalbumentations.Compose([\n  RandomRotate90(p=0.5),\n  HorizontalFlip(p=0.5),\n  VerticalFlip(p=0.5),\n  RandomBrightnessContrast(p=0.7),\n  HueSaturationValue(p=0.5),\n  Cutout(num_holes=8, p=0.3),\n  GaussNoise(var_limit=(10,50), p=0.3)\n])  → Effective 10× dataset multiplication\n\nStep 5: QUALITY GATES\n────────────────────────\n□ Label accuracy >95% (expert verified)\n□ No data leakage (group-aware splits)\n□ Class balance within 5:1 ratio\n□ All classes have 200+ images\n□ Field images ≥60% of total" },
         { type: "video", caption: "Watch: Building a Plant Disease Dataset — From field photography through annotation to a training-ready dataset for deep learning models.", url: "https://www.youtube.com/watch?v=qBZG3leMZMY" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "spMohanty/PlantVillage-Dataset",
+              url: "https://github.com/spmohanty/plantvillage-dataset",
+              note: "The standard 54,000+ image benchmark for plant disease research.",
+            },
+            {
+              label: "pratikkayal/PlantDoc-Dataset",
+              url: "https://github.com/pratikkayal/PlantDoc-Dataset",
+              note: "In-field images: 2,598 images across 27 plant species and diseases.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the minimum recommended per-class image count for a robust pest/disease detection dataset?", options: ["20 images", "100 images", "200-500 images", "5,000 images"], answerIndex: 2 },
           { question: "Which augmentation technique combines two images to create a blended training sample, helping prevent overfitting?", options: ["Random rotation", "Color jittering", "MixUp/CutMix", "Gaussian blur"], answerIndex: 2 },
@@ -91,6 +123,22 @@ export const extraCourse60: ExtraCourse = {
         { type: "note", tone: "info", text: "Macro-F1 score is a better metric than accuracy for imbalanced disease datasets. If 90% of your test set is healthy, a model that always predicts 'healthy' achieves 90% accuracy but 0% F1 for the diseased class. Macro-F1 averages F1 across all classes equally." },
         { type: "code", text: "MODEL ARCHITECTURE COMPARISON FOR DISEASE CLASSIFICATION\n═══════════════════════════════════════════════════════════\n\nModel          │ Params │ FLOPs  │ ImageNet │ PlantVillage │ Mobile\n───────────────┼────────┼────────┼──────────┼──────────────┼────────\nEfficientNet-B0│  5.3M  │ 0.39B  │  77.1%   │   97.2%      │  Yes\nEfficientNet-B3│ 12M    │ 1.8B   │  81.6%   │   98.8%      │  Yes\nEfficientNet-B4│ 19M    │ 4.2B   │  82.9%   │   99.1%      │  Maybe\nResNet-50      │ 25M    │ 4.1B   │  76.0%   │   97.5%      │  Yes\nResNet-152     │ 60M    │ 11.6B  │  78.3%   │   98.2%      │  No\nSwin-T         │ 28M    │ 4.5B   │  81.3%   │   98.5%      │  No\nViT-B/16       │ 86M    │ 17.6B  │  84.0%   │   99.0%      │  No\n═══════════════════════════════════════════════════════════\n\nTRANSFER LEARNING PROTOCOL (3-STEP)\n───────────────────────────────────\nStep 1: Head Training (10-20 epochs)\n  ├── All backbone layers: FROZEN\n  ├── New classifier head: LR = 1e-3 → 1e-4 (cosine)\n  └── Expected accuracy: 85-92%\n\nStep 2: Fine-tuning (20-50 epochs)\n  ├── Last 2-3 backbone blocks: UNFROZEN\n  ├── Backbone LR = 1e-5, Head LR = 1e-4\n  └── Expected accuracy: 95-98%\n\nStep 3: Discriminative Fine-tuning (optional, 10-20 epochs)\n  ├── All layers: UNFROZEN with layer-wise LR decay\n  ├── LR = 1e-5 × (0.95 ^ layer_depth) from head to early\n  └── Expected accuracy: 98-99%\n\nLOSS FUNCTION SELECTION GUIDE\n─────────────────────────────\nBalanced dataset (>5:1 ratio)  → CrossEntropyLoss\nImbalanced dataset (<5:1 ratio) → FocalLoss(γ=2, α=0.25)\nNoisy labels (8%+ noise)       → CrossEntropy + LabelSmoothing(0.1)\nMulti-label (co-occurring)      → BCELoss per class" },
         { type: "video", caption: "Watch: Training a Disease Classifier — Complete walkthrough from data loading through model training, evaluation, and optimization for plant disease detection.", url: "https://www.youtube.com/watch?v=EWDGy0bMCL0" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Deep learning & computer vision in plant disease detection (2025 review)",
+              url: "https://link.springer.com/article/10.1007/s10462-024-11100-x",
+              note: "Techniques, architectures and trends across the field.",
+            },
+            {
+              label: "ResearcGate - DL and CV in plant disease detection comprehensive review",
+              url: "https://www.researchgate.net/publication/388105929",
+              note: "Detection, identification, quantification and diagnosis methods.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why is transfer learning particularly effective for plant disease detection?", options: ["It doesn't need training data", "Pre-trained features (edges, textures) transfer well to leaf images, requiring 5-10× less training data", "It only works for one disease", "It requires special hardware"], answerIndex: 1 },
           { question: "What loss function should be used when healthy samples outnumber diseased samples 50:1?", options: ["Standard cross-entropy", "Mean squared error", "Focal loss with γ=2 to focus on rare diseased classes", "Hinge loss"], answerIndex: 2 },
@@ -117,6 +165,22 @@ export const extraCourse60: ExtraCourse = {
         { type: "note", tone: "warn", text: "Evaluation metric for detection is mAP (mean Average Precision), not classification accuracy. mAP@0.5 means a detection matches if IoU (Intersection over Union) with ground truth exceeds 0.5. A model with 95% classification accuracy may only achieve 40% mAP if its bounding boxes are poorly localized." },
         { type: "code", text: "DETECTION ARCHITECTURE COMPARISON\n═══════════════════════════════════════════════════════════\n\nModel            │ mAP@0.5 │ FPS    │ Params │ Best For\n─────────────────┼─────────┼────────┼────────┼────────────────────\nYOLOv8-nano      │  37.3%  │ 120+   │ 3.2M   │ Mobile/edge deployment\nYOLOv8-small     │  44.9%  │ 80+    │ 11.2M  │ Jetson/drones\nYOLOv8-medium    │  50.2%  │ 40+    │ 25.9M  │ Server/cloud\nRT-DETR-s        │  48.0%  │ 100+   │ 20M    │ Real-time transformer\nFaster R-CNN     │  49.0%  │ 10-15  │ 41M    │ Highest accuracy\nMask R-CNN       │  37.1%  │ 5-8    │ 44M    │ Instance segmentation\n═══════════════════════════════════════════════════════════\n\nSMALL OBJECT DETECTION TOOLKIT\n─────────────────────────────\nPest Size   │ Pixels  │ Method              │ Expected mAP\n────────────┼─────────┼─────────────────────┼─────────────\n> 64px      │ >64×64  │ Standard YOLO       │ 70-85%\n32-64px     │ 32-64   │ YOLO + FPN          │ 55-70%\n8-32px      │ 8-32    │ Tiling + YOLO       │ 45-60%\n< 8px       │ <8×8    │ Super-res + Tiling  │ 30-50%\n\nSEVERITY MEASUREMENT PIPELINE\n─────────────────────────────\nInput Image → U-Net Segmentation → Binary Mask\n  → Connected Components → Individual Lesion Areas\n  → Sum Lesion Area / Total Leaf Area × 100 = Severity %\n  → Map to Scale: 0%=Healthy, <5%=Trace, 5-25%=Mild,\n    25-50%=Moderate, >50%=Severe" },
         { type: "video", caption: "Watch: Building a Real-Time Pest Detector — Training YOLOv8 for field-deployable pest detection that runs on smartphones and edge devices.", url: "https://www.youtube.com/watch?v=skFJkB8n_C0" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Ramalingam 2024 - YOLO deep learning for object detection in agriculture",
+              url: "https://www.agroengineering.org/jae/article/view/1641/1285",
+              note: "70-citation review: YOLO classifies crops, diseases and pests via drones.",
+            },
+            {
+              label: "Chinnadurai 2025 - YOLOv5 + Faster R-CNN for cotton leaf disease",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12756223/",
+              note: "Two-stage pipeline: fast detection then accurate classification.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why is YOLO preferred over Faster R-CNN for field-deployable pest detection?", options: ["YOLO has higher accuracy", "YOLO runs in real-time (30-120 FPS) with competitive accuracy on mobile/edge devices", "YOLO doesn't need training data", "YOLO works without images"], answerIndex: 1 },
           { question: "What technique helps detect tiny pests like aphids (1-3mm) in high-resolution field images?", options: ["Lowering the image resolution", "Image tiling with SAHI or super-resolution preprocessing", "Using only grayscale images", "Reducing batch size during training"], answerIndex: 1 },
@@ -143,6 +207,22 @@ export const extraCourse60: ExtraCourse = {
         { type: "note", tone: "info", text: "TFLite GPU delegate provides 3-8× speedup over CPU on modern phones. However, GPU inference can drain battery 2-3× faster. Use CPU for batch processing and GPU for real-time camera preview—switch based on the user's current task." },
         { type: "code", text: "MOBILE DEPLOYMENT OPTIMIZATION PIPELINE\n═══════════════════════════════════════════════════════\n\nTRAINING → OPTIMIZATION → CONVERSION → DEPLOYMENT\n\nStep 1: OPTIMIZATION (after training)\n──────────────────────────────────────\nFP32 Model │ Quantization │ INT8 Model\n  48 MB    │   PTQ/QAT    │   12 MB\n           │   Pruning    │   24 MB\n           │   Distill    │   14 MB\nCombined   │              │    6-8 MB\n\nStep 2: CONVERSION\n──────────────────────────────────────\nPyTorch (.pt) → ONNX → TFLite (.tflite)\n                  ↓\n              CoreML (.mlmodel) for iOS\n\nStep 3: PERFORMANCE TARGETS\n──────────────────────────────────────\nMetric          │ Target    │ Acceptable\n────────────────┼───────────┼────────────\nModel size      │ <20 MB    │ <50 MB\nStartup time    │ <1 sec    │ <3 sec\nInference time  │ <50 ms    │ <200 ms\nBattery/100 imgs│ <5%       │ <10%\nAccuracy drop   │ <2%       │ <5%\n\nHARDWARE SELECTION GUIDE\n──────────────────────────────────────\nUse Case           │ Recommended     │ Cost\n───────────────────┼─────────────────┼──────────\nSmartphone app     │ On-device NPU   │ $0 extra\nDrone survey       │ Jetson Orin Nano│ $249\nFixed camera trap  │ RPi5 + Coral    │ $110\nRobotic sprayer    │ Jetson AGX      │ $999+\nBattery camera     │ Hailo-8 / Movid │ $50-100\n\nMOBILE APP ARCHITECTURE\n──────────────────────────────────────\n┌─────────────────────────────────┐\n│ Camera Module (12MP+, AF lock)  │\n├─────────────────────────────────┤\n│ Pre-processing (<10ms)          │\n│ Crop → Resize → Normalize       │\n├─────────────────────────────────┤\n│ Inference Engine (async)        │\n│ TFLite / CoreML / ONNX Runtime  │\n├─────────────────────────────────┤\n│ Post-processing (<5ms)          │\n│ NMS → Threshold → Top-K         │\n├─────────────────────────────────┤\n│ Results Display                 │\n│ Disease + Confidence + Treatment│\n├─────────────────────────────────┤\n│ Data Collection (GPS + Time)    │\n│ → WiFi sync → Model improvement │\n└─────────────────────────────────┘" },
         { type: "video", caption: "Watch: Deploying Plant Disease Detection on Mobile — From PyTorch model to production-ready TensorFlow Lite app for Android and iOS.", url: "https://www.youtube.com/watch?v=6NX7k5H2Ong" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "GitHub - AI leaf disease detection system (FastAPI + Streamlit)",
+              url: "https://github.com/shukur-alom/leaf-diseases-detect",
+              note: "500+ diseases: web-deployed model with real-time inference.",
+            },
+            {
+              label: "AgriGuard - AI Smart Crop Disease Detection",
+              url: "https://github.com/Rohitpawale23/AgriGaurd-AI-Crop-Disease-Detection",
+              note: "38+ diseases at 95% accuracy: production-ready web app.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How much smaller can INT8 quantization make a model compared to FP32?", options: ["1x (same size)", "2x smaller", "4x smaller", "10x smaller"], answerIndex: 2 },
           { question: "What enables offline pest detection in mobile apps without internet?", options: ["Internet connection", "Models converted to TFLite/CoreML and embedded directly in the app package", "Cloud-based processing", "Bluetooth sensors"], answerIndex: 1 },
@@ -169,6 +249,22 @@ export const extraCourse60: ExtraCourse = {
         { type: "note", tone: "warn", text: "AI detection accuracy is irrelevant if the treatment recommendation is wrong. Always validate AI-suggested treatments with local extension services. Regional resistance patterns, registered products, and application windows vary by jurisdiction. AI should inform decisions, not replace agronomic judgment." },
         { type: "code", text: "AI-ENHANCED INTEGRATED PEST MANAGEMENT WORKFLOW\n═══════════════════════════════════════════════════════════\n\n1. PREVENTION (AI-assisted)\n────────────────────────────\n□ AI recommends resistant varieties based on local disease history\n□ Planting date optimization using climate model forecasts\n□ Crop rotation planning with disease cycle analysis\n\n2. MONITORING (AI-powered)\n────────────────────────────\nFrequency:     Weekly scouting (automated)\nCoverage:      Every 50m grid point, 10-50 images per zone\nDetection:     Pest species + count + beneficial:pest ratio\nAlert trigger: >10% change from previous week\n\n3. THRESHOLD CALCULATION (AI-computed)\n────────────────────────────\nReal-time inputs:\n  • Current pest count (from image analysis)\n  • Crop growth stage (from planting date model)\n  • Crop value ($/hectare, from market data)\n  • Treatment cost ($/hectare)\n  • Treatment efficacy (%)\n\n  Economic Threshold = Treatment Cost / (Crop Value × Efficacy)\n  Action if: Current Count ≥ ET\n\n4. CONTROL HIERARCHY (AI-recommended)\n────────────────────────────\nPriority │ Method           │ AI Role\n─────────┼──────────────────┼──────────────────\n   1st   │ Biological       │ Beneficial ID + release timing\n   2nd   │ Cultural/Mech    │ Trap crop placement, cover crops\n   3rd   │ Targeted chemical│ Spot spray zones from detection\n\n5. RESISTANCE MANAGEMENT (AI-tracked)\n────────────────────────────\n□ Monitor efficacy decline across applications\n□ Rotate IRAC mode-of-action groups\n□ Predict resistance emergence risk\n□ Recommend alternative chemistries\n\n6. EVALUATION (AI-measured)\n────────────────────────────\n□ Compare treated vs. untreated zones\n□ Track pest population recovery rate\n□ Calculate ROI: saved crop value - treatment cost\n□ Feed data back to improve future recommendations" },
         { type: "video", caption: "Watch: AI-Powered IPM in Practice — How AI detection integrates with biological control, precision spraying, and resistance management for sustainable pest control.", url: "https://www.youtube.com/watch?v=YLTZBnAUGGA" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Khalid 2023 - Small Pests Detection in Field Crops Using DL",
+              url: "https://www.mdpi.com/2071-1050/15/8/6815",
+              note: "126-citation review: object detection for weeds, pests and yield.",
+            },
+            {
+              label: "Springer 2025 - DL and CV in plant disease (IPM context)",
+              url: "https://link.springer.com/article/10.1007/s10462-024-11100-x",
+              note: "How detection feeds into integrated pest management decisions.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the economic threshold in IPM?", options: ["The maximum number of pests allowed", "The pest population density at which treatment cost equals the value of crop damage prevented", "When 50% of the crop is visibly damaged", "The farmer's subjective tolerance for pests"], answerIndex: 1 },
           { question: "How much pesticide reduction can AI-targeted spot spraying achieve compared to broadcast application?", options: ["5-10%", "20-30%", "40-50%", "60-90%"], answerIndex: 3 },

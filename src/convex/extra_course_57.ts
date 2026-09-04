@@ -78,6 +78,22 @@ ROI Calculator (500 acres):
   Payback period:                  First season`,
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Karmakar 2024 - Crop monitoring by multimodal remote sensing",
+              url: "https://www.sciencedirect.com/science/article/pii/S2352938523001751",
+              note: "197-citation review: optical and radar fusion for cropland monitoring.",
+            },
+            {
+              label: "NASA Earth Observatory - Measuring Vegetation (NDVI & EVI)",
+              url: "https://science.nasa.gov/earth/earth-observatory/measuring-vegetation-ndvi-evi/",
+              note: "Foundational vegetation indices used in satellite crop monitoring.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -182,6 +198,22 @@ Google Earth Engine Getting Started:
   4. Filter by date, location, cloud cover
   5. Calculate NDVI, create composites, visualize
   6. Export results to Google Drive or Cloud Storage`,
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Kanjir 2018 - Sentinel-2 temporal detection of agricultural land",
+              url: "https://www.mdpi.com/2220-9964/7/10/405",
+              note: "BFAST method for break detection in satellite time series.",
+            },
+            {
+              label: "Planet - Using Satellite Data Time Series for Agriculture",
+              url: "https://www.planet.com/pulse/seeing-signal-through-the-noise-using-satellite-data-time-series-for-agriculture/",
+              note: "Consistent high-frequency observations over the same location.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -306,6 +338,22 @@ Regulatory Checklist (US — Part 107):
   □ No flights near emergency response`,
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Gano 2024 - Drone-based imaging for plant phenotyping (188 citations)",
+              url: "https://acsess.onlinelibrary.wiley.com/doi/full/10.1002/ppj2.20100",
+              note: "Comprehensive review of UAV imaging sensors, techniques and applications.",
+            },
+            {
+              label: "Zhang 2025 - UAV multispectral remote sensing in precision agriculture",
+              url: "https://www.sciencedirect.com/science/article/pii/S2772375525006379",
+              note: "Scoping review of advances in UAV multispectral for agriculture.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -409,6 +457,22 @@ Augmentation Impact:
   1,000 images + augmentation:   94% accuracy
   500 images + no augmentation:  78% accuracy
   → Augmentation = 2-3× effective dataset size`,
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Deep learning & computer vision in plant disease detection (2025 review)",
+              url: "https://link.springer.com/article/10.1007/s10462-024-11100-x",
+              note: "Techniques, models and trends in precision agriculture.",
+            },
+            {
+              label: "GitHub Topics: crop-disease-detection",
+              url: "https://github.com/topics/crop-disease-detection",
+              note: "Open-source repos: AgriGuard (38+ diseases, 95% accuracy) and more.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -529,6 +593,22 @@ Time Investment by Method:
   Transformer:       1-2 weeks setup + training, automated`,
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Wei 2025 - Deep learning anomaly detection for precision field monitoring",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12116526/",
+              note: "Drone/satellite imagery and IoT sensors for visual and temporal anomalies.",
+            },
+            {
+              label: "Cheng 2022 - Anomaly Detection for IoT Time Series in Agriculture",
+              url: "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.890563/full",
+              note: "Stream data from smart agriculture IoT sensors: methods and benchmarks.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -640,6 +720,22 @@ Business Case Calculator (500 acres, corn @ $5/bushel):
   Net annual ROI:                      $79,500
   ROI percentage:                      663%
   Payback period:                      < 1 season`,
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "DSSAT - Decision Support System for Agrotechnology Transfer",
+              url: "https://dssat.net/",
+              note: "Windows-based crop growth simulation models: soil, weather and management.",
+            },
+            {
+              label: "APSIM - Agricultural Production Systems Simulator",
+              url: "https://www.apsim.info/",
+              note: "Research platform for crop production, climate risk and water management.",
+            },
+          ],
         },
         {
           type: "quiz",

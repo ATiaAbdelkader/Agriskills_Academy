@@ -50,6 +50,22 @@ export const extraCourse51: ExtraCourse = {
           type: "paragraph",
           text: "Getting Started — Site Selection & Setup\nEssential Equipment for Longline Seaweed Farm:\n1. Main longline rope: 10-12mm polypropylene or nylon ($0.50-1.00/m)\n2. Seed rope: 6-8mm twine seeded with spores ($1-3/m)\n3. Anchors: Concrete blocks (50-200 kg) or helical screw anchors ($50-200 each)\n4. Surface buoys: HDPE floats (25-60 cm diameter) ($10-30 each)\n5. Connecting hardware: Thimbles, shackles, swivels ($200-500 total)\n6. Harvest boat: Small skiff with flat work surface ($2,000-10,000)\n7. Harvest tools: Harvest knives, scissors, crates ($200-500)\n\nScale Reference:\n- Small pilot: 100m² (10m × 10m) — $1,000-3,000 setup\n- Small commercial: 1,000m² (100m × 10m) — $8,000-20,000 setup\n- Medium commercial: 5,000m² — $30,000-80,000 setup\n- Large commercial: 50,000m²+ — $200,000-1,000,000 setup\n\nSite Selection Criteria:\n- Water temperature: 5-20°C for kelp, 15-28°C for tropical species\n- Salinity: 25-35 ppt (parts per thousand)\n- Water clarity: Secchi depth >3m for adequate light penetration\n- Current: Moderate flow (0.1-0.5 m/s) delivers nutrients and prevents stagnation\n- Depth: 5-30 meters (longline depth adjustable)\n- Fetch: Protected from extreme wave action (<2m significant wave height)\n- Distance from shore: 200m-5km (regulatory and access considerations)\n- Water quality: Free from sewage discharge, agricultural runoff, industrial pollution\n- Permitting: Maritime zone permits, environmental impact assessment\n\nRegulatory Landscape:\n- US: Army Corps of Engineers permit + state coastal permit + FDA registration\n- Europe: Maritime spatial planning frameworks (varies by country)\n- Asia: Established permitting with annual renewal\n- Key regulation: Must demonstrate no impact on navigation, existing fisheries, or ecosystems",
         },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "FAO Manual on Seaweed Farming",
+              url: "https://www.fao.org/4/ac416e/ac416e00.htm",
+              note: "Comprehensive cultivation handbook covering site selection, species and methods.",
+            },
+            {
+              label: "NOAA Fisheries - Seaweed Aquaculture",
+              url: "https://www.fisheries.noaa.gov/national/aquaculture/seaweed-aquaculture",
+              note: "Overview of the fastest-growing aquaculture sector: vertical farming, environmental benefits.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is a key environmental advantage of seaweed farming compared to terrestrial agriculture?", options: ["It produces more oxygen per hectare", "It requires zero freshwater, fertilizer, and arable land", "It grows faster than any land crop", "It eliminates all ocean pollution"], answerIndex: 1 },
           { question: "What water temperature range is suitable for most kelp species?", options: ["25-35°C", "5-20°C", "0-2°C", "30-40°C"], answerIndex: 1 },
@@ -79,6 +95,22 @@ export const extraCourse51: ExtraCourse = {
         {
           type: "paragraph",
           text: "Farm Management & Growth Optimization\nGrowing Season Calendar (Temperate Northern Hemisphere):\n- September-October: Seed collection and nursery phase\n- November: Transfer seedlings to ocean longlines\n- December-January: Rapid growth period (30-60 cm/day)\n- February-March: Maximum biomass, nutrient storage\n- April-May: Harvest window (before reproductive structures)\n- June-August: Rest period (farm cleared for summer)\n\nDepth Management:\n- Winter (low light): Keep lines shallow (1-2m) to maximize light\n- Spring (high light): Lower lines to 3-5m to prevent UV damage\n- Temperature response: Move deeper if water >18°C (thermal stress)\n- Nutrient limitation: Move deeper where nutrients concentrate\n- Adjustment frequency: Every 2-4 weeks based on conditions\n\nWater Quality Monitoring Protocol:\n- Temperature: Daily via waterproof thermometer or data logger\n- Salinity: Weekly with refractometer (target: 28-33 ppt)\n- Dissolved nutrients (N, P): Monthly via water kits or lab\n- Chlorophyll-a: Monthly (proxy for competing phytoplankton)\n- Water clarity (Secchi): Weekly during growing season\n- pH: Monthly (target: 7.8-8.3)\n\nCommon Challenges & Solutions:\n1. Biofouling (barnacles, bryozoans, epiphytic algae)\n   - Solution: Clean lines every 2-3 weeks, use anti-fouling copper mesh wraps\n2. Storm damage\n   - Solution: Redundant anchoring, storm-resistant knots, harvest before storms\n3. Sea urchin grazing\n   - Solution: Exclude urchins from farm area with physical barriers\n4. Disease (ice-ice disease in Kappaphycus)\n   - Solution: Improve water circulation, reduce density, harvest early\n5. Temperature stress (>20°C for cold-water species)\n   - Solution: Move deeper, switch to warm-water species in summer\n6. Nutrient limitation in spring\n   - Solution: Move to nutrient-rich zones, integrate with fish farms",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Evolution Road of Seaweed Aquaculture (open access)",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560192/",
+              note: "Review of offshore, onshore and integrated cultivation technologies.",
+            },
+            {
+              label: "FAO - Seaweed production systems and SDGs (open knowledge)",
+              url: "https://openknowledge.fao.org/handle/20.500.14283/cb3938en",
+              note: "How seaweed aquaculture supports sustainable development goals.",
+            },
+          ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "Which cultivation system accounts for approximately 70% of global seaweed production?", options: ["Floating rafts", "Longline cultivation", "Off-bottom systems", "Land-based tanks"], answerIndex: 1 },
@@ -110,6 +142,22 @@ export const extraCourse51: ExtraCourse = {
           type: "paragraph",
           text: "Processing Methods & Value Chain\n\n1. Fresh Sale (Highest Margin per kg, Limited Scale)\n   - Wash, trim, package in sealed bags with seawater mist\n   - Delivery to restaurants/markets within 24 hours\n   - Price: $8-20/kg fresh (local restaurant supply)\n   - Requires: Cold chain, daily delivery logistics\n   - Best for: Local food scene, high-end restaurants\n\n2. Sun Drying (Lowest Cost, Weather Dependent)\n   - Spread on nets or racks in direct sunlight\n   - Duration: 2-5 days depending on climate\n   - Turn daily for even drying\n   - Target moisture: <12% (break test — should snap, not bend)\n   - Cost: $0.10-0.30/kg (minimal equipment)\n   - Risk: Rain, dust contamination, inconsistent quality\n\n3. Mechanical Dehydration (Consistent Quality)\n   - Tray or tunnel dehydrator at 40-60°C\n   - Duration: 6-12 hours\n   - Energy cost: $0.50-1.50/kg dried\n   - Advantages: Year-round, consistent, food-safe\n   - Equipment cost: $5,000-30,000 depending on capacity\n\n4. Freeze-Drying (Premium Quality, Highest Cost)\n   - Freeze to -40°C, then sublimate under vacuum\n   - Preserves color, flavor, and nutritional content best\n   - Cost: $5-15/kg processed\n   - Price premium: 3-5× above air-dried\n   - Best for: High-value species, cosmetics-grade material\n\nValue Chain Economics:\n| Product Form           | Price Range      | Margin  | Market                    |\n|----------------------|-----------------|---------|---------------------------|\n| Fresh (local)         | $8-20/kg        | 60-80%  | Restaurants, markets       |\n| Air-dried (bulk)      | $5-15/kg        | 40-60%  | Processors, exporters     |\n| Food-grade flakes     | $15-40/kg       | 50-70%  | Retail, food service      |\n| Seasoned snacks       | $30-80/kg       | 60-75%  | Retail, online            |\n| Cosmetic extract      | $100-500/kg     | 70-85%  | Cosmetics manufacturers   |\n| Pharmaceutical grade  | $200-1,000/kg   | 75-90%  | Pharma companies          |\n| Carrageenan/alginate  | $3-8/kg         | 30-50%  | Industrial food additive  |\n\nQuality Standards & Certification:\n- Heavy metal testing: Pb <2 ppm, As <1 ppm, Cd <1 ppm, Hg <0.1 ppm\n- Microbial limits: TVC <100,000 CFU/g, coliforms <100 CFU/g\n- Moisture content: <12% for dried products\n- Pesticide-free verification (test annually)\n- Food safety: HACCP or SQF certification for food sales\n- Organic: USDA NOP or EU organic for premium pricing (+20-40%)",
         },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UMaine Sea Grant - Sustainable post-harvest processing",
+              url: "https://seagrant.umaine.edu/ums_research/e-17-01-sustainable-post-harvest-processing-and-value-addition-of-cultured-seaweed/",
+              note: "Drying, blanching and freezing systems for seaweed biomass.",
+            },
+            {
+              label: "Effective Methods for Harvesting and Drying Seaweeds",
+              url: "https://agriculture.institute/fish-by-products-waste-utilization/harvesting-drying-seaweeds-methods/",
+              note: "The most critical post-harvest step: reducing moisture to halt microbial activity.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "Why must wet seaweed never be piled in large heaps after harvesting?", options: ["It attracts predators", "Heat builds up from microbial activity and quality degrades within hours", "It changes color", "It weighs too much to move"], answerIndex: 1 },
           { question: "What moisture content target indicates properly dried seaweed?", options: ["<5%", "<12%", "<25%", "<50%"], answerIndex: 1 },
@@ -139,6 +187,22 @@ export const extraCourse51: ExtraCourse = {
         {
           type: "paragraph",
           text: "Microalgae Production Process — Step by Step\n\nStep 1: Culture Initiation (Week 1-2)\n- Obtain axenic (pure) culture from supplier ($50-200 per strain)\n- Grow in Erlenmeyer flask (1-5L) with autoclaved media\n- Conditions: 25°C, 12h light/dark cycle, gentle shaking\n- Monitor: Growth rate, contamination, pH\n\nStep 2: Scale-Up (Week 2-4)\n- Transfer to carboy or small tank (10-50L)\n- Maintain same growth conditions\n- Inoculation rate: 10-20% of new volume\n- Scale-up ratio: 10× per step (5L → 50L → 500L → 5,000L)\n\nStep 3: Production Scale (Week 4+)\n- Transfer to raceway pond, PBR, or fermenter\n- Optimize growth conditions for target compound\n- Monitor daily: pH, temperature, OD (optical density), contamination\n- Harvest at late exponential phase for best composition\n\nStep 4: Harvesting (3 Methods Compared)\n| Method         | Cost/kg  | Speed    | Quality | Scalability |\n|---------------|---------|----------|---------|-------------|\n| Flocculation  | $0.50-2  | Hours    | Good    | High        |\n| Centrifugation| $2-10    | Minutes  | Best    | Moderate    |\n| Filtration    | $1-5     | Minutes  | Good    | Moderate    |\n\nFlocculation detail: Add pH adjustment (raise to 10-11) or chemical flocculant (chitosan, ferric chloride). Algae clumps settle in 1-2 hours. Collect sediment.\n\nStep 5: Drying & Processing\n- Spray drying: Most common commercial method ($2-5/kg)\n  - Inlet temp: 150-200°C, outlet: 60-80°C\n  - Produces fine, uniform powder\n- Freeze drying: Premium quality ($5-15/kg)\n  - Preserves heat-sensitive compounds (astaxanthin, enzymes)\n- Sun drying: Lowest cost ($0.10-0.50/kg)\n  - Only suitable for robust species (Spirulina)\n\nStep 6: Quality Control\n- Cell count: Hemocytometer or flow cytometry\n- Protein content: Kjeldahl or Dumas combustion\n- Lipid content: Soxhlet extraction or NMR\n- Contamination: Microscopy + plating on selective media\n- Heavy metals: ICP-MS analysis\n- Microcystin testing: Critical for spirulina (toxic cyanobacteria contamination)",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Tan 2020 - Review on microalgae cultivation and harvesting",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6999644/",
+              note: "Open pond vs photobioreactor: 602-citation comprehensive comparison.",
+            },
+            {
+              label: "Narala 2016 - PBR vs open pond for lipid production",
+              url: "https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2016.00029/full",
+              note: "Pilot-scale hybrid system comparing growth in closed vs open systems.",
+            },
+          ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "Which microalgae species contains the highest protein content by dry weight?", options: ["Chlorella (50-60%)", "Spirulina (60-70%)", "Dunaliella (30-40%)", "Nannochloropsis (20-30%)"], answerIndex: 1 },
@@ -170,6 +234,22 @@ export const extraCourse51: ExtraCourse = {
           type: "paragraph",
           text: "Marketing & Sales Channels\n\nDirect Sales (Highest Margin):\n- Farmers markets: $8-20/kg fresh, $15-40/kg dried\n- Restaurant partnerships: Chef collaborations, custom species/growth\n- Online store: Dried products, seasonings, supplements (30-50% of sales)\n- CSA (Community Supported Agriculture): Weekly seaweed shares ($25-50/week)\n- Farm stand: On-site retail with tastings\n\nB2B Wholesale:\n- Food manufacturers: Bulk dried seaweed for ingredient processing\n- Cosmetic companies: Cosmetic-grade extracts and powders\n- Animal feed mills: Nutritional supplement blending\n- Fertilizer companies: Biostimulant and soil conditioner supply\n- Contract volumes: Typically 1-50 tons/year, negotiated annually\n\nCertifications That Open Markets:\n- Organic certification: +20-40% price premium\n- HACCP/SQF food safety: Required for food manufacturer sales\n- ASC-MSC seaweed standard: International sustainability certification\n- Kosher/Halal: Opens religious dietary markets\n- Non-GMO Project Verified: Consumer trust signal\n\nMarketing Strategies:\n- Story-driven branding: Ocean health, zero-input sustainability\n- Nutritional education: High protein, mineral-rich, low-calorie\n- Chef partnerships: Menu features, recipe development\n- Social media: Underwater farm footage, harvest process videos\n- Seafood trade shows: IFAT, Seafood Expo, Natural Products Expo\n- Sample programs: Free tasting at farmers markets and events\n\nIndustry Challenges & Risk Mitigation:\n1. Weather and storm damage\n   - Mitigation: Insurance, redundant anchoring, diversified sites\n2. Regulatory uncertainty\n   - Mitigation: Engage with policy makers, join industry associations\n3. Market education (consumer unfamiliarity)\n   - Mitigation: Tastings, recipe cards, chef endorsements\n4. Processing infrastructure gaps\n   - Mitigation: Partner with existing facilities, shared processing hubs\n5. Seasonal production variability\n   - Mitigation: Multiple species with staggered seasons, preserved inventory",
         },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Webb 2023 - Seaweed and food security in low- and middle-income countries",
+              url: "https://www.sciencedirect.com/science/article/pii/S2211912423000160",
+              note: "$16.6B global market value and processing trade pathways.",
+            },
+            {
+              label: "NOAA Podcast - Seaweed aquaculture environmental & economic value",
+              url: "https://www.fisheries.noaa.gov/podcast/seaweed-miracle-macroalgae-major-economic-and-environmental-value",
+              note: "Fertilizers, animal feed, cosmetics and carbon benefits.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "Which business model offers the highest profit margin for seaweed products?", options: ["Bulk raw material sales (30-50%)", "Value-added food products (60-75%)", "Cosmetic and pharmaceutical ingredient supply (70-85%)", "Agritourism supplements (40-60%)"], answerIndex: 2 },
           { question: "What certification typically commands the largest price premium for seaweed products?", options: ["Fair Trade certification", "Organic certification (+20-40%)", "ISO 9001 quality management", "Carbon neutral certification"], answerIndex: 1 },
@@ -199,6 +279,22 @@ export const extraCourse51: ExtraCourse = {
         {
           type: "paragraph",
           text: "Regenerative Ocean Farming — The IMTA Vision\n\nIntegrated Multi-Trophic Aquaculture (IMTA):\nThe gold standard for restorative ocean farming — combining species from different trophic levels to create a balanced, self-sustaining system.\n\nThe Three-Component IMTA Model:\n1. Finfish (fed): Salmon, cod, or barramundi\n   - Produces waste: dissolved nutrients (N, P) + particulate organic matter\n   - Revenue: Fish sale ($8-15/kg)\n\n2. Shellfish (extractive): Mussels, oysters, scallops\n   - Filters particulate matter from fish waste\n   - Improves water clarity 30-50%\n   - Revenue: Shellfish sale ($5-12/kg)\n\n3. Seaweed (extractive): Kelp, Gracilaria, Palmaria\n   - Absorbs dissolved nutrients (N, P) from fish waste\n   - Produces oxygen for surrounding water\n   - Revenue: Seaweed sale ($3-15/kg dried)\n\nResult:\n- 60-80% of fish waste nutrients captured by extractive species\n- Water quality maintained or improved vs pre-farm conditions\n- Triple revenue from single ocean site\n- Carbon-negative overall system\n\nReal-World IMTA Examples:\n- Cooke Aquaculture (New Brunswick, Canada): Salmon + mussels + kelp, 500+ hectares\n- Scottish Sea Farms (Scotland): Salmon + scallops + kelp\n- Blue Horizon (Faroe Islands): Salmon + mussels + seaweed\n- Anderson Sea Farms (Maine, USA): Small-scale IMTA model farm\n\nScalability Vision:\n- Global ocean area: 361 million km²\n- Even 0.01% ocean farmed = 36,000 km² (size of Belgium)\n- Potential production: 1 billion wet tons/year\n- Could replace 20-30% of land-based animal feed\n- Could sequester 2-5% of global CO2 emissions\n- Could produce protein for 1 billion people\n\nThe Blue Economy Promise:\n- Seaweed farming creates 10-30 jobs per hectare (vs 1-2 for most agriculture)\n- Coastal community revitalization: Fishing villages diversify income\n- Food security without competing for arable land\n- Climate adaptation: Farms buffer coastlines from wave energy\n- Ocean health restoration: From extractive to regenerative relationship\n\nPolicy & Investment Outlook:\n- EU: Blue Deal strategy committing billions to sustainable aquaculture\n- US: NOAA aquaculture development initiative (expanding permitting pathways)\n- Investment: $500M+ invested in ocean farming startups since 2020\n- Insurance: Marine aquaculture insurance products now available\n- Research: 200+ universities studying seaweed cultivation globally",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Pessarrodona 2024 - Carbon removal by seaweed farming",
+              url: "https://www.sciencedirect.com/science/article/pii/S0048969724006624",
+              note: "115-citation meta-review: state of knowledge on climate mitigation.",
+            },
+            {
+              label: "The Nature Conservancy - Seaweed as a climate solution",
+              url: "https://www.nature.org/en-us/what-we-do/our-insights/perspectives/blue-carbon-seaweed-nature-based-climate-solution/",
+              note: "Replacing carbon-intensive products with seaweed-derived materials.",
+            },
+          ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "How much more CO2 can seaweed absorb per hectare compared to terrestrial forests?", options: ["2-3× more", "5-20× more", "50-100× more", "The same amount"], answerIndex: 1 },
