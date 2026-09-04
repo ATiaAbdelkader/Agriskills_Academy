@@ -2,8 +2,8 @@
 - Local:         http://localhost:3000
 - Network:       http://172.20.0.22:3000
 - Environments: .env.local
-✓ Ready in 4.3s
-✓ Running next.config.ts took 501ms
-⚠ Slow filesystem detected. The benchmark took 304ms. If /home/daytona/codebase/.next/dev is a network drive, consider moving it to a local folder.
+✓ Ready in 1171ms
+✓ Running next.config.ts took 29ms
+⚠ Slow filesystem detected. The benchmark took 222ms. If /home/daytona/codebase/.next/dev is a network drive, consider moving it to a local folder.
 See more: https://nextjs.org/docs/app/guides/local-development
 
