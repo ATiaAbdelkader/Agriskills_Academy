@@ -50,6 +50,22 @@ export const extraCourse50: ExtraCourse = {
           type: "paragraph",
           text: "Soil Carbon Science Deep Dive\nThe Carbon Cycle on Farms:\n1. Photosynthesis: Plants fix 6 CO2 + 6 H2O → C6H12O6 + 6 O2\n2. Root exudates: 20-40% of plant-fixed carbon leaks into rhizosphere\n3. Microbial processing: Bacteria and fungi transform simple sugars into complex compounds\n4. Humification: Stable humic and fulvic acids form over months to years\n5. Aggregation: Soil aggregates physically protect carbon from decomposition\n6. Mineral association: Carbon bonds to clay particles (100-1,000 year stability)\n\nCarbon Pools in Soil:\n- Labile carbon (dissolved organic, microbial biomass): 1-5 year turnover\n- Slow carbon (particulate organic matter): 5-100 year turnover\n- Passive carbon (humus, mineral-associated): 100-1,000+ year turnover\n- Total soil carbon: 2-10% of soil weight (top 30cm)\n\nFactors Governing Carbon Storage:\n- Climate: Each 10°C decrease roughly doubles storage capacity\n- Clay content: Clay soils store 2-3× more carbon than sandy soils\n- Water table: Wetlands store 2-3× more carbon than well-drained soils\n- Vegetation type: Perennial grasslands and forests store most carbon\n- Temperature-moisture interaction: Warm + wet = fast cycling\n\nSaturation Dynamics:\n- Sandy soils: 30-50 tons C/hectare (saturate in 10-20 years)\n- Loam soils: 60-100 tons C/hectare (saturate in 20-40 years)\n- Clay soils: 80-150 tons C/hectare (saturate in 30-50+ years)\n- Accumulation rate follows first-order kinetics: rapid early, slowing as saturation approaches\n- This 'saturation deficit' determines credit volume potential\n\nPractical Rule of Thumb:\n- For every 1% increase in soil organic matter, a hectare of topsoil (2.2 million kg) stores ~10 tons of carbon (~3.67 tons CO2)\n- Cover crops + no-till typically increase SOM by 0.1-0.3% per year\n- Compost applications can increase SOM by 0.2-0.5% per year\n- Full benefits take 5-20 years to materialize",
         },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Colorado State - Soil Carbon Solutions Center resource guide",
+              url: "https://www.soilcarbonsolutionscenter.com/resources-guide",
+              note: "Decision-oriented guides on soil carbon sequestration built for farmers.",
+            },
+            {
+              label: "USDA NRCS - Soil Carbon Monitoring & Research Network",
+              url: "https://www.nrcs.usda.gov/about/priorities/inflation-reduction-act/soil-carbon-monitoring-and-research-network",
+              note: "How national soil-carbon baselines are being established on working lands.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "How much carbon do agricultural soils typically hold in the top 30cm?", options: ["1-2% of soil weight", "2-10% of soil weight", "15-25% of soil weight", "30-50% of soil weight"], answerIndex: 1 },
           { question: "Which carbon pool has the longest turnover time in soil?", options: ["Labile carbon (1-5 years)", "Slow carbon (5-100 years)", "Passive carbon (100-1,000+ years)", "Dissolved organic carbon (<1 year)"], answerIndex: 2 },
@@ -79,6 +95,22 @@ export const extraCourse50: ExtraCourse = {
         {
           type: "paragraph",
           text: "Carbon Credit Pricing & Market Dynamics\nPricing Factors:\n- Vintage: Newer credits command 10-20% premium over older vintages\n- Permanence guarantee: 100-year permanence adds $5-15/credit\n- Co-benefits: Biodiversity + water + community = 20-50% premium\n- Additionality proof: Stronger additionality narrative = higher price\n- Methodology quality: VCS/Gold Standard credits price 20-40% above generic\n- Buyer type: Corporate ESG buyers pay more than compliance buyers\n\nMarket Price Ranges (2024):\n- Standard soil carbon: $10-20/credit\n- Verified with co-benefits: $25-40/credit\n- Gold Standard + permanence: $40-75/credit\n- Removal credits (biochar, enhanced weathering): $80-200/credit\n- Compliance market offset: $30-90/credit (varies by jurisdiction)\n\nMarketplaces & Trading Platforms:\n- CBL Markets (Xpansiv): Largest spot exchange, 150M+ credits traded\n- ACX (AirCarbon Exchange): Singapore-based, growing Asian demand\n- Toucan Protocol: Blockchain-based carbon credit bridge\n- KlimaDAO: Decentralized carbon credit marketplace\n- BeZero Carbon: Rating agency for credit quality\n- Direct bilateral: Highest margins, requires relationships\n\nBuyer Segments:\n1. Tech corporations: Microsoft, Google, Stripe (net-zero by 2030, pay premium)\n2. Airlines: CORSIA mandatory offsets ($15-25/credit, volume buyers)\n3. Consumer brands: Patagonia, Ben & Jerry's (co-benefit premium)\n4. Financial institutions: ESG portfolio requirements (growing fast)\n5. Governments: National climate commitments (large volumes, lower prices)\n\nPrice Trend Analysis:\n- Voluntary market average prices rose 60% from 2020-2024\n- Removal credits (carbon taken OUT of atmosphere) command 3-5× premium\n- Article 6 of Paris Agreement creating new compliance demand\n- Demand projected to exceed supply by 2027\n- Quality premiums widening: best credits 5× the price of lowest quality",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Verra - VM0042 Improved Agricultural Land Management v2.2",
+              url: "https://verra.org/methodologies/vm0042-improved-agricultural-land-management-v2-2/",
+              note: "The leading global methodology for quantifying soil-carbon credits.",
+            },
+            {
+              label: "Climate Action Reserve - U.S. Soil Enrichment Protocol",
+              url: "https://climateactionreserve.org/how/protocols/ncs/soil-enrichment/",
+              note: "The U.S. protocol for quantifying, monitoring and verifying soil-carbon projects.",
+            },
+          ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "Which carbon credit standard offers the highest prices due to strong co-benefit requirements?", options: ["Verra VCS", "Gold Standard", "Climate Action Reserve", "CDM"], answerIndex: 1 },
@@ -110,6 +142,22 @@ export const extraCourse50: ExtraCourse = {
           type: "paragraph",
           text: "Verification & Credit Issuance Process\nStep 1: Project Design Document (PDD)\n- Define project boundary (field-level GPS polygons)\n- Select carbon credit standard and methodology\n- Develop 20-year monitoring plan\n- Calculate expected sequestration with conservative default factors\n- Submit PDD to standard body for review\n- Timeline: 2-4 months\n\nStep 2: Baseline Establishment (Year 0)\n- Conduct stratified soil sampling across project area\n- Document current management practices with photo evidence\n- Establish counterfactual (what would happen without intervention)\n- Third-party validation review of baseline methodology\n- Cost: $5,000-15,000 for 100-hectare project\n\nStep 3: Monitoring (Annual)\n- Annual management practice documentation (tillage records, inputs, cover crop species/dates)\n- Soil sampling every 3-5 years at permanent monitoring points\n- Remote sensing cross-validation (satellite biomass estimates)\n- Maintain audit-ready records with date stamps\n- Annual monitoring cost: $2,000-5,000\n\nStep 4: Third-Party Verification (Every 5 Years)\n- Accredited Verification/Validation Body (VVB) conducts on-site audit\n- Reviews all monitoring data and methodology compliance\n- Recalculates carbon sequestration with updated parameters\n- Issues verification statement with quantified credit volume\n- Verification cost: $8,000-25,000 per project (depends on size)\n\nStep 5: Credit Issuance & Registry\n- Credits issued to project account on standard's registry\n- Each credit gets unique serial number (prevents double-counting)\n- Credits listed on marketplace or sold bilaterally\n- Buyer 'retires' credit in registry when using it\n- Registry fees: $0.20-0.50 per credit\n\nFull Timeline:\n- Project registration: 3-6 months\n- Baseline establishment: 6-12 months\n- First credit issuance: 2-3 years after registration\n- Ongoing: 5-year verification cycles\n- Typical project life: 20-40 years",
         },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "FAO - GSOC-MRV Protocol",
+              url: "https://openknowledge.fao.org/handle/20.500.14283/cb0509en",
+              note: "The global protocol for measuring, monitoring, reporting and verifying soil organic carbon.",
+            },
+            {
+              label: "Smith 2019 - How to measure, report and verify soil carbon change",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6973036/",
+              note: "Direct sampling vs modeled estimates - strengths and limits of each approach.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "Why must baseline soil sampling be completed BEFORE changing management practices?", options: ["It is cheaper to sample early", "It establishes the reference point for proving additionality", "Labs have shorter turnaround times in winter", "The standard requires it in Year 3"], answerIndex: 1 },
           { question: "Which measurement method costs 10× less than laboratory dry combustion while maintaining good accuracy?", options: ["Eddy covariance towers", "Mid-infrared (MIR) spectroscopy", "Satellite remote sensing", "COMET-Farm modeling"], answerIndex: 1 },
@@ -139,6 +187,22 @@ export const extraCourse50: ExtraCourse = {
         {
           type: "paragraph",
           text: "Stacking Practices — The Multiplier Effect\n\nWhy Stacking Works:\n- Each practice targets a different carbon pathway\n- Synergies: Cover crops feed soil biology that stabilizes biochar carbon\n- Risk reduction: Multiple practices hedge against single-practice failure\n- Co-benefit compounding: Each practice adds biodiversity and water benefits\n\nWorked Example — 200-hectare Mixed Farm:\n\n| Practice              | t CO2e/ha/yr | Total (200 ha) | Cost/yr    | Revenue @ $30/credit |\n|----------------------|-------------|----------------|------------|---------------------|\n| Cover crops           | 0.4          | 80             | $8,000     | $2,400              |\n| No-till               | 0.7          | 140            | -$3,000    | $4,200 (savings!)    |\n| Compost (10 t/acre)   | 1.0          | 200            | $40,000    | $6,000              |\n| 10% agroforestry      | 5.0          | 100            | $15,000    | $3,000              |\n| Improved grazing (50%)| 2.0          | 100            | $5,000     | $3,000              |\n| TOTAL                 |              | 620 tons       | $65,000    | $18,600             |\n\nNet carbon revenue: $18,600/year + yield improvements ($20,000-40,000) + cost savings ($5,000-10,000)\nTotal farm benefit: $43,600-68,600/year\n\nPriority Implementation (Phased Approach):\nYear 1: Cover crops + no-till ($5,000 investment, immediate fuel savings)\nYear 2: Add compost application ($40,000, highest single-practice ROI)\nYear 3: Begin agroforestry planting ($15,000, 5-year payback on timber)\nYear 4: Implement rotational grazing if livestock present\nYear 5: Baseline verification and first credit issuance\n\nKey Principle:\nStart with lowest-cost, highest-certainty practices. Build toward highest-impact, longest-timeline practices. Never stop improving — the carbon market rewards ongoing sequestration.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA NRCS - Climate-Smart Mitigation Activities",
+              url: "https://www.nrcs.usda.gov/conservation-basics/climate/climate-smart-mitigation-activities",
+              note: "The practice list that forms the backbone of most carbon-farming plans.",
+            },
+            {
+              label: "USDA Climate Hub CA - Soil Health & Carbon Farming",
+              url: "https://www.climatehubs.usda.gov/hubs/california/topic/soil-health-soil-amendments-and-carbon-farming",
+              note: "Regional guidance on amendments and practices that build soil carbon.",
+            },
+          ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "Which practice provides the longest-duration carbon storage?", options: ["Cover cropping", "No-till farming", "Biochar application (100-1,000 year stability)", "Compost application"], answerIndex: 2 },
@@ -170,6 +234,22 @@ export const extraCourse50: ExtraCourse = {
           type: "paragraph",
           text: "Marketing & Selling Carbon Credits\n\nSales Channel Comparison:\n\n1. Through Aggregators (Easiest Entry)\n   - Platforms: Indigo Ag, Nori, CIBO, CarbonSpace\n   - They handle verification, registry, and marketplace access\n   - Platform takes 20-40% commission\n   - Best for: First-time sellers, farms <200 hectares\n   - Typical net to farmer: $12-25/credit\n\n2. Direct to Corporate Buyers (Highest Margin)\n   - Target: Companies with public Science Based Targets (SBTi)\n   - Approach: Sustainability department or Chief Climate Officer\n   - Offer: Premium verified credits + co-benefit storytelling\n   - Margin: 100% of credit price (no middleman)\n   - Requirement: Must have robust verification and registry\n   - Best for: Large projects (>500 ha) with strong narrative\n\n3. Through Carbon Brokers (Balanced Approach)\n   - Specialists: South Pole, Climate Partner, EcoAct\n   - Commission: 5-15% of credit value\n   - Access to corporate buyer networks\n   - Handle contract negotiation and delivery\n   - Best for: Mid-scale projects (200-1,000 ha)\n\nBuyer Outreach Strategy:\n- Target list: Fortune 500 companies with net-zero commitments\n- Approach: Lead with co-benefits (biodiversity, water quality, community)\n- Offer site visits and storytelling (farm-to-offset narrative)\n- Provide annual impact reports with photos, data, and testimonials\n- Package: Carbon removal + biodiversity credits + water quality credits\n\nPremium Value Building:\n- Document biodiversity with species surveys (+10-20% premium)\n- Quantify water quality improvements (+5-15% premium)\n- Photograph annual progress (before/after transformation)\n- Publish annual impact report (PDF + web page)\n- Build direct farmer-buyer relationship (farm visits, storytelling)\n- Apply for additional certifications: Regenerative Organic, Carbon Neutral\n\nPricing Strategy:\n- Floor price: Never sell below $15/credit (covers monitoring costs)\n- Target: $25-40/credit for standard verified credits\n- Premium: $40-75/credit for Gold Standard + co-benefits\n- Avoid: Selling all credits at spot market (volatile, low margin)\n- Preferred: 60% forward contracts + 40% spot market",
         },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Iowa State AgDM A1-76 - How to Grow & Sell Carbon Credits in U.S. Agriculture",
+              url: "https://www.extension.iastate.edu/agdm/crops/html/a1-76.html",
+              note: "Side-by-side comparison of 18 private carbon programs - who pays, for what, how much.",
+            },
+            {
+              label: "UNL - Ag Carbon Credit Contract Checklist",
+              url: "https://cap.unl.edu/news/ag-carbon-credit-contract-checklist/",
+              note: "The contract terms to check before signing: additionality, permanence and payment triggers.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is the typical commission taken by carbon credit aggregator platforms?", options: ["1-5%", "20-40%", "50-75%", "80-90%"], answerIndex: 1 },
           { question: "Why should carbon farmers avoid selling 100% of credits on the spot market?", options: ["Spot market has too many buyers", "Spot market prices are volatile and margins are low", "Spot market requires different verification", "Spot market credits expire faster"], answerIndex: 1 },
@@ -199,6 +279,22 @@ export const extraCourse50: ExtraCourse = {
         {
           type: "paragraph",
           text: "Technology Innovations Transforming Carbon Farming\n\n1. Digital MRV (Measurement, Reporting, Verification)\n   - Satellite Sentinel-2 + Landsat: Free 10-30m resolution imagery\n   - Machine learning models predict SOC from spectral data (R² = 0.80-0.90)\n   - Continuous monitoring replaces 5-year sampling cycles\n   - Cost reduction: $50/sample → $2-5/sample (90% savings)\n   - Companies: Regrow Ag, Perennial, Cloud Agronomics\n\n2. Blockchain Carbon Registry\n   - Immutable record of every credit from issuance to retirement\n   - Smart contracts auto-release payments upon verification\n   - Interoperable registries prevent cross-standard double-counting\n   - Tokenized credits enable fractional ownership and new buyers\n   - Example: Toucan Protocol bridged 20M+ credits on-chain in 2021\n\n3. Enhanced Weathering\n   - Crushed basalt rock absorbs CO2 through natural chemical weathering\n   - Applied to agricultural fields: 2-4 t CO2/ha/year\n   - Co-benefits: Increased soil pH, phosphorus availability, trace minerals\n   - Measurement: Alkalinity export from soil solution\n   - Companies: Lithos Carbon, UNDO, Eion\n   - Premium credits: $80-200/ton (removal + mineral enhancement)\n\n4. Direct Air Capture + Soil Storage (DACS + S)\n   - Technology captures CO2 directly from ambient air\n   - Captured carbon mineralized and applied to soil as biochar or lime\n   - Credit prices: $300-600/ton (highest in carbon market)\n   - Currently expensive, costs declining 10-15% per year\n   - Pilot projects: Climeworks (Iceland), Carbon Engineering (Canada)\n\n5. Methane & Nitrous Oxide Reduction Credits\n   - Rice paddy methane: Alternate wetting/drying reduces CH4 30-50%\n   - Livestock enteric: Feed additives (3-NOP) reduce CH4 20-30%\n   - Manure management: Anaerobic digesters capture CH4 for energy\n   - Nitrous oxide: Precision nitrogen application reduces N2O 20-40%\n   - Growing market: Different protocols but complementary to soil carbon\n\n6. AI-Powered Predictive Carbon Modeling\n   - Machine learning predicts sequestration rates 5-20 years ahead\n   - Integrates: soil data, climate projections, management scenarios\n   - Enables forward carbon sales with higher confidence\n   - Reduces under-delivery risk (currently 15-25% of projects)\n\nThe Convergence Vision:\n- Every farm has a real-time carbon dashboard\n- Carbon credits flow automatically from verified sequestration\n- Agricultural lending rates tied to soil carbon levels\n- Insurance premiums reduced for carbon-rich farms\n- Food brands pay premium for 'carbon-positive' ingredients\n- Global agricultural soil carbon restored to pre-industrial levels by 2060",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "GAO-25-107128 - Voluntary Carbon Markets",
+              url: "https://www.gao.gov/products/gao-25-107128",
+              note: "Federal assessment of market integrity challenges and the government's limited current role.",
+            },
+            {
+              label: "CRS - Voluntary Carbon Credit Markets and the Commodity Exchange Act",
+              url: "https://www.congress.gov/crs-product/R48095",
+              note: "Market structure and the regulatory questions shaping agriculture's role in future carbon markets.",
+            },
+          ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is the projected carbon credit price range for high-quality removal credits by 2030?", options: ["$5-10/credit", "$50-100/credit", "$200-500/credit", "$1,000+/credit"], answerIndex: 1 },

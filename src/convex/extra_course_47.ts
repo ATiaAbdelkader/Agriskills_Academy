@@ -60,6 +60,22 @@ export const extraCourse47: ExtraCourse = {
           caption: "Introduction and overview.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA NRCS - Regenerative Pilot Program",
+              url: "https://www.nrcs.usda.gov/programs-initiatives/regenerative-pilot-program",
+              note: "USDA's working definition of regenerative agriculture and the practices it funds.",
+            },
+            {
+              label: "Oklahoma State - Regenerative Agriculture: An Introduction & Overview",
+              url: "https://extension.okstate.edu/fact-sheets/regenerative-agriculture-an-introduction-and-overview",
+              note: "The soil-cover and minimal-disturbance principles explained for field application.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -138,6 +154,22 @@ export const extraCourse47: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
           caption: "Hands-on demonstration.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Penn State - No-Till Farming and Healthy Soils Work Hand in Hand",
+              url: "https://extension.psu.edu/no-till-farming-and-healthy-soils-work-hand-in-hand/",
+              note: "How residue and biology replace tillage to build structure and organic matter.",
+            },
+            {
+              label: "NC State - No-Till Management",
+              url: "https://soilmanagement.ces.ncsu.edu/tillage-management/no-till/",
+              note: "Organic matter, structure and microbial benefits of stopping tillage.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -220,6 +252,22 @@ export const extraCourse47: ExtraCourse = {
           caption: "Advanced techniques.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Midwest Cover Crops Council - Selector Tools",
+              url: "https://www.midwestcovercrops.org/selector-tools/",
+              note: "Match cover-crop species to your region, rotation and goals.",
+            },
+            {
+              label: "SARE - Managing Cover Crops Profitably",
+              url: "https://www.sare.org/resources/managing-cover-crops-profitably-3rd-edition/",
+              note: "The field handbook on establishment, termination and fitting covers into rotations.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -298,6 +346,22 @@ export const extraCourse47: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
           caption: "Practical field application.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Cornell Composting",
+              url: "https://compost.css.cornell.edu/",
+              note: "C:N ratios, recipes and the science of building stable compost.",
+            },
+            {
+              label: "NC State - Compost Production & Use in Sustainable Farming",
+              url: "https://content.ces.ncsu.edu/compost-production-and-use-in-sustainable-farming-systems",
+              note: "Application rates and how compost feeds the soil food web on working farms.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -380,6 +444,22 @@ export const extraCourse47: ExtraCourse = {
           caption: "Tools and equipment.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Johnson 2022 - Adaptive multi-paddock grazing influence on soil food webs",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9306548/",
+              note: "AMP grazing vs continuous grazing: measured effects on soil biology and carbon.",
+            },
+            {
+              label: "USDA ARS - Adaptive multi-paddock rotational grazing alters foraging behavior",
+              url: "https://www.ars.usda.gov/ARSUserFiles/30123025/Publications/2023/Augustine%20et%20al.%202023%20AEE_AMP%20alters%20foraging%20behavior%20and%20grazing%20distribution.pdf",
+              note: "Ranch-scale experiment on how short graze / long recovery changes distribution and land health.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -458,6 +538,22 @@ export const extraCourse47: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
           caption: "Troubleshooting and tips.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Rodale Institute - Farming Systems Trial",
+              url: "https://rodaleinstitute.org/science/farming-systems-trial/",
+              note: "The 40-year side-by-side trial: regenerative systems match conventional yields with far better soil.",
+            },
+            {
+              label: "Rodale Institute - Regenerative Organic Agriculture & the Soil Carbon Solution",
+              url: "https://rodaleinstitute.org/education/resources/regenerative-agriculture-and-the-soil-carbon-solution/",
+              note: "White paper on carbon economics and the transition case for farmers.",
+            },
+          ],
         },
         {
           type: "quiz",

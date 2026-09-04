@@ -55,6 +55,22 @@ export const extraCourse44: ExtraCourse = {
           caption: "Introduction and overview.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "NMSU Circular 680 - Important Water Quality Parameters in Aquaponics",
+              url: "https://pubs.nmsu.edu/_circulars/CR680/",
+              note: "System components, the nitrogen cycle and the water parameters that hold the whole loop together.",
+            },
+            {
+              label: "Oklahoma State - Principles of Small-Scale Aquaponics",
+              url: "https://extension.okstate.edu/fact-sheets/principles-of-small-scale-aquaponics",
+              note: "How fish waste feeds plants, with the 2-4 oz feed per 10 sq ft balance rule of thumb.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -133,6 +149,22 @@ export const extraCourse44: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=NEFGxu2sVYc",
           caption: "Hands-on demonstration.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Clemson Land-Grant Press - Aquaponics: System Layout & Components",
+              url: "https://lgpress.clemson.edu/publication/aquaponics-system-layout-and-components/",
+              note: "Tank, filtration, grow-bed and plumbing choices laid out component by component.",
+            },
+            {
+              label: "FAO - Small-Scale Aquaponic Food Production manual",
+              url: "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+              note: "The full design-and-build manual: component ratios, media-bed vs DWC layouts and construction.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -215,6 +247,22 @@ export const extraCourse44: ExtraCourse = {
           caption: "Advanced techniques.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Oklahoma State - Nitrification & Maintenance in Media-Bed Aquaponics",
+              url: "https://extension.okstate.edu/fact-sheets/nitrification-and-maintenance-in-media-bed-aquaponics",
+              note: "How the ammonia-to-nitrate bacterial cycle establishes and what to monitor during startup.",
+            },
+            {
+              label: "Wongkiew 2017 - Nitrogen Transformations in Aquaponic Systems (review)",
+              url: "https://www.sciencedirect.com/science/article/abs/pii/S0144860916301510",
+              note: "Peer-reviewed analysis of how pH, oxygen and loading rate drive nitrogen conversion.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -293,6 +341,22 @@ export const extraCourse44: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
           caption: "Practical field application.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "FAO manual - Fish & Plant Production Management chapters",
+              url: "https://openknowledge.fao.org/handle/20.500.14283/i4021e",
+              note: "Stocking densities, feeding tables, crop selection and harvesting schedules in one reference.",
+            },
+            {
+              label: "Oklahoma State - Principles (feeding-rate ratios)",
+              url: "https://extension.okstate.edu/fact-sheets/principles-of-small-scale-aquaponics",
+              note: "The feed-per-square-meter ratio that keeps fish, bacteria and plants in balance.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -375,6 +439,22 @@ export const extraCourse44: ExtraCourse = {
           caption: "Tools and equipment.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "NMSU CR680 - Water quality troubleshooting",
+              url: "https://pubs.nmsu.edu/_circulars/CR680/",
+              note: "Symptoms and fixes for ammonia spikes, low oxygen, pH drift and stalled plant growth.",
+            },
+            {
+              label: "pH dynamics in aquaponic systems review (open access)",
+              url: "https://www.mdpi.com/2071-1050/15/9/7137",
+              note: "Why pH swings cause nutrient deficiencies and fish stress, and how to manage them.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -453,6 +533,22 @@ export const extraCourse44: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
           caption: "Troubleshooting and tips.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Oklahoma State - Economics of Aquaponics",
+              url: "https://extension.okstate.edu/fact-sheets/economics-of-aquaponics",
+              note: "Enterprise structure: vegetables carry the profit while fish often break even.",
+            },
+            {
+              label: "SARE GS13-125 - Economic Analysis of Commercial Aquaponic Production",
+              url: "https://projects.sare.org/sare_project/gs13-125/",
+              note: "Survey of working commercial farms on capital, operating costs and the path to profitability.",
+            },
+          ],
         },
         {
           type: "quiz",

@@ -74,6 +74,22 @@ export const extraCourse42: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Purdue Extension E-276 - Black Soldier Fly Composting Guide",
+              url: "https://extension.entm.purdue.edu/publications/E-276/E-276.html",
+              note: "Clear introduction to the species, its biology and why it is an ideal waste-conversion insect.",
+            },
+            {
+              label: "CGIAR - Black soldier fly farming for feed and biofertilizer (practical guide)",
+              url: "https://cgspace.cgiar.org/items/e940c11d-8082-434a-bc62-a2cc44703c8d",
+              note: "A farm-level how-to covering the full BSF value chain, written for practitioners.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "BSF Fundamentals",
           passPercent: 70,
@@ -172,6 +188,22 @@ export const extraCourse42: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Sheppard 2002 - Rearing Methods for the Black Soldier Fly",
+              url: "https://academic.oup.com/jme/article/39/4/695/904029",
+              note: "The founding colony-rearing paper: mating, egg hatch and larval development windows.",
+            },
+            {
+              label: "Chia 2018 - Threshold Temperatures & Thermal Requirements",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6211680/",
+              note: "Quantified development time and survival at 27-35 C - the numbers behind lifecycle planning.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "BSF Lifecycle",
           passPercent: 70,
@@ -263,6 +295,22 @@ export const extraCourse42: ExtraCourse = {
             "Never use: meat/dairy, citrus, onions/garlic, oily food, pet waste",
             "Pre-ferment waste 24-48 hours before feeding to develop microbial colonies",
             "Always test for pesticide residues before adding waste to larvae",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UMass - Black Soldier Fly Larvae Manual",
+              url: "https://scholarworks.umass.edu/bitstreams/57381598-8fc2-471f-b3c1-e1f4ed402287/download",
+              note: "Housing, colony establishment and climate parameters (27 C, 30-90% RH) for a working facility.",
+            },
+            {
+              label: "Steady-state modular BSF rearing system (open research)",
+              url: "https://www.sciencedirect.com/science/article/pii/S0956053X25004842",
+              note: "A continuous-flow facility design that converts cafeteria waste into frass and larvae around the clock.",
+            },
           ],
         },
         {
@@ -360,6 +408,22 @@ export const extraCourse42: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Siddiqui 2022 - BSFL and their affinity for organic waste",
+              url: "https://www.sciencedirect.com/science/article/pii/S0956053X22000010",
+              note: "Waste reduction up to 84.8% and waste-to-biomass conversion rates by substrate type.",
+            },
+            {
+              label: "Tariq 2025 - Black Soldier Fly: A Keystone Species for the Future",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12386371/",
+              note: "Bioconversion efficiencies and why feedstock quality drives larval performance.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Larval Rearing",
           passPercent: 70,
@@ -454,6 +518,22 @@ export const extraCourse42: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "BSF Larvae and Frass production review (open access)",
+              url: "https://www.mdpi.com/2077-0472/16/3/309",
+              note: "Self-harvesting, sieving, drying and the protein-meal and frass product streams that follow.",
+            },
+            {
+              label: "ECHO - Black Soldier Fly Larvae Production",
+              url: "https://www.echocommunity.org/en/resources/86a8212a-a048-41c6-ab31-536c111e75ac",
+              note: "Field note on larval biomass (37-63% protein) and practical harvesting approaches.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Harvesting & Processing",
           passPercent: 70,
@@ -541,6 +621,22 @@ export const extraCourse42: ExtraCourse = {
             "Break-even: 6-12 months (small), 12-18 months (medium), 18-24 months (commercial)",
             "EU approved BSF as poultry/pig feed in 2022 — check local regulations",
             "Certifications (organic, ISO, HACCP) unlock premium markets and higher prices",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Munthali 2023 - Economic Cost-Benefit Analysis of BSF",
+              url: "https://ageconsearch.umn.edu/record/338590/?ln=en",
+              note: "Profitability assessment of BSF as animal/fish feed, including sensitivity analysis of costs and prices.",
+            },
+            {
+              label: "Wageningen UR - Profitability Potential of BSF Larvae",
+              url: "https://edepot.wur.nl/549892",
+              note: "Enterprise-level economics of rearing larvae on manure, with labor and feed-cost breakdowns.",
+            },
           ],
         },
         {

@@ -60,6 +60,22 @@ export const extraCourse48: ExtraCourse = {
           caption: "Introduction and overview.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA National Agroforestry Center",
+              url: "https://www.fs.usda.gov/nac/",
+              note: "The federal hub for agroforestry research, practice guides and technical assistance.",
+            },
+            {
+              label: "USDA - Agroforestry",
+              url: "https://www.usda.gov/forestry/agroforestry",
+              note: "The five agroforestry systems defined, from alley cropping to forest farming.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -138,6 +154,22 @@ export const extraCourse48: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
           caption: "Hands-on demonstration.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "SARE North Central - Training Manual for Applied Agroforestry Practices",
+              url: "https://northcentral.sare.org/resources/training-manual-for-applied-agroforestry-practices/",
+              note: "Species selection, spacing and establishment guidance for all five practices.",
+            },
+            {
+              label: "Mississippi State - Silvopasture: Grazing Systems Can Add Value to Trees",
+              url: "https://extension.msstate.edu/publications/silvopasture-grazing-systems-can-add-value-trees",
+              note: "Tree row/set layouts with wide alleys - planting geometry that keeps forage productive.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -220,6 +252,22 @@ export const extraCourse48: ExtraCourse = {
           caption: "Advanced techniques.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA NAC - Silvopasture practice page",
+              url: "https://www.fs.usda.gov/nac/practices/silvopasture.php",
+              note: "Integrating trees, forage and livestock on the same acre - the practice standard.",
+            },
+            {
+              label: "UW-Madison - Establishing Silvopasture by Planting Trees",
+              url: "https://cropsandsoils.extension.wisc.edu/articles/establishing-silvopasture-by-planting-trees/",
+              note: "Controlled grazing around young trees and the climate/land benefits of doing it right.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -298,6 +346,22 @@ export const extraCourse48: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
           caption: "Practical field application.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Penn State - Agroforestry (business & economics)",
+              url: "https://extension.psu.edu/forests-and-wildlife/forestry-business-and-economics/agroforestry/",
+              note: "Comparing carbon-contract income with other agroforestry revenue opportunities.",
+            },
+            {
+              label: "Muthuri 2023 - Agroforestry's contribution to livelihoods & carbon sequestration",
+              url: "https://www.sciencedirect.com/science/article/pii/S266671932300064X",
+              note: "Peer-reviewed evidence on income diversification and carbon storage across systems.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -380,6 +444,22 @@ export const extraCourse48: ExtraCourse = {
           caption: "Tools and equipment.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA NAC - Agroforestry Practices",
+              url: "https://www.fs.usda.gov/nac/practices/",
+              note: "Design considerations for windbreaks, buffers, alley cropping, silvopasture and forest farming.",
+            },
+            {
+              label: "USDA NAC - Agroforestry Publications",
+              url: "https://www.fs.usda.gov/nac/resources/publications/index.php",
+              note: "The Agroforestry Notes library: short, practical design and establishment guides.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -458,6 +538,22 @@ export const extraCourse48: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
           caption: "Troubleshooting and tips.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Agroforestry.org - Overstory #190: Silvopasture, An Agroforestry Practice",
+              url: "https://agroforestry.org/the-overstory/80-overstory-190-silvopasture-an-agroforestry-practice",
+              note: "Management decisions after establishment: pruning, thinning and grazing integration.",
+            },
+            {
+              label: "UNL - Establishing Silvopastures on Wooded Sites",
+              url: "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1029&context=agroforestnotes",
+              note: "Converting wooded sites and managing them for forage, livestock and timber long term.",
+            },
+          ],
         },
         {
           type: "quiz",

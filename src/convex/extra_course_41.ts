@@ -79,6 +79,22 @@ export const extraCourse41: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "FAO Irrigation & Drainage Paper 56 - Crop Evapotranspiration",
+              url: "https://www.fao.org/4/x0490e/x0490e00.htm",
+              note: "The FAO-56 Penman-Monteith standard behind the ET0/Kc math in this module - global reference for computing crop water demand.",
+            },
+            {
+              label: "CIMIS - California Irrigation Management Information System",
+              url: "https://www.cimis.water.ca.gov/",
+              note: "Free station-measured ETo data used to schedule irrigations from real local weather instead of calendar guesses.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Irrigation Principles Quiz",
           passPercent: 70,
@@ -176,6 +192,22 @@ export const extraCourse41: ExtraCourse = {
             "Pressure variation must stay within ±10% for uniform delivery",
             "Flush laterals monthly, acid flush seasonally, chlorinate annually",
             "System achieves 90-95% water use efficiency when properly maintained",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UF/IFAS HS388 - Drip-Irrigation Systems for Small Vegetable Farms",
+              url: "https://ask.ifas.ufl.edu/publication/HS388",
+              note: "Emitter spacing, tape flow rates and block layout worked out for real vegetable acreage - the sizing numbers this module teaches.",
+            },
+            {
+              label: "Oregon State - An Introduction to Drip Irrigation",
+              url: "https://agsci.oregonstate.edu/mes/irrigation/introduction-drip-irrigation",
+              note: "How tape depth, line spacing and emitter flow must be matched to crop water needs and soil type.",
+            },
           ],
         },
         {
@@ -279,6 +311,22 @@ export const extraCourse41: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "NDSU - Selecting a Sprinkler Irrigation System",
+              url: "https://www.ndsu.edu/agriculture/extension/publications/selecting-sprinkler-irrigation-system",
+              note: "System-type comparison (solid set, wheel line, center pivot) with water-application trade-offs.",
+            },
+            {
+              label: "NC State - Stationary Sprinkler Irrigation Systems",
+              url: "https://content.ces.ncsu.edu/stationary-sprinkler-irrigation-system-1",
+              note: "Spacing, operating pressure and uniformity basics for stationary/micro-sprinkler layouts.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Sprinkler Systems Quiz",
           passPercent: 70,
@@ -376,6 +424,22 @@ export const extraCourse41: ExtraCourse = {
             "Farm ponds provide drought insurance and reduce pumping costs $200-$500/ha/year",
             "Level basins (60-80% efficient) are ideal for rice and clay soils",
             "Surface irrigation is the lowest-cost option for smallholder farmers",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Oklahoma State - Surface Irrigation Systems",
+              url: "https://extension.okstate.edu/fact-sheets/surface-irrigation-systems",
+              note: "Furrow vs basin vs border: where each wins, and the management costs of each method.",
+            },
+            {
+              label: "FAO - Surface Irrigation Design (chapter)",
+              url: "https://www.fao.org/4/t0231e/t0231e04.htm",
+              note: "Design variables that make surface irrigation efficient: stream size, field length, slope and cutoff time.",
+            },
           ],
         },
         {
@@ -479,6 +543,22 @@ export const extraCourse41: ExtraCourse = {
           ],
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UF/IFAS AE442 - Smart Irrigation Controllers",
+              url: "https://ask.ifas.ufl.edu/publication/AE442",
+              note: "How ET-based and soil-moisture controllers decide when to irrigate, with measured water savings.",
+            },
+            {
+              label: "EPA WaterSense - Soil Moisture-Based Irrigation Controllers",
+              url: "https://www.epa.gov/watersense/soil-moisture-based-irrigation-controllers",
+              note: "How sensor-based controllers override schedules and earn WaterSense certification.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Smart Irrigation Quiz",
           passPercent: 70,
@@ -566,6 +646,22 @@ export const extraCourse41: ExtraCourse = {
             "Power (kW) = flow (L/s) x TDH (m) / (102 x efficiency).",
             "A pump running far from its best-efficiency point wastes 10-30% of energy.",
             "A whole-system audit typically finds 10-30% savings in pipes, pumps, and scheduling.",
+          ],
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Nebraska CropWatch - Is Your Pumping Plant Doing All It Can?",
+              url: "https://cropwatch.unl.edu/your-pumping-plant-doing-all-it-can/",
+              note: "Field pump tests consistently find 14% average energy savings from simple adjustments.",
+            },
+            {
+              label: "K-State MF2360 - Comparing Irrigation Energy Costs",
+              url: "https://bookstore.ksre.ksu.edu/download/comparing-irrigation-energy-costs_MF2360",
+              note: "The Nebraska Pumping Plant Criteria as the common yardstick for comparing energy sources and plants.",
+            },
           ],
         },
         {

@@ -60,6 +60,22 @@ export const extraCourse45: ExtraCourse = {
           caption: "Introduction and overview.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UF/IFAS SS662 - Grow Your Own Oyster Mushrooms at Home",
+              url: "https://ask.ifas.ufl.edu/publication/SS662",
+              note: "Low-cost oyster cultivation on straw and paper - ideal first crop to learn the cultivation chain.",
+            },
+            {
+              label: "Cornell Small Farms - Specialty Mushroom Cultivation guide",
+              url: "https://smallfarms.cornell.edu/resources/specialty-mushroom-cultivation/",
+              note: "From spawn to sales: the complete production and business pathway for specialty mushrooms.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -138,6 +154,22 @@ export const extraCourse45: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
           caption: "Hands-on demonstration.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "NAMYCO - Preparation of Mushroom Growing Substrates",
+              url: "https://namyco.org/interests/cultivation/preparation-of-mushroom-growing-substrates/",
+              note: "Pasteurization temperatures and timing for straw and other bulk substrates.",
+            },
+            {
+              label: "Pasteurization of agricultural substrates for edible mushrooms (open access)",
+              url: "https://office2.jmbfs.org/index.php/JMBFS/article/download/5729/491/28248",
+              note: "Why pasteurize (not sterilize) straw, and steam vs chemical methods compared.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -220,6 +252,22 @@ export const extraCourse45: ExtraCourse = {
           caption: "Advanced techniques.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Penn State Plant Pathology - Spawn Preparation",
+              url: "https://plantpath.psu.edu/about/facilities/mushroom/cultures-spawn/spawn-preparation",
+              note: "Industry-standard grain-spawn process: culture to sterilized grain to finished spawn.",
+            },
+            {
+              label: "FreshCap - Making Perfect Grain Spawn",
+              url: "https://freshcap.com/blogs/growing/how-to-make-perfect-grain-spawn-for-growing-mushrooms-at-home",
+              note: "Step-by-step grain hydration, sterilization and inoculation, with the 1L-to-1000L expansion logic.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -298,6 +346,22 @@ export const extraCourse45: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
           caption: "Practical field application.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Cornell Small Farms guide - Fruiting rooms & environment",
+              url: "https://smallfarms.cornell.edu/resources/specialty-mushroom-cultivation/",
+              note: "Colonization vs fruiting parameters: temperature, humidity and fresh-air management per stage.",
+            },
+            {
+              label: "Redwood Mushroom Supply - Fresh Air Exchange for Cultivation",
+              url: "https://www.redwoodmushroomsupply.com/blogs/mushroom-cultivation/fresh-air-exchange-for-mushroom-cultivation",
+              note: "Why CO2 buildup produces leggy stems and how FAE triggers pinning.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -380,6 +444,22 @@ export const extraCourse45: ExtraCourse = {
           caption: "Tools and equipment.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UC Davis Postharvest - Mushroom produce facts",
+              url: "https://postharvest.ucdavis.edu/produce-facts-sheets/mushroom",
+              note: "Optimal 1.5 C cold storage and the 5-7 day fresh shelf life you must sell within.",
+            },
+            {
+              label: "Fresh Mushroom Preservation Techniques (open-access review)",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8465629/",
+              note: "Handling, cooling and packaging options that extend quality past harvest.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -458,6 +538,22 @@ export const extraCourse45: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
           caption: "Troubleshooting and tips.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Cornell Small Farms - Three Sectors of the Specialty Mushroom Industry",
+              url: "https://smallfarms.cornell.edu/resources/specialty-mushroom-cultivation/3-sectors-of-the-specialty-mushroom-industry/",
+              note: "The spawn, block and fruiting-sales business models - choose your market position.",
+            },
+            {
+              label: "NE SARE - Oyster Mushroom Cultivation in the Northeast",
+              url: "https://northeast.sare.org/resources/oyster-mushroom-cultivation/",
+              note: "Farmer-developed enterprise guide with costs, yields and market channels for a real operation.",
+            },
+          ],
         },
         {
           type: "quiz",

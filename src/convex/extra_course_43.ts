@@ -60,6 +60,22 @@ export const extraCourse43: ExtraCourse = {
           caption: "Backyard Tilapia Farming Tutorial.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "SRAC - Tilapia species & production overview",
+              url: "https://srac.msstate.edu/tilapia.html",
+              note: "Why tilapia dominate warm-water aquaculture: hardiness, water-quality tolerance and feeding flexibility.",
+            },
+            {
+              label: "AgMRC - Tilapia commodity profile",
+              url: "https://www.agmrc.org/commodities-products/aquaculture/aquaculture-fin-fish-species/tilapia",
+              note: "US market structure, harvest-size economics and marketing constraints to plan around.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -138,6 +154,22 @@ export const extraCourse43: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=pmDkUM7eEtY",
           caption: "Tilapia Farming Process: From Spawning to Harvest.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "SRAC - Fact sheet library (site selection & construction series)",
+              url: "https://srac.msstate.edu/FactSheets.html",
+              note: "The authoritative collection covering site selection, pond construction and preparation.",
+            },
+            {
+              label: "Ohio State South Centers - Site Selection, Facility Design & Systems Selection",
+              url: "https://southcenters.osu.edu/sites/southc/files/site-library/site-documents/abc/SiteSelectFacilityDesignSystemsSelect.pdf",
+              note: "Soil permeability testing, water supply and pond layout decisions before you dig.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -220,6 +252,22 @@ export const extraCourse43: ExtraCourse = {
           caption: "How Millions of Tilapia Are Farmed & Processed.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Texas A&M - Sex Reversal of Tilapia in Earthen Ponds",
+              url: "https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/Sex-Reversal-of-Tilapia-in-Earthen-Ponds.pdf",
+              note: "Brood-stock stocking and hormonal monosex fry production - the standard hatchery practice.",
+            },
+            {
+              label: "WorldFish - Extension Manual on Mono-sex Tilapia Production",
+              url: "https://digitalarchive.worldfishcenter.org/bitstreams/41268f3e-2aaa-4c20-87ad-c10c9d0113a0/download",
+              note: "The 10-day sex-reversal feeding window plus nursery and grow-out steps in one manual.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -298,6 +346,22 @@ export const extraCourse43: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=M_MhuY588pA",
           caption: "How to Setup a Tilapia Farm and Garden.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Global Seafood Alliance - Advances in Tilapia Nutrition",
+              url: "https://www.globalseafood.org/advocate/advances-in-tilapia-nutrition-part-1/",
+              note: "Practical feeding regimes and 32-35% crude-protein grow-out feed formulation guidance.",
+            },
+            {
+              label: "Nile tilapia growth and environmental factors review (open access)",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9640449/",
+              note: "How feeding frequency, temperature and diet interact with feed conversion and growth.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -380,6 +444,22 @@ export const extraCourse43: ExtraCourse = {
           caption: "Tilapia Fish Farming Step-by-Step Guide.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Boyd - Farm-Level Issues in Aquaculture Certification: Tilapia",
+              url: "https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/Farm-Level-Issues-in-Aquaculture-Certification-Tilapia.pdf",
+              note: "Authoritative treatment of dissolved oxygen, ammonia and pH management in tilapia ponds.",
+            },
+            {
+              label: "The Fish Site - Maintaining Good Water Quality on Your Tilapia Farm",
+              url: "https://thefishsite.com/articles/how-to-maintain-good-water-quality-on-your-tilapia-farm",
+              note: "Practical DO, salinity and ammonia targets with monitoring advice.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -458,6 +538,22 @@ export const extraCourse43: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=WLIDWtJMGBw",
           caption: "Feeding Tilapia in Large Intensive Aquaculture Ponds.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "FAO - Handling, Processing & Marketing of Tilapia",
+              url: "https://www.fao.org/4/s4863e/s4863e09.htm",
+              note: "Harvest timing matched to markets, plus the post-harvest chain from pond to buyer.",
+            },
+            {
+              label: "SEAFDEC - Farming Tilapia manual",
+              url: "https://www.seafdec.org.ph/tilapia/",
+              note: "Complete production manual covering cages, pens, ponds and tanks through harvest.",
+            },
+          ],
         },
         {
           type: "quiz",

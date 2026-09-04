@@ -60,6 +60,22 @@ export const extraCourse46: ExtraCourse = {
           caption: "Introduction and overview.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Virginia Tech SPES-818 - What are Indoor Vertical Farms?",
+              url: "https://pubs.ext.vt.edu/SPES/spes-818-what-are-indoor-vertical-farms.html",
+              note: "Defines CEA and stacked indoor production and explains why crops are grown this way.",
+            },
+            {
+              label: "Cornell - Controlled Environment Agriculture",
+              url: "https://cea.cals.cornell.edu/",
+              note: "Leading CEA research program covering vertical farms, plant factories and their systems.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -138,6 +154,22 @@ export const extraCourse46: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
           caption: "Hands-on demonstration.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "MSU Floriculture - Daily Light Integral defined",
+              url: "https://www.canr.msu.edu/resources/daily_light_integral_defined",
+              note: "The DLI concept that turns LED fixtures into a lighting recipe per crop.",
+            },
+            {
+              label: "MSU Floriculture - Increasing the DLI",
+              url: "https://www.canr.msu.edu/resources/increasing-dli",
+              note: "Fixture placement, intensity and photoperiod levers - and their energy cost.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -220,6 +252,22 @@ export const extraCourse46: ExtraCourse = {
           caption: "Advanced techniques.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Virginia Tech SPES-464 - Deep Water Culture",
+              url: "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html",
+              note: "DWC build and operation - the raft system most vertical farms are built on.",
+            },
+            {
+              label: "USDA NAL - Hydroponics",
+              url: "https://www.nal.usda.gov/farms-and-agricultural-production-systems/hydroponics",
+              note: "Overview of hydroponic system types and their nutrient-management demands.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -298,6 +346,22 @@ export const extraCourse46: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
           caption: "Practical field application.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "MSU Floriculture - Greenhouse Temperature Management",
+              url: "https://www.canr.msu.edu/floriculture/resources/greenhouse-temperature",
+              note: "Temperature as the master control of crop timing and energy use in covered production.",
+            },
+            {
+              label: "UAF - Controlling the Greenhouse Environment",
+              url: "https://www.uaf.edu/ces/publications/database/gardening/controlling-greenhouse-environment.php",
+              note: "How controllers sense conditions and actuate vents, heat and mist automatically.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -380,6 +444,22 @@ export const extraCourse46: ExtraCourse = {
           caption: "Tools and equipment.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA ERS EIB-264 - Trends in Controlled Environment Agriculture",
+              url: "https://www.ers.usda.gov/sites/default/files/_laserfiche/publications/108221/EIB-264.pdf?v=46165",
+              note: "Crop categories, production data and industry trends to anchor your crop plan.",
+            },
+            {
+              label: "Vatistas 2022 - Controlled-Environment Horticulture review (open access)",
+              url: "https://www.mdpi.com/2073-4433/13/8/1258",
+              note: "Evidence on which leafy greens and herbs perform in CEA systems and why.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -458,6 +538,22 @@ export const extraCourse46: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
           caption: "Troubleshooting and tips.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Avgoustaki 2020 - How energy innovation in indoor vertical farming can improve economics",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7516583/",
+              note: "Breaks down operating costs (energy is the dominant line) and where efficiency pays.",
+            },
+            {
+              label: "Miserocchi 2025 - Benchmarking Energy Efficiency in Vertical Farming",
+              url: "https://www.sciencedirect.com/science/article/pii/S2451904924007832",
+              note: "Current 10-18 kWh/kg energy benchmarks for lettuce - the numbers your business plan must beat.",
+            },
+          ],
         },
         {
           type: "quiz",

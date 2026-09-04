@@ -60,6 +60,22 @@ export const extraCourse49: ExtraCourse = {
           caption: "Introduction and overview.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "DOE - Agrivoltaics: Solar and Agriculture Co-Location",
+              url: "https://www.energy.gov/cmei/systems/agrivoltaics-solar-and-agriculture-co-location",
+              note: "The federal research overview: what agrivoltaics is and the benefits under study.",
+            },
+            {
+              label: "USDA Climate Hubs NE - Agrivoltaics: Coming Soon to a Farm Near You?",
+              url: "https://www.climatehubs.usda.gov/hubs/northeast/topic/agrivoltaics-coming-soon-farm-near-you",
+              note: "Farmer-facing introduction to co-location research and the InSPIRE program.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -138,6 +154,22 @@ export const extraCourse49: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
           caption: "Hands-on demonstration.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Oregon State - Agrivoltaics Research Program",
+              url: "https://agsci.oregonstate.edu/agrivoltaics",
+              note: "The 5-acre working-farm installation at NWREC: panel layout, spacing and crop rows in practice.",
+            },
+            {
+              label: "InSPIRE - Open Energy Information wiki",
+              url: "https://openei.org/wiki/InSPIRE",
+              note: "Multi-site trial designs, tools and results from the national agrivoltaics research network.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -220,6 +252,22 @@ export const extraCourse49: ExtraCourse = {
           caption: "Advanced techniques.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA Climate Hub NW - Agrivoltaics: Pairing Solar Power & Agriculture",
+              url: "https://www.climatehubs.usda.gov/hubs/northwest/topic/agrivoltaics-pairing-solar-power-and-agriculture-northwest",
+              note: "Oregon trial results (potatoes +20% under panels) and crop suitability guidance.",
+            },
+            {
+              label: "NCAT - Crops Uniquely Suited to Agrivoltaic Settings",
+              url: "https://www.ncat.org/blog/crops-uniquely-suited-to-growth-in-agrivoltaic-settings/",
+              note: "Which crops tolerate 35-50% light reduction and still yield - variety selection basics.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -298,6 +346,22 @@ export const extraCourse49: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
           caption: "Practical field application.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "American Solar Grazing Association",
+              url: "https://solargrazing.org/",
+              note: "The sheep-on-solar business model: contracts, certification and the grazier network.",
+            },
+            {
+              label: "UW-Extension - Solar Grazing",
+              url: "https://economicdevelopment.extension.wisc.edu/reset/solar-grazing/",
+              note: "Producer income example and what it takes to manage sheep under panels.",
+            },
+          ],
         },
         {
           type: "quiz",
@@ -380,6 +444,22 @@ export const extraCourse49: ExtraCourse = {
           caption: "Tools and equipment.",
         },
         {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA Rural Development - REAP grants & guaranteed loans",
+              url: "https://www.rd.usda.gov/programs-services/energy-programs/rural-energy-america-program-renewable-energy-systems-energy-efficiency-improvement-guaranteed-loans",
+              note: "The main federal funding route for on-farm renewable energy systems.",
+            },
+            {
+              label: "USDA ERS Amber Waves - Common Ground for Agriculture and Solar Energy",
+              url: "https://www.ers.usda.gov/amber-waves/2024/april/common-ground-for-agriculture-and-solar-energy-federal-funding-supports-research-and-development-in-agrivoltaics",
+              note: "DOE and USDA research-funding landscape for agrivoltaics.",
+            },
+          ],
+        },
+        {
           type: "quiz",
           title: "Module Quiz",
           passPercent: 70,
@@ -458,6 +538,22 @@ export const extraCourse49: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
           caption: "Troubleshooting and tips.",
+        },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "IEA PVPS - Dual Land Use for Agriculture & Solar Power Production",
+              url: "https://iea-pvps.org/key-topics/dual-land-use-agriculture-solar-power-production/",
+              note: "Global status report on agrivoltaic systems, performance and outlook.",
+            },
+            {
+              label: "Dutta 2026 - Current progress and prospects of agrivoltaics (review)",
+              url: "https://www.sciencedirect.com/science/article/pii/S2950409026000316",
+              note: "Emerging system designs and research directions for the next decade.",
+            },
+          ],
         },
         {
           type: "quiz",
