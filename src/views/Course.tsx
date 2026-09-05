@@ -11,6 +11,7 @@ import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Textarea } from "@/components/ui/textarea";
 import { useAuth } from "@/hooks/use-auth";
 import { formatMoney, formatSession } from "@/lib/format";
+import { getCourseDownloadSlugs } from "@/lib/course-downloads";
 import {
   getOfflineCourse,
   isSavedOffline,
@@ -39,7 +40,7 @@ import {
   WifiOff,
   X,
 } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { ContentBlock } from "@/convex/schema";
 import { toast } from "sonner";
 import { getCourseImage } from "@/lib/course-images";
@@ -572,6 +573,12 @@ export default function Course() {
   const { user, isAuthenticated } = useAuth();
 
   const liveCourse = useQuery(api.courses.getBySlug, { slug: slug ?? "" });
+  const allDownloads = useQuery(api.downloads.list);
+  const printableDownloads = useMemo(() => {
+    const wanted = getCourseDownloadSlugs(slug);
+    if (wanted.length === 0) return [];
+    return (allDownloads ?? []).filter((d) => wanted.includes(d.slug));
+  }, [allDownloads, slug]);
   const [offlineCourse, setOfflineCourse] = useState<Doc<"courses"> | null>(
     null,
   );
@@ -1481,6 +1488,27 @@ export default function Course() {
                             view certificate
                           </Link>
                         </Button>
+                      )}
+                      {printableDownloads.length > 0 && (
+                        <div className="rounded-md border border-term-green/30 bg-term-green/5 p-3">
+                          <p className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-term-green">
+                            <Download className="size-3" />
+                            // printable toolkit
+                          </p>
+                          <ul className="mt-2 space-y-1">
+                            {printableDownloads.map((d) => (
+                              <li key={d._id}>
+                                <Link
+                                  href={`/downloads/${d.slug}`}
+                                  className="flex items-baseline justify-between gap-2 text-xs text-term-green hover:underline"
+                                >
+                                  <span className="min-w-0 truncate">{d.title}</span>
+                                  <span className="shrink-0 text-[10px] text-term-amber">free</span>
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
                       )}
                       {progressEntry && (
                         <Button
