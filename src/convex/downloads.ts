@@ -781,6 +781,155 @@ const SEED_DOWNLOADS: SeedDownload[] = [
       },
     ],
   },
+  {
+    title: "Tilapia Pond Manager Checklist",
+    slug: "tilapia-pond-manager-checklist",
+    description:
+      "Run a clean tilapia crop from pond prep to market: construction and preparation, breeding and hatchery work, feed management, water quality, and harvest economics.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: false,
+    sections: [
+      {
+        heading: "Pond preparation",
+        items: [
+          "I can size and site a pond with proper depth and drainage for tilapia",
+          "I can run the full prep protocol: drain, dry, lime, fill, fertilize",
+          "I can confirm the pond bottom dries and cracks before refilling",
+          "I can verify water inlet and screens keep wild fish out",
+        ],
+      },
+      {
+        heading: "Breeding & hatchery",
+        items: [
+          "I can sex tilapia accurately and set breeding ratios in hapas or tanks",
+          "I can time egg collection from mouthbrooding females",
+          "I can incubate eggs and swim-up fry through first feeding",
+          "I can grade fingerlings to control stunting from overbreeding",
+        ],
+      },
+      {
+        heading: "Feed & growth",
+        items: [
+          "I can match feed pellet size and protein to fish life stage",
+          "I can feed to satiation on a schedule without overfeeding",
+          "I can sample-grow fish monthly and adjust ration to biomass",
+          "I can track feed conversion ratio and act when it climbs",
+        ],
+      },
+      {
+        heading: "Water quality & health",
+        items: [
+          "I can test dissolved oxygen, ammonia, and pH and know the danger zones",
+          "I can respond to low oxygen with aeration before fish gasp at dawn",
+          "I can spot disease signs early and isolate affected fish",
+          "I can exchange water to reset quality without shocking the fish",
+        ],
+      },
+      {
+        heading: "Harvest & market",
+        items: [
+          "I can plan harvest to hit market size and season price peaks",
+          "I can purge fish before sale to improve flavor and shelf life",
+          "I can handle and transport live fish with minimal loss",
+          "I can calculate cost per kg against pond records",
+        ],
+      },
+    ],
+  },
+  {
+    title: "Dairy Processing Checklist",
+    slug: "dairy-processing-checklist",
+    description:
+      "Turn raw milk into safe, premium products: pasteurization discipline, cheese and yogurt making, butter and value-added lines, and the food-safety records buyers expect.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: true,
+    sections: [
+      {
+        heading: "Milk handling & pasteurization",
+        items: [
+          "I can test milk quality (smell, acidity) before it enters the creamery",
+          "I can chill fresh milk fast and hold it cold until processing",
+          "I can pasteurize to target temperature and hold time with a calibrated thermometer",
+          "I can cool pasteurized milk rapidly and log the batch",
+        ],
+      },
+      {
+        heading: "Cheese & yogurt",
+        items: [
+          "I can bring milk to culture temperature and time the ripening",
+          "I can add rennet, check the clean-break, and cut curd at the right size",
+          "I can cook, stir, and press curd to the moisture target of each cheese",
+          "I can incubate yogurt to set and chill it at the right acidity",
+        ],
+      },
+      {
+        heading: "Butter & value-added",
+        items: [
+          "I can separate cream and churn butter to the right moisture",
+          "I can wash and work butter correctly for storage life",
+          "I can plan a value-added product (ghee, ice cream) with costed ingredients",
+        ],
+      },
+      {
+        heading: "Safety & business",
+        items: [
+          "I can clean and sanitize equipment between every batch",
+          "I can keep batch, temperature, and cleaning records audit-ready",
+          "I can label products to meet local food-safety rules",
+          "I can cost each product and price it against the raw-milk ladder",
+        ],
+      },
+    ],
+  },
+  {
+    title: "Mushroom Grower Checklist",
+    slug: "mushroom-grower-checklist",
+    description:
+      "Prove the full mushroom loop: substrate prep and pasteurization, sterile inoculation, colonization and fruiting conditions, clean harvest, and pricing for market.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: false,
+    sections: [
+      {
+        heading: "Substrate preparation",
+        items: [
+          "I can match substrate to species (straw, sawdust, coffee grounds)",
+          "I can chop and moisten straw to field capacity before pasteurizing",
+          "I can pasteurize or sterilize substrate correctly for the method",
+          "I can drain and cool substrate to spawn-safe temperature",
+        ],
+      },
+      {
+        heading: "Spawn & inoculation",
+        items: [
+          "I can source or produce quality spawn and store it correctly",
+          "I can work in a still air box with clean technique",
+          "I can mix spawn through substrate at the right rate",
+          "I can bag or jar substrate with correct gas exchange",
+        ],
+      },
+      {
+        heading: "Colonization & fruiting",
+        items: [
+          "I can hold incubation temperature in the dark until full colonization",
+          "I can spot contamination early and remove bags before it spreads",
+          "I can trigger fruiting with light, fresh air, and humidity",
+          "I can maintain humidity and air exchange through the flush",
+        ],
+      },
+      {
+        heading: "Harvest & market",
+        items: [
+          "I can harvest at the right maturity for species and shelf life",
+          "I can harvest cleanly without damaging pins for the next flush",
+          "I can store and package mushrooms to preserve quality",
+          "I can price for restaurants, markets, and drying channels",
+        ],
+      },
+    ],
+  },
 ];
 
 /** Idempotent seed: inserts only downloads whose slug is missing. */

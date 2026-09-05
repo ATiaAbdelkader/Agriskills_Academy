@@ -18,6 +18,9 @@ export const COURSE_DOWNLOADS: Record<string, string[]> = {
   "sheep-goat-production": ["sheep-goat-manager-checklist"],
   "drone-technology-in-agriculture": ["ag-drone-operator-checklist"],
   "precision-agriculture-with-gis-ai": ["precision-ag-data-checklist"],
+  "tilapia-aquaculture": ["tilapia-pond-manager-checklist"],
+  "milk-dairy-processing": ["dairy-processing-checklist"],
+  "mushroom-cultivation-mycology": ["mushroom-grower-checklist"],
 };
 
 export function getCourseDownloadSlugs(courseSlug?: string | null): string[] {
