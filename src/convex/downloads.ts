@@ -1063,6 +1063,95 @@ const SEED_DOWNLOADS: SeedDownload[] = [
     ],
   },
   {
+    title: "Soil Sampling & Fertility Program Checklist",
+    slug: "soil-sampling-fertility-program-checklist",
+    description:
+      "Sample right, read the report, plan the season: zone sampling, report interpretation, nutrient removal, fertilizer timing, and multi-year fertility programs.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: false,
+    sections: [
+      {
+        heading: "Taking the sample",
+        items: [
+          "I can zone a field by soil type, yield pattern, and history before sampling",
+          "I can pull 15-20 cores per zone at consistent depth in a zigzag pattern",
+          "I can sample the same season each year so results compare",
+          "I can air-dry and handle samples without contaminating them",
+        ],
+      },
+      {
+        heading: "Reading the report",
+        items: [
+          "I can interpret pH, P, K, and organic matter against crop targets",
+          "I can apply lime and nutrient recommendations with rates I understand",
+          "I can flag values that contradict my field history and recheck",
+        ],
+      },
+      {
+        heading: "Feeding the crop",
+        items: [
+          "I can estimate crop removal for my yield goal",
+          "I can time nitrogen to uptake demand with split applications",
+          "I can choose placement (band, broadcast, starter) to match the nutrient",
+          "I can credit manure and prior legumes before buying fertilizer",
+        ],
+      },
+      {
+        heading: "Multi-year planning",
+        items: [
+          "I can build a fertility program that spans the rotation, not one season",
+          "I can build a whole-farm nutrient budget before importing nutrients",
+          "I can track soil test trends across years to confirm the program works",
+        ],
+      },
+    ],
+  },
+  {
+    title: "GAP & Food Safety Audit Checklist",
+    slug: "gap-food-safety-audit-checklist",
+    description:
+      "Pass the audit because you run the practices daily: water testing, worker hygiene, sanitation, traceability, animal intrusion controls, and audit-day readiness.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: false,
+    sections: [
+      {
+        heading: "Water quality",
+        items: [
+          "I can test agricultural water on the required schedule and keep results",
+          "I can apply the water standard that matches use (irrigation vs wash water)",
+          "I can correct a failing water test and document the fix",
+        ],
+      },
+      {
+        heading: "Worker hygiene & sanitation",
+        items: [
+          "I can train workers on handwashing and illness reporting — and log the training",
+          "I can maintain toilet and handwash stations at required ratios",
+          "I can clean and sanitize harvest containers and food-contact surfaces on schedule",
+          "I can keep animals and their waste out of harvest areas",
+        ],
+      },
+      {
+        heading: "Traceability",
+        items: [
+          "I can assign lot codes that trace produce to field and harvest date",
+          "I can run a mock recall in under the time my buyer requires",
+          "I can keep records that link every batch to its inputs and handlers",
+        ],
+      },
+      {
+        heading: "Audit readiness",
+        items: [
+          "I can run against the checklist my buyer's standard uses, not just my habits",
+          "I can show policy documents, training logs, and corrective actions on request",
+          "I can close audit findings and prove they stay closed",
+        ],
+      },
+    ],
+  },
+  {
     title: "Mushroom Grower Checklist",
     slug: "mushroom-grower-checklist",
     description:

@@ -25,6 +25,12 @@ export const COURSE_DOWNLOADS: Record<string, string[]> = {
   "ai-powered-livestock-health-monitoring": ["smart-livestock-monitoring-checklist"],
   "agribusiness-fundamentals": ["agribusiness-basics-checklist"],
   "farm-record-keeping-digital-accounting": ["farm-records-checklist"],
+  "field-records-data-logging-with-your-products": ["farm-record-template"],
+  "seasonal-scouting-pests-disease-thresholds": ["pest-scouting-pocket-guide"],
+  "irrigation-water-management": ["irrigation-scheduling-checklist"],
+  "harvest-storage-post-harvest-basics": ["post-harvest-loss-checklist"],
+  "soil-testing-fertilizer-planning": ["soil-sampling-fertility-program-checklist", "soil-sampling-field-guide"],
+  "good-agricultural-practices-food-safety": ["gap-food-safety-audit-checklist"],
 };
 
 export function getCourseDownloadSlugs(courseSlug?: string | null): string[] {
