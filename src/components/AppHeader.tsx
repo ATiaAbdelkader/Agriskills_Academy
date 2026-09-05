@@ -68,6 +68,7 @@ function MobileNav({
               <MobileLink href="/learning-paths" onClick={onClose}>Learning Paths</MobileLink>
               <MobileLink href="/flashcards" onClick={onClose}>Flashcards</MobileLink>
               <MobileLink href="/knowledge-base" onClick={onClose}>Knowledge Base</MobileLink>
+              <MobileLink href="/downloads" onClick={onClose}>Downloads</MobileLink>
               <div className="my-1.5 px-3 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Farm Tools</div>
               <MobileLink href="/farm-hub" onClick={onClose}>Farm Hub</MobileLink>
               <MobileLink href="/farm-tools" onClick={onClose}>Farm Tools</MobileLink>
@@ -139,6 +140,7 @@ function MoreDropdown({ isAuthenticated, isAdmin }: { isAuthenticated: boolean; 
               <DropdownLink href="/learning-paths">Learning Paths</DropdownLink>
               <DropdownLink href="/flashcards">Flashcards</DropdownLink>
               <DropdownLink href="/knowledge-base">Knowledge Base</DropdownLink>
+              <DropdownLink href="/downloads">Downloads</DropdownLink>
               <DropdownLink href="/field-journal">Field Journal</DropdownLink>
               <DropdownLink href="/learn">Micro Learning</DropdownLink>
               <div className="my-1.5 h-px bg-border/40" />

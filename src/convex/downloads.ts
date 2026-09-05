@@ -237,6 +237,268 @@ const SEED_DOWNLOADS: SeedDownload[] = [
       },
     ],
   },
+  {
+    title: "Soil Health Competence Checklist",
+    slug: "soil-health-competence-checklist",
+    description:
+      "Prove the soil-health skills from the course: physical assessment, biology checks, structure tests, and the seasonal routines that build organic matter.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: true,
+    sections: [
+      {
+        heading: "Reading the soil",
+        items: [
+          "I can dig a clean soil profile and describe texture, structure, and color",
+          "I can run a ribbon test to estimate soil texture class",
+          "I can spot compaction layers and explain their cause",
+          "I can use a soil probe to check moisture at depth, not just the surface",
+        ],
+      },
+      {
+        heading: "Soil biology",
+        items: [
+          "I can count earthworms per spade square as a quick biology score",
+          "I can recognize active root channels and fungal threads in the topsoil",
+          "I can check residue breakdown rate to judge decomposition activity",
+          "I can name at least three practices that feed soil biology",
+        ],
+      },
+      {
+        heading: "Building organic matter",
+        items: [
+          "I can schedule cover crops to keep roots in the ground year-round",
+          "I can return crop residues instead of burning or removing them",
+          "I can apply compost at a rate matched to soil test results",
+          "I can track my organic matter trend across annual soil tests",
+        ],
+      },
+      {
+        heading: "Seasonal routine",
+        items: [
+          "I can time tillage to moisture conditions that avoid compaction",
+          "I can rotate crops to break pest and disease cycles",
+          "I can record observations in a field journal after every site visit",
+          "I can spot early warning signs of a soil problem before yield drops",
+        ],
+      },
+    ],
+  },
+  {
+    title: "Fertility Plan Builder Checklist",
+    slug: "fertility-plan-builder-checklist",
+    description:
+      "Work from a soil test to a season-ready fertility plan: target ranges, lime first, nutrient budgets, and the 4R decisions that keep money out of the drain.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: false,
+    sections: [
+      {
+        heading: "Before you apply anything",
+        items: [
+          "I have a soil test no older than 3 years for every field",
+          "I know my crop's target pH, P, and K ranges from the lab report",
+          "I have calculated the nutrients removed by last season's harvest",
+          "I have a lime plan when pH is below the crop's target",
+        ],
+      },
+      {
+        heading: "Making the plan",
+        items: [
+          "I have set application rates from soil test levels, not habit",
+          "I have compared fertilizer products by cost per unit of nutrient",
+          "I have chosen timing to match crop demand (e.g., sidedress N at V4-V8)",
+          "I have chosen placement (band, starter, broadcast) for each nutrient",
+        ],
+      },
+      {
+        heading: "Across the rotation",
+        items: [
+          "I have credited nitrogen from previous legumes",
+          "I have budgeted manure nutrients and subtracted them from fertilizer rates",
+          "I have planned a 3-year fertility direction, not just this season",
+          "I know which fields respond to P and K and which only need maintenance",
+        ],
+      },
+    ],
+  },
+  {
+    title: "Equipment Care & Safety Checklist",
+    slug: "equipment-care-safety-checklist",
+    description:
+      "The walk-around that prevents breakdowns and the safety habits that prevent injuries: pre-start checks, PTO discipline, ROPS, and off-season storage.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: false,
+    sections: [
+      {
+        heading: "Every session — the walk-around",
+        items: [
+          "I check tires for cuts, bulges, and correct pressure",
+          "I check engine oil, coolant, and hydraulic fluid before starting",
+          "I look for leaks, loose belts, and damaged guards",
+          "I clear the area and confirm nobody is near before starting",
+        ],
+      },
+      {
+        heading: "PTO and implements",
+        items: [
+          "I confirm PTO shields and driveline guards are fitted and intact",
+          "I connect implements with the PTO stopped and the engine off",
+          "I never step over a running PTO shaft — I walk around it",
+          "I wear fitted clothing and no loose straps near rotating parts",
+        ],
+      },
+      {
+        heading: "Rollover protection",
+        items: [
+          "My tractor has ROPS and I use the seat belt whenever it is up",
+          "I lower heavy loads before traveling and cornering",
+          "I slow down on slopes and avoid sharp turns at speed",
+          "I never operate a folded-ROPS tractor without the belt off",
+        ],
+      },
+      {
+        heading: "Off-season storage",
+        items: [
+          "I winterize fuel, oil, battery, and cooling systems",
+          "I store implements clean, greased, and off wet ground",
+          "I keep a maintenance log with dates and hours",
+        ],
+      },
+    ],
+  },
+  {
+    title: "Sprayer Calibration Checklist",
+    slug: "sprayer-calibration-checklist",
+    description:
+      "Calibrate before you open the valve: nozzle flow, speed check, and math that proves you are applying the labeled rate — no guesswork, no waste.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: false,
+    sections: [
+      {
+        heading: "Before calibrating",
+        items: [
+          "I have cleaned the tank, lines, and filters",
+          "I have checked nozzle tips for wear and replaced mismatched sizes",
+          "I have the label rate and water volume per hectare written down",
+          "I have a measuring jug, stopwatch, and tape measure ready",
+        ],
+      },
+      {
+        heading: "The calibration run",
+        items: [
+          "I have measured nozzle spacing and effective boom width",
+          "I have timed the sprayer over a measured test distance",
+          "I have collected each nozzle's output for 30-60 seconds",
+          "I have compared individual nozzles and replaced any 10%+ outliers",
+        ],
+      },
+      {
+        heading: "The math that matters",
+        items: [
+          "I have calculated litres per hectare from the collected output",
+          "I have adjusted pressure or speed to hit the label rate",
+          "I have checked that the product dose per hectare matches the label",
+          "I have recorded the settings so next season starts calibrated",
+        ],
+      },
+      {
+        heading: "Safety",
+        items: [
+          "I wear gloves and the required PPE when mixing and loading",
+          "I calibrate away from water sources and drains",
+          "I triple-rinse containers and dispose of them correctly",
+        ],
+      },
+    ],
+  },
+  {
+    title: "Greenhouse Season Checklist",
+    slug: "greenhouse-season-checklist",
+    description:
+      "From clean-up to crop-out: sanitation, climate setpoints, irrigation checks, and scouting routines that keep a greenhouse profitable all season.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: true,
+    sections: [
+      {
+        heading: "Pre-season clean-up",
+        items: [
+          "I remove last season's crop residue and weeds from the floor and benches",
+          "I wash and disinfect benches, trays, and tools",
+          "I check glazing, vents, fans, and heaters for damage",
+          "I clean irrigation lines and injectors and test for clogs",
+        ],
+      },
+      {
+        heading: "Climate setpoints",
+        items: [
+          "I have set day/night temperature targets for the crop on the bench",
+          "I have checked ventilation and heating thresholds on the controller",
+          "I have confirmed sensors read correctly against a calibrated thermometer",
+          "I have a plan for energy screens and their opening rules",
+        ],
+      },
+      {
+        heading: "Irrigation and nutrition",
+        items: [
+          "I know the EC and pH target for the crop and test feed daily",
+          "I calibrate the injector before every new recipe batch",
+          "I check drip emitters and booms for even distribution",
+          "I track water use per crop and compare against expected demand",
+        ],
+      },
+      {
+        heading: "Weekly scouting",
+        items: [
+          "I scout every bay weekly and record pest numbers",
+          "I check under leaves and in growing media for early signs",
+          "I act on thresholds, not calendar sprays",
+          "I keep the scouting log in the field journal",
+        ],
+      },
+    ],
+  },
+  {
+    title: "Compost & Soil Biology Checklist",
+    slug: "compost-soil-biology-checklist",
+    description:
+      "Run a proper compost pile and prove the biology behind it: feedstocks, C:N balance, moisture and turning, maturity testing, and application rates.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: false,
+    sections: [
+      {
+        heading: "Building the pile",
+        items: [
+          "I blend browns (carbon) and greens (nitrogen) in roughly a 25-30:1 ratio",
+          "I shred coarse materials to speed decomposition",
+          "I build the pile at least 1 m high and 1 m wide for self-heating",
+          "I locate it away from water sources and drainage paths",
+        ],
+      },
+      {
+        heading: "Managing the process",
+        items: [
+          "I moisten the pile to wrung-sponge dampness",
+          "I turn the pile when internal temperature passes 60-65 C",
+          "I monitor temperature weekly through the active phase",
+          "I keep a record of turnings, moisture, and temperature",
+        ],
+      },
+      {
+        heading: "Maturity and use",
+        items: [
+          "I can test maturity with the seed-germination or smell test",
+          "I let the pile cure before applying to crops",
+          "I apply compost at rates matched to soil tests and crop needs",
+          "I track soil organic matter response across seasons",
+        ],
+      },
+    ],
+  },
 ];
 
 /** Idempotent seed: inserts only downloads whose slug is missing. */

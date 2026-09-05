@@ -26,6 +26,7 @@ export function useCatalog() {
   const convexCourses = useQuery(api.courses.list);
   const seed = useMutation(api.courses.seed);
   const seedBundles = useMutation(api.bundles.seed);
+  const seedDownloads = useMutation(api.downloads.seed);
   const attempted = useRef(false);
 
   // When Convex IS configured, seed on first load.
@@ -43,8 +44,9 @@ export function useCatalog() {
       };
       void seedAll();
       void seedBundles();
+      void seedDownloads();
     }
-  }, [convexCourses, seed, seedBundles]);
+  }, [convexCourses, seed, seedBundles, seedDownloads]);
 
   // Priority: Convex live data > fallback > undefined (loading)
   if (convexCourses !== undefined) return convexCourses;
