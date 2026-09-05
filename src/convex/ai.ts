@@ -39,6 +39,7 @@ export const ask = action({
   args: {
     question: v.string(),
     courseId: v.optional(v.id("courses")),
+    moduleIndex: v.optional(v.number()),
     history: v.optional(
       v.array(
         v.object({
@@ -48,7 +49,7 @@ export const ask = action({
       ),
     ),
   },
-  handler: async (ctx, { question, courseId, history }) => {
+  handler: async (ctx, { question, courseId, moduleIndex, history }) => {
     const identity = await ctx.auth.getUserIdentity();
     if (!identity) {
       return { ok: false as const, error: "Sign in to chat with the assistant." };
@@ -73,6 +74,7 @@ export const ask = action({
 
     // Context: what the assistant knows about the student's question.
     let courseContext = "";
+    let moduleContext = "";
     if (courseId) {
       const course = await ctx.runQuery(api.courses.getById, {
         courseId,
@@ -90,6 +92,40 @@ export const ask = action({
         ]
           .filter((line): line is string => line !== null)
           .join("\n");
+        // Ground the answer in the module the student is actually reading:
+        // objectives, lesson text, tables, and quiz questions (answers are
+        // omitted so the assistant quizzes rather than spoils).
+        const mod =
+          moduleIndex != null && course.modules
+            ? course.modules[moduleIndex]
+            : undefined;
+        if (mod) {
+          const mi = moduleIndex as number;
+          const parts: string[] = [];
+          if (mod.objectives?.length) {
+            parts.push("Objectives:", ...mod.objectives.map((o) => `  - ${o}`));
+          }
+          for (const block of mod.content ?? []) {
+            if (block.type === "paragraph" || block.type === "note") {
+              parts.push(block.text);
+            } else if (block.type === "code") {
+              parts.push("Reference table / code:", block.text);
+            } else if (block.type === "list") {
+              parts.push(block.items.join("\n"));
+            } else if (block.type === "quiz") {
+              const qs = block.questions.map(
+                (q) => `  - ${q.question}\n    Options: ${q.options.join(" | ")}`,
+              );
+              parts.push("Module quiz questions (for study):", ...qs);
+            }
+          }
+          const joined = parts.join("\n").slice(0, 9000);
+          if (joined.trim()) {
+            moduleContext = `\nThe student is currently reading module ${
+              mi + 1
+            } — "${mod.title}". Use this material as the primary source for answers (you may draw on the rest of the course outline too). Actual module content:\n${joined}\n`;
+          }
+        }
       }
     } else {
       // Global mode: the full catalog so the assistant can compare courses,
@@ -120,9 +156,11 @@ export const ask = action({
           courseContext
             ? `\nThe student is asking about this course:\n${courseContext}\n`
             : "",
+          moduleContext || "",
           "Answer clearly and concretely. Use short paragraphs and bullet points where helpful.",
           "If a question is outside the course material, say so and steer back to the training topics.",
           "Never invent facts about the academy's schedule, prices, or policies.",
+          "When the module quiz questions are included, you may quiz the student on them, but never reveal answer keys — give hints instead.",
         ].join("\n"),
       },
       ...(history ?? []).slice(-HISTORY_LIMIT),

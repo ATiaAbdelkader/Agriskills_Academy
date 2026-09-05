@@ -45,11 +45,26 @@ export function AiAssistant({
   const [moduleIndex, setModuleIndex] = useState<number | undefined>(undefined);
   const [showHistory, setShowHistory] = useState(false);
 
-  // Parse module index from URL search params when on a course page.
+  // Track the module the student is reading: the course page keeps
+  // ?module=N in sync as sections scroll into view, so the assistant's
+  // context follows along live. Falls back gracefully when absent.
   useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-    const mod = params.get("module");
-    if (mod) setModuleIndex(parseInt(mod, 10));
+    const read = () => {
+      const params = new URLSearchParams(window.location.search);
+      const mod = params.get("module");
+      const next =
+        mod != null && !Number.isNaN(parseInt(mod, 10))
+          ? parseInt(mod, 10)
+          : undefined;
+      setModuleIndex((prev) => (prev === next ? prev : next));
+    };
+    read();
+    const id = window.setInterval(read, 1200);
+    window.addEventListener("popstate", read);
+    return () => {
+      window.clearInterval(id);
+      window.removeEventListener("popstate", read);
+    };
   }, []);
 
   const quickPrompts = moduleIndex != null ? MODULE_PROMPTS : DEFAULT_PROMPTS;
@@ -81,6 +96,7 @@ export function AiAssistant({
       const result = await ask({
         question,
         courseId,
+        moduleIndex,
         history: [...historyTurns, turn].slice(-12),
       });
       if (result.ok) {

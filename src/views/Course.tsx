@@ -700,6 +700,18 @@ export default function Course() {
             void recordModule({ courseId: course._id, moduleIndex: mi }).catch(
               () => {},
             );
+            // Sync ?module=N so the AI assistant follows the module being
+            // read (it reads the param from the URL). replaceState avoids
+            // pushing history entries for every scroll.
+            const url = new URL(window.location.href);
+            if (url.searchParams.get("module") !== String(mi)) {
+              url.searchParams.set("module", String(mi));
+              window.history.replaceState(
+                {},
+                "",
+                url.pathname + url.search,
+              );
+            }
           }
         }
       },
