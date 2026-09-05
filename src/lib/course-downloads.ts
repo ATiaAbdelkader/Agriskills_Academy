@@ -21,6 +21,10 @@ export const COURSE_DOWNLOADS: Record<string, string[]> = {
   "tilapia-aquaculture": ["tilapia-pond-manager-checklist"],
   "milk-dairy-processing": ["dairy-processing-checklist"],
   "mushroom-cultivation-mycology": ["mushroom-grower-checklist"],
+  "ai-for-supply-chain-post-harvest": ["supply-chain-postharvest-ai-checklist"],
+  "ai-powered-livestock-health-monitoring": ["smart-livestock-monitoring-checklist"],
+  "agribusiness-fundamentals": ["agribusiness-basics-checklist"],
+  "farm-record-keeping-digital-accounting": ["farm-records-checklist"],
 };
 
 export function getCourseDownloadSlugs(courseSlug?: string | null): string[] {

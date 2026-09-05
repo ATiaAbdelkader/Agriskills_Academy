@@ -884,6 +884,185 @@ const SEED_DOWNLOADS: SeedDownload[] = [
     ],
   },
   {
+    title: "Supply Chain & Post-Harvest AI Checklist",
+    slug: "supply-chain-postharvest-ai-checklist",
+    description:
+      "Move produce faster and lose less: cold chain discipline, AI quality monitoring, demand forecasting, logistics, traceability, and cutting the waste out of your chain.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: false,
+    sections: [
+      {
+        heading: "Cold chain discipline",
+        items: [
+          "I can cool produce to target temperature within hours of harvest (precool)",
+          "I can hold the cold chain unbroken from field to buyer and log temperatures",
+          "I can match storage temperature and humidity to each crop",
+          "I can explain why every degree above optimal costs shelf life",
+        ],
+      },
+      {
+        heading: "Quality monitoring",
+        items: [
+          "I can grade produce consistently against a written standard",
+          "I can use imaging or vision tools to sort defects at speed",
+          "I can spot the stages where my chain loses the most quality and weight",
+        ],
+      },
+      {
+        heading: "Forecasting & logistics",
+        items: [
+          "I can forecast demand from sales history and season, not intuition alone",
+          "I can match inventory to forecast and flag overstock before it spoils",
+          "I can plan routes and loads so delivery time protects shelf life",
+        ],
+      },
+      {
+        heading: "Traceability & waste",
+        items: [
+          "I can trace any lot from buyer back to field and harvest date",
+          "I can log every handler and step a batch passes through",
+          "I can measure waste at each stage and target the biggest loss first",
+          "I can turn near-expiry stock into a channel (discount, processing) before loss",
+        ],
+      },
+    ],
+  },
+  {
+    title: "Smart Livestock Monitoring Checklist",
+    slug: "smart-livestock-monitoring-checklist",
+    description:
+      "Put sensors to work on health and fertility: choosing wearables, connecting them, reading behavior and alerts, and proving the system pays for itself.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: false,
+    sections: [
+      {
+        heading: "Sensor selection & setup",
+        items: [
+          "I can match sensor type to goal: bolus for metabolism, tags for activity, cameras for behavior",
+          "I can check battery life, accuracy, and cost per animal before buying",
+          "I can choose connectivity (LoRaWAN, BLE, cellular) that covers my terrain",
+          "I can place gateways so every animal reports without gaps",
+        ],
+      },
+      {
+        heading: "Reading the data",
+        items: [
+          "I can establish each animal's normal baseline before trusting deviations",
+          "I can read activity and rumination shifts as health or heat signals",
+          "I can ground-truth an alert in the pen before treating on data alone",
+          "I can review dashboards on a schedule instead of firefighting",
+        ],
+      },
+      {
+        heading: "Health & fertility alerts",
+        items: [
+          "I can tune alert thresholds to cut false positives without missing cases",
+          "I can route alerts so the right person sees them in time to act",
+          "I can use estrus alerts to time insemination and track conception rates",
+          "I can log outcomes against alerts to improve the system",
+        ],
+      },
+      {
+        heading: "ROI & scaling",
+        items: [
+          "I can calculate system cost per animal per year",
+          "I can value saved animals, caught heats, and labor in money terms",
+          "I can decide to scale from a pilot on evidence, not vendor promises",
+        ],
+      },
+    ],
+  },
+  {
+    title: "Agribusiness Basics Checklist",
+    slug: "agribusiness-basics-checklist",
+    description:
+      "Think like a business, not just a producer: mapping the value chain, knowing your customer, costing your enterprise, and building resilience into the plan.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: false,
+    sections: [
+      {
+        heading: "Value chain analysis",
+        items: [
+          "I can map every stage my product passes through from field to customer",
+          "I can ask the five questions at each stage: transformation, cost, risk, control, improvement",
+          "I can identify where the margin actually sits in my chain",
+          "I can name the stage I should capture next and what it would take",
+        ],
+      },
+      {
+        heading: "Markets & pricing",
+        items: [
+          "I can describe my customer specifically, not as 'the market'",
+          "I can price from cost plus margin, checked against what the customer pays",
+          "I can compare channels (broker, market, direct) on net price after costs",
+        ],
+      },
+      {
+        heading: "The farm as a business",
+        items: [
+          "I can separate household and business money flows",
+          "I can state my cost of production per unit for my main enterprise",
+          "I can keep records that answer 'is this enterprise making money?'",
+        ],
+      },
+      {
+        heading: "Risk & growth",
+        items: [
+          "I can list my top five risks and what I do about each",
+          "I can diversify income so no single failure sinks the season",
+          "I can evaluate finance or partnership offers against a written plan",
+        ],
+      },
+    ],
+  },
+  {
+    title: "Farm Records Checklist",
+    slug: "farm-records-checklist",
+    description:
+      "Records as a decision dashboard: the four streams every farm tracks, cash flow for seasonal businesses, the right digital tools, and benchmarking toward top-quartile performance.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: true,
+    sections: [
+      {
+        heading: "The four streams",
+        items: [
+          "I can record income by enterprise with amount, date, and customer",
+          "I can categorize expenses so I can see enterprise cost of production",
+          "I can track what I owe and what is owed to me",
+          "I can keep asset and loan records current enough to answer the bank",
+        ],
+      },
+      {
+        heading: "A system you keep",
+        items: [
+          "I can choose the lightest record system I will actually maintain",
+          "I can set a fixed monthly review instead of a year-end scramble",
+          "I can move up the hierarchy (shoebox → spreadsheet → software) as revenue grows",
+        ],
+      },
+      {
+        heading: "Cash flow & seasonality",
+        items: [
+          "I can map income and expenses across the year by month",
+          "I can spot my cash-gap months before they arrive and plan for them",
+          "I can use the projection to time sales, purchases, and credit",
+        ],
+      },
+      {
+        heading: "Decisions & benchmarking",
+        items: [
+          "I can answer 'is this enterprise profitable?' from my own records",
+          "I can compare my margins against benchmarks and target the gap",
+          "I can point to three decisions my records changed this year",
+        ],
+      },
+    ],
+  },
+  {
     title: "Mushroom Grower Checklist",
     slug: "mushroom-grower-checklist",
     description:
