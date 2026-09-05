@@ -6,6 +6,7 @@ import type { Doc } from "@/convex/_generated/dataModel";
 import { useAuth } from "@/hooks/use-auth";
 import { useMutation, useQuery } from "@/lib/convex-react-safe";
 import { useTranslation } from "@/lib/i18n/provider";
+import { getDownloadCourseSlug } from "@/lib/course-downloads";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import {
@@ -153,6 +154,11 @@ function DownloadDetail({ slug }: { slug: string }) {
   const download = useQuery(api.downloads.getBySlug, { slug });
   const myPurchases = useQuery(api.downloads.myPurchases);
   const purchase = useMutation(api.downloads.purchase);
+  const courseSlug = getDownloadCourseSlug(slug);
+  const pairedCourse = useQuery(
+    api.courses.getBySlug,
+    courseSlug ? { slug: courseSlug } : "skip",
+  );
   const { isAuthenticated } = useAuth();
   const [unlocking, setUnlocking] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -304,6 +310,17 @@ function DownloadDetail({ slug }: { slug: string }) {
             <p className="mt-2 text-xs leading-5 text-muted-foreground">
               {download.description}
             </p>
+            {pairedCourse && (
+              <p className="print:hidden mt-2 text-[11px] text-term-green">
+                pairs with the course{" "}
+                <Link
+                  href={`/courses/${pairedCourse.slug}`}
+                  className="underline underline-offset-2 hover:text-term-amber"
+                >
+                  {pairedCourse.title}
+                </Link>
+              </p>
+            )}
           </header>
 
           <div className="px-6 py-6">

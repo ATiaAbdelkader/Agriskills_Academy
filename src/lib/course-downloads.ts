@@ -37,3 +37,16 @@ export function getCourseDownloadSlugs(courseSlug?: string | null): string[] {
   if (!courseSlug) return [];
   return COURSE_DOWNLOADS[courseSlug] ?? [];
 }
+
+/** Reverse map: download slug → the primary course slug it belongs to. */
+const DOWNLOAD_COURSES: Record<string, string> = Object.fromEntries(
+  Object.entries(COURSE_DOWNLOADS).map(([courseSlug, dlSlugs]) => [
+    dlSlugs[0],
+    courseSlug,
+  ]),
+);
+
+export function getDownloadCourseSlug(downloadSlug?: string | null): string | null {
+  if (!downloadSlug) return null;
+  return DOWNLOAD_COURSES[downloadSlug] ?? null;
+}
