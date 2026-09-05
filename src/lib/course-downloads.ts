@@ -12,6 +12,12 @@ export const COURSE_DOWNLOADS: Record<string, string[]> = {
   "sprayer-calibration-safe-application": ["sprayer-calibration-checklist"],
   "greenhouse-protected-cropping": ["greenhouse-season-checklist"],
   "compost-cover-crops-building-soil-biology": ["compost-soil-biology-checklist"],
+  "poultry-science-egg-production": ["poultry-flock-manager-checklist"],
+  "beekeeping-pollination-services": ["beekeeper-season-checklist"],
+  "livestock-nutrition-feed-science": ["livestock-nutrition-field-checklist"],
+  "sheep-goat-production": ["sheep-goat-manager-checklist"],
+  "drone-technology-in-agriculture": ["ag-drone-operator-checklist"],
+  "precision-agriculture-with-gis-ai": ["precision-ag-data-checklist"],
 };
 
 export function getCourseDownloadSlugs(courseSlug?: string | null): string[] {

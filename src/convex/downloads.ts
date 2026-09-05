@@ -499,6 +499,288 @@ const SEED_DOWNLOADS: SeedDownload[] = [
       },
     ],
   },
+  {
+    title: "Poultry Flock Manager Checklist",
+    slug: "poultry-flock-manager-checklist",
+    description:
+      "Run a healthy, productive flock: housing and brooding, feeding by stage, egg quality grading, biosecurity routines, and the records that keep the operation profitable.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: true,
+    sections: [
+      {
+        heading: "Housing & brooding",
+        items: [
+          "I can set a brooder to 33-35 C at chick level and step it down weekly",
+          "I can calculate stocking density and keep it inside breed standards",
+          "I can set up feeders and drinkers so every bird reaches feed without competition",
+          "I can spot litter that is too wet or too dusty and correct it",
+        ],
+      },
+      {
+        heading: "Feeding by stage",
+        items: [
+          "I can match starter, grower, and layer rations to the flock stage",
+          "I can read a feed tag for protein and calcium levels",
+          "I can track daily feed consumption against the flock standard",
+          "I can adjust calcium for laying hens as production peaks",
+        ],
+      },
+      {
+        heading: "Egg quality & handling",
+        items: [
+          "I can candle eggs and cull cracks, stains, and checks",
+          "I can grade eggs by weight class for market",
+          "I can collect and store eggs pointed-end down at cool temperature",
+          "I can track lay rate and spot a drop before it becomes a trend",
+        ],
+      },
+      {
+        heading: "Health & biosecurity",
+        items: [
+          "I can run a daily flock walk and spot sick birds by posture and behavior",
+          "I can follow a footbath and visitor protocol without shortcuts",
+          "I can isolate a sick bird and describe symptoms to a vet",
+          "I can keep vaccination and treatment records up to date",
+        ],
+      },
+    ],
+  },
+  {
+    title: "Beekeeper Season Checklist",
+    slug: "beekeeper-season-checklist",
+    description:
+      "A season on one page: hive setup, inspections, swarm control, honey harvest, and winter prep — the routines that keep colonies alive and productive.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: false,
+    sections: [
+      {
+        heading: "Setup & first colony",
+        items: [
+          "I can site a hive with morning sun, windbreak, and a clear flight path",
+          "I can assemble frames with foundation and space them correctly",
+          "I can install a package or nuc and confirm the queen is accepted",
+          "I can light and use a smoker calmly at the entrance and over the frames",
+        ],
+      },
+      {
+        heading: "Routine inspection",
+        items: [
+          "I can find the queen or confirm fresh eggs in 10 minutes or less",
+          "I can read brood pattern and spot chalkbrood, foulbrood signs, or a failing queen",
+          "I can judge stores by lifting the hive and know when to feed",
+          "I can add supers ahead of the flow instead of behind it",
+        ],
+      },
+      {
+        heading: "Swarm control",
+        items: [
+          "I can spot queen cells and tell swarm, supersedure, and emergency cells apart",
+          "I can relieve congestion with a split or more space before the flow peaks",
+          "I can catch a swarm safely and house it",
+        ],
+      },
+      {
+        heading: "Harvest & winter prep",
+        items: [
+          "I can judge capped-honey readiness and harvest only capped frames",
+          "I can extract and filter honey without overheating it",
+          "I can do a mite check and treat on a schedule that fits my area",
+          "I can set colonies into winter with weight, ventilation, and entrance sizing right",
+        ],
+      },
+    ],
+  },
+  {
+    title: "Livestock Nutrition Field Checklist",
+    slug: "livestock-nutrition-field-checklist",
+    description:
+      "Feed the animal, not the label: assessing feeds, balancing rations, managing pasture, and reading body condition — the daily nutrition loop for cattle, sheep, and goats.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: false,
+    sections: [
+      {
+        heading: "Feed assessment",
+        items: [
+          "I can request and read a forage analysis (protein, energy, minerals)",
+          "I can score hay quality by leaf retention, color, smell, and maturity",
+          "I can spot mold, heat damage, or spoilage and reject the lot",
+          "I can compare feeds on cost per unit of energy or protein, not per ton",
+        ],
+      },
+      {
+        heading: "Ration balancing",
+        items: [
+          "I can calculate dry matter intake for a class of livestock",
+          "I can balance a basic ration for protein and energy from feed test values",
+          "I can introduce feed changes gradually over 7-10 days",
+          "I can match mineral supplementation to the forage base and region",
+        ],
+      },
+      {
+        heading: "Pasture & grazing",
+        items: [
+          "I can estimate available forage per paddock before turnout",
+          "I can set rest periods by growth stage rather than the calendar",
+          "I can move water and minerals to control grazing distribution",
+          "I can recognize overgrazing and pull stock before pasture decline",
+        ],
+      },
+      {
+        heading: "Body condition & troubleshooting",
+        items: [
+          "I can body-condition score cattle or small ruminants by feel, not look",
+          "I can set BCS targets for breeding, calving/lambing, and lactation",
+          "I can link a BCS drop to feed, parasites, health, or water and act on it",
+          "I can keep feed records that connect cost to production",
+        ],
+      },
+    ],
+  },
+  {
+    title: "Sheep & Goat Manager Checklist",
+    slug: "sheep-goat-manager-checklist",
+    description:
+      "The small-ruminant loop: breed and system choice, feeding, parasite control with FAMACHA, breeding and birthing seasons, and marketing meat, milk, and fiber.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: false,
+    sections: [
+      {
+        heading: "System & breed choice",
+        items: [
+          "I can match breed to purpose: meat, dairy, fiber, or land clearing",
+          "I can size my system to land, browse, and market before buying stock",
+          "I can select healthy replacements with sound feet, teeth, and udders",
+        ],
+      },
+      {
+        heading: "Feeding & nutrition",
+        items: [
+          "I can flush the ewes/does before breeding to lift twinning rates",
+          "I can step up late-gestation feed to match fetal growth demand",
+          "I can lactate-feed does/ewes to hold milk production without grain overload",
+          "I can body-condition score and sort the flock into feed groups",
+        ],
+      },
+      {
+        heading: "Parasite control (FAMACHA)",
+        items: [
+          "I can FAMACHA-score eyelids and treat only animals that need it",
+          "I can rotate dewormer classes to slow resistance",
+          "I can use fecal egg counts to check treatment and pasture load",
+          "I can spot barber pole worm signs: pale lids, bottle jaw, lagging behind",
+        ],
+      },
+      {
+        heading: "Breeding, birthing & health",
+        items: [
+          "I can set the breeding season so lambing/kidding matches feed and weather",
+          "I can kit a birthing pen and assist a normal delivery without panic",
+          "I can get colostrum into a newborn within the first hours",
+          "I can trim hooves and vaccinate on a set schedule",
+        ],
+      },
+      {
+        heading: "Marketing",
+        items: [
+          "I can finish lambs/kids to the weight and condition my market wants",
+          "I can compare auction, direct, and ethnic-market pricing before selling",
+          "I can time sales to religious holidays and seasonal price peaks",
+        ],
+      },
+    ],
+  },
+  {
+    title: "Ag Drone Operator Checklist",
+    slug: "ag-drone-operator-checklist",
+    description:
+      "Fly legal and useful: pre-flight checks, regulations, flight planning, NDVI crop scouting, spraying calibration, and turning drone data into field decisions.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: true,
+    sections: [
+      {
+        heading: "Pre-flight & regulations",
+        items: [
+          "I can run the full pre-flight check: props, battery, GPS lock, RTH altitude",
+          "I can verify my certification and airspace status for the field I fly",
+          "I can set geofences and check for people, roads, and obstacles",
+          "I can log battery cycles and retire packs on schedule, not on failure",
+        ],
+      },
+      {
+        heading: "Flight planning",
+        items: [
+          "I can plan a mission with correct altitude, overlap, and speed for the sensor",
+          "I can pick flight timing for lighting and crop conditions, not convenience",
+          "I can decide when weather grounds the flight: wind, rain, and heat limits",
+        ],
+      },
+      {
+        heading: "Crop scouting & NDVI",
+        items: [
+          "I can fly a mapped survey and read the NDVI map for stress zones",
+          "I can ground-truth anomalies the map flags before acting on them",
+          "I can compare flights over time to see whether a problem is spreading",
+        ],
+      },
+      {
+        heading: "Spraying & data to decisions",
+        items: [
+          "I can calibrate droplet size and swath for the target and drift risk",
+          "I can mix and load to label rates with correct PPE",
+          "I can turn flight data into a variable-rate or scouting action within a week",
+          "I can archive maps with field and date so records are audit-ready",
+        ],
+      },
+    ],
+  },
+  {
+    title: "Precision Ag Data Checklist",
+    slug: "precision-ag-data-checklist",
+    description:
+      "From yield map to management zone to variable-rate prescription: the GIS and AI data loop that turns field variability into decisions you can defend.",
+    docType: "checklist",
+    priceCents: 0,
+    popular: false,
+    sections: [
+      {
+        heading: "Data collection",
+        items: [
+          "I can calibrate yield monitor settings before harvest so maps are trustworthy",
+          "I can collect soil samples on a grid or zone plan and georeference them",
+          "I can organize layers (yield, soil, imagery) with consistent field names",
+        ],
+      },
+      {
+        heading: "Yield mapping & zones",
+        items: [
+          "I can read a yield map and separate real variability from pass artifacts",
+          "I can build management zones from yield history, soil, and topography",
+          "I can set a realistic zone count instead of over-segmenting the field",
+        ],
+      },
+      {
+        heading: "Variable rate & trials",
+        items: [
+          "I can write a VRT prescription from zone data and agronomy limits",
+          "I can set up a simple on-farm trial (strips) to test the prescription",
+          "I can calculate the return on a variable-rate pass before scaling it",
+        ],
+      },
+      {
+        heading: "Integration & decisions",
+        items: [
+          "I can overlay imagery, soil, and yield layers to explain a problem area",
+          "I can question an AI recommendation against local agronomy before adopting it",
+          "I can keep records that connect each decision to data and outcome",
+        ],
+      },
+    ],
+  },
 ];
 
 /** Idempotent seed: inserts only downloads whose slug is missing. */
