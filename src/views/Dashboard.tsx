@@ -42,6 +42,7 @@ import {
   Star,
   Zap,
   ArrowRight,
+  Printer,
 } from "lucide-react";
 import { useMemo, useState, type ReactNode } from "react";
 import { toast } from "sonner";
@@ -247,6 +248,7 @@ export default function Dashboard() {
             { to: "/buddies", label: "Buddies", icon: Users },
             { to: "/badges", label: "Badges", icon: Medal },
             { to: "/competencies", label: "Competencies", icon: Target },
+            { to: "/downloads", label: "Printables", icon: Printer },
           ].map((item) => (
             <Link
               key={item.to}

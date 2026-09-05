@@ -3,7 +3,7 @@
 ================================================================================
 
 Project Name:    AgriSkills Academy
-Version:         0.2.1
+Version:         0.2.2
 Description:     Agriculture training platform for students — courses,
                  certificates, quizzes, live sessions, and AI-powered learning.
 
@@ -123,6 +123,15 @@ CERTIFICATIONS:
   ✓ Employer credential verification
   ✓ Skills transcript
 
+PRINTABLE TOOLKIT:
+  ✓ 27 printable field tools & competence checklists
+  ✓ Downloads catalog with type filters (/downloads)
+  ✓ Print / save-as-PDF on every tool
+  ✓ Free unlock flow for signed-in students
+  ✓ Competence checklists mapped to 25 courses
+  ✓ Course ↔ download cross-linking (both directions)
+  ✓ Passport self-assessment chips linking to checklists
+
 LIVE TRAINING:
   ✓ Instructor-led sessions
   ✓ Booking system with waitlists
@@ -221,6 +230,7 @@ src/
 │   └── use-catalog.ts          # Course catalog hook
 └── lib/
     ├── badges.ts               # Badge definitions
+    ├── course-downloads.ts     # Course ↔ download mapping
     ├── format.ts               # Formatting utilities
     ├── ics.ts                  # Calendar export
     ├── offline.ts              # Offline storage
@@ -277,6 +287,33 @@ Files modified for the new agricultural theme:
   src/pages/NotFound.tsx
     - Leaf icon
     - "Browse catalog" CTA
+
+================================================================================
+                          WHAT'S NEW (v0.2.2)
+================================================================================
+
+PRINTABLE TOOLKIT (downloads):
+  - New /downloads catalog: 27 printable field tools and competence
+    checklists with type filters (guide / checklist / calendar / template)
+  - Printable detail pages with print / save-as-PDF support
+  - Free unlock flow for signed-in students (purchase mutation)
+  - 23 competence checklists written as "I can..." statements, grounded
+    in the actual course content (soils, livestock, aquaculture, dairy,
+    mushrooms, drones, precision ag, AI, business, records, food safety)
+  - Course pages show a "// printable toolkit" card linking the mapped
+    checklists for that course (25 of 85 courses)
+  - Download pages link back to their paired course ("pairs with ...")
+  - Competency passport shows self-assessment chips on expanded courses
+
+CONTENT:
+  - All 85 courses: objectives, lessons, quizzes (4+ questions), note
+    callouts, and "Go deeper" resource panels with verified links
+  - AI assistant grounded in the module being read (objectives, lesson
+    text, tables, quiz questions without answer keys)
+  - 514+ resource panels across the catalog; registry in COURSE-RESOURCES.md
+
+I18N:
+  - 7 languages (en/ar/fr/es/sw/pt/hi), verified key-parity
 
 ================================================================================
                           SETUP INSTRUCTIONS
