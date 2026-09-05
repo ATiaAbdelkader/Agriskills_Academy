@@ -33,7 +33,7 @@
 
 | Platform | Rating | Notes |
 |----------|--------|-------|
-| **AgriSkills Academy** | ⭐⭐⭐⭐⭐ 9/10 | 79+ courses across 15+ categories. Deep modules with quizzes, structured content blocks, and progressive learning paths. Covers core agriculture, AI in Ag, specialized topics (beekeeping, tilapia, BSF). |
+| **AgriSkills Academy** | ⭐⭐⭐⭐⭐ 9/10 | 85 courses across 15+ categories. Deep modules with quizzes, structured content blocks, and progressive learning paths. Covers core agriculture, AI in Ag, specialized topics (beekeeping, tilapia, BSF). |
 | FAO eLearning | ⭐⭐⭐⭐ 8/10 | 600+ free courses across 25 thematic areas. Excellent breadth but limited depth per course. Multilingual. |
 | Coursera | ⭐⭐⭐⭐⭐ 9/10 | University-level courses from Wageningen, UC Davis. High academic rigor but agriculture is a small subset. |
 | edX | ⭐⭐⭐⭐ 7/10 | Similar to Coursera. Fewer agriculture-specific offerings. |
