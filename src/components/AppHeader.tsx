@@ -69,6 +69,7 @@ function MobileNav({
               <MobileLink href="/flashcards" onClick={onClose}>Flashcards</MobileLink>
               <MobileLink href="/knowledge-base" onClick={onClose}>Knowledge Base</MobileLink>
               <MobileLink href="/downloads" onClick={onClose}>Downloads</MobileLink>
+              <MobileLink href="/competencies" onClick={onClose}>Competencies</MobileLink>
               <div className="my-1.5 px-3 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Farm Tools</div>
               <MobileLink href="/farm-hub" onClick={onClose}>Farm Hub</MobileLink>
               <MobileLink href="/farm-tools" onClick={onClose}>Farm Tools</MobileLink>
