@@ -1,7 +1,9 @@
 "use client";
 import { useState, useMemo } from "react";
+import Link from "next/link";
 import { AppHeader } from "@/components/AppHeader";
 import { useAuth } from "@/hooks/use-auth";
+import { getCourseDownloadSlugs } from "@/lib/course-downloads";
 import { useCatalog } from "@/hooks/use-catalog";
 import { useQuery } from "@/lib/convex-react-safe";
 import { api } from "@/convex/_generated/api";
@@ -28,6 +30,7 @@ import {
   Award,
   ChevronDown,
   ChevronRight,
+  Download,
   Target,
   TrendingUp,
   BookOpen,
@@ -42,6 +45,7 @@ export default function CompetenciesPage() {
   const { user } = useAuth();
   const courses = useCatalog();
   const progress = useQuery(api.progress.myProgress);
+  const allDownloads = useQuery(api.downloads.list);
   const myStats = useQuery(api.gamification.myStats);
 
   const [expandedCourse, setExpandedCourse] = useState<string | null>(null);
@@ -363,6 +367,28 @@ export default function CompetenciesPage() {
                           );
                         })}
                       </div>
+
+                      {/* Printable self-assessment */}
+                      {getCourseDownloadSlugs(course.slug).length > 0 && (
+                        <div className="mt-4 flex flex-wrap items-center gap-2">
+                          {getCourseDownloadSlugs(course.slug).map((dlSlug) => {
+                            const dl = (allDownloads ?? []).find(
+                              (d) => d.slug === dlSlug,
+                            );
+                            if (!dl) return null;
+                            return (
+                              <Link
+                                key={dl._id}
+                                href={`/downloads/${dl.slug}`}
+                                className="flex items-center gap-1.5 rounded-lg border border-agri-green/30 bg-agri-green/[0.04] px-3 py-1.5 text-xs font-medium text-agri-green transition-colors hover:bg-agri-green/10"
+                              >
+                                <Download className="size-3" />
+                                {dl.title}
+                              </Link>
+                            );
+                          })}
+                        </div>
+                      )}
 
                       {/* Gap Analysis */}
                       {showGaps && gaps.length > 0 && (
