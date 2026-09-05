@@ -40,6 +40,22 @@ export const extraCourse85: ExtraCourse = {
         { type: "code", text: "The Four Streams Every Farm Must Track:\n\n1. INCOME BY ENTERPRISE\n   - Which products/services generate revenue\n   - Amount, date received, customer, lot/batch\n   - Separate cash sales from credit/account sales\n\n2. EXPENSES BY CATEGORY AND ENTERPRISE\n   - Category: seed, feed, fertilizer, fuel, labor,\n     equipment, insurance, rent, utilities, vet, etc.\n   - Enterprise allocation: which product line\n     consumed this cost\n   - Date, vendor, payment method\n\n3. PRODUCTION DATA\n   - Yields (kg/hectare, liters/cow, eggs/hen)\n   - Sales volumes and prices per unit\n   - Input rates (seed kg/ha, fertilizer kg/ha)\n   - Weather data (rainfall, temperature)\n   - Breeding records, health events\n\n4. ASSET RECORDS\n   - Equipment: purchase date, cost, hours used,\n     maintenance log, depreciation schedule\n   - Land: ownership/lease terms, soil test history\n   - Livestock: purchase/birth date, breed, cost of\n     ownership, production records, cull/sale date\n   - Buildings: construction cost, condition, use\n\nEverything beyond is optimization.\nEverything less is guesswork." },
         { type: "paragraph", text: "Consistency beats sophistication. A shoebox of receipts reviewed monthly outperforms elaborate software abandoned in March. Choose the lightest system you will actually maintain daily or weekly — recording is a habit, not a project. Start with three notebooks (income, expenses, field/production) if that is what you will use. Upgrade to digital tools only when the volume of data demands it." },
         { type: "paragraph", text: "The Farm Record-Keeping Hierarchy: Level 1 (entry): shoebox + calendar + one annual spreadsheet. Works for < $50K revenue. Level 2 (growing): categorized spreadsheet or basic accounting app + field notebook. Works for $50K-200K. Level 3 (established): farm-specific software (FarmLogs, FieldView, Granular) + bookkeeping software (QuickBooks, Xero) with bank feeds. Works for $200K-1M. Level 4 (commercial): integrated ERP with enterprise modules, GPS-linked cost allocation, and consultant-reviewed financials. Works for $1M+. Move up only when your current level cannot answer the questions you need answered." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UW–Madison — Recordkeeping for Your Food or Farm Business",
+              url: "https://farms.extension.wisc.edu/articles/recordkeeping-for-your-food-or-farm-business/",
+              note: "Why records drive profit/loss, planning, loans and grants.",
+            },
+            {
+              label: "Cornell Small Farms — Enterprise Analysis & Class Tracking with QuickBooks",
+              url: "https://smallfarms.cornell.edu/2014/04/keeping-records-enterprise-analysis-and-class-tracking-with-quick-books/",
+              note: "Turning raw records into per-enterprise profit signals.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What question can good records answer?", options: ["Nothing useful", "Which enterprise makes money and which subsidizes others", "Tomorrow's weather", "Competitor prices"], answerIndex: 1 },
           { question: "What matters most in a record system?", options: ["Expensive software", "Consistency - maintained habitually at the simplest workable level", "Cloud storage", "Accountant approval"], answerIndex: 1 },
@@ -67,6 +83,22 @@ export const extraCourse85: ExtraCourse = {
         { type: "paragraph", text: "Cost of production is the master metric: total costs divided by units sold. If tomatoes cost $0.99/kg to produce and market price averages $2.00/kg, you have a $1.01/kg margin. But if your cost is $2.20/kg and market price is $2.00, no volume fixes it — you lose $0.20 on every kilogram sold. Many farms discover their flagship enterprise loses money while an afterthought (perhaps a small herb garden or value-added jam) pays the bills." },
         { type: "paragraph", text: "Separate variable from fixed costs when analyzing decisions: Variable costs (seed, feed, packaging, seasonal labor) scale directly with production volume. Fixed costs (land payments, insurance, machinery depreciation, permanent labor) persist regardless of whether you produce 1 unit or 10,000. An enterprise covering variable costs but not fixed may still be rational short-term (it contributes to overhead that would exist anyway). An enterprise covering neither variable nor fixed costs should end immediately — every unit produced loses more money." },
         { type: "paragraph", text: "Break-Even Analysis: Calculate the minimum production volume or price needed to cover all costs. Break-even price = Total costs / Units produced. Break-even volume = Total costs / Price per unit. Example: if total costs are $7,950 and you sell at $2.00/kg, you need 3,975 kg to break even. If you produce 8,000 kg, you can break even at $0.99/kg. Run this analysis for every enterprise annually and compare against realistic market price projections." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UW–Madison — Enterprise Budgeting",
+              url: "https://farms.extension.wisc.edu/articles/enterprise-budgeting/",
+              note: "Estimating income, expenses and profit for a single enterprise.",
+            },
+            {
+              label: "Oklahoma State — Using Enterprise Budgets in Farm Financial Planning",
+              url: "https://extension.okstate.edu/fact-sheets/using-enterprise-budgets-in-farm-financial-planning",
+              note: "How enterprise budgets feed whole-farm planning.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What does cost of production tell you?", options: ["Tax owed", "Whether price covers cost per unit sold, determining profitability", "Soil fertility", "Employee satisfaction"], answerIndex: 1 },
           { question: "When must an enterprise stop immediately?", options: ["When it covers variable but not fixed costs", "When it covers neither variable nor fixed costs", "When competitors complain", "Never"], answerIndex: 1 },
@@ -94,6 +126,22 @@ export const extraCourse85: ExtraCourse = {
         { type: "paragraph", text: "Smooth the troughs deliberately: (1) Stagger enterprises with different cash calendars — spring vegetables + summer berries + winter storage crops + holiday wreaths spread income across 12 months. (2) Negotiate input credit aligned to harvest dates — ask suppliers for 30-60 day terms that match your cash generation. (3) Pre-sell through CSAs (Community Supported Agriculture), contract growing, or futures to collect cash before production costs hit. (4) Keep a working capital reserve of 3-6 months' fixed costs." },
         { type: "paragraph", text: "Distinguish cash from profit explicitly and always. Depreciation is a real cost but not a cash outflow (no check is written). Loan principal repayment is a cash outflow but not an expense (it builds equity). Mixing these up makes profitable farms feel broke (high depreciation, high principal payments) and broke farms feel profitable (low depreciation, deferred payments). Track both a cash flow statement and an income statement separately." },
         { type: "code", text: "Cash Flow vs Profit — Key Differences:\n\nTransaction               | Cash Flow    | Profit Impact\n--------------------------|--------------|------------------\nCash crop sale            | +$10,000     | +$10,000 revenue\n  (same day)              |              |\nEquipment purchase $30K   | -$30,000     | -$3,000/yr depreciation\n  (10-year life)          | (full amount)| (spread over 10 years)\nLoan principal payment    | -$12,000     | $0 (builds equity)\n  ($12,000 this year)     |              | (not an expense)\nLoan interest payment     | -$3,000      | -$3,000 expense\n  ($3,000 this year)      |              |\nAccounts receivable       | $0           | +$5,000 revenue\n  (crop delivered,        | (not received| (earned but not\n   not yet paid)           | until next   |   received)\n                          |   month)     |\nPrepaid insurance        | -$2,400      | -$200 this month\n  ($2,400 annual policy)  | (full amount)| (1/12 per month)\n\nTakeaway: A farm can show $30K profit but have\nnegative cash flow if $30K was spent on equipment.\nBOTH statements matter." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UW–Madison — Cash Flow Budgeting",
+              url: "https://farms.extension.wisc.edu/articles/cash-flow-budgeting/",
+              note: "Excel tools for projecting monthly cash in/out for seasonal farms.",
+            },
+            {
+              label: "Nebraska CropWatch — Cash Flow Budgeting for Farms and Ranches",
+              url: "https://cropwatch.unl.edu/2018/cash-flow-budgeting-farms-and-ranches/",
+              note: "Planning borrowing around cash shortfalls.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why do profitable farms still face cash crises?", options: ["Banks hide money", "Income concentrates at harvest while expenses run year-round", "Customers pay too fast", "They do not happen"], answerIndex: 1 },
           { question: "Is depreciation a cash outflow?", options: ["Yes, paid monthly", "No - it is a real cost but not a cash movement", "It is revenue", "Only for livestock"], answerIndex: 1 },
@@ -120,6 +168,22 @@ export const extraCourse85: ExtraCourse = {
         { type: "code", text: "Farm Software Comparison:\n\nFREE/LOW-COST TOOLS:\n  Google Sheets / Excel: $0-15/mo\n    Best for: <$100K revenue, simple tracking\n    Pros: flexible, no learning curve, works offline\n    Cons: no bank feeds, manual entry, no automation\n\n  FarmLogs: Free basic / $10/mo premium\n    Best for: field mapping, yield tracking, scouting\n    Pros: field-level data, yield maps, weather\n    Cons: limited financial tracking\n\n  Granular (now part of Corteva): $300-1,500/yr\n    Best for: enterprise budgeting, field profitability\n    Pros: enterprise-level analysis, breakeven calc\n    Cons: complex for simple operations\n\n  Traction: $15-45/mo\n    Best for: integrated field + financial records\n    Pros: GPS-linked costs, field-level profitability\n    Cons: mobile-first, desktop limited\n\nMID-RANGE TOOLS:\n  QuickBooks Online: $30-200/mo\n    Best for: general accounting with bank feeds\n    Pros: bank integration, invoicing, reports\n    Cons: not farm-specific, needs customization\n\n  Xero: $13-78/mo\n    Best for: cloud-based accounting, multi-user\n    Pros: clean interface, bank feeds, mobile app\n    Cons: not farm-specific\n\n  CenterPoint Accounting for Agriculture: $300-800/yr\n    Best for: full farm accounting with enterprise tracking\n    Pros: enterprise budgets, crop/livestock integration\n    Cons: steeper learning curve\n\nENTERPRISE-GRADE:\n  Farm Management Information Systems (FMIS)\n    $1,000-10,000/yr\n    Best for: >$500K operations with complex enterprises\n    Integrates: GPS, yield monitors, financials, weather\n    Examples: Trimble Ag, Ag Leader, CNH Industrial\n\nSELECTION CRITERIA:\n  1. Does it answer YOUR key questions?\n  2. Can you maintain it weekly without help?\n  3. Does it integrate with your bank?\n  4. Can you export your data if you switch?\n  5. Is support available in your language?" },
         { type: "paragraph", text: "Design the capture workflow around reality: record transactions within 48 hours (memory decays fast — you forget the details of a $47 fuel purchase within days), photograph receipts immediately using your phone camera, use bank feeds to auto-import transactions and categorize weekly, and reconcile monthly against bank statements. Field-side mobile entry beats evening reconstruction — enter the fertilizer application while standing in the field, not from memory at the kitchen table." },
         { type: "paragraph", text: "Back up ruthlessly: cloud-synced storage or automated backups (Google Drive, Dropbox, iCloud), exported copies quarterly to a physical drive, and critical documents (deeds, insurance policies, certification certificates, contracts) scanned and stored both digitally and physically off-site. One laptop theft, house fire, or hard drive failure should never erase five years of records. The cost of backup ($100/year for cloud storage) is negligible compared to the cost of recreation." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UW–Madison — Find a Good Farm Accounting Software System",
+              url: "https://farms.extension.wisc.edu/articles/find-a-good-farm-accounting-software-system/",
+              note: "Feature-by-feature comparison criteria for farm accounting software.",
+            },
+            {
+              label: "Illinois Extension — Choosing Your Farm Financial Records Software",
+              url: "https://extension.illinois.edu/news-releases/choosing-your-farm-financial-records-software",
+              note: "What to look for, including bank feed integration.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Within how long should transactions be recorded?", options: ["End of year", "Within 48 hours while memory is fresh", "Only during tax season", "Whenever remembered"], answerIndex: 1 },
           { question: "What destroys more records than bad software?", options: ["Printers", "Annual tool-hopping migrations that lose historical data", "Spreadsheets", "Bank fees"], answerIndex: 1 },
@@ -147,6 +211,22 @@ export const extraCourse85: ExtraCourse = {
         { type: "paragraph", text: "Grant and loan applications reward exactly what good records produce: three years of financial statements (balance sheet, income statement, cash flow statement), production histories, and documented business plans with supporting data. Farmers lose funding opportunities on missing paperwork more often than on weak proposals. Keep a 'grant-ready' folder with current financials updated quarterly, farm maps, and a one-page business summary." },
         { type: "paragraph", text: "Close the loop annually: (1) Review each enterprise's actual numbers against targets set the previous year. (2) Calculate key ratios: return on assets (net income / total assets), return on equity (net income / equity), operating profit margin ratio, and debt-to-asset ratio. (3) Ask what the data says to start, stop, or change. (4) Write next season's plan referencing this year's actuals with specific, measurable goals. (5) Update the balance sheet and compare year-over-year. Records earn their keep only when they change decisions — otherwise they are expensive nostalgia." },
         { type: "code", text: "Key Financial Ratios for Farms:\n\nReturn on Assets (ROA):\n  Net Income / Total Assets x 100\n  Target: >5% (good), >10% (excellent)\n  Tells you: how efficiently assets generate profit\n\nReturn on Equity (ROE):\n  Net Income / Owner Equity x 100\n  Target: >10% (good), >20% (excellent)\n  Tells you: return on your invested capital\n\nOperating Profit Margin:\n  (Revenue - Operating Costs) / Revenue x 100\n  Target: >20% (good)\n  Tells you: profitability before financing costs\n\nDebt-to-Asset Ratio:\n  Total Liabilities / Total Assets x 100\n  Target: <30% (low risk), >50% (high risk)\n  Tells you: solvency and financial risk level\n\nCurrent Ratio:\n  Current Assets / Current Liabilities\n  Target: >2.0 (healthy)\n  Tells you: can you pay bills due this year?\n\nWorking Capital:\n  Current Assets - Current Liabilities\n  Target: >20% of annual gross revenue\n  Tells you: financial cushion for unexpected costs\n\nAnnual Review Checklist:\n  [ ] Update balance sheet\n  [ ] Review each enterprise P&L\n  [ ] Calculate all ratios above\n  [ ] Compare to prior 3 years\n  [ ] Identify top 3 improvements for next year\n  [ ] Set specific targets for next season\n  [ ] Meet accountant with organized records\n  [ ] File all tax documents" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Cornell CCE — Financial Recordkeeping and Taxes",
+              url: "https://ccelewis.org/agriculture/farm-business-management/farm-business-planning-and-management-resources/financial-recordkeeping-and-taxes",
+              note: "How organized records support Schedule F and tax decisions.",
+            },
+            {
+              label: "MSU — Farm Records Book for Management (E1144)",
+              url: "https://www.canr.msu.edu/resources/farm_records_book_for_management_e1144",
+              note: "Paper-and-pen record system that also feeds spreadsheets and software.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How often should you meet your accountant with organized books?", options: ["Never", "Twice yearly - once for planning, once for tax filing", "Weekly", "Only when audited"], answerIndex: 1 },
           { question: "When do records truly pay off?", options: ["When stored beautifully forever", "When they change management decisions and improve profitability", "At audit only", "When impressing visitors"], answerIndex: 1 },
@@ -174,6 +254,22 @@ export const extraCourse85: ExtraCourse = {
         { type: "paragraph", text: "Run the gap analysis once a year: (1) Rank your metrics against the benchmark distribution (bottom quartile, median, top quartile). (2) Pick the three largest gaps where improvement is realistic — a grain farm cannot quickly fix a yield gap caused by rainfall, but it can fix an overhead-cost gap caused by machinery duplication. (3) Estimate the value of closing each gap: a 15% yield gap on 100 hectares of $2,000/ha gross revenue is worth $30,000 a year. (4) Prioritize by value times feasibility, not by what is easiest to measure." },
         { type: "paragraph", text: "Beware benchmark traps: comparing across regions with different climates and land costs, comparing different accounting treatments (cash vs accrual, owned vs rented land), and comparing one bad year against a five-year average. Use 3-5 year averages of your own numbers, match enterprise and scale as closely as possible, and treat benchmarks as a diagnostic — they show where to look, not what the answer must be. A low ROA on young, high-cost land is not the same problem as a low ROA on old, paid-off land." },
         { type: "paragraph", text: "Close the loop with a written improvement roadmap: for each chosen gap, state the current number, the benchmark target, the practices that close it, the expected financial gain, and a review date. Example: Feed cost per liter of milk is $0.31 vs $0.24 top-quartile — implement ration balancing and forage testing this season, target $0.27, worth $8 per cow per month, review at dry-off. Review the roadmap every quarter, not once a year, and let each season's actuals sharpen the next benchmark comparison." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "FINBIN — Farm Financial Database (UMN)",
+              url: "https://finbin.umn.edu/",
+              note: "Benchmark reports comparing your farm to thousands of peers (shared with Courses 14/37).",
+            },
+            {
+              label: "Purdue — Operating Profit Margin Benchmarks",
+              url: "https://ag.purdue.edu/commercialag/home/resource/2020/10/operating-profit-margin-benchmarks/",
+              note: "Top-quartile farms average 21.8% operating profit margin — the target to beat.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What does benchmarking add beyond tracking your own history?", options: ["Nothing", "External comparison that reveals gaps your own trend hides", "Tax deductions", "More paperwork"], answerIndex: 1 },
           { question: "Which gap should you prioritize?", options: ["The easiest to measure", "The largest realistic gap by value times feasibility", "The one the neighbor mentions", "All gaps equally"], answerIndex: 1 },

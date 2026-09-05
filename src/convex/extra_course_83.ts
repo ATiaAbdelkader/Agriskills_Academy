@@ -40,6 +40,22 @@ export const extraCourse83: ExtraCourse = {
         { type: "code", text: "Hazard Categories and Sources:\n\nBIOLOGICAL (highest risk for fresh produce):\n  Bacteria: E. coli O157:H7, Salmonella, Listeria,\n    Campylobacter, Shigella, Yersinia\n  Viruses: Norovirus, Hepatitis A, Rotavirus\n  Parasites: Cyclospora, Cryptosporidium, Toxoplasma\n  Source: animal feces, contaminated water, infected\n    workers, wildlife, soil, manure\n\nCHEMICAL:\n  Pesticide residues above tolerance limits\n  Heavy metals (lead, cadmium) from contaminated soil\n  Lubricants from equipment drips\n  Cleaning chemical residues\n  Mycotoxins (aflatoxin, fumonisin)\n  Veterinary drug residues (livestock operations)\n\nPHYSICAL:\n  Glass fragments (from broken bottles/windows)\n  Metal fragments (from equipment, packaging)\n  Plastic pieces (bags, ties, wrapping)\n  Stones, wood splinters, insects\n  Jewelry, buttons, hair\n\nTop 5 Produce Outbreak Sources:\n  1. Leafy greens (lettuce, spinach) - 22% of outbreaks\n  2. Fruits (berries, melons) - 18%\n  3. Root vegetables - 12%\n  4. Sprouts - 10%\n  5. Tomatoes/peppers - 8%" },
         { type: "paragraph", text: "The regulatory landscape: In the US, the Food Safety Modernization Act (FSMA) Produce Safety Rule (21 CFR Part 112) establishes mandatory standards for farms selling more than $25,000/year. Requirements include agricultural water standards, biological soil amendment rules, worker training, equipment sanitation, and animal intrusion prevention. Exemptions exist for small farms (under $25,000) and direct-to-consumer sales, but voluntary GAP certification provides market access regardless." },
         { type: "paragraph", text: "Beyond ethics and health, certification is market access. Supermarket chains and exporters increasingly require GLOBALG.A.P. or equivalent; buyers ask for audit certificates before contracts. USDA GAP/GVP certification costs $500-5,000 depending on farm size and scope. GLOBALG.A.P. costs $1,500-8,000. The investment pays back through premium buyer access and reduced liability exposure — documented food safety programs are both protection and a sales asset." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Cornell — Produce Safety Alliance Grower Training",
+              url: "https://cals.cornell.edu/produce-safety-alliance/training/grower-training-course",
+              note: "The standard GAP + FSMA Produce Safety Rule training for growers.",
+            },
+            {
+              label: "USDA AMS — Produce Safety Alliance Partnership",
+              url: "https://www.ams.usda.gov/content/produce-safety-alliance-publicprivate-partnership-produce-industry",
+              note: "Why GAPs and co-management underpin on-farm food safety.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Which hazard category causes most produce-related illness?", options: ["Physical", "Biological", "Chemical", "Radiological"], answerIndex: 1 },
           { question: "Why do commercial buyers demand GAP certification?", options: ["Tradition", "Audit certificates are required for market access and liability protection", "It lowers their taxes", "It improves flavor"], answerIndex: 1 },
@@ -66,6 +82,22 @@ export const extraCourse83: ExtraCourse = {
         { type: "code", text: "Water Testing Requirements by Use:\n\nUse Category          | Test Organism  | Frequency     | Standard\n----------------------|----------------|---------------|----------\nSpray/foliar contact  | Generic E. coli| Seasonal min  | <126 CFU/100mL\n                      |                | (monthly ideal)|\nDrip irrigation       | Generic E. coli| Annual min    | <1,000 CFU/100mL\n(post-harvest tracker)|               |               |\nFlood/surface irrig.  | Generic E. coli| Monthly       | <126 CFU/100mL\nPost-harvest wash     | Total coliform | Monthly       | Non-detect\n                      | Generic E. coli|               |\nHandwashing           | Total coliform | Annual        | Non-detect\nIce for cooling       | Generic E. coli| Annual        | <126 CFU/100mL\n\nSampling Tips:\n  - Collect in sterile bags or bottles provided by lab\n  - Take from mid-stream, not the faucet\n  - Fill from bottom of bottle to avoid air bubbles\n  - Keep cold (4C) during transport\n  - Deliver to lab within 6-24 hours\n  - Record GPS coordinates of each sampling point\n  - Test at least 3 consecutive events per year" },
         { type: "paragraph", text: "Risk hierarchy by source: Municipal/deep well water (lowest risk — consistent chlorination, protected aquifer), shallow wells (moderate — may intersect surface water infiltration), surface water (rivers, ponds, canals — highest risk due to wildlife, livestock upstream, and agricultural runoff). Time irrigation to reduce risk: applying water to soil-contact crops (drip, furrow) days rather than hours before harvest allows natural die-off of waterborne pathogens through UV exposure, desiccation, and soil microbial competition." },
         { type: "paragraph", text: "Water Treatment Options: Chlorination (target 1-2 ppm residual at point of use, costs $0.01-0.05/m3), UV treatment (99.9% pathogen kill at 40 mJ/cm2, costs $0.02-0.10/m3), ozone (most effective but expensive, $0.05-0.15/m3), sand filtration (removes particulates that shield pathogens). Post-treatment verification is essential — test chlorine residual with DPD strips, UV intensity with a radiometer. A sanitizer system nobody monitors provides false confidence, which is worse than no system because it removes vigilance." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "FDA — FSMA Final Rule on Pre-Harvest Agricultural Water",
+              url: "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-pre-harvest-agricultural-water",
+              note: "The systems-based water assessment now required under the PSR.",
+            },
+            {
+              label: "Virginia Tech FST-350 — Agricultural Production Water Testing",
+              url: "https://pubs.ext.vt.edu/FST/FST-350/FST-350.html",
+              note: "What to test, when, and the generic E. coli criteria.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Which water source carries the highest contamination risk?", options: ["Municipal supply", "Deep wells", "Surface water such as rivers and ponds", "Rainwater collected off clean roofs"], answerIndex: 2 },
           { question: "What organism indicates fecal contamination in water tests?", options: ["Algae", "Generic E. coli", "Iron bacteria", "Amoebas"], answerIndex: 1 },
@@ -92,6 +124,22 @@ export const extraCourse83: ExtraCourse = {
         { type: "code", text: "Worker Hygiene Program Requirements:\n\nILLNESS POLICY (written, posted, enforced):\n  Exclude workers with:\n    - Vomiting or diarrhea\n    - Jaundice (yellow skin/eyes)\n    - Infected wounds on hands/arms\n    - Fever above 38C (100.4F) with GI symptoms\n  Doctor clearance required before return\n  Document all exclusions in writing\n\nHANDWASHING STATION REQUIREMENTS:\n  Location: within 50m of all harvest/pack work areas\n  Minimum 3 per field during harvest\n  Must include: potable water, soap, single-use towels,\n    covered waste receptacle, sign in worker language\n  Portable units: hand-pump or foot-pump operated\n  Sanitizer alone (no soap/water) is NOT acceptable\n\nWOUND MANAGEMENT:\n  Cover all wounds with waterproof blue bandage\n  Apply glove over bandage\n  Blue color makes bandages visible if they fall into product\n  Change bandages minimum every 4 hours or after break\n\nSANITATION SCHEDULE:\n  Surfaces:  Clean → Rinse → Detergent → Rinse → Sanitize\n  Frequency: After each use for food-contact surfaces\n             Daily for non-food-contact surfaces\n  Sanitizer: Quaternary ammonium (200 ppm) or\n             Sodium hypochlorite (100-200 ppm)\n  Verify with test strips (not smell or feel)\n  Contact time: minimum 1 minute for most sanitizers\n\nTraining: At hiring + annual refresher\n  Document with: sign-in sheets, topics covered,\n  trainer name, date, language(s) used" },
         { type: "paragraph", text: "Facility sanitation follows a strict sequence: remove all organic debris first (organic load neutralizes sanitizers — a dirty surface cannot be sanitized), rinse with clean water, apply food-grade detergent where needed, rinse again, then apply approved sanitizer at the correct concentration verified with test strips. Clean-then-sanitize is the only correct order. Sanitizing a dirty surface wastes product and provides dangerous false security." },
         { type: "paragraph", text: "Pest Management in Packing Areas: Flies, cockroaches, rodents, and birds carry pathogens physically on their bodies and in their feces. Install air curtains at pack house entrances, screen all windows and vents, seal gaps in doors and walls (1/4 inch or less), remove standing water, and keep waste areas 50+ meters from packing. Use bait stations (not sprays) inside food areas — chemical residues on produce are a greater hazard than the pests. Document pest sightings and control actions." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UC Davis — Worker Health and Hygiene Training",
+              url: "https://ucsmallfarmfoodsafety.ucdavis.edu/worker-health-hygiene-training/worker-health-and-hygiene-training",
+              note: "Posters, logs and training records for worker hygiene programs.",
+            },
+            {
+              label: "UMass — Worker Health, Hygiene & Training",
+              url: "https://www.umass.edu/agriculture-food-environment/resources/food-safety/for-farmers/general-food-safety-information/worker-health-hygiene-training",
+              note: "Toilet and handwashing station requirements under FSMA and OSHA.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the correct sanitation order?", options: ["Sanitize first, always", "Remove debris, rinse, detergent, rinse, sanitize", "Rinse, sanitize, scrub later", "Just spray sanitizer"], answerIndex: 1 },
           { question: "How should worker training be documented?", options: ["Verbally is fine", "Signed attendance records with topics, trainer, date, and language refreshed annually", "Only new hires need training", "Posters alone suffice"], answerIndex: 1 },
@@ -118,6 +166,22 @@ export const extraCourse83: ExtraCourse = {
         { type: "code", text: "Lot Code System Design:\n\nFormat Example: F12-H0328-A\n  F12  = Field 12\n  H    = Harvest date (month coded: A=Jan, H=Aug)\n  0328 = Day 03, hour 28 (8am = shift 1, 1pm = shift 2)\n  A    = Crew A\n\n  This code tells you: which field, when harvested,\n  which shift, which crew — in one stamp.\n\n  Put the lot code on: harvest containers, packing\n  bins, box labels, invoice, bill of lading.\n\nTRACEABILITY CHAIN:\n  Field/Harvest Log → Packing Log → Box Label →\n  Invoice/BOL → Customer Receiving Record\n\n  One Step BACK: Know your supplier\n    (seed, input, water, packaging provider)\n  One Step FORWARD: Know your buyer\n    (distributor, retailer, processor)\n\nRECORDS AUDITORS CHECK FIRST:\n  [ ] Planting/harvest logs (date, field, variety, qty)\n  [ ] Spray records (product, rate, date, PHI, operator)\n  [ ] Water test results (lab reports, GPS, dates)\n  [ ] Worker training logs (signatures, dates, topics)\n  [ ] Sanitation logs (who, when, what sanitizer)\n  [ ] Corrective action records (what, when, fixed how)\n  [ ] Cold chain temperature logs (continuous)\n  [ ] Pest monitoring records (sighting + action)\n\nMock Recall Protocol:\n  1. Pick random lot code from any month\n  2. Start timer\n  3. Trace backward: where did it grow? when? inputs?\n  4. Trace forward: who received it? how much?\n  5. Stop timer\n  6. Target: <4 hours for complete trace\n  7. Document results and fix gaps" },
         { type: "paragraph", text: "Minimum records that auditors check: planting and harvest logs with dates, field/zone identification, varieties, and quantities. Spray application records including product name and EPA registration number, rate, application date, pre-harvest interval (PHI), re-entry interval (REI), and operator name. Water test results from accredited laboratories. Training records with worker signatures, dates, topics covered, and trainer identification. Corrective actions from previous inspections showing problems identified, fixes implemented, and verification of effectiveness." },
         { type: "paragraph", text: "Modern traceability tools: Barcode/QR code systems ($50-500 for basic label printers) enable scan-to-trace in seconds. Mobile apps (FieldLOG, Croptracker, AgriWebb) replace paper logs with timestamped digital records synced to cloud. RFID tags on harvest containers automate tracking through packing and shipping. Blockchain-based systems (IBM Food Trust, TE-FOOD) provide immutable records for premium supply chains. Even a spreadsheet with consistent lot codes is infinitely better than no system." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "FDA — FSMA Final Rule on Additional Traceability Records",
+              url: "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods",
+              note: "The Food Traceability Rule (FSMA 204) and the Food Traceability List.",
+            },
+            {
+              label: "Trustwell — What You Need to Know About FSMA 204",
+              url: "https://www.trustwell.com/resources/fsma-204-the-food-traceability-final-rule/",
+              note: "24-month records and 24-hour FDA response requirements.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What does 'one step back, one step forward' mean?", options: ["A dance move", "Know your immediate supplier and immediate customer for each lot", "Record only sales", "Track only your own fields"], answerIndex: 1 },
           { question: "How often should you run a mock recall?", options: ["Never", "Once or twice per year", "Every week", "Only after outbreaks"], answerIndex: 1 },
@@ -144,6 +208,22 @@ export const extraCourse83: ExtraCourse = {
         { type: "code", text: "Pre-Harvest Animal Intrusion Assessment:\n\nBEFORE EACH HARVEST, inspect fields for:\n  [ ] Visible animal feces (identify species if possible)\n  [ ] Animal tracks through growing/harvest areas\n  [ ] Damaged crops indicating animal feeding\n  [ ] Nesting or burrowing activity\n  [ ] Standing water attracting animals\n  [ ] Dead animals or evidence of predation\n  [ ] Feral pig rooting damage\n\nACTIONS IF ANIMAL INTRUSION FOUND:\n  1. Do NOT harvest the affected area\n  2. Mark affected zone on field map\n  3. Increase buffer: minimum 1 meter around any\n     visible fecal matter, expand to 3 meters if large\n  4. Document: date, GPS, species, extent\n  5. Notify QA/supervisor immediately\n  6. Increase monitoring frequency in affected area\n\nEXCLUSION STRATEGIES (layered approach):\n  Fencing: 8-foot deer fence ($2-5/m installed)\n           Electric fencing for pigs ($0.50-1.50/m)\n           Buried wire (30cm) for burrowing animals\n  Habitat management: Remove brush within 100m\n    of fields (denies cover for wildlife)\n  Water management: Eliminate standing water near\n    production areas (reduces rodent habitat)\n  Scare devices: Rotate types weekly (they habituate)\n    Propane cannons, reflective tape, motion-activated\n    lights, trained dogs\n  Predation: Encourage natural predators (owl boxes,\n    raptor perches for rodent control)" },
         { type: "paragraph", text: "Buffer Zones and Wildlife Corridors: Maintain a documented buffer between growing areas and known wildlife corridors (streams, wooded edges, wildlife trails). FSMA requires identifying these areas and taking measures to assess risk. A 30-meter buffer from wooded edges is a reasonable minimum for fresh produce. If animals are likely to have accessed a field, that area must be excluded from harvest for fresh produce or redirected to processing (cooking kills most pathogens)." },
         { type: "paragraph", text: "Livestock Adjacency: If livestock operations are adjacent to produce fields, additional precautions include: minimum 30-meter (100-foot) setback for leafy greens, runoff diversion away from produce fields, no manure application within 9 months of harvest of crops consumed raw (FSMA), and additional water testing upstream of the produce operation. These requirements are non-negotiable under FSMA and are among the most common audit findings." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Cornell GAPs — Wildlife & Animal Management Decision Tree",
+              url: "https://cals.cornell.edu/national-good-agricultural-practices-program/resources/educational-materials/decision-trees/wildlife-animal-management",
+              note: "Fencing, deterrents and risk assessment for animal intrusion.",
+            },
+            {
+              label: "Virginia Tech FST-272 — Wildlife & Domesticated Animals under the PSR",
+              url: "https://pubs.ext.vt.edu/FST/FST-272/FST-272.html",
+              note: "Monitoring requirements without habitat destruction.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What must be done if animal feces are found in a produce field before harvest?", options: ["Harvest around it", "Exclude the affected area from harvest, mark the zone, and document", "Apply sanitizer to the feces and harvest anyway", "Nothing if it is small"], answerIndex: 1 },
           { question: "What is the minimum recommended buffer from wooded edges for fresh produce?", options: ["1 meter", "5 meters", "30 meters", "100 meters"], answerIndex: 2 },
@@ -170,6 +250,22 @@ export const extraCourse83: ExtraCourse = {
         { type: "code", text: "Audit Preparation Timeline:\n\n3 MONTHS BEFORE:\n  [ ] Select target standard (GLOBALG.A.P., USDA GAP,\n      SQF, BRC, or local equivalent)\n  [ ] Conduct internal gap analysis\n      (compare current practices vs standard)\n  [ ] Identify top 10 gaps\n  [ ] Create corrective action plan with deadlines\n  [ ] Assign responsible person for each gap\n\n2 MONTHS BEFORE:\n  [ ] Fix physical infrastructure gaps\n      (toilets, handwashing stations, lighting,\n       signage, pest control)\n  [ ] Complete all required training\n  [ ] Update all documentation and SOPs\n  [ ] Verify water testing is current\n\n1 MONTH BEFORE:\n  [ ] Assemble complete document file\n  [ ] Conduct mock audit with internal team\n  [ ] Fix any remaining gaps identified\n  [ ] Brief all workers on audit day protocol\n\n1 WEEK BEFORE:\n  [ ] Ensure all records are signed and current\n  [ ] Clean and organize all facilities\n  [ ] Verify all labels and signage are posted\n  [ ] Confirm auditor logistics\n\nAUDIT DAY:\n  [ ] Have food safety team leader escort auditor\n  [ ] Keep workers working normally (do not stage)\n  [ ] Answer questions honestly - do not bluff\n  [ ] Record all findings immediately\n  [ ] Note corrective action deadlines\n\nCOMMON AUDIT FAILURES:\n  - Missing signatures on records (30% of findings)\n  - Expired water test results (20%)\n  - Unlabeled chemical containers (15%)\n  - Broken/missing toilet facilities (10%)\n  - No corrective action follow-up (10%)\n  - Inadequate worker training documentation (15%)" },
         { type: "paragraph", text: "Assign one person clear ownership of food safety documentation. Shared responsibility reliably becomes no responsibility. The food safety coordinator should have authority to stop harvest, exclude workers, and halt shipments when safety is in question — this authority must be understood by management and workers alike. A food safety coordinator who cannot stop production is a decoration, not a safeguard." },
         { type: "paragraph", text: "Continuous Improvement Cycle: Every incident, near-miss, customer complaint, and audit finding feeds corrective actions that update procedures. The Plan-Do-Check-Act cycle: (1) Plan: identify risk and design control. (2) Do: implement the control. (3) Check: verify it works (monitor, test, audit). (4) Act: adjust and improve. Document each cycle — auditors love seeing that your system learns and evolves. Food safety culture shows when workers report problems without fear — audits measure paper, but culture prevents outbreaks. Build the culture and the certificate follows." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA AMS — Harmonized GAP",
+              url: "https://www.ams.usda.gov/services/auditing/gap-ghp/harmonized",
+              note: "The combined harmonized standard used for USDA GAP audits.",
+            },
+            {
+              label: "Virginia Tech — GAP Certification & Recertification",
+              url: "https://ps.spes.vt.edu/producers/gapcert/",
+              note: "From food safety plan to audit-ready documentation.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the most common cause of failed audits?", options: ["Exotic pathogens", "Mundane documentation gaps like missing signatures and expired tests", "New regulations", "Bad luck"], answerIndex: 1 },
           { question: "What signals genuine food safety culture?", options: ["Framed certificates on the wall", "Workers reporting problems without fear of blame", "Expensive equipment", "Long manuals nobody reads"], answerIndex: 1 },

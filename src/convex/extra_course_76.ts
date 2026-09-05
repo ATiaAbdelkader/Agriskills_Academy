@@ -42,6 +42,22 @@ export const extraCourse76: ExtraCourse = {
         { type: "paragraph", text: "Hybrid Vigor (Heterosis): When two genetically distinct inbred parent lines are crossed, the F1 hybrid often outperforms both parents by 15-50% in yield, vigor, and stress tolerance. This heterosis effect is caused by masking of harmful recessive alleles and overdominance at key gene loci. Hybrid corn (maize) was the first major hybrid crop — by 1940, virtually all US corn was hybrid, increasing yields from 20 to 100+ bushels per acre." },
         { type: "code", text: "SEED QUALITY STANDARDS\n=======================\n\nParameter        | Standard          | Why It Matters\n-----------------|-------------------|-----------------------------\nGermination      | >90% (label claim)| Determines stand establishment\nPurity           | >99%              | No off-types or weed seeds\nMoisture         | <13% (most crops) | Prevents mold, preserves viability\n                 | <8% (corn)        | Corn needs extra dryness\nVigor            | >80% under stress | Predicts field performance\nSeed health      | Free of pathogens | Prevents disease carryover\n\nSeed Storage Life by Temperature:\n  Room temp (25C):  1-3 years (most crops)\n  Cool room (15C):  3-5 years\n  Fridge (5C):      5-10 years\n  Freezer (-18C):   10-30+ years (orthodox seeds)\n\nViability test before planting:\n  Ragdoll test: 100 seeds in moist paper towel\n  Count at 3-5 days (fast crops) or 7-10 days (slow)\n  If <80% germination, increase seeding rate proportionally\n  or purchase new seed." },
         { type: "note", tone: "info", text: "The single most cost-effective practice for any farmer is to test seed germination before planting. A $5 ragdoll test can prevent thousands of dollars in replanting costs. Test at least 100 seeds, repeat twice for statistical confidence." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Iowa State Pressbooks — Crop Improvement (open textbook)",
+              url: "https://iastate.pressbooks.pub/cropimprovement/",
+              note: "Full textbook on cultivar development in self-pollinating crops — the core of traditional breeding.",
+            },
+            {
+              label: "Learn.Genetics Utah — Crop Improvement Methods",
+              url: "https://learn.genetics.utah.edu/content/cotton/crop/",
+              note: "Visual comparison of traditional vs marker-assisted breeding pipelines.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How much of global yield improvement since 1960 is attributed to improved seed genetics?", options: ["10-20% from breeding", "30-40% from irrigation improvements", "50-60% from better seeds and genetics", "Over 80% from synthetic fertilizers"], answerIndex: 2 },
           { question: "How much yield increase does hybrid vigor (heterosis) typically provide over inbred parents?", options: ["1-5% — barely noticeable", "15-50% — significant commercial advantage", "100-200% — doubling of yield", "No measurable increase in modern hybrids"], answerIndex: 1 },
@@ -70,6 +86,22 @@ export const extraCourse76: ExtraCourse = {
         { type: "paragraph", text: "Transgenic (GMO) Crops involve inserting genes from different species to introduce novel traits. Bt crops (Bacillus thuringiensis toxin genes) provide built-in insect resistance — Bt cotton reduced insecticide use by 50% in India. Roundup Ready crops tolerate glyphosate herbicide, enabling weed control without crop damage. Golden Rice expresses beta-carotene genes to address vitamin A deficiency in developing countries. Currently, 190+ million hectares globally are planted with GMO crops — 75% of US corn and 94% of US soybeans are GMO varieties." },
         { type: "code", text: "CRISPR-CAS9 GENE EDITING IN AGRICULTURE\n=========================================\n\nHow it works:\n  1. Design guide RNA matching target gene sequence\n  2. Cas9 protein + guide RNA complex finds target DNA\n  3. Cas9 cuts both DNA strands at precise location\n  4. Cell repairs the break — repair can:\n     a) Knock out gene (insertion/deletion disrupts function)\n     b) Edit gene (swap specific DNA bases)\n     c) Insert new sequence at cut site\n\nAgricultural applications (released or in development):\n  - Disease resistance: powdery mildew-resistant wheat\n    (knockout of MLO susceptibility gene)\n  - Improved quality: high-oleic soybeans (Calyxt, 2019)\n    — healthier oil profile without trans fat\n  - Reduced browning: Arctic apples and Innate potatoes\n    — less food waste from oxidation\n  - Enhanced nutrition: GABA-enriched tomatoes (Japan, 2021)\n  - Drought tolerance: editing transcription factors\n  - Herbicide tolerance: targeted edits mimicking natural\n    mutations found in wild relatives\n\nRegulatory landscape:\n  USA: Gene-edited crops WITHOUT foreign DNA generally\n       unregulated (USDA SECURE rule, 2020)\n  EU: Currently regulated as GMO (2018 ECJ ruling),\n       but new proposal (2023) would exempt some edits\n  Japan: Gene-edited crops reviewed case-by-case\n  Brazil, Argentina, Australia: Product-based regulation\n       (assess the edit, not the technique)" },
         { type: "note", tone: "info", text: "CRISPR gene editing is fundamentally different from traditional GMO: it modifies the plant's own genes without introducing foreign DNA. A CRISPR-edited tomato that removes a browning gene produces the same result as a natural mutation — but achieves it in one generation instead of decades of random mutation screening." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Collard & Mackill 2007 — Marker-Assisted Selection (PMC)",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2610170/",
+              note: "Landmark review of how DNA markers make plant breeding faster and more precise.",
+            },
+            {
+              label: "Frontiers 2024 — Genomics-Assisted Speed Breeding",
+              url: "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2024.1383302/full",
+              note: "Combining genomic selection with speed breeding to cut breeding cycles.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What advantage does Marker-Assisted Selection (MAS) provide over traditional breeding?", options: ["It waits for full plant growth before selecting", "It lets breeders select plants at the seedling stage using DNA markers linked to desired genes", "It grows plants 10x faster in the greenhouse", "It eliminates the need for any field trials"], answerIndex: 1 },
           { question: "How does CRISPR gene editing differ from traditional transgenic GMO technology?", options: ["CRISPR is slower and more expensive", "CRISPR modifies the plant's own genes precisely without inserting foreign DNA from other species", "CRISPR requires regulatory approval in fewer countries", "There is no functional difference between the two"], answerIndex: 1 },
@@ -98,6 +130,22 @@ export const extraCourse76: ExtraCourse = {
         { type: "code", text: "GLOBAL SEED INFRASTRUCTURE\n===========================\n\nType                    | Function              | Key Players\n------------------------|-----------------------|--------------------------\nGlobal seed vault       | Permanent backup      | Svalbard (Norway)\nInternational gene bank | Active breeding       | CGIAR centers (IRRI,\n                        | collections           | CIMMYT, ICRISAT, etc.)\nNational seed bank      | Country-specific      | USDA-GRIN, INRA (France),\n                        | collections           | NBPGR (India)\nCommunity seed bank     | Local varieties +     | Navdanya (India),\n                        | farmer knowledge      | SEARICE (Philippines)\nPrivate seed company    | Commercial varieties  | Bayer, Corteva, Syngenta,\n                        |                       | KWS, BASF\n\nSeed certification classes (from foundation outward):\n  Breeder Seed (breeder's original, purest)\n    -> Foundation Seed (multiplication 1)\n      -> Registered Seed (multiplication 2)\n        -> Certified Seed (commercial sale)\n  Each generation increases volume but risks genetic drift.\n  Certified seed must meet germination, purity, and\n  varietal identity standards for legal sale." },
         { type: "paragraph", text: "Open Source Seeds: The Open Source Seed Initiative (OSSI, founded 2012) applies copyleft principles to plant genetics — improved varieties are free for any farmer to use, save, reselect, and share. This prevents patent-encumbered seeds from restricting farmer seed-saving rights. The Open Source Seed License has been applied to tomatoes, lettuce, carrots, brassicas, and grains — over 100 varieties released. The Participatory Plant Breeding (PPB) model involves farmers directly in selection, ensuring adapted varieties for specific local conditions that formal breeding programs often miss." },
         { type: "note", tone: "warn", text: "Four companies (Bayer/Monsanto, Corteva, Syngenta/ChemChina, BASF) control approximately 60% of the global proprietary seed market. This consolidation narrows variety choices for minor crops and increases farmer dependence on annual seed purchases. Supporting public breeding programs and community seed banks maintains genetic diversity and farmer autonomy." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "CGIAR — Cultivating Resilience with Climate-Smart Seeds",
+              url: "https://www.cgiar.org/news-events/news/cultivating-resilience-in-east-and-southern-africa-through-climate-smart-seeds",
+              note: "Field evidence that climate-smart seeds boost resilience and cut chemical inputs.",
+            },
+            {
+              label: "ICARDA — Climate Smart Crops",
+              url: "https://icarda.org/research/climate-smart-crops",
+              note: "Drought/heat-tolerant wheat, barley and legume varieties for stressed environments.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How many seed samples does the Svalbard Global Seed Vault store as of 2024?", options: ["100,000 samples from a few countries", "500,000 samples covering major crops only", "1.1 million+ samples from virtually every country", "10 million+ including all wild plant species"], answerIndex: 2 },
           { question: "What is the Open Source Seed Initiative and why does it matter?", options: ["A seed company competing with major corporations", "A movement keeping improved seed varieties freely available for all farmers to use, save, and share", "A government seed certification program", "A laboratory seed testing standard"], answerIndex: 1 },
@@ -126,6 +174,22 @@ export const extraCourse76: ExtraCourse = {
         { type: "code", text: "SEED CERTIFICATION CLASS CHAIN\n==============================\n\nBreeder Seed (class 0)\n  Source: Original variety developer\n  Purity: >99.9%\n  Volume: grams to kilograms\n  Use: Multiply to foundation\n\nFoundation Seed (class 1)\n  Source: Licensed grower from breeder seed\n  Purity: >99.5%\n  Volume: 10s of kg to tons\n  Use: Multiply to registered\n\nRegistered Seed (class 2)\n  Source: Licensed grower from foundation\n  Purity: >99.0%\n  Volume: tons to 100s of tons\n  Use: Multiply to certified\n\nCertified Seed (class 3) — SOLD TO FARMERS\n  Source: Licensed grower from registered\n  Purity: >98.0%\n  Volume: 100s of tons\n  Use: Direct planting\n\nEach generation adds cost ($0.50-2.00/kg increase)\nbut maintains genetic identity through field inspections,\nDNA fingerprinting, and grow-out verification." },
         { type: "paragraph", text: "Practical grower checks without a laboratory: The ragdoll test (roll 100 seeds in moist paper towels, count germination at day 5-7) costs virtually nothing and gives reliable results. The float test (place seeds in saltwater — 1 tbsp salt per cup water) separates dense, viable seeds from hollow, non-viable ones. Tetrazolium staining (soak seeds in 1% TZ solution — living tissue turns red, dead stays white) reveals embryo viability within 24 hours. Always test stored seed before committing a growing season to it." },
         { type: "note", tone: "info", text: "The most common cause of poor field emergence despite high germination test results is low vigor. A seed lot can test 95% germination in the warm, moist lab but only 60% emerge in cold, wet field soil. Always request vigor test results (accelerated aging or cold test) in addition to standard germination for planning planting rates." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA AMS — Seed Testing Program (ISTA accreditation)",
+              url: "https://www.ams.usda.gov/services/seed-testing/apply",
+              note: "Official path to ISTA-accredited seed testing labs.",
+            },
+            {
+              label: "ISTA — International Rules for Seed Testing",
+              url: "https://www.seedtest.org/en/publications/international-rules-seed-testing.html",
+              note: "The global standard behind germination, purity and sampling rules (also used in Course 27).",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What does seed vigor measure that standard germination tests do not?", options: ["Seed color and size", "Speed and uniformity of emergence, especially under environmental stress conditions", "Whether the seed is organic or conventional", "The expected market price of the crop"], answerIndex: 1 },
           { question: "What does certified seed guarantee to farmers?", options: ["The highest possible yield in all conditions", "Genetic identity and varietal purity through a tracked multiplication chain", "Organic certification and pesticide-free status", "Lifetime seed supply from the same variety"], answerIndex: 1 },
@@ -154,6 +218,22 @@ export const extraCourse76: ExtraCourse = {
         { type: "code", text: "SPEED BREEDING PROTOCOL\n========================\n\nEnvironment:\n  Light period: 22 hours light / 2 hours dark\n  Light intensity: 400-600 umol/m2/s (LED panels)\n  Temperature: 22C day / 17C night\n  Humidity: 50-70%\n  CO2: ambient or enriched to 800-1000 ppm\n\nGenerations per year by crop:\n  Wheat:      6 generations (vs 1-2 field)\n  Barley:     6 generations\n  Chickpea:   4 generations\n  Canola:     4-5 generations\n  Rice:       4-5 generations\n\nImpact on breeding timeline:\n  Traditional: 10-12 years to release variety\n  Speed breeding + MAS: 3-4 years to release\n  Speed breeding + MAS + DH: 2-3 years\n\nEnergy cost: ~$2,000-5,000/year for LED growth room\nROI: Breeding cycle shortened by 60-75%\n     = $500K-2M savings per variety development" },
         { type: "paragraph", text: "CRISPR editing is accelerating trait improvement by enabling precise, targeted modifications without linkage drag (unwanted genes near the target gene that come along in conventional crossing). Disease-susceptibility genes can be knocked out in months rather than years of backcrossing. Quality traits (oil profile, starch composition, allergen removal) can be fine-tuned at single-nucleotide resolution. The key regulatory distinction: gene-edited crops without foreign DNA inserts are increasingly exempt from GMO regulation in the US, Brazil, Argentina, Japan, and Australia — though the EU currently classifies them as GMO pending regulatory reform." },
         { type: "note", tone: "warn", text: "Farmers saving F1 hybrid seed for replanting will experience 25-50% yield loss in the F2 generation due to genetic segregation. This is not a marketing claim — it is Mendelian genetics. The uniformity and vigor of F1 hybrids disappear when their inbred parent genes separate and recombine unpredictably in the next generation." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Vasupalli 2025 — Advances in Male Sterility for Hybrid Seed (PMC)",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11835859/",
+              note: "How CMS and other male-sterility systems make commercial F1 hybrids possible.",
+            },
+            {
+              label: "Iowa State — Cytoplasmic Male Sterility Review (hybrid seed)",
+              url: "https://dr.lib.iastate.edu/bitstreams/e927a1ad-cd75-49d1-b546-3cc6614c5389/download",
+              note: "Comprehensive review of CMS in hybrid seed production and heterosis.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why cannot farmers economically save and replant F1 hybrid seed?", options: ["It is illegal in all countries", "The F2 generation segregates unpredictably, losing the uniformity and hybrid vigor of the F1", "Hybrid seeds have a chemical coating that prevents replanting", "The seeds physically cannot germinate a second time"], answerIndex: 1 },
           { question: "What advantage do doubled haploid (DH) techniques offer in breeding programs?", options: ["They produce larger seeds with more nutrients", "They create completely homozygous pure breeding lines in one generation instead of 5-6 years of selfing", "They automatically create hybrid varieties", "They eliminate the need for DNA analysis"], answerIndex: 1 },
@@ -182,6 +262,22 @@ export const extraCourse76: ExtraCourse = {
         { type: "code", text: "GLOBAL GERMPLASM INFRASTRUCTURE\n=================================\n\nLocation/Network          | Accessions | Crops Focus    | Status\n--------------------------|------------|----------------|----------\nSvalbard Global Vault     | 1,150,000+ | All crops      | Backup only\nIRRI (Philippines)        | 132,768    | Rice           | Active\nCIMMYT (Mexico)           | 170,000+   | Maize, Wheat   | Active\nICRISAT (India)           | 128,472    | Sorghum, Millet| Active\nCIFOR/ICRAF (Kenya)      | 50,000+    | Forest trees   | Active\nCIAT (Colombia)           | 65,000+    | Cassava, Bean  | Active\nUSDA-GRIN (USA)           | 600,000+   | All US crops   | Active\nNBPGR (India)             | 500,000+   | Indian crops   | Active\n\nConservation methods:\n  Ex situ (gene banks):  Dry seeds in freezers\n  In situ (on-farm):     Farmer-maintained populations\n  Community seed banks:  Local preservation + knowledge\n  DNA banks:             Extracted DNA for genomics\n  Cryopreservation:      Liquid nitrogen for recalcitrant\n                         species (embryonic axes, pollen)" },
         { type: "paragraph", text: "Supply chain resilience is increasingly important as seed industry consolidation narrows variety choices. Four companies (Bayer, Corteva, Syngenta, BASF) control approximately 60% of global proprietary seed sales. This consolidation means fewer varieties adapted to minor crops, marginal environments, and smallholder farming systems. Resilience strategies include: supporting public breeding programs at land-grant universities, participating in Participatory Plant Breeding (PPB) programs where farmers co-select varieties for local conditions, maintaining on-farm seed saving networks for open-pollinated varieties, and engaging with community seed banks that preserve locally adapted landraces alongside modern varieties." },
         { type: "note", tone: "info", text: "The most practical step any farmer can take for seed supply resilience is to learn proper seed saving for open-pollinated varieties. Saving seed from your best plants each year creates locally adapted populations over 3-5 generations — a form of on-farm breeding that formal programs cannot replicate because they lack your specific microclimate and soil conditions." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "FAO — Genebank Standards for Plant Genetic Resources",
+              url: "https://www.fao.org/agriculture/crops/thematic-sitemap/theme/seeds-pgr/gbs/en/",
+              note: "The reference for orthodox-seed drying, storage, viability monitoring and regeneration.",
+            },
+            {
+              label: "Center for Plant Conservation — Orthodox, Intermediate & Recalcitrant Seed",
+              url: "https://saveplants.org/best-practices/difference-between-orthodox-intermediate-and-recalcitrant-seed/",
+              note: "Clear explanation of the three seed-storage behavior categories.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "According to Harrington's rule of thumb, how does reducing seed moisture content affect storage life?", options: ["Each 1% reduction in moisture content roughly doubles the seed's storage lifespan", "Moisture content has no effect on storage life", "Seeds store better at higher moisture content", "Only temperature matters for seed storage"], answerIndex: 0 },
           { question: "What is the critical difference between orthodox and recalcitrant seeds for conservation?", options: ["Orthodox seeds are larger than recalcitrant seeds", "Orthodox seeds tolerate drying and cold storage; recalcitrant seeds die when dried below 20-30% moisture", "Recalcitrant seeds last longer in storage", "There is no meaningful difference between the two types"], answerIndex: 1 },

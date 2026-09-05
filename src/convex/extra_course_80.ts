@@ -42,6 +42,22 @@ export const extraCourse80: ExtraCourse = {
         { type: "code", text: "Water Quality Analysis Checklist:\n\n1. EC/TDS (conductivity) .............. target: 0.3-0.6 mS/cm\n2. pH ................................... target: 6.0-7.0\n3. Alkalinity (as CaCO3) .............. target: <100 ppm\n4. Calcium .............................. target: 40-80 ppm\n5. Magnesium ............................ target: 10-30 ppm\n6. Sodium ............................... target: <50 ppm\n7. Chloride ............................. target: <70 ppm\n8. Bicarbonate .......................... target: <150 ppm\n9. Iron ................................. target: 0.1-0.5 ppm\n10. Boron ............................... target: 0.1-0.5 ppm\n\nFor recirculating systems, re-test monthly.\nFor drain-to-waste, re-test quarterly." },
         { type: "paragraph", text: "Sodium and Chloride Accumulation: These ions are not plant nutrients but come with municipal water and some fertilizers. Sodium above 50-70 ppm causes leaf margin burn and reduces calcium uptake. Chloride above 70 ppm causes leaf scorch. In recirculating systems, both accumulate over weeks — monitor monthly and do partial drains when levels approach thresholds. In drain-to-waste systems, sodium flushes out naturally if leaching fraction exceeds 15-20%." },
         { type: "paragraph", text: "Iron Speciation: Iron exists as Fe2+ (ferrous, soluble) and Fe3+ (ferric, insoluble above pH 6.0). Chelation wraps iron in an organic shell that keeps it soluble. Fe-EDTA works below pH 6.5 (cheap, common). Fe-DTPA works to pH 7.0 (mid-range). Fe-EDDHA works to pH 9.0 (expensive, essential for alkaline water). Using the wrong chelate is the single most common cause of iron deficiency in hydroponics." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Penn State — Interpreting Irrigation Water Tests",
+              url: "https://extension.psu.edu/interpreting-irrigation-water-tests/",
+              note: "What pH, alkalinity, EC, hardness and sodium mean for crop water.",
+            },
+            {
+              label: "Virginia Tech SPES-464 — Deep Water Culture",
+              url: "https://pubs.ext.vt.edu/SPES/spes-464/spes-464.html",
+              note: "Water chemistry foundations for DWC systems (shared with Course 40).",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why is alkalinity more important than raw pH in hydroponic water?", options: ["It determines water color", "Bicarbonates buffer against pH change and drive acid demand", "It affects pump speed", "It controls light absorption"], answerIndex: 1 },
           { question: "At roughly what sodium level do plants begin to suffer in recirculating systems?", options: ["5-10 ppm", "50-70 ppm", "500-700 ppm", "Sodium never matters"], answerIndex: 1 },
@@ -69,6 +85,22 @@ export const extraCourse80: ExtraCourse = {
         { type: "paragraph", text: "The A/B Tank Split Rule: Calcium nitrate goes in Tank A. Everything else (sulfates, phosphates, chelated iron, trace elements) goes in Tank B. The reason: calcium ions react with phosphate to form insoluble calcium phosphate (chalk), and with sulfate to form insoluble calcium sulfate (gypsum). Both precipitate out of solution, locking up nutrients and clogging drippers. Always add Tank A to the reservoir first, dilute, then add Tank B." },
         { type: "paragraph", text: "Concentration Ratios for Stock Solutions: For a 100x concentrate, dissolve 100x the target amount in 1/100th the volume. Example: if target is 200 ppm N from calcium nitrate (Ca(NO3)2 = 16.5% N), and your working volume is 100 liters, you need 121 g calcium nitrate total. For a 100x stock, dissolve 121 g in 1 liter of water. Stock solutions are stable for 2-4 weeks in opaque containers away from light (UV degrades chelates, especially EDTA)." },
         { type: "paragraph", text: "Secondary and Micronutrient Sources: Magnesium sulfate (Epsom salt) provides both Mg and S — cheap, universal. Potassium sulfate is preferred over potassium chloride to avoid chloride accumulation. Boron as borax or boric acid — extremely narrow margin between deficiency (0.1 ppm) and toxicity (2-3 ppm). Manganese sulfate vs manganese chelate depends on pH — chelate above 6.0. Copper and zinc are needed in tiny amounts — over-dosing is far more common than deficiency." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Penn State — Two Basic Equations to Calculate a Nutrient Solution Recipe",
+              url: "https://extension.psu.edu/hydroponics-systems-using-the-two-basic-equations-to-calculate-a-nutrient-solution-recipe",
+              note: "Step-by-step ppm math for building recipes from fertilizer salts.",
+            },
+            {
+              label: "UF IFAS CV216 — Nutrient Solution Formulation for Hydroponics",
+              url: "https://ask.ifas.ufl.edu/publication/CV216",
+              note: "Practical salt recipes for perlite, rockwool and NFT systems.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why are stock solutions split into A and B tanks?", options: ["To save space", "Calcium concentrated with sulfates and phosphates forms insoluble precipitates", "Plants prefer two tanks", "Regulations require it"], answerIndex: 1 },
           { question: "Which form of iron stays available at higher pH?", options: ["Iron sulfate", "Iron filings", "Chelated iron such as Fe-EDDHA", "Iron oxide"], answerIndex: 2 },
@@ -97,6 +129,22 @@ export const extraCourse80: ExtraCourse = {
         { type: "paragraph", text: "The EC Drift Problem: Even with correct starting EC, the ratio of individual nutrients shifts over time because plants do not absorb all elements equally. Tomatoes consume 40% more potassium than nitrogen by mass at peak fruiting. After 2 weeks, the K:N ratio in a static reservoir drifts significantly from the recipe. Solution: replace reservoir contents entirely every 1-2 weeks for small systems, or continuously monitor individual ions with ion-selective probes for large commercial operations." },
         { type: "paragraph", text: "Acid Selection for pH Down: Phosphoric acid (H3PO4) adds phosphorus — useful for fruiting crops, risky for vegetative greens (excess P promotes legginess). Nitric acid (HNO3) adds nitrogen — useful if N is running low. Sulfuric acid (H2SO4) adds sulfur and is cheapest, but excess sulfate binds calcium. Citric acid is organic-approved but feeds root-zone microbes. Hydrochloric acid (HCl) is cheapest but adds problematic chloride. Most commercial growers use phosphoric acid or nitric acid depending on crop stage." },
         { type: "code", text: "Daily Monitoring Protocol:\n\nMORNING (7-8 AM):\n  1. Check pH at reservoir ......... target: 5.5-6.5\n  2. Check EC at reservoir ......... target: crop-specific\n  3. Check pH at return drip ........ should match reservoir +/- 0.3\n  4. Check water temperature ........ target: 18-22 C\n  5. Visual inspection of roots ..... white and firm = healthy\n  6. Top off reservoir if level < 80%\n\nMIDDAY (12-1 PM, hot days):\n  7. Spot-check EC if temp > 28 C\n  8. Verify pumps and drippers are flowing\n\nEVENING (6-7 PM):\n  9. Record all readings in log\n  10. Note any visual changes in leaves\n\nWEEKLY:\n  11. Calibrate pH meter (two-point: 4.0 and 7.0)\n  12. Clean EC probe with dilute HCl\n  13. Inspect reservoir for algae or slime\n  14. Check stock solution levels\n\nEVERY 1-2 WEEKS:\n  15. Full reservoir dump and refill\n  16. Sterilize reservoir with H2O2 (30 mL of 3% per gallon)" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Singapore Food Agency — Nutrient Management Best Practice Guide (PDF)",
+              url: "https://www.sfa.gov.sg/docs/default-source/food-science-and-technology/nutrientmanagement_bestpracticeguide_sep2025.pdf",
+              note: "pH-first troubleshooting plus EC and nutrient targets for leafy greens.",
+            },
+            {
+              label: "Penn State — Hydroponics Systems & Principles of Plant Nutrition",
+              url: "https://extension.psu.edu/hydroponics-systems-and-principles-of-plant-nutrition-essential-nutrients-function-deficiency-and-excess/",
+              note: "How pH and EC gate nutrient uptake, with deficiency symptom tables.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the typical pH working window for hydroponic crops?", options: ["4.0-5.0", "5.5-6.5", "7.0-8.0", "8.0-9.0"], answerIndex: 1 },
           { question: "Rising EC during hot weather means plants are:", options: ["Taking up nutrients faster than water", "Taking up water faster than nutrients", "Dying", "Absorbing oxygen"], answerIndex: 1 },
@@ -124,6 +172,22 @@ export const extraCourse80: ExtraCourse = {
         { type: "paragraph", text: "Recirculating Systems: Conserve water (90% less than field, 50% less than drip-to-waste) and fertilizer (reuse 85-95% of nutrients). But they concentrate pathogens, sodium, and root exudates over time. Mitigate with UV sterilization (15-40 mJ/cm2 dose kills most waterborne pathogens), ozone injection (0.1-0.5 ppm residual), or hydrogen peroxide (3 mL of 35% H2O2 per 100 liters). Replace reservoir every 1-2 weeks in small systems, monthly in commercial systems with sterilization." },
         { type: "paragraph", text: "Dissolved Oxygen (DO): Roots require 5-8 mg/L O2 for active nutrient uptake. Below 4 mg/L, iron and manganese uptake drops sharply — symptoms mimic deficiency even with adequate solution concentration. Oxygen sources: aeration (air stones, venturi injectors, surface agitation), cascading return water, and negative-pressure root zones. Oxygen consumers: root respiration (doubles every 10C above 20C), microbial activity, and organic debris. Warm water holds less O2 — at 30C water holds only 7.5 mg/L at saturation vs 9.1 mg/L at 20C." },
         { type: "code", text: "Dissolved Oxygen vs Temperature:\n\nWater Temp (C) | Max DO (mg/L) | Plant Stress Threshold\n---------------|---------------|------------------------\n15             | 10.1          | None\n18             | 9.5           | None\n20             | 9.1           | None\n22             | 8.7           | None (optimal range)\n24             | 8.3           | Mild stress begins\n26             | 8.0           | Moderate stress\n28             | 7.6           | Root rot risk increases\n30             | 7.5           | Significant stress\n32             | 7.2           | Severe stress, yield loss\n\nTarget: Keep reservoir at 18-22 C\nBelow 4 mg/L DO: active nutrient uptake fails\nBelow 2 mg/L: root death within hours" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "NMSU H-180 — Water-Saving Farming (Hydroponics Overview)",
+              url: "https://pubs.nmsu.edu/_h/H180/index.html",
+              note: "System comparisons for New Mexico's arid conditions — DWC, NFT, drip and more.",
+            },
+            {
+              label: "Oklahoma State — Hydroponics Fact Sheet",
+              url: "https://extension.okstate.edu/fact-sheets/hydroponics",
+              note: "Technique-by-technique pros and cons of NFT, aeroponics and media systems.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What dissolved oxygen range do hydroponic roots need?", options: ["0.5-1 mg/L", "5-8 mg/L", "20-25 mg/L", "None - roots need CO2"], answerIndex: 1 },
           { question: "Why do recirculating systems need sterilization between cycles?", options: ["To warm the water", "Pathogens, sodium, and root exudates concentrate over time", "To raise pH permanently", "They do not need it"], answerIndex: 1 },
@@ -150,6 +214,22 @@ export const extraCourse80: ExtraCourse = {
         { type: "code", text: "Complete Deficiency Identification Guide:\n\nElement | Location   | Color/Pattern         | Common Cause in Hydro\n--------|------------|-----------------------|-----------------------\nN  Nitrogen   | Old leaves  | Uniform yellowing       | Low concentration or high pH locking\nP  Phosphorus | Old leaves  | Purple undersides       | Cold roots (<15C), high pH\nK  Potassium  | Old leaves  | Marginal scorch/burn    | Depleted reservoir, high Ca excess\nCa  Calcium   | New leaves  | Tip burn, distorted     | Low humidity, poor transpiration\nMg  Magnesium  | Old leaves  | Interveinal yellowing   | High K or Ca competing for uptake\nS  Sulfur     | New leaves  | Uniform pale yellow     | Low sulfate in recipe\nFe  Iron      | New leaves  | Interveinal yellowing   | pH >6.5 with EDTA chelate\nMn  Manganese  | New leaves  | Interveinal spotting     | pH too high\nZn  Zinc      | New leaves  | Small leaves, rosetting  | High pH, excess P\nB  Boron      | Growing tip | Brittle, hollow stems   | Too little OR too much (toxicity)\nCu  Copper     | New leaves  | Wilting, pale green      | Excess Zn competing\nMo  Molybdenum | Old leaves  | Interveinal yellowing    | Very rare in hydro\n\nImmobilization vs Deficiency:\nIf the element is PRESENT in solution but pH is wrong,\nit is IMMobilization (not deficiency). Fix pH first." },
         { type: "paragraph", text: "The Professional Troubleshooting Workflow: (1) Verify meter calibration — a $50 pH meter drifts 0.2-0.5 units per week. (2) Check pH — if outside 5.5-6.5, fix pH and wait 48 hours before changing anything else. (3) Check EC vs target — if EC is correct, individual nutrient ratios may have shifted. (4) Inspect roots — brown, slimy roots indicate Pythium or Fusarium root rot; treat with beneficial microbes (Bacillus subtilis) or H2O2 (3 mL of 35% per gallon for 24 hours, then replace). (5) Only after eliminating pH, EC, and root health should you adjust the nutrient recipe." },
         { type: "paragraph", text: "Common Pseudo-Deficiencies (NOT caused by low nutrients): Tip burn in lettuce despite adequate calcium is caused by low transpiration rate (high humidity, still air, low light) — increase airflow and reduce humidity. Bottom leaf yellowing under dense canopy is normal senescence due to light deprivation — not nitrogen deficiency. Purple stems in young transplants are cold-stress induced phosphorus immobilization — move to warmer environment. Edema (bumpy leaf undersides) is water uptake exceeding transpiration — reduce irrigation frequency." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Penn State — Essential Nutrients: Function, Deficiency & Excess",
+              url: "https://extension.psu.edu/hydroponics-systems-and-principles-of-plant-nutrition-essential-nutrients-function-deficiency-and-excess/",
+              note: "Symptom charts for nitrogen, potassium, calcium and micronutrient disorders.",
+            },
+            {
+              label: "Atlas Scientific — Detect, Analyze & Treat Nutrient Deficiencies",
+              url: "https://atlas-scientific.com/blog/nutrient-deficiency-in-plants/",
+              note: "Diagnosis workflow combining monitoring, tissue analysis and symptom mapping.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Yellowing between veins on NEW leaves indicates:", options: ["Nitrogen deficiency", "Iron deficiency (pH-induced immobilization)", "Potassium excess", "Nothing diagnosable"], answerIndex: 1 },
           { question: "Lettuce tip burn despite adequate calcium usually comes from:", options: ["Too much calcium", "Poor calcium transport due to low transpiration", "Excess iron", "Cold water"], answerIndex: 1 },
@@ -178,6 +258,22 @@ export const extraCourse80: ExtraCourse = {
         { type: "paragraph", text: "Scaling Checklist Before Expansion: (1) Documented crop recipe with 3+ successful cycles of data. (2) Current water analysis less than 90 days old. (3) Backup dosing equipment (spare pH and EC probes, backup pump). (4) Staff trained in meter calibration, stock mixing, and troubleshooting. (5) Written daily monitoring log with clear escalation thresholds. (6) Insurance for equipment and crop loss. Systems fail from unrecorded drift, not sudden catastrophe — documentation is your cheapest insurance." },
         { type: "paragraph", text: "Nutrient Cost Optimization Strategies: Buy calcium nitrate in bulk (largest single expense, $0.40-0.80/kg). Use potassium sulfate instead of potassium nitrate where possible (cheaper, adds beneficial sulfur). Recycle spent hydroponic solution as irrigation for outdoor soil crops (contains residual nutrients, eliminates waste). Use generic agricultural-grade salts ($0.30-0.50/kg) instead of branded hydroponic concentrates ($2-5/kg) — identical chemistry at 10-20% of the cost. Pre-mix your own recipes following published formulas rather than buying retail mixes." },
         { type: "code", text: "DIY Nutrient Salt Costs (25 kg bags, bulk pricing):\n\nSalt                    | Cost/bag | Cost/kg  | Provides\n------------------------|----------|----------|------------------\nCalcium nitrate          | $35-50   | $1.40-2.00| N + Ca\nPotassium nitrate        | $45-65   | $1.80-2.60| N + K\nMagnesium sulfate        | $15-25   | $0.60-1.00| Mg + S\nMonopotassium phosphate  | $40-60   | $1.60-2.40| P + K\nPotassium sulfate        | $30-45   | $1.20-1.80| K + S\nIron chelate (EDTA)      | $50-80   | $2.00-3.20| Fe\nBoric acid               | $15-20   | $0.60-0.80| B\nManganese sulfate         | $20-30   | $0.80-1.20| Mn\nZinc sulfate              | $15-25   | $0.60-1.00| Zn\nCopper sulfate            | $20-30   | $0.80-1.20| Cu\nSodium molybdate          | $30-40   | $1.20-1.60| Mo\n\nvs. Branded hydroponic mixes: $2-5/kg\nSavings: 60-80% by mixing your own" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Folorunso et al. 2023 — Economic Viability of Commercial Hydroponics (PMC)",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10440523/",
+              note: "Net returns per m2 at small and commercial scale — both profitable.",
+            },
+            {
+              label: "UF IFAS FE1105 — Production Costs & Profitability of Greenhouse Crops",
+              url: "https://ask.ifas.ufl.edu/publication/FE1105",
+              note: "Enterprise-budget evidence for high-value greenhouse/hydroponic crops.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How should bulk fertilizer salts be stored?", options: ["Directly on concrete", "Dry, sealed, and off the floor", "Mixed together in one bin", "In open containers near windows"], answerIndex: 1 },
           { question: "What usually causes hydroponic system failures at scale?", options: ["Sudden catastrophes", "Unrecorded gradual nutrient drift", "Over-fertilizing once", "Using RO water"], answerIndex: 1 },

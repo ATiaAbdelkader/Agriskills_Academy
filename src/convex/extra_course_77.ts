@@ -43,6 +43,22 @@ export const extraCourse77: ExtraCourse = {
         { type: "paragraph", text: "Cash flow management is where most farm failures originate. Agriculture is brutally seasonal: 60-70% of annual expenses occur in spring (March-May) while 70-80% of revenue arrives at harvest (September-November). A 6-month cash gap requires careful planning: operating lines of credit ($200-400/acre pre-harvest), forward contracting 30-50% of expected production at profitable prices, maintaining a cash reserve equal to 3 months of fixed costs, and timing input purchases to capture early-order discounts without overcommitting capital." },
         { type: "code", text: "KEY FINANCIAL RATIOS FOR FARMS\n==============================\n\nLIQUIDITY (Can you pay bills today?):\n  Current Ratio = Current Assets / Current Liabilities\n    Healthy: >1.5 | Warning: <1.2 | Danger: <1.0\n\n  Working Capital = Current Assets - Current Liabilities\n    Healthy: >$1,000/acre | Warning: <$500/acre\n\nSOLVENCY (Could you survive a total loss?):\n  Debt-to-Asset = Total Debt / Total Assets\n    Healthy: <30% | Warning: 30-50% | Danger: >60%\n\n  Equity-to-Asset = Total Equity / Total Assets\n    Healthy: >70% | Warning: <50% | Danger: <40%\n\nPROFITABILITY (Are you actually making money?):\n  Net Farm Income = Gross Revenue - Total Expenses\n    Track year-over-year trend\n\n  Return on Assets = Net Income / Total Assets\n    Healthy: >4% | Average: 2-4% | Poor: <2%\n\n  Operating Expense Ratio = Operating Exp / Gross Revenue\n    Efficient: <70% | Marginal: 70-85% | Poor: >85%\n\nEFFICIENCY:\n  Asset Turnover = Gross Revenue / Total Assets\n    Efficient: >0.5 | Average: 0.3-0.5\n\nReview these ratios quarterly and compare against\nUSDA benchmarks for your state and enterprise type." },
         { type: "note", tone: "info", text: "The single most valuable financial exercise any farmer can do is calculate their true breakeven price per bushel (or per unit) for every crop they grow. Print it on a card and keep it in the truck. When the elevator offers a price below your breakeven, you know exactly what you are losing — and that knowledge prevents emotionally selling at a loss." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Mississippi State — Farm Financial Analysis: Cash Flow Statement",
+              url: "https://extension.msstate.edu/publications/farm-financial-analysis-series-cash-flow-statement",
+              note: "Cash flow statement alongside balance sheet and income statement — the financial trio.",
+            },
+            {
+              label: "Iowa State AgDM C3-56 — Farm Financial Statements",
+              url: "https://www.extension.iastate.edu/agdm/wholefarm/html/c3-56.html",
+              note: "Four key statements that summarize farm financial position and performance.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is a healthy debt-to-asset ratio for a farm operation?", options: ["Over 80% indicates strong leveraging", "Under 30% shows solid solvency", "Exactly 50% is the industry standard", "The ratio has no impact on farm viability"], answerIndex: 1 },
           { question: "Why is cash flow management critical in farming?", options: ["It is not important for small farms", "Expenses are front-loaded in spring but revenue arrives at harvest months later, creating dangerous cash gaps", "Farms do not have real expenses", "Cash flow only matters for businesses, not farms"], answerIndex: 1 },
@@ -71,6 +87,22 @@ export const extraCourse77: ExtraCourse = {
         { type: "code", text: "PRICE DISCOVERY FRAMEWORK\n=========================\n\nLayer 1: Global Price (Futures)\n  CBOT Corn:    Set by supply/demand globally\n  CBOT Soybeans: Set by global crush demand\n  ICE Cotton:   Set by global textile demand\n  Source: CME Group, USDA WASDE reports\n\nLayer 2: Basis (Local Premium/Discount)\n  Basis = Local Cash Price - Futures Price\n  Example: Local corn bid $4.30, Dec futures $4.50\n  Basis = -$0.20 (local discount of 20 cents)\n\n  Strong basis (closer to 0 or positive):\n    = Local demand exceeds local supply\n    = Good time to sell from storage\n\n  Weak basis (more negative):\n    = Local surplus, limited demand\n    = Consider storing or transporting to stronger market\n\nLayer 3: Product Premium/Discount\n  Grade A organic:     +50-200% over commodity price\n  Specialty/heirloom:  +100-500% over commodity price\n  Local/fresh:         +20-80% over shipped product\n  Certified (GAP, etc): +10-30% over uncertified\n\nStrategy: Capture premium on what you can;\n          minimize basis loss on what you cannot." },
         { type: "paragraph", text: "Value-added products transform commodity margins into specialty margins. The critical requirement is understanding what transformation step captures the most value per unit of additional labor and capital. Fresh herbs to dried herb blends: 1 lb fresh ($5) becomes 4 oz dried ($25) — a 5x value increase. Tomatoes to sauce: 10 lbs fresh ($10) becomes 12 jars sauce ($48) — nearly 5x. Milk to artisan cheese: 10 gallons ($30) becomes 10 lbs aged cheese ($120) — 4x. The pattern: dehydration, fermentation, and aging consistently multiply value 3-8x." },
         { type: "note", tone: "warn", text: "Value-added products require food safety compliance: cottage food laws (limited sales), commercial kitchen licensing, HACCP plans for certain products, FDA registration for interstate sales, and liability insurance. Start by understanding your state's cottage food laws — they typically allow $25,000-75,000 in annual sales without commercial kitchen requirements." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA AMS — Market News",
+              url: "https://www.ams.usda.gov/market-news",
+              note: "Official daily/weekly prices for grains, livestock, dairy and produce (shared with Course 37).",
+            },
+            {
+              label: "farmdoc daily — Univ. of Illinois",
+              url: "https://farmdocdaily.illinois.edu/",
+              note: "Market analysis, grain price outlook and farm management research (shared with Course 37).",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is 'basis' in agricultural commodity markets?", options: ["The foundation structure of a farm building", "The difference between local cash price and futures price, reflecting local supply/demand conditions", "The weight measurement of harvested produce", "The soil quality classification system"], answerIndex: 1 },
           { question: "Which marketing channel typically offers the highest profit margin per unit sold?", options: ["Wholesale commodity markets", "Direct-to-consumer farmers markets at 80-100% margin", "Export markets with volume contracts", "Commodity exchange sales"], answerIndex: 1 },
@@ -99,6 +131,22 @@ export const extraCourse77: ExtraCourse = {
         { type: "code", text: "INSURANCE DECISION FRAMEWORK\n==============================\n\nStep 1: Calculate total fixed costs per acre\n  = $180,000 / 1,000 acres = $180/acre\n\nStep 2: Calculate expected revenue per acre\n  = 180 bu x $4.50 = $810/acre\n\nStep 3: Determine minimum revenue to survive\n  = Fixed costs + debt service = $220/acre\n  (Below this, you cannot survive a second bad year)\n\nStep 4: Calculate coverage level needed\n  = $220 / $810 = 27% (minimum)\n  = Protect 75-85% for comfortable margin\n  At 75% coverage: protects revenue down to $607/acre\n  At 85% coverage: protects revenue down to $688/acre\n\nStep 5: Compare premium cost vs protection value\n  RP at 75%: ~$4/acre (80% subsidized)\n  RP at 85%: ~$12/acre (64% subsidized)\n  \n  Value calculation:\n  If revenue drops 30% (yield loss or price decline):\n  Loss without insurance: $810 x 0.30 = $243/acre\n  Loss with 75% RP: $243 - ($607 retained) = $103/acre\n  Net benefit: $140/acre protection for $4 premium\n  = 35:1 benefit-cost ratio\n\nRule: ALWAYS insure at least to your breakeven point.\nOptional: higher coverage for additional margin." },
         { type: "paragraph", text: "Diversification is the only risk management strategy that costs nothing in premiums and provides permanent protection. The principle is mathematical: combining enterprises with imperfectly correlated returns reduces total portfolio variance without reducing expected returns. A farm growing only corn faces 100% of corn's price and production risk. Adding soybeans reduces portfolio variance by 25-35%. Adding hay and livestock reduces it further. The optimal diversification depends on your resources, skills, and market access — but virtually every farm benefits from at least 3-4 distinct enterprises or revenue streams." },
         { type: "note", tone: "info", text: "The most common risk management mistake in farming is underinsurance — buying the minimum coverage to save premium dollars, then facing catastrophic loss without adequate protection. The federal subsidy makes crop insurance extraordinarily cost-effective: at 75% coverage, you pay $0.20-0.40 for every $1.00 of protection. Refusing this is like refusing a 60-80% discount on car insurance." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA RMA — Crop Insurance",
+              url: "https://rma.usda.gov/",
+              note: "Federal crop insurance products, coverage options and premium tools (shared with Courses 14/37).",
+            },
+            {
+              label: "CME Group — Self-Study Guide to Hedging with Grain & Oilseed Futures",
+              url: "https://www.cmegroup.com/trading/agricultural/files/pm255_self-study-guide_hedging_en_2019.pdf",
+              note: "Step-by-step introduction to futures hedging as a price-risk management tool.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What percentage of crop insurance premiums does the federal government subsidize for typical Revenue Protection policies?", options: ["10-20% — minimal government support", "30-40% — moderate help", "60-80% — making it extremely cost-effective for farmers", "100% — fully government-funded"], answerIndex: 2 },
           { question: "What is the most effective natural risk management strategy that costs nothing in premiums?", options: ["Ignoring all risks and hoping for the best", "Buying the most expensive equipment available", "Diversification across crops, markets, and revenue streams", "Growing only one high-value crop"], answerIndex: 2 },
@@ -127,6 +175,22 @@ export const extraCourse77: ExtraCourse = {
         { type: "code", text: "FARM CREDIT CHANNELS\n=====================\n\nChannel               | Best For          | Typical Terms\n----------------------|-------------------|------------------\nFarm Credit System    | Long-term land    | 15-30 yr, competitive\n  (cooperative)       | + major equipment | rates, patronage\n                      |                   | dividends\nFSA (govt direct)     | Beginning farmers | 5-7 yr operating,\n                      | + underserved     | below-market rate\n                      |                   | up to $400K operating\nCommercial Banks      | General farming   | 1-5 yr operating,\n                      |                   | 5-15 yr equipment\n  (Farm Credit ag)    |                   | variable/fixed rates\nLife Insurance Cos    | Large land deals  | 10-30 yr, fixed,\n                      |                   | no prepay penalty\n  (Farm Credit adj)   |                   |\nSeller Financing      | Land purchases    | Negotiable terms,\n                      |                   | flexible structure\nValue-Chain Finance   | Input financing   | Buyer pre-finances\n                      | + working capital | inputs against\n                      |                   | delivery contract\n\nTip: Build relationship with 2-3 lenders.\nCompare terms annually — rates vary 1-3% between\nlenders for identical risk profiles." },
         { type: "paragraph", text: "Cash flow statement preparation is the most important financial exercise for farm survival. Build monthly projections 12 months ahead, showing every expected inflow (crop sales, livestock sales, government payments, off-farm income) and outflow (loan payments, input purchases, insurance premiums, taxes, family living expenses). Identify the tightest months and arrange credit lines accordingly. The goal: never have a month where obligations exceed available cash by more than your credit line capacity." },
         { type: "note", tone: "warn", text: "Never sign a loan without understanding the cash flow impact month by month. A $500,000 equipment loan at 6% for 7 years creates approximately $7,300/month payments — that is $87,600/year of cash outflow before a single seed is planted. Calculate whether your operation can absorb this payment during the worst-case revenue scenario, not the best case." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA FSA — Farm Loan Programs",
+              url: "https://www.fsa.usda.gov/about-fsa/structure-organization/farm-loan-programs",
+              note: "Direct and guaranteed loans for beginning farmers and ranchers.",
+            },
+            {
+              label: "Oklahoma State AGEC-753 — Developing an Income Statement",
+              url: "https://extension.okstate.edu/fact-sheets/print-publications/agec/developing-an-income-statement-agec-753.pdf",
+              note: "Accrual-adjusted income statement guidance per the Farm Financial Standards Council.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Which financial statement reveals when money actually moves in and out of the farm?", options: ["The balance sheet showing assets and liabilities", "The cash flow statement tracking timing of actual inflows and outflows", "The income statement showing annual profit", "The tax return filed with the IRS"], answerIndex: 1 },
           { question: "What does a current ratio above 1.5 indicate to a farm lender?", options: ["High profitability and strong yields", "Good short-term liquidity — the farm can comfortably cover its near-term obligations", "Too much land relative to production", "Low operational efficiency"], answerIndex: 1 },
@@ -155,6 +219,22 @@ export const extraCourse77: ExtraCourse = {
         { type: "code", text: "EXPORT COMPLIANCE CHECKLIST\n=============================\n\n1. FOOD SAFETY CERTIFICATION\n   [ ] GlobalG.A.P. (required for EU supermarkets)\n   [ ] PrimusGFS or SQF (required for US buyers)\n   [ ] HACCP plan documented and audited\n   [ ] Traceability system (field to shipping container)\n\n2. PHYTOSANITARY\n   [ ] Pest risk analysis for destination country\n   [ ] Pre-shipment treatment (fumigation/cold/heat)\n   [ ] Government inspection certificate\n   [ ] Phytosanitary certificate from NPPO\n\n3. RESIDUE COMPLIANCE\n   [ ] Test against destination country MRLs\n   [ ] EU: strictest globally — check each active ingredient\n   [ ] Maintain spray records with REI (re-entry intervals)\n   [ ] Buffer zones documented for drift prevention\n\n4. PACKAGING & LABELING\n   [ ] Grade standards for destination market\n   [ ] Country of origin labeling\n   [ ] Net weight in metric units\n   [ ] Lot/batch coding for traceability\n\n5. LOGISTICS\n   [ ] Cold chain maintained (reefer container)\n   [ ] Loading plan for optimal air circulation\n   [ ] Temperature monitoring devices in container\n   [ ] Insurance for transit loss/damage\n\nTimeline: Budget 3-6 months for first export.\nCost: $5,000-15,000 for initial certification.\nOngoing: $2,000-5,000/year for maintenance audits." },
         { type: "paragraph", text: "Practical entry paths for smaller producers: Join or form a producer organization (cooperative or marketing group) to aggregate volume needed for export contracts — most buyers require minimum container loads (15-20 metric tons). Start with regional premium markets before attempting intercontinental exports. Use export trading companies that handle compliance for a 5-15% margin — they absorb the certification complexity. Target diaspora markets where demand chains and cultural preferences already exist — African specialty produce in European markets, Asian vegetables in North American cities, Latin American products in US Hispanic communities." },
         { type: "note", tone: "info", text: "The fastest path to premium export revenue is obtaining GlobalG.A.P. certification — it is the de facto standard for European supermarket procurement and increasingly required by major buyers in Asia and the Middle East. The investment ($5,000-15,000 initial, $2,000-5,000/year maintenance) typically pays back within the first export season through 15-30% price premiums." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "FAO — Agribusiness and Value Chains (SADC)",
+              url: "https://openknowledge.fao.org/handle/20.500.14283/i6811en",
+              note: "How strengthening value chains improves market access for smallholders.",
+            },
+            {
+              label: "Lee et al. 2010 — Global Value Chains & Agrifood Standards (PMC)",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3411970/",
+              note: "How value-chain structure drives food safety and quality standards.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What share of the final retail price do commodity farmers typically capture?", options: ["90% or more goes to the farmer", "20-40% — meaning most margin accrues to processors and retailers", "100% — farmers set final retail prices", "About 75% because farming is highly profitable"], answerIndex: 1 },
           { question: "Why are residue limits (MRLs) a critical challenge for agricultural exporters?", options: ["MRLs are identical in every country worldwide", "MRLs differ significantly by country — EU standards are often 10-100x stricter than US or Codex standards for the same pesticide", "MRLs only apply to organic products", "Residue testing is never required for exports"], answerIndex: 1 },
@@ -183,6 +263,22 @@ export const extraCourse77: ExtraCourse = {
         { type: "code", text: "EMERGING POLICY OPPORTUNITIES\n==============================\n\nCarbon Markets:\n  Indigo Ag Carbon:     $15-20/ton for sequestration\n  Nori:                 $15-25/ton (tonne CO2 removed)\n  Bayer Carbon Program:  $6-15/acre for practices\n  Verra VCS:            $10-200/ton (voluntary market)\n  \n  Eligible practices:\n  - No-till/minimum tillage:    0.3-0.8 tC/ha/yr\n  - Cover cropping:             0.2-0.5 tC/ha/yr\n  - Rotational grazing:         0.5-1.5 tC/ha/yr\n  - Agroforestry:               2.0-8.0 tC/ha/yr\n\nWater Policy:\n  - EQIP irrigation efficiency: 50-75% cost-share\n  - Water market participation (sell surplus rights)\n  - Deficit irrigation optimization for compliance\n\nNutrient Regulation:\n  - 4R Nutrient Stewardship certification\n  - Precision variable-rate application\n  - Manure management plan compliance\n  - Buffer strips for nutrient runoff\n\nDeforestation-Free Supply Chains:\n  EU EUDR (effective Dec 2024):\n  - Proves production did not cause deforestation\n  - Affects: soy, palm oil, beef, cocoa, coffee, rubber\n  - GPS coordinates of production required\n  - Creates premium for compliant exporters" },
         { type: "paragraph", text: "Position your farm for optionality: diversified market channels reduce exposure to any single policy shock (a tariff change hurts commodity exporters but not direct-market farmers). Documented sustainability practices qualify you for emerging incentive programs before they become competitive. Financial reserves buy time to adapt rather than being forced to liquidate assets at distressed prices. The farms that survive policy volatility are built for it deliberately — they do not wait for the next Farm Bill to start planning." },
         { type: "note", tone: "info", text: "The most profitable government programs for most farmers are conservation cost-shares (EQIP, CSP), not commodity safety net payments. EQIP covers 50-75% of costs for practices you probably want to adopt anyway (cover crops, no-till, waterways). Apply annually — the application window is typically October-November, and under-application means money goes unclaimed." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "USDA ERS — Farm & Commodity Policy",
+              url: "https://www.ers.usda.gov/topics/farm-economy/farm-commodity-policy",
+              note: "Overview of commodity programs and farm bill provisions (shared with Course 37).",
+            },
+            {
+              label: "USDA ERS — Title I Crop Commodity Program Provisions",
+              url: "https://www.ers.usda.gov/topics/farm-economy/farm-commodity-policy/title-i-crop-commodity-program-provisions",
+              note: "How ARC/PLC payments work — essential for subsidy-aware positioning.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why should farmers track emerging policy trends like carbon payment schemes early rather than waiting?", options: ["Policies never change so early tracking is unnecessary", "Early movers capture compliance premiums and program payments while late movers face penalties and miss opportunities", "Tracking policies is required by law for all farmers", "Subsidy programs always decline over time"], answerIndex: 1 },
           { question: "What gives farms the most resilience against policy shocks and market volatility?", options: ["Single-crop focus for maximum efficiency", "Diversified market channels, documented sustainability practices, and financial reserves", "Ignoring government regulations entirely", "Taking on maximum debt to expand quickly"], answerIndex: 1 },

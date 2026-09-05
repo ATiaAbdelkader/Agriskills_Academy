@@ -42,6 +42,22 @@ export const extraCourse78: ExtraCourse = {
         { type: "code", text: "SENSOR SELECTION GUIDE\n=======================\n\nSensor Type   | Bands | Resolution | Key Indices     | Cost    | Use Case\n--------------|-------|------------|-----------------|---------|------------------\nRGB Camera    | 3     | 12-45 MP   | Visual only     | $200-2K | Stand counts,\n              |       |            |                 |         | weed mapping,\n              |       |            |                 |         | general scouting\n\nMultispectral | 4-10  | 1-5 MP/band| NDVI, NDRE,     | $5-15K  | Nutrient status,\n              |       |            | SAVI, GNDVI,    |         | stress detection,\n              |       |            | chlorophyll     |         | crop vigor\n\nThermal (LWIR)| 1     | 640x512    | Canopy temp,    | $3-10K  | Water stress,\n              |       |            | CWSI            |         | irrigation issues,\n              |       |            |                 |         | frost detection\n\nLiDAR         | 1     | 100K+ pts  | CHM, canopy     | $10-30K | Plant height,\n              |       | per second | volume, terrain |         | biomass, drainage\n\nHyperspectral | 100-  | 1-5 MP     | Narrow-band     | $20-100K| Disease ID,\n              | 300   |            | analysis,       |         | nutrient specific,\n              |       |            | biochemical     |         | research\n\nRecommendation for most farms:\n  Start: RGB ($500) -> DroneDeploy/PIX4D analysis\n  Add: Multispectral ($8K) -> NDVI/NDRE stress maps\n  Later: Thermal ($5K) -> Irrigation optimization\n  Research: Hyperspectral only if scale justifies" },
         { type: "paragraph", text: "Spraying drones are agriculture's fastest-growing drone application. The DJI Agras T40 carries 40 liters of liquid, sprays with GPS-RTK precision to 2-3 cm accuracy, and covers 10-40 acres per hour depending on crop and application rate. AI-guided spraying uses computer vision to identify individual weeds and apply herbicide only where needed — reducing pesticide use 30-80% compared to blanket broadcast application. This precision saves $15-40 per acre in chemical costs while reducing environmental impact and resistance development." },
         { type: "note", tone: "info", text: "Open-Source Tools: OpenDroneMap (free photogrammetry for orthomosaics), QGIS (free GIS analysis), Raster Vision (deep learning for aerial imagery), and GRASS GIS (advanced spatial analysis) provide a complete open-source drone data analysis pipeline at zero software cost." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "UAV Coach — Multispectral Drones: Cameras, Uses & Top Models",
+              url: "https://uavcoach.com/multispectral-drone/",
+              note: "How to choose drone + camera for agriculture, mapping and monitoring.",
+            },
+            {
+              label: "DroneFly — RGB vs Multispectral vs LiDAR for Farming Drones",
+              url: "https://www.dronefly.com/blogs/tech-breakdown/rgb-multispectral-and-lidar-for-farming-drones",
+              note: "Side-by-side comparison of the three main agricultural sensor payloads.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Which drone type is best for mapping large agricultural areas of 500+ acres?", options: ["Multi-rotor quadcopter (15-30 min flight time)", "Fixed-wing drone (45-90 min, covers 200-800 acres per flight)", "Toy-grade hobby drone", "Helicopter with manual pilot control"], answerIndex: 1 },
           { question: "How much can AI-guided selective drone spraying reduce pesticide use compared to blanket application?", options: ["1-5% savings — negligible impact", "10-15% — modest improvement", "30-80% — transformative reduction in chemical costs", "No reduction possible with drone technology"], answerIndex: 2 },
@@ -70,6 +86,22 @@ export const extraCourse78: ExtraCourse = {
         { type: "paragraph", text: "Fleet management software (Kittyhawk, DroneUp Enterprise, Pix4Dfields) is essential once you operate 3+ drones. These platforms centralize: flight log recording for regulatory compliance, battery cycle tracking and health monitoring, maintenance scheduling with automatic alerts, airspace restriction checking (LAANC authorization near airports takes minutes via app), insurance verification, and pilot currency tracking. The software transforms fleet operations from ad-hoc flying into a managed, auditable, and scalable business." },
         { type: "code", text: "MISSION PLANNING WORKFLOW\n==========================\n\nPre-Flight (Day Before):\n  1. Check weather forecast (wind <25 km/h, no rain)\n  2. Verify airspace (LAANC or manual authorization)\n  3. Load flight plan into controller/tablet\n  4. Charge all batteries to 100%\n  5. Download recent satellite basemap for context\n\nFlight Day:\n  6. Arrive at launch point 30 min before target window\n  7. Run pre-flight checklist (propellers, sensors, GPS)\n  8. Calibrate compass and IMU if needed\n  9. Launch autonomous mission\n  10. Monitor telemetry — abort if anomalies detected\n  11. Swap batteries and relaunch as needed\n  12. Download raw data to laptop in field\n\nPost-Flight:\n  13. Transfer images to processing workstation\n  14. Process orthomosaic (OpenDroneMap or Pix4D)\n  15. Generate vegetation index maps (NDVI, NDRE)\n  16. Compare to previous flight (time-series)\n  17. Flag anomalies for ground-truth scouting\n  18. Export prescription maps for VRA equipment\n\nTarget turnaround: 24-48 hours from flight to\nactionable maps delivered to agronomist." },
         { type: "note", tone: "warn", text: "Never fly fleet-wide firmware updates on mission days. Stage updates to one aircraft first, verify stability for 2-3 flights, then roll out to remaining fleet. A firmware bug that grounds your entire fleet during spraying season can cost $10,000-50,000 in lost application windows." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Unmanned Systems Technology — Drone Fleet Management Software",
+              url: "https://www.unmannedsystemstechnology.com/expo/drone-fleet-management/",
+              note: "Platforms that coordinate aircraft, batteries, missions, maintenance and compliance.",
+            },
+            {
+              label: "Dronecloud — BVLOS Drone Operations Platform (UTM)",
+              url: "https://dronecloud.io/",
+              note: "UTM and flight management for scaling beyond visual line of sight operations.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What image overlap percentage is recommended for high-quality drone mapping orthomosaics?", options: ["20-30% — minimal overlap saves time", "50-60% — moderate overlap", "70-80% front, 60-70% side — ensures reliable stitch quality", "100% — maximum overlap always needed"], answerIndex: 2 },
           { question: "What does BVLOS (Beyond Visual Line of Sight) require in most countries?", options: ["No special authorization anywhere", "Special waivers from aviation authorities, Remote ID broadcast, and enhanced safety protocols", "Just a smartphone app notification", "Only favorable weather conditions"], answerIndex: 1 },
@@ -97,6 +129,22 @@ export const extraCourse78: ExtraCourse = {
         { type: "paragraph", text: "AI analysis of drone imagery has reached commercial maturity for several agricultural applications. Plant counting algorithms identify individual seedlings with 95-99% accuracy, enabling automated stand counts that replace hours of manual counting. Weed detection models differentiate crop from weed species at 85-95% accuracy, generating spot-spray prescription maps that reduce herbicide use 30-70%. Disease detection identifies specific pathogen symptoms (late blight,Septoria, rust) from aerial imagery at 80-92% accuracy, enabling targeted fungicide application before visual symptoms spread across the field." },
         { type: "paragraph", text: "Prescription maps are the tangible output that directly affects farm economics. AI-generated maps tell variable-rate application (VRA) equipment exactly what to do at every GPS location: spray more herbicide where weeds are dense, reduce nitrogen where satellite imagery shows adequate levels, increase seeding rate in high-potential soil zones, or apply fungicide only in detected disease hotspots. Integration with John Deere Operations Center, CNH PLM, AGCO Fuse, and Climate FieldView enables direct machine-to-machine prescription transfer." },
         { type: "note", tone: "info", text: "Time-series analysis multiplies the value of every drone flight. Flying the same fields weekly during the growing season creates historical baselines that improve AI accuracy each year. After 3-5 seasons, your AI models know your specific field patterns — distinguishing normal low spots from emerging problems with far greater precision than year-one models." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Bouguettaya et al. 2022 — Deep Learning Crop Classification from UAV Images (PMC)",
+              url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8898032/",
+              note: "430-citation review of DL models for crop classification and monitoring.",
+            },
+            {
+              label: "Ramalingam et al. 2024 — YOLO Object Detection in UAV Crop Images",
+              url: "https://www.agroengineering.org/jae/article/view/1641",
+              note: "YOLOv4 bean-plant counting at 84.8% AP — a concrete AI crop-scouting example.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What resolution can drone orthomosaics achieve compared to satellite imagery?", options: ["1-3 meters per pixel — similar to satellite", "1-3 centimeters per pixel — 10-100x more detailed than satellite", "1-3 millimeters per pixel — microscopic detail", "Resolution depends only on the software used"], answerIndex: 1 },
           { question: "What are prescription maps and how do they create value?", options: ["Maps showing property boundaries for legal purposes", "AI-generated variable-rate application maps that tell sprayers/planters exactly what to do at every GPS location in the field", "Weather maps for flight planning", "Marketing maps for selling produce"], answerIndex: 1 },
@@ -125,6 +173,22 @@ export const extraCourse78: ExtraCourse = {
         { type: "paragraph", text: "A production-grade multispectral workflow requires consistency: fly at the same time of day (10 AM-2 PM for consistent illumination), use ground control points (GCPs) for georeferencing accuracy, calibrate with a reflectance panel before each flight, and maintain consistent altitude and overlap settings. Processing with OpenDroneMap (free) or Pix4D ($300/year) generates georeferenced index maps. Ground-truth 5-10% of flagged anomalies by physical scouting to validate AI detections. Export prescription maps as shapefiles for VRA equipment integration." },
         { type: "code", text: "FIELD SCOUTING PRIORITY MAP\n============================\n\nAfter processing NDVI/NDRE maps, prioritize scouting:\n\nPriority 1 (URGENT — scout within 24 hours):\n  NDVI drops >0.2 below field average\n  = Possible disease outbreak, severe pest damage,\n    or acute water stress\n  Action: Scout, diagnose, treat immediately\n\nPriority 2 (HIGH — scout within 3-5 days):\n  NDVI 0.1-0.2 below field average in patches\n  = Developing stress, nutrient deficiency,\n    or emerging weed pressure\n  Action: Scout, determine cause, plan treatment\n\nPriority 3 (MODERATE — monitor at next flight):\n  NDVI 0.05-0.1 below average\n  = Mild stress, early indicator\n  Action: Note location, monitor progression\n\nPriority 4 (INFORMATIONAL — record for trends):\n  Consistent low-NDVI zones across multiple flights\n  = Persistent soil issue, compaction, drainage problem\n  Action: Long-term soil management plan\n\nGround-truth verification:\n  Always scout flagged areas in person before treatment.\n  False positives from drones: 5-15% (shadows, terrain,\n  soil color, different crop varieties, wet spots).\n  Ground truth prevents wasting money treating non-issues." },
         { type: "note", tone: "info", text: "NDVI interpretation must account for growth stage — an NDVI of 0.5 is excellent for early vegetative corn but indicates stress at peak vegetative stage. Always compare current readings to the same growth stage in previous years, not to arbitrary fixed thresholds. Build field-specific baselines after 2-3 seasons for reliable interpretation." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "NASA Earth Observatory — Measuring Vegetation (NDVI)",
+              url: "https://science.nasa.gov/earth/earth-observatory/measuring-vegetation-ndvi-evi/",
+              note: "How NDVI works and what it measures (shared with Course 36).",
+            },
+            {
+              label: "PIX4Dfields — How to Generate a Vegetation Index",
+              url: "https://support.pix4d.com/hc/en-us/articles/360000891623",
+              note: "Practical workflow for computing NDVI and custom indices from multispectral flights.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What does an NDVI value near 0.9 indicate about crop condition?", options: ["Bare soil with no vegetation present", "Dense, healthy, actively photosynthesizing canopy", "Dead or severely stressed vegetation", "Standing water in the field"], answerIndex: 1 },
           { question: "Why is NDRE preferred over NDVI for late-season nitrogen assessment in dense crops like corn?", options: ["NDRE is cheaper to calculate than NDVI", "The red-edge band penetrates dense canopy better and does not saturate like NDVI does at high biomass levels", "NDRE works only at night when NDVI does not", "NDRE requires no multispectral camera"], answerIndex: 1 },
@@ -153,6 +217,22 @@ export const extraCourse78: ExtraCourse = {
         { type: "code", text: "FLEET MAINTENANCE SCHEDULE\n===========================\n\nEVERY FLIGHT:\n  [ ] Propeller inspection (chips, cracks, balance)\n  [ ] Battery voltage check (cells within 0.1V)\n  [ ] GPS satellite lock (12+ satellites minimum)\n  [ ] Compass calibration check (if moved location)\n  [ ] Camera/sensor lens cleaning\n  [ ] Pre-flight checklist completion log\n\nWEEKLY (during active season):\n  [ ] Gimbal calibration\n  [ ] Firmware check (do NOT update mid-season)\n  [ ] Battery capacity test (full charge/discharge)\n  [ ] Storage battery condition check\n  [ ] Flight log review for anomalies\n\nMONTHLY:\n  [ ] Motor bearing inspection\n  [ ] Arm joint tightness\n  [ ] Wiring harness visual inspection\n  [ ] Antenna condition\n  [ ] Controller battery health\n  [ ] Calibration panel reflectance check\n\nQUARTERLY:\n  [ ] Full airframe inspection\n  [ ] Software platform updates\n  [ ] Pilot proficiency check\n  [ ] Safety equipment audit\n  [ ] Insurance verification\n\nANNUALLY:\n  [ ] Professional service center inspection\n  [ ] Propeller replacement (preventive)\n  [ ] Battery fleet retirement assessment\n  [ ] Regulatory certificate renewal\n  [ ] Training update for new regulations" },
         { type: "paragraph", text: "Safety programs are regulatory requirements in most jurisdictions and non-negotiable for commercial operations. Required elements include: written Standard Operating Procedures (SOPs) manual, pre-flight risk assessment checklist (weather, airspace, terrain, proximity to people/livestock), incident and accident reporting procedures, pilot training records with currency verification, insurance coverage verified for each operation type, and emergency response plan (crash response, fire protocol, first aid). Agricultural drones operating near livestock require additional animal welfare distance rules — typically 50-100m minimum altitude over animals, with no spraying directly over animals or water sources." },
         { type: "note", tone: "warn", text: "LiPo battery fires are the #1 safety risk in drone fleet operations. A punctured, overcharged, or damaged LiPo can undergo thermal runaway — burning at 600C+ with toxic fumes. Always charge in fireproof bags, never leave charging unattended, retire damaged batteries immediately, and keep a Class D fire extinguisher or sand bucket in the charging area. One battery fire can destroy an entire fleet and hangar." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "FAA — Lithium Battery Resources",
+              url: "https://www.faa.gov/hazmat/resources/lithium_batteries",
+              note: "Regulatory and safety guidance for transporting, storing and charging drone batteries.",
+            },
+            {
+              label: "AMA Flight School — LiPo Battery Basics",
+              url: "https://www.amaflightschool.org/getstarted/lipo-battery-basics",
+              note: "Safe charging, storage and handling rules for lithium-polymer packs.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How should LiPo drone batteries be stored long-term between missions?", options: ["Fully charged at 100% to maintain peak capacity", "At 50-60% charge in cool, fireproof storage conditions", "Fully drained to prevent any electrical risk", "In direct sunlight to keep them warm and ready"], answerIndex: 1 },
           { question: "When should fleet firmware updates be deployed during the active agricultural season?", options: ["All drones simultaneously on the morning of mission day", "Staged gradually to one aircraft first, verified stable, then rolled out — never on critical flight days", "Never update firmware — it voids warranties", "Only during active flights to test in real conditions"], answerIndex: 1 },
@@ -181,6 +261,22 @@ export const extraCourse78: ExtraCourse = {
         { type: "paragraph", text: "Scaling from one drone to a fleet changes the job fundamentally. Standard Operating Procedures (SOPs) must be written so any certified pilot can execute missions consistently — the operation cannot depend on one expert. Standardize hardware within fleets to simplify spare parts inventory and cross-pilot training. Schedule missions around weather windows systematically using 10-day forecast planning rather than opportunistic flying. Centralize data processing so imagery is comparable across pilots, dates, and fields. And establish clear chain-of-command for go/no-go decisions when conditions are marginal." },
         { type: "code", text: "FLEET OPERATIONS SCALING FRAMEWORK\n====================================\n\n1-2 DRONES (Startup Phase):\n  Owner-operator manages everything\n  1 pilot, 1 tablet controller\n  Manual flight log spreadsheet\n  Standard consumer/business insurance\n  Annual revenue potential: $15,000-40,000\n  Break-even: 100-200 flight hours/year\n\n3-5 DRONES (Growth Phase):\n  2-3 certified pilots needed\n  Fleet management software essential\n  Written SOPs for all mission types\n  Dedicated maintenance schedule\n  Commercial liability insurance required\n  Annual revenue: $50,000-150,000\n  Key hire: operations manager\n\n6-10 DRONES (Scale Phase):\n  4-6 pilots with shift scheduling\n  Enterprise fleet management platform\n  In-house maintenance technician\n  Quality management system (ISO-like)\n  Dedicated data processing team\n  Annual revenue: $200,000-500,000\n  Geographic service radius: 100+ miles\n\n10+ DRONES (Enterprise Phase):\n  Regional operation with multiple bases\n  Dispatch and logistics coordination\n  Regulatory affairs specialist\n  R&D for new applications\n  Training academy for new pilots\n  Annual revenue: $500,000-2,000,000+\n\nFinancial model (5-drone fleet, spraying service):\n  Revenue: 5 drones x 30 ac/day x 120 days x $12/ac\n         = $216,000/year\n  Costs:\n    Drones (depreciation): $25,000/yr\n    Batteries (consumable): $12,000/yr\n    Chemicals (pass-through): included in price\n    Pilot labor (2 x $45K): $90,000/yr\n    Insurance + training:   $15,000/yr\n    Software + admin:       $8,000/yr\n  TOTAL COSTS:             $150,000/yr\n  NET PROFIT:              $66,000/yr\n  ROI on equipment:        ~90%" },
         { type: "note", tone: "info", text: "The most valuable regulatory investment for agricultural drone operators is obtaining the spraying/chemical application certification specific to your state or country. This certification unlocks the highest-value service — precision chemical application at $10-20/acre — versus basic mapping/scouting at $3-8/acre. The additional training typically takes 1-2 weeks and pays for itself within the first spraying season." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "FAA — Small UAS Regulations (Part 107)",
+              url: "https://www.faa.gov/newsroom/small-unmanned-aircraft-systems-uas-regulations-part-107",
+              note: "The core rulebook for commercial drone operations, including agriculture.",
+            },
+            {
+              label: "Univ. of Maryland Extension — Guide to FAA Part 107 Certification",
+              url: "https://extension.umd.edu/resource/guide-faa-part-107-certification-and-drone-registration-fs-2026-0803",
+              note: "Practical walkthrough of remote pilot certification and registration for ag operators.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What extra approval does beyond-visual-line-of-sight (BVLOS) flying require in most countries?", options: ["No special approval anywhere in the world", "Special waivers or Specific Operations Authorization from aviation authorities, plus Remote ID broadcast", "Just a smartphone app notification to air traffic control", "Only good weather and no other aircraft nearby"], answerIndex: 1 },
           { question: "Why is it important to standardize hardware across a drone fleet?", options: ["Variety in equipment looks more professional to clients", "Standardization simplifies spare parts management, pilot training, and ensures consistent data collection quality", "It is legally mandated in all countries", "Older drone models become illegal to operate"], answerIndex: 1 },

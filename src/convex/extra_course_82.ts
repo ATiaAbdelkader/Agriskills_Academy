@@ -40,6 +40,22 @@ export const extraCourse82: ExtraCourse = {
         { type: "code", text: "Sampling Protocol:\n\nZONING THE FIELD:\n  Identify 2-5 management zones per field based on:\n    - Soil type changes (check county soil survey)\n    - Yield map patterns (3+ years of data ideal)\n    - Visible differences (color, drainage, slope)\n    - History (manure piles, old buildings, orchards)\n\n  Each zone: sample separately, label clearly.\n\nCORE COLLECTION:\n  Depth: 0-15 cm (0-6 inches) for standard tests\n         15-30 cm for nitrate-N (deep sampling)\n         0-8 cm for pH in no-till (acid surface)\n\n  Number of cores per zone: 15-25 random points\n  Pattern: zigzag across zone, avoid regular grid\n  Tools: soil probe or auger (not a spade)\n  Container: clean PLASTIC bucket (not metal)\n\n  AVOID:\n    - Old fence lines and hedgerows\n    - Manure piles and composting areas\n    - Gateways and feeding areas\n    - Headlands where sprayers turn\n    - Within 5m of field edges\n    - Recently limed or fertilized spots\n    - Waterlogged or eroded areas\n    - Under power lines (ash contamination)" },
         { type: "paragraph", text: "Timing matters: sample at the same time of year consistently. Fall samples (post-harvest) are best for P, K, Mg, and lime planning because these are relatively stable. Spring samples before planting are best for nitrogen because nitrate-N fluctuates seasonally. Never sample within 6 weeks of fertilization, liming, or manure application — these create hot spots that misrepresent the whole zone." },
         { type: "paragraph", text: "Sample Handling: Air-dry the composite sample on clean newspaper for 24-48 hours (do not oven-dry or microwave). Break clumps, remove roots and stones, mix thoroughly, and send 500g to the lab in a labeled bag with GPS coordinates, previous crop, planned crop, and any unusual observations. Keep a duplicate sample in a sealed bag for your records. Store sampling tools in a clean bag between zones to avoid cross-contamination." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "NC State — Soil Sampling Strategies for Site-Specific Management",
+              url: "https://content.ces.ncsu.edu/soil-sampling-strategies-for-site-specific-field-management",
+              note: "Grid vs zone sampling and core counts for reliable results.",
+            },
+            {
+              label: "Nebraska G1740 — Guidelines for Soil Sampling",
+              url: "https://extensionpubs.unl.edu/publication/g1740/na/pdf/view",
+              note: "Field-tested procedures for representative composite samples.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How many cores should a composite sample include?", options: ["1-2", "15-25", "100+", "None - one big shovel-full"], answerIndex: 1 },
           { question: "Why avoid metal buckets when sampling?", options: ["They rust", "Metal contaminates micronutrient tests, especially zinc", "Too heavy", "Soil sticks to them"], answerIndex: 1 },
@@ -66,6 +82,22 @@ export const extraCourse82: ExtraCourse = {
         { type: "code", text: "Soil Test Interpretation Guide:\n\npH (water extraction):\n  < 5.0    Severely acidic - aluminum/manganese toxicity\n  5.0-5.5  Strongly acidic - P locked up, lime needed\n  5.5-6.0  Moderately acidic - most crops need lime\n  6.0-6.5  Slightly acidic - IDEAL for most crops\n  6.5-7.0  Neutral - optimal range\n  7.0-7.5  Slightly alkaline - Fe/Mn/Zn deficiency risk\n  > 7.5    Strongly alkaline - severe micronutrient lockout\n\nCEC (Cation Exchange Capacity):\n  < 5 meq/100g  Sandy soil - low nutrient holding capacity\n    -> Split applications, frequent small doses\n    -> Prone to leaching losses\n  5-15 meq/100g Loam - moderate capacity\n    -> Standard management, balanced approach\n  15-25 meq/100g Clay loam - high capacity\n    -> Can build reserves, fewer applications needed\n  > 25 meq/100g Heavy clay - very high capacity\n    -> Slow response to amendments, build slowly\n\nOrganic Matter (OM):\n  < 2%  Low - poor structure, low water holding, needs building\n  2-3% Moderate - typical for annual cropping\n  3-5% Good - fertile, good structure\n  > 5%  High - excellent fertility, good water holding\n\nP and K Sufficiency Ranges (Mehlich-3):\n  Phosphorus: < 20 ppm Low | 20-40 Optimal | > 40 High\n  Potassium:  < 120 ppm Low | 120-200 Optimal | > 200 High\n\n  NOTE: These ranges vary by test method and region.\n  Always use YOUR lab's sufficiency ranges." },
         { type: "paragraph", text: "Critical: Extraction method matters. Olsen P (sodium bicarbonate) is for alkaline soils (pH > 7.0). Bray-P (acid ammonium fluoride) is for acidic soils (pH < 7.0). Mehlich-3 is a universal method used widely. A value of 30 ppm Olsen P is very different from 30 ppm Bray-P. Never compare numbers across methods — always reference your lab's own calibration curves." },
         { type: "paragraph", text: "Red flags that override fertilizer math: (1) pH below 5.5 — lime first, fertilize second. Phosphorus added to very acidic soil is locked up by aluminum and iron within days. (2) Very high P with low yield signals an availability problem (compaction, waterlogging, cold soils, root disease) rather than a supply problem — more fertilizer will not fix a root problem. (3) CEC above 30 meq/100g with low base saturation — indicates high acidity adsorbed on clay, requiring massive lime amounts. (4) Extremely high K relative to Mg (> 2:1 ratio) — induced Mg deficiency even when soil Mg tests adequate." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Ohio State — Interpreting a Soil Test Report",
+              url: "https://cfaes.osu.edu/fact-sheet/interpreting-soil-test-report",
+              note: "Reading pH, P and K levels and the lime/fertilizer recommendations.",
+            },
+            {
+              label: "Missouri G9077 — Understanding Your Soil Test Report",
+              url: "https://extension.missouri.edu/publications/g9077",
+              note: "Practical guide to soil test chemistry for agronomic decisions.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What does low CEC tell you?", options: ["The lab made an error", "Sandy soil with low nutrient-holding capacity, needing split applications", "High organic matter", "Excess calcium"], answerIndex: 1 },
           { question: "At what pH does aluminum toxicity become a concern?", options: ["Below 8.0", "Around neutral 7.0", "Below approximately 5.5", "pH never affects toxicity"], answerIndex: 2 },
@@ -92,6 +124,22 @@ export const extraCourse82: ExtraCourse = {
         { type: "code", text: "Nutrient Removal per Tonne of Harvested Product:\n\nCrop              | N (kg) | P2O5 (kg) | K2O (kg) | CaO (kg) | MgO (kg)\n------------------|--------|-----------|----------|----------|----------\nWheat grain        | 20-28  | 8-12      | 5-7      | 1-2      | 2-3\nMaize grain        | 15-18  | 6-8       | 4-5      | 0.5-1    | 2-3\nBarley grain       | 18-22  | 7-10      | 4-6      | 1-2      | 2-3\nRice grain         | 18-24  | 8-11      | 3-5      | 0.5-1    | 2-4\nSoybean grain      | 55-65  | 10-14     | 15-20    | 4-6      | 5-7\nCanola seed        | 35-45  | 15-20     | 10-15    | 3-5      | 4-6\nPotato tubers      | 2-4    | 1-2       | 3-5      | 0.5-1    | 0.5-1\nTomato fruit       | 2-3    | 0.5-1     | 3-4      | 0.5-1    | 0.5-1\nAlfalfa hay (1st cut)| 20-25 | 4-6      | 18-25    | 15-20    | 4-6\nGrass silage       | 18-22  | 5-8       | 18-25    | 5-8      | 3-5\nCorn silage        | 8-12   | 3-5       | 8-12     | 3-5      | 2-3\n\nKey insight: Silage and hay crops remove 3-5x more\nK than grain crops because the whole plant leaves.\nGrazing returns ~60-80% of K to soil via manure." },
         { type: "paragraph", text: "Demand is not linear through the season. Cereals take most nitrogen during the 4-week window from stem extension through flowering — applying all N at planting means much of it sits unused in the soil during early growth, then runs out during the critical grain-fill period. Potatoes peak potassium demand during tuber bulking (weeks 8-14 after planting). Correct timing matches the uptake curve." },
         { type: "paragraph", text: "The Fertilizer Budget Equation: Target yield x removal rate = total crop demand. Subtract: (1) Soil supply (from test: low/optimal/high maps to roughly 30/50/70% of crop demand). (2) Credit from previous legume crop (alfalfa: 100-150 kg N/ha, soybean: 30-50 kg N/ha). (3) Credit from manure application (see manure analysis). (4) Credit from irrigation water (some wells carry 10-40 mg/L NO3-N). (5) Atmospheric deposition (10-20 kg N/ha/year in humid regions). Result = fertilizer requirement. Efficiency factor: assume 50-70% of applied N is available to the crop (losses from leaching, denitrification, volatilization)." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "NC State — Nutrient Removal by Crops in North Carolina",
+              url: "https://content.ces.ncsu.edu/nutrient-removal-by-crops-in-north-carolina",
+              note: "Removal = yield × nutrient concentration; tables for major crops.",
+            },
+            {
+              label: "Iowa State — Remove the Stover, Replace the Nutrients",
+              url: "https://crops.extension.iastate.edu/post/remove-stover-replace-nutrients",
+              note: "How harvesting stover changes P and K removal budgets.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why do silage crops remove more potassium than grain crops?", options: ["They grow taller", "Whole-plant removal takes K stored in stalks and leaves", "Potassium floats in silage", "They do not remove more"], answerIndex: 1 },
           { question: "What is the correct planning sequence?", options: ["Buy cheap fertilizer first", "Target yield x removal minus soil supply minus credits equals fertilizer need", "Apply maximum allowed by law", "Copy the neighbor's rate"], answerIndex: 1 },
@@ -119,6 +167,22 @@ export const extraCourse82: ExtraCourse = {
         { type: "paragraph", text: "Urea Volatilization: Surface-applied urea loses 15-40% of its nitrogen as ammonia gas within 3-7 days unless incorporated by tillage, irrigation, or rainfall (> 8 mm within 3 days). Urease inhibitor (NBPT/Agrotain) reduces losses by 50-70% and costs $15-25/tonne of urea — a good investment on surfaces where incorporation is impractical (no-till, cover crops, pasture). Incorporation within 24 hours virtually eliminates losses." },
         { type: "paragraph", text: "Placement Strategy Comparison: Broadcasting is fastest (broadacre spreader, 10-20 hectares/hour) but leaves nutrients at the surface where P becomes fixed by soil particles and N is vulnerable to volatilization. Banding (2-5 cm deep, 5-10 cm from seed) concentrates nutrients near roots and improves P efficiency by 20-30% in cold soils. Starter fertilizer (2x2 placement — 5 cm beside, 5 cm below seed) accelerates early growth, especially in cold spring soils where P diffusion is slow. Deep banding (15-20 cm) places K and P in the root zone for perennial crops." },
         { type: "paragraph", text: "The 4R Framework (Right Source, Right Rate, Right Time, Right Place) is the industry standard: (1) Right Source — match product to soil chemistry and crop needs. (2) Right Rate — based on soil test and removal, not habit. (3) Right Time — split nitrogen applications on sandy/irrigated soils; apply P and K based on buildup/maintenance targets. (4) Right Place — band for P, broadcast for K and lime, inject for liquid N. Lime needs 3-6 months to react — apply well ahead of pH-sensitive crops." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "NC State — 4R Nutrient Stewardship in Vegetable Production",
+              url: "https://content.ces.ncsu.edu/4r-nutrient-stewardship-in-vegetable-production-advanced-applications-and-integration",
+              note: "Right source, rate, time and place for fertilizer decisions.",
+            },
+            {
+              label: "UMN — Split-Applying Nitrogen for Corn: Three Keys",
+              url: "https://blog-crop-news.extension.umn.edu/2023/03/split-applying-nitrogen-for-corn-three.html",
+              note: "When to sidedress N (V4–V8) and why timing beats one big dose.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why must surface urea be incorporated quickly?", options: ["Birds eat it", "It volatilizes as ammonia gas, losing 15-40% within days", "It stains the soil", "It dissolves too slowly"], answerIndex: 1 },
           { question: "What does banded phosphorus improve?", options: ["Nothing", "Early-season P uptake efficiency by 20-30%, especially in cold soils", "Weed control", "Water retention"], answerIndex: 1 },
@@ -146,6 +210,22 @@ export const extraCourse82: ExtraCourse = {
         { type: "paragraph", text: "Organic Matter Management: Organic matter (OM) is your slow-release nutrient bank and water-holding buffer. Each 1% OM in the top 15 cm holds approximately 170,000 liters of water per hectare. OM decomposition releases 20-30 kg N, 2-3 kg P, and 10-20 kg K per hectare per year for each 1% OM content. Increasing OM by 1% over 5-10 years through cover crops, reduced tillage, and manure application transforms soil fertility economics." },
         { type: "paragraph", text: "Track organic matter over years using consistent sampling. Rising OM validates cover crops and reduced tillage; falling OM means the program mines the soil. Re-test every 3-4 years on the same zones to confirm the plan is moving numbers in the intended direction. Build a simple spreadsheet tracking: OM%, pH, P, K, and Mg by zone over time. A 20-year dataset is worth more than any single test because it reveals trends and validates decisions." },
         { type: "paragraph", text: "Economic Close-Out: Fertilizer is typically 20-40% of variable cost in annual cropping. The biggest savings come from not applying what the soil already supplies — which is exactly what good sampling reveals. Over-fertilization wastes money today and creates regulation problems tomorrow (nitrate drinking water limits of 10 mg/L NO3-N, P runoff rules under TMDL programs). A well-designed fertility program typically reduces fertilizer costs by 15-30% while maintaining or improving yields." },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "MSU — Understanding the MSU Soil Test Report (E0015)",
+              url: "https://www.canr.msu.edu/resources/understanding_the_msu_soil_test_report_e0015",
+              note: "Interpreting very-low-to-very-high P and K ranges for field crops.",
+            },
+            {
+              label: "Iowa State — Update to P, K and Lime Recommendations",
+              url: "https://crops.extension.iastate.edu/cropnews/2013/09/update-iowa-phosphorus-potassium-and-lime-recommendations",
+              note: "How soil-test interpretations and application guidelines are revised.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How often should management zones be re-tested?", options: ["Monthly", "Every 3-4 years, using the same zones and timing", "Never again", "Only after crop failure"], answerIndex: 1 },
           { question: "What is the biggest economic win in fertility management?", options: ["Buying in bulk only", "Not applying nutrients the soil already supplies", "Always using organic products", "Skipping lime"], answerIndex: 1 },
@@ -174,6 +254,22 @@ export const extraCourse82: ExtraCourse = {
         { type: "paragraph", text: "Loss pathways that waste money and harm water: (1) Nitrogen volatilization — surface-applied manure loses 20-40% of ammonia in 48 hours on warm days; incorporate within 24 hours or inject. (2) Nitrate leaching — fall-applied manure on sandy soil moves below the root zone with winter rains, threatening the 10 mg/L NO3-N drinking water standard. (3) Phosphorus runoff — P attaches to soil particles, so erosion control is P control; never apply manure to frozen or snow-covered ground. (4) Denitrification — waterlogged soils convert nitrate to inert N2 gas. Each pathway is a check you are writing to the environment instead of your crop." },
         { type: "paragraph", text: "Regulatory reality: many regions require a written Nutrient Management Plan (NMP) once livestock density passes thresholds (for example, US CAFO rules or EU Nitrates Directive zones with 170 kg N/ha/year limits). An NMP documents: soil tests, manure analyses, application rates and timing per field, buffer distances from waterways and wells, and records of every application. Even where not mandatory, an NMP is the difference between defensible decisions and guesswork when a neighbor, regulator, or auditor asks what you applied and why." },
         { type: "code", text: "Environmental Stewardship Checklist:\n\n[ ] Whole-farm budget: imports vs exports balanced\n[ ] Manure analyzed before every application season\n[ ] Application timed to crop demand, not storage level\n[ ] Incorporation within 24 hours (or injection)\n[ ] No applications on frozen, snow-covered, or\n    saturated ground\n[ ] P-based limits respected (never exceed crop P need)\n[ ] Buffers: 10-30 m from waterways and wells\n[ ] 3-6 m vegetated filter strips on field edges\n[ ] Erosion control: cover crops, residue, contours\n[ ] Records: date, field, rate, analysis, weather for\n    every application\n[ ] Spreader calibrated before the season starts\n[ ] Storage inspected for leaks and overflow risk" },
+        {
+          type: "resources",
+          title: "Go deeper",
+          items: [
+            {
+              label: "Penn State — Nutrient Management Planning: An Overview",
+              url: "https://extension.psu.edu/nutrient-management-planning-an-overview/",
+              note: "Allocating manure nutrients to maximize value while protecting water.",
+            },
+            {
+              label: "MSU — Comprehensive Nutrient Management Plans (CNMP)",
+              url: "https://www.canr.msu.edu/resources/comprehensive_nutrient_management_plans_cnmp",
+              note: "Whole-farm planning tool linking animals, manure and crops.",
+            },
+          ],
+        },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why must manure be laboratory-analyzed before application?", options: ["Labs need the business", "Nutrient content varies widely with species, bedding, and storage - guessing wastes money or pollutes", "It is legally required everywhere", "Manure never changes"], answerIndex: 1 },
           { question: "What share of manure nitrogen is typically plant-available in year one?", options: ["100%", "30-50%, as organic N mineralizes slowly", "0%", "10%"], answerIndex: 1 },
