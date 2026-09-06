@@ -19,7 +19,7 @@ export const AVAILABLE_LOCALES: Locale[] = ["en", "ar", "fr", "es", "sw", "pt", 
 
 export type TranslationKeys = typeof translations.en;
 
-const translations = {
+export const translations = {
   en: {
     // Navigation
     "nav.catalog": "Catalog",
@@ -1372,6 +1372,9 @@ const translations = {
     "gami.leaderboard": "लीडरबोर्ड",
     "gami.topStudents": "इस सीज़न के शीर्ष छात्र",
     "gami.noPoints": "अभी कोई अंक नहीं — क्विज़ पास करें और चढ़ना शुरू करें।",
+    "gami.totalXp": "कुल XP",
+    "gami.dayStreak": "दिन स्ट्रीक",
+    "gami.level": "स्तर",
 
     "course.modules": "मॉड्यूल",
     "course.startCourse": "कोर्स शुरू करें",
@@ -1385,6 +1388,22 @@ const translations = {
     "course.backToCatalog": "सूची पर वापस",
     "course.bookSession": "सत्र बुक करें",
     "course.waitlist": "प्रतीक्षा सूची",
+    "course.saveOffline": "ऑफ़लाइन सेव करें",
+    "course.removeOffline": "ऑफ़लाइन हटाएँ",
+    "course.bookFree": "मुफ़्त सत्र बुक करें",
+    "course.reserving": "बुक हो रहा है…",
+    "course.signinBook": "बुक करने के लिए लॉग इन करें",
+    "course.joinWaitlist": "प्रतीक्षा सूची में शामिल हों — अगली खाली सीट पाएँ",
+    "course.leaveWaitlist": "प्रतीक्षा सूची छोड़ें",
+    "course.signinWaitlist": "प्रतीक्षा सूची में शामिल होने के लिए लॉग इन करें",
+    "course.notAvailable": "अभी उपलब्ध नहीं",
+    "course.myProgress": "मेरी प्रगति",
+    "course.courseProgress": "कोर्स प्रगति",
+    "course.statusNotStarted": "शुरू नहीं",
+    "course.statusInProgress": "प्रगति पर",
+    "course.statusCompleted": "पूर्ण",
+    "course.btnStarted": "शुरू किया",
+    "course.freeNote": "मुफ़्त कोर्स — तुरंत पुष्टि",
 
     "catalog.title": "कोर्स सूची",
     "catalog.subtitle": "सभी उपलब्ध कोर्स देखें और सीखना शुरू करें",

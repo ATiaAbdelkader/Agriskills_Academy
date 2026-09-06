@@ -42,14 +42,20 @@ function escapeText(text: string): string {
     .replace(/\r?\n/g, "\\n");
 }
 
-/** Fold lines longer than 75 octets (RFC 5545 requirement). */
+/** Fold lines longer than 75 chars (RFC 5545 requirement).
+ *
+ * First segment is at most 75 chars; each continuation segment is at most
+ * 74 chars so that, once prefixed with the folding space, the emitted line
+ * stays within the 75-char limit. (Char-based, not octet-based — multibyte
+ * titles may still exceed 75 octets, which calendar apps tolerate.)
+ */
 function fold(line: string): string {
   if (line.length <= 75) return line;
-  const chunks: string[] = [];
-  let rest = line;
+  const chunks: string[] = [line.slice(0, 75)];
+  let rest = line.slice(75);
   while (rest.length > 0) {
-    chunks.push(rest.slice(0, 75));
-    rest = rest.slice(75);
+    chunks.push(rest.slice(0, 74));
+    rest = rest.slice(74);
   }
   return chunks.join("\r\n ");
 }
