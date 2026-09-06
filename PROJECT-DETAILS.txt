@@ -187,6 +187,17 @@ OTHER:
   ✓ Course bundles
   ✓ Waitlist management
 
+TESTING:
+  ✓ Vitest unit suite: 13 files / 112 tests over the pure lib layer
+  ✓ npm/bun test: `bun run test` (vitest run)
+  ✓ Contracts covered: course↔download mapping, 7-locale i18n key parity,
+    fallback catalog integrity, certificate expiry math, RFC 5545 .ics
+    output, CSV quoting, competency scoring + gap analysis, both competency
+    registries (disjoint, display-ready), image fallback chain, gamification
+    point economy, offline store, cn() merger
+  ✓ Bugs the suite caught on first run: 19 missing Hindi translation keys,
+    RFC 5545 fold-line overflow in the .ics generator
+
 ================================================================================
                           FILE STRUCTURE (KEY FILES)
 ================================================================================
@@ -235,6 +246,10 @@ src/
     ├── ics.ts                  # Calendar export
     ├── offline.ts              # Offline storage
     └── utils.ts                # General utilities
+    └── *.test.ts               # Vitest suites (13) beside their modules
+
+vitest.config.ts               # Unit test config (@/ alias, node env)
+src/convex/scheduled.ts        # Crons: content re-seed every 12h + reminders
 
 ================================================================================
                           REDESIGN CHANGES (v0.2.1)
