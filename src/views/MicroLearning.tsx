@@ -1,7 +1,7 @@
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Lightbulb, Calendar, Users, GraduationCap, Award, BookOpen, MessageCircle, MapPin, ExternalLink } from "lucide-react";
 import { toast } from "sonner";
 
@@ -21,9 +21,27 @@ export default function MicroLearning() {
   const allCreds = useQuery(api.microCredentials.list, {});
   const markViewed = useMutation(api.microLessons.markViewed);
   const bookOffice = useMutation(api.officeHours.book);
+
+  // Seed each content area once, only when it is genuinely empty (the
+  // scheduled seeder owns this long-term; this covers pre-cron deployments).
   const seedLessons = useMutation(api.microLessons.seed);
   const seedOffice = useMutation(api.officeHours.seed);
   const seedCreds = useMutation(api.microCredentials.seed);
+  const seedFlags = useRef({ lessons: false, office: false, creds: false });
+  useEffect(() => {
+    if (lessons !== undefined && lessons.length === 0 && !seedFlags.current.lessons) {
+      seedFlags.current.lessons = true;
+      void seedLessons({});
+    }
+    if (officeHours !== undefined && officeHours.length === 0 && !seedFlags.current.office) {
+      seedFlags.current.office = true;
+      void seedOffice({});
+    }
+    if (allCreds !== undefined && allCreds.length === 0 && !seedFlags.current.creds) {
+      seedFlags.current.creds = true;
+      void seedCreds({});
+    }
+  }, [lessons, officeHours, allCreds, seedLessons, seedOffice, seedCreds]);
 
   const tabs: { key: Tab; label: string; icon: React.ReactNode }[] = [
     { key: "lessons", label: "Daily Tips", icon: <Lightbulb className="w-4 h-4" /> },
@@ -44,7 +62,7 @@ export default function MicroLearning() {
 
         <div className="flex gap-2 mb-6 overflow-x-auto">
           {tabs.map((t) => (
-            <button key={t.key} onClick={() => { setTab(t.key); if (t.key === "lessons") seedLessons({}); if (t.key === "office") { seedOffice({}); } if (t.key === "credentials") seedCreds({}); }} className={`flex items-center gap-1.5 px-4 py-2 text-xs font-mono whitespace-nowrap border transition-colors ${tab === t.key ? "border-term-green bg-term-green/5 text-term-green" : "border-border hover:bg-muted"}`}>
+            <button key={t.key} onClick={() => setTab(t.key)} className={`flex items-center gap-1.5 px-4 py-2 text-xs font-mono whitespace-nowrap border transition-colors ${tab === t.key ? "border-term-green bg-term-green/5 text-term-green" : "border-border hover:bg-muted"}`}>
               {t.icon}{t.label}
             </button>
           ))}

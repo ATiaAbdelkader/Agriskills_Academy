@@ -1,8 +1,7 @@
 import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
-import { useAuth } from "@/hooks/use-auth";
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { Target, Award, TrendingUp, Star } from "lucide-react";
 
 const LEVEL_LABELS = ["", "Beginner", "Intermediate", "Advanced", "Expert", "Master"];
@@ -15,7 +14,16 @@ export default function Competencies() {
   const seedComps = useMutation(api.competencies.seedCompetencies);
   const checkCreds = useMutation(api.microCredentials.checkAndAward);
 
-  useEffect(() => { seedComps({}); }, [seedComps]);
+  // Seed once, only when the competency catalog is genuinely empty (the
+  // scheduled seeder owns this long-term; this covers pre-cron deployments).
+  const compKeys = allComps ? Object.keys(allComps).length : -1;
+  const seededRef = useRef(false);
+  useEffect(() => {
+    if (compKeys === 0 && !seededRef.current) {
+      seededRef.current = true;
+      void seedComps({});
+    }
+  }, [compKeys, seedComps]);
 
   const compMap = new Map(matrix?.map((m) => [m.competencyId, m]) ?? []);
 
