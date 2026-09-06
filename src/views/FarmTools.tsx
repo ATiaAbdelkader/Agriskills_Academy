@@ -14,9 +14,9 @@ export default function FarmTools() {
   const userId = user?._id;
   const [tab, setTab] = useState<Tab>("plans");
 
-  const plans = useQuery(api.businessPlans.myPlans, userId ? { userId } : "skip");
-  const soilReports = useQuery(api.soilReports.myReports, userId ? { userId } : "skip");
-  const roiCalcs = useQuery(api.roiCalculator.myCalculations, userId ? { userId } : "skip");
+  const plans = useQuery(api.businessPlans.myPlans, {});
+  const soilReports = useQuery(api.soilReports.myReports, {});
+  const roiCalcs = useQuery(api.roiCalculator.myCalculations, {});
   const createPlan = useMutation(api.businessPlans.create);
   const createSoilReport = useMutation(api.soilReports.create);
   const createRoi = useMutation(api.roiCalculator.create);
@@ -28,19 +28,19 @@ export default function FarmTools() {
 
   const handleCreatePlan = async () => {
     if (!userId || !planForm.farmName || !planForm.location) return toast.error("Fill in all fields");
-    await createPlan({ userId, ...planForm, crops: planForm.crops.split(",").map((c) => c.trim()) });
+    await createPlan({ ...planForm, crops: planForm.crops.split(",").map((c) => c.trim()) });
     toast.success("Business plan generated!");
   };
 
   const handleCreateSoil = async () => {
     if (!userId || !soilForm.fieldName || !soilForm.location) return toast.error("Fill in all fields");
-    await createSoilReport({ userId, ...soilForm });
+    await createSoilReport({ ...soilForm });
     toast.success("Soil report generated!");
   };
 
   const handleCreateRoi = async () => {
     if (!userId) return;
-    await createRoi({ userId, ...roiForm });
+    await createRoi({ ...roiForm });
     toast.success("ROI calculation saved!");
   };
 

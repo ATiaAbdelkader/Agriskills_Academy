@@ -9,7 +9,7 @@ export default function CommunityChallenges() {
   const userId = user?._id;
 
   const challenges = useQuery(api.challenges.activeChallenges);
-  const myParticipations = useQuery(api.challenges.myProgress, userId ? { userId } : "skip");
+  const myParticipations = useQuery(api.challenges.myProgress, {});
   const leaderboard = useQuery(api.gamification.leaderboard);
   const joinChallenge = useMutation(api.challenges.join);
   const claimReward = useMutation(api.challenges.claimReward);
@@ -17,7 +17,7 @@ export default function CommunityChallenges() {
   const handleJoin = async (challengeId: string) => {
     if (!userId) return;
     try {
-      await joinChallenge({ challengeId: challengeId as never, userId });
+      await joinChallenge({ challengeId: challengeId as never });
       toast.success("Challenge joined!");
     } catch (e: unknown) {
       toast.error((e as Error).message);

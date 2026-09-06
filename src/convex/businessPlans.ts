@@ -1,10 +1,10 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 
 /** Create a business plan */
 export const create = mutation({
   args: {
-    userId: v.id("users"),
     farmName: v.string(),
     farmType: v.string(),
     acreage: v.number(),
@@ -15,7 +15,9 @@ export const create = mutation({
     timeline: v.string(),
   },
   handler: async (ctx, args) => {
-    const { userId, farmName, farmType, acreage, location, crops, goals, budget, timeline } = args;
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to create a business plan.");
+    const { farmName, farmType, acreage, location, crops, goals, budget, timeline } = args;
     
     // Generate plan
     const budgetAcres = budget / 100 / acreage; // budget in cents, per acre
@@ -56,13 +58,28 @@ export const create = mutation({
       goals,
     });
 
-    return await ctx.db.insert("businessPlans", { ...args, generatedPlan: plan, createdAt: Date.now() });
+    return await ctx.db.insert("businessPlans", {
+      userId,
+      farmName,
+      farmType,
+      acreage,
+      location,
+      crops,
+      goals,
+      budget,
+      timeline,
+      generatedPlan: plan,
+      createdAt: Date.now(),
+    });
   },
 });
 
-/** Get user's business plans */
+/** The signed-in user's business plans */
 export const myPlans = query({
-  args: { userId: v.id("users") },
-  handler: async (ctx, { userId }) =>
-    ctx.db.query("businessPlans").withIndex("by_user", (q) => q.eq("userId", userId)).collect(),
+  args: {},
+  handler: async (ctx) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return [];
+    return await ctx.db.query("businessPlans").withIndex("by_user", (q) => q.eq("userId", userId)).collect();
+  },
 });

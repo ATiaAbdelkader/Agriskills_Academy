@@ -13,7 +13,7 @@ export default function ShowcaseWall() {
   const { user } = useAuth();
   const myProgress = useQuery(api.progress.myProgress);
   const gamStats = useQuery(api.gamification.myStats);
-  const myMicroCreds = useQuery(api.microCredentials.myCredentials, user?._id ? { userId: user._id } : "skip");
+  const myMicroCreds = useQuery(api.microCredentials.myCredentials, {});
   const courses = useQuery(api.courses.list);
 
   const completedCourses = useMemo(() => {

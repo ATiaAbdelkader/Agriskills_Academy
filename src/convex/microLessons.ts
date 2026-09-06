@@ -1,5 +1,6 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 
 /** Get today's micro-lesson */
 export const today = query({
@@ -14,10 +15,13 @@ export const today = query({
 
 /** Get recent micro-lessons */
 export const recent = query({
-  args: { limit: v.optional(v.number()), userId: v.id("users") },
-  handler: async (ctx, { limit, userId }) => {
+  args: { limit: v.optional(v.number()) },
+  handler: async (ctx, { limit }) => {
+    const userId = await getAuthUserId(ctx);
     const lessons = await ctx.db.query("microLessons").order("desc").take(limit ?? 14);
-    const views = await ctx.db.query("microLessonViews").withIndex("by_user", (q) => q.eq("userId", userId)).collect();
+    const views = userId
+      ? await ctx.db.query("microLessonViews").withIndex("by_user", (q) => q.eq("userId", userId)).collect()
+      : [];
     const viewedSet = new Set(views.map((v) => v.lessonId));
     return lessons.map((l) => ({ ...l, viewed: viewedSet.has(l._id) }));
   },
@@ -25,8 +29,10 @@ export const recent = query({
 
 /** Mark a lesson as viewed */
 export const markViewed = mutation({
-  args: { userId: v.id("users"), lessonId: v.id("microLessons") },
-  handler: async (ctx, { userId, lessonId }) => {
+  args: { lessonId: v.id("microLessons") },
+  handler: async (ctx, { lessonId }) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to track lessons.");
     const existing = await ctx.db
       .query("microLessonViews")
       .withIndex("by_user", (q) => q.eq("userId", userId))

@@ -1,11 +1,23 @@
 import { mutation, query } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
+import type { MutationCtx } from "./_generated/server";
 import {
   contentBlockValidator,
   courseModuleValidator,
   type ContentBlock,
   type CourseModule,
 } from "./schema";
+
+/** Admin-only guard for catalog mutations (create/update/remove). */
+async function mustBeAdmin(ctx: MutationCtx): Promise<void> {
+  const callerId = await getAuthUserId(ctx);
+  if (!callerId) throw new Error("Not signed in.");
+  const caller = await ctx.db.get(callerId);
+  if (caller?.role !== "admin") {
+    throw new Error("Administrator access required.");
+  }
+}
 import { extraCourse10 } from "./extra_course_10";
 import { extraCourse11 } from "./extra_course_11";
 import { extraCourse12 } from "./extra_course_12";
@@ -4602,6 +4614,8 @@ export const create = mutation({
     instructorTitle: v.optional(v.string()),
   },
   handler: async (ctx, args) => {
+    await mustBeAdmin(ctx);
+
     const count = await ctx.db.query("courses").collect();
     const placeholder: ContentBlock[] = [
       {
@@ -4642,6 +4656,8 @@ export const update = mutation({
     instructorTitle: v.optional(v.string()),
   },
   handler: async (ctx, { id, ...patch }) => {
+    await mustBeAdmin(ctx);
+
     const course = await ctx.db.get(id);
     if (!course) {
       throw new Error("Course not found.");
@@ -4671,6 +4687,8 @@ export const update = mutation({
 export const remove = mutation({
   args: { id: v.id("courses") },
   handler: async (ctx, { id }) => {
+    await mustBeAdmin(ctx);
+
     const sessions = await ctx.db
       .query("sessions")
       .withIndex("by_course_start", (q) => q.eq("courseId", id))

@@ -7,9 +7,9 @@ import { Trophy, Zap, Target, CheckCircle, Gift } from "lucide-react";
 
 export default function Challenges() {
   const { t } = useTranslation();
-  const { user } = useAuth(); const userId = user?._id;
+  const { user } = useAuth();
   const challenges = useQuery(api.challenges.activeChallenges, {});
-  const myProgress = useQuery(api.challenges.myProgress, userId ? { userId } : "skip");
+  const myProgress = useQuery(api.challenges.myProgress, {});
   const joinChallenge = useMutation(api.challenges.join);
   const claimReward = useMutation(api.challenges.claimReward);
 
@@ -59,11 +59,11 @@ export default function Challenges() {
                           Claim Reward
                         </button>
                       ) : prog ? (
-                        <button onClick={() => joinChallenge({ challengeId: challenge._id, userId: userId! })} className="px-3 py-1 bg-green-600 text-white rounded text-xs font-mono hover:bg-green-700">
+                        <button onClick={() => joinChallenge({ challengeId: challenge._id })} className="px-3 py-1 bg-green-600 text-white rounded text-xs font-mono hover:bg-green-700">
                           In Progress
                         </button>
                       ) : (
-                        <button onClick={() => joinChallenge({ challengeId: challenge._id, userId: userId! })} className="px-3 py-1 bg-green-600 text-white rounded text-xs font-mono hover:bg-green-700">
+                        <button onClick={() => joinChallenge({ challengeId: challenge._id })} className="px-3 py-1 bg-green-600 text-white rounded text-xs font-mono hover:bg-green-700">
                           Join Challenge
                         </button>
                       )}

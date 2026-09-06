@@ -1,40 +1,50 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 
 export const myWishlist = query({
-  args: { userId: v.id("users") },
-  handler: async (ctx, args) => {
+  args: {},
+  handler: async (ctx) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return [];
     return await ctx.db
       .query("wishlists")
-      .withIndex("by_user", (q) => q.eq("userId", args.userId))
+      .withIndex("by_user", (q) => q.eq("userId", userId))
       .collect();
   },
 });
 
 export const isWishlisted = query({
-  args: { userId: v.id("users"), courseId: v.id("courses") },
+  args: { courseId: v.id("courses") },
   handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return false;
     const item = await ctx.db
       .query("wishlists")
-      .withIndex("by_user", (q) => q.eq("userId", args.userId))
+      .withIndex("by_user", (q) => q.eq("userId", userId))
+      .filter((q) => q.eq(q.field("courseId"), args.courseId))
       .first();
     return item ? true : false;
   },
 });
 
 export const toggle = mutation({
-  args: { userId: v.id("users"), courseId: v.id("courses") },
+  args: { courseId: v.id("courses") },
   handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to save courses.");
+
     const existing = await ctx.db
       .query("wishlists")
-      .withIndex("by_user", (q) => q.eq("userId", args.userId))
+      .withIndex("by_user", (q) => q.eq("userId", userId))
+      .filter((q) => q.eq(q.field("courseId"), args.courseId))
       .first();
     if (existing) {
       await ctx.db.delete(existing._id);
       return false;
     }
     await ctx.db.insert("wishlists", {
-      userId: args.userId,
+      userId,
       courseId: args.courseId,
       createdAt: Date.now(),
     });

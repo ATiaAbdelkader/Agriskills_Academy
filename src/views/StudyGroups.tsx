@@ -9,7 +9,7 @@ export default function StudyGroups() {
   const { t } = useTranslation();
   const { user } = useAuth(); const userId = user?._id;
   const groups = useQuery(api.studyGroups.list, {});
-  const myGroups = useQuery(api.studyGroups.myGroups, userId ? { userId } : "skip");
+  const myGroups = useQuery(api.studyGroups.myGroups, {});
   const createGroup = useMutation(api.studyGroups.create);
   const joinGroup = useMutation(api.studyGroups.join);
   const sendMessage = useMutation(api.studyGroups.sendMessage);
@@ -27,7 +27,6 @@ export default function StudyGroups() {
   const handleCreate = async () => {
     if (!userId || !newName) return;
     await createGroup({
-      creatorId: userId,
       creatorName: "Student",
       name: newName,
       description: newDesc,
@@ -40,7 +39,7 @@ export default function StudyGroups() {
 
   const handleSend = async () => {
     if (!userId || !selectedGroup || !messages) return;
-    await sendMessage({ groupId: selectedGroup as any, userId, authorName: "Student", text: messages });
+    await sendMessage({ groupId: selectedGroup as any, authorName: "Student", text: messages });
     setMessages("");
   };
 

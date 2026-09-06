@@ -11,10 +11,10 @@ export default function FarmDashboard() {
 
   const progress = useQuery(api.progress.myProgress);
   const stats = useQuery(api.gamification.myStats);
-  const farms = useQuery(api.farmSimulator.myFarms, userId ? { userId } : "skip");
-  const diagnoses = useQuery(api.cropDoctor.myDiagnoses, userId ? { userId } : "skip");
-  const profile = useQuery(api.farmAdvisory.myProfile, userId ? { userId } : "skip");
-  const advisories = useQuery(api.farmAdvisory.getAdvisories, userId ? { userId, climateZone: profile?.climateZone } : "skip");
+  const farms = useQuery(api.farmSimulator.myFarms, {});
+  const diagnoses = useQuery(api.cropDoctor.myDiagnoses, {});
+  const profile = useQuery(api.farmAdvisory.myProfile, {});
+  const advisories = useQuery(api.farmAdvisory.getAdvisories, { climateZone: profile?.climateZone });
   const courses = useQuery(api.courses.list);
 
   const completedCourses = progress?.filter((p) => p.status === "completed").length || 0;

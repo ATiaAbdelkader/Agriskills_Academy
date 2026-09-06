@@ -1,5 +1,6 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 
 export const list = query({
   args: { courseId: v.optional(v.id("courses")) },
@@ -49,21 +50,32 @@ export const rsvpCount = query({
 });
 
 export const myRsvps = query({
-  args: { userId: v.id("users") },
-  handler: async (ctx, args) => {
+  args: {},
+  handler: async (ctx) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return [];
     return await ctx.db
       .query("liveSessionRsvps")
-      .withIndex("by_user", (q) => q.eq("userId", args.userId))
+      .withIndex("by_user", (q) => q.eq("userId", userId))
       .collect();
   },
 });
+
+async function requireAdmin(ctx: any): Promise<any> {
+  const callerId = await getAuthUserId(ctx);
+  if (!callerId) throw new Error("Not signed in.");
+  const caller = await ctx.db.get(callerId);
+  if (caller?.role !== "admin") {
+    throw new Error("Administrator access required.");
+  }
+  return caller;
+}
 
 export const create = mutation({
   args: {
     courseId: v.id("courses"),
     title: v.string(),
     description: v.optional(v.string()),
-    instructorId: v.id("users"),
     instructorName: v.string(),
     startsAt: v.number(),
     durationMinutes: v.number(),
@@ -72,8 +84,21 @@ export const create = mutation({
     tags: v.array(v.string()),
   },
   handler: async (ctx, args) => {
+    const caller = await requireAdmin(ctx);
+    const instructorId = caller._id as any;
+    const instructorName = caller?.name?.trim() || args.instructorName || "Instructor";
+
     return await ctx.db.insert("liveSessions", {
-      ...args,
+      courseId: args.courseId,
+      title: args.title.slice(0, 200),
+      description: args.description,
+      instructorId,
+      instructorName: instructorName.slice(0, 80),
+      startsAt: args.startsAt,
+      durationMinutes: args.durationMinutes,
+      capacity: Math.min(Math.max(args.capacity, 1), 1000),
+      meetingUrl: args.meetingUrl,
+      tags: args.tags,
       status: "scheduled",
       createdAt: Date.now(),
     });
@@ -81,8 +106,11 @@ export const create = mutation({
 });
 
 export const rsvp = mutation({
-  args: { sessionId: v.id("liveSessions"), userId: v.id("users") },
+  args: { sessionId: v.id("liveSessions") },
   handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to register.");
+
     const existing = await ctx.db
       .query("liveSessionRsvps")
       .withIndex("by_session", (q) => q.eq("sessionId", args.sessionId))
@@ -91,12 +119,12 @@ export const rsvp = mutation({
     if (!session) throw new Error("Session not found");
     if (existing.length >= session.capacity) throw new Error("Session is full");
 
-    const alreadyRsvped = existing.find((r) => r.userId === args.userId);
+    const alreadyRsvped = existing.find((r) => r.userId === userId);
     if (alreadyRsvped) throw new Error("Already registered");
 
     return await ctx.db.insert("liveSessionRsvps", {
       sessionId: args.sessionId,
-      userId: args.userId,
+      userId,
       status: "registered",
       createdAt: Date.now(),
     });
@@ -106,6 +134,7 @@ export const rsvp = mutation({
 export const markAttended = mutation({
   args: { sessionId: v.id("liveSessions"), userId: v.id("users") },
   handler: async (ctx, args) => {
+    await requireAdmin(ctx);
     const rsvp = await ctx.db
       .query("liveSessionRsvps")
       .withIndex("by_session", (q) => q.eq("sessionId", args.sessionId))
@@ -120,6 +149,7 @@ export const markAttended = mutation({
 export const addRecording = mutation({
   args: { sessionId: v.id("liveSessions"), recordingUrl: v.string() },
   handler: async (ctx, args) => {
+    await requireAdmin(ctx);
     await ctx.db.patch(args.sessionId, { recordingUrl: args.recordingUrl });
   },
 });

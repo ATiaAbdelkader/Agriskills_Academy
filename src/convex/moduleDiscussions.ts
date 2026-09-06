@@ -1,5 +1,6 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 
 export const listByModule = query({
   args: { courseId: v.id("courses"), moduleIndex: v.number() },
@@ -17,13 +18,23 @@ export const askQuestion = mutation({
   args: {
     courseId: v.id("courses"),
     moduleIndex: v.number(),
-    userId: v.id("users"),
     authorName: v.string(),
     question: v.string(),
   },
   handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to ask a question.");
+
+    const profile = await ctx.db.get(userId);
+    const authorName =
+      profile?.name?.trim() || args.authorName.trim() || "Student";
+
     return await ctx.db.insert("moduleDiscussions", {
-      ...args,
+      courseId: args.courseId,
+      moduleIndex: args.moduleIndex,
+      userId,
+      authorName: authorName.slice(0, 80),
+      question: args.question.slice(0, 1000),
       upvotes: 0,
       answerCount: 0,
       resolved: false,
@@ -37,20 +48,29 @@ export const reply = mutation({
     parentReplyId: v.id("moduleDiscussions"),
     courseId: v.id("courses"),
     moduleIndex: v.number(),
-    userId: v.id("users"),
     authorName: v.string(),
     question: v.string(),
   },
   handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to reply.");
+
+    const parent = await ctx.db.get(args.parentReplyId);
+    if (!parent) throw new Error("Discussion not found");
     await ctx.db.patch(args.parentReplyId, {
-      answerCount: (await ctx.db.get(args.parentReplyId))?.answerCount ?? 0 + 1,
+      answerCount: (parent.answerCount ?? 0) + 1,
     });
+
+    const profile = await ctx.db.get(userId);
+    const authorName =
+      profile?.name?.trim() || args.authorName.trim() || "Student";
+
     return await ctx.db.insert("moduleDiscussions", {
       courseId: args.courseId,
       moduleIndex: args.moduleIndex,
-      userId: args.userId,
-      authorName: args.authorName,
-      question: args.question,
+      userId,
+      authorName: authorName.slice(0, 80),
+      question: args.question.slice(0, 1000),
       parentReplyId: args.parentReplyId,
       upvotes: 0,
       answerCount: 0,
@@ -63,16 +83,27 @@ export const reply = mutation({
 export const upvote = mutation({
   args: { discussionId: v.id("moduleDiscussions") },
   handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to upvote.");
     const doc = await ctx.db.get(args.discussionId);
-    if (doc) {
-      await ctx.db.patch(args.discussionId, { upvotes: doc.upvotes + 1 });
-    }
+    if (!doc) return;
+    if (doc.userId === userId) throw new Error("Cannot upvote your own post");
+    await ctx.db.patch(args.discussionId, { upvotes: doc.upvotes + 1 });
   },
 });
 
 export const markResolved = mutation({
   args: { discussionId: v.id("moduleDiscussions") },
   handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in.");
+    const doc = await ctx.db.get(args.discussionId);
+    if (!doc) return;
+    const profile = await ctx.db.get(userId);
+    const isAdmin = profile?.role === "admin";
+    if (!isAdmin && doc.userId !== userId) {
+      throw new Error("Only the author or an admin can resolve this.");
+    }
     await ctx.db.patch(args.discussionId, { resolved: true });
   },
 });

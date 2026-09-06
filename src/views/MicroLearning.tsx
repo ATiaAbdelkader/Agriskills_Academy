@@ -12,12 +12,12 @@ export default function MicroLearning() {
   const userId = user?._id;
   const [tab, setTab] = useState<Tab>("lessons");
 
-  const lessons = useQuery(api.microLessons.recent, userId ? { userId, limit: 14 } : "skip");
+  const lessons = useQuery(api.microLessons.recent, { limit: 14 });
   const officeHours = useQuery(api.officeHours.listAvailable, {});
-  const myBookings = useQuery(api.officeHours.myBookings, userId ? { userId } : "skip");
-  const myAnswers = useQuery(api.peerTeaching.myAnswers, userId ? { userId } : "skip");
+  const myBookings = useQuery(api.officeHours.myBookings, {});
+  const myAnswers = useQuery(api.peerTeaching.myAnswers, {});
   const alumni = useQuery(api.alumni.directory, {});
-  const myCreds = useQuery(api.microCredentials.myCredentials, userId ? { userId } : "skip");
+  const myCreds = useQuery(api.microCredentials.myCredentials, {});
   const allCreds = useQuery(api.microCredentials.list, {});
   const markViewed = useMutation(api.microLessons.markViewed);
   const bookOffice = useMutation(api.officeHours.book);
@@ -65,7 +65,7 @@ export default function MicroLearning() {
                     </div>
                   </div>
                   {!l.viewed && userId && (
-                    <button onClick={() => markViewed({ userId, lessonId: l._id })} className="text-[10px] font-mono text-term-green hover:underline px-2 py-1">mark read +2pts</button>
+                    <button onClick={() => markViewed({ lessonId: l._id })} className="text-[10px] font-mono text-term-green hover:underline px-2 py-1">mark read +2pts</button>
                   )}
                 </div>
               </div>
@@ -94,7 +94,7 @@ export default function MicroLearning() {
                 <div className="flex items-center justify-between mt-3">
                   <span className="text-xs font-mono text-muted-foreground">{new Date(oh.startsAt).toLocaleString()} · {oh.durationMinutes}min · {oh.maxStudents} slots</span>
                   {userId && (
-                    <button onClick={() => bookOffice({ officeHourId: oh._id, userId, studentName: "Student" }).then(() => toast.success("Booked!")).catch(() => toast.error("Failed"))} className="text-xs font-mono text-term-green border border-term-green px-3 py-1 hover:bg-term-green/5">Book</button>
+                    <button onClick={() => bookOffice({ officeHourId: oh._id, studentName: "Student" }).then(() => toast.success("Booked!")).catch(() => toast.error("Failed"))} className="text-xs font-mono text-term-green border border-term-green px-3 py-1 hover:bg-term-green/5">Book</button>
                   )}
                 </div>
               </div>

@@ -9,7 +9,7 @@ export default function Store() {
   const { t } = useTranslation();
   const { user } = useAuth(); const userId = user?._id;
   const items = useQuery(api.store.listItems, {});
-  const purchases = useQuery(api.store.myPurchases, userId ? { userId } : "skip");
+  const purchases = useQuery(api.store.myPurchases, {});
   const userStats = useQuery(api.gamification.myStats);
   const purchaseMutation = useMutation(api.store.purchase);
   const [category, setCategory] = useState<string | null>(null);
@@ -23,7 +23,7 @@ export default function Store() {
     if (!userId) return;
     setPurchasing(itemId);
     try {
-      await purchaseMutation({ userId, itemId: itemId as any });
+      await purchaseMutation({ itemId: itemId as any });
     } catch (e: any) {
       alert(e.message);
     }

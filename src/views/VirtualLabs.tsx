@@ -58,7 +58,7 @@ export default function VirtualLabs() {
   const { user } = useAuth();
   const userId = user?._id;
   const labs = useQuery(api.virtualLabs.list, {});
-  const mySubs = useQuery(api.virtualLabs.mySubmissions, userId ? { userId } : "skip");
+  const mySubs = useQuery(api.virtualLabs.mySubmissions, {});
   const submitLab = useMutation(api.virtualLabs.submit);
 
   const [selected, setSelected] = useState<string | null>(null);
@@ -76,7 +76,7 @@ export default function VirtualLabs() {
   const handleSubmit = async () => {
     if (!activeLab || !userId || !result) return;
     try {
-      await submitLab({ userId, labId: activeLab._id, inputs: JSON.stringify(inputs), result });
+      await submitLab({ labId: activeLab._id, inputs: JSON.stringify(inputs), result });
       toast.success(`Lab complete! +${activeLab.pointsReward} points`);
       setSelected(null);
       setInputs({});

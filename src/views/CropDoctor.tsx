@@ -18,7 +18,7 @@ export default function CropDoctor() {
 
   const quickCheck = useQuery(api.cropDoctor.quickCheck, symptoms.length > 10 ? { symptoms } : "skip");
   const diagnose = useMutation(api.cropDoctor.diagnose);
-  const history = useQuery(api.cropDoctor.myDiagnoses, userId ? { userId } : "skip");
+  const history = useQuery(api.cropDoctor.myDiagnoses, {});
 
   const [result, setResult] = useState<null | { diagnosis: string; confidence: number; severity: string; treatment: string; relatedCourseSlug: string }>(null);
 
@@ -26,7 +26,7 @@ export default function CropDoctor() {
     if (!userId || !symptoms) return toast.error("Describe the symptoms first");
     setDiagnosing(true);
     try {
-      const res = await diagnose({ userId, cropType, symptoms });
+      const res = await diagnose({ cropType, symptoms });
       if (res) {
         setResult({
           diagnosis: res.diagnosis,

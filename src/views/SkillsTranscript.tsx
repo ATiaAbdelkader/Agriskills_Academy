@@ -7,9 +7,8 @@ const LEVEL_LABELS = ["", "Beginner", "Intermediate", "Advanced", "Expert", "Mas
 
 export default function SkillsTranscript() {
   const { user } = useAuth();
-  const userId = user?._id;
-  const matrix = useQuery(api.competencies.myMatrix, userId ? { userId } : "skip");
-  const myCreds = useQuery(api.microCredentials.myCredentials, userId ? { userId } : "skip");
+  const matrix = useQuery(api.competencies.myMatrix, {});
+  const myCreds = useQuery(api.microCredentials.myCredentials, {});
   const myProgress = useQuery(api.progress.myProgress, {});
   const allCourses = useQuery(api.courses.list, {});
   const myAttempts = useQuery(api.analytics.myAnalytics, {});

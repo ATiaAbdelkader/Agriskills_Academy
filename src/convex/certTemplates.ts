@@ -1,5 +1,16 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
+
+
+async function mustBeAdmin(ctx: any): Promise<void> {
+  const callerId = await getAuthUserId(ctx);
+  if (!callerId) throw new Error("Not signed in.");
+  const caller = await ctx.db.get(callerId);
+  if (caller?.role !== "admin") {
+    throw new Error("Administrator access required.");
+  }
+}
 
 export const getActive = query({
   args: {},
@@ -33,6 +44,7 @@ export const create = mutation({
     fontFamily: v.string(),
   },
   handler: async (ctx, args) => {
+    await mustBeAdmin(ctx);
     // Deactivate all existing templates first
     const existing = await ctx.db.query("certificateTemplates").collect();
     for (const t of existing) {
@@ -63,6 +75,7 @@ export const update = mutation({
     fontFamily: v.optional(v.string()),
   },
   handler: async (ctx, args) => {
+    await mustBeAdmin(ctx);
     const { templateId, ...fields } = args;
     const filtered = Object.fromEntries(
       Object.entries(fields).filter(([, v]) => v !== undefined)

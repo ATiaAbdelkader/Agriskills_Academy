@@ -1,5 +1,6 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 
 /** List all active virtual labs */
 export const list = query({
@@ -14,15 +15,24 @@ export const list = query({
 /** Submit a lab exercise */
 export const submit = mutation({
   args: {
-    userId: v.id("users"),
     labId: v.id("virtualLabs"),
     inputs: v.string(),
     result: v.string(),
     reflection: v.optional(v.string()),
   },
-  handler: async (ctx, { userId, labId, inputs, result, reflection }) => {
+  handler: async (ctx, { labId, inputs, result, reflection }) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to submit a lab.");
+
     const lab = await ctx.db.get(labId);
     if (!lab) throw new Error("Lab not found");
+
+    const alreadyDone = await ctx.db
+      .query("labSubmissions")
+      .withIndex("by_user", (q) => q.eq("userId", userId))
+      .filter((q) => q.eq(q.field("labId"), labId))
+      .first();
+    if (alreadyDone) throw new Error("Lab already completed");
 
     const id = await ctx.db.insert("labSubmissions", {
       userId,
@@ -43,10 +53,12 @@ export const submit = mutation({
   },
 });
 
-/** My lab submissions */
+/** The signed-in user's lab submissions */
 export const mySubmissions = query({
-  args: { userId: v.id("users") },
-  handler: async (ctx, { userId }) => {
+  args: {},
+  handler: async (ctx) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return [];
     const subs = await ctx.db.query("labSubmissions").withIndex("by_user", (q) => q.eq("userId", userId)).collect();
     const labIds = [...new Set(subs.map((s) => s.labId))];
     const labs = await Promise.all(labIds.map((id) => ctx.db.get(id)));

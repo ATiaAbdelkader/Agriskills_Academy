@@ -1,5 +1,6 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 
 /** List available office hours */
 export const listAvailable = query({
@@ -15,25 +16,27 @@ export const listAvailable = query({
 export const book = mutation({
   args: {
     officeHourId: v.id("officeHours"),
-    userId: v.id("users"),
     studentName: v.string(),
     topic: v.optional(v.string()),
   },
-  handler: async (ctx, { officeHourId, userId, studentName, topic }) => {
+  handler: async (ctx, { officeHourId, studentName, topic }) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to book office hours.");
+
     const oh = await ctx.db.get(officeHourId);
     if (!oh) throw new Error("Office hour not found");
 
     const existing = await ctx.db.query("officeHourBookings")
       .withIndex("by_officeHour", (q) => q.eq("officeHourId", officeHourId))
       .collect();
-    
+
     if (existing.length >= oh.maxStudents) throw new Error("Session is full");
     if (existing.some((b) => b.userId === userId)) throw new Error("Already booked");
 
     return await ctx.db.insert("officeHourBookings", {
       officeHourId,
       userId,
-      studentName,
+      studentName: studentName.slice(0, 80),
       topic,
       status: "registered",
       createdAt: Date.now(),
@@ -43,8 +46,10 @@ export const book = mutation({
 
 /** My bookings */
 export const myBookings = query({
-  args: { userId: v.id("users") },
-  handler: async (ctx, { userId }) => {
+  args: {},
+  handler: async (ctx) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return [];
     const bookings = await ctx.db.query("officeHourBookings")
       .withIndex("by_user", (q) => q.eq("userId", userId)).collect();
     const ohIds = [...new Set(bookings.map((b) => b.officeHourId))];

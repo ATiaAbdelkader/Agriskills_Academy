@@ -10,9 +10,7 @@ const LEVEL_COLORS = ["bg-muted", "bg-amber-500/20 text-amber-700", "bg-blue-500
 
 export default function Competencies() {
   const { t } = useTranslation();
-  const { user } = useAuth();
-  const userId = user?._id;
-  const matrix = useQuery(api.competencies.myMatrix, userId ? { userId } : "skip");
+  const matrix = useQuery(api.competencies.myMatrix, {});
   const allComps = useQuery(api.competencies.allCompetencies, {});
   const seedComps = useMutation(api.competencies.seedCompetencies);
   const checkCreds = useMutation(api.microCredentials.checkAndAward);

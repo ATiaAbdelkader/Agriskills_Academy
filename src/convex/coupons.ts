@@ -1,14 +1,26 @@
 import { mutation, query } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 
 function normalizeCode(code: string): string {
   return code.trim().toUpperCase().replace(/\s+/g, "");
 }
 
 /** All coupons, newest first — admin console. */
+
+async function mustBeAdmin(ctx: any): Promise<void> {
+  const callerId = await getAuthUserId(ctx);
+  if (!callerId) throw new Error("Not signed in.");
+  const caller = await ctx.db.get(callerId);
+  if (caller?.role !== "admin") {
+    throw new Error("Administrator access required.");
+  }
+}
+
 export const adminList = query({
   args: {},
   handler: async (ctx) => {
+    await mustBeAdmin(ctx);
     return ctx.db.query("coupons").order("desc").collect();
   },
 });
@@ -40,6 +52,7 @@ export const create = mutation({
     maxUses: v.optional(v.number()),
   },
   handler: async (ctx, { code, percentOff, maxUses }) => {
+    await mustBeAdmin(ctx);
     const normalized = normalizeCode(code);
     if (normalized.length < 3) {
       throw new Error("Code must be at least 3 characters.");
@@ -76,6 +89,7 @@ export const setActive = mutation({
     active: v.boolean(),
   },
   handler: async (ctx, { id, active }) => {
+    await mustBeAdmin(ctx);
     const coupon = await ctx.db.get(id);
     if (!coupon) {
       throw new Error("Coupon not found.");
@@ -88,6 +102,7 @@ export const setActive = mutation({
 export const remove = mutation({
   args: { id: v.id("coupons") },
   handler: async (ctx, { id }) => {
+    await mustBeAdmin(ctx);
     const coupon = await ctx.db.get(id);
     if (!coupon) {
       throw new Error("Coupon not found.");

@@ -1,18 +1,22 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 
-/** Get user's competency matrix */
+/** Get the signed-in user's competency matrix */
 export const myMatrix = query({
-  args: { userId: v.id("users") },
-  handler: async (ctx, { userId }) => {
+  args: {},
+  handler: async (ctx) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return [];
+
     const userComps = await ctx.db
       .query("userCompetencies")
       .withIndex("by_user", (q) => q.eq("userId", userId))
       .collect();
-    
+
     const allComps = await ctx.db.query("competencies").collect();
     const compMap = new Map(allComps.map((c) => [c._id, c]));
-    
+
     return userComps.map((uc) => ({
       ...uc,
       competency: compMap.get(uc.competencyId),
@@ -33,14 +37,19 @@ export const allCompetencies = query({
   },
 });
 
-/** Update or create a user competency */
+/** Update or create a competency row for the signed-in user */
 export const updateCompetency = mutation({
   args: {
-    userId: v.id("users"),
     competencyId: v.id("competencies"),
     score: v.number(),
   },
-  handler: async (ctx, { userId, competencyId, score }) => {
+  handler: async (ctx, { competencyId, score }) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to track competencies.");
+
+    // Sanitize: scores are quiz percentages in [0, 100].
+    const safeScore = Math.min(Math.max(score, 0), 100);
+
     const existing = await ctx.db
       .query("userCompetencies")
       .withIndex("by_user_competency", (q: any) =>
@@ -48,13 +57,13 @@ export const updateCompetency = mutation({
       )
       .first();
 
-    const level = score >= 95 ? 5 : score >= 80 ? 4 : score >= 65 ? 3 : score >= 45 ? 2 : score > 0 ? 1 : 0;
+    const level = safeScore >= 95 ? 5 : safeScore >= 80 ? 4 : safeScore >= 65 ? 3 : safeScore >= 45 ? 2 : safeScore > 0 ? 1 : 0;
 
     if (existing) {
       await ctx.db.patch(existing._id, {
         level,
-        score: Math.max(existing.score, score),
-        bestScore: Math.max(existing.bestScore, score),
+        score: Math.max(existing.score, safeScore),
+        bestScore: Math.max(existing.bestScore, safeScore),
         quizzesTaken: existing.quizzesTaken + 1,
         lastPracticedAt: Date.now(),
         updatedAt: Date.now(),
@@ -66,9 +75,9 @@ export const updateCompetency = mutation({
       userId,
       competencyId,
       level,
-      score,
+      score: safeScore,
       quizzesTaken: 1,
-      bestScore: score,
+      bestScore: safeScore,
       lastPracticedAt: Date.now(),
       updatedAt: Date.now(),
     });

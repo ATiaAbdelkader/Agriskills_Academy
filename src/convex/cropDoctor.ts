@@ -1,5 +1,6 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 
 // Crop disease knowledge base (simulated AI diagnosis)
 const diseaseDB: Record<string, { symptoms: string[]; treatment: string; severity: "low" | "medium" | "high"; relatedCourse: string }> = {
@@ -68,12 +69,13 @@ const diseaseDB: Record<string, { symptoms: string[]; treatment: string; severit
 // Submit a crop diagnosis
 export const diagnose = mutation({
   args: {
-    userId: v.id("users"),
     cropType: v.string(),
     symptoms: v.string(), // free text from the user
     photoUrl: v.optional(v.string()),
   },
   handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to save a diagnosis.");
     // Simple keyword matching to simulate AI diagnosis
     const symptomLower = args.symptoms.toLowerCase();
     const cropLower = args.cropType.toLowerCase();
@@ -100,7 +102,7 @@ export const diagnose = mutation({
     const diagnosis = diseaseDB[bestMatch];
     
     const diagId = await ctx.db.insert("cropDiagnoses", {
-      userId: args.userId,
+      userId,
       cropType: args.cropType,
       reportedSymptoms: args.symptoms,
       photoUrl: args.photoUrl,
@@ -116,13 +118,15 @@ export const diagnose = mutation({
   },
 });
 
-// Get user's past diagnoses
+// The signed-in user's past diagnoses
 export const myDiagnoses = query({
-  args: { userId: v.id("users") },
-  handler: async (ctx, args) => {
+  args: {},
+  handler: async (ctx) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return [];
     return await ctx.db
       .query("cropDiagnoses")
-      .withIndex("by_user", (q) => q.eq("userId", args.userId))
+      .withIndex("by_user", (q) => q.eq("userId", userId))
       .order("desc")
       .take(20);
   },

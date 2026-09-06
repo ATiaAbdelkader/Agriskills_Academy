@@ -1,14 +1,16 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 
 /** Get adaptive quiz questions — picks from pool based on student skill level */
 export const getAdaptiveQuestions = query({
   args: {
     courseId: v.id("courses"),
     moduleIndex: v.number(),
-    userId: v.id("users"),
   },
-  handler: async (ctx, { courseId, moduleIndex, userId }) => {
+  handler: async (ctx, { courseId, moduleIndex }) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return [];
     // Get student's past attempts for this quiz
     const attempts = await ctx.db
       .query("quizAttempts")
@@ -50,22 +52,25 @@ export const getAdaptiveQuestions = query({
 /** Record quiz attempt and update mastery */
 export const recordAttempt = mutation({
   args: {
-    userId: v.id("users"),
     courseId: v.id("courses"),
     moduleIndex: v.number(),
     answers: v.array(v.number()),
     correct: v.number(),
     total: v.number(),
   },
-  handler: async (ctx, { userId, courseId, moduleIndex, answers, correct, total }) => {
-    const passed = (correct / total) * 100 >= 60; // default 60% pass
+  handler: async (ctx, { courseId, moduleIndex, answers, correct, total }) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to record an attempt.");
+    const safeTotal = Math.max(Math.floor(total), 1);
+    const safeCorrect = Math.min(Math.max(Math.floor(correct), 0), safeTotal);
+    const passed = (safeCorrect / safeTotal) * 100 >= 60; // default 60% pass
     
     await ctx.db.insert("quizAttempts", {
       userId,
       courseId,
       quizIndex: moduleIndex,
-      correct,
-      total,
+      correct: safeCorrect,
+      total: safeTotal,
       passed,
       answers,
       createdAt: Date.now(),
@@ -102,14 +107,16 @@ export const recordAttempt = mutation({
       }
     }
 
-    return { passed, score: Math.round((correct / total) * 100) };
+    return { passed, score: Math.round((safeCorrect / safeTotal) * 100) };
   },
 });
 
 /** Mastery check — is this module mastered? */
 export const getMasteryStatus = query({
-  args: { courseId: v.id("courses"), moduleIndex: v.number(), userId: v.id("users") },
-  handler: async (ctx, { courseId, moduleIndex, userId }) => {
+  args: { courseId: v.id("courses"), moduleIndex: v.number() },
+  handler: async (ctx, { courseId, moduleIndex }) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return { mastered: false, bestScore: 0, attempts: 0 };
     const attempts = await ctx.db
       .query("quizAttempts")
       .withIndex("by_user_course", (q: any) =>

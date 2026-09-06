@@ -1,5 +1,6 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 
 export const listItems = query({
   args: { category: v.optional(v.string()) },
@@ -15,24 +16,29 @@ export const listItems = query({
 });
 
 export const myPurchases = query({
-  args: { userId: v.id("users") },
-  handler: async (ctx, args) => {
+  args: {},
+  handler: async (ctx) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return [];
     return await ctx.db
       .query("storePurchases")
-      .withIndex("by_user", (q) => q.eq("userId", args.userId))
+      .withIndex("by_user", (q) => q.eq("userId", userId))
       .collect();
   },
 });
 
 export const purchase = mutation({
-  args: { userId: v.id("users"), itemId: v.id("storeItems") },
+  args: { itemId: v.id("storeItems") },
   handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to make purchases.");
+
     const item = await ctx.db.get(args.itemId);
     if (!item || !item.active) throw new Error("Item not found");
 
     const stats = await ctx.db
       .query("userStats")
-      .withIndex("by_user", (q) => q.eq("userId", args.userId))
+      .withIndex("by_user", (q) => q.eq("userId", userId))
       .first();
     if (!stats || stats.points < item.pricePoints) {
       throw new Error("Not enough points");
@@ -40,7 +46,7 @@ export const purchase = mutation({
 
     const alreadyOwned = await ctx.db
       .query("storePurchases")
-      .withIndex("by_user", (q) => q.eq("userId", args.userId))
+      .withIndex("by_user", (q) => q.eq("userId", userId))
       .collect();
     if (alreadyOwned.some((p) => p.itemId === args.itemId)) {
       throw new Error("Already purchased");
@@ -48,7 +54,7 @@ export const purchase = mutation({
 
     await ctx.db.patch(stats._id, { points: stats.points - item.pricePoints });
     return await ctx.db.insert("storePurchases", {
-      userId: args.userId,
+      userId,
       itemId: args.itemId,
       pointsSpent: item.pricePoints,
       createdAt: Date.now(),

@@ -9,7 +9,7 @@ export default function Mentorship() {
   const { t } = useTranslation();
   const { user } = useAuth(); const userId = user?._id;
   const mentors = useQuery(api.mentorships.listMentors, {});
-  const myData = useQuery(api.mentorships.myMentorships, userId ? { userId } : "skip");
+  const myData = useQuery(api.mentorships.myMentorships, {});
   const requestMentorship = useMutation(api.mentorships.requestMentorship);
   const updateStatus = useMutation(api.mentorships.updateStatus);
 
@@ -71,7 +71,7 @@ export default function Mentorship() {
                   ))}
                 </div>
                 <button
-                  onClick={() => requestMentorship({ mentorId: mentor._id, menteeId: userId! })}
+                  onClick={() => requestMentorship({ mentorId: mentor._id })}
                   disabled={!mentor.available || mentor.menteeCount >= mentor.maxMentees}
                   className="w-full px-3 py-1.5 bg-green-600 text-white rounded text-xs font-mono hover:bg-green-700 disabled:bg-muted disabled:text-muted-foreground"
                 >

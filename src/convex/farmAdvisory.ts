@@ -1,5 +1,6 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 
 // Seasonal advice database by climate zone
 const advisoryTips: Record<string, Array<{ month: number; advice: string; category: string }>> = {
@@ -76,7 +77,6 @@ const cropCalendar: Record<string, { plantMonths: number[]; harvestMonths: numbe
 // Get advisory tips for user's location
 export const getAdvisories = query({
   args: {
-    userId: v.id("users"),
     climateZone: v.optional(v.string()),
   },
   handler: async (ctx, args) => {
@@ -113,7 +113,6 @@ export const getCropCalendar = query({
 // Save user's location preference
 export const saveLocation = mutation({
   args: {
-    userId: v.id("users"),
     location: v.string(),
     latitude: v.optional(v.number()),
     longitude: v.optional(v.number()),
@@ -126,10 +125,12 @@ export const saveLocation = mutation({
     soilType: v.optional(v.string()),
   },
   handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to save your farm profile.");
     // Upsert the user's advisory profile
     const existing = await ctx.db
       .query("farmProfiles")
-      .withIndex("by_user", (q) => q.eq("userId", args.userId))
+      .withIndex("by_user", (q) => q.eq("userId", userId))
       .first();
     
     if (existing) {
@@ -145,7 +146,7 @@ export const saveLocation = mutation({
     }
     
     return await ctx.db.insert("farmProfiles", {
-      userId: args.userId,
+      userId,
       location: args.location,
       latitude: args.latitude,
       longitude: args.longitude,
@@ -158,13 +159,15 @@ export const saveLocation = mutation({
   },
 });
 
-// Get user's advisory profile
+// The signed-in user's advisory profile
 export const myProfile = query({
-  args: { userId: v.id("users") },
-  handler: async (ctx, args) => {
+  args: {},
+  handler: async (ctx) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return null;
     return await ctx.db
       .query("farmProfiles")
-      .withIndex("by_user", (q) => q.eq("userId", args.userId))
+      .withIndex("by_user", (q) => q.eq("userId", userId))
       .first();
   },
 });

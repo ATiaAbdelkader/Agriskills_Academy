@@ -1,10 +1,10 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 
 /** Create an ROI calculation */
 export const create = mutation({
   args: {
-    userId: v.id("users"),
     cropType: v.string(),
     acreage: v.number(),
     seedCost: v.number(),
@@ -17,7 +17,9 @@ export const create = mutation({
     pricePerUnit: v.number(),
   },
   handler: async (ctx, args) => {
-    const { acreage, seedCost, fertilizerCost, laborCost, equipmentCost, irrigationCost, otherCosts, expectedYield, pricePerUnit } = args;
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to save ROI calculations.");
+    const { cropType, acreage, seedCost, fertilizerCost, laborCost, equipmentCost, irrigationCost, otherCosts, expectedYield, pricePerUnit } = args;
     const totalCost = seedCost + fertilizerCost + laborCost + equipmentCost + irrigationCost + otherCosts;
     const totalRevenue = acreage * expectedYield * pricePerUnit;
     const netProfit = totalRevenue - totalCost;
@@ -42,13 +44,30 @@ export const create = mutation({
       recommendation: roi > 20 ? "Strong ROI — consider scaling" : roi > 0 ? "Moderate ROI — optimize costs" : "Negative ROI — revise plan or negotiate higher prices",
     });
 
-    return await ctx.db.insert("roiCalculations", { ...args, result, createdAt: Date.now() });
+    return await ctx.db.insert("roiCalculations", {
+      userId,
+      cropType,
+      acreage,
+      seedCost,
+      fertilizerCost,
+      laborCost,
+      equipmentCost,
+      irrigationCost,
+      otherCosts,
+      expectedYield,
+      pricePerUnit,
+      result,
+      createdAt: Date.now(),
+    });
   },
 });
 
-/** Get user's ROI calculations */
+/** The signed-in user's ROI calculations */
 export const myCalculations = query({
-  args: { userId: v.id("users") },
-  handler: async (ctx, { userId }) =>
-    ctx.db.query("roiCalculations").withIndex("by_user", (q) => q.eq("userId", userId)).collect(),
+  args: {},
+  handler: async (ctx) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return [];
+    return await ctx.db.query("roiCalculations").withIndex("by_user", (q) => q.eq("userId", userId)).collect();
+  },
 });

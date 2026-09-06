@@ -8,8 +8,8 @@ import { FileText, CheckCircle, Clock, Star } from "lucide-react";
 export default function PeerReviews() {
   const { t } = useTranslation();
   const { user } = useAuth(); const userId = user?._id;
-  const mySubmissions = useQuery(api.peerReviews.mySubmissions, userId ? { userId } : "skip");
-  const pendingReviews = useQuery(api.peerReviews.pendingReviews, userId ? { reviewerId: userId } : "skip");
+  const mySubmissions = useQuery(api.peerReviews.mySubmissions, {});
+  const pendingReviews = useQuery(api.peerReviews.pendingReviews, {});
   const submit = useMutation(api.peerReviews.submit);
   const grade = useMutation(api.peerReviews.grade);
 
@@ -22,13 +22,13 @@ export default function PeerReviews() {
 
   const handleSubmit = async () => {
     if (!userId || !title || !content) return;
-    await submit({ authorId: userId, authorName: "Student", courseId: "any" as any, moduleId: 0, title, content });
+    await submit({ authorName: "Student", courseId: "any" as any, moduleId: 0, title, content });
     setTitle(""); setContent(""); setShowSubmit(false);
   };
 
   const handleGrade = async (reviewId: string) => {
     if (!userId) return;
-    await grade({ reviewId: reviewId as any, reviewerId: userId, reviewerName: "Student", grade: reviewGrade, feedback: reviewText });
+    await grade({ reviewId: reviewId as any, reviewerName: "Student", grade: reviewGrade, feedback: reviewText });
     setActiveReviewId(null); setReviewText(""); setReviewGrade(80);
   };
 

@@ -87,8 +87,9 @@ export const getStudentPublicProfile = query({
       .first();
 
     return {
+      // Deliberately no email or contact details here — this endpoint is
+      // public so employers can verify credentials without exposing PII.
       name: user.name,
-      email: user.email,
       courses: courseDetails,
       stats: {
         coursesCompleted: courseDetails.length,

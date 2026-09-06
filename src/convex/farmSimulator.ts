@@ -1,10 +1,10 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 
 // Create a new virtual farm
 export const createFarm = mutation({
   args: {
-    userId: v.id("users"),
     farmName: v.string(),
     landSize: v.number(), // acres
     soilType: v.union(v.literal("sandy"), v.literal("loam"), v.literal("clay"), v.literal("silt"), v.literal("peat")),
@@ -13,8 +13,10 @@ export const createFarm = mutation({
     waterSource: v.union(v.literal("rainfed"), v.literal("irrigated"), v.literal("both")),
   },
   handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to start a virtual farm.");
     const farmId = await ctx.db.insert("virtualFarms", {
-      userId: args.userId,
+      userId,
       farmName: args.farmName,
       landSize: args.landSize,
       soilType: args.soilType,
@@ -44,20 +46,26 @@ export const createFarm = mutation({
 
 // Get user's farms
 export const myFarms = query({
-  args: { userId: v.id("users") },
-  handler: async (ctx, args) => {
+  args: {},
+  handler: async (ctx) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return [];
     return await ctx.db
       .query("virtualFarms")
-      .withIndex("by_user", (q) => q.eq("userId", args.userId))
+      .withIndex("by_user", (q) => q.eq("userId", userId))
       .collect();
   },
 });
 
-// Get single farm by ID
+// Get single farm by ID (owner only)
 export const getFarm = query({
   args: { farmId: v.id("virtualFarms") },
   handler: async (ctx, args) => {
-    return await ctx.db.get(args.farmId);
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return null;
+    const farm = await ctx.db.get(args.farmId);
+    if (!farm || farm.userId !== userId) return null;
+    return farm;
   },
 });
 
@@ -71,8 +79,10 @@ export const plantCrop = mutation({
     laborCost: v.number(),
   },
   handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in.");
     const farm = await ctx.db.get(args.farmId);
-    if (!farm) throw new Error("Farm not found");
+    if (!farm || farm.userId !== userId) throw new Error("Farm not found");
     
     const totalCost = args.seedCost + args.fertilizerCost + args.laborCost;
     if (farm.currentBudget < totalCost) throw new Error("Insufficient budget");
@@ -107,8 +117,10 @@ export const plantCrop = mutation({
 export const advanceMonth = mutation({
   args: { farmId: v.id("virtualFarms") },
   handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in.");
     const farm = await ctx.db.get(args.farmId);
-    if (!farm) throw new Error("Farm not found");
+    if (!farm || farm.userId !== userId) throw new Error("Farm not found");
 
     let newMonth = farm.month + 1;
     let newYear = farm.year;
@@ -201,8 +213,10 @@ export const applyAction = mutation({
     cost: v.number(),
   },
   handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in.");
     const farm = await ctx.db.get(args.farmId);
-    if (!farm) throw new Error("Farm not found");
+    if (!farm || farm.userId !== userId) throw new Error("Farm not found");
     if (farm.currentBudget < args.cost) throw new Error("Insufficient budget");
 
     let soilHealth = farm.soilHealth;

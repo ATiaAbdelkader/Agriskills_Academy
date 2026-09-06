@@ -38,7 +38,7 @@ export default function FarmSimulator() {
   const [tab, setTab] = useState<Tab>("overview");
   const [showCreate, setShowCreate] = useState(false);
 
-  const farms = useQuery(api.farmSimulator.myFarms, userId ? { userId } : "skip");
+  const farms = useQuery(api.farmSimulator.myFarms, {});
   const activeFarmId = farms?.[0]?._id;
   const farm = useQuery(api.farmSimulator.getFarm, activeFarmId ? { farmId: activeFarmId } : "skip");
 
@@ -53,7 +53,7 @@ export default function FarmSimulator() {
 
   const handleCreate = async () => {
     if (!userId) return;
-    await createFarm({ userId, ...createForm });
+    await createFarm({ ...createForm });
     toast.success("Farm created! Start planting.");
     setShowCreate(false);
   };

@@ -1,5 +1,6 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 
 export const list = query({
   args: { courseId: v.optional(v.id("courses")) },
@@ -14,12 +15,23 @@ export const list = query({
   },
 });
 
+async function isMember(ctx: any, groupId: any, userId: any): Promise<boolean> {
+  const membership = await ctx.db
+    .query("studyGroupMembers")
+    .withIndex("by_group", (q: any) => q.eq("groupId", groupId))
+    .filter((q: any) => q.eq(q.field("userId"), userId))
+    .first();
+  return membership !== null;
+}
+
 export const myGroups = query({
-  args: { userId: v.id("users") },
-  handler: async (ctx, args) => {
+  args: {},
+  handler: async (ctx) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return [];
     const memberships = await ctx.db
       .query("studyGroupMembers")
-      .withIndex("by_user", (q) => q.eq("userId", args.userId))
+      .withIndex("by_user", (q) => q.eq("userId", userId))
       .collect();
     const groups = await Promise.all(
       memberships.map((m) => ctx.db.get(m.groupId))
@@ -31,6 +43,14 @@ export const myGroups = query({
 export const getMessages = query({
   args: { groupId: v.id("studyGroups") },
   handler: async (ctx, args) => {
+    const group = await ctx.db.get(args.groupId);
+    if (!group) return [];
+    const userId = await getAuthUserId(ctx);
+    if (!group.isPublic) {
+      if (!userId || !(await isMember(ctx, args.groupId, userId))) {
+        return [];
+      }
+    }
     return await ctx.db
       .query("studyGroupMessages")
       .withIndex("by_group", (q) => q.eq("groupId", args.groupId))
@@ -41,7 +61,6 @@ export const getMessages = query({
 
 export const create = mutation({
   args: {
-    creatorId: v.id("users"),
     creatorName: v.string(),
     name: v.string(),
     description: v.string(),
@@ -51,15 +70,29 @@ export const create = mutation({
     tags: v.array(v.string()),
   },
   handler: async (ctx, args) => {
+    const creatorId = await getAuthUserId(ctx);
+    if (!creatorId) throw new Error("Sign in to create a study group.");
+
+    const profile = await ctx.db.get(creatorId);
+    const creatorName =
+      profile?.name?.trim() || args.creatorName.trim() || "Student";
+
     const groupId = await ctx.db.insert("studyGroups", {
-      ...args,
+      name: args.name.slice(0, 120),
+      description: args.description.slice(0, 1000),
+      courseId: args.courseId,
+      creatorId,
+      creatorName: creatorName.slice(0, 80),
+      maxMembers: Math.min(Math.max(args.maxMembers, 2), 200),
+      isPublic: args.isPublic,
+      tags: args.tags,
       memberCount: 1,
       createdAt: Date.now(),
     });
     await ctx.db.insert("studyGroupMembers", {
       groupId,
-      userId: args.creatorId,
-      name: args.creatorName,
+      userId: creatorId,
+      name: creatorName.slice(0, 80),
       role: "owner",
       joinedAt: Date.now(),
     });
@@ -70,10 +103,12 @@ export const create = mutation({
 export const join = mutation({
   args: {
     groupId: v.id("studyGroups"),
-    userId: v.id("users"),
     name: v.string(),
   },
   handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to join a study group.");
+
     const group = await ctx.db.get(args.groupId);
     if (!group) throw new Error("Group not found");
     if (group.memberCount >= group.maxMembers) throw new Error("Group is full");
@@ -81,15 +116,19 @@ export const join = mutation({
     const existing = await ctx.db
       .query("studyGroupMembers")
       .withIndex("by_group", (q) => q.eq("groupId", args.groupId))
-      .collect();
-    if (existing.some((m) => m.userId === args.userId)) {
+      .filter((q) => q.eq(q.field("userId"), userId))
+      .first();
+    if (existing) {
       throw new Error("Already a member");
     }
 
+    const profile = await ctx.db.get(userId);
+    const memberName = profile?.name?.trim() || args.name.trim() || "Student";
+
     await ctx.db.insert("studyGroupMembers", {
       groupId: args.groupId,
-      userId: args.userId,
-      name: args.name,
+      userId,
+      name: memberName.slice(0, 80),
       role: "member",
       joinedAt: Date.now(),
     });
@@ -100,16 +139,25 @@ export const join = mutation({
 export const sendMessage = mutation({
   args: {
     groupId: v.id("studyGroups"),
-    userId: v.id("users"),
     authorName: v.string(),
     text: v.string(),
   },
   handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to send a message.");
+    if (!(await isMember(ctx, args.groupId, userId))) {
+      throw new Error("Join the group before posting.");
+    }
+
+    const profile = await ctx.db.get(userId);
+    const authorName =
+      profile?.name?.trim() || args.authorName.trim() || "Student";
+
     return await ctx.db.insert("studyGroupMessages", {
       groupId: args.groupId,
-      userId: args.userId,
-      authorName: args.authorName,
-      text: args.text,
+      userId,
+      authorName: authorName.slice(0, 80),
+      text: args.text.slice(0, 2000),
       createdAt: Date.now(),
     });
   },

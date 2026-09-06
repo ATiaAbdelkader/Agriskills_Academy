@@ -9,7 +9,7 @@ export default function CaseStudies() {
   const { user } = useAuth();
   const userId = user?._id;
   const studies = useQuery(api.caseStudies.list, {});
-  const myAttempts = useQuery(api.caseStudies.myAttempts, userId ? { userId } : "skip");
+  const myAttempts = useQuery(api.caseStudies.myAttempts, {});
   const submitCase = useMutation(api.caseStudies.submit);
 
   const [selected, setSelected] = useState<string | null>(null);
@@ -22,7 +22,7 @@ export default function CaseStudies() {
     if (!activeStudy || !userId) return;
     const answerArray = activeStudy.questions.map((_, i) => answers[i] ?? -1);
     try {
-      const result = await submitCase({ userId, caseStudyId: activeStudy._id, answers: answerArray });
+      const result = await submitCase({ caseStudyId: activeStudy._id, answers: answerArray });
       toast[result.passed ? "success" : "info"](
         result.passed ? `Passed! Score: ${result.score}%` : `Score: ${result.score}% — review the explanations`
       );

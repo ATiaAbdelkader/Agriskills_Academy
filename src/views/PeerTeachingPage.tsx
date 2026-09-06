@@ -16,7 +16,7 @@ export default function PeerTeachingPage() {
   );
   const myAnswers = useQuery(
     api.peerTeaching.myAnswers,
-    userId ? { userId } : "skip"
+    {}
   );
 
   const postAnswer = useMutation(api.peerTeaching.postAnswer);
@@ -32,7 +32,6 @@ export default function PeerTeachingPage() {
     }
     const name = user?.name ?? "Student";
     await postAnswer({
-      userId,
       authorName: name,
       courseId: selectedCourse as any,
       questionText: form.question,

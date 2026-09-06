@@ -1,10 +1,10 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 
 /** Create a soil test report */
 export const create = mutation({
   args: {
-    userId: v.id("users"),
     fieldName: v.string(),
     location: v.string(),
     soilType: v.string(),
@@ -46,17 +46,33 @@ export const create = mutation({
     if (soilType === "Sandy") recs.push("Sandy soil drains quickly. Add organic matter annually and use mulch to retain moisture.");
     else if (soilType === "Clay") recs.push("Clay soil retains water. Add gypsum and organic matter to improve drainage and structure.");
 
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to save a soil report.");
+
     return await ctx.db.insert("soilReports", {
-      ...args,
+      userId,
+      fieldName: args.fieldName,
+      location: args.location,
+      soilType: args.soilType,
+      ph: args.ph,
+      nitrogen: args.nitrogen,
+      phosphorus: args.phosphorus,
+      potassium: args.potassium,
+      organicMatter: args.organicMatter,
+      moisture: args.moisture,
+      notes: args.notes,
       recommendations: JSON.stringify(recs),
       createdAt: Date.now(),
     });
   },
 });
 
-/** Get user's soil reports */
+/** The signed-in user's soil reports */
 export const myReports = query({
-  args: { userId: v.id("users") },
-  handler: async (ctx, { userId }) =>
-    ctx.db.query("soilReports").withIndex("by_user", (q) => q.eq("userId", userId)).collect(),
+  args: {},
+  handler: async (ctx) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return [];
+    return await ctx.db.query("soilReports").withIndex("by_user", (q) => q.eq("userId", userId)).collect();
+  },
 });

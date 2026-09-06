@@ -1,5 +1,6 @@
 import { mutation, query, type QueryCtx } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 import type { Doc } from "./_generated/dataModel";
 
 type SeedBundle = {
@@ -56,6 +57,16 @@ async function withCourses(ctx: QueryCtx, bundle: Doc<"bundles">) {
       .map((slug) => bySlug.get(slug))
       .filter((course): course is Doc<"courses"> => course !== undefined),
   };
+}
+
+
+async function mustBeAdmin(ctx: any): Promise<void> {
+  const callerId = await getAuthUserId(ctx);
+  if (!callerId) throw new Error("Not signed in.");
+  const caller = await ctx.db.get(callerId);
+  if (caller?.role !== "admin") {
+    throw new Error("Administrator access required.");
+  }
 }
 
 export const list = query({
@@ -132,6 +143,7 @@ export const create = mutation({
     couponCode: v.string(),
   },
   handler: async (ctx, args) => {
+    await mustBeAdmin(ctx);
     const count = await ctx.db.query("bundles").collect();
     const courses = await ctx.db.query("courses").collect();
     const bySlug = new Map(courses.map((c) => [c.slug, c]));
@@ -160,6 +172,7 @@ export const update = mutation({
     published: v.optional(v.boolean()),
   },
   handler: async (ctx, { id, ...patch }) => {
+    await mustBeAdmin(ctx);
     const bundle = await ctx.db.get(id);
     if (!bundle) {
       throw new Error("Bundle not found.");
@@ -190,6 +203,7 @@ export const update = mutation({
 export const remove = mutation({
   args: { id: v.id("bundles") },
   handler: async (ctx, { id }) => {
+    await mustBeAdmin(ctx);
     await ctx.db.delete(id);
     return id;
   },

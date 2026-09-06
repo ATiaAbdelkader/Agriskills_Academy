@@ -1,10 +1,10 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 
-/** Create or update alumni profile */
+/** Create or update the signed-in user's alumni profile */
 export const upsertProfile = mutation({
   args: {
-    userId: v.id("users"),
     name: v.string(),
     graduationYear: v.number(),
     completedCourses: v.array(v.string()),
@@ -15,16 +15,49 @@ export const upsertProfile = mutation({
     location: v.optional(v.string()),
   },
   handler: async (ctx, args) => {
-    const existing = await ctx.db.query("alumniProfiles").withIndex("by_user", (q) => q.eq("userId", args.userId)).first();
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to create an alumni profile.");
+
+    const existing = await ctx.db.query("alumniProfiles").withIndex("by_user", (q) => q.eq("userId", userId)).first();
     if (existing) {
-      await ctx.db.patch(existing._id, args);
+      await ctx.db.patch(existing._id, {
+        name: args.name.slice(0, 80),
+        graduationYear: args.graduationYear,
+        completedCourses: args.completedCourses,
+        expertise: args.expertise,
+        bio: args.bio.slice(0, 1000),
+        availableForMentoring: args.availableForMentoring,
+        linkedinUrl: args.linkedinUrl,
+        location: args.location,
+      });
       return existing._id;
     }
-    return await ctx.db.insert("alumniProfiles", { ...args, createdAt: Date.now() });
+    return await ctx.db.insert("alumniProfiles", {
+      userId,
+      name: args.name.slice(0, 80),
+      graduationYear: args.graduationYear,
+      completedCourses: args.completedCourses,
+      expertise: args.expertise,
+      bio: args.bio.slice(0, 1000),
+      availableForMentoring: args.availableForMentoring,
+      linkedinUrl: args.linkedinUrl,
+      location: args.location,
+      createdAt: Date.now(),
+    });
   },
 });
 
-/** Get alumni profile */
+/** The signed-in user's own alumni profile */
+export const myProfile = query({
+  args: {},
+  handler: async (ctx) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return null;
+    return await ctx.db.query("alumniProfiles").withIndex("by_user", (q) => q.eq("userId", userId)).first();
+  },
+});
+
+/** Get an alumni profile (public directory lookup) */
 export const getProfile = query({
   args: { userId: v.id("users") },
   handler: async (ctx, { userId }) =>

@@ -1,5 +1,6 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 
 /** List all active case studies */
 export const list = query({
@@ -20,12 +21,13 @@ export const get = query({
 /** Submit a case study attempt */
 export const submit = mutation({
   args: {
-    userId: v.id("users"),
     caseStudyId: v.id("caseStudies"),
     answers: v.array(v.number()),
     reflection: v.optional(v.string()),
   },
-  handler: async (ctx, { userId, caseStudyId, answers, reflection }) => {
+  handler: async (ctx, { caseStudyId, answers, reflection }) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to attempt a case study.");
     const cs = await ctx.db.get(caseStudyId);
     if (!cs) throw new Error("Case study not found");
 
@@ -60,10 +62,12 @@ export const submit = mutation({
   },
 });
 
-/** My attempts */
+/** The signed-in user's attempts */
 export const myAttempts = query({
-  args: { userId: v.id("users") },
-  handler: async (ctx, { userId }) => {
+  args: {},
+  handler: async (ctx) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return [];
     const attempts = await ctx.db.query("caseStudyAttempts").withIndex("by_user", (q) => q.eq("userId", userId)).collect();
     const caseIds = [...new Set(attempts.map((a) => a.caseStudyId))];
     const cases = await Promise.all(caseIds.map((id) => ctx.db.get(id)));

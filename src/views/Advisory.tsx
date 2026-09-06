@@ -15,14 +15,14 @@ export default function Advisory() {
   const [showSetup, setShowSetup] = useState(false);
   const [locationForm, setLocationForm] = useState({ location: "", climateZone: "tropical" as const, soilType: "loam" });
 
-  const profile = useQuery(api.farmAdvisory.myProfile, userId ? { userId } : "skip");
-  const advisories = useQuery(api.farmAdvisory.getAdvisories, userId ? { userId, climateZone: profile?.climateZone } : "skip");
+  const profile = useQuery(api.farmAdvisory.myProfile, {});
+  const advisories = useQuery(api.farmAdvisory.getAdvisories, { climateZone: profile?.climateZone });
   const cropCalendar = useQuery(api.farmAdvisory.getCropCalendar, {});
   const saveLocation = useMutation(api.farmAdvisory.saveLocation);
 
   const handleSave = async () => {
     if (!userId || !locationForm.location) return;
-    await saveLocation({ userId, ...locationForm });
+    await saveLocation({ ...locationForm });
     toast.success("Location saved!");
     setShowSetup(false);
   };

@@ -1,10 +1,10 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
+import { getAuthUserId } from "@convex-dev/auth/server";
 
 export const activeChallenges = query({
   args: {},
   handler: async (ctx) => {
-    const now = Date.now();
     return await ctx.db
       .query("weeklyChallenges")
       .withIndex("by_active", (q) => q.eq("active", true))
@@ -13,29 +13,34 @@ export const activeChallenges = query({
 });
 
 export const myProgress = query({
-  args: { userId: v.id("users") },
-  handler: async (ctx, args) => {
+  args: {},
+  handler: async (ctx) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return [];
     return await ctx.db
       .query("challengeParticipations")
-      .withIndex("by_user_challenge", (q: any) => q.eq("userId", args.userId))
+      .withIndex("by_user_challenge", (q: any) => q.eq("userId", userId))
       .collect();
   },
 });
 
 export const join = mutation({
-  args: { challengeId: v.id("weeklyChallenges"), userId: v.id("users") },
+  args: { challengeId: v.id("weeklyChallenges") },
   handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to join challenges.");
+
     const existing = await ctx.db
       .query("challengeParticipations")
       .withIndex("by_user_challenge", (q: any) =>
-        q.eq("userId", args.userId).eq("challengeId", args.challengeId)
+        q.eq("userId", userId).eq("challengeId", args.challengeId)
       )
       .first();
     if (existing) return existing._id;
 
     return await ctx.db.insert("challengeParticipations", {
       challengeId: args.challengeId,
-      userId: args.userId,
+      userId,
       progress: 0,
       completed: false,
       claimed: false,
@@ -47,14 +52,20 @@ export const join = mutation({
 export const updateProgress = mutation({
   args: {
     challengeId: v.id("weeklyChallenges"),
-    userId: v.id("users"),
     increment: v.number(),
   },
   handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to track challenges.");
+
+    // Bounded increments only — the challenge reward economy is points-based,
+    // so refuse absurd client-supplied jumps.
+    const increment = Math.min(Math.max(Math.floor(args.increment), 1), 10);
+
     const participation = await ctx.db
       .query("challengeParticipations")
       .withIndex("by_user_challenge", (q: any) =>
-        q.eq("userId", args.userId).eq("challengeId", args.challengeId)
+        q.eq("userId", userId).eq("challengeId", args.challengeId)
       )
       .first();
     if (!participation) return;
@@ -62,7 +73,7 @@ export const updateProgress = mutation({
     const challenge = await ctx.db.get(args.challengeId);
     if (!challenge) return;
 
-    const newProgress = participation.progress + args.increment;
+    const newProgress = Math.min(participation.progress + increment, challenge.targetValue);
     const completed = newProgress >= challenge.targetValue;
     const patch: Record<string, unknown> = { progress: newProgress };
     if (completed && !participation.completed) {
@@ -76,8 +87,14 @@ export const updateProgress = mutation({
 export const claimReward = mutation({
   args: { participationId: v.id("challengeParticipations") },
   handler: async (ctx, args) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to claim rewards.");
+
     const participation = await ctx.db.get(args.participationId);
-    if (!participation || !participation.completed || participation.claimed) {
+    if (!participation || participation.userId !== userId) {
+      throw new Error("Challenge participation not found");
+    }
+    if (!participation.completed || participation.claimed) {
       throw new Error("Cannot claim reward");
     }
 
@@ -86,7 +103,7 @@ export const claimReward = mutation({
 
     const stats = await ctx.db
       .query("userStats")
-      .withIndex("by_user", (q) => q.eq("userId", participation.userId))
+      .withIndex("by_user", (q) => q.eq("userId", userId))
       .first();
     if (stats) {
       await ctx.db.patch(stats._id, {
@@ -117,6 +134,12 @@ export const createChallenge = mutation({
     endDate: v.number(),
   },
   handler: async (ctx, args) => {
+    const callerId = await getAuthUserId(ctx);
+    if (!callerId) throw new Error("Not signed in.");
+    const caller = await ctx.db.get(callerId);
+    if (caller?.role !== "admin") {
+      throw new Error("Administrator access required.");
+    }
     return await ctx.db.insert("weeklyChallenges", {
       ...args,
       active: true,
