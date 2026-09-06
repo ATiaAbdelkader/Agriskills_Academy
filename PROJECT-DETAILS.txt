@@ -188,15 +188,20 @@ OTHER:
   ✓ Waitlist management
 
 TESTING:
-  ✓ Vitest unit suite: 13 files / 112 tests over the pure lib layer
-  ✓ npm/bun test: `bun run test` (vitest run)
-  ✓ Contracts covered: course↔download mapping, 7-locale i18n key parity,
-    fallback catalog integrity, certificate expiry math, RFC 5545 .ics
-    output, CSV quoting, competency scoring + gap analysis, both competency
-    registries (disjoint, display-ready), image fallback chain, gamification
-    point economy, offline store, cn() merger
-  ✓ Bugs the suite caught on first run: 19 missing Hindi translation keys,
-    RFC 5545 fold-line overflow in the .ics generator
+  ✓ Vitest unit suite: 14 files / 131 tests, `bun run test` (vitest run)
+  ✓ Pure-lib contracts (src/lib/*.test.ts): course↔download mapping,
+    7-locale i18n key parity, fallback catalog integrity, certificate
+    expiry math, RFC 5545 .ics output, CSV quoting, competency scoring +
+    gap analysis, both competency registries (disjoint, display-ready),
+    image fallback chain, gamification point economy, offline store, cn()
+  ✓ Convex backend security suite (tests/convex.security.test.ts, via
+    convex-test in-memory backend): identity scoping on store/challenges/
+    referrals/wishlists, reward single-claim + ownership, progress-increment
+    clamps, referral self-refer + code-reuse guards, admin-only course CRUD,
+    self-scoped private queries. Tests live OUTSIDE src/convex/ so `convex
+    dev` never bundles them; modules load via import.meta.glob.
+  ✓ Bugs the suite caught: 19 missing Hindi translation keys, RFC 5545
+    fold-line overflow in the .ics generator
 
 ================================================================================
                           FILE STRUCTURE (KEY FILES)
