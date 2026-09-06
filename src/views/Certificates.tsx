@@ -8,6 +8,7 @@ import { useAuth } from "@/hooks/use-auth";
 import { useQuery } from "@/lib/convex-react-safe";
 import { Award, Download, Eye, Leaf, Loader2, Lock, RefreshCcw, Sprout } from "lucide-react";
 import { certificateExpiry, formatShortDate } from "@/lib/format";
+import { getCourseDownloadSlugs } from "@/lib/course-downloads";
 
 function certIdOf(courseId: string, userId: string): string {
   return `AGS-${courseId.slice(-4).toUpperCase()}-${userId
@@ -27,6 +28,7 @@ export default function Certificates() {
   const { user } = useAuth();
   const progress = useQuery(api.progress.myProgress);
   const courses = useQuery(api.courses.list);
+  const downloads = useQuery(api.downloads.list);
 
   const loading = progress === undefined || courses === undefined;
   const byId = new Map((courses ?? []).map((c) => [c._id, c]));
@@ -99,6 +101,11 @@ export default function Certificates() {
             <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {earned.map(({ progress: entry, course }) => {
                 const expiry = certificateExpiry(entry.updatedAt);
+                const wanted = getCourseDownloadSlugs(course.slug);
+                const tools =
+                  wanted.length === 0
+                    ? []
+                    : (downloads ?? []).filter((d) => wanted.includes(d.slug));
                 return (
                 <div
                   key={entry.courseId}
@@ -181,6 +188,31 @@ export default function Certificates() {
                         </Link>
                       </Button>
                     </div>
+                    {tools.length > 0 && (
+                      <div className="border-t border-dashed border-border pt-3">
+                        <p className="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-wider text-term-green">
+                          <Download className="size-3" />
+                          // field tools for this course
+                        </p>
+                        <ul className="mt-1.5 space-y-1">
+                          {tools.map((d) => (
+                            <li key={d._id}>
+                              <Link
+                                href={`/downloads/${d.slug}`}
+                                className="flex items-baseline justify-between gap-2 text-xs text-term-green hover:underline"
+                              >
+                                <span className="min-w-0 truncate">
+                                  {d.title}
+                                </span>
+                                <span className="shrink-0 text-[10px] text-term-amber">
+                                  free
+                                </span>
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
                     {expiry.expired && (
                       <Button
                         asChild
