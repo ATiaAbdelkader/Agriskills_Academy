@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse57: ExtraCourse = {
   title: "AI-Powered Crop Monitoring",
   description: "Master the use of drones, satellite imagery, and computer vision to monitor crop health, detect stress early, and optimize field management using artificial intelligence.",
-  category: "AI in Agriculture",
+  category: "AgTech & AI",
   priceCents: 0,
   durationMinutes: 2400,
   instructor: "Dr. Priya Sharma",

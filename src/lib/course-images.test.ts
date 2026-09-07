@@ -26,12 +26,19 @@ describe("courseImages", () => {
 });
 
 describe("categoryImages", () => {
-  it("maps the known catalog categories to canonical URLs", () => {
+  it("maps every catalog category to a canonical URL", () => {
+    // Must mirror the consolidated 10-category taxonomy exactly.
     expect(Object.keys(categoryImages)).toEqual([
-      "Core Foundations",
-      "Garden & Landscape",
-      "Innovative & Specialized",
-      "AI in Agriculture",
+      "Foundations",
+      "Soil & Water",
+      "Crops & Plant Health",
+      "Livestock & Aquaculture",
+      "Agribusiness & Management",
+      "Sustainable Agriculture",
+      "Innovative & Specialty Farming",
+      "AgTech & AI",
+      "Post-Harvest & Food Safety",
+      "Practical Skills & Safety",
     ]);
     for (const url of Object.values(categoryImages)) {
       expect(url).toMatch(UNSPLASH_URL);
@@ -46,8 +53,8 @@ describe("getCourseImage fallback chain", () => {
   });
 
   it("falls back to the category image for unmapped slugs", () => {
-    expect(getCourseImage("no-such-course", "AI in Agriculture")).toBe(
-      categoryImages["AI in Agriculture"],
+    expect(getCourseImage("no-such-course", "AgTech & AI")).toBe(
+      categoryImages["AgTech & AI"],
     );
   });
 

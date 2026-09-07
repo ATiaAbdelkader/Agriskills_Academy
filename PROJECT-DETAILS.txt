@@ -228,6 +228,24 @@ CLEANUP:
     duplicate of package.json), package-lock.json (stale npm lockfile —
     bun.lock is canonical)
 
+CATALOG (90 courses):
+  ✓ New Course 86 — Staple Crop Production: Maize, Rice & Cereals
+  ✓ New Course 87 — Cattle & Dairy Herd Management
+  ✓ New Course 88 — Agrometeorology & Weather Risk
+  ✓ New Course 89 — Agroecology & Permaculture Design
+  ✓ New Course 90 — Farmer Cooperatives & Producer Organizations
+    (all with competency-passport mappings + logged resources)
+  ✓ Deduped exact-duplicate pairs (67 & 70 previously shared slugs with
+    46 & 45 and never seeded) — now distinct courses, catalog is 90 unique
+    seedable courses
+  ✓ Category-taxonomy consolidation: 27 ad-hoc categories → 10 canonical
+    (Foundations, Soil & Water, Crops & Plant Health, Livestock &
+    Aquaculture, Agribusiness & Management, Sustainable Agriculture,
+    Innovative & Specialty Farming, AgTech & AI, Post-Harvest & Food
+    Safety, Practical Skills & Safety). Applied across all 90 courses;
+    frontend filters are data-driven; CourseCompare/KnowledgeBase color
+    maps + category image fallback map + their tests updated
+
 ================================================================================
                           FILE STRUCTURE (KEY FILES)
 ================================================================================

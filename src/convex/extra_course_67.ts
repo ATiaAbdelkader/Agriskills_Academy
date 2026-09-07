@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse67: ExtraCourse = {
   title: "Vertical Farming Systems & Indoor Climate Engineering",
   description: "Master indoor and vertical farming systems -- hydroponics, aeroponics, and aquaponics -- to grow crops year-round with minimal water and maximum yield in controlled environments.",
-  category: "Modern Agriculture",
+  category: "Innovative & Specialty Farming",
   priceCents: 0,
   durationMinutes: 1800,
   instructor: "Dr. Kenji Tanaka",

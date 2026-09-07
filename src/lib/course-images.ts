@@ -64,10 +64,16 @@ export const courseImages: Record<string, string> = {
 
 /** Category-level fallback images keyed by category name. */
 export const categoryImages: Record<string, string> = {
-  "Core Foundations": `https://images.unsplash.com/photo-1500382017468-9049fed747ef?${W}`,
-  "Garden & Landscape": `https://images.unsplash.com/photo-1416879595882-3373a0480b5b?${W}`,
-  "Innovative & Specialized": `https://images.unsplash.com/photo-1563514227147-6d2ff665a6a0?${W}`,
-  "AI in Agriculture": `https://images.unsplash.com/photo-1628352081506-83c43123ed6d?${W}`,
+  Foundations: `https://images.unsplash.com/photo-1500382017468-9049fed747ef?${W}`,
+  "Soil & Water": `https://images.unsplash.com/photo-1586771107445-b35a7c5f1e2c?${W}`,
+  "Crops & Plant Health": `https://images.unsplash.com/photo-1501004318855-b174af8f498e?${W}`,
+  "Livestock & Aquaculture": `https://images.unsplash.com/photo-1500595046743-cd271d694d30?${W}`,
+  "Agribusiness & Management": `https://images.unsplash.com/photo-1628352081506-83c43123ed6d?${W}`,
+  "Sustainable Agriculture": `https://images.unsplash.com/photo-1500382017468-9049fed747ef?${W}`,
+  "Innovative & Specialty Farming": `https://images.unsplash.com/photo-1563514227147-6d2ff665a6a0?${W}`,
+  "AgTech & AI": `https://images.unsplash.com/photo-1628352081506-83c43123ed6d?${W}`,
+  "Post-Harvest & Food Safety": `https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?${W}`,
+  "Practical Skills & Safety": `https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?${W}`,
 };
 
 /** Default hero image when no specific match is found. */

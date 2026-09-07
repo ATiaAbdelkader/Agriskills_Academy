@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse75: ExtraCourse = {
   title: "Sustainable Aquaponics Systems",
   description: "Design and operate aquaponic systems that combine fish farming and hydroponic plant production in a closed-loop sustainable ecosystem producing both protein and vegetables.",
-  category: "Modern Agriculture",
+  category: "Livestock & Aquaculture",
   priceCents: 0,
   durationMinutes: 1500,
   instructor: "Dr. Michael Okafor",

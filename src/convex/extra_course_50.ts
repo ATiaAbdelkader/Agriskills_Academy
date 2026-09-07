@@ -18,7 +18,7 @@ export type ExtraCourse = {
 export const extraCourse50: ExtraCourse = {
   title: "Carbon Farming & Climate Markets",
   description: "Learn to earn money from carbon sequestration. Master soil carbon measurement, carbon credit protocols, verification processes, and how to build a profitable carbon farming business.",
-  category: "Innovative Farming",
+  category: "Sustainable Agriculture",
   duration: "6 weeks",
   difficulty: "Advanced",
   priceCents: 0,

@@ -18,7 +18,7 @@ export type ExtraCourse = {
 export const extraCourse52: ExtraCourse = {
   title: "Snail Farming (Heliculture)",
   description: "Learn to raise snails for profit — a low-cost, high-margin protein source. Master housing, breeding, feeding, harvesting, and marketing snails and snail products.",
-  category: "Innovative Farming",
+  category: "Innovative & Specialty Farming",
   duration: "6 weeks",
   difficulty: "Beginner",
   priceCents: 0,

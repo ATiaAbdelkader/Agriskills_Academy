@@ -18,7 +18,7 @@ export const extraCourse35: ExtraCourse = {
   title: "AI Prompt Writing for Agriculture",
   description:
     "Master the art of writing effective AI prompts for farming decisions — from crop recommendation queries to soil analysis requests. Learn structured prompt frameworks that get precise, actionable answers from AI tools.",
-  category: "AgTech",
+  category: "AgTech & AI",
   duration: "4 weeks",
   difficulty: "Beginner",
   priceCents: 4900,

@@ -18,7 +18,7 @@ export type ExtraCourse = {
 export const extraCourse47: ExtraCourse = {
   title: "Regenerative Agriculture",
   description: "Learn farming practices that restore soil health, sequester carbon, increase biodiversity, and build climate resilience. Master no-till, cover crops, composting, holistic grazing, and integrated pest management.",
-  category: "Innovative Farming",
+  category: "Sustainable Agriculture",
   duration: "8 weeks",
   difficulty: "Intermediate",
   priceCents: 0,

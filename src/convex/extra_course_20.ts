@@ -13,7 +13,7 @@ type ExtraCourse = {
 };
 
 export const extraCourse20: ExtraCourse = {
-  category: "Post-Harvest",
+  category: "Post-Harvest & Food Safety",
   title: "Post-Harvest Handling & Storage",
   description:
     "What you do after harvest determines what you earn. Master cooling, curing, packaging, and storage systems that preserve quality and extend shelf life.",

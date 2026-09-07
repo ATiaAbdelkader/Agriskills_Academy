@@ -18,7 +18,7 @@ export const extraCourse30: ExtraCourse = {
   title: "IoT Soil Sensing & Smart Data Collection",
   description:
     "Master the fundamentals of IoT-based soil monitoring using sensors, Modbus protocols, and real-time data pipelines. Learn to deploy sensor networks, collect soil parameters (NPK, pH, moisture, EC, temperature), and build dashboards for precision agriculture.",
-  category: "AgTech",
+  category: "AgTech & AI",
   duration: "6 weeks",
   difficulty: "Intermediate",
   priceCents: 0,

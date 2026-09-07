@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse68: ExtraCourse = {
   title: "Regenerative Agriculture & Carbon Farming",
   description: "Learn regenerative farming practices that restore soil health, sequester carbon, and build resilient ecosystems while maintaining profitable operations.",
-  category: "Sustainable Farming",
+  category: "Sustainable Agriculture",
   priceCents: 0,
   durationMinutes: 1800,
   instructor: "Dr. Sarah Mitchell",

@@ -18,7 +18,7 @@ export const extraCourse41: ExtraCourse = {
   title: "Irrigation Engineering & Design",
   description:
     "Design and implement efficient irrigation systems: drip, sprinkler, surface, and smart systems. Learn hydraulics, system sizing, scheduling, and water-use efficiency for any scale.",
-  category: "Water Management",
+  category: "Soil & Water",
   duration: "6 weeks",
   difficulty: "Advanced",
   priceCents: 0,

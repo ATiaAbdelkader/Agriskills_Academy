@@ -21,7 +21,7 @@ export const extraCourse26: ExtraCourse = {
   title: "Smart Farming & Data-Driven Agriculture",
   description:
     "Master precision agriculture technologies including IoT sensors, GPS guidance, drone monitoring, data analytics, and decision support systems.",
-  category: "AgTech",
+  category: "AgTech & AI",
   priceCents: 0,
   durationMinutes: 4000,
   order: 26,

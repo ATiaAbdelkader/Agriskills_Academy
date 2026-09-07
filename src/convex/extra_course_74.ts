@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse74: ExtraCourse = {
   title: "Agricultural Robotics & Automation",
   description: "Explore the latest agricultural robots -- autonomous tractors, weeding robots, harvesting arms, and drone swarms -- that are transforming labor-intensive farming into precision automated operations.",
-  category: "AgriTech",
+  category: "AgTech & AI",
   priceCents: 0,
   durationMinutes: 1800,
   instructor: "Dr. Ravi Patel",

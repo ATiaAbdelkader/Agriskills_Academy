@@ -23,7 +23,7 @@ export const extraCourse24: ExtraCourse = {
   title: "Plant Disease Identification & Management",
   description:
     "Learn to identify and manage 26 plant diseases across 14 crop species using visual diagnosis, integrated pest management, and organic solutions. Based on the PlantVillage dataset of 54,306 plant leaf images.",
-  category: "Plant Health",
+  category: "Crops & Plant Health",
   priceCents: 0,
   durationMinutes: 4000,
   order: 24,

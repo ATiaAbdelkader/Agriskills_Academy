@@ -18,7 +18,7 @@ export type ExtraCourse = {
 export const extraCourse56: ExtraCourse = {
   title: "Milk & Dairy Processing",
   description: "Master the art and science of dairy processing. Learn pasteurization, cheese making, yogurt, butter, ice cream, and how to build a profitable artisan dairy business.",
-  category: "Innovative Farming",
+  category: "Post-Harvest & Food Safety",
   duration: "8 weeks",
   difficulty: "Intermediate",
   priceCents: 0,

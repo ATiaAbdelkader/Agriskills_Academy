@@ -18,7 +18,7 @@ export const extraCourse31: ExtraCourse = {
   title: "AI Crop Recommendation Systems",
   description:
     "Learn to build ML systems that recommend optimal crops based on soil parameters, weather data, and geographic conditions. Covers feature engineering, ensemble methods, conformal prediction, and deployment using the AgroAI Crop Recommendation Engine.",
-  category: "AgTech",
+  category: "AgTech & AI",
   duration: "8 weeks",
   difficulty: "Advanced",
   priceCents: 0,

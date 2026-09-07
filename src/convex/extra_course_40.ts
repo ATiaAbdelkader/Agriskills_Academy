@@ -18,7 +18,7 @@ export const extraCourse40: ExtraCourse = {
   title: "Urban Farming & Hydroponics",
   description:
     "Master soilless farming: hydroponic systems, container farms, vertical agriculture, aeroponics, and running a profitable urban farm business in any space.",
-  category: "Horticulture",
+  category: "Innovative & Specialty Farming",
   duration: "6 weeks",
   difficulty: "Intermediate",
   priceCents: 0,

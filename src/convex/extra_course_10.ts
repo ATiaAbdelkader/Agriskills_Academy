@@ -13,7 +13,7 @@ type ExtraCourse = {
 };
 
 export const extraCourse10: ExtraCourse = {
-  category: "Practice & Safety",
+  category: "Practical Skills & Safety",
   title: "Sprayer Calibration & Safe Application",
   description:
     "Calibrate before you spray: nozzles, speed, and the math that keep every application on target — and every operator out of the drift.",

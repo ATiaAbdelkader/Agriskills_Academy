@@ -18,7 +18,7 @@ export type ExtraCourse = {
 export const extraCourse45: ExtraCourse = {
   title: "Mushroom Cultivation & Mycology",
   description: "Learn to grow high-value mushrooms from substrate preparation to harvest. Covers oyster, shiitake, lion's mane, and medicinal mushrooms with low-space, high-profit cultivation techniques.",
-  category: "Innovative Farming",
+  category: "Innovative & Specialty Farming",
   duration: "6 weeks",
   difficulty: "Beginner",
   priceCents: 0,

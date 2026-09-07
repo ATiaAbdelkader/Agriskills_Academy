@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse61: ExtraCourse = {
   title: "AI-Based Soil Analysis",
   description: "Use AI and spectroscopic analysis to assess soil health, predict nutrient availability, and generate precision management recommendations without traditional lab testing.",
-  category: "AI in Agriculture",
+  category: "AgTech & AI",
   priceCents: 0,
   durationMinutes: 2400,
   instructor: "Dr. Sarah Kim",

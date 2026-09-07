@@ -18,7 +18,7 @@ export const extraCourse36: ExtraCourse = {
   title: "Drone Technology in Agriculture",
   description:
     "Learn to use agricultural drones for crop monitoring, precision spraying, field mapping, and yield estimation. From flight planning to data analysis, master the tools that are transforming modern farming.",
-  category: "AgTech",
+  category: "AgTech & AI",
   duration: "6 weeks",
   difficulty: "Intermediate",
   priceCents: 6900,

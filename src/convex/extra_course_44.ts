@@ -18,7 +18,7 @@ export type ExtraCourse = {
 export const extraCourse44: ExtraCourse = {
   title: "Aquaponics Systems",
   description: "Master the art of combining aquaculture and hydroponics in a symbiotic closed-loop system. Learn to design, build, and operate aquaponics setups that produce fish and vegetables simultaneously with 90% less water than traditional farming.",
-  category: "Innovative Farming",
+  category: "Livestock & Aquaculture",
   duration: "8 weeks",
   difficulty: "Intermediate",
   priceCents: 0,

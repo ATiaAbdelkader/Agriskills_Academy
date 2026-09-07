@@ -18,7 +18,7 @@ export type ExtraCourse = {
 export const extraCourse42: ExtraCourse = {
   title: "Black Soldier Fly Farming",
   description: "Master the fastest-growing protein source in agriculture. Learn BSF lifecycle, waste-to-feed conversion, larval rearing, and how to build a profitable BSF farm for animal feed and waste management.",
-  category: "Innovative Farming",
+  category: "Innovative & Specialty Farming",
   duration: "8 weeks",
   difficulty: "Intermediate",
   priceCents: 0,

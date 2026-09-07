@@ -16,7 +16,7 @@ export const extraCourse86: ExtraCourse = {
   title: "Staple Crop Production: Maize, Rice & Cereals",
   description:
     "Grow the world's staple cereals from seedbed to market — crop choice, plant populations, nutrient budgets, water timing, IPM, and safe drying and storage that protect both yield and value.",
-  category: "Crop Science",
+  category: "Crops & Plant Health",
   priceCents: 0,
   durationMinutes: 960,
   instructor: "Daniel Ochieng",

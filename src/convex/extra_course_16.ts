@@ -13,7 +13,7 @@ type ExtraCourse = {
 };
 
 export const extraCourse16: ExtraCourse = {
-  category: "Horticulture",
+  category: "Crops & Plant Health",
   title: "Garden Design & Layout",
   description:
     "Plan and build productive, beautiful gardens — from backyard beds to market-scale plots. Master spacing, companions, pathways, and seasonal layout strategies.",

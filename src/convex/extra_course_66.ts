@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse66: ExtraCourse = {
   title: "AI-Driven Climate Adaptation for Agriculture",
   description: "Use AI to predict droughts, floods, and extreme weather impacts on crops, enabling climate-smart farming decisions and building resilient agricultural systems.",
-  category: "AI in Agriculture",
+  category: "AgTech & AI",
   priceCents: 0,
   durationMinutes: 2400,
   instructor: "Dr. Amara Diallo",

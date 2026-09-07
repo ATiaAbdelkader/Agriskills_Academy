@@ -18,7 +18,7 @@ export type ExtraCourse = {
 export const extraCourse49: ExtraCourse = {
   title: "Agrivoltaics (Solar Farming)",
   description: "Learn to combine solar energy production with agriculture on the same land. Master panel design, crop selection, livestock integration, and how to build dual-income solar farms.",
-  category: "Innovative Farming",
+  category: "Innovative & Specialty Farming",
   duration: "6 weeks",
   difficulty: "Intermediate",
   priceCents: 0,

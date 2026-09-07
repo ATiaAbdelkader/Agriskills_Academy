@@ -21,7 +21,7 @@ export const extraCourse27: ExtraCourse = {
   title: "Seed Science & Nursery Technology",
   description:
     "Master seed biology, germination optimization, nursery establishment, and transplanting techniques. Based on OpenFarm crop data covering 340 crop varieties.",
-  category: "Horticulture",
+  category: "Crops & Plant Health",
   priceCents: 0,
   durationMinutes: 3600,
   order: 27,

@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse73: ExtraCourse = {
   title: "Urban Agriculture & Rooftop Farming",
   description: "Design and operate productive urban farms -- rooftop gardens, container farms, community plots, and hydroponic systems -- bringing fresh food production into cities.",
-  category: "Urban Farming",
+  category: "Innovative & Specialty Farming",
   priceCents: 0,
   durationMinutes: 1500,
   instructor: "Maria Gonzalez",

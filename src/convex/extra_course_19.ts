@@ -13,7 +13,7 @@ type ExtraCourse = {
 };
 
 export const extraCourse19: ExtraCourse = {
-  category: "Livestock & Pollinators",
+  category: "Livestock & Aquaculture",
   title: "Beekeeping & Pollination Services",
   description:
     "Start a beekeeping operation and offer pollination services to neighboring farms. From hive setup to honey extraction and colony management.",

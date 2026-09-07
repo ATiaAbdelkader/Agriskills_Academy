@@ -18,7 +18,7 @@ export const extraCourse34: ExtraCourse = {
   title: "Machine Learning Pipeline for Agriculture",
   description:
     "Build end-to-end ML pipelines for agricultural applications. Covers data preprocessing, feature engineering, model selection, hyperparameter tuning with Optuna, evaluation methodology, production inference, and continuous retraining.",
-  category: "AgTech",
+  category: "AgTech & AI",
   duration: "8 weeks",
   difficulty: "Advanced",
   priceCents: 0,

@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse58: ExtraCourse = {
   title: "Machine Learning for Yield Prediction",
   description: "Learn to build ML models that predict crop yields using weather data, soil sensors, satellite imagery, and historical records — enabling better planning and risk management.",
-  category: "AI in Agriculture",
+  category: "AgTech & AI",
   priceCents: 0,
   durationMinutes: 2400,
   instructor: "Dr. Marcus Chen",

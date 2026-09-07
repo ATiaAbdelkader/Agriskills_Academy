@@ -13,7 +13,7 @@ type ExtraCourse = {
 };
 
 export const extraCourse17: ExtraCourse = {
-  category: "Horticulture",
+  category: "Crops & Plant Health",
   title: "Plant Propagation & Nursery Management",
   description:
     "Multiply your stock and cut costs: master seeds, cuttings, grafting, and nursery setup. From kitchen table to commercial nursery.",

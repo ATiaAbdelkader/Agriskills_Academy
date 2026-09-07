@@ -18,7 +18,7 @@ export const extraCourse37: ExtraCourse = {
   title: "Agricultural Economics & Market Analysis",
   description:
     "Master the economics of farming: market analysis, commodity pricing, value chains, farm financial management, and strategies for maximizing profitability.",
-  category: "Agricultural Science",
+  category: "Agribusiness & Management",
   duration: "6 weeks",
   difficulty: "Intermediate",
   priceCents: 0,

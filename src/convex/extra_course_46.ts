@@ -18,7 +18,7 @@ export type ExtraCourse = {
 export const extraCourse46: ExtraCourse = {
   title: "Vertical Farming & Controlled Environment Agriculture",
   description: "Master indoor farming technology — grow crops in stacked layers with LED lighting, hydroponics, and climate control. Learn to design, build, and operate vertical farms for year-round production.",
-  category: "Innovative Farming",
+  category: "Innovative & Specialty Farming",
   duration: "8 weeks",
   difficulty: "Advanced",
   priceCents: 0,

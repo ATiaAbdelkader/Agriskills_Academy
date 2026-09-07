@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse81: ExtraCourse = {
   title: "Farm Machinery Operation & Safety",
   description: "Operate tractors, implements, and harvest equipment safely and efficiently — pre-start checks, PTO safety, rollover prevention, and maintenance fundamentals.",
-  category: "Practical Skills",
+  category: "Practical Skills & Safety",
   priceCents: 0,
   durationMinutes: 1200,
   instructor: "Marco Jensen",

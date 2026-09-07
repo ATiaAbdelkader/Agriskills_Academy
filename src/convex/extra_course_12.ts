@@ -13,7 +13,7 @@ type ExtraCourse = {
 };
 
 export const extraCourse12: ExtraCourse = {
-  category: "Core Skills",
+  category: "Soil & Water",
   title: "Compost, Cover Crops & Building Soil Biology",
   description:
     "Feed the living part of your soil: make compost that works, choose cover crops on purpose, and measure the biology you are building.",

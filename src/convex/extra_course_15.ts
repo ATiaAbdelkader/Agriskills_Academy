@@ -13,7 +13,7 @@ type ExtraCourse = {
 };
 
 export const extraCourse15: ExtraCourse = {
-  category: "Business & Management",
+  category: "Agribusiness & Management",
   title: "Managing an Agriculture Project",
   description:
     "Take an agri idea from scope to handover: goals, plans, budgets, tracking, risk, and the lessons that make the next project cheaper.",

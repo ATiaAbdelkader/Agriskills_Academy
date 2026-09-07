@@ -13,7 +13,7 @@ type ExtraCourse = {
 };
 
 export const extraCourse11: ExtraCourse = {
-  category: "Core Skills",
+  category: "Innovative & Specialty Farming",
   title: "Greenhouse & Protected Cropping",
   description:
     "Run a greenhouse like a control system: climate, water, light and pests under one roof — and a plan for each.",

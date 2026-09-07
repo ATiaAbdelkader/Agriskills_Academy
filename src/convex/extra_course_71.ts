@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse71: ExtraCourse = {
   title: "AI-Powered Livestock Health Monitoring",
   description: "Deploy AI and IoT sensors to monitor animal health in real-time -- detecting disease early, tracking behavior patterns, and optimizing feed management for cattle, poultry, and swine operations.",
-  category: "AI in Agriculture",
+  category: "AgTech & AI",
   priceCents: 0,
   durationMinutes: 1800,
   instructor: "Dr. Priya Sharma",

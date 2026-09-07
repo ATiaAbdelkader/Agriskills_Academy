@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse85: ExtraCourse = {
   title: "Farm Record Keeping & Digital Accounting",
   description: "Build a record system that actually gets used — enterprise tracking, cash flow, digital tools, tax readiness, and turning data into management decisions.",
-  category: "Agribusiness",
+  category: "Agribusiness & Management",
   priceCents: 0,
   durationMinutes: 1200,
   instructor: "Laura Whitfield",

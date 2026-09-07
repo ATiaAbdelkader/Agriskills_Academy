@@ -18,16 +18,15 @@ type ContentItem = {
 
 const CATEGORY_COLORS: Record<string, string> = {
   Foundations: "bg-terminal-green/10 text-terminal-green border-terminal-green/20",
-  "Core Skills": "bg-amber-500/10 text-amber-700 border-amber-500/20",
-  Horticulture: "bg-emerald-500/10 text-emerald-700 border-emerald-500/20",
-  AgTech: "bg-blue-500/10 text-blue-700 border-blue-500/20",
+  "Soil & Water": "bg-cyan-500/10 text-cyan-700 border-cyan-500/20",
+  "Crops & Plant Health": "bg-teal-500/10 text-teal-700 border-teal-500/20",
+  "Livestock & Aquaculture": "bg-orange-500/10 text-orange-700 border-orange-500/20",
+  "Agribusiness & Management": "bg-indigo-500/10 text-indigo-700 border-indigo-500/20",
   "Sustainable Agriculture": "bg-green-500/10 text-green-700 border-green-500/20",
-  "Plant Health": "bg-red-500/10 text-red-700 border-red-500/20",
-  Livestock: "bg-orange-500/10 text-orange-700 border-orange-500/20",
-  "Farm Operations": "bg-indigo-500/10 text-indigo-700 border-indigo-500/20",
-  "Crop Science": "bg-teal-500/10 text-teal-700 border-teal-500/20",
-  "Water Management": "bg-cyan-500/10 text-cyan-700 border-cyan-500/20",
-  "Agricultural Science": "bg-violet-500/10 text-violet-700 border-violet-500/20",
+  "Innovative & Specialty Farming": "bg-emerald-500/10 text-emerald-700 border-emerald-500/20",
+  "AgTech & AI": "bg-blue-500/10 text-blue-700 border-blue-500/20",
+  "Post-Harvest & Food Safety": "bg-violet-500/10 text-violet-700 border-violet-500/20",
+  "Practical Skills & Safety": "bg-amber-500/10 text-amber-700 border-amber-500/20",
 };
 
 export default function KnowledgeBase() {

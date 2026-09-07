@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse83: ExtraCourse = {
   title: "Good Agricultural Practices & Food Safety",
   description: "Implement GAP standards and food safety systems on the farm — contamination prevention, water testing, worker hygiene, traceability, and audit readiness.",
-  category: "Quality & Certification",
+  category: "Post-Harvest & Food Safety",
   priceCents: 0,
   durationMinutes: 1200,
   instructor: "Dr. Camille Rousseau",

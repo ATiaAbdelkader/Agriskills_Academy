@@ -13,7 +13,7 @@ type ExtraCourse = {
 };
 
 export const extraCourse14: ExtraCourse = {
-  category: "Business & Management",
+  category: "Agribusiness & Management",
   title: "Business Model Canvas in Agriculture",
   description:
     "Put any agri project on one page: customers, value, channels, revenue, costs, and the partners who make it work — then test it before you spend.",

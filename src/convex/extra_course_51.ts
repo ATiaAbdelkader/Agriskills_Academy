@@ -18,7 +18,7 @@ export type ExtraCourse = {
 export const extraCourse51: ExtraCourse = {
   title: "Seaweed & Algae Farming",
   description: "Master ocean and freshwater farming of seaweed and microalgae. Learn cultivation techniques, harvesting, processing, and how to build a profitable aquafarming business with zero freshwater or fertilizer inputs.",
-  category: "Innovative Farming",
+  category: "Livestock & Aquaculture",
   duration: "6 weeks",
   difficulty: "Beginner",
   priceCents: 0,

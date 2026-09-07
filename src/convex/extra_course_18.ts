@@ -13,7 +13,7 @@ type ExtraCourse = {
 };
 
 export const extraCourse18: ExtraCourse = {
-  category: "Soil Science",
+  category: "Soil & Water",
   title: "Composting & Soil Amendments",
   description:
     "Turn waste into fertility. Master hot composting, vermicomposting, bokashi, and the science of soil amendments that rebuild degraded land.",

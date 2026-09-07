@@ -21,7 +21,7 @@ export const extraCourse28: ExtraCourse = {
   title: "Sustainable Pest Management",
   description:
     "Master integrated pest management using biological controls, cultural practices, and targeted treatments to minimize environmental impact.",
-  category: "Plant Health",
+  category: "Crops & Plant Health",
   priceCents: 0,
   durationMinutes: 3600,
   order: 28,

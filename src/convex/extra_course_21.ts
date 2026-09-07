@@ -13,7 +13,7 @@ type ExtraCourse = {
 };
 
 export const extraCourse21: ExtraCourse = {
-  category: "Farm Operations",
+  category: "Practical Skills & Safety",
   title: "Farm Equipment & Machinery Basics",
   description:
     "Select, operate, and maintain the machinery that multiplies your labor. From hand tools to tractors — the right equipment at the right scale.",

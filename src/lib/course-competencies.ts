@@ -287,6 +287,26 @@ export const courseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Prepare for extreme events", description: "Can execute a pre-storm checklist and maintain a one-page farm emergency plan", category: "practical", methods: ["portfolio", "peer_review"], targetLevel: 3 },
     { title: "Design a climate-resilient farm plan", description: "Can score climate risk, choose mitigations, and write a 12-month resilient plan", category: "practical", methods: ["portfolio", "quiz"], targetLevel: 4 },
   ],
+
+  // ── Course 89: Agroecology & Permaculture Design ──
+  "agroecology-permaculture-design": [
+    { title: "Audit a farm against agroecology elements", description: "Can score a farm against FAO's 10 elements and track the transition trend", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 3 },
+    { title: "Map zones and sectors", description: "Can produce a site map with zones, sectors, and element placement decisions", category: "practical", methods: ["portfolio", "fieldwork"], targetLevel: 4 },
+    { title: "Design productive guilds", description: "Can assemble a multi-layer plant guild with roles, spacing, and bloom coverage", category: "skill", methods: ["portfolio", "demonstration"], targetLevel: 4 },
+    { title: "Harvest water in the landscape", description: "Can site and build swales, keyline, and ponds with safe spillways", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
+    { title: "Close the nutrient loops", description: "Can design compost, mulch, and animal-integration loops that cut purchased inputs", category: "skill", methods: ["demonstration", "portfolio"], targetLevel: 4 },
+    { title: "Plan a whole-farm transition", description: "Can write a 3-year transition plan with integrations sequenced and audited", category: "practical", methods: ["portfolio", "peer_review"], targetLevel: 4 },
+  ],
+
+  // ── Course 90: Farmer Cooperatives & Producer Organizations ──
+  "farmer-cooperatives-producer-organizations": [
+    { title: "Make the case for organizing", description: "Can run the aggregation math and write a one-page case for a farmer group", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 3 },
+    { title: "Match organization type to need", description: "Can select marketing, supply, service, or credit structures and apply the 7 principles", category: "knowledge", methods: ["quiz", "simulation"], targetLevel: 3 },
+    { title: "Form and govern a cooperative", description: "Can execute a 6-month formation checklist and a governance calendar", category: "practical", methods: ["portfolio", "peer_review"], targetLevel: 4 },
+    { title: "Manage cooperative finances", description: "Can keep transparent books, member ledgers, and a financial-control checklist", category: "skill", methods: ["demonstration", "portfolio"], targetLevel: 4 },
+    { title: "Aggregate, grade, and sell", description: "Can design a collection point, grading standard, and buyer-readiness sheet", category: "practical", methods: ["portfolio", "fieldwork"], targetLevel: 4 },
+    { title: "Grow services while staying member-owned", description: "Can run a one-page service feasibility and a 3-year growth roadmap", category: "practical", methods: ["portfolio", "quiz"], targetLevel: 4 },
+  ],
 };
 
 /** Get competencies for a course by slug */

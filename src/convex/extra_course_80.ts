@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse80: ExtraCourse = {
   title: "Hydroponic Nutrient Solutions & Water Chemistry",
   description: "Master the chemistry behind soilless growing — mixing, balancing, and monitoring nutrient solutions for maximum yield and plant health in hydroponic systems.",
-  category: "Modern Agriculture",
+  category: "Innovative & Specialty Farming",
   priceCents: 0,
   durationMinutes: 1500,
   instructor: "Dr. Elena Marchetti",

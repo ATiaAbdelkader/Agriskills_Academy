@@ -18,7 +18,7 @@ export const extraCourse33: ExtraCourse = {
   title: "Smart Agriculture System Architecture",
   description:
     "Learn to design and build end-to-end smart agriculture ecosystems. Covers microservice architecture, API gateways, IoT sensor integration, cloud deployment, and production DevOps using the AgroAI framework.",
-  category: "AgTech",
+  category: "AgTech & AI",
   duration: "8 weeks",
   difficulty: "Advanced",
   priceCents: 0,

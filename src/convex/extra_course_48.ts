@@ -18,7 +18,7 @@ export type ExtraCourse = {
 export const extraCourse48: ExtraCourse = {
   title: "Silvopasture & Agroforestry",
   description: "Design and manage farming systems that combine trees, livestock, and crops on the same land. Learn tree selection, pasture management, timber production, and how to build multi-layered productive landscapes.",
-  category: "Innovative Farming",
+  category: "Sustainable Agriculture",
   duration: "8 weeks",
   difficulty: "Intermediate",
   priceCents: 0,

@@ -18,7 +18,7 @@ export type ExtraCourse = {
 export const extraCourse55: ExtraCourse = {
   title: "Bee Products & Apitherapy",
   description: "Go beyond honey — master beekeeping for profit with propolis, royal jelly, beeswax, pollen, and venom therapy. Learn hive management, product harvesting, and how to build a diversified bee business.",
-  category: "Innovative Farming",
+  category: "Innovative & Specialty Farming",
   duration: "6 weeks",
   difficulty: "Intermediate",
   priceCents: 0,

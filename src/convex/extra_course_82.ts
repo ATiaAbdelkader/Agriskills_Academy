@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse82: ExtraCourse = {
   title: "Soil Testing & Fertilizer Planning",
   description: "Read your soil like a balance sheet — sampling correctly, interpreting test results, and building nutrient plans that match crop demand without wasting money.",
-  category: "Soil Science",
+  category: "Soil & Water",
   priceCents: 0,
   durationMinutes: 1200,
   instructor: "Dr. Sofia Lindqvist",

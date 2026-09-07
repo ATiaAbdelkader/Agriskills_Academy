@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse79: ExtraCourse = {
   title: "Smart Greenhouse Management",
   description: "Automate and optimize greenhouse operations with IoT sensors, climate control AI, and precision irrigation — maximizing yield and quality while minimizing energy and resource costs.",
-  category: "Modern Agriculture",
+  category: "Innovative & Specialty Farming",
   priceCents: 0,
   durationMinutes: 1500,
   instructor: "Dr. Anna Bergström",

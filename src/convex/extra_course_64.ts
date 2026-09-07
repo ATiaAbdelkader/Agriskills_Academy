@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse64: ExtraCourse = {
   title: "Precision Agriculture with GIS & AI",
   description: "Master Geographic Information Systems combined with AI for spatial analysis, zone management, variable rate application, and data-driven field management decisions.",
-  category: "AI in Agriculture",
+  category: "AgTech & AI",
   priceCents: 0,
   durationMinutes: 2400,
   instructor: "Dr. Anton Petrov",

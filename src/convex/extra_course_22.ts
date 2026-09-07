@@ -13,7 +13,7 @@ type ExtraCourse = {
 };
 
 export const extraCourse22: ExtraCourse = {
-  category: "Water Management",
+  category: "Soil & Water",
   title: "Water Harvesting & Irrigation Systems",
   description:
     "Capture, store, and deliver water efficiently. From rainwater harvesting to drip irrigation — reduce water use by 50% while boosting yields.",

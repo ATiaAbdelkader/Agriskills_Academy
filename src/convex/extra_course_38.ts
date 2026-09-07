@@ -18,7 +18,7 @@ export const extraCourse38: ExtraCourse = {
   title: "Livestock Nutrition & Feed Science",
   description:
     "Learn animal nutrition fundamentals, feed formulation, pasture management, and feeding strategies for cattle, poultry, goats, and pigs to optimize health and production.",
-  category: "Livestock",
+  category: "Livestock & Aquaculture",
   duration: "6 weeks",
   difficulty: "Intermediate",
   priceCents: 0,

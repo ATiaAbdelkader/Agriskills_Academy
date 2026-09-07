@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse62: ExtraCourse = {
   title: "Robotics in Agriculture",
   description: "Explore autonomous farming robots, from self-driving tractors to harvesting robots and weeding bots, learning the AI that powers them and how to integrate them into farm operations.",
-  category: "AI in Agriculture",
+  category: "AgTech & AI",
   priceCents: 0,
   durationMinutes: 2400,
   instructor: "Dr. Tomoko Tanaka",

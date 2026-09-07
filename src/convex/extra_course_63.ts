@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse63: ExtraCourse = {
   title: "AI for Supply Chain & Post-Harvest",
   description: "Apply AI to reduce food waste, optimize supply chains, predict demand, and manage post-harvest quality—from farm gate to consumer table.",
-  category: "AI in Agriculture",
+  category: "AgTech & AI",
   priceCents: 0,
   durationMinutes: 2400,
   instructor: "Dr. Michael Oduor",

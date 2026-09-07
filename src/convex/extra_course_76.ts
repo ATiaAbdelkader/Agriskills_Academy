@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse76: ExtraCourse = {
   title: "Seed Technology & Genetic Improvement",
   description: "Understand modern seed science — from traditional breeding to CRISPR gene editing — and how improved genetics drive crop yields, disease resistance, and climate adaptation.",
-  category: "Crop Science",
+  category: "Crops & Plant Health",
   priceCents: 0,
   durationMinutes: 1500,
   instructor: "Dr. Elena Kowalski",

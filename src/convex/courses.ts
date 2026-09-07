@@ -97,6 +97,8 @@ import { extraCourse85 } from "./extra_course_85";
 import { extraCourse86 } from "./extra_course_86";
 import { extraCourse87 } from "./extra_course_87";
 import { extraCourse88 } from "./extra_course_88";
+import { extraCourse89 } from "./extra_course_89";
+import { extraCourse90 } from "./extra_course_90";
 
 export const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -1681,7 +1683,7 @@ const seedCatalog: SeedCourse[] = [
     ],
   },
   {
-    category: "Core Skills",
+    category: "Soil & Water",
     title: "Soil Health Essentials",
     description:
       "Understand the four indicators of soil health and how to track them consistently across your fields.",
@@ -2172,7 +2174,7 @@ const seedCatalog: SeedCourse[] = [
     ],
   },
   {
-    category: "Core Skills",
+    category: "Soil & Water",
     title: "Reading Soil Tests & Building a Fertility Plan",
     description:
       "Turn a soil test report into a fertility plan you can defend — what to apply, how much, and how to record it.",
@@ -2662,7 +2664,7 @@ const seedCatalog: SeedCourse[] = [
     ],
   },
   {
-    category: "Core Skills",
+    category: "Crops & Plant Health",
     title: "Seasonal Scouting: Pests, Disease & Thresholds",
     description:
       "A weekly field-scouting routine that replaces panic with data — what to look for, how to sample, and when damage crosses the economic threshold.",
@@ -3124,7 +3126,7 @@ const seedCatalog: SeedCourse[] = [
     ],
   },
   {
-    category: "Core Skills",
+    category: "Soil & Water",
     title: "Irrigation & Water Management",
     description:
       "Schedule irrigation by measurement instead of habit, and build a water record you can trust.",
@@ -3574,7 +3576,7 @@ const seedCatalog: SeedCourse[] = [
     ],
   },
   {
-    category: "Practice & Safety",
+    category: "Practical Skills & Safety",
     title: "Equipment Care & Safety",
     description:
       "A practical maintenance and safety protocol for keeping equipment ready — and operators safe.",
@@ -4021,7 +4023,7 @@ const seedCatalog: SeedCourse[] = [
     ],
   },
   {
-    category: "Practice & Safety",
+    category: "Post-Harvest & Food Safety",
     title: "Harvest, Storage & Post-Harvest Basics",
     description:
       "Protect the value of your harvest with a disciplined storage routine from silo to sale.",
@@ -4512,6 +4514,8 @@ const seedCatalog: SeedCourse[] = [
   { ...extraCourse86 },
   { ...extraCourse87 },
   { ...extraCourse88 },
+  { ...extraCourse89 },
+  { ...extraCourse90 },
 ];
 function atHour(dayOffset: number, hour: number): number {
   const now = new Date();

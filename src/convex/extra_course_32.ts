@@ -18,7 +18,7 @@ export const extraCourse32: ExtraCourse = {
   title: "Plant Disease Detection with Deep Learning",
   description:
     "Master the use of deep learning for automated plant disease identification from leaf images. Covers CNN architectures, transfer learning with EfficientNet, PyTorch implementation, and Gradio deployment.",
-  category: "AgTech",
+  category: "AgTech & AI",
   duration: "8 weeks",
   difficulty: "Advanced",
   priceCents: 0,

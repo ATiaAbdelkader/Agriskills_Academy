@@ -18,7 +18,7 @@ export type ExtraCourse = {
 export const extraCourse53: ExtraCourse = {
   title: "Rabbit Farming (Cuniculture)",
   description: "Master efficient rabbit meat and fiber production. Learn housing, breeding, feeding, health management, and how to build a profitable rabbitry from backyard to commercial scale.",
-  category: "Innovative Farming",
+  category: "Livestock & Aquaculture",
   duration: "6 weeks",
   difficulty: "Beginner",
   priceCents: 0,

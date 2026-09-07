@@ -18,7 +18,7 @@ export type ExtraCourse = {
 export const extraCourse54: ExtraCourse = {
   title: "Poultry Science & Egg Production",
   description: "From backyard chickens to commercial egg production. Master breed selection, housing, nutrition, egg quality, flock management, and how to build a profitable poultry operation.",
-  category: "Innovative Farming",
+  category: "Livestock & Aquaculture",
   duration: "8 weeks",
   difficulty: "Beginner",
   priceCents: 0,

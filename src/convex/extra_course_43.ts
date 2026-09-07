@@ -18,7 +18,7 @@ export type ExtraCourse = {
 export const extraCourse43: ExtraCourse = {
   title: "Tilapia Aquaculture",
   description: "Complete guide to farming the world's most popular farmed fish. Learn pond management, breeding, feed formulation, water quality, harvesting, and how to build a profitable tilapia operation from backyard to commercial scale.",
-  category: "Innovative Farming",
+  category: "Livestock & Aquaculture",
   duration: "8 weeks",
   difficulty: "Intermediate",
   priceCents: 0,

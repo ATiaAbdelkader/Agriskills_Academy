@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse69: ExtraCourse = {
   title: "Agricultural Blockchain & Supply Chain Traceability",
   description: "Use blockchain technology to create transparent, tamper-proof supply chains for agricultural products -- from farm to consumer -- building trust and reducing fraud.",
-  category: "AgriTech",
+  category: "AgTech & AI",
   priceCents: 0,
   durationMinutes: 1500,
   instructor: "Prof. James Nakamura",

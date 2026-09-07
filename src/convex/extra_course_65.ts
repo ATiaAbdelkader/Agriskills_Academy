@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse65: ExtraCourse = {
   title: "Natural Language Processing for Agriculture",
   description: "Build AI chatbots, multilingual crop advisors, and document analysis systems that make agricultural knowledge accessible to farmers in their own language.",
-  category: "AI in Agriculture",
+  category: "AgTech & AI",
   priceCents: 0,
   durationMinutes: 2400,
   instructor: "Dr. Fatima Al-Hassan",

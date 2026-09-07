@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse84: ExtraCourse = {
   title: "Sheep & Goat Production",
   description: "Run profitable small ruminant operations — breeding, nutrition, parasite control, housing, and marketing meat, milk, and fiber from sheep and goats.",
-  category: "Animal Science",
+  category: "Livestock & Aquaculture",
   priceCents: 0,
   durationMinutes: 1500,
   instructor: "Dr. Yusuf Al-Rashid",

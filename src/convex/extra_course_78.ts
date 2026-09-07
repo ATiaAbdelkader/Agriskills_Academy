@@ -15,7 +15,7 @@ type ExtraCourse = {
 export const extraCourse78: ExtraCourse = {
   title: "AI for Agricultural Drone Fleet Management",
   description: "Deploy and manage drone fleets for precision agriculture — crop scouting, spraying, mapping, and data analysis using AI-powered flight planning and image processing.",
-  category: "AI in Agriculture",
+  category: "AgTech & AI",
   priceCents: 0,
   durationMinutes: 1500,
   instructor: "Capt. David Santos",

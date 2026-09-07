@@ -13,7 +13,7 @@ type ExtraCourse = {
 };
 
 export const extraCourse13: ExtraCourse = {
-  category: "Business & Management",
+  category: "Agribusiness & Management",
   title: "Agribusiness Fundamentals",
   description:
     "Run the farm like a business: value chains, markets, enterprise budgets, risk, and the finance that lets an operation grow on purpose.",

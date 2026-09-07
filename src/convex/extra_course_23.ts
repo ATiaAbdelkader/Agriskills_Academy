@@ -22,7 +22,7 @@ export const extraCourse23: ExtraCourse = {
   title: "Crop Science & Variety Selection",
   description:
     "Master the science of choosing the right crop varieties for your climate, soil, and goals. Based on USDA hardiness zone data covering 1,972 plant varieties with planting calendars, companion planting, and nutrition profiles.",
-  category: "Crop Science",
+  category: "Crops & Plant Health",
   priceCents: 0,
   durationMinutes: 4000,
   order: 23,

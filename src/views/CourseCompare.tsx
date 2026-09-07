@@ -7,16 +7,15 @@ import { GitCompare, Plus, X, Check, Clock, BarChart3, BookOpen } from "lucide-r
 
 const CATEGORY_COLORS: Record<string, string> = {
   Foundations: "text-terminal-green",
-  "Core Skills": "text-amber-600",
-  Horticulture: "text-emerald-600",
-  AgTech: "text-blue-600",
+  "Soil & Water": "text-cyan-600",
+  "Crops & Plant Health": "text-teal-600",
+  "Livestock & Aquaculture": "text-orange-600",
+  "Agribusiness & Management": "text-indigo-600",
   "Sustainable Agriculture": "text-green-600",
-  "Plant Health": "text-red-600",
-  Livestock: "text-orange-600",
-  "Farm Operations": "text-indigo-600",
-  "Crop Science": "text-teal-600",
-  "Water Management": "text-cyan-600",
-  "Agricultural Science": "text-violet-600",
+  "Innovative & Specialty Farming": "text-emerald-600",
+  "AgTech & AI": "text-blue-600",
+  "Post-Harvest & Food Safety": "text-violet-600",
+  "Practical Skills & Safety": "text-amber-600",
 };
 
 export default function CourseCompare() {

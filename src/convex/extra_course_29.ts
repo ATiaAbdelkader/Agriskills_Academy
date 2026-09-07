@@ -21,7 +21,7 @@ export const extraCourse29: ExtraCourse = {
   title: "Agricultural Biotechnology & GMOs",
   description:
     "Understand the science behind genetic engineering, GMO crops, and modern agricultural biotechnology. Explore evidence-based benefits and risks, regulatory frameworks, and future technologies.",
-  category: "Agricultural Science",
+  category: "Crops & Plant Health",
   priceCents: 0,
   durationMinutes: 3600,
   order: 29,
