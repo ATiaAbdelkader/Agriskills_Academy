@@ -26,7 +26,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
   // COURSES 2-9: Core Academy Courses
   // ═══════════════════════════════════════════════════════════════
 
-  "field-records-and-data-logging": [
+  "field-records-data-logging-with-your-products": [
     { title: "Set up data logging systems", description: "Can configure and use field record-keeping tools to track farm operations", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
     { title: "Log daily field observations", description: "Can systematically record planting dates, treatments, weather, and crop conditions", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
     { title: "Analyze trend data", description: "Can read trend views and identify patterns in field data over time", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 3 },
@@ -34,7 +34,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Link products to field records", description: "Can associate specific products, inputs, and treatments with field records", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
   ],
 
-  "reading-product-and-field-guides": [
+  "reading-product-field-guides": [
     { title: "Read safety sections first", description: "Always checks safety and PPE requirements before using any product", category: "attitude", methods: ["self_assessment"], targetLevel: 4 },
     { title: "Navigate product labels", description: "Can find and interpret active ingredients, rates, restrictions, and PHI on product labels", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 4 },
     { title: "Apply the scan-read-review loop", description: "Can systematically scan, read, and review field guides for relevant information", category: "skill", methods: ["demonstration"], targetLevel: 3 },
@@ -42,58 +42,17 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Build a personal reference library", description: "Can organize and maintain a collection of frequently used guides and references", category: "skill", methods: ["portfolio"], targetLevel: 2 },
   ],
 
-  "recording-field-observations": [
-    { title: "Systematically observe crops", description: "Can walk fields methodically, identify issues, and record observations accurately", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
-    { title: "Use scouting apps and tools", description: "Can use mobile apps or paper forms to record field observations with photos and GPS", category: "skill", methods: ["demonstration"], targetLevel: 3 },
-    { title: "Identify crop growth stages", description: "Can recognize and record BBCH growth stages for major crops", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 3 },
-    { title: "Document pest and disease issues", description: "Can photograph, identify, and record pest/disease occurrences with severity ratings", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
-    { title: "Create actionable reports from observations", description: "Can synthesize field observations into clear, actionable recommendations", category: "practical", methods: ["portfolio", "peer_review"], targetLevel: 3 },
-  ],
 
-  "getting-help-and-support": [
-    { title: "Identify when to seek help", description: "Knows when a situation requires expert advice vs self-reliance", category: "attitude", methods: ["self_assessment"], targetLevel: 3 },
-    { title: "Use the academy support system", description: "Can navigate forums, mentors, and AI assistant for learning support", category: "skill", methods: ["demonstration"], targetLevel: 4 },
-    { title: "Communicate farming problems clearly", description: "Can describe issues with enough detail for effective diagnosis", category: "skill", methods: ["peer_review", "demonstration"], targetLevel: 3 },
-    { title: "Connect with local extension services", description: "Can find and engage with local agricultural extension offices and advisors", category: "knowledge", methods: ["portfolio"], targetLevel: 2 },
-    { title: "Build a support network", description: "Can identify and connect with mentors, peers, and professional advisors", category: "attitude", methods: ["self_assessment", "portfolio"], targetLevel: 3 },
-  ],
 
-  "your-learning-record-and-certificates": [
-    { title: "Track learning progress", description: "Can view and interpret their learning record across all courses", category: "skill", methods: ["demonstration"], targetLevel: 4 },
-    { title: "Earn certificates", description: "Understands requirements for earning course and competency certificates", category: "knowledge", methods: ["quiz"], targetLevel: 3 },
-    { title: "Build a competency passport", description: "Can use the competency passport to showcase verified skills to employers", category: "skill", methods: ["demonstration", "portfolio"], targetLevel: 3 },
-    { title: "Share credentials", description: "Can export and share certificates and competency records", category: "skill", methods: ["demonstration"], targetLevel: 2 },
-    { title: "Plan learning pathway", description: "Can use their learning record to plan next courses and skill development", category: "attitude", methods: ["self_assessment", "portfolio"], targetLevel: 3 },
-  ],
 
-  "booking-your-first-session": [
-    { title: "Browse available sessions", description: "Can find and evaluate upcoming training sessions in the catalog", category: "skill", methods: ["demonstration"], targetLevel: 4 },
-    { title: "Complete a booking", description: "Can successfully book a seat in a training session", category: "skill", methods: ["demonstration"], targetLevel: 4 },
-    { title: "Manage bookings", description: "Can view, modify, or cancel existing bookings", category: "skill", methods: ["demonstration"], targetLevel: 3 },
-    { title: "Join waitlists", description: "Can join a waitlist for a full session and understand the process", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 3 },
-    { title: "Prepare for sessions", description: "Can review prerequisites and prepare materials before a training session", category: "attitude", methods: ["self_assessment"], targetLevel: 3 },
-  ],
 
-  "working-through-the-material": [
-    { title: "Follow the study flow", description: "Can navigate course modules sequentially and complete all content blocks", category: "skill", methods: ["demonstration"], targetLevel: 4 },
-    { title: "Take effective notes", description: "Can capture key concepts and create study notes from course material", category: "skill", methods: ["portfolio", "self_assessment"], targetLevel: 3 },
-    { title: "Use the AI study assistant", description: "Can ask clarifying questions and get explanations from the AI tutor", category: "skill", methods: ["demonstration"], targetLevel: 3 },
-    { title: "Pass module quizzes", description: "Can demonstrate knowledge by passing quizzes at 70%+ threshold", category: "knowledge", methods: ["quiz"], targetLevel: 4 },
-    { title: "Apply learning to real situations", description: "Can connect course concepts to their own farming context", category: "attitude", methods: ["self_assessment", "fieldwork"], targetLevel: 3 },
-  ],
 
-  "your-account-and-profile": [
-    { title: "Manage account settings", description: "Can update profile, change preferences, and manage account security", category: "skill", methods: ["demonstration"], targetLevel: 3 },
-    { title: "Set learning goals", description: "Can define and update personal learning objectives", category: "attitude", methods: ["self_assessment", "portfolio"], targetLevel: 3 },
-    { title: "Track achievement history", description: "Can view badges, points, streaks, and learning milestones", category: "skill", methods: ["demonstration"], targetLevel: 3 },
-    { title: "Manage notifications", description: "Can configure notification preferences for updates and reminders", category: "skill", methods: ["demonstration"], targetLevel: 2 },
-  ],
 
   // ═══════════════════════════════════════════════════════════════
   // COURSES 10-22: Core Agricultural Skills
   // ═══════════════════════════════════════════════════════════════
 
-  "sprayer-calibration-and-safe-application": [
+  "sprayer-calibration-safe-application": [
     { title: "Calibrate a sprayer", description: "Can perform water-only calibration to determine actual application rate", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
     { title: "Select appropriate nozzles", description: "Can choose nozzle type and size based on crop, product, and conditions", category: "skill", methods: ["demonstration"], targetLevel: 4 },
     { title: "Calculate application rates", description: "Can compute correct product rates based on ground speed, pressure, and nozzle output", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 4 },
@@ -102,7 +61,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Keep application records", description: "Can maintain accurate spray logs with rates, weather, and target", category: "skill", methods: ["demonstration", "portfolio"], targetLevel: 4 },
   ],
 
-  "greenhouse-and-protected-cropping": [
+  "greenhouse-protected-cropping": [
     { title: "Design greenhouse layouts", description: "Can plan bench placement, walkways, and growing zones for efficient production", category: "practical", methods: ["portfolio", "simulation"], targetLevel: 3 },
     { title: "Manage greenhouse climate", description: "Can control temperature, humidity, and ventilation for optimal crop growth", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 4 },
     { title: "Set up fertigation systems", description: "Can install and program drip irrigation with nutrient injection", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
@@ -111,7 +70,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Maintain greenhouse structures", description: "Can perform routine maintenance on glazing, heating, and irrigation systems", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
   ],
 
-  "compost-cover-crops-and-building-soil-biology": [
+  "compost-cover-crops-building-soil-biology": [
     { title: "Build effective compost systems", description: "Can construct and manage hot and cold composting systems with proper C:N ratios", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
     { title: "Select and plant cover crops", description: "Can choose appropriate species based on season, soil needs, and cash crop rotation", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
     { title: "Manage the rotation effect", description: "Can design multi-year rotations that build soil biology and break pest cycles", category: "practical", methods: ["portfolio", "fieldwork"], targetLevel: 3 },
@@ -147,7 +106,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Close and evaluate projects", description: "Can conduct post-project reviews and capture lessons learned", category: "skill", methods: ["portfolio", "self_assessment"], targetLevel: 2 },
   ],
 
-  "garden-design-and-layout": [
+  "garden-design-layout": [
     { title: "Assess site conditions", description: "Can evaluate sunlight, soil, water access, and microclimates for garden planning", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
     { title: "Create garden plans", description: "Can design scale drawings with bed placement, pathways, and water systems", category: "practical", methods: ["portfolio", "demonstration"], targetLevel: 4 },
     { title: "Apply companion planting principles", description: "Can select plant combinations that benefit each other and deter pests", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 3 },
@@ -156,7 +115,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Create aesthetically pleasing designs", description: "Can apply color, texture, and form principles for attractive garden layouts", category: "attitude", methods: ["portfolio", "peer_review"], targetLevel: 2 },
   ],
 
-  "plant-propagation-and-nursery-management": [
+  "plant-propagation-nursery-management": [
     { title: "Propagate plants from seed", description: "Can select, treat, sow, and care for seeds through germination and early growth", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
     { title: "Perform vegetative propagation", description: "Can take cuttings, layer, divide, and graft plants successfully", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
     { title: "Manage nursery operations", description: "Can set up and maintain nursery beds, potting areas, and growing environments", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
@@ -165,52 +124,12 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Keep nursery records", description: "Can track varieties, batches, germination rates, and sales", category: "skill", methods: ["demonstration", "portfolio"], targetLevel: 3 },
   ],
 
-  "composting-and-soil-amendments-c2": [
-    { title: "Balance C:N ratios", description: "Can calculate and achieve optimal carbon-to-nitrogen ratios for composting", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 4 },
-    { title: "Build compost systems", description: "Can construct and manage piles, bins, or tumbler systems", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
-    { title: "Monitor compost temperature", description: "Can use a compost thermometer to track and manage the heating cycle", category: "skill", methods: ["demonstration"], targetLevel: 3 },
-    { title: "Apply soil amendments", description: "Can select and apply lime, gypsum, biochar, or other amendments based on soil tests", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
-    { title: "Produce vermicompost", description: "Can set up and maintain worm bins and harvest castings", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
-    { title: "Assess compost quality", description: "Can perform maturity tests and evaluate compost for field application", category: "skill", methods: ["demonstration", "quiz"], targetLevel: 3 },
-  ],
 
-  "beekeeping-and-pollination-services-c2": [
-    { title: "Set up and manage hives", description: "Can assemble equipment, install colonies, and perform inspections", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
-    { title: "Understand bee biology", description: "Can explain colony structure, lifecycle, and roles of different bee castes", category: "knowledge", methods: ["quiz", "teaching"], targetLevel: 3 },
-    { title: "Harvest honey", description: "Can extract, filter, and bottle honey following food safety standards", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
-    { title: "Manage swarm prevention", description: "Can recognize swarm signals and implement prevention techniques", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
-    { title: "Provide pollination services", description: "Can negotiate contracts and deploy hives for crop pollination", category: "practical", methods: ["portfolio", "fieldwork"], targetLevel: 3 },
-    { title: "Treat Varroa and other pests", description: "Can identify and treat common bee diseases and parasites", category: "skill", methods: ["demonstration", "peer_review"], targetLevel: 3 },
-  ],
 
-  "post-harvest-handling-and-storage-c2": [
-    { title: "Apply proper cooling", description: "Can implement forced-air cooling, hydrocooling, or ice packing for harvested crops", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
-    { title: "Manage cold chain", description: "Can maintain temperature integrity from harvest to consumer", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 4 },
-    { title: "Design storage facilities", description: "Can plan ambient, cool, or cold storage appropriate for target crops", category: "practical", methods: ["portfolio", "demonstration"], targetLevel: 3 },
-    { title: "Apply post-harvest treatments", description: "Can use washing, sorting, grading, and packaging for quality maintenance", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
-    { title: "Measure and reduce losses", description: "Can quantify post-harvest losses and implement reduction strategies", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 3 },
-    { title: "Grade and package products", description: "Can sort produce by quality grades and package for different market channels", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
-  ],
 
-  "farm-equipment-and-machinery-basics-c2": [
-    { title: "Operate a tractor safely", description: "Can perform pre-operation checks and operate tractors with attached implements", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 4 },
-    { title: "Identify and use implements", description: "Can select and operate plows, harrows, seed drills, and mowers", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 3 },
-    { title: "Perform routine maintenance", description: "Can check oil, coolant, filters, belts, and perform basic servicing", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
-    { title: "Calibrate equipment", description: "Can calibrate seed drills, sprayers, and spreaders for accurate application", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
-    { title: "Troubleshoot breakdowns", description: "Can diagnose and fix common mechanical, hydraulic, and electrical issues", category: "skill", methods: ["demonstration", "peer_review"], targetLevel: 3 },
-    { title: "Use GPS guidance systems", description: "Can set up and operate GPS/auto-steer for precision farming", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 3 },
-  ],
 
-  "water-harvesting-and-irrigation-systems-c2": [
-    { title: "Calculate crop water needs", description: "Can use ET data and crop coefficients to determine irrigation requirements", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 4 },
-    { title: "Design drip systems", description: "Can layout drip tape, size filters/pumps, and calculate flow rates", category: "practical", methods: ["demonstration", "portfolio"], targetLevel: 4 },
-    { title: "Install rainwater harvesting", description: "Can set up gutters, tanks, and first-flush dividers", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
-    { title: "Deploy soil sensors", description: "Can install moisture sensors and interpret readings for irrigation decisions", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
-    { title: "Schedule irrigation", description: "Can create data-driven irrigation schedules based on weather and crop stage", category: "skill", methods: ["simulation", "fieldwork"], targetLevel: 4 },
-    { title: "Apply water conservation", description: "Can implement mulching, deficit irrigation, and efficiency improvements", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
-  ],
 
-  "crop-science-and-variety-selection": [
+  "crop-science-variety-selection": [
     { title: "Understand crop physiology", description: "Can explain photosynthesis, growth stages, and environmental requirements for major crops", category: "knowledge", methods: ["quiz", "teaching"], targetLevel: 3 },
     { title: "Select appropriate varieties", description: "Can choose crop varieties based on climate, soil, market, and disease pressure", category: "skill", methods: ["demonstration", "portfolio"], targetLevel: 4 },
     { title: "Interpret seed catalogs", description: "Can read trial data, maturity ratings, and disease resistance codes", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 3 },
@@ -219,7 +138,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Understand seed treatment", description: "Can explain and apply seed treatments for protection and inoculation", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 3 },
   ],
 
-  "plant-disease-identification-and-management": [
+  "plant-disease-identification-management": [
     { title: "Identify common diseases", description: "Can visually recognize major fungal, bacterial, and viral diseases in crops", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 4 },
     { title: "Collect diagnostic samples", description: "Can properly collect, label, and submit samples for laboratory analysis", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
     { title: "Apply disease management strategies", description: "Can implement cultural, biological, and chemical controls for crop diseases", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
@@ -228,7 +147,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Manage seed-borne diseases", description: "Can implement seed treatment and sanitation to prevent disease spread", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
   ],
 
-  "organic-agriculture-practices-c2": [
+  "organic-agriculture-practices": [
     { title: "Apply organic principles", description: "Can explain and implement the core principles of organic farming", category: "knowledge", methods: ["quiz", "teaching"], targetLevel: 4 },
     { title: "Build soil fertility naturally", description: "Can use compost, cover crops, green manures, and biological amendments", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
     { title: "Manage pests organically", description: "Can implement biological control, companion planting, and approved organic sprays", category: "skill", methods: ["demonstration", "peer_review"], targetLevel: 3 },
@@ -237,7 +156,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Document organic practices", description: "Can maintain the records required for organic certification audits", category: "skill", methods: ["demonstration", "portfolio"], targetLevel: 3 },
   ],
 
-  "smart-farming-and-data-driven-agriculture": [
+  "smart-farming-data-driven-agriculture": [
     { title: "Collect and analyze farm data", description: "Can use sensors, apps, and tools to gather and interpret farm data", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 4 },
     { title: "Use precision agriculture tools", description: "Can operate GPS, variable rate, and mapping technologies", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 3 },
     { title: "Interpret data dashboards", description: "Can read and act on information from farm management platforms", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 4 },
@@ -246,7 +165,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Protect farm data", description: "Understands data ownership, privacy, and cybersecurity for farm data", category: "knowledge", methods: ["quiz", "self_assessment"], targetLevel: 2 },
   ],
 
-  "seed-science-and-nursery-technology": [
+  "seed-science-nursery-technology": [
     { title: "Understand seed biology", description: "Can explain germination, dormancy, and seed vigor factors", category: "knowledge", methods: ["quiz", "teaching"], targetLevel: 3 },
     { title: "Test seed viability", description: "Can perform germination tests and interpret results", category: "skill", methods: ["demonstration"], targetLevel: 3 },
     { title: "Treat and store seeds", description: "Can apply seed treatments and store seeds under proper conditions", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
@@ -264,7 +183,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Apply organic pest controls", description: "Can select and apply neem, BT, pyrethrin, and other organic-approved pesticides", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
   ],
 
-  "agricultural-biotechnology-and-gmos": [
+  "agricultural-biotechnology-gmos": [
     { title: "Explain genetic modification", description: "Can describe how GMOs are created and how they differ from conventional breeding", category: "knowledge", methods: ["quiz", "teaching"], targetLevel: 3 },
     { title: "Evaluate GMO crop traits", description: "Can assess Bt, herbicide tolerance, and other GM traits for farming decisions", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 3 },
     { title: "Understand biosafety regulations", description: "Can explain regulatory frameworks for GM crops in different regions", category: "knowledge", methods: ["quiz"], targetLevel: 2 },
@@ -273,7 +192,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Discuss GMO debates", description: "Can present balanced arguments on GMO benefits, risks, and societal concerns", category: "attitude", methods: ["peer_review", "self_assessment"], targetLevel: 3 },
   ],
 
-  "iot-soil-sensing-and-smart-data-collection": [
+  "iot-soil-sensing-smart-data-collection": [
     { title: "Deploy soil sensors", description: "Can install and calibrate moisture, temperature, pH, and EC sensors", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
     { title: "Set up data loggers", description: "Can configure IoT devices to collect and transmit sensor data", category: "skill", methods: ["demonstration"], targetLevel: 3 },
     { title: "Build sensor networks", description: "Can design and deploy LoRa/WiFi sensor networks for farm-wide monitoring", category: "practical", methods: ["demonstration", "simulation"], targetLevel: 3 },
@@ -331,7 +250,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Apply drone regulations", description: "Can comply with local airspace rules, pilot certification, and safety requirements", category: "knowledge", methods: ["quiz"], targetLevel: 3 },
   ],
 
-  "agricultural-economics-and-market-analysis": [
+  "agricultural-economics-market-analysis": [
     { title: "Analyze supply and demand", description: "Can explain price formation and market dynamics for agricultural commodities", category: "knowledge", methods: ["quiz", "teaching"], targetLevel: 3 },
     { title: "Build enterprise budgets", description: "Can create detailed cost-of-production budgets for farm enterprises", category: "practical", methods: ["portfolio", "demonstration"], targetLevel: 4 },
     { title: "Analyze farm profitability", description: "Can calculate gross margins, net income, and return on assets", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 4 },
@@ -340,7 +259,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Apply policy analysis", description: "Can explain how subsidies, tariffs, and trade policies affect farm economics", category: "knowledge", methods: ["quiz", "teaching"], targetLevel: 2 },
   ],
 
-  "livestock-nutrition-and-feed-science": [
+  "livestock-nutrition-feed-science": [
     { title: "Formulate rations", description: "Can balance feed rations for different livestock species and production stages", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 4 },
     { title: "Analyze feed quality", description: "Can interpret feed test results for protein, energy, fiber, and minerals", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 3 },
     { title: "Calculate feed costs", description: "Can determine cost per animal per day and optimize feed efficiency", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 4 },
@@ -349,16 +268,8 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Monitor animal body condition", description: "Can assess body condition scores and adjust feeding accordingly", category: "skill", methods: ["demonstration", "peer_review"], targetLevel: 4 },
   ],
 
-  "climate-smart-agriculture-c2": [
-    { title: "Assess climate risks", description: "Can evaluate climate change impacts on specific farming operations", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 3 },
-    { title: "Implement carbon farming", description: "Can apply no-till, cover cropping, and agroforestry to sequester carbon", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
-    { title: "Design water-smart systems", description: "Can implement efficient irrigation and drought-resistant practices", category: "practical", methods: ["demonstration", "portfolio"], targetLevel: 3 },
-    { title: "Diversify farming systems", description: "Can integrate crop diversification and agroforestry to reduce climate risk", category: "skill", methods: ["demonstration", "peer_review"], targetLevel: 3 },
-    { title: "Use climate information services", description: "Can access and apply weather forecasts and climate data to farm decisions", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 3 },
-    { title: "Access carbon credit markets", description: "Can understand and participate in carbon credit and climate finance programs", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 2 },
-  ],
 
-  "urban-farming-and-hydroponics": [
+  "urban-farming-hydroponics": [
     { title: "Set up hydroponic systems", description: "Can build and operate NFT, DWC, or media-based hydroponic systems", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
     { title: "Manage nutrient solutions", description: "Can mix, monitor, and adjust hydroponic nutrient solutions", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 4 },
     { title: "Grow crops in urban spaces", description: "Can select crops and systems for rooftops, balconies, and indoor spaces", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
@@ -367,7 +278,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Design vertical growing", description: "Can plan stacked growing systems to maximize production per square meter", category: "practical", methods: ["portfolio", "simulation"], targetLevel: 3 },
   ],
 
-  "irrigation-engineering-and-design": [
+  "irrigation-engineering-design": [
     { title: "Design irrigation layouts", description: "Can plan pipe networks, emitter spacing, and mainline/submain design", category: "practical", methods: ["portfolio", "simulation"], targetLevel: 4 },
     { title: "Calculate hydraulic requirements", description: "Can compute flow rates, pressure losses, and pump sizing", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 3 },
     { title: "Design sprinkler systems", description: "Can select and layout sprinkler types, spacing, and operating pressures", category: "practical", methods: ["portfolio", "simulation"], targetLevel: 3 },
@@ -398,7 +309,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Improve models over seasons", description: "Can retrain models with new data to improve accuracy year over year", category: "skill", methods: ["demonstration", "portfolio"], targetLevel: 2 },
   ],
 
-  "smart-irrigation-with-iot-and-ai": [
+  "smart-irrigation-with-iot-ai": [
     { title: "Deploy soil moisture sensors", description: "Can install and calibrate capacitance or tensiometer-based sensors", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
     { title: "Set up automated irrigation", description: "Can connect sensors to controllers for automated irrigation scheduling", category: "practical", methods: ["demonstration", "simulation"], targetLevel: 3 },
     { title: "Use AI for irrigation decisions", description: "Can apply AI recommendations based on weather forecasts, soil data, and crop stage", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 3 },
@@ -407,7 +318,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Design sensor networks", description: "Can plan sensor placement, connectivity, and power for farm-wide monitoring", category: "practical", methods: ["portfolio", "simulation"], targetLevel: 3 },
   ],
 
-  "computer-vision-for-pest-and-disease-detection": [
+  "computer-vision-for-pest-disease-detection": [
     { title: "Capture diagnostic images", description: "Can photograph pests and diseases with proper framing for AI analysis", category: "skill", methods: ["demonstration"], targetLevel: 4 },
     { title: "Use AI detection tools", description: "Can operate computer vision tools for real-time pest/disease identification", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 4 },
     { title: "Interpret detection results", description: "Can read confidence scores and probability outputs from CV models", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 3 },
@@ -434,7 +345,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Build robot ROI cases", description: "Can calculate labor savings, precision benefits, and payback periods", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 3 },
   ],
 
-  "ai-for-supply-chain-and-post-harvest": [
+  "ai-for-supply-chain-post-harvest": [
     { title: "Optimize cold chain with AI", description: "Can use AI to monitor and maintain temperature integrity through supply chains", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 3 },
     { title: "Predict demand with AI", description: "Can apply ML models to forecast market demand and reduce waste", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 3 },
     { title: "Use AI for quality grading", description: "Can deploy computer vision for automated produce sorting and grading", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 3 },
@@ -443,7 +354,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Manage logistics data", description: "Can integrate IoT sensors, GPS tracking, and AI analytics for supply chain visibility", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 2 },
   ],
 
-  "precision-agriculture-with-gis-and-ai": [
+  "precision-agriculture-with-gis-ai": [
     { title: "Use GIS software", description: "Can navigate QGIS or similar tools to view and analyze farm spatial data", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 3 },
     { title: "Create soil and yield maps", description: "Can generate interpolation maps from sampling points and yield data", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 3 },
     { title: "Apply GPS mapping", description: "Can use GPS to map field boundaries, sample points, and problem areas", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
@@ -474,7 +385,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
   // COURSES 68-79: Remaining Modern/Specialized Courses
   // ═══════════════════════════════════════════════════════════════
 
-  "regenerative-agriculture-and-carbon-farming": [
+  "regenerative-agriculture-carbon-farming": [
     { title: "Apply regenerative principles", description: "Can explain and implement minimal disturbance, permanent cover, and diversity", category: "knowledge", methods: ["quiz", "teaching"], targetLevel: 4 },
     { title: "Build soil carbon", description: "Can implement practices that increase soil organic carbon over time", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
     { title: "Measure carbon sequestration", description: "Can use soil sampling and estimation tools to quantify carbon gains", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
@@ -483,15 +394,8 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Design regenerative transitions", description: "Can plan a multi-year transition from conventional to regenerative practices", category: "practical", methods: ["portfolio", "peer_review"], targetLevel: 3 },
   ],
 
-  "regenerative-agriculture-c2": [
-    { title: "Implement no-till systems", description: "Can establish and manage crops without soil disturbance", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
-    { title: "Manage cover crop cocktails", description: "Can select and plant multi-species cover crops for specific soil goals", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
-    { title: "Apply holistic management", description: "Can use holistic decision-making frameworks for farm management", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 3 },
-    { title: "Monitor soil health indicators", description: "Can track infiltration rates, organic matter, and biological activity", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
-    { title: "Integrate crop-livestock systems", description: "Can use planned grazing to cycle nutrients and improve pastures", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
-  ],
 
-  "precision-viticulture-and-wine-production": [
+  "precision-viticulture-wine-production": [
     { title: "Monitor vine health with remote sensing", description: "Can use drone/satellite imagery to assess vine vigor and variability", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 3 },
     { title: "Manage vineyard zones", description: "Can create management zones based on soil, topography, and vine performance", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 3 },
     { title: "Optimize irrigation scheduling", description: "Can use stem water potential and soil sensors for precision vineyard irrigation", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
@@ -500,7 +404,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Use AI for disease forecasting", description: "Can apply models like Smith-Kerem for powdery mildew and botrytis risk", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 2 },
   ],
 
-  "urban-agriculture-and-rooftop-farming": [
+  "urban-agriculture-rooftop-farming": [
     { title: "Assess rooftop suitability", description: "Can evaluate structural load, waterproofing, and access for rooftop farms", category: "skill", methods: ["demonstration", "portfolio"], targetLevel: 3 },
     { title: "Design container growing systems", description: "Can select containers, substrates, and layouts for productive urban growing", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
     { title: "Manage urban pollination", description: "Can attract and support pollinators in urban environments", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 3 },
@@ -517,7 +421,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Produce fish and plant crops", description: "Can manage dual production of protein and vegetables in a closed loop", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
   ],
 
-  "seed-technology-and-genetic-improvement": [
+  "seed-technology-genetic-improvement": [
     { title: "Understand plant breeding basics", description: "Can explain selection, hybridization, and变异 principles in crop improvement", category: "knowledge", methods: ["quiz", "teaching"], targetLevel: 3 },
     { title: "Conduct variety trials", description: "Can design and execute on-farm variety testing protocols", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
     { title: "Evaluate seed quality", description: "Can perform germination tests, purity analysis, and vigor assessments", category: "skill", methods: ["demonstration"], targetLevel: 4 },
@@ -526,7 +430,7 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Manage seed saving", description: "Can properly harvest, dry, treat, and store seeds for future planting", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
   ],
 
-  "agricultural-economics-and-market-strategy": [
+  "agricultural-economics-market-strategy": [
     { title: "Analyze market opportunities", description: "Can research markets, identify buyer needs, and assess profit potential", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 4 },
     { title: "Build pricing strategies", description: "Can set prices based on cost-plus, value-based, and market-based approaches", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 3 },
     { title: "Manage supply chain relationships", description: "Can negotiate contracts, build partnerships, and manage buyer expectations", category: "skill", methods: ["simulation", "peer_review"], targetLevel: 3 },
@@ -535,14 +439,122 @@ export const batchCourseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Develop market channels", description: "Can identify and develop direct, wholesale, and export market channels", category: "practical", methods: ["portfolio", "fieldwork"], targetLevel: 3 },
   ],
 
-  "ai-for-agricultural-drone-fleet-management-c2": [
-    { title: "Plan fleet operations", description: "Can design multi-drone missions with task allocation and scheduling", category: "practical", methods: ["simulation", "portfolio"], targetLevel: 3 },
-    { title: "Use AI flight optimization", description: "Can apply algorithms to optimize flight paths, battery usage, and coverage", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 3 },
-    { title: "Process fleet data at scale", description: "Can handle large volumes of imagery from multiple drones efficiently", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 3 },
-    { title: "Monitor fleet health", description: "Can track battery cycles, motor wear, and sensor calibration across the fleet", category: "skill", methods: ["demonstration"], targetLevel: 3 },
-    { title: "Apply AI to fleet analytics", description: "Can use ML to optimize fleet deployment based on weather, crop stage, and field priority", category: "skill", methods: ["simulation", "portfolio"], targetLevel: 2 },
-    { title: "Manage regulatory compliance", description: "Can maintain pilot certifications, airspace approvals, and insurance for fleet operations", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 2 },
+  // COVERAGE GAP FILL: 14 remaining courses (registry audit)
+  // ═══════════════════════════════════════════════════════════════
+
+  "agrivoltaics-solar-farming": [
+    { title: "Site an agrivoltaic array", description: "Can match panel spacing, tilt and row orientation to crop light requirements and machinery widths", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
+    { title: "Balance shade and yield", description: "Understands how partial shade affects photosynthesis, transpiration and which crops gain or lose under panels", category: "knowledge", methods: ["quiz"], targetLevel: 3 },
+    { title: "Co-manage water under panels", description: "Can use reduced evaporation and panel runoff to cut irrigation frequency without waterlogging", category: "practical", methods: ["fieldwork"], targetLevel: 3 },
+    { title: "Read system performance data", description: "Can interpret panel output and crop-yield records together to tune the dual-use system", category: "skill", methods: ["portfolio"], targetLevel: 3 },
+    { title: "Comply with grid and land rules", description: "Knows interconnection basics, land-use permissions and safety clearances for farm-scale solar", category: "knowledge", methods: ["quiz"], targetLevel: 2 },
+    { title: "Model the dual-income economics", description: "Can build a simple cash-flow combining electricity revenue, crop revenue and capital costs", category: "skill", methods: ["portfolio", "demonstration"], targetLevel: 4 },
   ],
+
+  "bee-products-apitherapy": [
+    { title: "Harvest hive products correctly", description: "Can harvest honey, pollen, propolis, royal jelly and wax at the right stage with clean technique", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
+    { title: "Process and store products", description: "Knows correct handling, filtering, moisture and storage conditions that preserve each product's value", category: "knowledge", methods: ["quiz"], targetLevel: 3 },
+    { title: "Grade and certify products", description: "Can apply quality standards and prepare product batches for food-safety compliant sale", category: "skill", methods: ["portfolio"], targetLevel: 3 },
+    { title: "Explain evidence-based apitherapy", description: "Can separate supported uses from folk claims when marketing hive products responsibly", category: "attitude", methods: ["teaching", "peer_review"], targetLevel: 3 },
+    { title: "Build a hive-product product line", description: "Can design, cost and price a value-added range (cosmetics, supplements, candles) for a target market", category: "skill", methods: ["portfolio", "demonstration"], targetLevel: 4 },
+  ],
+
+  "carbon-farming-climate-markets": [
+    { title: "Quantify farm carbon stocks", description: "Can estimate soil organic carbon and biomass change using sampling, defaults and simple models", category: "skill", methods: ["fieldwork", "demonstration"], targetLevel: 3 },
+    { title: "Select credible practices", description: "Knows which practices (cover crops, reduced tillage, agroforestry, manure management) genuinely sequester carbon", category: "knowledge", methods: ["quiz"], targetLevel: 3 },
+    { title: "Navigate carbon markets", description: "Understands project registration, standards, additionality, baselines and how credits are issued and sold", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 3 },
+    { title: "Evaluate program economics", description: "Can compare contract terms, payment schedules and verification costs against practice costs and yield risk", category: "skill", methods: ["portfolio"], targetLevel: 4 },
+    { title: "Maintain verification readiness", description: "Can keep the records and sampling schedule needed to pass periodic third-party verification", category: "practical", methods: ["fieldwork"], targetLevel: 3 },
+  ],
+
+  "farm-machinery-operation-safety": [
+    { title: "Operate tractors safely", description: "Can complete pre-start checks, operate controls and use ROPS/seatbelts to prevent rollover injuries", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
+    { title: "Match implements and settings", description: "Can hitch, calibrate and adjust implements (ploughs, planters, sprayers) for field conditions", category: "skill", methods: ["demonstration"], targetLevel: 4 },
+    { title: "Maintain machinery", description: "Can perform daily service checks, identify wear, and schedule maintenance that prevents costly breakdowns", category: "practical", methods: ["fieldwork", "portfolio"], targetLevel: 3 },
+    { title: "Apply safety law and PPE", description: "Knows machinery safety regulations, guarding requirements and correct PPE for each operation", category: "knowledge", methods: ["quiz"], targetLevel: 3 },
+    { title: "Plan machinery economics", description: "Can decide between owning, hiring or sharing machinery using cost-per-hour and utilization analysis", category: "skill", methods: ["portfolio", "quiz"], targetLevel: 3 },
+  ],
+
+  "good-agricultural-practices-food-safety": [
+    { title: "Implement GAP standards", description: "Can apply Good Agricultural Practices across site selection, water, hygiene and production", category: "practical", methods: ["fieldwork"], targetLevel: 4 },
+    { title: "Control contamination risks", description: "Understands biological, chemical and physical hazards and the critical control points that stop them", category: "knowledge", methods: ["quiz"], targetLevel: 3 },
+    { title: "Document for certification", description: "Can keep the records, traceability logs and worker-training evidence a GAP audit requires", category: "skill", methods: ["portfolio"], targetLevel: 3 },
+    { title: "Pass a GAP audit", description: "Can prepare for, host and act on corrective actions from a third-party farm audit", category: "skill", methods: ["simulation", "peer_review"], targetLevel: 4 },
+    { title: "Secure market access with GAP", description: "Knows which buyers require GAP and how certification unlocks premium and export channels", category: "knowledge", methods: ["quiz"], targetLevel: 3 },
+  ],
+
+  "hydroponic-nutrient-solutions-water-chemistry": [
+    { title: "Mix nutrient solutions", description: "Can calculate, weigh and dissolve salts to hit target EC and NPK ratios for each crop stage", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
+    { title: "Manage water chemistry", description: "Understands pH, alkalinity, EC and ion balance, and how to correct drift safely", category: "knowledge", methods: ["quiz"], targetLevel: 3 },
+    { title: "Monitor and adjust", description: "Can take daily readings, spot deficiency/toxicity symptoms and steer the solution back on target", category: "skill", methods: ["fieldwork", "portfolio"], targetLevel: 4 },
+    { title: "Sanitize and recycle water", description: "Knows disinfection options and can run a closed-loop system without pathogen or salt buildup", category: "practical", methods: ["demonstration"], targetLevel: 3 },
+    { title: "Diagnose root-zone problems", description: "Can distinguish disease, oxygen starvation and nutrient lockout from symptoms and water tests", category: "skill", methods: ["quiz", "simulation"], targetLevel: 3 },
+  ],
+
+  "milk-dairy-processing": [
+    { title: "Handle raw milk hygienically", description: "Can chill, store and transfer milk within safety time-temperature limits from the first milking", category: "practical", methods: ["fieldwork"], targetLevel: 4 },
+    { title: "Test milk quality", description: "Can run basic tests (resazurin, alcohol, lactometer, fat) and act on the results before processing", category: "skill", methods: ["demonstration"], targetLevel: 3 },
+    { title: "Process core dairy products", description: "Can pasteurize and produce yoghurt, cheese or butter with correct cultures, temperatures and timing", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
+    { title: "Comply with dairy regulations", description: "Knows licensing, labeling and inspection requirements for small-scale dairy processing", category: "knowledge", methods: ["quiz"], targetLevel: 3 },
+    { title: "Cost and price products", description: "Can compute processing yields and unit costs to set profitable retail and wholesale prices", category: "skill", methods: ["portfolio"], targetLevel: 4 },
+  ],
+
+  "poultry-science-egg-production": [
+    { title: "Manage brooding and rearing", description: "Can run temperature, lighting and density programs that hit weight and uniformity targets", category: "practical", methods: ["fieldwork", "demonstration"], targetLevel: 4 },
+    { title: "Feed laying hens by phase", description: "Can match ration protein, calcium and energy to the laying curve and correct problems fast", category: "skill", methods: ["quiz", "portfolio"], targetLevel: 3 },
+    { title: "Maximize egg quality and grade", description: "Understands shell strength, interior quality and grading, and can reduce cracks and seconds", category: "skill", methods: ["fieldwork"], targetLevel: 3 },
+    { title: "Prevent disease outbreaks", description: "Can run vaccination programs, biosecurity routines and spot early signs of the major poultry diseases", category: "knowledge", methods: ["quiz", "fieldwork"], targetLevel: 3 },
+    { title: "Run layer economics", description: "Can track feed conversion, lay %, mortality and cost-per-egg to drive culling and pricing decisions", category: "skill", methods: ["portfolio"], targetLevel: 4 },
+  ],
+
+  "rabbit-farming-cuniculture": [
+    { title: "House and breed rabbits", description: "Can set up hutches with correct space, ventilation and nesting, and run a mating schedule", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
+    { title: "Feed rabbits economically", description: "Can formulate rations from forage and local concentrates that support growth and reproduction", category: "skill", methods: ["quiz", "portfolio"], targetLevel: 3 },
+    { title: "Raise kits to market weight", description: "Can manage kindling, fostering, weaning and growth to hit slaughter weights on schedule", category: "practical", methods: ["fieldwork"], targetLevel: 3 },
+    { title: "Control disease", description: "Knows coccidiosis, pasteurella and heat-stress prevention, and can apply quarantine routines", category: "knowledge", methods: ["quiz"], targetLevel: 3 },
+    { title: "Sell into rabbit markets", description: "Can identify buyer channels (meat, breeding stock, pets) and meet their weight and hygiene specs", category: "skill", methods: ["portfolio"], targetLevel: 3 },
+  ],
+
+  "seaweed-algae-farming": [
+    { title: "Select and site a seaweed farm", description: "Can assess water temperature, nutrients, light and tenure to choose a viable growing site", category: "skill", methods: ["fieldwork", "portfolio"], targetLevel: 3 },
+    { title: "Propagate and seed lines", description: "Can prepare seed stock and tie seedlings to lines with correct density and depth", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
+    { title: "Tend and harvest crops", description: "Can monitor growth, clean lines and harvest at peak biomass for the target market", category: "practical", methods: ["fieldwork"], targetLevel: 3 },
+    { title: "Process and preserve biomass", description: "Knows washing, drying and salting methods that meet buyer moisture and quality specs", category: "skill", methods: ["demonstration"], targetLevel: 3 },
+    { title: "Model farm profitability", description: "Can estimate cycle yield, price per kg dry weight and cost structure to plan a profitable operation", category: "skill", methods: ["portfolio"], targetLevel: 4 },
+  ],
+
+  "sheep-goat-production": [
+    { title: "Manage small-ruminant nutrition", description: "Can body-score animals and match grazing and supplementation to pregnancy and growth stages", category: "practical", methods: ["fieldwork", "demonstration"], targetLevel: 4 },
+    { title: "Run breeding programs", description: "Understands estrus syncing, buck/ram selection and can plan lambing/kidding seasons", category: "knowledge", methods: ["quiz"], targetLevel: 3 },
+    { title: "Control internal parasites", description: "Can apply FAMACHA scoring and targeted deworming to slow anthelmintic resistance", category: "skill", methods: ["fieldwork", "portfolio"], targetLevel: 3 },
+    { title: "Shear, trim and handle stock", description: "Can perform low-stress handling, hoof trimming and shearing with correct restraint", category: "practical", methods: ["demonstration"], targetLevel: 3 },
+    { title: "Market small ruminants", description: "Can time sales to religious and seasonal demand peaks and meet live-weight or carcass specs", category: "skill", methods: ["portfolio"], targetLevel: 3 },
+  ],
+
+  "silvopasture-agroforestry": [
+    { title: "Design a silvopasture system", description: "Can match tree species, spacing and forage understory to climate, soils and livestock type", category: "skill", methods: ["portfolio", "demonstration"], targetLevel: 4 },
+    { title: "Establish trees with livestock", description: "Can protect young trees from grazing damage while converting pasture gradually", category: "practical", methods: ["fieldwork"], targetLevel: 3 },
+    { title: "Manage the forage layer", description: "Understands how shade changes forage growth and can adapt species and rotation accordingly", category: "knowledge", methods: ["quiz"], targetLevel: 3 },
+    { title: "Harvest multiple products", description: "Can plan timber, fodder, fruit or nut harvests as complementary income streams", category: "skill", methods: ["portfolio"], targetLevel: 3 },
+    { title: "Weigh the long-term economics", description: "Can model cash flow across the tree establishment period and the mature-system years", category: "skill", methods: ["portfolio", "quiz"], targetLevel: 4 },
+  ],
+
+  "snail-farming-heliculture": [
+    { title: "Build a snailery", description: "Can construct pens or greenhouses with correct soil, moisture, shade and predator protection", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
+    { title: "Breed and rear snails", description: "Can manage egg laying, hatchling care and grow-out feeding to market size", category: "practical", methods: ["fieldwork"], targetLevel: 3 },
+    { title: "Feed snails on local inputs", description: "Can formulate calcium-rich feeds from leaves, crops and supplements that support shell growth", category: "skill", methods: ["quiz", "portfolio"], targetLevel: 3 },
+    { title: "Purge, process and pack", description: "Knows depuration, cleaning and packaging steps that meet buyer hygiene requirements", category: "skill", methods: ["demonstration"], targetLevel: 3 },
+    { title: "Sell into snail markets", description: "Can price for restaurant, retail and export channels and plan production to demand", category: "skill", methods: ["portfolio"], targetLevel: 3 },
+  ],
+
+  "soil-testing-fertilizer-planning": [
+    { title: "Sample soils correctly", description: "Can take representative composite samples at the right depth and timing for reliable results", category: "practical", methods: ["fieldwork", "demonstration"], targetLevel: 4 },
+    { title: "Interpret soil test reports", description: "Understands pH, CEC, organic matter, NPK and micronutrients, and what each means for the crop", category: "knowledge", methods: ["quiz"], targetLevel: 3 },
+    { title: "Plan fertilizer programs", description: "Can convert a soil test into crop-specific nutrient recommendations, splits and application methods", category: "skill", methods: ["portfolio"], targetLevel: 4 },
+    { title: "Correct pH and deficiencies", description: "Can calculate lime and gypsum rates and choose micronutrient corrections that pay", category: "skill", methods: ["fieldwork"], targetLevel: 3 },
+    { title: "Track nutrient economics", description: "Can compare fertilizer options on cost-per-nutrient and expected yield response", category: "skill", methods: ["portfolio", "quiz"], targetLevel: 3 },
+  ],
+
 };
 
 /** Get all competencies for a course slug (batch file) */
@@ -558,6 +570,8 @@ export function getBatchCourseCompetencies(courseSlug: string): Competency[] {
     maxLevel: def.targetLevel,
   }));
 }
+
+  // ═══════════════════════════════════════════════════════════════
 
 /** Get all course slugs from batch file */
 export function getBatchCompetencyCourses(): string[] {

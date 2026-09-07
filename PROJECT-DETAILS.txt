@@ -129,6 +129,8 @@ PRINTABLE TOOLKIT:
   ✓ Print / save-as-PDF on every tool
   ✓ Free unlock flow for signed-in students
   ✓ Competence checklists mapped to 25 courses
+  ✓ Competency passport coverage: ALL 90 courses (28 hand-written + 58 batch,
+    every registry key resolves to a real course slug; static QA script enforces)
   ✓ Course ↔ download cross-linking (both directions)
   ✓ Passport self-assessment chips linking to checklists
 

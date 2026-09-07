@@ -131,7 +131,7 @@ export const courseCompetencies: Record<string, CompetencyDef[]> = {
   ],
 
   // ── Course 51: Organic Farming ──
-  "organic-farming-principles": [
+  "regenerative-agriculture": [
     { title: "Explain organic farming principles", description: "Can articulate the core principles of organic farming and how they differ from conventional", category: "knowledge", methods: ["quiz", "teaching"], targetLevel: 4 },
     { title: "Implement crop rotation plans", description: "Can design multi-year crop rotation sequences that improve soil health and break pest cycles", category: "practical", methods: ["demonstration", "portfolio"], targetLevel: 4 },
     { title: "Manage cover crops", description: "Can select, plant, and terminate cover crops for soil building and weed suppression", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
@@ -141,7 +141,7 @@ export const courseCompetencies: Record<string, CompetencyDef[]> = {
   ],
 
   // ── Course 52: IPM ──
-  "integrated-pest-management": [
+  "seasonal-scouting-pests-disease-thresholds": [
     { title: "Identify common crop pests", description: "Can visually identify major insects, diseases, and weeds affecting crops", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 4 },
     { title: "Conduct pest scouting", description: "Can perform systematic field monitoring, count populations, and record data", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
     { title: "Apply economic threshold decisions", description: "Can calculate when pest populations justify intervention costs", category: "knowledge", methods: ["quiz", "simulation"], targetLevel: 3 },
@@ -151,7 +151,7 @@ export const courseCompetencies: Record<string, CompetencyDef[]> = {
   ],
 
   // ── Course 53: Soil Science ──
-  "soil-science-health": [
+  "soil-health-essentials": [
     { title: "Analyze soil texture and structure", description: "Can perform texture tests, assess structure, and interpret soil survey data", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
     { title: "Interpret soil test results", description: "Can read lab reports, understand nutrient levels, pH, CEC, and organic matter percentages", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 4 },
     { title: "Manage soil organic matter", description: "Can implement strategies to build and maintain soil organic matter through composting and cover cropping", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
@@ -171,7 +171,7 @@ export const courseCompetencies: Record<string, CompetencyDef[]> = {
   ],
 
   // ── Course 55: Farm Business ──
-  "farm-business-planning": [
+  "farm-record-keeping-digital-accounting": [
     { title: "Write a farm business plan", description: "Can create a complete business plan with mission, market analysis, operations, and financials", category: "practical", methods: ["portfolio", "peer_review"], targetLevel: 4 },
     { title: "Develop financial projections", description: "Can create cash flow projections, income statements, and break-even analyses", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 4 },
     { title: "Conduct SWOT analysis", description: "Can assess strengths, weaknesses, opportunities, and threats for a farming operation", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 3 },
@@ -181,7 +181,7 @@ export const courseCompetencies: Record<string, CompetencyDef[]> = {
   ],
 
   // ── Course 56: Agricultural Marketing ──
-  "agricultural-marketing-supply-chain": [
+  "agricultural-blockchain-supply-chain-traceability": [
     { title: "Identify market opportunities", description: "Can research markets, identify buyer needs, and find profitable channels", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 3 },
     { title: "Build a brand identity", description: "Can create farm branding, packaging, and marketing materials", category: "practical", methods: ["portfolio", "peer_review"], targetLevel: 3 },
     { title: "Manage supply chain logistics", description: "Can plan harvesting, storage, transport, and delivery to meet buyer requirements", category: "skill", methods: ["simulation", "fieldwork"], targetLevel: 3 },
