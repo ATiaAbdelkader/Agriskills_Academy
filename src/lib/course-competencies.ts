@@ -267,6 +267,16 @@ export const courseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Run IPM scouting and thresholds", description: "Can scout, score, and act on fall armyworm, stem borers, striga, blast, and weed thresholds", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
     { title: "Dry, store, and market grain", description: "Can dry to safe moisture, apply hermetic storage, and time sales to the price cycle", category: "practical", methods: ["portfolio", "quiz"], targetLevel: 4 },
   ],
+
+  // ── Course 87: Cattle & Dairy Herd Management ──
+  "cattle-dairy-herd-management": [
+    { title: "Match breeds and systems to resources", description: "Can score climate, feed, labor and capital to choose between dairy, beef, and production systems", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 3 },
+    { title: "Balance ruminant rations", description: "Can build a forage-first ration and a seasonal feed budget using body condition as a check", category: "practical", methods: ["demonstration", "portfolio"], targetLevel: 4 },
+    { title: "Run heat detection and breeding records", description: "Can execute a twice-daily detection routine, AI timing, and a 12-month breeding calendar", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
+    { title: "Deliver colostrum protocols", description: "Can feed colostrum by the 2-hour rule, score quality, and verify passive transfer", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
+    { title: "Prevent mastitis and enforce biosecurity", description: "Can run the five-point mastitis plan, read SCC, and apply farm biosecurity checklists", category: "skill", methods: ["demonstration", "peer_review"], targetLevel: 4 },
+    { title: "Benchmark herd economics", description: "Can compute cost per litre, track herd KPIs, and make culling decisions from records", category: "practical", methods: ["portfolio", "quiz"], targetLevel: 4 },
+  ],
 };
 
 /** Get competencies for a course by slug */
