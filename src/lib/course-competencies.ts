@@ -277,6 +277,16 @@ export const courseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Prevent mastitis and enforce biosecurity", description: "Can run the five-point mastitis plan, read SCC, and apply farm biosecurity checklists", category: "skill", methods: ["demonstration", "peer_review"], targetLevel: 4 },
     { title: "Benchmark herd economics", description: "Can compute cost per litre, track herd KPIs, and make culling decisions from records", category: "practical", methods: ["portfolio", "quiz"], targetLevel: 4 },
   ],
+
+  // ── Course 88: Agrometeorology & Weather Risk ──
+  "agrometeorology-weather-risk": [
+    { title: "Build the farming calendar from weather", description: "Can compute growing-degree-days and map operations to weather windows and risk", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 3 },
+    { title: "Translate forecasts into actions", description: "Can turn 10-day bulletins and seasonal outlooks into concrete field decisions", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 4 },
+    { title: "Protect crops from frost", description: "Can run passive and active frost protection with trigger temperatures", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
+    { title: "Run heat and drought responses", description: "Can execute a drought response ladder and heat-stress actions for crops and livestock", category: "skill", methods: ["simulation", "fieldwork"], targetLevel: 4 },
+    { title: "Prepare for extreme events", description: "Can execute a pre-storm checklist and maintain a one-page farm emergency plan", category: "practical", methods: ["portfolio", "peer_review"], targetLevel: 3 },
+    { title: "Design a climate-resilient farm plan", description: "Can score climate risk, choose mitigations, and write a 12-month resilient plan", category: "practical", methods: ["portfolio", "quiz"], targetLevel: 4 },
+  ],
 };
 
 /** Get competencies for a course by slug */
