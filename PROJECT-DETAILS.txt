@@ -188,7 +188,7 @@ OTHER:
   ✓ Waitlist management
 
 TESTING:
-  ✓ Vitest unit suite: 14 files / 131 tests, `bun run test` (vitest run)
+  ✓ Vitest unit suite: 15 files / 139 tests, `bun run test` (vitest run)
   ✓ Pure-lib contracts (src/lib/*.test.ts): course↔download mapping,
     7-locale i18n key parity, fallback catalog integrity, certificate
     expiry math, RFC 5545 .ics output, CSV quoting, competency scoring +
@@ -202,6 +202,20 @@ TESTING:
     dev` never bundles them; modules load via import.meta.glob.
   ✓ Bugs the suite caught: 19 missing Hindi translation keys, RFC 5545
     fold-line overflow in the .ics generator
+
+CREDENTIALS (Open Badges 3.0 + share cards):
+  ✓ Pure serializer (src/lib/openbadges.ts): OB 3.0 JSON-LD assertions +
+    issuer profile; unit-tested (contexts, types, ISO validity window,
+    URL encoding, quote escaping)
+  ✓ GET /api/issuer              — issuer Profile (application/ld+json)
+  ✓ GET /api/assertions/[code]   — canonical fetchable JSON-LD assertion
+  ✓ GET /api/og?code=AGS-XXXX-YYYY — 1200×630 terminal-themed share card
+    (ImageResponse); advertised via og:image on the public /verify page so
+    LinkedIn/X/WhatsApp render a branded preview when a certificate link
+    is shared
+  ✓ UI: Certificates gallery + certificate detail now offer "export
+    json-ld" (downloads <cert>.openbadge.jsonld) and "copy link" (verify
+    URL); the public verify page links the JSON-LD credential
 
 ================================================================================
                           FILE STRUCTURE (KEY FILES)

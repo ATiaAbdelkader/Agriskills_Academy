@@ -6,9 +6,11 @@ import { AppHeader } from "@/components/AppHeader";
 import { Button } from "@/components/ui/button";
 import { useAuth } from "@/hooks/use-auth";
 import { useQuery } from "@/lib/convex-react-safe";
-import { Award, Download, Eye, Leaf, Loader2, Lock, RefreshCcw, Sprout } from "lucide-react";
+import { Award, Download, Eye, FileJson, Leaf, Loader2, Lock, RefreshCcw, Share2, Sprout } from "lucide-react";
+import { toast } from "sonner";
 import { certificateExpiry, formatShortDate } from "@/lib/format";
 import { getCourseDownloadSlugs } from "@/lib/course-downloads";
+import { buildOpenBadgeAssertion, downloadJsonLd, verifyUrlFor } from "@/lib/openbadges";
 
 function certIdOf(courseId: string, userId: string): string {
   return `AGS-${courseId.slice(-4).toUpperCase()}-${userId
@@ -45,6 +47,35 @@ export default function Certificates() {
 
   const studentName =
     user?.name?.trim() || (user?.email ? user.email.split("@")[0] : "Student");
+
+  const exportCredential = (course: NonNullable<(typeof earned)[number]["course"]>, completedAt: number) => {
+    const certId = certIdOf(course._id, user?._id ?? "");
+    downloadJsonLd(
+      buildOpenBadgeAssertion({
+        certId,
+        studentName,
+        courseTitle: course.title,
+        courseCategory: course.category,
+        completedAt,
+        expiresAt: certificateExpiry(completedAt).expiresAt,
+        origin: window.location.origin,
+        courseSlug: course.slug,
+      }),
+      `${certId}.openbadge.jsonld`,
+    );
+    toast.success("Open Badge JSON-LD downloaded.");
+  };
+
+  const copyShareLink = async (courseId: string) => {
+    const certId = certIdOf(courseId, user?._id ?? "");
+    const url = verifyUrlFor(window.location.origin, certId);
+    try {
+      await navigator.clipboard.writeText(url);
+      toast.success("Verify link copied — share it anywhere.");
+    } catch {
+      toast.error("Could not copy the link.");
+    }
+  };
 
   return (
     <main className="min-h-screen bg-background text-foreground">
@@ -101,6 +132,7 @@ export default function Certificates() {
             <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {earned.map(({ progress: entry, course }) => {
                 const expiry = certificateExpiry(entry.updatedAt);
+                const certId = user ? certIdOf(entry.courseId, user._id) : "";
                 const wanted = getCourseDownloadSlugs(course.slug);
                 const tools =
                   wanted.length === 0
@@ -141,9 +173,7 @@ export default function Certificates() {
                           certificate no.
                         </p>
                         <p className="mt-1 font-mono font-medium">
-                          {user
-                            ? certIdOf(entry.courseId, user._id)
-                            : "—"}
+                          {certId || "—"}
                         </p>
                       </div>
                     </div>
@@ -186,6 +216,26 @@ export default function Certificates() {
                           <Download className="size-3.5" />
                           save pdf
                         </Link>
+                      </Button>
+                    </div>
+                    <div className="flex gap-2">
+                      <Button
+                        variant="outline"
+                        size="sm"
+                        className="flex-1 gap-1.5 text-xs"
+                        onClick={() => exportCredential(course, entry.updatedAt)}
+                      >
+                        <FileJson className="size-3.5" />
+                        export json-ld
+                      </Button>
+                      <Button
+                        variant="outline"
+                        size="sm"
+                        className="flex-1 gap-1.5 text-xs"
+                        onClick={() => copyShareLink(entry.courseId)}
+                      >
+                        <Share2 className="size-3.5" />
+                        copy link
                       </Button>
                     </div>
                     {tools.length > 0 && (

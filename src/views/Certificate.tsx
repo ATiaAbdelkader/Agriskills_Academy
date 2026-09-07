@@ -6,9 +6,11 @@ import { AppHeader } from "@/components/AppHeader";
 import { Button } from "@/components/ui/button";
 import { useAuth } from "@/hooks/use-auth";
 import { useQuery } from "@/lib/convex-react-safe";
-import { Award, BadgeCheck, Loader2, Printer } from "lucide-react";
+import { Award, BadgeCheck, FileJson, Loader2, Printer, Share2 } from "lucide-react";
+import { toast } from "sonner";
 import { useEffect, useRef } from "react";
 import { certificateExpiry, formatShortDate } from "@/lib/format";
+import { buildOpenBadgeAssertion, downloadJsonLd, verifyUrlFor } from "@/lib/openbadges";
 
 export default function Certificate() {
   const params = useParams<{ courseId: string }>();
@@ -92,7 +94,7 @@ export default function Certificate() {
               <p className="text-xs text-term-green">
                 [ok] certificate issued — printable below
               </p>
-              <div className="flex gap-2">
+              <div className="flex flex-wrap gap-2">
                 <Button asChild variant="outline" size="sm" className="gap-1.5 text-xs print:hidden">
                   <Link href={`/verify?code=${encodeURIComponent(certId)}`}>
                     <BadgeCheck className="size-3.5" />
@@ -106,6 +108,48 @@ export default function Certificate() {
                 >
                   <Printer className="size-3.5" />
                   print / save pdf
+                </Button>
+                <Button
+                  variant="outline"
+                  size="sm"
+                  className="gap-1.5 text-xs print:hidden"
+                  onClick={() => {
+                    if (!completedAt) return;
+                    downloadJsonLd(
+                      buildOpenBadgeAssertion({
+                        certId,
+                        studentName,
+                        courseTitle: course.title,
+                        courseCategory: course.category,
+                        completedAt,
+                        expiresAt: certificateExpiry(completedAt).expiresAt,
+                        origin: window.location.origin,
+                        courseSlug: course.slug,
+                      }),
+                      `${certId}.openbadge.jsonld`,
+                    );
+                    toast.success("Open Badge JSON-LD downloaded.");
+                  }}
+                >
+                  <FileJson className="size-3.5" />
+                  export json-ld
+                </Button>
+                <Button
+                  variant="outline"
+                  size="sm"
+                  className="gap-1.5 text-xs print:hidden"
+                  onClick={async () => {
+                    const url = verifyUrlFor(window.location.origin, certId);
+                    try {
+                      await navigator.clipboard.writeText(url);
+                      toast.success("Verify link copied — share it anywhere.");
+                    } catch {
+                      toast.error("Could not copy the link.");
+                    }
+                  }}
+                >
+                  <Share2 className="size-3.5" />
+                  copy link
                 </Button>
               </div>
             </div>

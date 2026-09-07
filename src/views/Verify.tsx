@@ -5,7 +5,7 @@ import { AppHeader } from "@/components/AppHeader";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useQuery } from "@/lib/convex-react-safe";
-import { Award, BadgeCheck, Loader2, Search, XCircle } from "lucide-react";
+import { Award, BadgeCheck, FileJson, Loader2, Search, XCircle } from "lucide-react";
 import { useState } from "react";
 
 export default function Verify() {
@@ -147,6 +147,20 @@ export default function Verify() {
               </span>
               <span className="text-[11px] text-muted-foreground">
                 {result.category} track
+              </span>
+            </div>
+            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-border/60 px-5 py-3">
+              <a
+                href={`/api/assertions/${encodeURIComponent(result.certId)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-1.5 text-[11px] font-medium text-term-green hover:underline"
+              >
+                <FileJson className="size-3.5" />
+                view JSON-LD credential (Open Badges 3.0)
+              </a>
+              <span className="text-[10px] text-muted-foreground">
+                importable into LinkedIn, wallets & badge platforms
               </span>
             </div>
             {expired && (
