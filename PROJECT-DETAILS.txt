@@ -189,6 +189,11 @@ OTHER:
 
 TESTING:
   ✓ Vitest unit suite: 15 files / 139 tests, `bun run test` (vitest run)
+  ✓ CI (GitHub Actions, .github/workflows/ci.yml): bun install
+    --frozen-lockfile + `bun tsc -b --noEmit` + `bun run test` on push/PR
+  ✓ Test timeout hardened: the Convex security suite loads 100+ modules per
+    worker and occasionally crossed vitest's default 5s under full parallel
+    load (flake ~1-in-5 runs); vitest.config.ts now sets 30s ceilings
   ✓ Pure-lib contracts (src/lib/*.test.ts): course↔download mapping,
     7-locale i18n key parity, fallback catalog integrity, certificate
     expiry math, RFC 5545 .ics output, CSV quoting, competency scoring +
@@ -213,9 +218,15 @@ CREDENTIALS (Open Badges 3.0 + share cards):
     (ImageResponse); advertised via og:image on the public /verify page so
     LinkedIn/X/WhatsApp render a branded preview when a certificate link
     is shared
-  ✓ UI: Certificates gallery + certificate detail now offer "export
+  ✓    UI: Certificates gallery + certificate detail now offer "export
     json-ld" (downloads <cert>.openbadge.jsonld) and "copy link" (verify
     URL); the public verify page links the JSON-LD credential
+
+CLEANUP:
+  ✓ Removed dead Prisma scaffolding: @prisma/client + prisma deps, db:*
+    scripts, src/lib/db.ts (unused PrismaClient), package-next.json (stale
+    duplicate of package.json), package-lock.json (stale npm lockfile —
+    bun.lock is canonical)
 
 ================================================================================
                           FILE STRUCTURE (KEY FILES)
