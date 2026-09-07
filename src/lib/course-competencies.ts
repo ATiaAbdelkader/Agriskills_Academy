@@ -239,6 +239,34 @@ export const courseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Integrate greenhouse with AI", description: "Can use AI-powered climate prediction and automated adjustments for optimal growing", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 2 },
     { title: "Plan greenhouse economics", description: "Can calculate capital costs, operating expenses, yield projections, and ROI", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 3 },
   ],
+
+  // ── Course 67: Vertical Farming Systems & Indoor Climate Engineering ──
+  "vertical-farming-systems-indoor-climate-engineering": [
+    { title: "Design indoor growing systems", description: "Can lay out stacked layers, gutters, towers, and NFT/DFT channels for vertical farms", category: "practical", methods: ["portfolio", "simulation"], targetLevel: 4 },
+    { title: "Engineer climate control", description: "Can size and program HVAC, humidity, CO2 enrichment, and LED lighting (spectrum + DLI) for target crops", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 4 },
+    { title: "Automate nutrient delivery", description: "Can configure dosing, EC/pH control, and recirculating irrigation with fail-safes", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
+    { title: "Select crops and business models", description: "Can match crop margins and cycles to facility capacity and choose viable CEA business models", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 3 },
+    { title: "Maintain sealed-environment biosecurity", description: "Can prevent and control pests and diseases in sealed, recirculating systems", category: "skill", methods: ["demonstration", "peer_review"], targetLevel: 3 },
+  ],
+
+  // ── Course 70: Gourmet & Medicinal Mushroom Farming ──
+  "gourmet-medicinal-mushroom-farming": [
+    { title: "Source and certify spawn", description: "Can select, store, and verify quality of grain and sawdust spawn for gourmet and medicinal species", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 3 },
+    { title: "Engineer substrates for value species", description: "Can formulate and process substrates for lion's mane, reishi, and specialty oyster varieties", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
+    { title: "Automate the fruiting room", description: "Can control temperature, humidity, fresh-air exchange, and light for consistent flushes", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 4 },
+    { title: "Manage contamination and pests", description: "Can prevent and respond to green mold, bacterial blotch, mites, and fungus gnats", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
+    { title: "Process and market value-added products", description: "Can dry, powder, and package mushrooms and develop channels for fresh, gourmet, and extract markets", category: "practical", methods: ["portfolio"], targetLevel: 3 },
+  ],
+
+  // ── Course 86: Staple Crop Production: Maize, Rice & Cereals ──
+  "staple-crop-production-maize-rice-cereals": [
+    { title: "Match staple crops to conditions", description: "Can score rainfall, soils, and market access to choose between maize, rice, sorghum, and millet", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 3 },
+    { title: "Establish crops to target populations", description: "Can calculate seed rates and planting windows for target plant populations", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
+    { title: "Build nutrient budgets", description: "Can construct nitrogen budgets and split fertilizer plans from yield targets", category: "practical", methods: ["portfolio", "demonstration"], targetLevel: 4 },
+    { title: "Schedule water around stress windows", description: "Can prioritize irrigation around flowering-stage stress and apply rice AWD", category: "skill", methods: ["simulation", "fieldwork"], targetLevel: 3 },
+    { title: "Run IPM scouting and thresholds", description: "Can scout, score, and act on fall armyworm, stem borers, striga, blast, and weed thresholds", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
+    { title: "Dry, store, and market grain", description: "Can dry to safe moisture, apply hermetic storage, and time sales to the price cycle", category: "practical", methods: ["portfolio", "quiz"], targetLevel: 4 },
+  ],
 };
 
 /** Get competencies for a course by slug */

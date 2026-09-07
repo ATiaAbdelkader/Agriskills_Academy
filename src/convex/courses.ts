@@ -94,6 +94,7 @@ import { extraCourse82 } from "./extra_course_82";
 import { extraCourse83 } from "./extra_course_83";
 import { extraCourse84 } from "./extra_course_84";
 import { extraCourse85 } from "./extra_course_85";
+import { extraCourse86 } from "./extra_course_86";
 
 export const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -4506,6 +4507,7 @@ const seedCatalog: SeedCourse[] = [
   { ...extraCourse83 },
   { ...extraCourse84 },
   { ...extraCourse85 },
+  { ...extraCourse86 },
 ];
 function atHour(dayOffset: number, hour: number): number {
   const now = new Date();

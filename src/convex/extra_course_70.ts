@@ -13,7 +13,7 @@ type ExtraCourse = {
 };
 
 export const extraCourse70: ExtraCourse = {
-  title: "Mushroom Cultivation & Mycology",
+  title: "Gourmet & Medicinal Mushroom Farming",
   description: "Master the art and science of growing gourmet and medicinal mushrooms -- from spawn production to substrate preparation, environmental control, and market-ready harvesting.",
   category: "Specialty Farming",
   priceCents: 0,

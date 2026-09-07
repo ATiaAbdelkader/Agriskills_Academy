@@ -13,7 +13,7 @@ type ExtraCourse = {
 };
 
 export const extraCourse67: ExtraCourse = {
-  title: "Vertical Farming & Controlled Environment Agriculture",
+  title: "Vertical Farming Systems & Indoor Climate Engineering",
   description: "Master indoor and vertical farming systems -- hydroponics, aeroponics, and aquaponics -- to grow crops year-round with minimal water and maximum yield in controlled environments.",
   category: "Modern Agriculture",
   priceCents: 0,

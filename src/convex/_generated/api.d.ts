@@ -108,6 +108,7 @@ import type * as extra_course_82 from "../extra_course_82.js";
 import type * as extra_course_83 from "../extra_course_83.js";
 import type * as extra_course_84 from "../extra_course_84.js";
 import type * as extra_course_85 from "../extra_course_85.js";
+import type * as extra_course_86 from "../extra_course_86.js";
 import type * as farmAdvisory from "../farmAdvisory.js";
 import type * as farmProgress from "../farmProgress.js";
 import type * as farmSimulator from "../farmSimulator.js";
@@ -253,6 +254,7 @@ declare const fullApi: ApiFromModules<{
   extra_course_83: typeof extra_course_83;
   extra_course_84: typeof extra_course_84;
   extra_course_85: typeof extra_course_85;
+  extra_course_86: typeof extra_course_86;
   farmAdvisory: typeof farmAdvisory;
   farmProgress: typeof farmProgress;
   farmSimulator: typeof farmSimulator;
