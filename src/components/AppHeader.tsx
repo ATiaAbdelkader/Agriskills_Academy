@@ -9,6 +9,7 @@ import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { useTranslation } from "@/lib/i18n/provider";
 import {
   Bell,
+  GraduationCap,
   Leaf,
   LogOut,
   Menu,
@@ -36,11 +37,13 @@ function MobileNav({
   onClose,
   isAuthenticated,
   isAdmin,
+  isInstructor,
 }: {
   open: boolean;
   onClose: () => void;
   isAuthenticated: boolean;
   isAdmin: boolean;
+  isInstructor: boolean;
 }) {
   if (!open) return null;
   const { t } = useTranslation();
@@ -82,6 +85,9 @@ function MobileNav({
               <div className="my-1.5 px-3 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Account</div>
               <MobileLink href="/certificates" onClick={onClose}>Certificates</MobileLink>
               <MobileLink href="/settings" onClick={onClose}>Settings</MobileLink>
+              {(isAdmin || isInstructor) && (
+                <MobileLink href="/instructor" onClick={onClose}>Teach Console</MobileLink>
+              )}
               {isAdmin && <MobileLink href="/admin" onClick={onClose}>Admin</MobileLink>}
             </>
           )}
@@ -251,6 +257,14 @@ export function AppHeader({ path }: { path?: string }) {
                 {t("nav.dashboard")}
               </Link>
             )}
+            {(isAuthenticated && (isAdmin || user?.role === "instructor")) && (
+              <Link href="/instructor"
+                className="flex items-center gap-1.5 rounded-xl px-3 py-2 text-sm font-medium text-muted-foreground transition-all hover:bg-accent hover:text-foreground"
+              >
+                <GraduationCap className="size-4" />
+                Teach
+              </Link>
+            )}
             <MoreDropdown isAuthenticated={isAuthenticated} isAdmin={isAdmin} />
           </nav>
 
@@ -312,6 +326,7 @@ export function AppHeader({ path }: { path?: string }) {
         onClose={() => setMobileOpen(false)}
         isAuthenticated={isAuthenticated}
         isAdmin={isAdmin}
+        isInstructor={user?.role === "instructor"}
       />
     </>
   );

@@ -5,12 +5,14 @@ import { Infer, v } from "convex/values";
 // default user roles. can add / remove based on the project as needed
 export const ROLES = {
   ADMIN: "admin",
+  INSTRUCTOR: "instructor",
   USER: "user",
   MEMBER: "member",
 } as const;
 
 export const roleValidator = v.union(
   v.literal(ROLES.ADMIN),
+  v.literal(ROLES.INSTRUCTOR),
   v.literal(ROLES.USER),
   v.literal(ROLES.MEMBER),
 );
@@ -124,9 +126,31 @@ const schema = defineSchema(
       contentVersion: v.optional(v.number()), // seed content version for upgrades
       instructor: v.optional(v.string()), // instructor name shown on the course page
       instructorTitle: v.optional(v.string()), // instructor credentials / role
+      instructorId: v.optional(v.id("users")), // account allowed to grade this course
     })
       .index("by_slug", ["slug"])
       .index("by_order", ["order"]),
+
+    // Instructor onboarding pipeline: a student applies to teach, an admin
+    // reviews it, and approval grants the "instructor" role. Assigned courses
+    // then let the instructor grade open quiz answers without admin rights.
+    instructorApplications: defineTable({
+      userId: v.id("users"),
+      name: v.string(), // display name to teach under
+      headline: v.string(), // credentials / role, e.g. "Agronomist, 12 years"
+      expertise: v.array(v.string()), // topic areas, e.g. ["soil", "irrigation"]
+      bio: v.string(), // teaching background
+      status: v.union(
+        v.literal("pending"),
+        v.literal("approved"),
+        v.literal("rejected"),
+      ),
+      reviewNote: v.optional(v.string()), // admin feedback on rejection
+      reviewedAt: v.optional(v.number()),
+      createdAt: v.number(),
+    })
+      .index("by_user", ["userId"])
+      .index("by_status", ["status"]),
 
     // Live, bookable training sessions for a course.
     sessions: defineTable({

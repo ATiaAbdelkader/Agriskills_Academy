@@ -1,7 +1,8 @@
 # AgriSkills Academy — Honest Platform Assessment
 
 *Last audited: September 2026 (v1 scope: host lessons for students; updated
-after the photo-diagnosis build — gap #3 from the previous revision is closed)*
+after the instructor-pipeline build — gap #2 from the previous revision is
+closed; photo-diagnosis gap #3 was closed earlier)*
 
 ## What this document is
 
@@ -28,7 +29,7 @@ fiction instead of shipped software.
 | PWA / offline | ⚠️ Was broken, now fixed | `public/sw.js` was never registered — offline caching and installability were not real until this audit. Now registered in production (`ServiceWorkerRegister.tsx`); localStorage-based lesson saving works |
 | i18n | ⚠️ UI-only | 7 locales × 197 keys cover navigation/chrome. **All course content is English-only.** The FAO comparison below runs 40+ languages with translated content |
 | Payments | ⚠️ Schema-level | `priceCents`, coupons, revenue reporting exist; there is no wired external payment gateway for real money handling |
-| Content authoring | ⚠️ Present, developer-adjacent | Admin course CRUD and a full content editor (modules, content blocks, quizzes, AI outline drafting) exist and are role-gated. What's thin: instructor onboarding, review/approval workflow, and non-developer ergonomics |
+| Content authoring | ✅ Instructor pipeline | Admin course CRUD and a full content editor (modules, content blocks, quizzes, AI outline drafting) are role-gated. Instructors now apply at `/instructor`, admins approve and assign courses (`src/convex/instructors.ts`), and assigned instructors grade open quiz answers from their own console — no admin rights needed |
 
 ## Honest comparison (who a student would actually pick)
 
@@ -62,9 +63,14 @@ heuristics, and instructor workflow/institutional trust remain real gaps.
 1. **Translated course content** — the single largest adoption blocker for the
    smallholder audience the catalog targets. UI translations exist; content
    doesn't.
-2. **Instructor workflow** — course authoring CRUD and a content editor exist,
-   but there is no onboarding/approval/grading pipeline that lets a
-   non-technical instructor run a course end-to-end.
+2. ~~**Instructor workflow**~~ — **closed.** Students apply to teach at
+   `/instructor`; admins review applications, grant the instructor role, and
+   assign courses in the admin console's Instructors tab
+   (`src/convex/instructors.ts`, `src/components/admin/InstructorsTab.tsx`);
+   assigned instructors grade open quiz answers in `/instructor` with the
+   same attempt-finalization rules as the admin path. Grading is scoped
+   server-side: an instructor can only touch attempts in courses assigned to
+   them.
 3. **Payments** — coupons and pricing exist end-to-end except the money; wire
    a checkout gateway if monetization matters in v2.
 4. **Offline depth** — background sync and queued quiz submissions, so field

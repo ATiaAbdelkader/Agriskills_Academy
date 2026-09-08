@@ -123,6 +123,7 @@ import type * as gamification from "../gamification.js";
 import type * as http from "../http.js";
 import type * as inapp from "../inapp.js";
 import type * as insights from "../insights.js";
+import type * as instructors from "../instructors.js";
 import type * as leaderboard from "../leaderboard.js";
 import type * as learningPaths from "../learningPaths.js";
 import type * as liveSessions from "../liveSessions.js";
@@ -274,6 +275,7 @@ declare const fullApi: ApiFromModules<{
   http: typeof http;
   inapp: typeof inapp;
   insights: typeof insights;
+  instructors: typeof instructors;
   leaderboard: typeof leaderboard;
   learningPaths: typeof learningPaths;
   liveSessions: typeof liveSessions;

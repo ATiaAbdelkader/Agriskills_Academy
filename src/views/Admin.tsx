@@ -9,6 +9,7 @@ import { ModuleDropOff } from "@/components/admin/ModuleDropOff";
 import { StudentProfileDialog } from "@/components/admin/StudentProfileDialog";
 import { ContentEditor } from "@/components/ContentEditor";
 import { CoursePreviewDialog } from "@/components/admin/CoursePreview";
+import { InstructorsTab } from "@/components/admin/InstructorsTab";
 import { Button } from "@/components/ui/button";
 import {
   Dialog,
@@ -142,6 +143,7 @@ export default function Admin() {
             <TabsTrigger value="courses">courses</TabsTrigger>
             <TabsTrigger value="sessions">sessions</TabsTrigger>
             <TabsTrigger value="roster">roster</TabsTrigger>
+            <TabsTrigger value="instructors">instructors</TabsTrigger>
             <TabsTrigger value="bookings">bookings</TabsTrigger>
             <TabsTrigger value="comments">comments</TabsTrigger>
             <TabsTrigger value="reviews">reviews</TabsTrigger>
@@ -160,6 +162,9 @@ export default function Admin() {
           </TabsContent>
           <TabsContent value="roster" className="mt-6">
             <RosterTab onOpenStudent={setProfileUserId} />
+          </TabsContent>
+          <TabsContent value="instructors" className="mt-6">
+            <InstructorsTab onOpenStudent={setProfileUserId} />
           </TabsContent>
           <TabsContent value="bookings" className="mt-6">
             <BookingsTab onOpenStudent={setProfileUserId} />
