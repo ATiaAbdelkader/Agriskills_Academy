@@ -887,6 +887,9 @@ const schema = defineSchema(
       cropType: v.string(),
       reportedSymptoms: v.string(),
       photoUrl: v.optional(v.string()),
+      // Real photo diagnoses: the stored image + how the diagnosis was made.
+      photoStorageId: v.optional(v.id("_storage")),
+      source: v.optional(v.union(v.literal("knowledge_base"), v.literal("vision_model"))),
       diagnosis: v.string(),
       confidence: v.number(), // 0-100
       severity: v.union(v.literal("low"), v.literal("medium"), v.literal("high")),

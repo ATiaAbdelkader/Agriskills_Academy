@@ -1,6 +1,7 @@
-import { query, mutation } from "./_generated/server";
+import { query, mutation, internalMutation } from "./_generated/server";
 import { v } from "convex/values";
 import { getAuthUserId } from "@convex-dev/auth/server";
+import { internal } from "./_generated/api";
 
 // Crop disease knowledge base (simulated AI diagnosis)
 const diseaseDB: Record<string, { symptoms: string[]; treatment: string; severity: "low" | "medium" | "high"; relatedCourse: string }> = {
@@ -72,6 +73,7 @@ export const diagnose = mutation({
     cropType: v.string(),
     symptoms: v.string(), // free text from the user
     photoUrl: v.optional(v.string()),
+    photoStorageId: v.optional(v.id("_storage")),
   },
   handler: async (ctx, args) => {
     const userId = await getAuthUserId(ctx);
@@ -106,6 +108,8 @@ export const diagnose = mutation({
       cropType: args.cropType,
       reportedSymptoms: args.symptoms,
       photoUrl: args.photoUrl,
+      photoStorageId: args.photoStorageId,
+      source: "knowledge_base",
       diagnosis: bestMatch.replace(/_/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()),
       confidence: Math.min(95, 60 + bestScore * 8),
       severity: diagnosis.severity,
@@ -129,6 +133,63 @@ export const myDiagnoses = query({
       .withIndex("by_user", (q) => q.eq("userId", userId))
       .order("desc")
       .take(20);
+  },
+});
+
+// ── Photo diagnosis (vision model) ──
+//
+// Flow: the client calls generatePhotoUploadUrl, uploads the image directly
+// to Convex storage, then calls the cropDoctorVision.analyzePhoto action with
+// the storage id. The action reads the image, sends it to a vision model and
+// writes the result back through saveVisionDiagnosis.
+
+/** Serving URL for a stored diagnosis photo (history thumbnails). */
+export const photoUrl = query({
+  args: { storageId: v.id("_storage") },
+  handler: async (ctx, { storageId }) => await ctx.storage.getUrl(storageId),
+});
+
+/** One-time upload URL so the browser can put a photo into Convex storage. */
+export const generatePhotoUploadUrl = mutation({
+  args: {},
+  handler: async (ctx) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) throw new Error("Sign in to upload a photo.");
+    return await ctx.storage.generateUploadUrl();
+  },
+});
+
+/**
+ * Persist a photo diagnosis produced by the vision action. Internal only:
+ * the action owns the diagnosis fields, clients can't forge them.
+ */
+export const saveVisionDiagnosis = internalMutation({
+  args: {
+    userId: v.id("users"),
+    cropType: v.string(),
+    reportedSymptoms: v.string(),
+    photoStorageId: v.id("_storage"),
+    diagnosis: v.string(),
+    confidence: v.number(),
+    severity: v.union(v.literal("low"), v.literal("medium"), v.literal("high")),
+    treatment: v.string(),
+    relatedCourseSlug: v.string(),
+  },
+  handler: async (ctx, args) => {
+    const diagId = await ctx.db.insert("cropDiagnoses", {
+      userId: args.userId,
+      cropType: args.cropType,
+      reportedSymptoms: args.reportedSymptoms,
+      photoStorageId: args.photoStorageId,
+      source: "vision_model",
+      diagnosis: args.diagnosis,
+      confidence: args.confidence,
+      severity: args.severity,
+      treatment: args.treatment,
+      relatedCourseSlug: args.relatedCourseSlug,
+      createdAt: Date.now(),
+    });
+    return await ctx.db.get(diagId);
   },
 });
 

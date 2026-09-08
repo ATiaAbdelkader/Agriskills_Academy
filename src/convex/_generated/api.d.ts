@@ -30,6 +30,7 @@ import type * as competencies from "../competencies.js";
 import type * as coupons from "../coupons.js";
 import type * as courses from "../courses.js";
 import type * as cropDoctor from "../cropDoctor.js";
+import type * as cropDoctorVision from "../cropDoctorVision.js";
 import type * as downloads from "../downloads.js";
 import type * as employerVerify from "../employerVerify.js";
 import type * as extra_course_10 from "../extra_course_10.js";
@@ -180,6 +181,7 @@ declare const fullApi: ApiFromModules<{
   coupons: typeof coupons;
   courses: typeof courses;
   cropDoctor: typeof cropDoctor;
+  cropDoctorVision: typeof cropDoctorVision;
   downloads: typeof downloads;
   employerVerify: typeof employerVerify;
   extra_course_10: typeof extra_course_10;
