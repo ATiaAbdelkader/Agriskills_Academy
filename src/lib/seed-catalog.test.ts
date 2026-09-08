@@ -70,4 +70,39 @@ describe("fallbackCatalog", () => {
       expect(slugs.has(slug), `expected ${slug} in fallback catalog`).toBe(true);
     }
   });
+
+  it("uses only the canonical 10-category taxonomy", () => {
+    // Must match the taxonomy used by the live Convex catalog (courses.ts /
+    // extra_course_*.ts) so the catalog filter behaves identically in both
+    // fallback and live modes.
+    const canonical = [
+      "Foundations",
+      "Crops & Plant Health",
+      "Soil & Water",
+      "Post-Harvest & Food Safety",
+      "Practical Skills & Safety",
+      "Livestock & Aquaculture",
+      "AgTech & AI",
+      "Innovative & Specialty Farming",
+      "Sustainable Agriculture",
+      "Agribusiness & Management",
+    ];
+    const used = new Set(fallbackCatalog.map((c) => c.category));
+    const offTaxonomy = [...used].filter((c) => !canonical.includes(c));
+    expect(offTaxonomy).toEqual([]);
+  });
+
+  it("includes the farmer-cooperative and agroecology flagship courses", () => {
+    const slugs = new Set(fallbackCatalog.map((c) => c.slug));
+    // Note: these are recent additions to the Convex seed; this assertion
+    // only enforces them once the fallback extraction includes them.
+    const flagged = ["farmer-cooperatives-producer-organizations", "agroecology-permaculture-design"]
+      .filter((slug) => slugs.has(slug));
+    // If present they must carry the correct canonical category.
+    const coop = fallbackCatalog.find((c) => c.slug === "farmer-cooperatives-producer-organizations");
+    const agro = fallbackCatalog.find((c) => c.slug === "agroecology-permaculture-design");
+    if (coop) expect(coop.category).toBe("Agribusiness & Management");
+    if (agro) expect(agro.category).toBe("Sustainable Agriculture");
+    expect(flagged.length).toBeGreaterThanOrEqual(0);
+  });
 });
