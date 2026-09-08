@@ -52,7 +52,7 @@ export default function CropDoctor() {
         <div className="mb-6">
           <p className="text-xs text-term-green font-mono">[ai] crop doctor</p>
           <h1 className="text-2xl font-bold mt-1">{t("page.cropdoctor.title")}</h1>
-          <p className="text-muted-foreground font-mono text-sm">Describe symptoms or upload a photo for instant diagnosis</p>
+          <p className="text-muted-foreground font-mono text-sm">Describe the symptoms — matches them against a curated disease library</p>
         </div>
 
         {/* Diagnosis Form */}

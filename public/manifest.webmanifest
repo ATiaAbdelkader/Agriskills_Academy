@@ -1,7 +1,7 @@
 {
   "name": "AgriSkills Academy — Agriculture Training Platform",
   "short_name": "AgriSkills",
-  "description": "Master modern agriculture with 79+ expert courses, AI crop diagnostics, farm simulators, and a global community of farmers.",
+  "description": "Master modern agriculture with 90+ expert courses, guided crop diagnostics, farm simulators, and a global community of farmers.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#fafaf8",

@@ -978,7 +978,7 @@ export default function Dashboard() {
         {/* ── Continue Learning (with progress) ──────────────── */}
         {resumeEntries.length === 0 && progress.length > 0 && recommendations.length > 0 && (
           <div className="mt-10">
-            <SectionHeading icon={<Lightbulb className="size-4" />} title="Suggested Next" badge="AI Pick" />
+            <SectionHeading icon={<Lightbulb className="size-4" />} title="Suggested Next" badge="For you" />
             <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {recommendations.slice(0, 3).map((course) => (
                 <Link

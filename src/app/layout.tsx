@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "next-themes";
 import ClientProviders from "@/components/ClientProviders";
+import { ServiceWorkerRegister } from "@/components/ServiceWorkerRegister";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -37,6 +38,7 @@ export default function RootLayout({
           <ClientProviders>
             {children}
           </ClientProviders>
+          <ServiceWorkerRegister />
         </ThemeProvider>
       </body>
     </html>
