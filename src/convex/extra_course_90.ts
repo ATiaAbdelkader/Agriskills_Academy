@@ -63,6 +63,12 @@ export const extraCourse90: ExtraCourse = {
             },
           ],
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "In one sentence, what is the cooperative advantage?", options: ["Government subsidies", "Aggregation converts smallholder weakness into market power", "Lower taxes for groups", "Free land from the state"], answerIndex: 1 },
+          { question: "How much cheaper can bulk-bought inputs be?", options: ["1–2%", "10–30%", "60–80%", "Inputs cost the same"], answerIndex: 1 },
+          { question: "If the aggregation-math price gap comes out at zero, what should the group do?", options: ["Give up entirely", "Organize for services — credit, insurance, training — instead of price", "Raise members' fees anyway", "Register immediately regardless"], answerIndex: 1 },
+          { question: "Why organize for ONE product, ONE market, ONE service at first?", options: ["To prove the loop on a small scale before expanding", "Because multiple products are illegal", "To avoid paying taxes", "To keep the books secret"], answerIndex: 0 }
+        ] },
       ],
     },
     {
@@ -105,6 +111,12 @@ export const extraCourse90: ExtraCourse = {
             },
           ],
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "Which organization type should a group start with when members' main need is selling produce together?", options: ["Supply cooperative", "Marketing cooperative", "SACCO", "Service cooperative"], answerIndex: 1 },
+          { question: "Which cooperative principle is the soul of member control?", options: ["Concern for community", "One member, one vote", "Autonomy", "Education"], answerIndex: 1 },
+          { question: "What is the common progression path for farmer organizations?", options: ["Register first, recruit later", "Informal group → pilot marketing deal → registered cooperative → add supply → add credit", "Start with processing", "Start with credit"], answerIndex: 1 },
+          { question: "What should the mission statement fix before registration?", options: ["The manager's salary", "Who the group is for, what they commit, and what they receive", "The logo colors", "Nothing — missions are optional"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -147,6 +159,12 @@ export const extraCourse90: ExtraCourse = {
             },
           ],
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "How many committed farmers form the core group at formation?", options: ["The whole village", "5–15", "100+", "2"], answerIndex: 1 },
+          { question: "What is the golden rule of cooperative governance?", options: ["The manager manages, the board governs, the assembly decides — never merge the three hats", "The chairperson does everything", "Buyers set the rules", "Decisions happen by acclamation"], answerIndex: 0 },
+          { question: "When should the bank account be opened and how?", options: ["After the first profit, one signatory", "At registration — with two unrelated signatories", "Only when audited", "In a member's personal name"], answerIndex: 1 },
+          { question: "Register only after…", options: ["The pilot deal is real", "Ten years of meetings", "The newspaper announcement", "All members pay 10 years of dues"], answerIndex: 0 }
+        ] },
       ],
     },
     {
@@ -189,6 +207,12 @@ export const extraCourse90: ExtraCourse = {
             },
           ],
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "Who runs daily operations, and who governs?", options: ["The board runs daily operations", "The manager handles daily operations while the board governs and reports to the assembly", "The assembly manages the store", "The buyer supervises the manager"], answerIndex: 1 },
+          { question: "How is the cooperative's trust capital built?", options: ["Gifts to members", "Public numbers, banked money, and every member can see what happened to their produce and fees", "Keeping books private", "Long speeches"], answerIndex: 1 },
+          { question: "What is the patronage refund?", options: ["A government grant", "Profits returned to members in proportion to what they sold through the cooperative", "A bank loan", "The manager's bonus"], answerIndex: 1 },
+          { question: "Before adding any new service, write one page covering…", options: ["Only the marketing plan", "The need, the capital, the operating cost, and the member fee or margin that pays for it", "Only the logo", "The competitor's name"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -231,6 +255,12 @@ export const extraCourse90: ExtraCourse = {
             },
           ],
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the fastest way to destroy a market relationship?", options: ["Answering letters slowly", "An inconsistent lot — 9 clean tonnes mixed with 1 bad tonne fails the whole contract", "Paying too fast", "Having three buyers"], answerIndex: 1 },
+          { question: "Graded, certified produce can sell for how much more than farm-mixed?", options: ["10–40%", "0%", "90–100%", "It always sells for less"], answerIndex: 0 },
+          { question: "How many active buyers should a cooperative keep?", options: ["Exactly one loyal one", "Two or three, to keep bargaining real", "As many as possible", "None — wait for buyers to call"], answerIndex: 1 },
+          { question: "What turns a one-off sale into a contract?", options: ["Friendship with the buyer", "A predictable standard the buyer can rely on", "Selling below cost", "Verbal promises"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -273,6 +303,12 @@ export const extraCourse90: ExtraCourse = {
             },
           ],
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "Which service usually comes first in a cooperative's growth?", options: ["Processing", "Credit — it funds everything else", "Export", "Retail shops"], answerIndex: 1 },
+          { question: "The real growth test for a new service is…", options: ["Can we borrow the money", "Can we manage it without breaking the trust that runs the core business", "Does it sound good", "Can we copy a rival"], answerIndex: 1 },
+          { question: "Which constitutional protections keep a cooperative member-owned through success?", options: ["Share caps, one-member-one-vote, patronage refunds, annual elections", "A single owner's decision", "Outsider majority ownership", "Lifetime chairs"], answerIndex: 0 },
+          { question: "Why does education compound like interest in cooperatives?", options: ["Trained members and leaders keep improving decisions and governance — principle five", "It is required by law", "It replaces audits", "It lowers taxes"], answerIndex: 0 }
+        ] },
       ],
     },
   ],

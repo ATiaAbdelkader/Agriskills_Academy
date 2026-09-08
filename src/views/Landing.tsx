@@ -589,10 +589,10 @@ export default function Landing() {
           <div className="text-center">
             <p className="text-xs text-term-green">// featured-courses</p>
             <h2 className="mt-3 text-2xl font-bold tracking-tight sm:text-3xl">
-              Start with our most popular courses.
+              Start with our flagship courses.
             </h2>
             <p className="mx-auto mt-3 max-w-lg text-sm text-muted-foreground">
-              Curated picks across different skill levels — each one includes
+              Reader-favorites plus our newest releases — each one includes
               hands-on modules, quizzes, and a verified certificate on
               completion.
             </p>
@@ -600,11 +600,13 @@ export default function Landing() {
 
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {published
-              .filter((c) => [
-                "soil-science-and-land-management",
-                "pest-and-disease-management",
-                "ai-powered-crop-monitoring",
-              ].includes(c.slug) || c.order <= 3)
+              .filter((c) =>
+                [
+                  "agroecology-permaculture-design",
+                  "farmer-cooperatives-producer-organizations",
+                  "soil-science-and-land-management",
+                ].includes(c.slug),
+              )
               .slice(0, 3)
               .map((course, i) => {
                 const modCount = course.modules?.length ?? 0;
@@ -630,6 +632,14 @@ export default function Landing() {
                           loading="lazy"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-card via-card/20 to-transparent" />
+                        {[
+                          "agroecology-permaculture-design",
+                          "farmer-cooperatives-producer-organizations",
+                        ].includes(course.slug) && (
+                          <span className="absolute top-3 left-3 rounded border border-term-amber/40 bg-term-amber/10 px-2 py-0.5 text-[10px] font-bold tracking-wider text-term-amber">
+                            NEW
+                          </span>
+                        )}
                         <span className="absolute right-3 bottom-3 rounded bg-term-green/90 px-2.5 py-1 text-[11px] font-bold text-white">
                           {diffLabel}
                         </span>

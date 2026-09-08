@@ -63,6 +63,12 @@ export const extraCourse89: ExtraCourse = {
             },
           ],
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "How many elements does the FAO framework use to describe agroecology?", options: ["5", "7", "10", "12"], answerIndex: 2 },
+          { question: "According to the module, what is the practical test of an agroecological farm?", options: ["Its certification label", "Its trend — inputs falling, soil organic matter rising, yields holding", "The number of crops planted", "Its age as a farm"], answerIndex: 1 },
+          { question: "How long does the transition typically take while soil biology rebuilds?", options: ["3–7 years", "6 months", "10–15 years", "One season"], answerIndex: 0 },
+          { question: "Why should you plan finances for a first-year yield dip?", options: ["Yields always fall permanently", "The dip is normal while the system re-balances — treat it like a drought year", "Legumes deplete soil fertility", "Certification requires it"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -110,6 +116,12 @@ export const extraCourse89: ExtraCourse = {
             },
           ],
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the correct permaculture design sequence?", options: ["Zone, sector, observe, element", "Observe, then zone, then sector, then element", "Element first, zone last", "Sector, element, zone, observe"], answerIndex: 1 },
+          { question: "How are zones and sectors defined?", options: ["Zones by energy flows, sectors by use frequency", "Zones by use frequency — how often you visit — and sectors by the energies crossing the site", "Zones by slope, sectors by soil type", "Zones by crop type, sectors by ownership"], answerIndex: 1 },
+          { question: "Which zone holds the daily vegetable beds and seedling nursery?", options: ["Zone 3", "Zone 0", "Zone 1", "Zone 5"], answerIndex: 2 },
+          { question: "Why does every important function need at least two supporting elements?", options: ["Redundancy is what makes the design resilient, not merely pretty", "It reduces cost", "It looks natural", "Law requires it"], answerIndex: 0 }
+        ] },
       ],
     },
     {
@@ -152,6 +164,12 @@ export const extraCourse89: ExtraCourse = {
             },
           ],
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "In the classic fruit-tree guild, which member fixes nitrogen?", options: ["Comfrey, the dynamic accumulator", "A legume tree or shrub such as pigeon pea or leucaena", "Sweet potato ground cover", "The fruit tree itself"], answerIndex: 1 },
+          { question: "At least what share of woody plants should be nitrogen fixers?", options: ["50%", "1–2%", "10–15%", "90%"], answerIndex: 2 },
+          { question: "Why does niche separation matter in a polyculture?", options: ["Different root depths, heights and seasons let species share space without direct competition", "It makes weeding harder", "It reduces biodiversity", "It increases disease"], answerIndex: 0 },
+          { question: "Why does the milpa (maize + beans + squash) work?", options: ["All three need identical nutrients", "Beans fix nitrogen for maize while squash smothers weeds and holds moisture", "Squash shades out the maize", "It is purely tradition with no mechanism"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -194,6 +212,12 @@ export const extraCourse89: ExtraCourse = {
             },
           ],
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the permaculture goal for rainwater?", options: ["Drain it off the farm as fast as possible", "Slow it, spread it, and sink it", "Store every drop in tanks", "Export it downhill"], answerIndex: 1 },
+          { question: "A swale must be dug…", options: ["On contour", "Straight down the slope", "Anywhere convenient", "Only in sandy soil"], answerIndex: 0 },
+          { question: "Which slope range suits contour swales and keyline furrows in the decision guide?", options: ["Over 15%", "Under 1%", "3–8%", "Any slope"], answerIndex: 2 },
+          { question: "What protects a full swale from overtopping in a storm?", options: ["A concrete lining", "A spillway so excess water escapes safely", "Deeper trenches", "Taller berms alone"], answerIndex: 1 }
+        ] },
       ],
     },
     {
@@ -236,6 +260,12 @@ export const extraCourse89: ExtraCourse = {
             },
           ],
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "In an agroecological system, fertility is…", options: ["A purchase", "A loop that connects what is already on the farm", "A subsidy", "A fixed property of the soil"], answerIndex: 1 },
+          { question: "What C:N ratio should a compost pile roughly target?", options: ["25–30:1 — about 2 parts brown to 1 part green", "1:1", "100:1", "5:1"], answerIndex: 0 },
+          { question: "Why is bare soil called the farm's leak?", options: ["It erodes, dries out and starves the soil biology", "It grows too many crops", "It holds too much water", "It fixes nitrogen"], answerIndex: 0 },
+          { question: "What measurable soil target does the module set for five years?", options: ["pH of exactly 7", "Zero earthworms", "Soil organic matter rising 0.5–1%", "100% chemical-free inputs"], answerIndex: 2 }
+        ] },
       ],
     },
     {
@@ -278,6 +308,12 @@ export const extraCourse89: ExtraCourse = {
             },
           ],
         },
+        { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
+          { question: "What is the rule of thumb for rotational grazing?", options: ["Graze long, rest short", "Graze short, rest long", "Graze continuously without moving", "Rest pastures permanently"], answerIndex: 1 },
+          { question: "When do you move the animals?", options: ["When 50–60% of the forage is eaten", "Only at season's end", "When they stop eating entirely", "Never"], answerIndex: 0 },
+          { question: "How does the module suggest sequencing the whole-farm transition?", options: ["Change everything in year one", "Two elements in year one, one integration in year two, trees in year three", "Trees first, nothing else", "A random order"], answerIndex: 1 },
+          { question: "What happens when animals are added faster than the system re-balances?", options: ["Manure becomes a pollutant and pasture overgrazes", "Nothing at all", "Yields double automatically", "Soil biology speeds up"], answerIndex: 0 }
+        ] },
       ],
     },
   ],
