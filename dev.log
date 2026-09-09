@@ -1,7 +1,15 @@
 ▲ Next.js 16.3.2 (Turbopack)
 - Local:         http://localhost:3000
-- Network:       http://172.20.0.61:3000
+- Network:       http://172.20.0.40:3000
 - Environments: .env.local
-✓ Ready in 2.1s
-✓ Running next.config.ts took 179ms
+✓ Ready in 1910ms
+✓ Running next.config.ts took 314ms
+
+⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+▲ Next.js 16.3.2 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://172.20.0.40:3000
+- Environments: .env.local
+✓ Ready in 557ms
+✓ Running next.config.ts took 66ms
 

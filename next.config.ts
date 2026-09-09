@@ -6,10 +6,12 @@ const nextConfig: NextConfig = {
     ignoreBuildErrors: true,
   },
   reactStrictMode: false,
-  // Emit .next/standalone so the self-hosted `start` script (bun
-  // .next/standalone/server.js) and its post-build copies always work.
-  // Vercel ignores this output and uses its own, so it's harmless there.
-  output: "standalone",
+  // Emit .next/standalone ONLY for self-hosted builds — it powers the
+  // `start` script (bun .next/standalone/server.js) and its post-build
+  // copies. Vercel does NOT support standalone output: its build fails in
+  // onBuildComplete with ENOENT .next/next-server.js.nft.json. Vercel sets
+  // VERCEL=1 during builds, so skip standalone there.
+  output: process.env.VERCEL ? undefined : "standalone",
   // Allow cross-origin access from Z AI preview and any local proxy
   allowedDevOrigins: [
     "preview-chat-f01ff209-902e-42d9-9dd4-96badcc17810.space-z.ai",
