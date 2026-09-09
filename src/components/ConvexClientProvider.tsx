@@ -6,6 +6,13 @@ import { ReactNode, useState, useEffect } from "react";
 
 // ConvexReactClient creation is synchronous and doesn't hang.
 // Queries will return undefined until a real URL is configured.
+if (!process.env.NEXT_PUBLIC_CONVEX_URL) {
+  console.warn(
+    "[AgriSkills] NEXT_PUBLIC_CONVEX_URL is not set — Convex queries and auth " +
+      "will fail. Add it to your hosting provider's environment variables and redeploy."
+  );
+}
+
 const convex = new ConvexReactClient(
   process.env.NEXT_PUBLIC_CONVEX_URL || "https://preview.placeholder.convex.cloud"
 );
