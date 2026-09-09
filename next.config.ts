@@ -6,6 +6,10 @@ const nextConfig: NextConfig = {
     ignoreBuildErrors: true,
   },
   reactStrictMode: false,
+  // Emit .next/standalone so the self-hosted `start` script (bun
+  // .next/standalone/server.js) and its post-build copies always work.
+  // Vercel ignores this output and uses its own, so it's harmless there.
+  output: "standalone",
   // Allow cross-origin access from Z AI preview and any local proxy
   allowedDevOrigins: [
     "preview-chat-f01ff209-902e-42d9-9dd4-96badcc17810.space-z.ai",
