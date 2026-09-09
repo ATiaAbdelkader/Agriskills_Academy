@@ -7,7 +7,7 @@ import { useEffect, useRef } from "react";
  * Returns true when the Convex client is pointing at a real deployment
  * (not the placeholder URL baked into ConvexClientProvider).
  */
-function isConvexConfigured(): boolean {
+export function isConvexConfigured(): boolean {
   const url = process.env.NEXT_PUBLIC_CONVEX_URL;
   return Boolean(url && url !== "" && !url.includes("placeholder"));
 }

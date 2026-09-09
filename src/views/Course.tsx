@@ -11,6 +11,8 @@ import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Textarea } from "@/components/ui/textarea";
 import { useAuth } from "@/hooks/use-auth";
 import { formatMoney, formatSession } from "@/lib/format";
+import { fallbackCatalog } from "@/lib/seed-catalog";
+import { isConvexConfigured } from "@/hooks/use-catalog";
 import { getCourseDownloadSlugs } from "@/lib/course-downloads";
 import {
   getOfflineCourse,
@@ -573,6 +575,15 @@ export default function Course() {
   const { user, isAuthenticated } = useAuth();
 
   const liveCourse = useQuery(api.courses.getBySlug, { slug: slug ?? "" });
+  // Demo mode (no Convex URL configured): resolve the slug against the
+  // static fallback catalog so catalog links don't dead-end. undefined =
+  // not applicable (Convex configured), null = resolved not found.
+  const fallbackCourse = useMemo<Doc<"courses"> | null | undefined>(() => {
+    if (!slug || isConvexConfigured()) return undefined;
+    const found = fallbackCatalog.find((c) => c.slug === slug);
+    if (!found) return null;
+    return { ...found, modules: [], content: [] } as unknown as Doc<"courses">;
+  }, [slug]);
   const allDownloads = useQuery(api.downloads.list);
   const printableDownloads = useMemo(() => {
     const wanted = getCourseDownloadSlugs(slug);
@@ -586,7 +597,9 @@ export default function Course() {
     () => typeof window !== "undefined" && !window.navigator.onLine,
   );
   const [savedOffline, setSavedOffline] = useState(false);
-  const course = liveCourse ?? offlineCourse;
+  // Loading (liveCourse undefined) must not resolve to null/404 — only fall
+  // through to the offline copy, then the demo-mode fallback.
+  const course = liveCourse ?? offlineCourse ?? fallbackCourse;
   const sessions = useQuery(
     api.bookings.listSessionsForCourse,
     course ? { courseId: course._id } : "skip",
@@ -949,7 +962,7 @@ export default function Course() {
           </div>
         )}
 
-        {course === null && (
+        {course === null && (liveCourse === null || fallbackCourse === null) && (
           <div className="mt-6 border border-border bg-card px-6 py-12 text-center">
             <p className="text-sm">
               <span className="text-term-amber">cat:</span> courses/{slug}: No
