@@ -13,3 +13,18 @@
 ✓ Ready in 557ms
 ✓ Running next.config.ts took 66ms
 
+⨯ The directory at "/home/daytona/codebase/.next/dev" was deleted.
+
+Deleting this directory while Next.js is running can lead to undefined behavior. Restarting the server to recover...
+▲ Next.js 16.3.2 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://172.20.0.40:3000
+- Environments: .env.local
+✓ Ready in 772ms
+✓ Running next.config.ts took 103ms
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+
