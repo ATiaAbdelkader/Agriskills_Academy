@@ -1,7 +1,12 @@
 import { getAuthUserId } from "@convex-dev/auth/server";
-import { action, mutation, query } from "./_generated/server";
+import {
+  action,
+  internalMutation,
+  mutation,
+  query,
+} from "./_generated/server";
 import { v } from "convex/values";
-import { api } from "./_generated/api";
+import { api, internal } from "./_generated/api";
 import type { Id } from "./_generated/dataModel";
 import { POINTS, recordActivity } from "./gamification";
 import { notifyUser } from "./inapp";
@@ -234,8 +239,13 @@ export const rescheduleBooking = mutation({
   },
 });
 
-/** Mark a booking paid/confirmed. Used by Stripe verification and free courses. */
-export const confirmBooking = mutation({
+/**
+ * Mark a booking paid/confirmed — INTERNAL ONLY. Called by the Stripe
+ * verification action after the payment has been verified server-side.
+ * Must never be exposed via api.*: a public mutation here would let any
+ * signed-in user mark their own booking paid without paying.
+ */
+export const confirmBooking = internalMutation({
   args: {
     bookingId: v.id("bookings"),
     paymentStatus: v.union(v.literal("paid"), v.literal("waived")),
@@ -313,6 +323,15 @@ export const markAttended = mutation({
 export const refundBooking = action({
   args: { bookingId: v.id("bookings") },
   handler: async (ctx, { bookingId }) => {
+    // Admin-only: this moves real money back to a customer.
+    const callerId = await getAuthUserId(ctx);
+    if (!callerId) {
+      return { ok: false as const, error: "Sign in required." };
+    }
+    const caller = await ctx.runQuery(api.users.currentUser, {});
+    if (caller?.role !== "admin") {
+      return { ok: false as const, error: "Administrator access required." };
+    }
     const key = process.env.STRIPE_SECRET_KEY;
     if (!key) {
       return { ok: false as const, error: "STRIPE_KEY_MISSING" };
@@ -348,7 +367,7 @@ export const refundBooking = action({
         error: `Refund ${refund.status} — try again shortly.`,
       };
     }
-    await ctx.runMutation(api.bookings.markBookingRefunded, {
+    await ctx.runMutation(internal.bookings.markBookingRefunded, {
       bookingId,
       refundId: refund.id,
     });
@@ -356,8 +375,8 @@ export const refundBooking = action({
   },
 });
 
-/** Record that the refund notice email was sent. */
-export const markRefundEmailed = mutation({
+/** Record that the refund notice email was sent. Internal (email action). */
+export const markRefundEmailed = internalMutation({
   args: { bookingId: v.id("bookings") },
   handler: async (ctx, { bookingId }) => {
     await ctx.db.patch(bookingId, { refundEmailSentAt: Date.now() });
@@ -365,8 +384,8 @@ export const markRefundEmailed = mutation({
   },
 });
 
-/** Record the Stripe payment intent (and hosted receipt) on a booking. */
-export const setPaymentIntent = mutation({
+/** Record the Stripe payment intent. Internal (Stripe verification action). */
+export const setPaymentIntent = internalMutation({
   args: {
     bookingId: v.id("bookings"),
     paymentIntentId: v.string(),
@@ -381,8 +400,8 @@ export const setPaymentIntent = mutation({
   },
 });
 
-/** Record that a booking was refunded. */
-export const markBookingRefunded = mutation({
+/** Record that a booking was refunded. Internal (refund action). */
+export const markBookingRefunded = internalMutation({
   args: {
     bookingId: v.id("bookings"),
     refundId: v.string(),
@@ -559,8 +578,8 @@ export const applyCoupon = mutation({
   },
 });
 
-/** Record that a session reminder email was sent. */
-export const markReminderSent = mutation({
+/** Record that a session reminder email was sent. Internal (scheduler only). */
+export const markReminderSent = internalMutation({
   args: {
     sessionId: v.id("sessions"),
     kind: v.union(v.literal("24h"), v.literal("1h")),
@@ -573,8 +592,8 @@ export const markReminderSent = mutation({
   },
 });
 
-/** Record that a waitlist seat-offer email was sent for a booking. */
-export const markWaitlistOfferEmailed = mutation({
+/** Record that a waitlist seat-offer email was sent. Internal (email action). */
+export const markWaitlistOfferEmailed = internalMutation({
   args: { bookingId: v.id("bookings") },
   handler: async (ctx, { bookingId }) => {
     await ctx.db.patch(bookingId, {
@@ -599,12 +618,20 @@ export const createCheckoutSession = action({
     origin: v.string(),
   },
   handler: async (ctx, { bookingId, origin }) => {
+    // Only the booking's owner can start checkout for it.
+    const callerId = await getAuthUserId(ctx);
+    if (!callerId) {
+      return { ok: false as const, error: "Sign in required." };
+    }
     const key = process.env.STRIPE_SECRET_KEY;
     if (!key) {
       return { ok: false as const, error: "STRIPE_KEY_MISSING" };
     }
     const booking = await ctx.runQuery(api.bookings.getBooking, { bookingId });
     if (!booking) {
+      return { ok: false as const, error: "Booking not found." };
+    }
+    if (booking.userId !== callerId) {
       return { ok: false as const, error: "Booking not found." };
     }
     if (booking.status === "cancelled") {
@@ -665,6 +692,16 @@ export const verifyCheckout = action({
     if (!key) {
       return { ok: false as const, error: "STRIPE_KEY_MISSING" };
     }
+    // The caller must own this booking — the checkout session id alone
+    // proves nothing (it appears in the redirect URL).
+    const userId = await getAuthUserId(ctx);
+    if (!userId) {
+      return { ok: false as const, error: "Sign in required." };
+    }
+    const ownership = await ctx.runQuery(api.bookings.getBooking, { bookingId });
+    if (!ownership || ownership.userId !== userId) {
+      return { ok: false as const, error: "Booking not found." };
+    }
     const Stripe = await import("stripe");
     const stripe = new Stripe.default(key);
     const session = await stripe.checkout.sessions.retrieve(sessionId);
@@ -681,7 +718,7 @@ export const verifyCheckout = action({
     if (paymentIntentId) {
       // Store the payment intent so the admin console can issue refunds,
       // plus the hosted receipt link for the student.
-      await ctx.runMutation(api.bookings.setPaymentIntent, {
+      await ctx.runMutation(internal.bookings.setPaymentIntent, {
         bookingId,
         paymentIntentId,
         receiptUrl:
@@ -690,7 +727,7 @@ export const verifyCheckout = action({
           ).receipt_url ?? undefined,
       });
     }
-    await ctx.runMutation(api.bookings.confirmBooking, {
+    await ctx.runMutation(internal.bookings.confirmBooking, {
       bookingId,
       paymentStatus: "paid",
     });

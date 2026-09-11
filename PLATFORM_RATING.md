@@ -29,7 +29,7 @@ fiction instead of shipped software.
 | Crop Doctor | ✅ Two real paths | Text path: guided keyword matching over a curated 10-disease knowledge base. Photo path: real vision-model analysis with graceful degradation when AI is unconfigured (`src/convex/cropDoctor.ts`, `cropDoctorVision.ts`). Results are labeled with their source in the UI |
 | PWA / offline | ⚠️ Was broken, now fixed | `public/sw.js` was never registered — offline caching and installability were not real until this audit. Now registered in production (`ServiceWorkerRegister.tsx`); localStorage-based lesson saving works |
 | i18n | ✅ UI + course content | 7 locales × 197 keys cover navigation/chrome. Course content now translates on demand: the reader offers per-module and course-level translation into the student's UI locale via the AI gateway, caches every result server-side (`contentTranslations` table), and serves it to all future students. Shape guards keep quiz option counts/answerIndex valid; unverifiable lines fall back to English per-string. AI quality — not human-reviewed like FAO's 40+ languages, but real content reach |
-| Payments | ⚠️ Schema-level | `priceCents`, coupons, revenue reporting exist; there is no wired external payment gateway for real money handling |
+| Payments | ⚠️ Wired, key-gated | Full Stripe Checkout flow exists: hosted checkout → server-side verification → booking settlement → admin refunds (`src/convex/bookings.ts`). Hardened: refunds are admin-only, checkout/verification are owner-only, and settlement runs through internal mutations so payment state can't be spoofed from the client. Activates by adding `STRIPE_SECRET_KEY` in the Keys tab. Honest limit: verification happens on redirect return (no webhooks yet), so a payment whose redirect is interrupted needs admin reconciliation |
 | Content authoring | ✅ Instructor pipeline | Admin course CRUD and a full content editor (modules, content blocks, quizzes, AI outline drafting) are role-gated. Instructors now apply at `/instructor`, admins approve and assign courses (`src/convex/instructors.ts`), and assigned instructors grade open quiz answers from their own console — no admin rights needed |
 
 ## Honest comparison (who a student would actually pick)
@@ -86,8 +86,11 @@ heuristics, and instructor workflow/institutional trust remain real gaps.
    verification codes never arrived. Auth now uses Convex Auth's built-in
    Password provider (email + password, Scrypt-hashed) plus anonymous guest
    sign-in — no email dependency. Password reset awaits a working sender.
-4. **Payments** — coupons and pricing exist end-to-end except the money; wire
-   a checkout gateway if monetization matters in v2.
+4. **Payments** — the Stripe flow is built and hardened (see table above); it
+   goes live the moment `STRIPE_SECRET_KEY` is set in the Keys tab. Remaining
+   hardening: webhooks so payments reconcile even when the redirect is
+   interrupted, and a mobile-money rail (Paystack/Flutterwave) for markets
+   where Stripe has no merchant support (e.g. Kenya, Nigeria).
 5. **Offline depth** — background sync and queued quiz submissions, so field
    work doesn't require connectivity to record progress.
 6. **Institutional recognition** — credentials are technically excellent

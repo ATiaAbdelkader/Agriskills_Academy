@@ -1,7 +1,7 @@
 "use node";
 
 import { action } from "./_generated/server";
-import { api } from "./_generated/api";
+import { api, internal } from "./_generated/api";
 import { v } from "convex/values";
 import { vly } from "../lib/vly-integrations";
 
@@ -192,7 +192,7 @@ export const sendWaitlistOffer = action({
       };
     }
     if (result.success) {
-      await ctx.runMutation(api.bookings.markWaitlistOfferEmailed, { bookingId });
+      await ctx.runMutation(internal.bookings.markWaitlistOfferEmailed, { bookingId });
       return { ok: true as const };
     }
     return { ok: false as const, error: result.error ?? "Email send failed." };
@@ -260,7 +260,7 @@ export const sendRefundNotice = action({
       };
     }
     if (result.success) {
-      await ctx.runMutation(api.bookings.markRefundEmailed, { bookingId });
+      await ctx.runMutation(internal.bookings.markRefundEmailed, { bookingId });
       return { ok: true as const };
     }
     return { ok: false as const, error: result.error ?? "Email send failed." };
@@ -338,7 +338,7 @@ export const sendSessionReminders = action({
           // Never let one failed send block the rest of the batch.
         }
       }
-      await ctx.runMutation(api.bookings.markReminderSent, {
+      await ctx.runMutation(internal.bookings.markReminderSent, {
         sessionId: session._id,
         kind,
       });
