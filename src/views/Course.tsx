@@ -24,6 +24,10 @@ import { useAction, useMutation, useQuery } from "@/lib/convex-react-safe";
 import { useTranslation, useI18n } from "@/lib/i18n/provider";
 import { LOCALE_META } from "@/lib/i18n/translations";
 import {
+  enqueueQuizSubmission,
+  isQuizQueued,
+} from "@/lib/offline-queue";
+import {
   ArrowLeft,
   Award,
   CalendarDays,
@@ -294,6 +298,9 @@ function QuizBlock({
   );
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [offlineQueued, setOfflineQueued] = useState(() =>
+    isQuizQueued(courseId, index),
+  );
   const [lastResult, setLastResult] = useState<{
     correct: number;
     total: number;
@@ -315,6 +322,24 @@ function QuizBlock({
 
   const handleSubmit = async () => {
     if (!answered || submitting) return;
+    // Offline: queue the attempt for background sync instead of erroring —
+    // field work shouldn't lose progress. The sync engine drains the queue
+    // when connectivity returns (OfflineSyncProvider).
+    if (typeof window !== "undefined" && !window.navigator.onLine) {
+      enqueueQuizSubmission({
+        courseId,
+        quizIndex: index,
+        answers: answers.map((a) => a ?? 0),
+        textAnswers,
+      });
+      setOfflineQueued(true);
+      setLastResult(null);
+      setError(null);
+      toast.info(
+        "You're offline — answers saved and will sync automatically.",
+      );
+      return;
+    }
     setSubmitting(true);
     setError(null);
     try {
@@ -325,6 +350,7 @@ function QuizBlock({
         textAnswers,
       });
       setLastResult(result);
+      setOfflineQueued(false);
     } catch (e) {
       setError(e instanceof Error ? e.message : "Could not submit the quiz.");
     } finally {
@@ -349,6 +375,14 @@ function QuizBlock({
         {block.instructions && (
           <p className="text-xs text-muted-foreground">
             {block.instructions}
+          </p>
+        )}
+
+        {offlineQueued && !passed && (
+          <p className="border border-term-amber/40 border-l-2 border-l-term-amber bg-term-amber/[0.07] px-3 py-2 text-xs text-term-amber">
+            [queued] saved offline — this attempt will sync automatically when
+            you're back online. Submitting again before then replaces the
+            saved attempt.
           </p>
         )}
 

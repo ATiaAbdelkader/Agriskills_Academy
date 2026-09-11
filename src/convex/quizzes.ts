@@ -89,8 +89,17 @@ export const submitQuiz = mutation({
     quizIndex: v.number(),
     answers: v.array(v.number()),
     textAnswers: v.optional(v.array(v.string())),
+    /**
+     * Client-generated idempotency key. Offline flushes can be replayed
+     * (flaky connection right after reconnect), so the same submission
+     * must never be recorded twice. Online submissions omit it.
+     */
+    submissionId: v.optional(v.string()),
   },
-  handler: async (ctx, { courseId, quizIndex, answers, textAnswers }) => {
+  handler: async (
+    ctx,
+    { courseId, quizIndex, answers, textAnswers, submissionId },
+  ) => {
     const userId = await getAuthUserId(ctx);
     if (!userId) {
       throw new Error("Sign in to take the quiz.");
@@ -106,6 +115,33 @@ export const submitQuiz = mutation({
     }
     if (quiz.questions.length === 0) {
       throw new Error("This quiz has no questions yet.");
+    }
+    // Idempotency: a replayed offline flush returns the original result
+    // instead of recording the attempt twice.
+    if (submissionId) {
+      const prior = await ctx.db
+        .query("quizAttempts")
+        .withIndex("by_user_course", (q: any) =>
+          q.eq("userId", userId).eq("courseId", courseId),
+        )
+        .filter((q) =>
+          q.and(
+            q.eq(q.field("quizIndex"), quizIndex),
+            q.eq(q.field("submissionId"), submissionId),
+          ),
+        )
+        .first();
+      if (prior) {
+        return {
+          correct: prior.correct,
+          total: prior.total,
+          percent: Math.round((prior.correct / prior.total) * 100),
+          passed: prior.passed,
+          passPercent: quiz.passPercent,
+          pendingReview: prior.pendingReview,
+          duplicate: true,
+        };
+      }
     }
     // Modules unlock in order: every earlier quiz must already be passed.
     if (quizIndex > 0) {
@@ -191,6 +227,7 @@ export const submitQuiz = mutation({
       pendingReview: pendingReview || undefined,
       answers: cleanAnswers,
       textAnswers: pendingReview ? cleanText : undefined,
+      submissionId: submissionId || undefined,
       createdAt: Date.now(),
     });
 

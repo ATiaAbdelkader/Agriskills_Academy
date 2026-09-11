@@ -27,7 +27,7 @@ fiction instead of shipped software.
 | Adaptive quiz / insights | ✅ Present | Basic adaptive quiz logic and learning insights (not "AI-powered NLP analysis" — keep the claim modest) |
 | Farm tools | ⚠️ Present but simple | Farm simulator (rules-based), virtual labs (guided exercises), soil reports, ROI calculator, field journal. These are teaching aids, not farm-management software |
 | Crop Doctor | ✅ Two real paths | Text path: guided keyword matching over a curated 10-disease knowledge base. Photo path: real vision-model analysis with graceful degradation when AI is unconfigured (`src/convex/cropDoctor.ts`, `cropDoctorVision.ts`). Results are labeled with their source in the UI |
-| PWA / offline | ⚠️ Was broken, now fixed | `public/sw.js` was never registered — offline caching and installability were not real until this audit. Now registered in production (`ServiceWorkerRegister.tsx`); localStorage-based lesson saving works |
+| PWA / offline | ✅ Real | Installable PWA with asset caching (`ServiceWorkerRegister.tsx`, `public/sw.js`). Lessons save for offline reading (`src/lib/offline.ts`). Quiz submissions made offline are queued durably (`src/lib/offline-queue.ts`) and drained by a background sync engine on reconnect (`OfflineSyncProvider`), with client-generated idempotency keys so replays can't double-count attempts. Videos and live sessions still need connectivity |
 | i18n | ✅ UI + course content | 7 locales × 197 keys cover navigation/chrome. Course content now translates on demand: the reader offers per-module and course-level translation into the student's UI locale via the AI gateway, caches every result server-side (`contentTranslations` table), and serves it to all future students. Shape guards keep quiz option counts/answerIndex valid; unverifiable lines fall back to English per-string. AI quality — not human-reviewed like FAO's 40+ languages, but real content reach |
 | Payments | ⚠️ Wired, key-gated | Full Stripe Checkout flow exists: hosted checkout → server-side verification → booking settlement → admin refunds (`src/convex/bookings.ts`). Hardened: refunds are admin-only, checkout/verification are owner-only, and settlement runs through internal mutations so payment state can't be spoofed from the client. Activates by adding `STRIPE_SECRET_KEY` in the Keys tab. Honest limit: verification happens on redirect return (no webhooks yet), so a payment whose redirect is interrupted needs admin reconciliation |
 | Content authoring | ✅ Instructor pipeline | Admin course CRUD and a full content editor (modules, content blocks, quizzes, AI outline drafting) are role-gated. Instructors now apply at `/instructor`, admins approve and assign courses (`src/convex/instructors.ts`), and assigned instructors grade open quiz answers from their own console — no admin rights needed |
@@ -42,11 +42,11 @@ fiction instead of shipped software.
 | Practice tools | **9** — simulators, labs, journals, real photo diagnosis | 2 — none | 4 | 8 — excellent diagnosis |
 | Language reach | 7 — on-demand AI content translation + 7-locale UI | **10** — 40+ human-translated languages | 8 | 8 |
 | Interactivity/gamification | **9** | 2 | 5 | 5 |
-| Offline/mobile | 6 — now a real PWA, no native app | 7 | 9 | **10** |
+| Offline/mobile | 8 — real PWA: offline reading + queued sync for submissions; no native app | 7 | 9 | **10** |
 | Community | **8** | 4 | 6 | 6 |
 | Recognition/brand trust | 3 — unknown issuer | **9** — FAO brand | 9 | 6 |
 | Price | **10** — free catalog | 10 | 5 | 8 |
-| **Overall** | **7.7** | **7.1** | **7.2** | **6.4** |
+| **Overall** | **7.9** | **7.1** | **7.2** | **6.4** |
 
 ### Verdict
 
@@ -91,8 +91,15 @@ heuristics, and instructor workflow/institutional trust remain real gaps.
    hardening: webhooks so payments reconcile even when the redirect is
    interrupted, and a mobile-money rail (Paystack/Flutterwave) for markets
    where Stripe has no merchant support (e.g. Kenya, Nigeria).
-5. **Offline depth** — background sync and queued quiz submissions, so field
-   work doesn't require connectivity to record progress.
+5. ~~**Offline depth**~~ — **closed.** Quiz submissions made offline are
+   queued in localStorage with per-quiz dedupe (a refined offline retake
+   replaces the queued attempt), then flushed by a background sync engine
+   mounted app-wide (`src/components/OfflineSyncProvider.tsx`) on reconnect,
+   on mount, and on a periodic sweep. Server-side idempotency
+   (`quizAttempts.submissionId` + duplicate check in `submitQuiz`) makes
+   replayed flushes harmless. 12 unit tests cover the queue. Remaining
+   honest limits: comments/journal entries don't queue yet, and videos/
+   live sessions are inherently online.
 6. **Institutional recognition** — credentials are technically excellent
    (Open Badges 3.0) but issued by an unknown issuer; partnerships are what
    make a badge mean something to an employer.

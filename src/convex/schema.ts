@@ -255,6 +255,12 @@ const schema = defineSchema(
       textAnswers: v.optional(v.array(v.string())), // open-question answers (aligned to questions)
       openGrades: v.optional(v.array(v.union(v.boolean(), v.null()))), // instructor verdict per open question, null = not graded yet
       pendingReview: v.optional(v.boolean()), // true while open answers await grading
+      /**
+       * Client-generated idempotency key from offline sync (see
+       * src/lib/offline-queue.ts). Present only on submissions flushed from
+       * the offline queue; lets a replayed flush be detected and no-opped.
+       */
+      submissionId: v.optional(v.string()),
       createdAt: v.number(),
     }).index("by_user_course", ["userId", "courseId"]),
 
