@@ -16,7 +16,6 @@ import type * as alumni from "../alumni.js";
 import type * as analytics from "../analytics.js";
 import type * as assessments from "../assessments.js";
 import type * as auth from "../auth.js";
-import type * as auth_emailOtp from "../auth/emailOtp.js";
 import type * as bookings from "../bookings.js";
 import type * as buddies from "../buddies.js";
 import type * as bundles from "../bundles.js";
@@ -168,7 +167,6 @@ declare const fullApi: ApiFromModules<{
   analytics: typeof analytics;
   assessments: typeof assessments;
   auth: typeof auth;
-  "auth/emailOtp": typeof auth_emailOtp;
   bookings: typeof bookings;
   buddies: typeof buddies;
   bundles: typeof bundles;

@@ -11,15 +11,18 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
-import {
-  InputOTP,
-  InputOTPGroup,
-  InputOTPSlot,
-} from "@/components/ui/input-otp";
 
 import { useAuth } from "@/hooks/use-auth";
 import { useTranslation } from "@/lib/i18n/provider";
-import { ArrowRight, Leaf, Loader2, Mail, UserX, Sparkles } from "lucide-react";
+import {
+  ArrowRight,
+  Leaf,
+  Loader2,
+  Lock,
+  Mail,
+  UserRound,
+  UserX,
+} from "lucide-react";
 import { Suspense, useEffect, useState } from "react";
 
 interface AuthProps {
@@ -36,6 +39,23 @@ function resolveRedirectAfterAuth(
   return fallback;
 }
 
+function friendlyAuthError(raw: unknown, mode: "signIn" | "signUp"): string {
+  const message = raw instanceof Error ? raw.message : String(raw ?? "");
+  if (/invalid credentials/i.test(message)) {
+    return "Incorrect email or password.";
+  }
+  if (/already exists/i.test(message)) {
+    return "An account with this email already exists. Sign in instead.";
+  }
+  if (/password/i.test(message) && mode === "signUp") {
+    return "Password must be at least 8 characters.";
+  }
+  if (/missing `email`|invalid email/i.test(message)) {
+    return "Please enter a valid email address.";
+  }
+  return message || "Something went wrong. Please try again.";
+}
+
 function Auth({ redirectAfterAuth }: AuthProps = {}) {
   const { t } = useTranslation();
   const { isLoading: authLoading, isAuthenticated, signIn } = useAuth();
@@ -45,8 +65,7 @@ function Auth({ redirectAfterAuth }: AuthProps = {}) {
     searchParams.get("returnTo"),
     redirectAfterAuth,
   );
-  const [step, setStep] = useState<"signIn" | { email: string }>("signIn");
-  const [otp, setOtp] = useState("");
+  const [mode, setMode] = useState<"signIn" | "signUp">("signIn");
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -56,41 +75,30 @@ function Auth({ redirectAfterAuth }: AuthProps = {}) {
     }
   }, [authLoading, isAuthenticated, navigate, redirect]);
 
-  const handleEmailSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
+  const handlePasswordSubmit = async (
+    event: React.FormEvent<HTMLFormElement>,
+  ) => {
     event.preventDefault();
     setIsLoading(true);
     setError(null);
     try {
       const formData = new FormData(event.currentTarget);
-      await signIn("email-otp", formData);
-      setStep({ email: formData.get("email") as string });
-      setIsLoading(false);
-    } catch (error) {
-      console.error("Email sign-in error:", error);
-      setError(
-        error instanceof Error
-          ? error.message
-          : "Failed to send verification code. Please try again.",
-      );
-      setIsLoading(false);
-    }
-  };
+      const email = String(formData.get("email") ?? "").trim().toLowerCase();
+      const password = String(formData.get("password") ?? "");
+      const name = String(formData.get("name") ?? "").trim();
 
-  const handleOtpSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
-    setIsLoading(true);
-    setError(null);
-    try {
-      const formData = new FormData(event.currentTarget);
-      await signIn("email-otp", formData);
+      await signIn("password", {
+        email,
+        password,
+        // Captured on sign-up and stored as the display name via the
+        // provider's `profile` function; ignored by the sign-in flow.
+        ...(name ? { name } : {}),
+        flow: mode === "signUp" ? "signUp" : "signIn",
+      });
       navigate.push(redirect);
-    } catch (error) {
-      console.error("OTP verification error:", error);
-
-      setError("The verification code you entered is incorrect.");
+    } catch (err) {
+      setError(friendlyAuthError(err, mode));
       setIsLoading(false);
-
-      setOtp("");
     }
   };
 
@@ -100,15 +108,16 @@ function Auth({ redirectAfterAuth }: AuthProps = {}) {
     try {
       await signIn("anonymous");
       navigate.push(redirect);
-    } catch (error) {
-      console.error("Guest login error:", error);
-      console.error("Error details:", JSON.stringify(error, null, 2));
+    } catch (err) {
+      console.error("Guest login error:", err);
       setError(
-        `Failed to sign in as guest: ${error instanceof Error ? error.message : "Unknown error"}`,
+        `Failed to sign in as guest: ${err instanceof Error ? err.message : "Unknown error"}`,
       );
       setIsLoading(false);
     }
   };
+
+  const isSignUp = mode === "signUp";
 
   return (
     <div className="min-h-screen bg-background text-foreground relative overflow-hidden">
@@ -131,7 +140,8 @@ function Auth({ redirectAfterAuth }: AuthProps = {}) {
               </span>
             </span>
           </Link>
-          <Link href="/"
+          <Link
+            href="/"
             className="text-sm text-muted-foreground transition-colors hover:text-foreground"
           >
             Back to home
@@ -146,190 +156,186 @@ function Auth({ redirectAfterAuth }: AuthProps = {}) {
             {/* gradient accent bar */}
             <div className="h-1 w-full bg-gradient-to-r from-agri-green via-agri-leaf to-agri-amber" />
 
-            {step === "signIn" ? (
-              <>
-                <CardHeader className="text-center">
-                  <div className="mx-auto mb-3 flex size-14 items-center justify-center rounded-2xl bg-agri-green/10 shadow-sm">
-                    <Mail className="size-6 text-agri-green" />
-                  </div>
-                  <CardTitle className="text-xl font-bold tracking-tight">
-                    {t("auth.card.title")}
-                  </CardTitle>
-                  <CardDescription className="text-sm leading-relaxed">
-                    We&apos;ll send a one-time verification code to your email.
-                    No passwords needed.
-                  </CardDescription>
-                </CardHeader>
-                <form onSubmit={handleEmailSubmit}>
-                  <CardContent className="space-y-4">
-                    <div>
-                      <label
-                        htmlFor="email"
-                        className="mb-1.5 block text-sm font-medium"
-                      >
-                        {t("auth.email.label")}
-                      </label>
-                      <div className="relative">
-                        <Mail className="absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
-                        <Input
-                          id="email"
-                          name="email"
-                          placeholder="name@example.com"
-                          type="email"
-                          className="h-11 rounded-xl border-border/40 pl-10 text-sm bg-background/50"
-                          disabled={isLoading}
-                          required
-                        />
-                      </div>
-                    </div>
-
-                    <Button
-                      type="submit"
-                      className="h-11 w-full rounded-xl text-sm font-medium shadow-md hover:shadow-lg transition-shadow"
-                      disabled={isLoading}
+            <CardHeader className="text-center">
+              <div className="mx-auto mb-3 flex size-14 items-center justify-center rounded-2xl bg-agri-green/10 shadow-sm">
+                {isSignUp ? (
+                  <UserRound className="size-6 text-agri-green" />
+                ) : (
+                  <Lock className="size-6 text-agri-green" />
+                )}
+              </div>
+              <CardTitle className="text-xl font-bold tracking-tight">
+                {isSignUp ? "Create your account" : t("auth.card.title")}
+              </CardTitle>
+              <CardDescription className="text-sm leading-relaxed">
+                {isSignUp
+                  ? "Join the academy with your email and a password. No verification email needed."
+                  : "Sign in with your email and password to continue learning."}
+              </CardDescription>
+            </CardHeader>
+            <form onSubmit={handlePasswordSubmit}>
+              <CardContent className="space-y-4">
+                {isSignUp && (
+                  <div>
+                    <label
+                      htmlFor="name"
+                      className="mb-1.5 block text-sm font-medium"
                     >
-                      {isLoading ? (
-                        <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                      ) : (
-                        <ArrowRight className="mr-2 h-4 w-4" />
-                      )}
-                      {t("auth.continue")}
-                    </Button>
-
-                    {error && (
-                      <p className="text-center text-sm text-agri-amber">
-                        {error}
-                      </p>
-                    )}
-
+                      Full name
+                    </label>
                     <div className="relative">
-                      <div className="absolute inset-0 flex items-center">
-                        <span className="w-full border-t border-border/40" />
-                      </div>
-                      <div className="relative flex justify-center text-sm">
-                        <span className="bg-card px-3 text-muted-foreground">
-                          or
-                        </span>
-                      </div>
-                    </div>
-
-                    <Button
-                      type="button"
-                      variant="outline"
-                      className="h-11 w-full rounded-xl text-sm font-medium"
-                      onClick={handleGuestLogin}
-                      disabled={isLoading}
-                    >
-                      <UserX className="mr-2 h-4 w-4 text-muted-foreground" />
-                      Continue as guest
-                    </Button>
-                  </CardContent>
-                </form>
-              </>
-            ) : (
-              <>
-                <CardHeader className="text-center">
-                  <div className="mx-auto mb-3 flex size-14 items-center justify-center rounded-2xl bg-agri-green/10 shadow-sm">
-                    <Sparkles className="size-6 text-agri-green" />
-                  </div>
-                  <CardTitle className="text-xl font-bold tracking-tight">
-                    Verify your email
-                  </CardTitle>
-                  <CardDescription className="text-sm leading-relaxed">
-                    We&apos;ve sent a 6-digit code to{" "}
-                    <span className="font-medium text-foreground">
-                      {step.email}
-                    </span>
-                  </CardDescription>
-                </CardHeader>
-                <form onSubmit={handleOtpSubmit}>
-                  <CardContent className="space-y-4">
-                    <input type="hidden" name="email" value={step.email} />
-                    <input type="hidden" name="code" value={otp} />
-
-                    <div className="flex justify-center">
-                      <InputOTP
-                        value={otp}
-                        onChange={setOtp}
-                        maxLength={6}
+                      <UserRound className="absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+                      <Input
+                        id="name"
+                        name="name"
+                        placeholder="Amina Farmer"
+                        type="text"
+                        autoComplete="name"
+                        className="h-11 rounded-xl border-border/40 pl-10 text-sm bg-background/50"
                         disabled={isLoading}
-                        onKeyDown={(e) => {
-                          if (e.key === "Enter" && otp.length === 6 && !isLoading) {
-                            const form = (e.target as HTMLElement).closest(
-                              "form",
-                            );
-                            if (form) {
-                              form.requestSubmit();
-                            }
-                          }
-                        }}
-                      >
-                        <InputOTPGroup>
-                          {Array.from({ length: 6 }).map((_, index) => (
-                            <InputOTPSlot key={index} index={index} />
-                          ))}
-                        </InputOTPGroup>
-                      </InputOTP>
+                        maxLength={60}
+                      />
                     </div>
-                    {error && (
-                      <p className="text-center text-sm text-agri-amber">
-                        {error}
-                      </p>
-                    )}
-                    <p className="text-center text-sm text-muted-foreground">
-                      Didn&apos;t receive a code?{" "}
+                  </div>
+                )}
+
+                <div>
+                  <label
+                    htmlFor="email"
+                    className="mb-1.5 block text-sm font-medium"
+                  >
+                    {t("auth.email.label")}
+                  </label>
+                  <div className="relative">
+                    <Mail className="absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+                    <Input
+                      id="email"
+                      name="email"
+                      placeholder="name@example.com"
+                      type="email"
+                      autoComplete="email"
+                      className="h-11 rounded-xl border-border/40 pl-10 text-sm bg-background/50"
+                      disabled={isLoading}
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label
+                    htmlFor="password"
+                    className="mb-1.5 block text-sm font-medium"
+                  >
+                    {t("auth.password")}
+                  </label>
+                  <div className="relative">
+                    <Lock className="absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+                    <Input
+                      id="password"
+                      name="password"
+                      placeholder={
+                        isSignUp ? "At least 8 characters" : "Your password"
+                      }
+                      type="password"
+                      autoComplete={
+                        isSignUp ? "new-password" : "current-password"
+                      }
+                      className="h-11 rounded-xl border-border/40 pl-10 text-sm bg-background/50"
+                      disabled={isLoading}
+                      required
+                      minLength={isSignUp ? 8 : undefined}
+                    />
+                  </div>
+                </div>
+
+                <Button
+                  type="submit"
+                  className="h-11 w-full rounded-xl text-sm font-medium shadow-md hover:shadow-lg transition-shadow"
+                  disabled={isLoading}
+                >
+                  {isLoading ? (
+                    <Loader2 className="mr-2 h-4 w-4 animate-spin" />
+                  ) : (
+                    <ArrowRight className="mr-2 h-4 w-4" />
+                  )}
+                  {isSignUp ? "Create account" : "Sign in"}
+                </Button>
+
+                {error && (
+                  <p className="text-center text-sm text-agri-amber">
+                    {error}
+                  </p>
+                )}
+
+                <p className="text-center text-sm text-muted-foreground">
+                  {isSignUp ? (
+                    <>
+                      Already have an account?{" "}
                       <button
                         type="button"
                         className="font-medium text-agri-green hover:underline"
-                        onClick={() => setStep("signIn")}
+                        onClick={() => {
+                          setMode("signIn");
+                          setError(null);
+                        }}
+                        disabled={isLoading}
                       >
-                        Try again
+                        Sign in
                       </button>
-                    </p>
-                  </CardContent>
-                  <CardFooter className="flex-col gap-2">
-                    <Button
-                      type="submit"
-                      className="h-11 w-full rounded-xl text-sm font-medium shadow-md hover:shadow-lg transition-shadow"
-                      disabled={isLoading || otp.length !== 6}
-                    >
-                      {isLoading ? (
-                        <>
-                          <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                          Verifying…
-                        </>
-                      ) : (
-                        <>
-                          Verify code
-                          <ArrowRight className="ml-2 h-4 w-4" />
-                        </>
-                      )}
-                    </Button>
-                    <Button
-                      type="button"
-                      variant="ghost"
-                      onClick={() => setStep("signIn")}
-                      disabled={isLoading}
-                      className="w-full rounded-xl text-sm"
-                    >
-                      Use a different email
-                    </Button>
-                  </CardFooter>
-                </form>
-              </>
-            )}
+                    </>
+                  ) : (
+                    <>
+                      Don&apos;t have an account?{" "}
+                      <button
+                        type="button"
+                        className="font-medium text-agri-green hover:underline"
+                        onClick={() => {
+                          setMode("signUp");
+                          setError(null);
+                        }}
+                        disabled={isLoading}
+                      >
+                        Sign up
+                      </button>
+                    </>
+                  )}
+                </p>
 
-            <div className="border-t border-border/40 px-6 py-4 text-center text-xs text-muted-foreground">
+                <div className="relative">
+                  <div className="absolute inset-0 flex items-center">
+                    <span className="w-full border-t border-border/40" />
+                  </div>
+                  <div className="relative flex justify-center text-sm">
+                    <span className="bg-card px-3 text-muted-foreground">
+                      or
+                    </span>
+                  </div>
+                </div>
+
+                <Button
+                  type="button"
+                  variant="outline"
+                  className="h-11 w-full rounded-xl text-sm font-medium"
+                  onClick={handleGuestLogin}
+                  disabled={isLoading}
+                >
+                  <UserX className="mr-2 h-4 w-4 text-muted-foreground" />
+                  Continue as guest
+                </Button>
+              </CardContent>
+            </form>
+
+            <CardFooter className="justify-center border-t border-border/40 py-4 text-xs text-muted-foreground">
               Secured by{" "}
               <a
                 href="https://freebuff.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-medium text-agri-green transition-colors hover:underline"
+                className="ml-1 font-medium text-agri-green transition-colors hover:underline"
               >
                 freebuff.com
               </a>
-            </div>
+            </CardFooter>
           </Card>
         </div>
       </div>
