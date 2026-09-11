@@ -26,6 +26,8 @@ import type * as certificates from "../certificates.js";
 import type * as challenges from "../challenges.js";
 import type * as comments from "../comments.js";
 import type * as competencies from "../competencies.js";
+import type * as contentTranslations from "../contentTranslations.js";
+import type * as contentTranslationsAi from "../contentTranslationsAi.js";
 import type * as coupons from "../coupons.js";
 import type * as courses from "../courses.js";
 import type * as cropDoctor from "../cropDoctor.js";
@@ -177,6 +179,8 @@ declare const fullApi: ApiFromModules<{
   challenges: typeof challenges;
   comments: typeof comments;
   competencies: typeof competencies;
+  contentTranslations: typeof contentTranslations;
+  contentTranslationsAi: typeof contentTranslationsAi;
   coupons: typeof coupons;
   courses: typeof courses;
   cropDoctor: typeof cropDoctor;

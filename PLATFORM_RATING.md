@@ -2,7 +2,8 @@
 
 *Last audited: September 2026 (v1 scope: host lessons for students; updated
 after the instructor-pipeline build — gap #2 from the previous revision is
-closed; photo-diagnosis gap #3 was closed earlier)*
+closed — and again after the content-translation build, closing gap #1;
+photo-diagnosis gap #3 was closed earlier)*
 
 ## What this document is
 
@@ -27,7 +28,7 @@ fiction instead of shipped software.
 | Farm tools | ⚠️ Present but simple | Farm simulator (rules-based), virtual labs (guided exercises), soil reports, ROI calculator, field journal. These are teaching aids, not farm-management software |
 | Crop Doctor | ✅ Two real paths | Text path: guided keyword matching over a curated 10-disease knowledge base. Photo path: real vision-model analysis with graceful degradation when AI is unconfigured (`src/convex/cropDoctor.ts`, `cropDoctorVision.ts`). Results are labeled with their source in the UI |
 | PWA / offline | ⚠️ Was broken, now fixed | `public/sw.js` was never registered — offline caching and installability were not real until this audit. Now registered in production (`ServiceWorkerRegister.tsx`); localStorage-based lesson saving works |
-| i18n | ⚠️ UI-only | 7 locales × 197 keys cover navigation/chrome. **All course content is English-only.** The FAO comparison below runs 40+ languages with translated content |
+| i18n | ✅ UI + course content | 7 locales × 197 keys cover navigation/chrome. Course content now translates on demand: the reader offers per-module and course-level translation into the student's UI locale via the AI gateway, caches every result server-side (`contentTranslations` table), and serves it to all future students. Shape guards keep quiz option counts/answerIndex valid; unverifiable lines fall back to English per-string. AI quality — not human-reviewed like FAO's 40+ languages, but real content reach |
 | Payments | ⚠️ Schema-level | `priceCents`, coupons, revenue reporting exist; there is no wired external payment gateway for real money handling |
 | Content authoring | ✅ Instructor pipeline | Admin course CRUD and a full content editor (modules, content blocks, quizzes, AI outline drafting) are role-gated. Instructors now apply at `/instructor`, admins approve and assign courses (`src/convex/instructors.ts`), and assigned instructors grade open quiz answers from their own console — no admin rights needed |
 
@@ -39,13 +40,13 @@ fiction instead of shipped software.
 | Catalog breadth | 7 — 90 niche courses | **10** — 600+ courses | 6 — small ag subset | n/a |
 | Credentials | **8** — Open Badges 3.0, verifiable, free | 7 — respected, free | 9 — university-branded | 1 |
 | Practice tools | **9** — simulators, labs, journals, real photo diagnosis | 2 — none | 4 | 8 — excellent diagnosis |
-| Language reach | 3 — UI only; content English | **10** — 40+ languages | 8 | 8 |
+| Language reach | 7 — on-demand AI content translation + 7-locale UI | **10** — 40+ human-translated languages | 8 | 8 |
 | Interactivity/gamification | **9** | 2 | 5 | 5 |
 | Offline/mobile | 6 — now a real PWA, no native app | 7 | 9 | **10** |
 | Community | **8** | 4 | 6 | 6 |
 | Recognition/brand trust | 3 — unknown issuer | **9** — FAO brand | 9 | 6 |
 | Price | **10** — free catalog | 10 | 5 | 8 |
-| **Overall** | **7.4** | **7.1** | **7.2** | **6.4** |
+| **Overall** | **7.7** | **7.1** | **7.2** | **6.4** |
 
 ### Verdict
 
@@ -60,9 +61,18 @@ heuristics, and instructor workflow/institutional trust remain real gaps.
 
 ## The gaps, in priority order (what would move the needle)
 
-1. **Translated course content** — the single largest adoption blocker for the
-   smallholder audience the catalog targets. UI translations exist; content
-   doesn't.
+1. ~~**Translated course content**~~ — **closed.** The course reader offers
+   one-click translation of the course header and any module into the
+   student's UI locale (ar/fr/es/sw/pt/hi). Translations run through the
+   platform AI gateway (`src/convex/contentTranslationsAi.ts`), are cached
+   in the `contentTranslations` table, and are served from cache to every
+   future student — each string is paid for once. Merging is guarded by
+   `src/lib/course-translation.ts` (12 unit tests): structure always comes
+   from the source, so quiz option counts and `answerIndex` stay valid, and
+   any unverifiable line falls back to English individually. A
+   show-original toggle lets students compare. Honest limits: machine
+   quality, not human-reviewed; regeneration/review tooling for admins is
+   future work.
 2. ~~**Instructor workflow**~~ — **closed.** Students apply to teach at
    `/instructor`; admins review applications, grant the instructor role, and
    assign courses in the admin console's Instructors tab
@@ -71,11 +81,16 @@ heuristics, and instructor workflow/institutional trust remain real gaps.
    same attempt-finalization rules as the admin path. Grading is scoped
    server-side: an instructor can only touch attempts in courses assigned to
    them.
-3. **Payments** — coupons and pricing exist end-to-end except the money; wire
+3. **Sign-in reliability** — **closed.** The bundled email-OTP provider's
+   relay rejected all real recipients (unverified sending domain), so
+   verification codes never arrived. Auth now uses Convex Auth's built-in
+   Password provider (email + password, Scrypt-hashed) plus anonymous guest
+   sign-in — no email dependency. Password reset awaits a working sender.
+4. **Payments** — coupons and pricing exist end-to-end except the money; wire
    a checkout gateway if monetization matters in v2.
-4. **Offline depth** — background sync and queued quiz submissions, so field
+5. **Offline depth** — background sync and queued quiz submissions, so field
    work doesn't require connectivity to record progress.
-5. **Institutional recognition** — credentials are technically excellent
+6. **Institutional recognition** — credentials are technically excellent
    (Open Badges 3.0) but issued by an unknown issuer; partnerships are what
    make a badge mean something to an employer.
 

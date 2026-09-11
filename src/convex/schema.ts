@@ -152,6 +152,22 @@ const schema = defineSchema(
       .index("by_user", ["userId"])
       .index("by_status", ["status"]),
 
+    // AI-translated course content, cached per (course, locale, scope).
+    // scope "course" holds title/description/category; scope "module:i"
+    // holds a full CourseModule in the target language. Written once by the
+    // translateCourse action (AI gateway), then served to every student from
+    // the cache. Shape guards on write keep quiz answerIndex values valid.
+    contentTranslations: defineTable({
+      courseId: v.id("courses"),
+      locale: v.string(), // target language, e.g. "fr", "ar"
+      scope: v.string(), // "course" or "module:0", "module:1", ...
+      title: v.optional(v.string()),
+      description: v.optional(v.string()),
+      category: v.optional(v.string()),
+      module: v.optional(courseModuleValidator),
+    })
+      .index("by_course_locale", ["courseId", "locale", "scope"]),
+
     // Live, bookable training sessions for a course.
     sessions: defineTable({
       courseId: v.id("courses"),

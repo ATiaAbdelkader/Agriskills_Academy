@@ -21,7 +21,8 @@ import {
   saveCourseForOffline,
 } from "@/lib/offline";
 import { useAction, useMutation, useQuery } from "@/lib/convex-react-safe";
-import { useTranslation } from "@/lib/i18n/provider";
+import { useTranslation, useI18n } from "@/lib/i18n/provider";
+import { LOCALE_META } from "@/lib/i18n/translations";
 import {
   ArrowLeft,
   Award,
@@ -31,6 +32,7 @@ import {
   Clock3,
   Download,
   Flag,
+  Languages,
   Leaf,
   Loader2,
   MessageSquare,
@@ -573,6 +575,9 @@ export default function Course() {
   const navigate = useRouter();
   const searchParams = useSearchParams() ?? new URLSearchParams();
   const { user, isAuthenticated } = useAuth();
+  const { locale } = useTranslation();
+  const { dir } = useI18n();
+  const contentLocale = locale === "en" ? null : locale; // null = read in English
 
   const liveCourse = useQuery(api.courses.getBySlug, { slug: slug ?? "" });
   // Demo mode (no Convex URL configured): resolve the slug against the
@@ -630,6 +635,53 @@ export default function Course() {
   const joinWaitlist = useMutation(api.waitlist.join);
   const leaveWaitlist = useMutation(api.waitlist.leave);
   const sendConfirmation = useAction(api.notifications.sendBookingConfirmation);
+
+  // ── Course content translation (rating gap #1) ───────────────────
+  // Cached AI translations for this course in the student's UI locale;
+  // undefined while loading, [] when nothing is cached yet.
+  const translations = useQuery(
+    api.contentTranslations.getForCourse,
+    course && contentLocale
+      ? { courseId: course._id, locale: contentLocale }
+      : "skip",
+  );
+  const translateMeta = useAction(
+    api.contentTranslationsAi.translateCourseMeta,
+  );
+  const translateModuleAction = useAction(
+    api.contentTranslationsAi.translateModule,
+  );
+  const [translatingScope, setTranslatingScope] = useState<string | null>(
+    null,
+  );
+  const courseMetaTranslation = translations?.find(
+    (tr) => tr.scope === "course",
+  );
+  const moduleTranslation = (mi: number) =>
+    translations?.find((tr) => tr.scope === `module:${mi}`)?.module;
+  const [showOriginal, setShowOriginal] = useState(false);
+  const runTranslate = async (
+    scope: string,
+    fn: () => Promise<{ ok?: boolean; error?: string; partial?: boolean }>,
+  ) => {
+    setTranslatingScope(scope);
+    try {
+      const result = await fn();
+      if (result.ok) {
+        toast.success(
+          result.partial
+            ? "Translated with a few fallbacks — retry for a cleaner pass."
+            : "Translation ready.",
+        );
+      } else {
+        toast.error(result.error ?? "Translation failed. Try again.");
+      }
+    } catch {
+      toast.error("Translation failed. Try again.");
+    } finally {
+      setTranslatingScope(null);
+    }
+  };
 
   const progress = useQuery(
     api.progress.myProgress,
@@ -769,13 +821,29 @@ export default function Course() {
   const reviewSummary = course
     ? reviewSummaries?.find((s) => s.courseId === course._id)
     : undefined;
-  // Modules — legacy flat content renders as a single module.
+  // Modules — legacy flat content renders as a single module. When a
+  // translation for the student's locale is cached (or just generated),
+  // module titles/content/quiz text are swapped in; structure and quiz
+  // answer keys always come from the original English source.
   const modules =
     course && course.modules && course.modules.length > 0
       ? course.modules
       : course
         ? [{ title: "Course content", content: course.content }]
         : [];
+  const localizedModules = modules.map((m, mi) => {
+    if (!contentLocale || showOriginal) return m;
+    const translated = moduleTranslation(mi);
+    if (!translated) return m;
+    return {
+      ...m,
+      title: translated.title || m.title,
+      objectives: translated.objectives ?? m.objectives,
+      content: translated.content.length === m.content.length
+        ? translated.content
+        : m.content,
+    } as typeof m;
+  });
   // Flatten quiz blocks in reading order; each module's quiz ordinal is its
   // index among all quiz blocks (the backend grades against this ordering).
   const quizBlocks: {
@@ -1077,12 +1145,72 @@ export default function Course() {
                       {course.published ? "OPEN" : "DRAFT"}
                     </Badge>
                   </div>
-                  <h1 className="mt-3 text-2xl font-bold tracking-tight sm:text-3xl">
-                    {course.title}
+                  <h1
+                  className="mt-3 text-2xl font-bold tracking-tight sm:text-3xl"
+                  dir={
+                    contentLocale && courseMetaTranslation && !showOriginal
+                      ? dir
+                      : undefined
+                  }
+                >
+                    {contentLocale && courseMetaTranslation && !showOriginal
+                      ? courseMetaTranslation.title
+                      : course.title}
                   </h1>
-                  <p className="mt-2 text-sm leading-6 text-muted-foreground">
-                    {course.description}
+                  <p
+                    className="mt-2 text-sm leading-6 text-muted-foreground"
+                    dir={
+                      contentLocale && courseMetaTranslation && !showOriginal
+                        ? dir
+                        : undefined
+                    }
+                  >
+                    {contentLocale && courseMetaTranslation && !showOriginal
+                      ? courseMetaTranslation.description
+                      : course.description}
                   </p>
+
+                  {contentLocale && (
+                    <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
+                      <Languages className="size-3.5 text-term-green" />
+                      {courseMetaTranslation ? (
+                        <span>
+                          showing {LOCALE_META[contentLocale].label} translation
+                          —{" "}
+                          <button
+                            type="button"
+                            className="font-medium text-term-green underline-offset-4 hover:underline"
+                            onClick={() => setShowOriginal((v) => !v)}
+                          >
+                            {showOriginal ? "show translation" : "show original"}
+                          </button>
+                        </span>
+                      ) : (
+                        <button
+                          type="button"
+                          className="font-medium text-term-green underline-offset-4 hover:underline disabled:opacity-50"
+                          disabled={translatingScope !== null}
+                          onClick={() =>
+                            runTranslate("course", () =>
+                              translateMeta({
+                                courseId: course._id,
+                                locale: contentLocale,
+                              }),
+                            )
+                          }
+                        >
+                          {translatingScope === "course" ? (
+                            <span className="inline-flex items-center gap-1.5">
+                              <Loader2 className="size-3 animate-spin" />
+                              translating…
+                            </span>
+                          ) : (
+                            `translate this course into ${LOCALE_META[contentLocale].label}`
+                          )}
+                        </button>
+                      )}
+                    </div>
+                  )}
 
                   {reviewSummary && (
                     <p className="mt-3 flex items-center gap-1.5 text-xs text-muted-foreground">
@@ -1150,7 +1278,7 @@ export default function Course() {
                   )}
 
                   <div className="mt-8 space-y-6">
-                    {modules.map((m, mi) =>
+                    {localizedModules.map((m, mi) =>
                       moduleUnlocked(mi) ? (
                         <section
                           key={mi}
@@ -1176,6 +1304,37 @@ export default function Course() {
                               </span>
                             )}
                           </header>
+                          {contentLocale && !moduleTranslation(mi) && (
+                            <div className="border-b border-border bg-muted/40 px-4 py-2 text-[11px] text-muted-foreground">
+                              <button
+                                type="button"
+                                className="font-medium text-term-green underline-offset-4 hover:underline disabled:opacity-50"
+                                disabled={translatingScope !== null}
+                                onClick={() =>
+                                  runTranslate(`module:${mi}`, () =>
+                                    translateModuleAction({
+                                      courseId: course._id,
+                                      locale: contentLocale,
+                                      moduleIndex: mi,
+                                    }),
+                                  )
+                                }
+                              >
+                                {translatingScope === `module:${mi}` ? (
+                                  <span className="inline-flex items-center gap-1.5">
+                                    <Loader2 className="size-3 animate-spin" />
+                                    translating module {mi + 1}…
+                                  </span>
+                                ) : (
+                                  <span className="inline-flex items-center gap-1.5">
+                                    <Languages className="size-3" />
+                                    translate module {mi + 1} into{" "}
+                                    {LOCALE_META[contentLocale].label}
+                                  </span>
+                                )}
+                              </button>
+                            </div>
+                          )}
                           {m.objectives && m.objectives.length > 0 && (
                             <div className="border-b border-border px-4 py-3 sm:px-6">
                               <p className="text-[11px] font-semibold uppercase tracking-wider text-term-green">
