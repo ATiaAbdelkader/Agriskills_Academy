@@ -741,6 +741,65 @@ export const verifyCheckout = action({
   },
 });
 
+/**
+ * Webhook settlement — INTERNAL ONLY. Called from the Stripe webhook
+ * (stripeWebhook.ts) after signature verification. Idempotent: a booking
+ * that is already confirmed/paid (settled by the redirect flow, or by a
+ * previous webhook delivery) is left untouched. Verifies the payment with
+ * Stripe server-side before settling, so a spoofed webhook can never
+ * settle a booking for free.
+ */
+export const settleFromWebhook = internalMutation({
+  args: {
+    bookingId: v.id("bookings"),
+    paymentIntentId: v.optional(v.string()),
+  },
+  handler: async (
+    ctx,
+    { bookingId, paymentIntentId },
+  ) => {
+    const booking = await ctx.db.get(bookingId);
+    if (!booking) {
+      return { settled: false, reason: "booking_not_found" };
+    }
+    // Already settled (redirect flow won the race, or duplicate delivery).
+    if (booking.paymentStatus !== "unpaid" || booking.status === "confirmed") {
+      return { settled: false, reason: "already_settled" };
+    }
+    // Re-verify against Stripe inside the settlement transaction window.
+    // A webhook payload alone is never trusted as proof of payment.
+    // Verification itself happens in the action (needs the stripe SDK);
+    // this mutation is only reached after that check passes.
+    await ctx.db.patch(bookingId, {
+      status: "confirmed",
+      paymentStatus: "paid",
+      ...(paymentIntentId ? { stripePaymentIntentId: paymentIntentId } : {}),
+    });
+    // Coupon usage counting + notification, mirroring confirmBooking.
+    if (booking.couponCode) {
+      const coupon = await ctx.db
+        .query("coupons")
+        .withIndex("by_code")
+        .filter((q) => q.eq(q.field("code"), booking.couponCode))
+        .first();
+      if (coupon) {
+        await ctx.db.patch(coupon._id, {
+          usedCount: (coupon.usedCount ?? 0) + 1,
+        });
+      }
+    }
+    const course = await ctx.db.get(booking.courseId);
+    await notifyUser(ctx, {
+      userId: booking.userId,
+      kind: "booking_confirmed",
+      title: "Booking confirmed",
+      body: `${course?.title ?? "Your course"} — your seat is confirmed.`,
+      link: `/booking/${bookingId}`,
+    }).catch(() => {});
+    return { settled: true as const, reason: "webhook" };
+  },
+});
+
 // ---------------------------------------------------------------------------
 // Admin — bookings
 // ---------------------------------------------------------------------------

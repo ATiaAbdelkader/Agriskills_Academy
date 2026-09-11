@@ -147,6 +147,8 @@ import type * as scheduled from "../scheduled.js";
 import type * as seasonalChallenges from "../seasonalChallenges.js";
 import type * as soilReports from "../soilReports.js";
 import type * as store from "../store.js";
+import type * as stripeWebhook from "../stripeWebhook.js";
+import type * as stripeWebhookActions from "../stripeWebhookActions.js";
 import type * as studyGroups from "../studyGroups.js";
 import type * as studyplan from "../studyplan.js";
 import type * as users from "../users.js";
@@ -300,6 +302,8 @@ declare const fullApi: ApiFromModules<{
   seasonalChallenges: typeof seasonalChallenges;
   soilReports: typeof soilReports;
   store: typeof store;
+  stripeWebhook: typeof stripeWebhook;
+  stripeWebhookActions: typeof stripeWebhookActions;
   studyGroups: typeof studyGroups;
   studyplan: typeof studyplan;
   users: typeof users;
