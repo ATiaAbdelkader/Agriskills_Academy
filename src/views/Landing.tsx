@@ -394,7 +394,7 @@ export default function Landing() {
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="text-sm">
-                <Link href="/auth?returnTo=/courses">
+                <Link href="/courses">
                   <span className="text-term-green">$</span> {t("landing.cta.start")}
                 </Link>
               </Button>
@@ -1033,7 +1033,7 @@ export default function Landing() {
                   </Link>
                 </Button>
                 <Button asChild variant="outline" className="text-sm">
-                  <Link href="/auth">sign in</Link>
+                  <Link href="/courses">start learning</Link>
                 </Button>
               </div>
             </div>
