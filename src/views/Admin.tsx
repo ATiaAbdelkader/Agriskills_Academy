@@ -10,6 +10,7 @@ import { StudentProfileDialog } from "@/components/admin/StudentProfileDialog";
 import { ContentEditor } from "@/components/ContentEditor";
 import { CoursePreviewDialog } from "@/components/admin/CoursePreview";
 import { InstructorsTab } from "@/components/admin/InstructorsTab";
+import { OrgProfileTab } from "@/components/admin/OrgProfileTab";
 import { Button } from "@/components/ui/button";
 import {
   Dialog,
@@ -148,6 +149,7 @@ export default function Admin() {
             <TabsTrigger value="comments">comments</TabsTrigger>
             <TabsTrigger value="reviews">reviews</TabsTrigger>
             <TabsTrigger value="coupons">coupons</TabsTrigger>
+            <TabsTrigger value="org">org profile</TabsTrigger>
             <TabsTrigger value="users">users</TabsTrigger>
           </TabsList>
 
@@ -177,6 +179,9 @@ export default function Admin() {
           </TabsContent>
           <TabsContent value="coupons" className="mt-6">
             <CouponsTab />
+          </TabsContent>
+          <TabsContent value="org" className="mt-6">
+            <OrgProfileTab />
           </TabsContent>
           <TabsContent value="users" className="mt-6">
             <UsersTab />

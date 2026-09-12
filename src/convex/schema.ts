@@ -152,6 +152,25 @@ const schema = defineSchema(
       .index("by_user", ["userId"])
       .index("by_status", ["status"]),
 
+    // Organization identity (singleton row, key = "org"). Admin-editable.
+    // Feeds the Open Badges issuer profile (/api/issuer), every badge
+    // assertion, and the public verify page — the code-side of institutional
+    // recognition: what employers read when they verify a credential.
+    orgProfile: defineTable({
+      key: v.literal("org"),
+      name: v.string(), // issuing organization name
+      description: v.string(), // what the organization is
+      websiteUrl: v.optional(v.string()),
+      email: v.optional(v.string()), // public contact for verifiers
+      phone: v.optional(v.string()),
+      logoUrl: v.optional(v.string()), // absolute URL to a square logo
+      address: v.optional(v.string()), // public postal address line
+      /** Accreditation / registration line, e.g. "Registered TVET provider, reg. no. XYZ". */
+      accreditation: v.optional(v.string()),
+      /** Partnership / recognition statements, most significant first. */
+      partnerships: v.optional(v.array(v.string())),
+    }).index("by_key", ["key"]),
+
     // AI-translated course content, cached per (course, locale, scope).
     // scope "course" holds title/description/category; scope "module:i"
     // holds a full CourseModule in the target language. Written once by the

@@ -18,6 +18,21 @@ export default function Verify() {
     api.certificates.verify,
     submitted ? { code: submitted } : "skip",
   );
+  // Issuer identity shown to verifiers; falls back to defaults while
+  // loading or in demo mode.
+  const org = useQuery(api.orgProfile.get, {});
+  const orgProfile = {
+    name: org?.name ?? "AgriSkills Academy",
+    description:
+      org?.description ??
+      "Competency-based agriculture training academy issuing verified certificates of completion.",
+    websiteUrl: org?.websiteUrl,
+    email: org?.email,
+    phone: org?.phone,
+    logoUrl: org?.logoUrl,
+    accreditation: org?.accreditation,
+    partnerships: org?.partnerships,
+  };
   const expired = result?.valid ? result.expiresAt <= Date.now() : false;
 
   const handleSubmit = (event: React.FormEvent) => {
@@ -143,11 +158,67 @@ export default function Verify() {
             <div className="flex items-center justify-between gap-3 border-t border-border/60 bg-muted/40 px-5 py-2.5">
               <span className="flex items-center gap-1.5 text-[11px] text-term-green">
                 <Award className="size-3.5" />
-                [ok] issued by AgriSkills Academy
+                [ok] issued by {orgProfile.name}
               </span>
               <span className="text-[11px] text-muted-foreground">
                 {result.category} track
               </span>
+            </div>
+            {/* Issuer identity — what an employer reads when verifying. */}
+            <div className="border-t border-border/60 px-5 py-4">
+              <p className="text-[10px] uppercase tracking-wider text-muted-foreground">
+                issued by
+              </p>
+              <div className="mt-1.5 flex items-start gap-3">
+                {orgProfile.logoUrl ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src={orgProfile.logoUrl}
+                    alt=""
+                    className="size-10 rounded border border-border object-contain"
+                  />
+                ) : null}
+                <div className="min-w-0">
+                  <p className="text-sm font-semibold">{orgProfile.name}</p>
+                  <p className="mt-0.5 text-xs leading-relaxed text-muted-foreground">
+                    {orgProfile.description}
+                  </p>
+                  {orgProfile.websiteUrl ? (
+                    <a
+                      href={orgProfile.websiteUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-1 inline-block text-[11px] font-medium text-term-green hover:underline"
+                    >
+                      {orgProfile.websiteUrl.replace(/^https?:\/\//, "")} ↗
+                    </a>
+                  ) : null}
+                  {(orgProfile.email || orgProfile.phone) && (
+                    <p className="mt-1 text-[11px] text-muted-foreground">
+                      {[orgProfile.email, orgProfile.phone]
+                        .filter(Boolean)
+                        .join(" · ")}
+                    </p>
+                  )}
+                </div>
+              </div>
+              {orgProfile.accreditation ? (
+                <p className="mt-3 border border-term-green/30 bg-term-green/[0.06] px-2.5 py-1.5 text-[11px] text-term-green">
+                  [accreditation] {orgProfile.accreditation}
+                </p>
+              ) : null}
+              {orgProfile.partnerships && orgProfile.partnerships.length > 0 && (
+                <div className="mt-2 flex flex-wrap gap-1.5">
+                  {orgProfile.partnerships.map((p) => (
+                    <span
+                      key={p}
+                      className="border border-border bg-muted/60 px-2 py-0.5 text-[10px] text-foreground/80"
+                    >
+                      {p}
+                    </span>
+                  ))}
+                </div>
+              )}
             </div>
             <div className="flex flex-wrap items-center justify-between gap-3 border-t border-border/60 px-5 py-3">
               <a

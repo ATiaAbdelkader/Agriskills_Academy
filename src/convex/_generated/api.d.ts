@@ -135,6 +135,7 @@ import type * as moduleDiscussions from "../moduleDiscussions.js";
 import type * as notifications from "../notifications.js";
 import type * as nudges from "../nudges.js";
 import type * as officeHours from "../officeHours.js";
+import type * as orgProfile from "../orgProfile.js";
 import type * as peerReviews from "../peerReviews.js";
 import type * as peerTeaching from "../peerTeaching.js";
 import type * as progress from "../progress.js";
@@ -290,6 +291,7 @@ declare const fullApi: ApiFromModules<{
   notifications: typeof notifications;
   nudges: typeof nudges;
   officeHours: typeof officeHours;
+  orgProfile: typeof orgProfile;
   peerReviews: typeof peerReviews;
   peerTeaching: typeof peerTeaching;
   progress: typeof progress;
