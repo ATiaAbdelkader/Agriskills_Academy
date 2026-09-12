@@ -96,12 +96,22 @@ heuristics, and instructor workflow/institutional trust remain real gaps.
    mounted app-wide (`src/components/OfflineSyncProvider.tsx`) on reconnect,
    on mount, and on a periodic sweep. Server-side idempotency
    (`quizAttempts.submissionId` + duplicate check in `submitQuiz`) makes
-   replayed flushes harmless. 12 unit tests cover the queue. Remaining
-   honest limits: comments/journal entries don't queue yet, and videos/
-   live sessions are inherently online.
-6. **Institutional recognition** — credentials are technically excellent
-   (Open Badges 3.0) but issued by an unknown issuer; partnerships are what
-   make a badge mean something to an employer.
+   replayed flushes harmless. Journal entries queue too (per-entry records
+   flushed through `fieldJournal.create` with a `clientRef` idempotency
+   key — replayed flushes never duplicate an entry), so field observations
+   written with no signal are saved and synced automatically. 17 unit
+   tests cover the queue. Remaining honest limits: comments don't queue
+   yet, and videos/live sessions are inherently online.
+6. **Institutional recognition** — **code side closed; partnership pending.**
+   The issuer identity behind every Open Badge is now admin-editable
+   (`orgProfile` table): name, description, contact, logo, and
+   accreditation/partnership lines flow into `/api/issuer`, every badge
+   assertion, and the public verify page (edit via Admin → Organization).
+   What remains is the human work this tooling exists for: sign a real
+   accrediting/partner institution and record it in that profile.
+
+*Scoring reflects verified capability, not aspiration. Update this file when
+a gap above is closed — with the source that proves it.*
 
 *Scoring reflects verified capability, not aspiration. Update this file when
 a gap above is closed — with the source that proves it.*

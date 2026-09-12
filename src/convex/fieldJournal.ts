@@ -24,7 +24,12 @@ export const get = query({
   },
 });
 
-/** Create a new field journal entry. */
+/** Create a new field journal entry.
+ *
+ * Accepts an optional `clientRef` idempotency key (set by the offline queue
+ * when an entry was created without connectivity). A replayed flush with the
+ * same key returns the original entry instead of duplicating it.
+ */
 export const create = mutation({
   args: {
     title: v.string(),
@@ -38,11 +43,21 @@ export const create = mutation({
     cropStage: v.optional(v.string()),
     weather: v.optional(v.string()),
     actions: v.optional(v.array(v.string())),
+    clientRef: v.optional(v.string()),
   },
   handler: async (ctx, args) => {
     const user = await ctx.auth.getUserIdentity();
     if (!user) throw new Error("Must be signed in");
     const userId = user.subject as any;
+    if (args.clientRef) {
+      const existing = await ctx.db
+        .query("fieldJournal")
+        .withIndex("by_clientRef", (q) =>
+          q.eq("userId", userId).eq("clientRef", args.clientRef),
+        )
+        .first();
+      if (existing) return existing._id;
+    }
     return await ctx.db.insert("fieldJournal", {
       userId,
       ...args,

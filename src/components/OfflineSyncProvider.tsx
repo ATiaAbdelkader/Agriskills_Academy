@@ -19,6 +19,12 @@ import {
 } from "@/lib/offline-queue";
 import { toast } from "sonner";
 
+/**
+ * Queued journal entries flush through the same create mutation as online
+ * saves; the queue's submission id travels as `clientRef` so the server can
+ * dedupe replayed flushes (fieldJournal.create).
+ */
+
 interface OfflineSyncValue {
   /** Submissions waiting to sync. */
   pendingCount: number;
@@ -45,6 +51,7 @@ const OfflineSyncContext = createContext<OfflineSyncValue>({
 export function OfflineSyncProvider({ children }: { children: ReactNode }) {
   const { isAuthenticated, isLoading } = useAuth();
   const submitQuiz = useMutation(api.quizzes.submitQuiz);
+  const createJournalEntry = useMutation(api.fieldJournal.create);
   const [pendingCount, setPendingCount] = useState(0);
   const [isOffline, setIsOffline] = useState(
     () => typeof window !== "undefined" && !window.navigator.onLine,
@@ -58,13 +65,20 @@ export function OfflineSyncProvider({ children }: { children: ReactNode }) {
     flushingRef.current = true;
     try {
       const result = await flushQueue(async (payload) => {
-        await submitQuiz({
-          courseId: payload.courseId as never,
-          quizIndex: payload.quizIndex,
-          answers: payload.answers,
-          textAnswers: payload.textAnswers,
-          submissionId: payload.submissionId,
-        });
+        if (payload.kind === "quiz") {
+          await submitQuiz({
+            courseId: payload.courseId as never,
+            quizIndex: payload.quizIndex,
+            answers: payload.answers,
+            textAnswers: payload.textAnswers,
+            submissionId: payload.submissionId,
+          });
+        } else {
+          await createJournalEntry({
+            ...payload.entry,
+            clientRef: payload.submissionId,
+          });
+        }
       });
       setPendingCount(result.remaining);
       if (result.flushed > 0) {
@@ -81,8 +95,7 @@ export function OfflineSyncProvider({ children }: { children: ReactNode }) {
       return null;
     } finally {
       flushingRef.current = false;
-    }
-  }, [submitQuiz]);
+    }    }, [submitQuiz, createJournalEntry]);
 
   // Count whatever is queued as soon as we mount (client-only).
   useEffect(() => {

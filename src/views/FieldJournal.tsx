@@ -2,6 +2,8 @@ import { useTranslation } from "@/lib/i18n/provider";
 import { useState } from "react";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "@/convex/_generated/api";
+import { enqueueJournalEntry } from "@/lib/offline-queue";
+import { toast } from "sonner";
 import { AppHeader } from "@/components/AppHeader";
 import { Button } from "@/components/ui/button";
 import {
@@ -25,6 +27,7 @@ export default function FieldJournal() {
 
   const [isCreating, setIsCreating] = useState(false);
   const [editingId, setEditingId] = useState<string | null>(null);
+  const [offlineQueuedCount, setOfflineQueuedCount] = useState(0);
   const [form, setForm] = useState({
     title: "",
     location: "",
@@ -60,7 +63,7 @@ export default function FieldJournal() {
 
   const handleCreate = async () => {
     if (!form.title || !form.location || !form.notes) return;
-    await createEntry({
+    const payload = {
       title: form.title,
       location: form.location,
       date: form.date,
@@ -73,7 +76,19 @@ export default function FieldJournal() {
       cropStage: form.cropStage || undefined,
       weather: form.weather || undefined,
       actions: form.actions.length > 0 ? form.actions : undefined,
-    });
+    };
+    // Offline: queue the entry for background sync instead of losing it —
+    // field observations are written where there's no signal. The sync
+    // engine drains the queue when connectivity returns.
+    if (typeof window !== "undefined" && !window.navigator.onLine) {
+      enqueueJournalEntry(payload);
+      setOfflineQueuedCount((n) => n + 1);
+      resetForm();
+      toast.info("You're offline — entry saved and will sync automatically.");
+      return;
+    }
+    await createEntry(payload);
+    setOfflineQueuedCount(0);
     resetForm();
   };
 
@@ -180,6 +195,15 @@ export default function FieldJournal() {
             New Entry
           </Button>
         </div>
+
+        {offlineQueuedCount > 0 && (
+          <p className="mt-4 border border-term-amber/40 border-l-2 border-l-term-amber bg-term-amber/[0.07] px-3 py-2 text-xs text-term-amber">
+            [queued] {offlineQueuedCount === 1 ? "1 entry" : `${offlineQueuedCount} entries`} saved
+            offline — {" "}
+            {offlineQueuedCount === 1 ? "it" : "they"} will sync automatically
+            when you're back online.
+          </p>
+        )}
 
         {isCreating && (
           <div className="mt-6 border border-border bg-card p-6">

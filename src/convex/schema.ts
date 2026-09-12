@@ -431,7 +431,13 @@ const schema = defineSchema(
       weather: v.optional(v.string()),
       actions: v.optional(v.array(v.string())),
       createdAt: v.number(),
-    }).index("by_user_date", ["userId", "date"]),
+      // Idempotency key for offline-queue flushes (src/lib/offline-queue.ts):
+      // the client-generated uuid for journal entries queued while offline.
+      // A replayed flush returns the original entry instead of duplicating it.
+      clientRef: v.optional(v.string()),
+    })
+      .index("by_user_date", ["userId", "date"])
+      .index("by_clientRef", ["userId", "clientRef"]),
     leaderboard: defineTable({
       userId: v.id("users"),
       name: v.string(),
