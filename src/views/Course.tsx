@@ -1312,8 +1312,12 @@ export default function Course() {
                   )}
 
                   <div className="mt-8 space-y-6">
+                    {/* REVIEW MODE: module locking is temporarily disabled so
+                    every module's content can be inspected. To restore
+                    sequential unlocking, change this to `moduleUnlocked(mi) ?`
+                    again (git history has the locked/else branch). */}
                     {localizedModules.map((m, mi) =>
-                      moduleUnlocked(mi) ? (
+                      true ? (
                         <section
                           key={mi}
                           ref={(el) => {
