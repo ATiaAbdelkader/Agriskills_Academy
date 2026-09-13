@@ -45,6 +45,7 @@ import {
   CalendarDays,
   CheckCircle2,
   Download,
+  ExternalLink,
   Loader2,
   ShieldCheck,
   Star,
@@ -142,6 +143,7 @@ export default function Admin() {
           <TabsList className="gap-1 rounded-none border border-border bg-muted">
             <TabsTrigger value="metrics">metrics</TabsTrigger>
             <TabsTrigger value="courses">courses</TabsTrigger>
+            <TabsTrigger value="review">review console</TabsTrigger>
             <TabsTrigger value="sessions">sessions</TabsTrigger>
             <TabsTrigger value="roster">roster</TabsTrigger>
             <TabsTrigger value="instructors">instructors</TabsTrigger>
@@ -158,6 +160,20 @@ export default function Admin() {
           </TabsContent>
           <TabsContent value="courses" className="mt-6">
             <CoursesTab />
+          </TabsContent>
+          <TabsContent value="review" className="mt-6">
+            <div className="space-y-4">
+              <p className="text-sm text-muted-foreground">
+                Full-catalog content verification: volume, assessments, and
+                thin-content flags for every course.
+              </p>
+              <Link
+                href="/review"
+                className="inline-flex items-center gap-2 border border-term-green bg-term-green/10 px-4 py-2 font-mono text-sm text-term-green transition-colors hover:bg-term-green/20"
+              >
+                open review console <ExternalLink className="size-3.5" />
+              </Link>
+            </div>
           </TabsContent>
           <TabsContent value="sessions" className="mt-6">
             <SessionsTab />
