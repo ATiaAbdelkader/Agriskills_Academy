@@ -169,6 +169,18 @@ export default function Review() {
           table. Click a title to open the live reader (all modules unlocked).
           Thin = under {THIN_WORDS} words or {THIN_BLOCKS} blocks.
         </p>
+        <p className="mt-3 text-xs">
+          <Link
+            href="/content"
+            className="text-term-green underline-offset-4 hover:underline"
+          >
+            → read the course content from source
+          </Link>{" "}
+          <span className="text-muted-foreground">
+            (full lessons, objectives and answer keys per module — works even when
+            the database is unavailable)
+          </span>
+        </p>
 
         {/* Stats strip */}
         {courses !== undefined && (
