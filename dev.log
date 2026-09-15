@@ -2,21 +2,6 @@
 - Local:         http://localhost:3000
 - Network:       http://172.20.0.50:3000
 - Environments: .env.local
-✓ Ready in 3.8s
-✓ Running next.config.ts took 517ms
-⚠ Slow filesystem detected. The benchmark took 280ms. If /home/daytona/codebase/.next/dev is a network drive, consider moving it to a local folder.
-See more: https://nextjs.org/docs/app/guides/local-development
+✓ Ready in 1351ms
+✓ Running next.config.ts took 222ms
 
-○ Compiling /content ...
-[AgriSkills] NEXT_PUBLIC_CONVEX_URL is not set — Convex queries and auth will fail. Add it to your hosting provider's environment variables and redeploy.
-WebSocket error message: Received network error or non-101 status code.
- GET /content 200 in 9.1s (next.js: 8.0s, application-code: 1096ms)
- GET /content/sprayer-calibration-safe-application 200 in 2.9s (next.js: 2.4s, application-code: 441ms)
-Attempting reconnect in 147ms
-WebSocket error message: Received network error or non-101 status code.
- GET / 200 in 2.4s (next.js: 2.3s, application-code: 139ms)
- GET /content/welcome-to-agriskills-academy 200 in 484ms (next.js: 409ms, application-code: 76ms)
- GET /content?q=soil&filter=all 200 in 316ms (next.js: 34ms, application-code: 283ms)
- GET /content?filter=open 200 in 173ms (next.js: 3ms, application-code: 170ms)
-Attempting reconnect in 289ms
-WebSocket error message: Received network error or non-101 status code.
