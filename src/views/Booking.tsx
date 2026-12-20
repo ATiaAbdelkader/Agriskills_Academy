@@ -161,6 +161,7 @@ export default function Booking() {
   const couponParam = searchParams.get("coupon");
   useEffect(() => {
     if (!booking || !couponParam || booking.couponCode) return;
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time coupon apply when the booking loads
     void handleApplyCoupon(couponParam);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [booking, couponParam]);

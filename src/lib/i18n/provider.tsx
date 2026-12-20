@@ -53,6 +53,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
 
   // Initialize from localStorage on mount
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- read persisted locale after mount (hydration-safe)
     setLocaleState(getInitialLocale());
     setMounted(true);
   }, []);

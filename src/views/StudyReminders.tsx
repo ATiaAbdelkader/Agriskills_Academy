@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useQuery } from "@/lib/convex-react-safe";
+import { useMemo } from "react";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
 import { Bell, Clock, CheckCircle, AlertCircle, BookOpen } from "lucide-react";
@@ -13,7 +14,7 @@ export default function StudyReminders() {
   const studyPlans = useQuery(api.studyplan.myPlans);
   const progress = useQuery(api.progress.myProgress);
 
-  const now = Date.now();
+  const now = useMemo(() => Date.now(), [reviewCards]);
   const overdueCards = reviewCards?.filter((c) => c.due < now) || [];
   const dueSoon = reviewCards?.filter((c) => c.due >= now && c.due < now + 7 * 24 * 60 * 60 * 1000) || [];
   const upcomingCards = reviewCards?.filter((c) => c.due >= now + 7 * 24 * 60 * 60 * 1000) || [];
@@ -126,9 +127,17 @@ export default function StudyReminders() {
           {activeCourseProgress.length > 0 ? (
             <div className="space-y-2">
               {activeCourseProgress.map((p) => (
-                <Link key={p._id} href={"/courses"} className="border border-border bg-card p-3 flex items-center justify-between hover:bg-muted/50 transition-colors">
+                <Link
+                  key={p._id}
+                  href={
+                    p.courseSlug
+                      ? `/courses/${p.courseSlug}?module=${p.lastModuleIndex ?? 0}`
+                      : "/courses"
+                  }
+                  className="border border-border bg-card p-3 flex items-center justify-between hover:bg-muted/50 transition-colors"
+                >
                   <div>
-                    <p className="text-sm font-bold font-mono">{p.courseId}</p>
+                    <p className="text-sm font-bold font-mono">{p.courseTitle}</p>
                     <p className="text-[10px] text-muted-foreground font-mono">Module {(p.lastModuleIndex || 0) + 1}</p>
                   </div>
                   <span className="text-xs font-mono text-term-green">Continue →</span>

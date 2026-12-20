@@ -17,7 +17,7 @@ fiction instead of shipped software.
 
 | Capability | Status | Evidence |
 |---|---|---|
-| Course catalog | ✅ Strong | 90 courses, each 4–7 modules with Bloom's-taxonomy objectives, structured content blocks, and a gated 4-question quiz per module (`src/convex/courses.ts`, `extra_course_*.ts`) |
+| Course catalog | ✅ Strong | 90 courses, each 4–7 modules with Bloom's-taxonomy objectives, structured content blocks, and a gated quiz per module (4 questions on almost every module, 6 on one) (`src/convex/courses.ts`, `extra_course_*.ts`) |
 | Progression model | ✅ Solid | Quiz-gated module unlocking, course progress, certificates on completion (`src/views/Course.tsx`, `src/convex/progress.ts`) |
 | Certificates | ✅ Genuinely good | Open Badges 3.0 Verifiable Credentials, public verification page, fetchable JSON-LD assertion, OG share image (`src/lib/openbadges.ts`, `/api/assertions`, `/verify`) |
 | Gamification | ✅ Real | XP, badges, streaks, leaderboards, points store, weekly challenges (`src/convex/gamification.ts`, `leaderboard.ts`, `store.ts`) |
@@ -28,7 +28,7 @@ fiction instead of shipped software.
 | Farm tools | ⚠️ Present but simple | Farm simulator (rules-based), virtual labs (guided exercises), soil reports, ROI calculator, field journal. These are teaching aids, not farm-management software |
 | Crop Doctor | ✅ Two real paths | Text path: guided keyword matching over a curated 10-disease knowledge base. Photo path: real vision-model analysis with graceful degradation when AI is unconfigured (`src/convex/cropDoctor.ts`, `cropDoctorVision.ts`). Results are labeled with their source in the UI |
 | PWA / offline | ✅ Real | Installable PWA with asset caching (`ServiceWorkerRegister.tsx`, `public/sw.js`). Lessons save for offline reading (`src/lib/offline.ts`). Quiz submissions made offline are queued durably (`src/lib/offline-queue.ts`) and drained by a background sync engine on reconnect (`OfflineSyncProvider`), with client-generated idempotency keys so replays can't double-count attempts. Videos and live sessions still need connectivity |
-| i18n | ✅ UI + course content | 7 locales × 197 keys cover navigation/chrome. Course content now translates on demand: the reader offers per-module and course-level translation into the student's UI locale via the AI gateway, caches every result server-side (`contentTranslations` table), and serves it to all future students. Shape guards keep quiz option counts/answerIndex valid; unverifiable lines fall back to English per-string. AI quality — not human-reviewed like FAO's 40+ languages, but real content reach |
+| i18n | ✅ UI + course content | 7 locales × 201 keys cover navigation/chrome. Course content now translates on demand: the reader offers per-module and course-level translation into the student's UI locale via the AI gateway, caches every result server-side (`contentTranslations` table), and serves it to all future students. Shape guards keep quiz option counts/answerIndex valid; unverifiable lines fall back to English per-string. AI quality — not human-reviewed like FAO's 40+ languages, but real content reach |
 | Payments | ⚠️ Wired, key-gated | Full Stripe Checkout flow exists: hosted checkout → server-side verification → booking settlement → admin refunds (`src/convex/bookings.ts`). Hardened: refunds are admin-only, checkout/verification are owner-only, and settlement runs through internal mutations so payment state can't be spoofed from the client. **Webhook reconciliation is live** (`/stripe_webhook`, signature-verified, idempotent — `src/convex/stripeWebhook*.ts`): a paid booking settles even when the redirect back is interrupted. Activates by adding `STRIPE_SECRET_KEY` (+ optional `STRIPE_WEBHOOK_SECRET`) in the Keys tab |
 | Content authoring | ✅ Instructor pipeline | Admin course CRUD and a full content editor (modules, content blocks, quizzes, AI outline drafting) are role-gated. Instructors now apply at `/instructor`, admins approve and assign courses (`src/convex/instructors.ts`), and assigned instructors grade open quiz answers from their own console — no admin rights needed |
 
@@ -109,9 +109,6 @@ heuristics, and instructor workflow/institutional trust remain real gaps.
    assertion, and the public verify page (edit via Admin → Organization).
    What remains is the human work this tooling exists for: sign a real
    accrediting/partner institution and record it in that profile.
-
-*Scoring reflects verified capability, not aspiration. Update this file when
-a gap above is closed — with the source that proves it.*
 
 *Scoring reflects verified capability, not aspiration. Update this file when
 a gap above is closed — with the source that proves it.*

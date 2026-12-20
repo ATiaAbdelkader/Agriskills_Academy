@@ -132,18 +132,18 @@ export const myNudges = query({
       const recent = inProgressCourses.sort(
         (a, b) => b.updatedAt - a.updatedAt
       )[0];
-      const modules = await ctx.db.get(recent.courseId);
+      const course = await ctx.db.get(recent.courseId);
       const lastModule = recent.lastModuleIndex ?? 0;
-      const totalModules = modules?.modules?.length ?? 6;
+      const totalModules = course?.modules?.length ?? 6;
 
-      if (lastModule < totalModules - 1) {
+      if (course?.slug && lastModule < totalModules - 1) {
         nudges.push({
           id: "course-continue",
           type: "course",
           title: "Continue your course",
-          message: `You're on module ${lastModule + 1} of ${totalModules} in "${modules?.title ?? "your course"}". Keep going!`,
+          message: `You're on module ${lastModule + 1} of ${totalModules} in "${course.title}". Keep going!`,
           action: "Continue",
-          actionLink: `/courses/${modules?.slug}?module=${lastModule + 1}`,
+          actionLink: `/courses/${course.slug}?module=${lastModule}`,
           priority: "medium",
           icon: "📚",
         });
@@ -157,7 +157,6 @@ export const myNudges = query({
 
     const failedRecent = recentAttempts.filter((a) => !a.passed);
     if (failedRecent.length >= 2) {
-      const course = await ctx.db.get(failedRecent[0].courseId);
       nudges.push({
         id: "quiz-struggle",
         type: "quiz",
@@ -265,7 +264,7 @@ export const nudgeSummary = query({
 
     return {
       high: dueCards > 0 ? 1 : streakBreak ? 1 : 0,
-      total: dueCards > 0 ? 1 : 0 + (streakBreak ? 1 : 0),
+      total: (dueCards > 0 ? 1 : 0) + (streakBreak ? 1 : 0),
     };
   },
 });

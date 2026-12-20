@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useRouter, useParams, useSearchParams } from "next/navigation";
+import { useRouter, useParams, usePathname, useSearchParams } from "next/navigation";
 import { api } from "@/convex/_generated/api";
 import type { Doc, Id } from "@/convex/_generated/dataModel";
 import { AiAssistant, AssistantToggle } from "@/components/AiAssistant";
@@ -24,8 +24,11 @@ import { useAction, useMutation, useQuery } from "@/lib/convex-react-safe";
 import { useTranslation, useI18n } from "@/lib/i18n/provider";
 import { LOCALE_META } from "@/lib/i18n/translations";
 import {
+  dequeueSubmission,
   enqueueQuizSubmission,
+  getQueuedQuizSubmission,
   isQuizQueued,
+  newSubmissionId,
 } from "@/lib/offline-queue";
 import {
   ArrowLeft,
@@ -284,6 +287,7 @@ function QuizBlock({
   index: number;
 }) {
   const { isAuthenticated } = useAuth();
+  const pathname = usePathname();
   const submitQuiz = useMutation(api.quizzes.submitQuiz);
   const results = useQuery(
     api.quizzes.myQuizResults,
@@ -309,6 +313,12 @@ function QuizBlock({
     passPercent: number;
     pendingReview?: boolean;
   } | null>(null);
+
+  useEffect(() => {
+    if (results === undefined) return;
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- sync offline queue flag from local store
+    setOfflineQueued(isQuizQueued(courseId, index));
+  }, [results, courseId, index]);
 
   const attempts = (results ?? []).filter((a) => a.quizIndex === index);
   const passed = attempts.some((a) => a.passed);
@@ -342,13 +352,19 @@ function QuizBlock({
     }
     setSubmitting(true);
     setError(null);
+    // Reuse the queued id when present so an online retry and a background
+    // flush can never record the same attempt twice.
+    const queued = getQueuedQuizSubmission(courseId, index);
+    const submissionId = queued?.id ?? newSubmissionId();
     try {
       const result = await submitQuiz({
         courseId,
         quizIndex: index,
         answers: answers.map((a) => a ?? 0),
         textAnswers,
+        submissionId,
       });
+      if (queued) dequeueSubmission(queued.id);
       setLastResult(result);
       setOfflineQueued(false);
     } catch (e) {
@@ -423,25 +439,27 @@ function QuizBlock({
               {question.open ? (
                 <Textarea
                   value={textAnswers[qi]}
-                  onChange={(e) =>
+                  onChange={(e) => {
                     setTextAnswers((prev) =>
                       prev.map((t, i) => (i === qi ? e.target.value : t)),
-                    )
-                  }
+                    );
+                    setLastResult(null);
+                    setError(null);
+                  }}
                   rows={3}
                   placeholder="Write your answer — an instructor will review it."
                   className="resize-y text-sm"
                 />
               ) : (
                 <RadioGroup
-                  value={
-                    answers[qi] != null ? String(answers[qi]) : undefined
-                  }
-                  onValueChange={(value) =>
+                  value={answers[qi] != null ? String(answers[qi]) : ""}
+                  onValueChange={(value) => {
                     setAnswers((prev) =>
                       prev.map((a, i) => (i === qi ? Number(value) : a)),
-                    )
-                  }
+                    );
+                    setLastResult(null);
+                    setError(null);
+                  }}
                   className="gap-1.5"
                 >
                   {question.options.map((option, oi) => (
@@ -508,7 +526,8 @@ function QuizBlock({
 
         {!isAuthenticated ? (
           <p className="text-xs text-muted-foreground">
-            <Link href={`/auth?returnTo=${window.location.pathname}`}
+            <Link
+              href={`/auth?returnTo=${encodeURIComponent(pathname)}`}
               className="text-term-green underline-offset-4 hover:underline"
             >
               Sign in
@@ -603,13 +622,12 @@ function BlockView({
 }
 
 export default function Course() {
-  const { t } = useTranslation();
+  const { t, locale } = useTranslation();
   const params = useParams<{ slug: string }>();
   const slug = params?.slug;
   const navigate = useRouter();
   const searchParams = useSearchParams() ?? new URLSearchParams();
-  const { user, isAuthenticated } = useAuth();
-  const { locale } = useTranslation();
+  const { isAuthenticated } = useAuth();
   const { dir } = useI18n();
   const contentLocale = locale === "en" ? null : locale; // null = read in English
 
@@ -637,8 +655,10 @@ export default function Course() {
   );
   const [savedOffline, setSavedOffline] = useState(false);
   // Loading (liveCourse undefined) must not resolve to null/404 — only fall
-  // through to the offline copy, then the demo-mode fallback.
-  const course = liveCourse ?? offlineCourse ?? fallbackCourse;
+  // through to the offline copy, then the demo-mode fallback. Use an explicit
+  // check because `??` would turn a live `null` (not found) into undefined.
+  const course =
+    liveCourse !== undefined ? liveCourse : (offlineCourse ?? fallbackCourse);
   const sessions = useQuery(
     api.bookings.listSessionsForCourse,
     course ? { courseId: course._id } : "skip",
@@ -757,15 +777,18 @@ export default function Course() {
   }, []);
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- reset local view state when the course changes
     setSavedOffline(slug ? isSavedOffline(slug) : false);
+    setOfflineCourse(null);
+    setSelectedSession(null);
+    setBookingError(null);
   }, [slug]);
 
   useEffect(() => {
     if (!slug || !isOffline || liveCourse !== undefined) return;
     const cached = getOfflineCourse(slug);
-    if (cached) {
-      setOfflineCourse(cached as Doc<"courses">);
-    }
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- fall back to cached course from local store
+    setOfflineCourse(cached ? (cached as Doc<"courses">) : null);
   }, [slug, isOffline, liveCourse]);
 
   const handleSaveOffline = () => {
@@ -802,7 +825,7 @@ export default function Course() {
           if (!entry.isIntersecting) continue;
           const el = entry.target as HTMLElement;
           const mi = Number(el.dataset.moduleIndex);
-          if (Number.isInteger(mi) && course) {
+          if (Number.isInteger(mi)) {
             void recordModule({ courseId: course._id, moduleIndex: mi }).catch(
               () => {},
             );
@@ -825,17 +848,20 @@ export default function Course() {
     );
     moduleRefs.current.forEach((el) => el && observer.observe(el));
     return () => observer.disconnect();
-  }, [
-    isAuthenticated,
-    course,
-    course?.modules?.length ?? (course ? 1 : 0),
-    recordModule,
-  ]);
+  }, [isAuthenticated, course, quizResults, recordModule]);
 
   // ?module=N (from the dashboard resume card) jumps straight to that module.
+  // Run once per course: scroll tracking also writes ?module=N, and that must
+  // not re-trigger scrolling while the student reads.
   const resumeModule = searchParams.get("module");
+  const resumedCourseRef = useRef<string | null>(null);
   useEffect(() => {
-    if (resumeModule === null || !course) return;
+    if (!course || resumedCourseRef.current === course._id) return;
+    // Wait for quiz results so passed modules unlock before we look for the
+    // target section.
+    if (isAuthenticated && quizResults === undefined) return;
+    resumedCourseRef.current = course._id;
+    if (resumeModule === null) return;
     const mi = Number(resumeModule);
     if (!Number.isInteger(mi)) return;
     const el = moduleRefs.current[mi];
@@ -845,10 +871,20 @@ export default function Course() {
         () => {},
       );
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [resumeModule, course]);
+  }, [resumeModule, course, isAuthenticated, quizResults, recordModule]);
 
-  const isAdmin = user?.role === "admin";
+  useEffect(() => {
+    if (
+      sessions !== undefined &&
+      selectedSession &&
+      !sessions.some((s) => s._id === selectedSession)
+    ) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- drop a selection that no longer exists in sessions
+      setSelectedSession(null);
+      setBookingError(null);
+    }
+  }, [sessions, selectedSession]);
+
   const progressEntry = course
     ? progress?.find((p) => p.courseId === course._id)
     : undefined;
@@ -859,10 +895,12 @@ export default function Course() {
   // translation for the student's locale is cached (or just generated),
   // module titles/content/quiz text are swapped in; structure and quiz
   // answer keys always come from the original English source.
+  // Legacy courses store one flat content list; fallback demo courses have
+  // neither modules nor content, so they must not fake an empty module.
   const modules =
     course && course.modules && course.modules.length > 0
       ? course.modules
-      : course
+      : course && course.content && course.content.length > 0
         ? [{ title: "Course content", content: course.content }]
         : [];
   const localizedModules = modules.map((m, mi) => {
@@ -1040,7 +1078,8 @@ export default function Course() {
     }
   };
 
-  const unavailable = course !== undefined && course !== null && !course.published && !isAdmin;
+  // Only admins receive a draft course from the API now.
+  const unavailable = Boolean(course && !course.published);
 
   return (
     <main className="min-h-screen bg-background text-foreground">
@@ -1064,7 +1103,7 @@ export default function Course() {
           </div>
         )}
 
-        {course === null && (liveCourse === null || fallbackCourse === null) && (
+        {course === null && (
           <div className="mt-6 border border-border bg-card px-6 py-12 text-center">
             <p className="text-sm">
               <span className="text-term-amber">cat:</span> courses/{slug}: No
@@ -1099,10 +1138,8 @@ export default function Course() {
                   {">"} draft
                 </span>
                 <p className="mt-1 text-foreground/85">
-                  This course is not yet published, so it cannot be booked.
-                  {isAdmin
-                    ? " You are viewing it as an administrator."
-                    : ""}
+                  This course is not yet published. Only administrators can
+                  view it, and it cannot be booked.
                 </p>
               </div>
             )}
@@ -1311,13 +1348,21 @@ export default function Course() {
                     </div>
                   )}
 
+                  {modules.length === 0 ? (
+                    <div className="mt-8 border border-dashed border-border bg-muted/30 px-4 py-8 text-center">
+                      <p className="text-sm font-semibold">
+                        Lesson content is not available in demo mode
+                      </p>
+                      <p className="mx-auto mt-2 max-w-md text-xs leading-5 text-muted-foreground">
+                        This preview shows catalog details only. Connect the
+                        Convex backend and run the seed to load this course's
+                        modules, videos, and quizzes.
+                      </p>
+                    </div>
+                  ) : (
                   <div className="mt-8 space-y-6">
-                    {/* REVIEW MODE: module locking is temporarily disabled so
-                    every module's content can be inspected. To restore
-                    sequential unlocking, change this to `moduleUnlocked(mi) ?`
-                    again (git history has the locked/else branch). */}
                     {localizedModules.map((m, mi) =>
-                      true ? (
+                      moduleUnlocked(mi) ? (
                         <section
                           key={mi}
                           ref={(el) => {
@@ -1431,6 +1476,7 @@ export default function Course() {
                       ),
                     )}
                   </div>
+                  )}
 
                   <div className="mt-8">
                     <AssistantToggle

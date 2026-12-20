@@ -3,7 +3,7 @@ import { useTranslation } from "@/lib/i18n/provider";
 import Link from "next/link";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { Calendar, Clock, Users, Video, ExternalLink } from "lucide-react";
 
 export default function LiveSessions() {
@@ -11,10 +11,11 @@ export default function LiveSessions() {
   const sessions = useQuery(api.liveSessions.list, {});
   const rsvp = useMutation(api.liveSessions.rsvp);
   const [filter, setFilter] = useState<"all" | "upcoming" | "past">("all");
+  const now = useMemo(() => Date.now(), [sessions, filter]);
 
   const filtered = sessions?.filter((s) => {
-    if (filter === "upcoming") return s.startsAt > Date.now();
-    if (filter === "past") return s.startsAt < Date.now();
+    if (filter === "upcoming") return s.startsAt > now;
+    if (filter === "past") return s.startsAt < now;
     return true;
   });
 
@@ -94,7 +95,7 @@ export default function LiveSessions() {
                     )}
                   </div>
                   <div className="flex flex-col gap-2 ml-4">
-                    {session.startsAt > Date.now() && session.meetingUrl && (
+                    {session.startsAt > now && session.meetingUrl && (
                       <a
                         href={session.meetingUrl}
                         target="_blank"

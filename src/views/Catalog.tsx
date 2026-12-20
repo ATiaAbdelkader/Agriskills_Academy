@@ -40,6 +40,7 @@ export default function Catalog() {
   const [offlineCourses, setOfflineCourses] = useState<OfflineCourse[]>([]);
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time localStorage read after mount (hydration-safe)
     setOfflineCourses(listOfflineCourses());
   }, []);
 

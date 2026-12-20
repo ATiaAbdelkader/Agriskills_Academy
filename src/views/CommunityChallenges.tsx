@@ -1,4 +1,5 @@
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
+import { useMemo } from "react";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
 import { Trophy, Users, Clock, Target, Flame, ChevronRight } from "lucide-react";
@@ -13,6 +14,7 @@ export default function CommunityChallenges() {
   const leaderboard = useQuery(api.gamification.leaderboard);
   const joinChallenge = useMutation(api.challenges.join);
   const claimReward = useMutation(api.challenges.claimReward);
+  const now = useMemo(() => Date.now(), [challenges]);
 
   const handleJoin = async (challengeId: string) => {
     if (!userId) return;
@@ -75,7 +77,7 @@ export default function CommunityChallenges() {
                 const progress = myPart ? (myPart.progress / challenge.targetValue) * 100 : 0;
                 const isComplete = myPart?.completed || false;
                 const isClaimed = myPart?.claimed || false;
-                const daysLeft = Math.max(0, Math.ceil((challenge.endDate - Date.now()) / (24 * 60 * 60 * 1000)));
+                const daysLeft = Math.max(0, Math.ceil((challenge.endDate - now) / (24 * 60 * 60 * 1000)));
 
                 return (
                   <div key={challenge._id} className={`border bg-card p-4 ${isComplete ? "border-term-green" : "border-border"}`}>

@@ -202,14 +202,22 @@ export function queuedSubmissionCount(): number {
   return readQueue().length;
 }
 
-/** Whether a specific quiz has a submission waiting to sync. */
-export function isQuizQueued(courseId: string, quizIndex: number): boolean {
-  return readQueue().some(
-    (item) =>
+/** Return the pending offline submission for one quiz, if any. */
+export function getQueuedQuizSubmission(
+  courseId: string,
+  quizIndex: number,
+): QueuedQuizSubmission | undefined {
+  return readQueue().find(
+    (item): item is QueuedQuizSubmission =>
       item.kind === "quiz" &&
       item.courseId === courseId &&
       item.quizIndex === quizIndex,
   );
+}
+
+/** Whether a specific quiz has a submission waiting to sync. */
+export function isQuizQueued(courseId: string, quizIndex: number): boolean {
+  return getQueuedQuizSubmission(courseId, quizIndex) !== undefined;
 }
 
 /** Remove one queued submission after a successful flush. */

@@ -28,7 +28,7 @@ export default function FieldJournal() {
   const [isCreating, setIsCreating] = useState(false);
   const [editingId, setEditingId] = useState<string | null>(null);
   const [offlineQueuedCount, setOfflineQueuedCount] = useState(0);
-  const [form, setForm] = useState({
+  const [form, setForm] = useState(() => ({
     title: "",
     location: "",
     date: Date.now(),
@@ -40,7 +40,7 @@ export default function FieldJournal() {
     cropStage: "",
     weather: "",
     actions: [] as string[],
-  });
+  }));
   const [newAction, setNewAction] = useState("");
 
   const resetForm = () => {

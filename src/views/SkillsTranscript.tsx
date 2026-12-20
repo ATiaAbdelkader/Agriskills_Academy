@@ -1,4 +1,5 @@
 import { useQuery } from "@/lib/convex-react-safe";
+import { useMemo } from "react";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
 import { Award, TrendingUp, Clock, Target, BookOpen, Zap } from "lucide-react";
@@ -22,10 +23,11 @@ export default function SkillsTranscript() {
   const avgScore = myAttempts?.summary?.overallAvgScore ?? 0;
 
   // Learning velocity
+  const now = useMemo(() => Date.now(), [matrix]);
   const firstAttempt = matrix && matrix.length > 0
     ? Math.min(...matrix.map((m) => m.lastPracticedAt))
-    : Date.now();
-  const daysActive = Math.max(1, Math.floor((Date.now() - firstAttempt) / 86400000));
+    : now;
+  const daysActive = Math.max(1, Math.floor((now - firstAttempt) / 86400000));
   const skillsPerDay = totalSkills > 0 ? (totalSkills / daysActive).toFixed(1) : "0";
   const predictedCompletion = coursesStarted > coursesCompleted
     ? `${Math.ceil(((coursesStarted - coursesCompleted) / Math.max(1, coursesCompleted)) * daysActive)} days`

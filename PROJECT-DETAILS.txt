@@ -3,7 +3,7 @@
 ================================================================================
 
 Project Name:    AgriSkills Academy
-Version:         0.2.2
+Version:         0.2.1
 Description:     Agriculture training platform for students — courses,
                  certificates, quizzes, live sessions, and AI-powered learning.
 
@@ -11,43 +11,55 @@ Description:     Agriculture training platform for students — courses,
                           TECH STACK
 ================================================================================
 
-Frontend:        React 19 + TypeScript + Vite
+Frontend:        Next.js 16 (App Router) + React 19 + TypeScript
 Styling:         Tailwind CSS 4 + shadcn/ui components
 Backend/DB:      Convex (serverless backend + database)
-Auth:            Convex Auth (email OTP + anonymous guest)
+Auth:            Convex Auth (email + password, and anonymous guest)
 Animations:      Framer Motion
 Icons:           Lucide React
-Routing:         React Router
+Routing:         Next.js App Router (folders in src/app/)
 State:           Convex reactive queries + React hooks
 Build:           Bun (package manager + runtime)
-Hosting:         Freebuff WebContainer
+Hosting:         Next.js server (standalone output) or Vercel
+
+Pages live in src/app/<route>/page.tsx and page.client.tsx. The page
+components live in src/views/. API routes live in src/app/api/.
 
 ================================================================================
                           DESIGN THEME
 ================================================================================
 
-Theme:           Light Terminal + Agricultural Earthy Palette
-Inspiration:     Norrig Farm HTML Template (earthy, nature-inspired)
-Typography:      Monospace (system mono font stack)
-Color Palette:
-  - Background:  Warm parchment off-white
-  - Primary:     Rich agricultural green
-  - Accents:     Leaf green, amber status indicators
-  - Borders:     Soft soil-toned borders
-  - Text:        Deep forest ink
+Theme:           Modern Light + Dark agricultural palette
+File:            src/app/globals.css (oklch color format)
+Typography:      Inter (loaded with next/font in src/app/layout.tsx);
+                 monospace is used inside terminal-style components
+Color Palette (light mode):
+  - Background:  oklch(0.985 0.002 120) — near-white warm paper
+  - Foreground:  oklch(0.18 0.02 155) — deep forest ink
+  - Primary:     oklch(0.42 0.14 155) — rich agricultural green
+  - Amber:       oklch(0.72 0.14 75) — warnings and status
+  - Borders:     oklch(0.91 0.01 140) — soft green-tinted grey
+Dark mode:       .dark class (next-themes, default light, system allowed)
 
-Brand Mark:      Leaf icon on green background
+Brand Mark:      Leaf icon on green background (src/components/AppHeader.tsx)
 
-Key CSS Tokens:
-  --term-green:  Agricultural green
-  --term-amber:  Warm amber for warnings/status
-  --term-soil:   Earth brown tones
-  --term-leaf:   Vibrant leaf green
-  --term-earth:  Soil/earth tones
-  --term-cream:  Warm off-white
+Key CSS Tokens (defined for :root and .dark):
+  --agri-green, --agri-green-light   Agricultural green accents
+  --agri-amber, --agri-amber-light   Warm amber accents
+  --agri-earth                       Soil brown
+  --agri-leaf                        Leaf green
+  --agri-cream                       Warm cream
+  --agri-sky                         Sky blue
+  --term-green, --term-amber         Terminal-style accents (used across
+                                     many views and components)
+
+Utility classes: .bg-hero-gradient, .bg-section-alt, .card-hover,
+.glass-card, .glass-header, .animate-grow-in, .animate-fade-up,
+.stagger-children, .text-gradient-green, .text-gradient-amber,
+.glow-green, .glow-pulse, .shimmer, .noise-bg, RTL helpers.
 
 ================================================================================
-                          COURSES (85)
+                          COURSES (90)
 ================================================================================
 
 CORE AGRICULTURE COURSES:
@@ -83,7 +95,7 @@ AI IN AGRICULTURE (10 COURSES):
   24. Natural Language Processing for Agri-Data
 
 ADDITIONAL COURSES:
-  Courses 25-66 cover expanded agriculture topics including:
+  Courses 25-90 cover expanded agriculture topics including:
   - Livestock management
   - Agricultural economics
   - Sustainable practices
@@ -200,12 +212,15 @@ OTHER:
   ✓ Waitlist management
 
 TESTING:
-  ✓ Vitest unit suite: 15 files / 139 tests, `bun run test` (vitest run)
-  ✓ CI (GitHub Actions, .github/workflows/ci.yml): bun install
-    --frozen-lockfile + `bun tsc -b --noEmit` + `bun run test` on push/PR
-  ✓ Test timeout hardened: the Convex security suite loads 100+ modules per
-    worker and occasionally crossed vitest's default 5s under full parallel
-    load (flake ~1-in-5 runs); vitest.config.ts now sets 30s ceilings
+  ✓ Vitest suite: 18 test files / 184 tests, `bun run test` (vitest run)
+  ✓ CI (GitHub Actions, .github/workflows/ci.yml): Bun pinned to 1.3.14;
+    `test` job runs bun install --frozen-lockfile + `bun tsc -b --noEmit` +
+    `bun run test`; `build` job runs bun install --frozen-lockfile +
+    `bun run build` (ubuntu-latest, 15 min timeout, telemetry off) on
+    push to main and pull requests
+  ✓ Test timeout hardened: vitest.config.ts caps workers at 4 and sets 30s
+    ceilings; the Convex security suite loads only the modules it calls and
+    stubs the 81 seed-only course-content files (~3.6 MB)
   ✓ Pure-lib contracts (src/lib/*.test.ts): course↔download mapping,
     7-locale i18n key parity, fallback catalog integrity, certificate
     expiry math, RFC 5545 .ics output, CSV quoting, competency scoring +
@@ -227,7 +242,7 @@ CREDENTIALS (Open Badges 3.0 + share cards):
   ✓ GET /api/issuer              — issuer Profile (application/ld+json)
   ✓ GET /api/assertions/[code]   — canonical fetchable JSON-LD assertion
   ✓ GET /api/og?code=AGS-XXXX-YYYY — 1200×630 terminal-themed share card
-    (ImageResponse); advertised via og:image on the public /verify page so
+    (src/app/api/og/route.tsx, ImageResponse); advertised via og:image on the public /verify page so
     LinkedIn/X/WhatsApp render a branded preview when a certificate link
     is shared
   ✓    UI: Certificates gallery + certificate detail now offer "export
@@ -263,69 +278,91 @@ CATALOG (90 courses):
 ================================================================================
 
 src/
-├── main.tsx                    # App entry, routing, providers
-├── index.css                   # Theme tokens, Tailwind config
-├── pages/
-│   ├── Landing.tsx             # Public landing page (redesigned)
-│   ├── Auth.tsx                # Sign in / sign up (redesigned)
-│   ├── Dashboard.tsx           # Student dashboard (redesigned)
-│   ├── Catalog.tsx             # Course catalog (redesigned)
-│   ├── Course.tsx              # Course detail + lessons
-│   ├── Certificates.tsx        # Certificate list (redesigned)
-│   ├── Certificate.tsx         # Single certificate view
-│   ├── CertificateDemo.tsx     # Demo certificate preview
-│   ├── Admin.tsx               # Admin console
-│   ├── Analytics.tsx           # Learning analytics
-│   ├── Settings.tsx            # User settings
-│   ├── NotFound.tsx            # 404 page (redesigned)
-│   └── ... (50+ more pages)
+├── app/                        # Next.js App Router (71 page routes)
+│   ├── layout.tsx              # Root layout, next-themes provider, providers
+│   ├── globals.css             # Theme tokens, Tailwind import, utilities
+│   ├── page.tsx                # Landing route wrapper
+│   ├── page.client.tsx         # Landing UI
+│   ├── api/                    # API routes
+│   │   ├── issuer/route.ts     # Open Badges issuer profile
+│   │   ├── assertions/[code]/route.ts  # Open Badges assertion
+│   │   └── og/route.tsx        # 1200×630 share card (ImageResponse)
+│   ├── auth/page.tsx           # Sign in / sign up
+│   ├── dashboard/page.tsx      # Student dashboard (RequireAuth)
+│   ├── courses/page.tsx        # Course catalog
+│   ├── courses/[slug]/page.tsx # Course detail + lessons
+│   ├── certificates/page.tsx   # Certificate list
+│   ├── certificate/[courseId]/page.tsx
+│   ├── admin/page.tsx          # Admin console
+│   ├── downloads/page.tsx      # Printable toolkit
+│   ├── <route>/page.tsx        # One folder per route (70+ routes)
+│   └── <route>/page.client.tsx # Client component for that route
+├── views/                      # Page view components (67 files)
+│   ├── Landing.tsx
+│   ├── Auth.tsx
+│   ├── Dashboard.tsx
+│   ├── Catalog.tsx
+│   ├── Course.tsx
+│   └── ... (Admin, Analytics, FarmSimulator, CropDoctor, ...)
 ├── components/
-│   ├── AppHeader.tsx           # Global nav header (redesigned)
+│   ├── AppHeader.tsx           # Global nav header
 │   ├── AiAssistant.tsx         # AI chatbot widget
-│   ├── RequireAuth.tsx         # Auth guard wrapper
+│   ├── RequireAuth.tsx         # Auth guard (temporary auto-guest review mode)
 │   ├── ThemeToggle.tsx         # Dark/light mode toggle
+│   ├── ConvexClientProvider.tsx
 │   └── ui/                     # shadcn/ui component library
-├── convex/
+├── convex/                     # Convex backend (~65 feature modules + 90 course files)
 │   ├── schema.ts               # Database schema
 │   ├── courses.ts              # Course CRUD + seeding
-│   ├── auth.ts                 # Authentication config
+│   ├── auth.ts                 # Authentication providers
 │   ├── bookings.ts             # Session booking logic
 │   ├── certificates.ts         # Certificate generation
 │   ├── quizzes.ts              # Quiz submission & grading
 │   ├── progress.ts             # Learning progress tracking
 │   ├── gamification.ts         # Points, badges, leaderboard
 │   ├── ai.ts                   # AI features
-│   └── ... (50+ more modules)
+│   ├── extra_course_1..90.ts   # Course content files
+│   └── ...
 ├── hooks/
 │   ├── use-auth.ts             # Auth hook
-│   └── use-catalog.ts          # Course catalog hook
+│   ├── use-catalog.ts          # Course catalog hook
+│   ├── use-mobile.ts
+│   └── use-toast.ts
 └── lib/
     ├── badges.ts               # Badge definitions
     ├── course-downloads.ts     # Course ↔ download mapping
     ├── format.ts               # Formatting utilities
     ├── ics.ts                  # Calendar export
     ├── offline.ts              # Offline storage
-    └── utils.ts                # General utilities
-    └── *.test.ts               # Vitest suites (13) beside their modules
+    ├── i18n/                   # Translations (7 languages)
+    ├── utils.ts                # General utilities
+    └── *.test.ts               # Vitest suites beside their modules
 
+tests/convex.security.test.ts  # Convex backend security suite (convex-test)
 vitest.config.ts               # Unit test config (@/ alias, node env)
+convex.json                    # Convex functions folder: src/convex/
 src/convex/scheduled.ts        # Crons: content re-seed every 12h + reminders
 
 ================================================================================
-                          REDESIGN CHANGES (v0.2.1)
+                          THEME FILES
 ================================================================================
 
-Files modified for the new agricultural theme:
+  src/app/globals.css
+    - Tailwind CSS 4 import and shadcn theme variables (oklch)
+    - Light theme on :root, dark theme on .dark
+    - Agriculture accent tokens: agri-green, agri-green-light,
+      agri-amber, agri-amber-light, agri-earth, agri-leaf, agri-cream,
+      agri-sky
+    - Terminal accent tokens: term-green, term-amber
+    - Utilities: .bg-hero-gradient, .bg-section-alt, .card-hover,
+      .glass-card, .glass-header, .animate-grow-in, .animate-fade-up,
+      .stagger-children, .text-gradient-green, .text-gradient-amber,
+      .glow-green, .glow-pulse, .shimmer, RTL helpers
 
-  src/index.css
-    - Earthy agricultural color palette
-    - New tokens: term-soil, term-leaf, term-earth, term-cream
-    - .bg-leaf-pattern botanical backdrop
-    - .bg-soil-gradient warm soil gradient
-    - .animate-grow-in animation
-    - Stagger animation classes
+  src/app/layout.tsx
+    - Inter font, theme provider (next-themes), metadata
 
-  src/pages/Landing.tsx
+  src/views/Landing.tsx
     - Leaf icon brand mark
     - "Grow your skills from the ground up" headline
     - Features section with 6 cards
@@ -336,32 +373,19 @@ Files modified for the new agricultural theme:
     - Full footer with links
 
   src/components/AppHeader.tsx
-    - Leaf icon brand (green square → leaf on green bg)
-    - Removed version tag
+    - Leaf icon brand (leaf on green background)
 
-  src/pages/Auth.tsx
-    - Leaf pattern backdrop
-    - Leaf branding
-    - Updated copy for students
+  src/views/Auth.tsx
+    - Leaf branding and copy for students
 
-  src/pages/Dashboard.tsx
-    - Sprout icon in header
-    - Renamed to "Dashboard"
-    - Updated description
-
-  src/pages/Catalog.tsx
-    - Sprout icon in header
-    - Updated description
-
-  src/pages/Course.tsx
-    - Added Leaf icon import
-
-  src/pages/Certificates.tsx
+  src/views/Dashboard.tsx, Catalog.tsx, Certificates.tsx
     - Sprout icon in header
 
-  src/pages/NotFound.tsx
+  src/views/Course.tsx
     - Leaf icon
-    - "Browse catalog" CTA
+
+  src/views/NotFound.tsx
+    - Leaf icon, "Browse catalog" CTA
 
 ================================================================================
                           WHAT'S NEW (v0.2.2)
@@ -376,12 +400,12 @@ PRINTABLE TOOLKIT (downloads):
     in the actual course content (soils, livestock, aquaculture, dairy,
     mushrooms, drones, precision ag, AI, business, records, food safety)
   - Course pages show a "// printable toolkit" card linking the mapped
-    checklists for that course (25 of 85 courses)
+    checklists for that course (25 of 90 courses)
   - Download pages link back to their paired course ("pairs with ...")
   - Competency passport shows self-assessment chips on expanded courses
 
 CONTENT:
-  - All 85 courses: objectives, lessons, quizzes (4+ questions), note
+  - All 90 courses: objectives, lessons, quizzes (4+ questions), note
     callouts, and "Go deeper" resource panels with verified links
   - AI assistant grounded in the module being read (objectives, lesson
     text, tables, quiz questions without answer keys)
@@ -397,34 +421,42 @@ I18N:
 PREREQUISITES:
   - Bun: curl -fsSL https://bun.sh/install | bash
   - Git: https://git-scm.com
-  - Node.js 18+
+  - Node.js 20.9+ (Next.js 16 requirement)
 
 LOCAL SETUP:
   1. git clone <repo-url>
   2. cd agriskills-academy
   3. bun install
-  4. Copy .env.local from Freebuff developer setup
-  5. Place in project root as .env
-  6. bun convex dev          (terminal 1 — backend)
-  7. bun dev                 (terminal 2 — frontend)
-  8. Open http://localhost:3000
+  4. Copy .env.example to .env and fill in the values
+  5. bunx convex dev         (terminal 1 — backend)
+  6. bun run dev             (terminal 2 — frontend)
+  7. Open http://localhost:3000
 
-ENVIRONMENT VARIABLES:
-  VITE_CONVEX_URL=<your-convex-deployment-url>
+SCRIPTS:
+  bun run dev      next dev
+  bun run build    next build (standalone output outside Vercel)
+  bun run start    node server from .next/standalone
+  bun run lint     eslint .
+  bun run test     vitest run
+
+ENVIRONMENT VARIABLES (see .env.example):
+  NEXT_PUBLIC_CONVEX_URL=<your-convex-deployment-url>
+  CONVEX_DEPLOYMENT=<deployment name>
+  CONVEX_SITE_URL=http://localhost:3000 (for auth)
 
 CONVEX:
   - Database: Convex serverless
-  - Auth: Email OTP + Anonymous
-  - Backend runs in Convex cloud
+  - Auth: Email + password, and Anonymous guest
+  - Backend runs in Convex cloud (functions folder: src/convex/)
   - Schema: src/convex/schema.ts
 
 ================================================================================
                           DEPLOYMENT
 ================================================================================
 
-Frontend:  Freebuff WebContainer (automatic)
-Backend:   Convex Cloud (automatic)
-Payments:  Stripe (hosted checkout)
+Frontend:  Next.js server (standalone output) or Vercel
+Backend:   Convex Cloud
+Payments:  Stripe (hosted checkout, src/convex/stripeWebhook.ts)
 Email:     Via Convex actions (configurable)
 
 ================================================================================

@@ -10,11 +10,8 @@ import { describe, expect, it } from "vitest";
 import { fallbackCatalog } from "./seed-catalog";
 
 describe("fallbackCatalog", () => {
-  it("ships a substantial fallback matching the last extraction (66 courses)", () => {
-    // The extractor last ran when the catalog held 66 courses; the Convex
-    // seed has since grown. Update this bound when re-running extraction.
-    expect(fallbackCatalog.length).toBeGreaterThanOrEqual(60);
-    expect(fallbackCatalog.length).toBeLessThanOrEqual(90);
+  it("matches the live seed catalog (90 courses)", () => {
+    expect(fallbackCatalog).toHaveLength(90);
   });
 
   it("has globally unique slugs", () => {
@@ -93,16 +90,9 @@ describe("fallbackCatalog", () => {
   });
 
   it("includes the farmer-cooperative and agroecology flagship courses", () => {
-    const slugs = new Set(fallbackCatalog.map((c) => c.slug));
-    // Note: these are recent additions to the Convex seed; this assertion
-    // only enforces them once the fallback extraction includes them.
-    const flagged = ["farmer-cooperatives-producer-organizations", "agroecology-permaculture-design"]
-      .filter((slug) => slugs.has(slug));
-    // If present they must carry the correct canonical category.
     const coop = fallbackCatalog.find((c) => c.slug === "farmer-cooperatives-producer-organizations");
     const agro = fallbackCatalog.find((c) => c.slug === "agroecology-permaculture-design");
-    if (coop) expect(coop.category).toBe("Agribusiness & Management");
-    if (agro) expect(agro.category).toBe("Sustainable Agriculture");
-    expect(flagged.length).toBeGreaterThanOrEqual(0);
+    expect(coop?.category).toBe("Agribusiness & Management");
+    expect(agro?.category).toBe("Sustainable Agriculture");
   });
 });

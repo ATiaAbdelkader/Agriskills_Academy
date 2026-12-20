@@ -1,11 +1,12 @@
 ## Overview
 
+AgriSkills Academy is an agriculture training platform for students. It has courses, quizzes, certificates, live sessions, gamification, a farm simulator, AI tools and an admin console.
+
 This project uses the following tech stack:
-- Vite
-- Typescript
-- React Router v7 (all imports from `react-router` instead of `react-router-dom`)
+- Next.js 16 (App Router)
+- TypeScript
 - React 19 (for frontend components)
-- Tailwind v4 (for styling)
+- Tailwind CSS 4 (for styling)
 - Shadcn UI (for UI components library)
 - Lucide Icons (for icons)
 - Convex (for backend & database)
@@ -13,17 +14,38 @@ This project uses the following tech stack:
 - Framer Motion (for animations)
 - Three js (for 3d models)
 
-All relevant files live in the 'src' directory.
+All relevant files live in the `src` directory.
 
 Use bun for the package manager.
 
 ## Setup
 
-This project is set up already and running on a cloud environment, as well as a convex development in the sandbox.
+```bash
+bun install
+bunx convex dev   # terminal 1: backend
+bun run dev       # terminal 2: frontend on http://localhost:3000
+```
+
+Other scripts:
+- `bun run build` — production build (Next.js)
+- `bun run start` — start the standalone production server
+- `bun run lint` — ESLint
+- `bun run test` — Vitest unit and backend tests
+
+The Convex functions live in `src/convex/` (set in `convex.json`).
+
+## CI
+
+GitHub Actions runs `.github/workflows/ci.yml` on push to `main` and on pull requests. Both jobs pin Bun to `1.3.14` and run `bun install --frozen-lockfile`.
+- `test` job: runs the typecheck (`bun tsc -b --noEmit`) and `bun run test`.
+- `build` job: runs `bun run build` on `ubuntu-latest` with a 15 minute timeout and telemetry off.
 
 ## Environment Variables
 
-The project is set up with project specific CONVEX_DEPLOYMENT and VITE_CONVEX_URL environment variables on the client side.
+The project uses these variables (see `.env.example`):
+- `NEXT_PUBLIC_CONVEX_URL` — the Convex deployment URL on the client side
+- `CONVEX_DEPLOYMENT` — the deployment used by `convex dev`
+- `CONVEX_SITE_URL` — the site URL for auth
 
 The convex server has a separate set of environment variables that are accessible by the convex backend.
 
@@ -36,11 +58,11 @@ You must follow these conventions when using authentication.
 
 ## Auth is already set up.
 
-All convex authentication functions are already set up. The auth currently uses email OTP and anonymous users, but can support more.
+All convex authentication functions are already set up. The auth currently uses email + password and anonymous (guest) users, but can support more.
 
-The email OTP configuration is defined in `src/convex/auth/emailOtp.ts`. DO NOT MODIFY THIS FILE.
+The auth providers are defined in `src/convex/auth.ts`.
 
-Also, DO NOT MODIFY THESE AUTH FILES: `src/convex/auth.config.ts` and `src/convex/auth.ts`.
+DO NOT MODIFY THESE AUTH FILES: `src/convex/auth.config.ts` and `src/convex/auth.ts`.
 
 ## Using Convex Auth on the backend
 
@@ -59,15 +81,17 @@ const { isLoading, isAuthenticated, user, signIn, signOut } = useAuth();
 
 ## Protected Routes
 
-The starter `/dashboard` route is protected with `RequireAuth`, which sends
-signed-out users to `/auth?returnTo=<current route>`. Extend that page for the
-product's authenticated experience, and reuse `RequireAuth` when adding another
-protected route.
+The `/dashboard` route is protected with `RequireAuth`, which sends
+signed-out users to `/auth?returnTo=<current route>`. (Review mode note: in
+`src/components/RequireAuth.tsx`, a temporary auto-guest effect signs visitors
+in as guests so content can be reviewed without an account. Remove it to
+restore the plain redirect.)
+Extend that page for the product's authenticated experience, and reuse
+`RequireAuth` when adding another protected route.
 
 ## Auth Page
 
-The auth page is defined in `src/pages/Auth.tsx`. Send sign-in and sign-up actions
-to `/auth`.
+The auth page is defined in `src/app/auth/` (view in `src/views/Auth.tsx`). Send sign-in and sign-up actions to `/auth`.
 
 ## Authorization
 
@@ -79,10 +103,10 @@ You should also be protecting queries, mutations, and actions at the base level,
 
 ## Adding a redirect after auth
 
-The `/auth` route in `src/main.tsx` redirects to `/dashboard` by default. If the
-product's main authenticated route is different, update `redirectAfterAuth` to
-that route. A validated same-origin `returnTo` query parameter takes priority so
-users can resume the protected page they originally requested. Never leave an
+The `/auth` page redirects to `/dashboard` by default. If the product's main
+authenticated route is different, update that redirect to that route. A
+validated same-origin `returnTo` query parameter takes priority so users can
+resume the protected page they originally requested. Never leave an
 authenticated product redirecting back to the public landing page.
 
 ## Complete authenticated products
@@ -94,27 +118,36 @@ that signing in reaches it.
 
 # Frontend Conventions
 
-You will be using the Vite frontend with React 19, Tailwind v4, and Shadcn UI.
+You will be using Next.js (App Router) with React 19, Tailwind CSS 4, and Shadcn UI.
 
-Generally, pages should be in the `src/pages` folder, and components should be in the `src/components` folder.
-
-Shadcn primitives are located in the `src/components/ui` folder and should be used by default.
+- Routes live in `src/app/<route>/page.tsx`. Each route is a thin server wrapper:
+  ```tsx
+  export const dynamic = "force-dynamic";
+  import ClientPage from "./page.client";
+  export default function PageWrapper() {
+    return <ClientPage />;
+  }
+  ```
+  The UI lives in the sibling `page.client.tsx` (`"use client"`), which often
+  renders a component from `src/views/`.
+- Most page components are in `src/views/` (for example `Landing.tsx`, `Catalog.tsx`, `Dashboard.tsx`, `Auth.tsx`).
+- Components are in `src/components/`.
+- Shadcn primitives are located in the `src/components/ui` folder and should be used by default.
+- API routes are in `src/app/api/<name>/route.ts` (Open Badges issuer and assertions).
 
 ## Page routing
 
-Your page component should go under the `src/pages` folder.
-
-When adding a page, update the react router configuration in `src/main.tsx` to include the new route you just added.
+Add a new page as a folder in `src/app/` with `page.tsx` and `page.client.tsx`. Dynamic segments use brackets, for example `src/app/courses/[slug]/page.tsx`. The route folder name is the URL path. Use `next/link` and `next/navigation` (`useRouter`, `usePathname`, `useSearchParams`) for navigation.
 
 ## Shad CN conventions
 
-Follow these conventions when using Shad CN components, which you should use by default.
+Follow these conventions for Shad CN components, which you should use by default.
 - Remember to use "cursor-pointer" to make the element clickable
 - For title text, use the "tracking-tight font-bold" class to make the text more readable
 - Always make apps MOBILE RESPONSIVE. This is important
 - AVOID NESTED CARDS. Try and not to nest cards, borders, components, etc. Nested cards add clutter and make the app look messy.
 - AVOID SHADOWS. Avoid adding any shadows to components. stick with a thin border without the shadow.
-- Avoid skeletons; instead, use the loader2 component to show a spinning loading state when loading data.
+- Avoid skeletons; instead, use the loader2 component to show a spinning loading state when loading data
 
 
 ## Landing Pages
@@ -142,7 +175,6 @@ You must add animations to components using Framer Motion. It is already install
 
 To use it, import the `motion` component from `framer-motion` and use it to wrap the component you want to animate.
 
-
 ### Other Items to animate
 - Fade in and Fade Out
 - Slide in and Slide Out animations
@@ -158,7 +190,7 @@ Your app comes with three js by default. You can use it to create 3D graphics fo
 
 ## Colors
 
-You can override colors in: `src/index.css`
+You can override colors in: `src/app/globals.css`
 
 This uses the oklch color format for tailwind v4.
 
@@ -166,11 +198,11 @@ Always use these color variable names.
 
 Make sure all ui components are set up to be mobile responsive and compatible with both light and dark mode.
 
-Set theme using `dark` or `light` variables at the parent className.
+Set theme using `dark` or `light` variables at the parent className (the root layout uses `next-themes`).
 
 ## Styling and Theming
 
-When changing the theme, always change the underlying theme of the shad cn components app-wide under `src/components/ui` and the colors in the index.css file.
+When changing the theme, always change the underlying theme of the shad cn components app-wide under `src/components/ui` and the colors in the `globals.css` file.
 
 Avoid hardcoding in colors unless necessary for a use case, and properly implement themes through the underlying shad cn ui components.
 
@@ -214,7 +246,7 @@ Remember to import { toast } from "sonner". Usage: `toast("Event has been create
 
 Always ensure your larger dialogs have a scroll in its content to ensure that its content fits the screen size. Make sure that the content is not cut off from the screen.
 
-Ideally, instead of using a new page, use a Dialog instead. 
+Ideally, instead of using a new page, use a Dialog instead.
 
 # Using the Convex backend
 
@@ -270,3 +302,20 @@ When using convex, make sure:
 - This includes importing generated files like `@/convex/_generated/server`, `@/convex/_generated/api`
 - Remember to import functions like useQuery, useMutation, useAction, etc. from `convex/react`
 - NEVER have return type validators.
+
+# Project structure
+
+```
+src/
+├── app/              # Next.js App Router routes (page.tsx + page.client.tsx)
+│   ├── api/          # API routes (issuer, assertions)
+│   ├── layout.tsx    # Root layout, theme provider, providers
+│   ├── globals.css   # Theme tokens, Tailwind config
+│   └── <route>/      # One folder per URL path (courses/[slug], dashboard, admin, ...)
+├── views/            # Page view components used by app pages
+├── components/       # Shared components (AppHeader, RequireAuth, ui/ primitives)
+├── convex/           # Convex backend: schema, courses, quizzes, certificates, ...
+├── hooks/            # use-auth, use-catalog
+└── lib/              # Pure helpers and *.test.ts unit tests
+tests/                # Convex backend security tests (convex-test)
+```

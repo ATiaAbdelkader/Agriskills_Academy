@@ -45,3 +45,19 @@ server.log
 # IDE
 .vscode/
 .idea/
+
+# build/type caches
+*.tsbuildinfo
+.next-profiles/
+
+# install/dev logs
+install*.log
+agriskills-dev*.log
+server-run.log
+
+# env backups
+.env*.local*
+
+# tooling dirs
+.freebuff/
+.install-work/

@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useQuery } from "@/lib/convex-react-safe";
 import { Award, BadgeCheck, FileJson, Loader2, Search, XCircle } from "lucide-react";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 
 export default function Verify() {
   const searchParams = useSearchParams() ?? new URLSearchParams();
@@ -33,7 +33,10 @@ export default function Verify() {
     accreditation: org?.accreditation,
     partnerships: org?.partnerships,
   };
-  const expired = result?.valid ? result.expiresAt <= Date.now() : false;
+  const expired = useMemo(
+    () => (result?.valid ? result.expiresAt <= Date.now() : false),
+    [result],
+  );
 
   const handleSubmit = (event: React.FormEvent) => {
     event.preventDefault();
@@ -171,7 +174,6 @@ export default function Verify() {
               </p>
               <div className="mt-1.5 flex items-start gap-3">
                 {orgProfile.logoUrl ? (
-                  // eslint-disable-next-line @next/next/no-img-element
                   <img
                     src={orgProfile.logoUrl}
                     alt=""

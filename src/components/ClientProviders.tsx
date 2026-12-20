@@ -1,6 +1,5 @@
 "use client";
 
-import { BackendStatusBanner } from "@/components/BackendStatusBanner";
 import { ConvexClientProvider } from "@/components/ConvexClientProvider";
 import { OfflineSyncProvider } from "@/components/OfflineSyncProvider";
 import { PrerenderSafe } from "@/components/PrerenderSafe";
@@ -15,7 +14,6 @@ export default function ClientProviders({ children }: { children: ReactNode }) {
         <I18nProvider>
           <OfflineSyncProvider>
             {children}
-            <BackendStatusBanner />
             <Toaster />
           </OfflineSyncProvider>
         </I18nProvider>

@@ -4,7 +4,6 @@
  * This is NOT used at runtime — it's only aliased during Next.js build
  * to prevent build failures when pages are rendered in isolation.
  */
-import { useContext, useEffect, useRef, useState, useCallback } from "react";
 
 // Re-export everything from the real convex/react for runtime use
 export * from "@/lib/convex-react-safe";

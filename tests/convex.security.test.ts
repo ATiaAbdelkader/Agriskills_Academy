@@ -14,11 +14,105 @@ import { describe, expect, it, vi } from "vitest";
 import { api } from "../src/convex/_generated/api";
 import schema from "../src/convex/schema";
 
-// Convex function modules + their internals; tests live outside src/convex/
-// so `convex dev` never bundles them.
-const modules = import.meta.glob("../src/convex/**/*.ts");
+// Only the Convex modules this suite calls. Tests live outside src/convex/
+// so `convex dev` never bundles them. A narrow map keeps startup cheap and
+// avoids loading unrelated function modules; `_generated` lets convex-test
+// find the functions root.
+const modules = import.meta.glob([
+  "../src/convex/_generated/**/*.ts",
+  "../src/convex/challenges.ts",
+  "../src/convex/courses.ts",
+  "../src/convex/referrals.ts",
+  "../src/convex/store.ts",
+  "../src/convex/wishlists.ts",
+]);
 
 vi.mock("convex-helpers/server/zod", () => ({}));
+
+// courses.ts imports 81 course-content files (~3.6 MB) for its seed mutation.
+// This suite only checks create/remove authorization, never seed content, so
+// stub those data modules to keep them out of the transform graph.
+vi.mock("../src/convex/extra_course_10", () => ({ extraCourse10: {} }));
+vi.mock("../src/convex/extra_course_11", () => ({ extraCourse11: {} }));
+vi.mock("../src/convex/extra_course_12", () => ({ extraCourse12: {} }));
+vi.mock("../src/convex/extra_course_13", () => ({ extraCourse13: {} }));
+vi.mock("../src/convex/extra_course_14", () => ({ extraCourse14: {} }));
+vi.mock("../src/convex/extra_course_15", () => ({ extraCourse15: {} }));
+vi.mock("../src/convex/extra_course_16", () => ({ extraCourse16: {} }));
+vi.mock("../src/convex/extra_course_17", () => ({ extraCourse17: {} }));
+vi.mock("../src/convex/extra_course_18", () => ({ extraCourse18: {} }));
+vi.mock("../src/convex/extra_course_19", () => ({ extraCourse19: {} }));
+vi.mock("../src/convex/extra_course_20", () => ({ extraCourse20: {} }));
+vi.mock("../src/convex/extra_course_21", () => ({ extraCourse21: {} }));
+vi.mock("../src/convex/extra_course_22", () => ({ extraCourse22: {} }));
+vi.mock("../src/convex/extra_course_23", () => ({ extraCourse23: {} }));
+vi.mock("../src/convex/extra_course_24", () => ({ extraCourse24: {} }));
+vi.mock("../src/convex/extra_course_25", () => ({ extraCourse25: {} }));
+vi.mock("../src/convex/extra_course_26", () => ({ extraCourse26: {} }));
+vi.mock("../src/convex/extra_course_27", () => ({ extraCourse27: {} }));
+vi.mock("../src/convex/extra_course_28", () => ({ extraCourse28: {} }));
+vi.mock("../src/convex/extra_course_29", () => ({ extraCourse29: {} }));
+vi.mock("../src/convex/extra_course_30", () => ({ extraCourse30: {} }));
+vi.mock("../src/convex/extra_course_31", () => ({ extraCourse31: {} }));
+vi.mock("../src/convex/extra_course_32", () => ({ extraCourse32: {} }));
+vi.mock("../src/convex/extra_course_33", () => ({ extraCourse33: {} }));
+vi.mock("../src/convex/extra_course_34", () => ({ extraCourse34: {} }));
+vi.mock("../src/convex/extra_course_35", () => ({ extraCourse35: {} }));
+vi.mock("../src/convex/extra_course_36", () => ({ extraCourse36: {} }));
+vi.mock("../src/convex/extra_course_37", () => ({ extraCourse37: {} }));
+vi.mock("../src/convex/extra_course_38", () => ({ extraCourse38: {} }));
+vi.mock("../src/convex/extra_course_39", () => ({ extraCourse39: {} }));
+vi.mock("../src/convex/extra_course_40", () => ({ extraCourse40: {} }));
+vi.mock("../src/convex/extra_course_41", () => ({ extraCourse41: {} }));
+vi.mock("../src/convex/extra_course_42", () => ({ extraCourse42: {} }));
+vi.mock("../src/convex/extra_course_43", () => ({ extraCourse43: {} }));
+vi.mock("../src/convex/extra_course_44", () => ({ extraCourse44: {} }));
+vi.mock("../src/convex/extra_course_45", () => ({ extraCourse45: {} }));
+vi.mock("../src/convex/extra_course_46", () => ({ extraCourse46: {} }));
+vi.mock("../src/convex/extra_course_47", () => ({ extraCourse47: {} }));
+vi.mock("../src/convex/extra_course_48", () => ({ extraCourse48: {} }));
+vi.mock("../src/convex/extra_course_49", () => ({ extraCourse49: {} }));
+vi.mock("../src/convex/extra_course_50", () => ({ extraCourse50: {} }));
+vi.mock("../src/convex/extra_course_51", () => ({ extraCourse51: {} }));
+vi.mock("../src/convex/extra_course_52", () => ({ extraCourse52: {} }));
+vi.mock("../src/convex/extra_course_53", () => ({ extraCourse53: {} }));
+vi.mock("../src/convex/extra_course_54", () => ({ extraCourse54: {} }));
+vi.mock("../src/convex/extra_course_55", () => ({ extraCourse55: {} }));
+vi.mock("../src/convex/extra_course_56", () => ({ extraCourse56: {} }));
+vi.mock("../src/convex/extra_course_57", () => ({ extraCourse57: {} }));
+vi.mock("../src/convex/extra_course_58", () => ({ extraCourse58: {} }));
+vi.mock("../src/convex/extra_course_59", () => ({ extraCourse59: {} }));
+vi.mock("../src/convex/extra_course_60", () => ({ extraCourse60: {} }));
+vi.mock("../src/convex/extra_course_61", () => ({ extraCourse61: {} }));
+vi.mock("../src/convex/extra_course_62", () => ({ extraCourse62: {} }));
+vi.mock("../src/convex/extra_course_63", () => ({ extraCourse63: {} }));
+vi.mock("../src/convex/extra_course_64", () => ({ extraCourse64: {} }));
+vi.mock("../src/convex/extra_course_65", () => ({ extraCourse65: {} }));
+vi.mock("../src/convex/extra_course_66", () => ({ extraCourse66: {} }));
+vi.mock("../src/convex/extra_course_67", () => ({ extraCourse67: {} }));
+vi.mock("../src/convex/extra_course_68", () => ({ extraCourse68: {} }));
+vi.mock("../src/convex/extra_course_69", () => ({ extraCourse69: {} }));
+vi.mock("../src/convex/extra_course_70", () => ({ extraCourse70: {} }));
+vi.mock("../src/convex/extra_course_71", () => ({ extraCourse71: {} }));
+vi.mock("../src/convex/extra_course_72", () => ({ extraCourse72: {} }));
+vi.mock("../src/convex/extra_course_73", () => ({ extraCourse73: {} }));
+vi.mock("../src/convex/extra_course_74", () => ({ extraCourse74: {} }));
+vi.mock("../src/convex/extra_course_75", () => ({ extraCourse75: {} }));
+vi.mock("../src/convex/extra_course_76", () => ({ extraCourse76: {} }));
+vi.mock("../src/convex/extra_course_77", () => ({ extraCourse77: {} }));
+vi.mock("../src/convex/extra_course_78", () => ({ extraCourse78: {} }));
+vi.mock("../src/convex/extra_course_79", () => ({ extraCourse79: {} }));
+vi.mock("../src/convex/extra_course_80", () => ({ extraCourse80: {} }));
+vi.mock("../src/convex/extra_course_81", () => ({ extraCourse81: {} }));
+vi.mock("../src/convex/extra_course_82", () => ({ extraCourse82: {} }));
+vi.mock("../src/convex/extra_course_83", () => ({ extraCourse83: {} }));
+vi.mock("../src/convex/extra_course_84", () => ({ extraCourse84: {} }));
+vi.mock("../src/convex/extra_course_85", () => ({ extraCourse85: {} }));
+vi.mock("../src/convex/extra_course_86", () => ({ extraCourse86: {} }));
+vi.mock("../src/convex/extra_course_87", () => ({ extraCourse87: {} }));
+vi.mock("../src/convex/extra_course_88", () => ({ extraCourse88: {} }));
+vi.mock("../src/convex/extra_course_89", () => ({ extraCourse89: {} }));
+vi.mock("../src/convex/extra_course_90", () => ({ extraCourse90: {} }));
 
 function setup() {
   return convexTest(schema as never, modules as never);
@@ -106,18 +200,21 @@ async function createChallenge(
   )) as AnyId;
 }
 
-/** Seed a course row (for wishlist/admin tests). */
-async function createCourse(t: T): Promise<AnyId> {
+/** Seed a course row (for wishlist/admin/visibility tests). */
+async function createCourse(
+  t: T,
+  opts: { published?: boolean; slug?: string } = {},
+): Promise<AnyId> {
   return (await t.run(async (ctx) =>
     ctx.db.insert("courses" as never, {
       category: "Foundations",
       title: "Test Course",
-      slug: `test-course-${Math.random().toString(36).slice(2, 8)}`,
+      slug: opts.slug ?? `test-course-${Math.random().toString(36).slice(2, 8)}`,
       description: "test",
       priceCents: 0,
       durationMinutes: 10,
       order: 9999,
-      published: true,
+      published: opts.published ?? true,
       content: [],
     } as never),
   )) as AnyId;
@@ -432,6 +529,64 @@ describe("admin-only course CRUD", () => {
       t.mutation(api.courses.create, newCourseArgs),
       "Not signed in",
     );
+  });
+});
+
+describe("draft course visibility", () => {
+  it("hides drafts from public list, getBySlug, and getById", async () => {
+    const t = setup();
+    const publishedId = await createCourse(t, {
+      slug: "published-course",
+      published: true,
+    });
+    const draftId = await createCourse(t, {
+      slug: "draft-course",
+      published: false,
+    });
+
+    const list = await t.query(api.courses.list, {});
+    expect(list.map((c) => c._id)).toEqual([publishedId]);
+    expect(await t.query(api.courses.getBySlug, { slug: "draft-course" })).toBeNull();
+    expect(await t.query(api.courses.getById, { courseId: draftId })).toBeNull();
+    expect(await t.query(api.courses.getBySlug, { slug: "published-course" })).not.toBeNull();
+    expect(await t.query(api.courses.getById, { courseId: publishedId })).not.toBeNull();
+  });
+
+  it("hides drafts from signed-in non-admins", async () => {
+    const t = setup();
+    const member = await createUser(t, { name: "Member", role: "member" });
+    const draftId = await createCourse(t, {
+      slug: "draft-for-member",
+      published: false,
+    });
+    const asMember = t.withIdentity({ subject: member });
+
+    expect(await asMember.query(api.courses.list, {})).toEqual([]);
+    expect(
+      await asMember.query(api.courses.getBySlug, { slug: "draft-for-member" }),
+    ).toBeNull();
+    expect(
+      await asMember.query(api.courses.getById, { courseId: draftId }),
+    ).toBeNull();
+  });
+
+  it("shows drafts to admins", async () => {
+    const t = setup();
+    const admin = await createUser(t, { name: "Admin", role: "admin" });
+    const draftId = await createCourse(t, {
+      slug: "draft-for-admin",
+      published: false,
+    });
+    const asAdmin = t.withIdentity({ subject: admin });
+
+    const list = await asAdmin.query(api.courses.list, {});
+    expect(list.map((c) => c._id)).toEqual([draftId]);
+    expect(
+      await asAdmin.query(api.courses.getBySlug, { slug: "draft-for-admin" }),
+    ).not.toBeNull();
+    expect(
+      await asAdmin.query(api.courses.getById, { courseId: draftId }),
+    ).not.toBeNull();
   });
 });
 

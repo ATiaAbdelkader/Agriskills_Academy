@@ -23,7 +23,6 @@ type DiagnosisResult = {
 function DiagnosisPhoto({ storageId }: { storageId: string }) {
   const url = useQuery(api.cropDoctor.photoUrl, { storageId } as never);
   if (!url) return null;
-  // eslint-disable-next-line @next/next/no-img-element
   return <img src={url} alt="Diagnosis photo" className="w-12 h-12 object-cover border border-border shrink-0" />;
 }
 
@@ -152,7 +151,6 @@ export default function CropDoctor() {
               <input ref={fileInputRef} type="file" accept="image/*" capture="environment" className="hidden" onChange={(e) => pickPhoto(e.target.files?.[0])} />
               {photoPreview ? (
                 <div className="flex items-center gap-3 border border-border bg-background p-2">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={photoPreview} alt="Selected crop photo preview" className="w-12 h-12 object-cover border border-border" />
                   <div className="min-w-0 flex-1">
                     <p className="text-xs font-mono truncate">{photo?.name ?? "photo"}</p>

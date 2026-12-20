@@ -23,6 +23,11 @@ import {
 
 const isServer = typeof window === "undefined";
 
+// Hook calls below are intentionally conditional: the server and client trees
+// render in separate environments, so each environment always takes the same
+// branch (isServer is constant per environment) and hook order stays stable.
+/* eslint-disable react-hooks/rules-of-hooks */
+
 // --- Server-safe stubs ---
 // Each stub calls at least one React hook to maintain hook call parity.
 function stubRef() {

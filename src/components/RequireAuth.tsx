@@ -18,7 +18,10 @@ import { ReactNode, useEffect, useRef, useState } from "react";
  */
 export function RequireAuth({ children }: { children: ReactNode }) {
   const { isLoading, isAuthenticated } = useAuth();
-  const { signIn } = useAuthActions();
+  // During SSR/prerendering, ConvexAuthProvider is not in the tree, so
+  // useAuthActions() returns undefined (same guard as use-auth.ts).
+  const authActions = useAuthActions();
+  const signIn = authActions?.signIn;
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();

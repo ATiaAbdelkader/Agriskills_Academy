@@ -1,13 +1,21 @@
 import { mutation, query } from "./_generated/server";
 import { v } from "convex/values";
 import { getAuthUserId } from "@convex-dev/auth/server";
-import type { MutationCtx } from "./_generated/server";
+import type { MutationCtx, QueryCtx } from "./_generated/server";
 import {
   contentBlockValidator,
   courseModuleValidator,
   type ContentBlock,
   type CourseModule,
 } from "./schema";
+
+/** True when the caller is a signed-in administrator. */
+async function isAdmin(ctx: QueryCtx | MutationCtx): Promise<boolean> {
+  const userId = await getAuthUserId(ctx);
+  if (!userId) return false;
+  const user = await ctx.db.get(userId);
+  return user?.role === "admin";
+}
 
 /** Admin-only guard for catalog mutations (create/update/remove). */
 async function mustBeAdmin(ctx: MutationCtx): Promise<void> {
@@ -109,15 +117,21 @@ function slugify(title: string): string {
     .replace(/^-+|-+$/g, "");
 }
 
-/** Full catalog, ordered as it appears. Students filter to published on the client. */
+/** Catalog ordered as it appears. Drafts are visible only to admins. */
 export const list = query({
   args: {},
   handler: async (ctx) => {
-    return ctx.db.query("courses").withIndex("by_order").order("asc").collect();
+    const courses = await ctx.db
+      .query("courses")
+      .withIndex("by_order")
+      .order("asc")
+      .collect();
+    if (await isAdmin(ctx)) return courses;
+    return courses.filter((course) => course.published);
   },
 });
 
-/** A single course by its url slug. Returns null when not found. */
+/** A published course by its url slug. Drafts are visible only to admins. */
 export const getBySlug = query({
   args: { slug: v.string() },
   handler: async (ctx, { slug }) => {
@@ -126,15 +140,20 @@ export const getBySlug = query({
       .withIndex("by_slug")
       .filter((q) => q.eq(q.field("slug"), slug))
       .first();
-    return course ?? null;
+    if (!course) return null;
+    if (!course.published && !(await isAdmin(ctx))) return null;
+    return course;
   },
 });
 
-/** A single course by id. Returns null when not found. */
+/** A published course by id. Drafts are visible only to admins. */
 export const getById = query({
   args: { courseId: v.id("courses") },
   handler: async (ctx, { courseId }) => {
-    return (await ctx.db.get(courseId)) ?? null;
+    const course = await ctx.db.get(courseId);
+    if (!course) return null;
+    if (!course.published && !(await isAdmin(ctx))) return null;
+    return course;
   },
 });
 
@@ -4556,8 +4575,7 @@ export const seed = mutation({
       const slug = slugify(course.title);
       const existing = await ctx.db
         .query("courses")
-        .withIndex("by_slug")
-        .filter((q) => q.eq(q.field("slug"), slug))
+        .withIndex("by_slug", (q) => q.eq("slug", slug))
         .first();
       const stale = (existing?.contentVersion ?? 0) < SEED_CONTENT_VERSION;
       if (existing) {

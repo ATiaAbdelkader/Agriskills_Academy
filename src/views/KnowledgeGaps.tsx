@@ -9,6 +9,12 @@ import {
   Target, ArrowRight, Lightbulb, BarChart3
 } from "lucide-react";
 
+function courseHref(courseSlug: string, lastModule: number) {
+  return courseSlug
+    ? `/courses/${courseSlug}?module=${lastModule}`
+    : "/courses";
+}
+
 export default function KnowledgeGaps() {
   const { user } = useAuth();
   const myProgress = useQuery(api.progress.myProgress);
@@ -26,6 +32,7 @@ export default function KnowledgeGaps() {
         const progressPct = p.lastModuleIndex !== undefined ? ((p.lastModuleIndex + 1) / totalModules) * 100 : 0;
         return {
           courseId: p.courseId,
+          courseSlug: course?.slug ?? "",
           courseTitle: course?.title ?? "Unknown",
           lastModule: p.lastModuleIndex ?? 0,
           totalModules,
@@ -44,7 +51,9 @@ export default function KnowledgeGaps() {
   const unstartedCourses = useMemo(() => {
     if (!myProgress || !courses) return [];
     const startedIds = new Set(myProgress.map((p: any) => p.courseId));
-    return courses.filter((c) => !startedIds.has(c._id)).slice(0, 6);
+    return courses
+      .filter((c) => c.published && !startedIds.has(c._id))
+      .slice(0, 6);
   }, [myProgress, courses]);
 
   return (
@@ -96,7 +105,8 @@ export default function KnowledgeGaps() {
                       Module {item.lastModule + 1}/{item.totalModules} • {item.progressPct.toFixed(0)}% complete
                     </p>
                   </div>
-                  <Link href={`/courses/${item.courseId}`}
+                  <Link
+                    href={courseHref(item.courseSlug, item.lastModule)}
                     className="flex items-center gap-1 px-3 py-1 bg-red-100 text-red-700 rounded font-mono text-xs hover:bg-red-200 transition-colors"
                   >
                     Continue <ArrowRight className="w-3 h-3" />
@@ -123,7 +133,8 @@ export default function KnowledgeGaps() {
                       Module {item.lastModule + 1}/{item.totalModules} • {item.progressPct.toFixed(0)}% complete
                     </p>
                   </div>
-                  <Link href={`/courses/${item.courseId}`}
+                  <Link
+                    href={courseHref(item.courseSlug, item.lastModule)}
                     className="flex items-center gap-1 px-3 py-1 bg-amber-100 text-amber-700 rounded font-mono text-xs hover:bg-amber-200 transition-colors"
                   >
                     Finish <ArrowRight className="w-3 h-3" />
