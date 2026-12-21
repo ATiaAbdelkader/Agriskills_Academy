@@ -53,6 +53,7 @@ export const create = mutation({
   },
   handler: async (ctx, { code, percentOff, maxUses }) => {
     await mustBeAdmin(ctx);
+    const __callerId = await getAuthUserId(ctx);
     const normalized = normalizeCode(code);
     if (normalized.length < 3) {
       throw new Error("Code must be at least 3 characters.");
@@ -73,13 +74,22 @@ export const create = mutation({
     if (existing) {
       throw new Error(`Code ${normalized} already exists.`);
     }
-    return ctx.db.insert("coupons", {
+    const couponId = await ctx.db.insert("coupons", {
       code: normalized,
       percentOff: percent,
       active: true,
       maxUses: cap,
       createdAt: Date.now(),
     });
+    await ctx.db.insert("auditLogs", {
+      actorId: __callerId ?? undefined,
+      action: "coupon.create",
+      targetType: "coupon",
+      targetId: couponId,
+      details: normalized,
+      createdAt: Date.now(),
+    });
+    return couponId;
   },
 });
 
@@ -90,11 +100,19 @@ export const setActive = mutation({
   },
   handler: async (ctx, { id, active }) => {
     await mustBeAdmin(ctx);
+    const __callerId = await getAuthUserId(ctx);
     const coupon = await ctx.db.get(id);
     if (!coupon) {
       throw new Error("Coupon not found.");
     }
     await ctx.db.patch(id, { active });
+    await ctx.db.insert("auditLogs", {
+      actorId: __callerId ?? undefined,
+      action: active ? "coupon.activate" : "coupon.deactivate",
+      targetType: "coupon",
+      targetId: id,
+      createdAt: Date.now(),
+    });
     return id;
   },
 });
@@ -103,11 +121,19 @@ export const remove = mutation({
   args: { id: v.id("coupons") },
   handler: async (ctx, { id }) => {
     await mustBeAdmin(ctx);
+    const __callerId = await getAuthUserId(ctx);
     const coupon = await ctx.db.get(id);
     if (!coupon) {
       throw new Error("Coupon not found.");
     }
     await ctx.db.delete(id);
+    await ctx.db.insert("auditLogs", {
+      actorId: __callerId ?? undefined,
+      action: "coupon.remove",
+      targetType: "coupon",
+      targetId: id,
+      createdAt: Date.now(),
+    });
     return id;
   },
 });

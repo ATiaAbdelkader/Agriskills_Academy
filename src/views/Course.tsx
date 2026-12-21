@@ -454,6 +454,7 @@ function QuizBlock({
                 />
               ) : (
                 <RadioGroup
+                  aria-label={`Question ${qi + 1}`}
                   value={answers[qi] != null ? String(answers[qi]) : ""}
                   onValueChange={(value) => {
                     setAnswers((prev) =>

@@ -108,6 +108,17 @@ function slugify(title: string): string {
 export const seed = mutation({
   args: {},
   handler: async (ctx) => {
+    // Gate: only admins (or unauthenticated cron/bootstrap) may re-run seeding
+    // once data exists. Idempotent insert-if-missing, so non-admins are blocked
+    // from triggering it on a populated catalog.
+    const __uid = await getAuthUserId(ctx);
+    if (__uid) {
+      const __u = await ctx.db.get(__uid);
+      if (__u?.role !== "admin") {
+        const __existing = await ctx.db.query("bundles").take(1);
+        if (__existing.length > 0) throw new Error("Administrator access required.");
+      }
+    }
     let inserted = 0;
     for (const bundle of seedBundles) {
       const slug = slugify(bundle.title);
@@ -144,6 +155,7 @@ export const create = mutation({
   },
   handler: async (ctx, args) => {
     await mustBeAdmin(ctx);
+    const __callerId = await getAuthUserId(ctx);
     const count = await ctx.db.query("bundles").collect();
     const courses = await ctx.db.query("courses").collect();
     const bySlug = new Map(courses.map((c) => [c.slug, c]));
@@ -151,13 +163,22 @@ export const create = mutation({
       (sum, slug) => sum + (bySlug.get(slug)?.priceCents ?? 0),
       0,
     );
-    return ctx.db.insert("bundles", {
+    const bundleId = await ctx.db.insert("bundles", {
       ...args,
       slug: slugify(args.title),
       regularCents,
       published: false,
       order: count.length + 1,
     });
+    await ctx.db.insert("auditLogs", {
+      actorId: __callerId ?? undefined,
+      action: "bundle.create",
+      targetType: "bundle",
+      targetId: bundleId,
+      details: args.title,
+      createdAt: Date.now(),
+    });
+    return bundleId;
   },
 });
 
@@ -173,6 +194,7 @@ export const update = mutation({
   },
   handler: async (ctx, { id, ...patch }) => {
     await mustBeAdmin(ctx);
+    const __callerId = await getAuthUserId(ctx);
     const bundle = await ctx.db.get(id);
     if (!bundle) {
       throw new Error("Bundle not found.");
@@ -196,6 +218,19 @@ export const update = mutation({
     if (patch.couponCode !== undefined) fields.couponCode = patch.couponCode;
     if (patch.published !== undefined) fields.published = patch.published;
     await ctx.db.patch(id, fields);
+    const auditAction =
+      patch.published === true
+        ? "bundle.publish"
+        : patch.published === false
+          ? "bundle.unpublish"
+          : "bundle.update";
+    await ctx.db.insert("auditLogs", {
+      actorId: __callerId ?? undefined,
+      action: auditAction,
+      targetType: "bundle",
+      targetId: id,
+      createdAt: Date.now(),
+    });
     return id;
   },
 });
@@ -204,7 +239,15 @@ export const remove = mutation({
   args: { id: v.id("bundles") },
   handler: async (ctx, { id }) => {
     await mustBeAdmin(ctx);
+    const __callerId = await getAuthUserId(ctx);
     await ctx.db.delete(id);
+    await ctx.db.insert("auditLogs", {
+      actorId: __callerId ?? undefined,
+      action: "bundle.remove",
+      targetType: "bundle",
+      targetId: id,
+      createdAt: Date.now(),
+    });
     return id;
   },
 });

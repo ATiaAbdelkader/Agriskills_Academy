@@ -4690,6 +4690,7 @@ export const create = mutation({
   },
   handler: async (ctx, args) => {
     await mustBeAdmin(ctx);
+    const __callerId = await getAuthUserId(ctx);
 
     const count = await ctx.db.query("courses").collect();
     const placeholder: ContentBlock[] = [
@@ -4712,6 +4713,14 @@ export const create = mutation({
       ],
       contentVersion: SEED_CONTENT_VERSION,
     });
+    await ctx.db.insert("auditLogs", {
+      actorId: __callerId ?? undefined,
+      action: "course.create",
+      targetType: "course",
+      targetId: courseId,
+      details: args.title,
+      createdAt: Date.now(),
+    });
     return courseId;
   },
 });
@@ -4732,6 +4741,7 @@ export const update = mutation({
   },
   handler: async (ctx, { id, ...patch }) => {
     await mustBeAdmin(ctx);
+    const __callerId = await getAuthUserId(ctx);
 
     const course = await ctx.db.get(id);
     if (!course) {
@@ -4755,6 +4765,20 @@ export const update = mutation({
       fields.instructorTitle = patch.instructorTitle;
     if (patch.title !== undefined) fields.slug = slugify(patch.title);
     await ctx.db.patch(id, fields);
+    const auditAction =
+      patch.published === true
+        ? "course.publish"
+        : patch.published === false
+          ? "course.unpublish"
+          : "course.update";
+    await ctx.db.insert("auditLogs", {
+      actorId: __callerId ?? undefined,
+      action: auditAction,
+      targetType: "course",
+      targetId: id,
+      details: patch.title,
+      createdAt: Date.now(),
+    });
     return id;
   },
 });
@@ -4763,6 +4787,7 @@ export const remove = mutation({
   args: { id: v.id("courses") },
   handler: async (ctx, { id }) => {
     await mustBeAdmin(ctx);
+    const __callerId = await getAuthUserId(ctx);
 
     const sessions = await ctx.db
       .query("sessions")
@@ -4779,6 +4804,13 @@ export const remove = mutation({
       await ctx.db.delete(comment._id);
     }
     await ctx.db.delete(id);
+    await ctx.db.insert("auditLogs", {
+      actorId: __callerId ?? undefined,
+      action: "course.remove",
+      targetType: "course",
+      targetId: id,
+      createdAt: Date.now(),
+    });
     return id;
   },
 });

@@ -1,5 +1,8 @@
 "use client";
 
+import { useEffect } from "react";
+import { reportError } from "@/lib/error-report";
+
 /**
  * Last-resort error boundary: catches errors thrown in the root layout itself.
  * It replaces the root layout, so it must render its own <html>/<body> and
@@ -12,6 +15,10 @@ export default function GlobalError({
   error: Error & { digest?: string };
   reset: () => void;
 }) {
+  useEffect(() => {
+    reportError(error, "global");
+  }, [error]);
+
   return (
     <html lang="en">
       <body

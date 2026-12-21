@@ -21,7 +21,14 @@ const PRIORITY_COLORS: Record<string, string> = {
 export default function Nudges() {
   useAuth();
   const nudges = useQuery(api.nudges.myNudges);
-  const summary = useQuery(api.nudges.nudgeSummary);
+  // Derive the summary from the same list so one query feeds both the cards
+  // and the list (no second buildNudges run, counts always match).
+  const summary = nudges
+    ? {
+        total: nudges.length,
+        high: nudges.filter((n: any) => n.priority === "high").length,
+      }
+    : undefined;
 
   return (
     <div className="min-h-screen bg-[var(--color-bg,#fafaf8)] font-mono">

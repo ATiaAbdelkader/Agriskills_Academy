@@ -80,6 +80,14 @@ export const myAttempts = query({
 export const seed = mutation({
   args: {},
   handler: async (ctx) => {
+    const __uid = await getAuthUserId(ctx);
+    if (__uid) {
+      const __u = await ctx.db.get(__uid);
+      if (__u?.role !== "admin") {
+        const __existing = await ctx.db.query("caseStudies").take(1);
+        if (__existing.length > 0) throw new Error("Administrator access required.");
+      }
+    }
     const existing = await ctx.db.query("caseStudies").collect();
     if (existing.length > 0) return { seeded: false };
 

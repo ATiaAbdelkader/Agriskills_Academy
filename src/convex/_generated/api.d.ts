@@ -15,6 +15,7 @@ import type * as aiChat from "../aiChat.js";
 import type * as alumni from "../alumni.js";
 import type * as analytics from "../analytics.js";
 import type * as assessments from "../assessments.js";
+import type * as audit from "../audit.js";
 import type * as auth from "../auth.js";
 import type * as bookings from "../bookings.js";
 import type * as buddies from "../buddies.js";
@@ -171,6 +172,7 @@ declare const fullApi: ApiFromModules<{
   alumni: typeof alumni;
   analytics: typeof analytics;
   assessments: typeof assessments;
+  audit: typeof audit;
   auth: typeof auth;
   bookings: typeof bookings;
   buddies: typeof buddies;

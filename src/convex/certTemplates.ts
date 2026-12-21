@@ -45,15 +45,25 @@ export const create = mutation({
   },
   handler: async (ctx, args) => {
     await mustBeAdmin(ctx);
+    const __callerId = await getAuthUserId(ctx);
     // Deactivate all existing templates first
     const existing = await ctx.db.query("certificateTemplates").collect();
     for (const t of existing) {
       await ctx.db.patch(t._id, { active: false });
     }
-    return await ctx.db.insert("certificateTemplates", {
+    const templateId = await ctx.db.insert("certificateTemplates", {
       ...args,
       active: true,
     });
+    await ctx.db.insert("auditLogs", {
+      actorId: __callerId ?? undefined,
+      action: "certTemplate.create",
+      targetType: "certTemplate",
+      targetId: templateId,
+      details: args.name,
+      createdAt: Date.now(),
+    });
+    return templateId;
   },
 });
 
@@ -76,11 +86,19 @@ export const update = mutation({
   },
   handler: async (ctx, args) => {
     await mustBeAdmin(ctx);
+    const __callerId = await getAuthUserId(ctx);
     const { templateId, ...fields } = args;
     const filtered = Object.fromEntries(
       Object.entries(fields).filter(([, v]) => v !== undefined)
     );
     await ctx.db.patch(templateId, filtered);
+    await ctx.db.insert("auditLogs", {
+      actorId: __callerId ?? undefined,
+      action: "certTemplate.update",
+      targetType: "certTemplate",
+      targetId: templateId,
+      createdAt: Date.now(),
+    });
   },
 });
 
@@ -88,6 +106,14 @@ export const update = mutation({
 export const seedTemplate = mutation({
   args: {},
   handler: async (ctx) => {
+    const __uid = await getAuthUserId(ctx);
+    if (__uid) {
+      const __u = await ctx.db.get(__uid);
+      if (__u?.role !== "admin") {
+        const __existing = await ctx.db.query("certificateTemplates").first();
+        if (__existing) throw new Error("Administrator access required.");
+      }
+    }
     const existing = await ctx.db.query("certificateTemplates").first();
     if (existing) return "already seeded";
     return await ctx.db.insert("certificateTemplates", {

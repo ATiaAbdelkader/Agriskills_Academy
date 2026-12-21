@@ -63,6 +63,14 @@ export const myBookings = query({
 export const seed = mutation({
   args: {},
   handler: async (ctx) => {
+    const __uid = await getAuthUserId(ctx);
+    if (__uid) {
+      const __u = await ctx.db.get(__uid);
+      if (__u?.role !== "admin") {
+        const __existing = await ctx.db.query("officeHours").take(1);
+        if (__existing.length > 0) throw new Error("Administrator access required.");
+      }
+    }
     const existing = await ctx.db.query("officeHours").take(1);
     if (existing.length > 0) return { seeded: false };
 

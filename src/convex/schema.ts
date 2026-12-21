@@ -969,6 +969,16 @@ const schema = defineSchema(
       createdAt: v.number(),
     }).index("by_user", ["userId"]),
 
+    // ── Admin audit log ──
+    auditLogs: defineTable({
+      actorId: v.optional(v.id("users")),
+      action: v.string(),
+      targetType: v.string(),
+      targetId: v.optional(v.string()),
+      details: v.optional(v.string()),
+      createdAt: v.number(),
+    }).index("by_created", ["createdAt"]),
+
     // ── Farm Advisory Profile ──
     farmProfiles: defineTable({
       userId: v.id("users"),

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { AlertTriangle, Home, RotateCcw } from "lucide-react";
+import { reportError } from "@/lib/error-report";
 
 /**
  * Route-level error boundary. Catches errors thrown while rendering any route
@@ -17,7 +18,7 @@ export default function Error({
   reset: () => void;
 }) {
   useEffect(() => {
-    console.error(error);
+    reportError(error, "route");
   }, [error]);
 
   return (
