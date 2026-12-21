@@ -7,7 +7,6 @@ import { Button } from "@/components/ui/button";
 import {
   Landmark,
   Search,
-  Filter,
   MapPin,
   Calendar,
   DollarSign,
@@ -18,8 +17,6 @@ import {
   Sprout,
   Banknote,
   Globe,
-  ChevronDown,
-  ArrowRight,
   Bookmark,
   Share2,
 } from "lucide-react";

@@ -3,7 +3,7 @@ import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
 import { useState } from "react";
-import { Users, Plus, MessageCircle, Send } from "lucide-react";
+import { Users, Plus, Send } from "lucide-react";
 
 export default function StudyGroups() {
   const { t } = useTranslation();

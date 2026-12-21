@@ -15,7 +15,7 @@ type CompetencyDef = {
   targetLevel: CompetencyLevel;
 };
 
-let _counter = 0;
+const _counter = 0;
 function cid(courseSlug: string, index: number): string {
   return `${courseSlug}-c${index}`;
 }

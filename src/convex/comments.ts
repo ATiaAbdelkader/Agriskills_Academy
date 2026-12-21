@@ -78,7 +78,16 @@ export const setVisibility = mutation({
     if (!comment) {
       throw new Error("Comment not found.");
     }
+    const callerId = await getAuthUserId(ctx);
     await ctx.db.patch(id, { visible });
+    await ctx.db.insert("auditLogs", {
+      actorId: callerId ?? undefined,
+      action: "comment.setVisibility",
+      targetType: "comment",
+      targetId: id,
+      details: visible ? "visible" : "hidden",
+      createdAt: Date.now(),
+    });
     return id;
   },
 });
@@ -90,7 +99,15 @@ export const remove = mutation({
     if (!comment) {
       throw new Error("Comment not found.");
     }
+    const callerId = await getAuthUserId(ctx);
     await ctx.db.delete(id);
+    await ctx.db.insert("auditLogs", {
+      actorId: callerId ?? undefined,
+      action: "comment.remove",
+      targetType: "comment",
+      targetId: id,
+      createdAt: Date.now(),
+    });
     return id;
   },
 });

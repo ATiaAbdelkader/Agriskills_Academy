@@ -68,6 +68,13 @@ export const verify = mutation({
       const stats = await ctx.db.query("userStats").withIndex("by_user", (q) => q.eq("userId", answer.userId)).first();
       if (stats) await ctx.db.patch(stats._id, { points: stats.points + 25, updatedAt: Date.now() });
     }
+    await ctx.db.insert("auditLogs", {
+      actorId: callerId,
+      action: "peerTeaching.verify",
+      targetType: "peerAnswer",
+      targetId: answerId,
+      createdAt: Date.now(),
+    });
   },
 });
 

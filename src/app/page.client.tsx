@@ -12,11 +12,9 @@ import {
   Sun,
   Droplets,
   Award,
-  Users,
   TreePine,
   Menu,
   X,
-  TrendingUp,
   ChevronDown,
 } from "lucide-react";
 import { motion } from "framer-motion";

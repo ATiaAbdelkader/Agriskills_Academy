@@ -414,6 +414,14 @@ export const gradeOpenAnswer = mutation({
       ...(attempt.openGrades ?? quiz.questions.map(() => null)),
     ];
     grades[questionIndex] = correct;
+    await ctx.db.insert("auditLogs", {
+      actorId: callerId,
+      action: "quiz.gradeOpenAnswer",
+      targetType: "quizAttempt",
+      targetId: attemptId,
+      details: `question ${questionIndex}: ${correct ? "correct" : "incorrect"}`,
+      createdAt: Date.now(),
+    });
     const allGraded = quiz.questions.every((question, i) =>
       question.open ? grades[i] !== null : true,
     );

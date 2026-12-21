@@ -1,6 +1,6 @@
 import { useTranslation } from "@/lib/i18n/provider";
 import { useState } from "react";
-import { Calculator, Calendar, Thermometer, Droplets, ArrowRightLeft, Beaker } from "lucide-react";
+import { Calendar, Thermometer, ArrowRightLeft, Beaker } from "lucide-react";
 
 type Tool = "ph" | "calendar" | "units" | "weather";
 

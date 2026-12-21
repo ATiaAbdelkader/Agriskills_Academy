@@ -140,10 +140,19 @@ export const createChallenge = mutation({
     if (caller?.role !== "admin") {
       throw new Error("Administrator access required.");
     }
-    return await ctx.db.insert("weeklyChallenges", {
+    const challengeId = await ctx.db.insert("weeklyChallenges", {
       ...args,
       active: true,
       createdAt: Date.now(),
     });
+    await ctx.db.insert("auditLogs", {
+      actorId: callerId,
+      action: "challenge.create",
+      targetType: "challenge",
+      targetId: challengeId,
+      details: args.title,
+      createdAt: Date.now(),
+    });
+    return challengeId;
   },
 });

@@ -21,13 +21,11 @@ import {
   getAssessmentIcon,
   calculateCourseCompetenceScore,
   analyzeCompetencyGaps,
-  type Competency,
   type CompetencyLevel,
   type LearnerCompetency,
 } from "@/lib/competencies";
 import { Button } from "@/components/ui/button";
 import {
-  Award,
   ChevronDown,
   ChevronRight,
   Download,

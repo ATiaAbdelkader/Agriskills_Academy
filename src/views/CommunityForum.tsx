@@ -1,7 +1,6 @@
 "use client";
 import { useTranslation } from "@/lib/i18n/provider";
 import { useState, useMemo } from "react";
-import Link from "next/link";
 import { AppHeader } from "@/components/AppHeader";
 import { Button } from "@/components/ui/button";
 import { useAuth } from "@/hooks/use-auth";
@@ -10,25 +9,18 @@ import {
   ThumbsUp,
   MessageCircle,
   Clock,
-  Filter,
   Search,
   Plus,
-  ChevronRight,
-  Tag,
   TrendingUp,
   Bookmark,
-  Share2,
   Sprout,
   Wrench,
   Leaf,
   Bug,
   Droplets,
-  Sun,
-  Users,
   Award,
   HelpCircle,
   Lightbulb,
-  Megaphone,
 } from "lucide-react";
 import { toast } from "sonner";
 

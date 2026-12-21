@@ -1,7 +1,7 @@
 "use client";
 
 import { useI18n } from "@/lib/i18n/provider";
-import { LOCALE_META, AVAILABLE_LOCALES, type Locale } from "@/lib/i18n/translations";
+import { LOCALE_META, AVAILABLE_LOCALES } from "@/lib/i18n/translations";
 import { Globe, Check } from "lucide-react";
 import { useState, useRef, useEffect } from "react";
 

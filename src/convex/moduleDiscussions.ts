@@ -105,5 +105,14 @@ export const markResolved = mutation({
       throw new Error("Only the author or an admin can resolve this.");
     }
     await ctx.db.patch(args.discussionId, { resolved: true });
+    if (isAdmin && doc.userId !== userId) {
+      await ctx.db.insert("auditLogs", {
+        actorId: userId,
+        action: "discussion.resolve",
+        targetType: "discussion",
+        targetId: args.discussionId,
+        createdAt: Date.now(),
+      });
+    }
   },
 });

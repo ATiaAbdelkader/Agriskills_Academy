@@ -1,6 +1,6 @@
 import { useQuery } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
-import { BarChart3, Users, BookOpen, TrendingUp, Award, Eye, Clock, CheckCircle2 } from "lucide-react";
+import { BarChart3, Users, BookOpen, TrendingUp, Eye, CheckCircle2 } from "lucide-react";
 
 export default function InstructorAnalytics() {
   const courses = useQuery(api.courses.list);

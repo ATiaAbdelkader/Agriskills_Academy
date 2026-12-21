@@ -18,7 +18,7 @@ type CompetencyDef = {
 };
 
 // Helper to generate competency IDs
-let _counter = 0;
+const _counter = 0;
 function cid(courseSlug: string, index: number): string {
   return `${courseSlug}-c${index}`;
 }

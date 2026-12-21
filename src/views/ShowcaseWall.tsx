@@ -5,8 +5,7 @@ import { useQuery } from "@/lib/convex-react-safe";
 import { api } from "@/convex/_generated/api";
 import { useAuth } from "../hooks/use-auth";
 import {
-  Trophy, Star, Flame, BookOpen, Award,
-  TrendingUp, Target, ExternalLink, Zap
+  Trophy, Star, Flame, BookOpen, Award, Target, ExternalLink, Zap
 } from "lucide-react";
 
 export default function ShowcaseWall() {

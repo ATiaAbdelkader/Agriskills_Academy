@@ -2,8 +2,7 @@ import { useState } from "react";
 import { useQuery } from "@/lib/convex-react-safe";
 import { api } from "@/convex/_generated/api";
 import {
-  Shield, Search, CheckCircle2, XCircle, Award,
-  User, BookOpen, Calendar, Hash
+  Shield, Search, CheckCircle2, XCircle, Award, BookOpen, Calendar, Hash
 } from "lucide-react";
 import { Id } from "@/convex/_generated/dataModel";
 

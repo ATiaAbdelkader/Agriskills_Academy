@@ -11,12 +11,8 @@ import {
   Sprout,
   Leaf,
   Cloud,
-  Wind,
-  Thermometer,
   ChevronLeft,
   ChevronRight,
-  Filter,
-  Download,
   Info,
 } from "lucide-react";
 

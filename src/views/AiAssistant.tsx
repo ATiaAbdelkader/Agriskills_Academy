@@ -2,8 +2,7 @@ import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
 import { useState, useRef, useEffect } from "react";
-import { Bot, Send, User, BookOpen, Lightbulb, History } from "lucide-react";
-import { toast } from "sonner";
+import { Bot, Send, User, Lightbulb, History } from "lucide-react";
 
 const QUICK_PROMPTS = [
   "Explain crop rotation and why it matters",

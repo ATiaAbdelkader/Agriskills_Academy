@@ -2,8 +2,7 @@ import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
-import { useState } from "react";
-import { Trophy, Zap, Target, CheckCircle, Gift } from "lucide-react";
+import { Trophy, Target, CheckCircle, Gift } from "lucide-react";
 
 export default function Challenges() {
   const { t } = useTranslation();

@@ -1,7 +1,6 @@
 import { query, mutation, internalMutation } from "./_generated/server";
 import { v } from "convex/values";
 import { getAuthUserId } from "@convex-dev/auth/server";
-import { internal } from "./_generated/api";
 
 // Crop disease knowledge base (simulated AI diagnosis)
 const diseaseDB: Record<string, { symptoms: string[]; treatment: string; severity: "low" | "medium" | "high"; relatedCourse: string }> = {

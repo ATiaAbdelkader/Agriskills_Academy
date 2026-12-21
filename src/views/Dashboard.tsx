@@ -41,7 +41,6 @@ import {
   Target,
   BookOpen,
   Clock,
-  Star,
   Zap,
   ArrowRight,
   Printer,

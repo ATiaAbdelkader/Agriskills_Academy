@@ -85,6 +85,14 @@ export const setRole = mutation({
       throw new Error("User not found.");
     }
     await ctx.db.patch(userId, { role: role ?? undefined });
+    await ctx.db.insert("auditLogs", {
+      actorId: callerId,
+      action: "user.setRole",
+      targetType: "user",
+      targetId: userId,
+      details: role ?? "user",
+      createdAt: Date.now(),
+    });
     return userId;
   },
 });
@@ -121,6 +129,13 @@ export const claimFirstAdmin = mutation({
       return false;
     }
     await ctx.db.patch(userId, { role: "admin" });
+    await ctx.db.insert("auditLogs", {
+      actorId: userId,
+      action: "user.claimFirstAdmin",
+      targetType: "user",
+      targetId: userId,
+      createdAt: Date.now(),
+    });
     return true;
   },
 });

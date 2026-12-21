@@ -1,7 +1,6 @@
 import { useState } from "react";
 import {
-  TrendingUp, TrendingDown, Minus, DollarSign,
-  Wheat, Apple, Beef, Coffee, BarChart3, RefreshCw
+  TrendingUp, TrendingDown, Minus, DollarSign, BarChart3, RefreshCw
 } from "lucide-react";
 
 const COMMODITIES = [

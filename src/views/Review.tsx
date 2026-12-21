@@ -4,9 +4,9 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { useQuery } from "@/lib/convex-react-safe";
 import { api } from "@/convex/_generated/api";
-import type { Doc, Id } from "@/convex/_generated/dataModel";
+import type { Doc } from "@/convex/_generated/dataModel";
 import { AppHeader } from "@/components/AppHeader";
-import { Search, ExternalLink, AlertTriangle } from "lucide-react";
+import { Search, AlertTriangle } from "lucide-react";
 
 /**
  * Content review console (for the academy's content verification pass).

@@ -19,7 +19,6 @@ import {
   Users,
   TrendingUp,
   TreePine,
-  GraduationCap,
   Menu,
   X,
 } from "lucide-react";

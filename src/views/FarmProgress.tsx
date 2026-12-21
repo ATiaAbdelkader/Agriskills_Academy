@@ -2,7 +2,7 @@ import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
 import { useState } from "react";
-import { TrendingUp, Plus, Calendar, Wheat, DollarSign, MapPin, ArrowLeft, BarChart3 } from "lucide-react";
+import { TrendingUp, Plus, Calendar, Wheat, DollarSign, MapPin, BarChart3 } from "lucide-react";
 import { toast } from "sonner";
 
 export default function FarmProgress() {

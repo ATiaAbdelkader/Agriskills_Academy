@@ -3,8 +3,8 @@ import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "@/convex/_generated/api";
 import { useAuth } from "../hooks/use-auth";
 import {
-  Leaf, Sun, Droplets, Snowflake, Clock, Award,
-  CheckCircle2, Users, Flame, TreePine, Sprout, Tractor,
+  Leaf, Sun, Snowflake, Clock, Award,
+  CheckCircle2, TreePine, Sprout,
   ChevronDown, ChevronRight, Calendar, Target
 } from "lucide-react";
 

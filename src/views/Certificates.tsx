@@ -6,7 +6,7 @@ import { AppHeader } from "@/components/AppHeader";
 import { Button } from "@/components/ui/button";
 import { useAuth } from "@/hooks/use-auth";
 import { useQuery } from "@/lib/convex-react-safe";
-import { Award, Download, Eye, FileJson, Leaf, Loader2, Lock, RefreshCcw, Share2, Sprout } from "lucide-react";
+import { Award, Download, Eye, FileJson, Loader2, Lock, RefreshCcw, Share2, Sprout } from "lucide-react";
 import { toast } from "sonner";
 import { certificateExpiry, formatShortDate } from "@/lib/format";
 import { getCourseDownloadSlugs } from "@/lib/course-downloads";

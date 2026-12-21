@@ -1,5 +1,3 @@
-import { AppHeader } from "@/components/AppHeader";
-import { Button } from "@/components/ui/button";
 import {
   Dialog,
   DialogContent,
@@ -10,9 +8,7 @@ import {
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import type { Doc } from "@/convex/_generated/dataModel";
 import type { ContentBlock, CourseModule } from "@/convex/schema";
-import { ArrowLeft, Eye, Lock, Play, MessageSquare, Star } from "lucide-react";
-import { useState } from "react";
-import Link from "next/link";
+import { Eye, Play } from "lucide-react";
 
 type CourseDoc = Doc<"courses">;
 

@@ -14,7 +14,6 @@ import {
   parseTranslationReply,
 } from "../lib/course-translation";
 import { LOCALE_META } from "../lib/i18n/translations";
-import type { Locale } from "../lib/i18n/translations";
 
 /**
  * AI course-content translation (gap #1 — the largest adoption blocker).

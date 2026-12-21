@@ -8,11 +8,8 @@ import { useCatalog } from "@/hooks/use-catalog";
 import { useQuery } from "@/lib/convex-react-safe";
 import {
   Award,
-  BookOpen,
-  Calendar,
   Download,
   FileText,
-  GraduationCap,
   ListChecks,
   StickyNote,
 } from "lucide-react";

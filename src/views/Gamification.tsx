@@ -2,7 +2,7 @@ import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
-import { Trophy, Flame, Star, Zap, Target, Award, TrendingUp, Medal } from "lucide-react";
+import { Trophy, Flame, Zap, Target, Award, Medal } from "lucide-react";
 import { POINTS } from "@/lib/gamification-constants";
 
 const LEVEL_THRESHOLDS = [0, 50, 150, 300, 500, 750, 1000, 1500, 2000, 3000, 5000];

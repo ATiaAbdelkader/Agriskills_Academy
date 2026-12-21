@@ -1,6 +1,6 @@
 import { useQuery } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
-import { DollarSign, TrendingUp, Users, BookOpen, ArrowUpRight, BarChart3 } from "lucide-react";
+import { DollarSign, TrendingUp, Users, BookOpen, BarChart3 } from "lucide-react";
 
 export default function Revenue() {
   const dashboard = useQuery(api.revenue.dashboard, {});

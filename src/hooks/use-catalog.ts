@@ -55,7 +55,7 @@ export function useCatalog() {
       attempted.current = true;
       const bootstrap = async () => {
         let batch = 0;
-        // eslint-disable-next-line no-constant-condition
+         
         while (true) {
           const result = await seed({ batch });
           if (result.done) break;

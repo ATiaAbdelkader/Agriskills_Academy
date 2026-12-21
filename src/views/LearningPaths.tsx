@@ -7,7 +7,6 @@ import { useQuery } from "@/lib/convex-react-safe";
 import { formatMoney } from "@/lib/format";
 import {
   BookOpen,
-  CheckCircle2,
   ChevronRight,
   Clock,
   GraduationCap,

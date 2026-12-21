@@ -2,7 +2,7 @@ import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
 import { useState } from "react";
-import { BookOpen, CheckCircle, AlertTriangle, ChevronRight, Clock, Award } from "lucide-react";
+import { BookOpen, ChevronRight, Clock, Award } from "lucide-react";
 import { toast } from "sonner";
 
 export default function CaseStudies() {

@@ -2,7 +2,7 @@ import { useQuery } from "@/lib/convex-react-safe";
 import { useMemo } from "react";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
-import { Award, TrendingUp, Clock, Target, BookOpen, Zap } from "lucide-react";
+import { Award, TrendingUp, Target, BookOpen, Zap } from "lucide-react";
 
 const LEVEL_LABELS = ["", "Beginner", "Intermediate", "Advanced", "Expert", "Master"];
 

@@ -48,7 +48,7 @@ export const createSession = mutation({
     joinUrl: v.optional(v.string()),
   },
   handler: async (ctx, args) => {
-    return ctx.db.insert("sessions", {
+    const sessionId = await ctx.db.insert("sessions", {
       courseId: args.courseId,
       startsAt: args.startsAt,
       durationMinutes: args.durationMinutes,
@@ -56,13 +56,31 @@ export const createSession = mutation({
       venue: args.venue?.trim() || undefined,
       joinUrl: args.joinUrl?.trim() || undefined,
     });
+    const callerId = await getAuthUserId(ctx);
+    await ctx.db.insert("auditLogs", {
+      actorId: callerId ?? undefined,
+      action: "session.create",
+      targetType: "session",
+      targetId: sessionId,
+      details: args.courseId,
+      createdAt: Date.now(),
+    });
+    return sessionId;
   },
 });
 
 export const removeSession = mutation({
   args: { id: v.id("sessions") },
   handler: async (ctx, { id }) => {
+    const callerId = await getAuthUserId(ctx);
     await ctx.db.delete(id);
+    await ctx.db.insert("auditLogs", {
+      actorId: callerId ?? undefined,
+      action: "session.remove",
+      targetType: "session",
+      targetId: id,
+      createdAt: Date.now(),
+    });
     return id;
   },
 });
@@ -312,6 +330,15 @@ export const markAttended = mutation({
         attended: true,
       });
     }
+    const callerId = await getAuthUserId(ctx);
+    await ctx.db.insert("auditLogs", {
+      actorId: callerId ?? undefined,
+      action: "booking.markAttended",
+      targetType: "booking",
+      targetId: bookingId,
+      details: attended ? "attended" : "cleared",
+      createdAt: Date.now(),
+    });
     return bookingId;
   },
 });
@@ -370,6 +397,13 @@ export const refundBooking = action({
     await ctx.runMutation(internal.bookings.markBookingRefunded, {
       bookingId,
       refundId: refund.id,
+    });
+    await ctx.runMutation(internal.audit.record, {
+      actorId: callerId,
+      action: "booking.refund",
+      targetType: "booking",
+      targetId: bookingId,
+      details: refund.id,
     });
     return { ok: true as const, refundId: refund.id };
   },
@@ -852,6 +886,15 @@ export const setBookingStatus = mutation({
         link: `/booking/${bookingId}`,
       }).catch(() => {});
     }
+    const callerId = await getAuthUserId(ctx);
+    await ctx.db.insert("auditLogs", {
+      actorId: callerId ?? undefined,
+      action: "booking.setStatus",
+      targetType: "booking",
+      targetId: bookingId,
+      details: status,
+      createdAt: Date.now(),
+    });
     return bookingId;
   },
 });

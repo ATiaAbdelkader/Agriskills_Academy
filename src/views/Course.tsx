@@ -44,7 +44,6 @@ import {
   Download,
   Flag,
   Languages,
-  Leaf,
   Loader2,
   MessageSquare,
   Lock,
@@ -329,7 +328,7 @@ function QuizBlock({
 
   useEffect(() => {
     if (results === undefined) return;
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- sync offline queue flag from local store
+     
     setOfflineQueued(isQuizQueued(courseId, index));
   }, [results, courseId, index]);
 

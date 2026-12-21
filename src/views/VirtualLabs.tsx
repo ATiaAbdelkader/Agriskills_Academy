@@ -3,7 +3,7 @@ import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
 import { useState } from "react";
-import { FlaskConical, Calculator, Play, Award, CheckCircle } from "lucide-react";
+import { FlaskConical, Calculator, Award, CheckCircle } from "lucide-react";
 import { toast } from "sonner";
 
 function calculateLab(type: string, inputs: Record<string, number | string | boolean>): string {

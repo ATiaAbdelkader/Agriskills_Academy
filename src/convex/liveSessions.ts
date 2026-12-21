@@ -88,7 +88,7 @@ export const create = mutation({
     const instructorId = caller._id as any;
     const instructorName = caller?.name?.trim() || args.instructorName || "Instructor";
 
-    return await ctx.db.insert("liveSessions", {
+    const sessionId = await ctx.db.insert("liveSessions", {
       courseId: args.courseId,
       title: args.title.slice(0, 200),
       description: args.description,
@@ -102,6 +102,15 @@ export const create = mutation({
       status: "scheduled",
       createdAt: Date.now(),
     });
+    await ctx.db.insert("auditLogs", {
+      actorId: caller._id,
+      action: "liveSession.create",
+      targetType: "liveSession",
+      targetId: sessionId,
+      details: args.title.slice(0, 200),
+      createdAt: Date.now(),
+    });
+    return sessionId;
   },
 });
 
@@ -134,7 +143,7 @@ export const rsvp = mutation({
 export const markAttended = mutation({
   args: { sessionId: v.id("liveSessions"), userId: v.id("users") },
   handler: async (ctx, args) => {
-    await requireAdmin(ctx);
+    const caller = await requireAdmin(ctx);
     const rsvp = await ctx.db
       .query("liveSessionRsvps")
       .withIndex("by_session", (q) => q.eq("sessionId", args.sessionId))
@@ -143,13 +152,28 @@ export const markAttended = mutation({
     if (entry) {
       await ctx.db.patch(entry._id, { status: "attended" });
     }
+    await ctx.db.insert("auditLogs", {
+      actorId: caller._id,
+      action: "liveSession.markAttended",
+      targetType: "liveSession",
+      targetId: args.sessionId,
+      details: args.userId,
+      createdAt: Date.now(),
+    });
   },
 });
 
 export const addRecording = mutation({
   args: { sessionId: v.id("liveSessions"), recordingUrl: v.string() },
   handler: async (ctx, args) => {
-    await requireAdmin(ctx);
+    const caller = await requireAdmin(ctx);
     await ctx.db.patch(args.sessionId, { recordingUrl: args.recordingUrl });
+    await ctx.db.insert("auditLogs", {
+      actorId: caller._id,
+      action: "liveSession.addRecording",
+      targetType: "liveSession",
+      targetId: args.sessionId,
+      createdAt: Date.now(),
+    });
   },
 });

@@ -101,10 +101,17 @@ export const upsert = mutation({
       .query("orgProfile")
       .withIndex("by_key", (q) => q.eq("key", "org"))
       .first();
-    if (existing) {
-      await ctx.db.patch(existing._id, doc);
-      return existing._id;
-    }
-    return ctx.db.insert("orgProfile", doc);
+    const profileId = existing
+      ? (await ctx.db.patch(existing._id, doc), existing._id)
+      : await ctx.db.insert("orgProfile", doc);
+    await ctx.db.insert("auditLogs", {
+      actorId: userId,
+      action: "orgProfile.update",
+      targetType: "orgProfile",
+      targetId: profileId,
+      details: name,
+      createdAt: Date.now(),
+    });
+    return profileId;
   },
 });

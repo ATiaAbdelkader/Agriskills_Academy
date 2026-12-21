@@ -123,11 +123,20 @@ export const grade = mutation({
     status: v.union(v.literal("under_review"), v.literal("graded")),
   },
   handler: async (ctx, args) => {
+    const callerId = await getAuthUserId(ctx);
     await ctx.db.patch(args.reviewId, {
       grade: args.grade,
       feedback: args.feedback,
       status: args.status,
       reviewedAt: Date.now(),
+    });
+    await ctx.db.insert("auditLogs", {
+      actorId: callerId ?? undefined,
+      action: "assessment.grade",
+      targetType: "assessment",
+      targetId: args.reviewId,
+      details: `${args.status}: ${args.grade}`,
+      createdAt: Date.now(),
     });
     return { graded: true };
   },

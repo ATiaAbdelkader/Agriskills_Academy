@@ -10,21 +10,14 @@ import {
   MapPin,
   Clock,
   DollarSign,
-  Users,
-  ArrowRight,
   Bookmark,
   Share2,
-  Filter,
   Building2,
   Sprout,
-  Wrench,
-  BarChart3,
   GraduationCap,
   ExternalLink,
   CheckCircle2,
   Leaf,
-  Tractor,
-  Bug,
 } from "lucide-react";
 
 /* ── Types ──────────────────────────────────────────────────── */

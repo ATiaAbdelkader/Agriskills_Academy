@@ -188,7 +188,15 @@ export const remove = mutation({
     if (!review) {
       throw new Error("Review not found.");
     }
+    const callerId = await getAuthUserId(ctx);
     await ctx.db.delete(id);
+    await ctx.db.insert("auditLogs", {
+      actorId: callerId ?? undefined,
+      action: "review.remove",
+      targetType: "review",
+      targetId: id,
+      createdAt: Date.now(),
+    });
     return id;
   },
 });

@@ -2,7 +2,7 @@ import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
 import { useEffect, useRef, useState } from "react";
-import { Lightbulb, Calendar, Users, GraduationCap, Award, BookOpen, MessageCircle, MapPin, ExternalLink } from "lucide-react";
+import { Lightbulb, Calendar, Users, Award, MessageCircle, ExternalLink } from "lucide-react";
 import { toast } from "sonner";
 
 type Tab = "lessons" | "office" | "teaching" | "alumni" | "credentials";

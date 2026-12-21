@@ -2,8 +2,7 @@ import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
-import { useState } from "react";
-import { UserCheck, Star, Users, MessageCircle } from "lucide-react";
+import { Star, Users } from "lucide-react";
 
 export default function Mentorship() {
   const { t } = useTranslation();
