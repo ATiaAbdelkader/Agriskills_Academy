@@ -1,5 +1,7 @@
 import { getAuthUserId } from "@convex-dev/auth/server";
 import { query } from "./_generated/server";
+import type { QueryCtx } from "./_generated/server";
+import type { Id } from "./_generated/dataModel";
 
 /**
  * Progress Nudges: smart reminders and suggestions based on the
@@ -17,14 +19,9 @@ type Nudge = {
   icon: string;
 };
 
-/** Generate personalized nudges for the signed-in student. */
-export const myNudges = query({
-  args: {},
-  handler: async (ctx) => {
-    const userId = await getAuthUserId(ctx);
-    if (!userId) return [];
-
-    const nudges: Nudge[] = [];
+/** Build the nudges shown to a signed-in student (top 5 by priority). */
+async function buildNudges(ctx: QueryCtx, userId: Id<"users">): Promise<Nudge[]> {
+  const nudges: Nudge[] = [];
     const now = Date.now();
     const today = new Date(now).toISOString().slice(0, 10);
 
@@ -230,11 +227,20 @@ export const myNudges = query({
       });
     }
 
-    // Sort by priority and return top nudges
-    const priorityOrder = { high: 0, medium: 1, low: 2 };
-    return nudges
-      .sort((a, b) => priorityOrder[a.priority] - priorityOrder[b.priority])
-      .slice(0, 5);
+  // Sort by priority and return top nudges
+  const priorityOrder = { high: 0, medium: 1, low: 2 };
+  return nudges
+    .sort((a, b) => priorityOrder[a.priority] - priorityOrder[b.priority])
+    .slice(0, 5);
+}
+
+/** Generate personalized nudges for the signed-in student. */
+export const myNudges = query({
+  args: {},
+  handler: async (ctx) => {
+    const userId = await getAuthUserId(ctx);
+    if (!userId) return [];
+    return buildNudges(ctx, userId);
   },
 });
 
@@ -245,26 +251,10 @@ export const nudgeSummary = query({
     const userId = await getAuthUserId(ctx);
     if (!userId) return { high: 0, total: 0 };
 
-    const now = Date.now();
-    const today = new Date(now).toISOString().slice(0, 10);
-
-    const stats = await ctx.db
-      .query("userStats")
-      .withIndex("by_user", (q) => q.eq("userId", userId))
-      .first();
-
-    const cards = await ctx.db
-      .query("reviewCards")
-      .withIndex("by_user_due", (q) => q.eq("userId", userId))
-      .collect();
-
-    const dueCards = cards.filter((c) => c.due <= now).length;
-    const streakBreak =
-      stats?.lastActiveDate && stats.lastActiveDate !== today;
-
+    const nudges = await buildNudges(ctx, userId);
     return {
-      high: dueCards > 0 ? 1 : streakBreak ? 1 : 0,
-      total: (dueCards > 0 ? 1 : 0) + (streakBreak ? 1 : 0),
+      high: nudges.filter((nudge) => nudge.priority === "high").length,
+      total: nudges.length,
     };
   },
 });

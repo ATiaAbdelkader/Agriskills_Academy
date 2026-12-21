@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { motion } from "framer-motion";
 import { api } from "@/convex/_generated/api";
 import type { Id } from "@/convex/_generated/dataModel";
 import { AppHeader } from "@/components/AppHeader";
@@ -7,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { useAuth } from "@/hooks/use-auth";
 import { useCatalog } from "@/hooks/use-catalog";
 import { BADGE_DEFS } from "@/lib/badges";
+import { fadeUp } from "@/lib/motion";
 import { formatMoney, formatSession } from "@/lib/format";
 import { downloadIcs } from "@/lib/ics";
 import { useAction, useMutation, useQuery } from "@/lib/convex-react-safe";
@@ -188,7 +190,7 @@ export default function Dashboard() {
 
       <div className="mx-auto w-full max-w-5xl px-5 py-10 sm:px-8">
         {/* ── Header ────────────────────────────────────────────── */}
-        <div className="flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between">
+        <motion.div variants={fadeUp} initial="hidden" animate="show" className="flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <div className="flex items-center gap-2">
               <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">{t("dashboard.title")}</h1>
@@ -232,10 +234,10 @@ export default function Dashboard() {
               </Button>
             )}
           </div>
-        </div>
+        </motion.div>
 
         {/* ── Quick Access to New Features */}
-        <div className="mt-8 grid grid-cols-3 gap-3 sm:grid-cols-6">
+        <motion.div variants={fadeUp} initial="hidden" animate="show" className="mt-8 grid grid-cols-3 gap-3 sm:grid-cols-6">
           {[
             { to: "/calendar", label: "Growing Calendar", icon: CalendarDays },
             { to: "/community", label: "Community", icon: MessageSquare },
@@ -261,7 +263,7 @@ export default function Dashboard() {
               <span className="text-xs font-medium">{item.label}</span>
             </Link>
           ))}
-        </div>
+        </motion.div>
 
         {/* ── Progress ───────────────────────────────────────────── */}
         <div className="mt-10">

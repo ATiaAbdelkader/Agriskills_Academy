@@ -1,5 +1,5 @@
 import { cronJobs } from "convex/server";
-import { api } from "./_generated/api";
+import { api, internal } from "./_generated/api";
 
 const crons = cronJobs();
 
@@ -17,15 +17,15 @@ crons.interval(
 // and only writes when data is missing or a content version is stale, so the
 // cadence is safe. This replaces the old per-visit client seeding (which
 // burned Convex bandwidth on every first app load).
-crons.interval("content-seed-courses-0", { hours: 12 }, api.courses.seed, { batch: 0 });
-crons.interval("content-seed-courses-1", { hours: 12 }, api.courses.seed, { batch: 1 });
-crons.interval("content-seed-courses-2", { hours: 12 }, api.courses.seed, { batch: 2 });
-crons.interval("content-seed-courses-3", { hours: 12 }, api.courses.seed, { batch: 3 });
-crons.interval("content-seed-courses-4", { hours: 12 }, api.courses.seed, { batch: 4 });
-crons.interval("content-seed-courses-5", { hours: 12 }, api.courses.seed, { batch: 5 });
-crons.interval("content-seed-courses-6", { hours: 12 }, api.courses.seed, { batch: 6 });
-crons.interval("content-seed-courses-7", { hours: 12 }, api.courses.seed, { batch: 7 });
-crons.interval("content-seed-courses-8", { hours: 12 }, api.courses.seed, { batch: 8 });
+crons.interval("content-seed-courses-0", { hours: 12 }, internal.courses.seedInternal, { batch: 0 });
+crons.interval("content-seed-courses-1", { hours: 12 }, internal.courses.seedInternal, { batch: 1 });
+crons.interval("content-seed-courses-2", { hours: 12 }, internal.courses.seedInternal, { batch: 2 });
+crons.interval("content-seed-courses-3", { hours: 12 }, internal.courses.seedInternal, { batch: 3 });
+crons.interval("content-seed-courses-4", { hours: 12 }, internal.courses.seedInternal, { batch: 4 });
+crons.interval("content-seed-courses-5", { hours: 12 }, internal.courses.seedInternal, { batch: 5 });
+crons.interval("content-seed-courses-6", { hours: 12 }, internal.courses.seedInternal, { batch: 6 });
+crons.interval("content-seed-courses-7", { hours: 12 }, internal.courses.seedInternal, { batch: 7 });
+crons.interval("content-seed-courses-8", { hours: 12 }, internal.courses.seedInternal, { batch: 8 });
 crons.interval("content-seed-bundles", { hours: 12 }, api.bundles.seed);
 crons.interval("content-seed-downloads", { hours: 12 }, api.downloads.seed);
 crons.interval("content-seed-store", { hours: 12 }, api.store.seedStore);

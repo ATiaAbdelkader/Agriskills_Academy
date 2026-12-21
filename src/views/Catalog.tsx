@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { motion } from "framer-motion";
 import { api } from "@/convex/_generated/api";
 import { AiAssistant, AssistantToggle } from "@/components/AiAssistant";
 import { AppHeader } from "@/components/AppHeader";
@@ -7,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useCatalog } from "@/hooks/use-catalog";
 import { formatMoney } from "@/lib/format";
+import { fadeUp } from "@/lib/motion";
 import { listOfflineCourses, type OfflineCourse } from "@/lib/offline";
 import { useQuery } from "@/lib/convex-react-safe";
 import {
@@ -90,7 +92,7 @@ export default function Catalog() {
         <div className="pointer-events-none absolute -bottom-32 -left-32 size-80 rounded-full bg-agri-amber/6 blur-3xl" />
 
         <div className="relative z-10 mx-auto w-full max-w-6xl px-5 py-20 sm:px-8">
-          <div className="mx-auto max-w-2xl">
+          <motion.div variants={fadeUp} initial="hidden" animate="show" className="mx-auto max-w-2xl">
             <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-agri-green/20 bg-agri-green/8 px-4 py-1.5 text-sm font-medium text-agri-green">
               <Sprout className="size-3.5" />
               {t("catalog.hero.badge")}
@@ -102,7 +104,7 @@ export default function Catalog() {
             <p className="mt-4 text-base sm:text-lg text-muted-foreground leading-relaxed">
               {t("catalog.hero.desc")}
             </p>
-          </div>
+          </motion.div>
 
           {/* ── Stats Row ─────────────────────────────────── */}
           <div className="mt-10 grid grid-cols-3 gap-4">

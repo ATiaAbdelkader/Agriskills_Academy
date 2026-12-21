@@ -20,22 +20,7 @@ import {
   ChevronDown,
 } from "lucide-react";
 import { motion } from "framer-motion";
-
-const fadeUp = {
-  initial: { opacity: 0, y: 16 },
-  animate: { opacity: 1, y: 0 },
-  transition: { duration: 0.5, ease: "easeOut" as const },
-};
-
-const stagger = {
-  animate: { transition: { staggerChildren: 0.08 } },
-};
-
-const item = {
-  initial: { opacity: 0, y: 12 },
-  animate: { opacity: 1, y: 0 },
-  transition: { duration: 0.4, ease: "easeOut" as const },
-};
+import { fadeUp, staggerContainer } from "@/lib/motion";
 
 const features = [
   { icon: BookOpen, title: "Expert-Led Courses", desc: "Learn from agronomists and soil scientists with real-world farming experience.", accent: "green" as const },
@@ -127,7 +112,7 @@ export default function Page() {
       {/* Hero */}
       <section className="relative overflow-hidden bg-hero-gradient noise-bg">
         <div className="relative z-10 mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28 lg:py-36">
-          <motion.div initial="initial" animate="animate" variants={stagger}>
+          <motion.div initial="hidden" animate="show" variants={staggerContainer}>
             <motion.div variants={fadeUp} className="mb-4 inline-flex items-center gap-2 rounded-full border border-border bg-card/80 px-3 py-1 text-xs text-muted-foreground backdrop-blur">
               <Sprout className="size-3.5 text-term-green" />
               <span>Modern Agriculture Training Platform</span>
@@ -158,7 +143,7 @@ export default function Page() {
       <section className="border-b border-border bg-card/50">
         <div className="mx-auto grid max-w-6xl grid-cols-2 gap-4 px-4 py-10 sm:px-6 lg:grid-cols-4">
           {statsData.map((stat, i) => (
-            <motion.div key={i} initial="initial" whileInView="animate" viewport={{ once: true }} variants={fadeUp} className="flex items-center gap-3">
+            <motion.div key={i} initial="hidden" whileInView="show" viewport={{ once: true }} variants={fadeUp} className="flex items-center gap-3">
               <div className={`flex size-10 shrink-0 items-center justify-center rounded-2xl ${stat.color === "green" ? "bg-term-green/10 text-term-green" : "bg-term-amber/10 text-term-amber"}`}>
                 <stat.icon className="size-5" />
               </div>
@@ -174,7 +159,7 @@ export default function Page() {
       {/* Featured Courses */}
       <section className="py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={fadeUp} className="mb-8 flex items-end justify-between">
+          <motion.div initial="hidden" whileInView="show" viewport={{ once: true }} variants={fadeUp} className="mb-8 flex items-end justify-between">
             <div>
               <h2 className="text-xl font-bold tracking-tight sm:text-2xl">Featured Courses</h2>
               <p className="mt-1 text-sm text-muted-foreground">Start your agriculture learning journey today</p>
@@ -183,9 +168,9 @@ export default function Page() {
               View all <ArrowRight className="size-3.5" />
             </Link>
           </motion.div>
-          <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={stagger} className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <motion.div initial="hidden" whileInView="show" viewport={{ once: true }} variants={staggerContainer} className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {sampleCourses.map((course, i) => (
-              <motion.div key={i} variants={item}>
+              <motion.div key={i} variants={fadeUp}>
                 <Link href="/courses" className="group block overflow-hidden rounded-xl border border-border bg-card p-5 transition-all hover:border-term-green/40 hover:shadow-[4px_4px_0_0_color-mix(in_oklch,var(--term-green)_10%,transparent)]">
                   <div className="mb-3 flex items-center gap-2">
                     <span className="rounded-full bg-term-green/10 px-2.5 py-0.5 text-[10px] font-medium text-term-green">{course.category}</span>
@@ -205,13 +190,13 @@ export default function Page() {
       {/* Features */}
       <section id="features" className="bg-section-alt py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={fadeUp} className="mb-10 text-center">
+          <motion.div initial="hidden" whileInView="show" viewport={{ once: true }} variants={fadeUp} className="mb-10 text-center">
             <h2 className="text-xl font-bold tracking-tight sm:text-2xl">Everything You Need to Succeed</h2>
             <p className="mt-2 text-sm text-muted-foreground">A complete toolkit for modern agriculture education</p>
           </motion.div>
-          <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={stagger} className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <motion.div initial="hidden" whileInView="show" viewport={{ once: true }} variants={staggerContainer} className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {features.map((f, i) => (
-              <motion.div key={i} variants={item} className="group relative overflow-hidden border border-border bg-card p-7 transition-all hover:border-term-green/40 hover:shadow-[4px_4px_0_0_color-mix(in_oklch,var(--term-green)_10%,transparent)]">
+              <motion.div key={i} variants={fadeUp} className="group relative overflow-hidden border border-border bg-card p-7 transition-all hover:border-term-green/40 hover:shadow-[4px_4px_0_0_color-mix(in_oklch,var(--term-green)_10%,transparent)]">
                 <div className="pointer-events-none absolute -top-12 -right-12 size-32 rounded-full bg-agri-green/5 blur-2xl transition-all group-hover:bg-agri-green/10" />
                 <div className={`mb-3 inline-flex items-center justify-center size-9 rounded-2xl border ${f.accent === "green" ? "border-term-green/30 bg-term-green/10 text-term-green" : "border-term-amber/30 bg-term-amber/10 text-term-amber"}`}>
                   <f.icon className="size-5" />
@@ -227,13 +212,13 @@ export default function Page() {
       {/* How it works */}
       <section id="how" className="py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={fadeUp} className="mb-10 text-center">
+          <motion.div initial="hidden" whileInView="show" viewport={{ once: true }} variants={fadeUp} className="mb-10 text-center">
             <h2 className="text-xl font-bold tracking-tight sm:text-2xl">How It Works</h2>
             <p className="mt-2 text-sm text-muted-foreground">Three simple steps to transform your farming skills</p>
           </motion.div>
           <div className="grid gap-6 md:grid-cols-3">
             {steps.map((step, i) => (
-              <motion.div key={i} initial="initial" whileInView="animate" viewport={{ once: true }} variants={fadeUp} className="relative rounded-xl border border-border bg-card p-6">
+              <motion.div key={i} initial="hidden" whileInView="show" viewport={{ once: true }} variants={fadeUp} className="relative rounded-xl border border-border bg-card p-6">
                 <span className="text-4xl font-black text-term-green/10">{step.num}</span>
                 <h3 className="mt-2 text-sm font-bold tracking-tight">{step.title}</h3>
                 <p className="mt-1.5 text-xs leading-5 text-muted-foreground">{step.desc}</p>
@@ -249,13 +234,13 @@ export default function Page() {
       {/* Testimonials */}
       <section id="testimonials" className="bg-section-alt py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={fadeUp} className="mb-10 text-center">
+          <motion.div initial="hidden" whileInView="show" viewport={{ once: true }} variants={fadeUp} className="mb-10 text-center">
             <h2 className="text-xl font-bold tracking-tight sm:text-2xl">What Farmers Say</h2>
             <p className="mt-2 text-sm text-muted-foreground">Real results from real farmers in our community</p>
           </motion.div>
-          <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={stagger} className="grid gap-4 md:grid-cols-3">
+          <motion.div initial="hidden" whileInView="show" viewport={{ once: true }} variants={staggerContainer} className="grid gap-4 md:grid-cols-3">
             {testimonials.map((t, i) => (
-              <motion.div key={i} variants={item} className="rounded-xl border border-border bg-card p-6">
+              <motion.div key={i} variants={fadeUp} className="rounded-xl border border-border bg-card p-6">
                 <p className="text-sm leading-6 text-muted-foreground">&ldquo;{t.text}&rdquo;</p>
                 <div className="mt-4 flex items-center gap-3">
                   <div className="flex size-9 items-center justify-center rounded-full bg-term-green/10 text-xs font-bold text-term-green">{t.name[0]}</div>
@@ -273,12 +258,12 @@ export default function Page() {
       {/* FAQ */}
       <section id="faq" className="py-16 sm:py-20">
         <div className="mx-auto max-w-2xl px-4 sm:px-6">
-          <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={fadeUp} className="mb-10 text-center">
+          <motion.div initial="hidden" whileInView="show" viewport={{ once: true }} variants={fadeUp} className="mb-10 text-center">
             <h2 className="text-xl font-bold tracking-tight sm:text-2xl">Frequently Asked Questions</h2>
           </motion.div>
           <div className="space-y-3">
             {faqs.map((faq, i) => (
-              <motion.div key={i} variants={item} className="rounded-xl border border-border bg-card">
+              <motion.div key={i} variants={fadeUp} className="rounded-xl border border-border bg-card">
                 <details className="group">
                   <summary className="cursor-pointer px-5 py-4 text-sm font-medium list-none flex items-center justify-between">
                     {faq.q}
@@ -295,7 +280,7 @@ export default function Page() {
       {/* CTA */}
       <section className="relative overflow-hidden bg-hero-gradient noise-bg py-16 sm:py-20">
         <div className="relative z-10 mx-auto max-w-2xl px-4 text-center sm:px-6">
-          <motion.div initial="initial" whileInView="animate" viewport={{ once: true }} variants={fadeUp}>
+          <motion.div initial="hidden" whileInView="show" viewport={{ once: true }} variants={fadeUp}>
             <h2 className="text-xl font-bold tracking-tight sm:text-2xl">Ready to Transform Your Farming?</h2>
             <p className="mx-auto mt-3 max-w-md text-sm text-muted-foreground">
               Join thousands of farmers who are improving their yields, reducing costs, and building sustainable agricultural practices.

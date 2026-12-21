@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { motion } from "framer-motion";
 import { useRouter, useParams, usePathname, useSearchParams } from "next/navigation";
 import { api } from "@/convex/_generated/api";
 import type { Doc, Id } from "@/convex/_generated/dataModel";
@@ -11,6 +12,7 @@ import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Textarea } from "@/components/ui/textarea";
 import { useAuth } from "@/hooks/use-auth";
 import { formatMoney, formatSession } from "@/lib/format";
+import { fadeIn } from "@/lib/motion";
 import { fallbackCatalog } from "@/lib/seed-catalog";
 import { isConvexConfigured } from "@/hooks/use-catalog";
 import { getCourseDownloadSlugs } from "@/lib/course-downloads";
@@ -1178,14 +1180,14 @@ export default function Course() {
                 </div>
 
                 {/* Hero image */}
-                <div className="overflow-hidden">
+                <motion.div variants={fadeIn} initial="hidden" animate="show" className="overflow-hidden">
                   <img
                     src={getCourseImage(course.slug, course.category)}
                     alt={course.title}
                     className="h-48 w-full object-cover sm:h-64"
                     loading="lazy"
                   />
-                </div>
+                </motion.div>
 
                 <div className="px-4 py-6 sm:px-8 sm:py-8">
                   <div className="flex flex-wrap items-center gap-2 text-[11px] text-muted-foreground">

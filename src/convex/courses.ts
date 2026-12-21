@@ -1,7 +1,8 @@
-import { mutation, query } from "./_generated/server";
+import { mutation, query, internalMutation } from "./_generated/server";
 import { v } from "convex/values";
 import { getAuthUserId } from "@convex-dev/auth/server";
 import type { MutationCtx, QueryCtx } from "./_generated/server";
+import { internal } from "./_generated/api";
 import {
   contentBlockValidator,
   courseModuleValidator,
@@ -4562,7 +4563,7 @@ const sessionPlans: Array<{ offset: number; hour: number; capacity: number }> = 
  * without wiping admin-created courses. Never duplicates or rewrites the
  * content of courses that are already current.
  */
-export const seed = mutation({
+export const seedInternal = internalMutation({
   args: { batch: v.optional(v.number()) },
   handler: async (ctx, args) => {
     const batchIndex = args.batch ?? 0;
@@ -4624,6 +4625,52 @@ export const seed = mutation({
       totalBatches,
       done: batchIndex >= totalBatches - 1,
     };
+  },
+});
+
+/**
+ * Public bootstrap entry point. Non-admins may only run it while the catalog
+ * is incomplete (so a fresh deployment gets seeded); once all canonical
+ * courses exist, only admins (or the scheduled cron via seedInternal) may
+ * re-run it. This stops a normal user from rewriting or upgrading catalog
+ * rows through the client.
+ */
+export const seed = mutation({
+  args: { batch: v.optional(v.number()) },
+  handler: async (ctx, args) => {
+    const admin = await isAdmin(ctx);
+    const existing = await ctx.db.query("courses").collect();
+    const isEmpty = existing.length === 0;
+    if (!admin && !isEmpty) {
+      throw new Error("Administrator access required.");
+    }
+    // A non-admin may only bootstrap a brand-new, empty deployment. Seed every
+    // batch in one call so the strict empty-catalog guard above does not
+    // block the later batches of the same bootstrap run.
+    if (isEmpty) {
+      const totalBatches = Math.ceil(seedCatalog.length / 10);
+      let insertedCourses = 0;
+      let upgradedCourses = 0;
+      let sessions = 0;
+      for (let b = 0; b < totalBatches; b++) {
+        const result = await ctx.runMutation(internal.courses.seedInternal, {
+          batch: b,
+        });
+        insertedCourses += result.count;
+        upgradedCourses += result.upgraded;
+        sessions += result.sessions;
+      }
+      return {
+        seeded: insertedCourses > 0,
+        count: insertedCourses,
+        upgraded: upgradedCourses,
+        sessions,
+        batch: totalBatches - 1,
+        totalBatches,
+        done: true,
+      };
+    }
+    return await ctx.runMutation(internal.courses.seedInternal, args);
   },
 });
 
