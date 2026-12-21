@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { api } from "@/convex/_generated/api";
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/ThemeToggle";
@@ -9,11 +10,16 @@ import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { useTranslation } from "@/lib/i18n/provider";
 import {
   Bell,
+  BookOpen,
   GraduationCap,
   Leaf,
   LogOut,
   Menu,
   ChevronDown,
+  Search,
+  Target,
+  Trophy,
+  UserRound,
   X,
 } from "lucide-react";
 import { useState, useRef, useEffect } from "react";
@@ -215,6 +221,18 @@ export function AppHeader({ path }: { path?: string }) {
   const unread = (notifications as any)?.unread ?? 0;
   const [mobileOpen, setMobileOpen] = useState(false);
   const isAdmin = user?.role === "admin";
+  const pathname = usePathname();
+
+  // Primary mobile destinations (bottom tab bar).
+  const tabs = [
+    { href: "/dashboard", label: "Learn", icon: GraduationCap },
+    { href: "/courses", label: "Catalog", icon: BookOpen },
+    { href: "/flashcards", label: "Practice", icon: Target },
+    { href: "/leaderboard", label: "Leagues", icon: Trophy },
+    { href: "/settings", label: "Profile", icon: UserRound },
+  ];
+  const isTabActive = (href: string) =>
+    pathname === href || pathname.startsWith(`${href}/`);
 
   const handleSignOut = async () => {
     await signOut();
@@ -269,6 +287,15 @@ export function AppHeader({ path }: { path?: string }) {
           </nav>
 
           <div className="flex items-center gap-2.5">
+            <button
+              type="button"
+              onClick={() => window.dispatchEvent(new Event("agri:command-palette"))}
+              className="hidden items-center gap-2 rounded-xl border border-border px-2.5 py-1.5 text-xs text-muted-foreground transition-colors hover:bg-accent md:flex"
+              aria-label="Open command palette"
+            >
+              <Search className="size-3.5" />
+              <kbd className="font-mono text-[10px]">Ctrl K</kbd>
+            </button>
             {isAuthenticated ? (
               <>
                 <Link href="/notifications"
@@ -328,6 +355,31 @@ export function AppHeader({ path }: { path?: string }) {
         isAdmin={isAdmin}
         isInstructor={user?.role === "instructor"}
       />
+
+      {/* Mobile bottom tab bar */}
+      <nav
+        data-mobile-tabbar
+        className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-background/95 backdrop-blur md:hidden"
+        style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
+      >
+        <div className="mx-auto grid max-w-md grid-cols-5">
+          {tabs.map((tab) => {
+            const active = isTabActive(tab.href);
+            return (
+              <Link
+                key={tab.href}
+                href={tab.href}
+                className={`flex flex-col items-center gap-1 py-2 text-[10px] font-medium transition-colors ${
+                  active ? "text-agri-green" : "text-muted-foreground"
+                }`}
+              >
+                <tab.icon className="size-5" />
+                {tab.label}
+              </Link>
+            );
+          })}
+        </div>
+      </nav>
     </>
   );
 }

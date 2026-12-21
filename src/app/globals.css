@@ -160,14 +160,16 @@
   }
   body {
     @apply bg-background text-foreground antialiased;
-    font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    /* Cairo covers Latin + Arabic; the fallbacks keep other scripts
+       (e.g. Devanagari for Hindi) readable if the webfont lacks glyphs. */
+    font-family: var(--font-cairo), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, Arial, sans-serif;
   }
   h1,
   h2,
   h3 {
-    font-family: var(--font-fraunces), 'Inter', Georgia, 'Times New Roman', serif;
+    font-family: var(--font-cairo), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Tahoma, Arial, sans-serif;
     letter-spacing: -0.02em;
-    font-weight: 600;
+    font-weight: 700;
   }
   /* Keyboard focus is always visible, even on elements without shadcn
      focus-visible utilities. Mouse users don't see the ring. */
@@ -181,6 +183,12 @@
   button:not([disabled]),
   [role="button"]:not([disabled]) {
     cursor: pointer;
+  }
+  /* Reserve space for the mobile tab bar where it is rendered. */
+  @media (max-width: 767px) {
+    body:has([data-mobile-tabbar]) {
+      padding-bottom: calc(3.5rem + env(safe-area-inset-bottom));
+    }
   }
 }
 

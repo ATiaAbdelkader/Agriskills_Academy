@@ -11,3 +11,7 @@ export const POINTS = {
   review: 5,
   planCompleted: 30,
 } as const;
+
+/** Cost in points of one streak freeze, and how many a student may hold. */
+export const STREAK_FREEZE_COST = 150;
+export const MAX_STREAK_FREEZES = 2;

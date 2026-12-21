@@ -4,10 +4,19 @@ import { api } from "@/convex/_generated/api";
 import { AppHeader } from "@/components/AppHeader";
 import { Trophy, Medal, Flame, BookOpen, Award, Star } from "lucide-react";
 
+const TIER_LABELS: Record<string, string> = {
+  seedling: "Seedling",
+  sprout: "Sprout",
+  sapling: "Sapling",
+  grove: "Grove",
+  harvest: "Harvest",
+};
+
 export default function Leaderboard() {
   const { t } = useTranslation();
   const leaderboard = useQuery(api.leaderboard.global);
   const myRank = useQuery(api.leaderboard.myRank);
+  const weekly = useQuery(api.gamification.weeklyLeague);
 
   return (
     <main className="min-h-screen bg-background text-foreground">
@@ -69,6 +78,82 @@ export default function Leaderboard() {
                 ))}
               </div>
             )}
+          </div>
+        )}
+
+        {/* Weekly League */}
+        {weekly && (
+          <div className="mt-6 border border-border bg-card">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border bg-muted px-4 py-2.5">
+              <span className="flex items-center gap-2 text-xs font-semibold">
+                <Trophy className="size-3.5 text-term-amber" />
+                Weekly league · {TIER_LABELS[weekly.tier] ?? weekly.tier}
+                <span className="text-[10px] font-normal text-muted-foreground">
+                  tier {weekly.tierIndex + 1}/{weekly.tierCount}
+                </span>
+              </span>
+              <span className="text-[11px] text-muted-foreground">
+                {weekly.myRank
+                  ? `you are #${weekly.myRank}`
+                  : "study this week to join"}{" "}
+                · resets Monday
+              </span>
+            </div>
+            {weekly.rows.length === 0 ? (
+              <p className="px-4 py-8 text-center text-sm text-muted-foreground">
+                No one in this league yet - earn XP this week to start it.
+              </p>
+            ) : (
+              weekly.rows.map((row) => {
+                const promote = row.rank <= weekly.promoteCount;
+                const demote =
+                  weekly.rows.length >= 10 &&
+                  row.rank > weekly.rows.length - weekly.demoteCount;
+                return (
+                  <div
+                    key={row.rank}
+                    className={`flex items-center gap-3 border-b border-border px-4 py-2.5 text-sm last:border-b-0 ${
+                      row.isMe ? "bg-term-green/5" : ""
+                    }`}
+                  >
+                    <span
+                      className={`w-6 text-center text-xs ${
+                        promote
+                          ? "font-bold text-term-green"
+                          : demote
+                            ? "font-bold text-term-amber"
+                            : "text-muted-foreground"
+                      }`}
+                    >
+                      {promote ? "↑" : demote ? "↓" : row.rank}
+                    </span>
+                    <span
+                      className={`flex-1 truncate ${
+                        row.isMe ? "font-medium text-term-green" : ""
+                      }`}
+                    >
+                      {row.name}
+                      {row.isMe ? " (you)" : ""}
+                    </span>
+                    <span className="flex items-center gap-1 text-xs text-term-amber">
+                      <Flame className="size-3" />
+                      {row.streak}d
+                    </span>
+                    <span className="w-16 text-right font-mono text-xs font-semibold">
+                      {row.xp} xp
+                    </span>
+                  </div>
+                );
+              })
+            )}
+            <div className="flex items-center justify-between px-4 py-2 text-[10px] text-muted-foreground">
+              <span className="text-term-green">
+                ↑ top {weekly.promoteCount} promote
+              </span>
+              <span className="text-term-amber">
+                bottom {weekly.demoteCount} demote ↓
+              </span>
+            </div>
           </div>
         )}
 

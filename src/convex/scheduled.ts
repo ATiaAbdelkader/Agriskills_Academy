@@ -3,6 +3,14 @@ import { api, internal } from "./_generated/api";
 
 const crons = cronJobs();
 
+// Every Monday 00:00 UTC: rotate weekly leagues (promote top / demote bottom
+// of each tier) and reset weekly XP.
+crons.weekly(
+  "league-rotation",
+  { dayOfWeek: "monday", hourUTC: 0, minuteUTC: 0 },
+  internal.gamification.rotateLeagues,
+);
+
 // Every 30 minutes: send 24-hour and 1-hour session reminders. Each session
 // and booking is only emailed once thanks to the marker fields.
 crons.interval(

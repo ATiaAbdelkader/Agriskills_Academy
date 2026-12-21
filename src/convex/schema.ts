@@ -316,6 +316,13 @@ const schema = defineSchema(
       streakDays: v.number(), // current consecutive-day streak
       bestStreak: v.number(),
       lastActiveDate: v.optional(v.string()), // "YYYY-MM-DD" (UTC)
+      streakFreezes: v.optional(v.number()), // held freezes that protect a missed day
+      dailyGoalXp: v.optional(v.number()), // chosen daily XP goal (default 20)
+      dailyXp: v.optional(v.number()), // XP earned on dailyXpDate
+      dailyXpDate: v.optional(v.string()), // "YYYY-MM-DD" (UTC) dailyXp belongs to
+      weeklyXp: v.optional(v.number()), // XP earned in weeklyXpWeek
+      weeklyXpWeek: v.optional(v.string()), // Monday date key "YYYY-MM-DD" (UTC)
+      leagueTier: v.optional(v.string()), // seedling | sprout | sapling | grove | harvest
       quizPasses: v.number(), // distinct module quizzes first-passed
       coursesCompleted: v.number(),
       bookingsCount: v.number(),

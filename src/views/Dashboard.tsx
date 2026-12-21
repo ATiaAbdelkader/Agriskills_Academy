@@ -48,6 +48,10 @@ import {
 } from "lucide-react";
 import { useMemo, useState, type ReactNode } from "react";
 import { toast } from "sonner";
+import {
+  MAX_STREAK_FREEZES,
+  STREAK_FREEZE_COST,
+} from "@/lib/gamification-constants";
 
 export default function Dashboard() {
   const { t } = useTranslation();
@@ -59,26 +63,61 @@ export default function Dashboard() {
   const leaderboard = useQuery(api.gamification.leaderboard);
   const insights = useQuery(api.insights.myQuizInsights);
   const nudges = useQuery(api.nudges.myNudges);
+  const dueCards = useQuery(api.flashcards.dueCards);
   const progress = progressQuery ?? [];
   const courses = useCatalog();
   const resumeEntries = (progress ?? [])
     .filter((p) => p.status !== "completed" && p.lastModuleIndex != null)
     .map((p) => {
       const course = (courses ?? []).find((c) => c._id === p.courseId);
+      const moduleCount = course?.modules?.length ?? 0;
+      const moduleIndex = p.lastModuleIndex ?? 0;
       return {
         courseId: p.courseId,
         courseSlug: course?.slug ?? p.courseSlug,
         courseTitle: course?.title ?? p.courseTitle,
-        moduleIndex: p.lastModuleIndex ?? 0,
-        moduleTitle: course?.modules?.[p.lastModuleIndex ?? 0]?.title ?? "",
-        moduleCount: course?.modules?.length ?? 0,
+        moduleIndex,
+        moduleTitle: course?.modules?.[moduleIndex]?.title ?? "",
+        moduleCount,
+        updatedAt: p.updatedAt,
+        percent: Math.min(99, Math.round((moduleIndex / Math.max(1, moduleCount)) * 100)),
       };
     })
     .filter((entry) => entry.moduleCount > 0)
-    .sort((a, b) => b.moduleIndex - a.moduleIndex)
+    .sort((a, b) => b.updatedAt - a.updatedAt)
     .slice(0, 3);
+
+  // Practice target: the question missed most often, resolved back to its
+  // course module so "practice" is one tap away (Duolingo-style next action).
+  const practiceTarget = useMemo(() => {
+    let best: {
+      question: string;
+      moduleTitle: string;
+      timesWrong: number;
+      courseTitle: string;
+      courseSlug: string;
+      moduleIndex: number;
+    } | null = null;
+    for (const row of insights ?? []) {
+      for (const topic of row.weakTopics) {
+        if (best && topic.timesWrong <= best.timesWrong) continue;
+        const course = (courses ?? []).find((c) => c._id === row.courseId);
+        const moduleIndex =
+          course?.modules?.findIndex((m) => m.title === topic.moduleTitle) ?? -1;
+        best = {
+          ...topic,
+          courseTitle: row.courseTitle,
+          courseSlug: row.courseSlug,
+          moduleIndex,
+        };
+      }
+    }
+    return best;
+  }, [insights, courses]);
   const cancelBooking = useMutation(api.bookings.cancelBooking);
   const leaveWaitlist = useMutation(api.waitlist.leave);
+  const buyStreakFreeze = useMutation(api.gamification.buyStreakFreeze);
+  const setDailyGoal = useMutation(api.gamification.setDailyGoal);
   const sendWaitlistOffer = useAction(api.notifications.sendWaitlistOffer);
 
   const [cancellingId, setCancellingId] = useState<string | null>(null);
@@ -234,6 +273,91 @@ export default function Dashboard() {
               </Button>
             )}
           </div>
+        </motion.div>
+
+        {/* ── Continue learning (hero CTA) ─────────────────────── */}
+        {resumeEntries.length > 0 && (
+          <motion.div variants={fadeUp} initial="hidden" animate="show" className="mt-8">
+            <Link
+              href={`/courses/${resumeEntries[0].courseSlug}?module=${resumeEntries[0].moduleIndex}`}
+              className="group flex flex-col gap-4 rounded-2xl border border-agri-green/30 bg-agri-green/[0.04] p-5 transition-colors hover:border-agri-green/50 sm:flex-row sm:items-center"
+            >
+              <div className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-agri-green/10 text-agri-green">
+                <Sprout className="size-6" />
+              </div>
+              <div className="min-w-0 flex-1">
+                <p className="text-[11px] font-semibold uppercase tracking-wider text-agri-green">
+                  Continue learning
+                </p>
+                <p className="mt-0.5 truncate text-sm font-semibold">
+                  {resumeEntries[0].courseTitle}
+                </p>
+                <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-muted">
+                  <div
+                    className="h-full rounded-full bg-agri-green transition-all"
+                    style={{ width: `${resumeEntries[0].percent}%` }}
+                  />
+                </div>
+                <p className="mt-1 truncate text-xs text-muted-foreground">
+                  Module {resumeEntries[0].moduleIndex + 1} of {resumeEntries[0].moduleCount}
+                  {resumeEntries[0].moduleTitle ? ` · ${resumeEntries[0].moduleTitle}` : ""}
+                </p>
+              </div>
+              <span className="inline-flex shrink-0 items-center gap-1 self-start rounded-xl bg-agri-green px-4 py-2 text-sm font-medium text-white transition-transform group-hover:translate-x-0.5 sm:self-auto">
+                Continue <ChevronRight className="size-3.5" />
+              </span>
+            </Link>
+          </motion.div>
+        )}
+
+        {/* ── Practice hub ─────────────────────────────────────── */}
+        <motion.div variants={fadeUp} initial="hidden" animate="show" className="mt-8 grid gap-4 sm:grid-cols-2">
+          {practiceTarget && (
+            <div className="rounded-2xl border border-border/60 bg-card p-5">
+              <div className="flex items-center gap-2">
+                <Target className="size-4 text-agri-green" />
+                <p className="text-[11px] font-semibold uppercase tracking-wider text-agri-green">
+                  Practice weak spot
+                </p>
+              </div>
+              <p className="mt-2 line-clamp-2 text-sm font-medium">
+                {practiceTarget.question}
+              </p>
+              <p className="mt-0.5 truncate text-xs text-muted-foreground">
+                {practiceTarget.moduleTitle} · {practiceTarget.courseTitle} · missed{" "}
+                {practiceTarget.timesWrong}
+                {practiceTarget.timesWrong === 1 ? " time" : " times"}
+              </p>
+              <Link
+                href={`/courses/${practiceTarget.courseSlug}${
+                  practiceTarget.moduleIndex >= 0
+                    ? `?module=${practiceTarget.moduleIndex}`
+                    : ""
+                }`}
+                className="mt-3 inline-flex items-center gap-1 rounded-xl bg-agri-green px-3 py-1.5 text-xs font-medium text-white transition-transform hover:translate-x-0.5"
+              >
+                Practice this module <ArrowRight className="size-3.5" />
+              </Link>
+            </div>
+          )}
+          <Link
+            href="/flashcards"
+            className="group flex flex-col justify-between rounded-2xl border border-border/60 bg-card p-5 transition-colors hover:border-agri-green/40"
+          >
+            <div className="flex items-center gap-2">
+              <BookOpen className="size-4 text-agri-amber" />
+              <p className="text-[11px] font-semibold uppercase tracking-wider text-agri-amber">
+                Flashcards
+              </p>
+            </div>
+            <p className="mt-2 text-2xl font-bold">{dueCards?.length ?? 0}</p>
+            <div className="flex items-center justify-between">
+              <p className="text-xs text-muted-foreground">cards due for review</p>
+              <span className="flex items-center gap-1 text-xs font-medium text-agri-green transition-transform group-hover:translate-x-0.5">
+                Review <ArrowRight className="size-3.5" />
+              </span>
+            </div>
+          </Link>
         </motion.div>
 
         {/* ── Quick Access to New Features */}
@@ -425,11 +549,11 @@ export default function Dashboard() {
         )}
 
         {/* ── Resume learning ──────────────────────────────────── */}
-        {resumeEntries.length > 0 && (
+        {resumeEntries.length > 1 && (
           <div className="mt-10">
             <SectionHeading icon={<Sprout className="size-4" />} title="Resume Learning" />
             <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {resumeEntries.map((entry) => (
+              {resumeEntries.slice(1).map((entry) => (
                 <Link
                   key={entry.courseId}
                   href={`/courses/${entry.courseSlug}?module=${entry.moduleIndex}`}
@@ -504,6 +628,92 @@ export default function Dashboard() {
                         label="Courses done"
                         value={String(myStats.coursesCompleted)}
                       />
+                    </div>
+                    <div className="flex flex-wrap items-center gap-2 border-t border-border/40 px-5 py-3 text-xs">
+                      <Flame
+                        className={`size-3.5 ${
+                          myStats.atRisk ? "text-agri-amber" : "text-agri-green"
+                        }`}
+                      />
+                      {myStats.atRisk ? (
+                        <span className="font-medium text-agri-amber">
+                          Streak at risk - study today to keep it
+                        </span>
+                      ) : (
+                        <span className="text-muted-foreground">
+                          {myStats.todayActive
+                            ? "Streak active today"
+                            : "No streak yet"}
+                        </span>
+                      )}
+                      <span className="text-muted-foreground">
+                        · {myStats.streakFreezes}/{MAX_STREAK_FREEZES} freezes
+                      </span>
+                      {myStats.streakFreezes < MAX_STREAK_FREEZES && (
+                        <Button
+                          variant="outline"
+                          size="sm"
+                          className="h-6 rounded-lg px-2 text-[11px]"
+                          onClick={async () => {
+                            try {
+                              await buyStreakFreeze({});
+                              toast.success("Streak freeze bought.");
+                            } catch (error) {
+                              toast.error(
+                                error instanceof Error
+                                  ? error.message
+                                  : "Could not buy a freeze.",
+                              );
+                            }
+                          }}
+                        >
+                          Buy freeze ({STREAK_FREEZE_COST} pts)
+                        </Button>
+                      )}
+                    </div>
+                    <div className="flex flex-wrap items-center gap-4 border-t border-border/40 px-5 py-4">
+                      <XpRing value={myStats.dailyXp} goal={myStats.dailyGoalXp} />
+                      <div className="min-w-0 flex-1">
+                        <p className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
+                          Daily goal
+                        </p>
+                        <p className="mt-0.5 text-sm font-medium">
+                          {myStats.dailyXp >= myStats.dailyGoalXp
+                            ? "Goal reached - nice work!"
+                            : `${myStats.dailyGoalXp - myStats.dailyXp} XP to go today`}
+                        </p>
+                        <div className="mt-2 flex flex-wrap gap-1.5">
+                          {[
+                            { label: "Casual", xp: 10 },
+                            { label: "Regular", xp: 20 },
+                            { label: "Intense", xp: 30 },
+                          ].map((preset) => (
+                            <button
+                              key={preset.xp}
+                              type="button"
+                              onClick={async () => {
+                                try {
+                                  await setDailyGoal({ xp: preset.xp });
+                                  toast.success(`Daily goal set to ${preset.xp} XP`);
+                                } catch (error) {
+                                  toast.error(
+                                    error instanceof Error
+                                      ? error.message
+                                      : "Could not set goal.",
+                                  );
+                                }
+                              }}
+                              className={`rounded-lg px-2 py-0.5 text-[11px] font-medium transition-colors ${
+                                myStats.dailyGoalXp === preset.xp
+                                  ? "bg-agri-green/10 text-agri-green"
+                                  : "bg-muted text-muted-foreground hover:text-foreground"
+                              }`}
+                            >
+                              {preset.label} · {preset.xp}
+                            </button>
+                          ))}
+                        </div>
+                      </div>
                     </div>
                     <div className="border-t border-border/40 px-5 py-4">
                       <p className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
@@ -1074,6 +1284,41 @@ function StatCard({
       </div>
       <p className="text-xs text-muted-foreground">{label}</p>
       <p className="mt-0.5 text-xl font-semibold">{value}</p>
+    </div>
+  );
+}
+
+/** Circular daily-goal progress ring (Duolingo-style XP ring). */
+function XpRing({ value, goal }: { value: number; goal: number }) {
+  const pct = Math.min(1, goal > 0 ? value / goal : 0);
+  const radius = 26;
+  const circumference = 2 * Math.PI * radius;
+  return (
+    <div className="relative size-16 shrink-0">
+      <svg viewBox="0 0 64 64" className="size-16 -rotate-90">
+        <circle
+          cx="32"
+          cy="32"
+          r={radius}
+          fill="none"
+          strokeWidth="6"
+          className="stroke-muted"
+        />
+        <circle
+          cx="32"
+          cy="32"
+          r={radius}
+          fill="none"
+          strokeWidth="6"
+          strokeLinecap="round"
+          className="stroke-agri-green transition-all duration-500"
+          strokeDasharray={circumference}
+          strokeDashoffset={circumference * (1 - pct)}
+        />
+      </svg>
+      <span className="absolute inset-0 flex items-center justify-center text-[11px] font-semibold">
+        {value}/{goal}
+      </span>
     </div>
   );
 }

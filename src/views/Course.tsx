@@ -5,6 +5,8 @@ import { useRouter, useParams, usePathname, useSearchParams } from "next/navigat
 import { api } from "@/convex/_generated/api";
 import type { Doc, Id } from "@/convex/_generated/dataModel";
 import { AiAssistant, AssistantToggle } from "@/components/AiAssistant";
+import { CelebrationBurst } from "@/components/CelebrationBurst";
+import { Mascot } from "@/components/Mascot";
 import { AppHeader } from "@/components/AppHeader";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -46,6 +48,7 @@ import {
   Loader2,
   MessageSquare,
   Lock,
+  Sparkles,
   Star,
   Trash2,
   UserRound,
@@ -315,6 +318,14 @@ function QuizBlock({
     passPercent: number;
     pendingReview?: boolean;
   } | null>(null);
+  // One-question-at-a-time stepper (Duolingo-style).
+  const [step, setStep] = useState(0);
+  const [celebrate, setCelebrate] = useState(false);
+  const ask = useAction(api.ai.ask);
+  // Per-question AI explanations, indexed by question ordinal.
+  const [explanations, setExplanations] = useState<
+    Record<number, { loading: boolean; text?: string; error?: string }>
+  >({});
 
   useEffect(() => {
     if (results === undefined) return;
@@ -331,6 +342,13 @@ function QuizBlock({
       ? textAnswers[qi].trim().length > 0
       : answers[qi] !== null,
   );
+  const currentQuestion = block.questions[step];
+  const currentAnswered = currentQuestion
+    ? currentQuestion.open
+      ? textAnswers[step].trim().length > 0
+      : answers[step] !== null
+    : false;
+  const onLastStep = step === block.questions.length - 1;
 
   const handleSubmit = async () => {
     if (!answered || submitting) return;
@@ -368,6 +386,7 @@ function QuizBlock({
       });
       if (queued) dequeueSubmission(queued.id);
       setLastResult(result);
+      if (result.passed) setCelebrate(true);
       setOfflineQueued(false);
     } catch (e) {
       setError(e instanceof Error ? e.message : "Could not submit the quiz.");
@@ -376,8 +395,56 @@ function QuizBlock({
     }
   };
 
+  // Duolingo-Max-style "explain my answer": the assistant unpacks why the
+  // chosen option was wrong and what the misconception is.
+  const explainAnswer = async (qi: number) => {
+    const question = block.questions[qi];
+    if (!question || question.open) return;
+    setExplanations((prev) => ({ ...prev, [qi]: { loading: true } }));
+    try {
+      const result = await ask({
+        courseId,
+        question: [
+          "Explain why my quiz answer was wrong, in 2-4 concise sentences.",
+          `Question: ${question.question}`,
+          `Options: ${question.options.map((o, i) => `${i + 1}) ${o}`).join(" | ")}`,
+          `My answer: ${
+            answers[qi] != null ? question.options[answers[qi]!] : "none"
+          }`,
+          `Correct answer: ${question.options[question.answerIndex]}`,
+          "Say why the correct answer is right and what misconception my choice reflects.",
+        ].join("\n"),
+      });
+      if (result && result.ok) {
+        setExplanations((prev) => ({
+          ...prev,
+          [qi]: { loading: false, text: result.answer },
+        }));
+      } else {
+        setExplanations((prev) => ({
+          ...prev,
+          [qi]: {
+            loading: false,
+            error:
+              (result && result.error) || "Could not get an explanation.",
+          },
+        }));
+      }
+    } catch (e) {
+      setExplanations((prev) => ({
+        ...prev,
+        [qi]: {
+          loading: false,
+          error:
+            e instanceof Error ? e.message : "Could not get an explanation.",
+        },
+      }));
+    }
+  };
+
   return (
-    <div className="border border-border bg-muted/20">
+    <div className="relative border border-border bg-muted/20">
+      <CelebrationBurst show={celebrate} onDone={() => setCelebrate(false)} />
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border bg-muted px-4 py-2.5">
         <span className="flex items-center gap-2 text-xs font-semibold">
           <span className="text-term-green">[quiz]</span>
@@ -387,6 +454,24 @@ function QuizBlock({
           pass mark {block.passPercent}% · {block.questions.length}{" "}
           {block.questions.length === 1 ? "question" : "questions"}
         </span>
+      </div>
+
+      {/* Progress: fills as you step through the questions */}
+      <div className="h-1 w-full bg-muted">
+        <div
+          className="h-full bg-term-green transition-all"
+          style={{
+            width: `${
+              lastResult
+                ? 100
+                : Math.round(
+                    ((step + (currentAnswered ? 1 : 0)) /
+                      Math.max(1, block.questions.length)) *
+                      100,
+                  )
+            }%`,
+          }}
+        />
       </div>
 
       <div className="space-y-4 px-4 py-4">
@@ -405,10 +490,12 @@ function QuizBlock({
         )}
 
         {passed && (
-          <p className="border border-term-green/40 border-l-2 border-l-term-green bg-term-green/[0.07] px-3 py-2 text-xs text-term-green">
-            [ok] passed{lastResult ? ` — ${lastResult.percent}%` : ""} · you
-            may retake anytime
-          </p>
+          <div className="flex items-center gap-3 border border-term-green/40 border-l-2 border-l-term-green bg-term-green/[0.07] px-3 py-2">
+            <Mascot mood="happy" size={36} />
+            <p className="text-xs text-term-green">
+              Nicely done - passed{lastResult ? ` with ${lastResult.percent}%` : ""}! You can retake anytime.
+            </p>
+          </div>
         )}
         {awaitingReview && !passed && (
           <p className="border border-term-amber/40 border-l-2 border-l-term-amber bg-term-amber/[0.07] px-3 py-2 text-xs text-term-amber">
@@ -417,7 +504,15 @@ function QuizBlock({
           </p>
         )}
 
-        {block.questions.map((question, qi) => {
+        {!lastResult && block.questions.length > 1 && (
+          <p className="text-[11px] text-muted-foreground">
+            question {step + 1} of {block.questions.length}
+          </p>
+        )}
+
+        {(lastResult ? block.questions : block.questions.slice(step, step + 1)).map(
+          (question, offset) => {
+            const qi = lastResult ? offset : step + offset;
           const review = question.open
             ? latestOpenGrades && latestOpenGrades[qi] !== null
               ? latestOpenGrades[qi]
@@ -517,6 +612,40 @@ function QuizBlock({
                       : "incorrect"}
                 </p>
               )}
+              {lastResult &&
+                !question.open &&
+                answers[qi] !== question.answerIndex && (
+                  <div className="space-y-2">
+                    {!explanations[qi]?.text && !explanations[qi]?.error && (
+                      <button
+                        type="button"
+                        onClick={() => void explainAnswer(qi)}
+                        disabled={explanations[qi]?.loading}
+                        className="inline-flex items-center gap-1.5 border border-border px-2.5 py-1 text-[11px] font-medium text-muted-foreground transition-colors hover:border-term-green/40 hover:text-term-green disabled:opacity-60"
+                      >
+                        {explanations[qi]?.loading ? (
+                          <Loader2 className="size-3 animate-spin" />
+                        ) : (
+                          <Sparkles className="size-3" />
+                        )}
+                        explain with AI
+                      </button>
+                    )}
+                    {explanations[qi]?.error && (
+                      <p className="text-[11px] text-term-amber">
+                        {explanations[qi].error}
+                      </p>
+                    )}
+                    {explanations[qi]?.text && (
+                      <div className="border border-term-green/30 bg-term-green/[0.05] px-3 py-2 text-xs leading-5 text-foreground/85">
+                        <span className="font-medium text-term-green">
+                          AI:{" "}
+                        </span>
+                        {explanations[qi].text}
+                      </div>
+                    )}
+                  </div>
+                )}
             </div>
           );
         })}
@@ -525,6 +654,17 @@ function QuizBlock({
           <p className="border border-term-amber/40 bg-term-amber/[0.07] px-3 py-2 text-xs text-term-amber">
             {error}
           </p>
+        )}
+
+        {lastResult && !lastResult.passed && !lastResult.pendingReview && (
+          <div className="flex items-center gap-3 border border-term-amber/40 bg-term-amber/[0.07] px-3 py-2">
+            <Mascot mood="encouraging" size={36} />
+            <p className="text-xs text-term-amber">
+              Not quite - {lastResult.percent}% (pass is{" "}
+              {lastResult.passPercent}%). Review the answers above and give it
+              another go.
+            </p>
+          </div>
         )}
 
         {!isAuthenticated ? (
@@ -538,19 +678,41 @@ function QuizBlock({
             to take the quiz and track your result.
           </p>
         ) : (
-          <div className="flex items-center gap-3">
-            <Button
-              size="sm"
-              className="text-xs"
-              disabled={!answered || submitting}
-              onClick={() => void handleSubmit()}
-            >
-              {submitting ? (
-                <Loader2 className="size-3.5 animate-spin" />
-              ) : (
-                "submit answers"
-              )}
-            </Button>
+          <div className="flex flex-wrap items-center gap-3">
+            {!lastResult && step > 0 && (
+              <Button
+                variant="outline"
+                size="sm"
+                className="text-xs"
+                onClick={() => setStep((s) => Math.max(0, s - 1))}
+              >
+                back
+              </Button>
+            )}
+            {!lastResult && !onLastStep && (
+              <Button
+                size="sm"
+                className="text-xs"
+                disabled={!currentAnswered}
+                onClick={() => setStep((s) => s + 1)}
+              >
+                next question
+              </Button>
+            )}
+            {(lastResult || onLastStep) && (
+              <Button
+                size="sm"
+                className="text-xs"
+                disabled={!answered || submitting}
+                onClick={() => void handleSubmit()}
+              >
+                {submitting ? (
+                  <Loader2 className="size-3.5 animate-spin" />
+                ) : (
+                  "submit answers"
+                )}
+              </Button>
+            )}
             {lastResult && (
               <span
                 className={`text-xs font-medium ${
