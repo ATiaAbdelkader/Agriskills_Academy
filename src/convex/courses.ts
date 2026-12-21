@@ -4639,8 +4639,8 @@ export const seed = mutation({
   args: { batch: v.optional(v.number()) },
   handler: async (ctx, args) => {
     const admin = await isAdmin(ctx);
-    const existing = await ctx.db.query("courses").collect();
-    const isEmpty = existing.length === 0;
+    const firstCourse = await ctx.db.query("courses").first();
+    const isEmpty = !firstCourse;
     if (!admin && !isEmpty) {
       throw new Error("Administrator access required.");
     }
