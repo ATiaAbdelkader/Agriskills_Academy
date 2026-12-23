@@ -59,9 +59,9 @@ export const extraCourse76: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "How much of global yield improvement since 1960 is attributed to improved seed genetics?", options: ["10-20% from breeding", "30-40% from irrigation improvements", "50-60% from better seeds and genetics", "Over 80% from synthetic fertilizers"], answerIndex: 2 },
-          { question: "How much yield increase does hybrid vigor (heterosis) typically provide over inbred parents?", options: ["1-5% — barely noticeable", "15-50% — significant commercial advantage", "100-200% — doubling of yield", "No measurable increase in modern hybrids"], answerIndex: 1 },
-          { question: "What is the recommended moisture content for storing most crop seeds long-term?", options: ["25-30% moisture for freshness", "18-20% for flexibility", "Below 13% to prevent mold and preserve viability", "Moisture content does not matter for storage"], answerIndex: 2 },
+          { question: "How much of global yield improvement since 1960 is attributed to improved seed genetics?", options: ["Over 80% from synthetic fertilizers", "50-60% from better seeds and genetics", "30-40% from irrigation improvements", "10-20% from breeding"], answerIndex: 1 },
+          { question: "How much yield increase does hybrid vigor (heterosis) typically provide over inbred parents?", options: ["15-50% — significant commercial advantage", "100-200% — doubling of yield", "No measurable increase in modern hybrids", "1-5% — barely noticeable"], answerIndex: 0 },
+          { question: "What is the recommended moisture content for storing most crop seeds long-term?", options: ["18-20% for flexibility", "Below 13% to prevent mold and preserve viability", "Moisture content does not matter for storage", "25-30% moisture for freshness"], answerIndex: 1 },
           { question: "How long does a single conventional breeding cycle from initial cross to commercial variety typically take?", options: ["1-2 years with modern shortcuts", "3-5 years with marker assistance", "8-12 years using conventional methods", "20+ years regardless of method"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
@@ -103,10 +103,10 @@ export const extraCourse76: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What advantage does Marker-Assisted Selection (MAS) provide over traditional breeding?", options: ["It waits for full plant growth before selecting", "It lets breeders select plants at the seedling stage using DNA markers linked to desired genes", "It grows plants 10x faster in the greenhouse", "It eliminates the need for any field trials"], answerIndex: 1 },
-          { question: "How does CRISPR gene editing differ from traditional transgenic GMO technology?", options: ["CRISPR is slower and more expensive", "CRISPR modifies the plant's own genes precisely without inserting foreign DNA from other species", "CRISPR requires regulatory approval in fewer countries", "There is no functional difference between the two"], answerIndex: 1 },
-          { question: "What is genomic selection and why is it important for complex traits like yield?", options: ["It selects plants by visual inspection of seed size", "It uses genome-wide marker data and statistical models to predict genetic merit before field testing", "It only works for single-gene traits", "It replaces the need for any DNA analysis"], answerIndex: 1 },
-          { question: "How many hectares globally are currently planted with genetically modified (GMO) crops?", options: ["5 million hectares", "50 million hectares", "190+ million hectares", "500+ million hectares"], answerIndex: 2 }
+          { question: "What advantage does Marker-Assisted Selection (MAS) provide over traditional breeding?", options: ["It eliminates the need for any field trials", "It waits for full plant growth before selecting", "It lets breeders select plants at the seedling stage using DNA markers linked to desired genes", "It grows plants 10x faster in the greenhouse"], answerIndex: 2 },
+          { question: "How does CRISPR gene editing differ from traditional transgenic GMO technology?", options: ["CRISPR requires regulatory approval in fewer countries", "There is no functional difference between the two", "CRISPR is slower and more expensive", "CRISPR modifies the plant's own genes precisely without inserting foreign DNA from other species"], answerIndex: 3 },
+          { question: "What is genomic selection and why is it important for complex traits like yield?", options: ["It uses genome-wide marker data and statistical models to predict genetic merit before field testing", "It only works for single-gene traits", "It replaces the need for any DNA analysis", "It selects plants by visual inspection of seed size"], answerIndex: 0 },
+          { question: "How many hectares globally are currently planted with genetically modified (GMO) crops?", options: ["500+ million hectares", "190+ million hectares", "50 million hectares", "5 million hectares"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
     },
@@ -147,9 +147,9 @@ export const extraCourse76: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "How many seed samples does the Svalbard Global Seed Vault store as of 2024?", options: ["100,000 samples from a few countries", "500,000 samples covering major crops only", "1.1 million+ samples from virtually every country", "10 million+ including all wild plant species"], answerIndex: 2 },
-          { question: "What is the Open Source Seed Initiative and why does it matter?", options: ["A seed company competing with major corporations", "A movement keeping improved seed varieties freely available for all farmers to use, save, and share", "A government seed certification program", "A laboratory seed testing standard"], answerIndex: 1 },
-          { question: "How does the Sub1 flood-tolerant rice gene help farmers in flood-prone regions?", options: ["It makes rice grow faster to avoid flooding season", "It enables rice to survive 2+ weeks of complete submergence", "It repels floodwater through root action", "It only works in greenhouses"], answerIndex: 1 },
+          { question: "How many seed samples does the Svalbard Global Seed Vault store as of 2024?", options: ["500,000 samples covering major crops only", "1.1 million+ samples from virtually every country", "10 million+ including all wild plant species", "100,000 samples from a few countries"], answerIndex: 1 },
+          { question: "What is the Open Source Seed Initiative and why does it matter?", options: ["A laboratory seed testing standard", "A seed company competing with major corporations", "A movement keeping improved seed varieties freely available for all farmers to use, save, and share", "A government seed certification program"], answerIndex: 2 },
+          { question: "How does the Sub1 flood-tolerant rice gene help farmers in flood-prone regions?", options: ["It repels floodwater through root action", "It only works in greenhouses", "It makes rice grow faster to avoid flooding season", "It enables rice to survive 2+ weeks of complete submergence"], answerIndex: 3 },
           { question: "What percentage of the global proprietary seed market is controlled by the top four companies?", options: ["About 20%", "About 40%", "About 60%", "About 80%"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
@@ -191,10 +191,10 @@ export const extraCourse76: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What does seed vigor measure that standard germination tests do not?", options: ["Seed color and size", "Speed and uniformity of emergence, especially under environmental stress conditions", "Whether the seed is organic or conventional", "The expected market price of the crop"], answerIndex: 1 },
+          { question: "What does seed vigor measure that standard germination tests do not?", options: ["Speed and uniformity of emergence, especially under environmental stress conditions", "Whether the seed is organic or conventional", "The expected market price of the crop", "Seed color and size"], answerIndex: 0 },
           { question: "What does certified seed guarantee to farmers?", options: ["The highest possible yield in all conditions", "Genetic identity and varietal purity through a tracked multiplication chain", "Organic certification and pesticide-free status", "Lifetime seed supply from the same variety"], answerIndex: 1 },
-          { question: "What is the most practical seed viability test a farmer can perform without laboratory equipment?", options: ["DNA sequencing of each seed", "The ragdoll test — 100 seeds in moist paper towels, counting germination at day 5-7", "Microscopic examination of seed embryo", "Burning seeds and observing flame color"], answerIndex: 1 },
-          { question: "Why can a seed lot test 95% germination in the lab but only 60% emerge in cold field soil?", options: ["The lab test is always wrong", "Lab germination measures potential under ideal conditions, while field emergence depends on vigor under stress", "Cold soil kills all seeds equally", "The farmer planted the seeds upside down"], answerIndex: 1 }
+          { question: "What is the most practical seed viability test a farmer can perform without laboratory equipment?", options: ["Burning seeds and observing flame color", "DNA sequencing of each seed", "The ragdoll test — 100 seeds in moist paper towels, counting germination at day 5-7", "Microscopic examination of seed embryo"], answerIndex: 2 },
+          { question: "Why can a seed lot test 95% germination in the lab but only 60% emerge in cold field soil?", options: ["Cold soil kills all seeds equally", "The farmer planted the seeds upside down", "The lab test is always wrong", "Lab germination measures potential under ideal conditions, while field emergence depends on vigor under stress"], answerIndex: 3 }
         ], passPercent: 70 }
       ]
     },
@@ -235,10 +235,10 @@ export const extraCourse76: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why cannot farmers economically save and replant F1 hybrid seed?", options: ["It is illegal in all countries", "The F2 generation segregates unpredictably, losing the uniformity and hybrid vigor of the F1", "Hybrid seeds have a chemical coating that prevents replanting", "The seeds physically cannot germinate a second time"], answerIndex: 1 },
+          { question: "Why cannot farmers economically save and replant F1 hybrid seed?", options: ["The F2 generation segregates unpredictably, losing the uniformity and hybrid vigor of the F1", "Hybrid seeds have a chemical coating that prevents replanting", "The seeds physically cannot germinate a second time", "It is illegal in all countries"], answerIndex: 0 },
           { question: "What advantage do doubled haploid (DH) techniques offer in breeding programs?", options: ["They produce larger seeds with more nutrients", "They create completely homozygous pure breeding lines in one generation instead of 5-6 years of selfing", "They automatically create hybrid varieties", "They eliminate the need for DNA analysis"], answerIndex: 1 },
-          { question: "How does speed breeding compress the crop improvement timeline?", options: ["By using stronger fertilizers in the field", "By using extended photoperiods (22 hours light) and controlled environments to achieve 4-6 generations per year", "By skipping field trials entirely", "By genetically modifying plants to grow faster"], answerIndex: 1 },
-          { question: "What is the key regulatory distinction between CRISPR-edited crops and traditional transgenic GMOs?", options: ["CRISPR is always more strictly regulated", "CRISPR edits without foreign DNA inserts are increasingly exempt from GMO regulation in many countries", "There is no regulatory difference anywhere in the world", "CRISPR crops are always classified as organic"], answerIndex: 1 }
+          { question: "How does speed breeding compress the crop improvement timeline?", options: ["By genetically modifying plants to grow faster", "By using stronger fertilizers in the field", "By using extended photoperiods (22 hours light) and controlled environments to achieve 4-6 generations per year", "By skipping field trials entirely"], answerIndex: 2 },
+          { question: "What is the key regulatory distinction between CRISPR-edited crops and traditional transgenic GMOs?", options: ["There is no regulatory difference anywhere in the world", "CRISPR crops are always classified as organic", "CRISPR is always more strictly regulated", "CRISPR edits without foreign DNA inserts are increasingly exempt from GMO regulation in many countries"], answerIndex: 3 }
         ], passPercent: 70 }
       ]
     },
@@ -281,8 +281,8 @@ export const extraCourse76: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "According to Harrington's rule of thumb, how does reducing seed moisture content affect storage life?", options: ["Each 1% reduction in moisture content roughly doubles the seed's storage lifespan", "Moisture content has no effect on storage life", "Seeds store better at higher moisture content", "Only temperature matters for seed storage"], answerIndex: 0 },
           { question: "What is the critical difference between orthodox and recalcitrant seeds for conservation?", options: ["Orthodox seeds are larger than recalcitrant seeds", "Orthodox seeds tolerate drying and cold storage; recalcitrant seeds die when dried below 20-30% moisture", "Recalcitrant seeds last longer in storage", "There is no meaningful difference between the two types"], answerIndex: 1 },
-          { question: "Why do gene banks store important seed accessions in at least three geographically separated locations?", options: ["To keep seeds fresher through better climate control", "To protect against catastrophic loss from war, natural disaster, or equipment failure at any single site", "Because different locations have different storage laws", "To speed up distribution to farmers"], answerIndex: 1 },
-          { question: "What is the most practical step a farmer can take for seed supply resilience?", options: ["Import all seeds from international companies", "Learn proper seed saving for open-pollinated varieties and maintain locally adapted populations", "Store all seeds in the freezer regardless of species", "Buy new certified seed from a different company each year"], answerIndex: 1 }
+          { question: "Why do gene banks store important seed accessions in at least three geographically separated locations?", options: ["To speed up distribution to farmers", "To keep seeds fresher through better climate control", "To protect against catastrophic loss from war, natural disaster, or equipment failure at any single site", "Because different locations have different storage laws"], answerIndex: 2 },
+          { question: "What is the most practical step a farmer can take for seed supply resilience?", options: ["Store all seeds in the freezer regardless of species", "Buy new certified seed from a different company each year", "Import all seeds from international companies", "Learn proper seed saving for open-pollinated varieties and maintain locally adapted populations"], answerIndex: 3 }
         ], passPercent: 70 }
       ]
     }

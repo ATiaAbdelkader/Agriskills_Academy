@@ -83,22 +83,22 @@ export const extraCourse46: ExtraCourse = {
             {
               question: "How much more yield can vertical farming produce per m² compared to field farming?",
               options: [
+                "1,000× more",
                 "2-5× more",
                 "10-20× more",
                 "100-390× more",
-                "1,000× more",
               ],
-              answerIndex: 2,
+              answerIndex: 3,
             },
             {
               question: "What percentage of water does vertical farming save compared to traditional agriculture?",
               options: [
-                "30-40%",
-                "50-60%",
-                "70-80%",
                 "95%+",
+                "70-80%",
+                "50-60%",
+                "30-40%",
               ],
-              answerIndex: 3,
+              answerIndex: 0,
             },
             {
               question: "What is the projected global vertical farming market by 2030?",
@@ -113,12 +113,12 @@ export const extraCourse46: ExtraCourse = {
             {
               question: "What is the most common reason vertical farms go bankrupt?",
               options: [
-                "Poor plant quality",
                 "Premature scaling before proving the business model",
                 "Too many competitors",
                 "Plants don't grow indoors",
+                "Poor plant quality",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
           ],
         },
@@ -179,12 +179,12 @@ export const extraCourse46: ExtraCourse = {
             {
               question: "What percentage of operating costs does energy represent in vertical farming?",
               options: [
-                "10-20%",
-                "30-40%",
-                "60-70%",
                 "90%+",
+                "60-70%",
+                "30-40%",
+                "10-20%",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
               question: "What is the target electricity price for a vertical farm to be commercially viable?",
@@ -275,32 +275,32 @@ export const extraCourse46: ExtraCourse = {
             {
               question: "What is the optimal pH range for hydroponic nutrient solutions?",
               options: [
-                "4.0-5.0",
-                "5.5-6.5",
-                "7.0-7.5",
                 "8.0-9.0",
+                "7.0-7.5",
+                "5.5-6.5",
+                "4.0-5.0",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Which hydroponic system uses the least water?",
               options: [
-                "NFT",
                 "DWC",
                 "Drip",
                 "Aeroponics — 95% less than soil farming",
+                "NFT",
               ],
-              answerIndex: 3,
+              answerIndex: 2,
             },
             {
               question: "What is the primary cause of tip burn in lettuce?",
               options: [
-                "Too much nitrogen",
-                "Insufficient calcium transport due to low airflow and high humidity",
                 "pH too low",
                 "Light intensity too high",
+                "Too much nitrogen",
+                "Insufficient calcium transport due to low airflow and high humidity",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What EC (electrical conductivity) range is typical for leafy greens?",
@@ -371,12 +371,12 @@ export const extraCourse46: ExtraCourse = {
             {
               question: "What is the optimal CO2 concentration for accelerated plant growth in vertical farms?",
               options: [
-                "200-400 ppm",
                 "800-1,200 ppm (2-3× ambient)",
                 "2,000-3,000 ppm",
                 "5,000+ ppm",
+                "200-400 ppm",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why is VPD (Vapor Pressure Deficit) more useful than humidity alone?",
@@ -391,22 +391,22 @@ export const extraCourse46: ExtraCourse = {
             {
               question: "What percentage of LED energy is released as heat that must be removed?",
               options: [
-                "10-20%",
-                "30-40%",
-                "60-70%",
                 "95-100%",
+                "60-70%",
+                "30-40%",
+                "10-20%",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
               question: "What is the primary purpose of horizontal airflow fans in vertical farms?",
               options: [
+                "To circulate CO2 only",
                 "To cool the LEDs",
                 "To prevent microclimates, strengthen stems, and keep leaf surfaces dry",
                 "To pollinate the plants",
-                "To circulate CO2 only",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -477,12 +477,12 @@ export const extraCourse46: ExtraCourse = {
             {
               question: "What is the typical harvest cycle for lettuce in a vertical farm?",
               options: [
-                "7-14 days",
-                "25-35 days",
-                "60-90 days",
                 "120+ days",
+                "60-90 days",
+                "25-35 days",
+                "7-14 days",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What percentage of total floor space should be dedicated to growing area?",
@@ -497,12 +497,12 @@ export const extraCourse46: ExtraCourse = {
             {
               question: "What is the recommended 'microgreens-first' strategy for new vertical farms?",
               options: [
-                "Grow only microgreens forever",
-                "Start with microgreens for fast cash flow, then add lettuce and herbs as you scale",
                 "Skip microgreens entirely",
                 "Microgreens are too difficult for beginners",
+                "Grow only microgreens forever",
+                "Start with microgreens for fast cash flow, then add lettuce and herbs as you scale",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -563,12 +563,12 @@ export const extraCourse46: ExtraCourse = {
             {
               question: "What is the typical payback period for a well-managed vertical farm?",
               options: [
-                "1-3 months",
-                "12-18 months",
                 "3-5 years",
                 "10+ years",
+                "1-3 months",
+                "12-18 months",
               ],
-              answerIndex: 2,
+              answerIndex: 0,
             },
             {
               question: "Which market channel provides the highest profit margin?",
@@ -593,12 +593,12 @@ export const extraCourse46: ExtraCourse = {
             {
               question: "What is the recommended scaling strategy for new vertical farm operators?",
               options: [
-                "Build the largest facility possible immediately",
-                "Start with a container/small room, prove the model, optimize, then scale",
                 "Franchise from day one",
                 "Focus only on selling equipment",
+                "Build the largest facility possible immediately",
+                "Start with a container/small room, prove the model, optimize, then scale",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },

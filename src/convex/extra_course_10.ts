@@ -88,32 +88,32 @@ export const extraCourse10: ExtraCourse = {
             {
               question: "An uncalibrated sprayer is best described as:",
               options: [
+                "Not a real concern",
                 "A guess you pay for twice",
                 "A minor inconvenience",
                 "Only a problem on large farms",
-                "Not a real concern",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
             {
               question: "What does under-dosing usually cause?",
               options: [
-                "Pest survival and potential resistance development",
-                "Faster coverage",
                 "Nothing at all",
                 "Higher yields",
+                "Pest survival and potential resistance development",
+                "Faster coverage",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
             {
               question: "Why is over-dosing also a problem?",
               options: [
-                "It wastes money and risks residue violations",
                 "It is cheaper per hectare",
                 "It kills beneficial insects more efficiently",
                 "Labels allow generous over-dosing",
+                "It wastes money and risks residue violations",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
             {
               question: "When should you re-calibrate?",
@@ -189,37 +189,37 @@ export const extraCourse10: ExtraCourse = {
             {
               question: "What is the core calibration formula solving for?",
               options: [
+                "Wind speed tolerance",
                 "Application rate in litres per hectare",
                 "Tank pressure in bar",
                 "Nozzle colour code",
-                "Wind speed tolerance",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
             {
               question: "The sample readout shows an application rate of about:",
-              options: ["8 L/ha", "92 L/ha", "18 L/ha", "1.1 L/ha"],
-              answerIndex: 1,
+              options: ["1.1 L/ha", "8 L/ha", "92 L/ha", "18 L/ha"],
+              answerIndex: 2,
             },
             {
               question: "Why measure speed with a stopwatch instead of trusting the speedometer?",
               options: [
-                "Speedometers are typically 5-15% optimistic",
                 "Speedometers only work on tarmac",
                 "GPS overrides the speedometer automatically",
                 "Tractors do not have speedometers",
+                "Speedometers are typically 5-15% optimistic",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
             {
               question: "Driving 10% faster than calibrated means you apply roughly:",
               options: [
-                "10% more product",
-                "About the same",
                 "10% less product",
                 "Double the product",
+                "10% more product",
+                "About the same",
               ],
-              answerIndex: 2,
+              answerIndex: 0,
             },
           ],
         },
@@ -285,32 +285,32 @@ export const extraCourse10: ExtraCourse = {
             {
               question: "When drift is the primary concern, which nozzle type helps most?",
               options: [
+                "Open-pipe nozzles",
                 "Air-induction",
                 "The oldest nozzle on the boom",
                 "High-pressure fine flat fan",
-                "Open-pipe nozzles",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
             {
               question: "Why replace nozzles as a set?",
               options: [
-                "Mixed-age nozzles spray unevenly and create streaks",
-                "Sets are cheaper per nozzle",
                 "The label requires it",
                 "There is no reason to replace them",
+                "Mixed-age nozzles spray unevenly and create streaks",
+                "Sets are cheaper per nozzle",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
             {
               question: "A nozzle is considered worn when its output exceeds spec by more than:",
               options: [
-                "About 10%",
                 "50%",
                 "1%",
                 "Nozzles never wear out",
+                "About 10%",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
             {
               question: "What does the ISO colour code on a nozzle indicate?",
@@ -380,28 +380,28 @@ export const extraCourse10: ExtraCourse = {
           questions: [
             {
               question: "Wind above roughly what speed means stop and wait?",
-              options: ["50 km/h", "1 km/h", "15 km/h", "Any breeze is fine"],
-              answerIndex: 2,
+              options: ["1 km/h", "15 km/h", "Any breeze is fine", "50 km/h"],
+              answerIndex: 1,
             },
             {
               question: "What is the typical visual sign of a temperature inversion?",
               options: [
+                "Heavy rain approaching",
                 "Strong gusts lifting dust",
                 "Haze or dust hanging motionless near the ground",
                 "Clear blue sky with no clouds",
-                "Heavy rain approaching",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Where should you check the wind before spraying?",
               options: [
-                "At the farm office",
-                "At the field, not the house",
                 "Yesterday's forecast is sufficient",
                 "Nowhere — it never matters",
+                "At the farm office",
+                "At the field, not the house",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "How does boom height affect drift?",
@@ -492,32 +492,32 @@ export const extraCourse10: ExtraCourse = {
             {
               question: "Why does the label specify a particular mixing order?",
               options: [
+                "It affects tank colour",
                 "To prevent dangerous chemical reactions or precipitation",
                 "It is faster that way",
                 "The order is optional and ignored by most operators",
-                "It affects tank colour",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
             {
               question: "After triple-rinsing an empty container, what else must you do?",
               options: [
-                "Puncture it to prevent reuse",
-                "Store it for next season",
                 "Leave it in the field",
                 "Nothing — rinsing is sufficient",
+                "Puncture it to prevent reuse",
+                "Store it for next season",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
             {
               question: "The primary reason to mix on a contained pad is:",
               options: [
-                "To prevent any spill reaching waterways or soil",
                 "To look organized",
                 "To speed up the process",
                 "Regulations require a pad for tax purposes",
+                "To prevent any spill reaching waterways or soil",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
           ],
         },
@@ -592,28 +592,28 @@ export const extraCourse10: ExtraCourse = {
             },
             {
               question: "The sample log lists wind at:",
-              options: ["80 km/h", "0 km/h", "8 km/h", "Wind is not logged"],
-              answerIndex: 2,
+              options: ["0 km/h", "8 km/h", "Wind is not logged", "80 km/h"],
+              answerIndex: 1,
             },
             {
               question: "What is the water-sensitive paper test used for?",
               options: [
-                "Verifying even spray coverage across the boom",
-                "Measuring soil moisture",
                 "Testing fuel quality",
                 "Checking hydraulic pressure",
+                "Verifying even spray coverage across the boom",
+                "Measuring soil moisture",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
             {
               question: "Why should records include weather conditions?",
               options: [
-                "To explain yield differences next year",
-                "To demonstrate safe and legal application conditions",
                 "Records look more complete",
                 "Weather data is optional",
+                "To explain yield differences next year",
+                "To demonstrate safe and legal application conditions",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -690,12 +690,12 @@ export const extraCourse10: ExtraCourse = {
             {
               question: "In Challenge 2, if you continue at 12 km/h instead of the calibrated 8 km/h, by what percentage are you under-dosing?",
               options: [
-                "25% under-dosing",
                 "33% under-dosing (8/12 = 67% of target rate)",
                 "50% under-dosing",
-                "No under-dosing — speed doesn't affect rate"
+                "No under-dosing — speed doesn't affect rate",
+                "25% under-dosing",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What is the correct order for adding products to a tank mix?",
@@ -710,22 +710,22 @@ export const extraCourse10: ExtraCourse = {
             {
               question: "In Challenge 4, at what wind speed should you stop spraying regardless of nozzle type?",
               options: [
+                "Wind speed doesn't matter",
                 "15 km/h",
                 "20 km/h — even with drift-reducing nozzles, risk is too high",
                 "25 km/h",
-                "Wind speed doesn't matter"
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Why does oil-based surfactant go in last during tank mixing?",
               options: [
+                "It improves the color of the mix",
+                "It doesn't matter when it's added",
                 "It is the most expensive product",
                 "Oil-based products are hardest to mix and can cause emulsion problems if added early — adding last ensures proper dispersion",
-                "It improves the color of the mix",
-                "It doesn't matter when it's added"
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },

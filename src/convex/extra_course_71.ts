@@ -57,10 +57,10 @@ export const extraCourse71: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why must livestock monitoring systems process data at the edge rather than streaming raw data to the cloud?", options: ["Clouds are too expensive", "A 200-cow dairy generates 550 MB/day of raw data; edge processing reduces this to 5 MB of summaries, making cellular upload feasible at $2-5/month", "Edge devices are faster", "Cloud processing is illegal for farm data"], answerIndex: 1 },
-          { question: "Which sensor provides the most diagnostic value per dollar for cattle metabolic disease monitoring?", options: ["Smart ear tag", "Rumen bolus -- measures pH and temperature continuously with 3-5 year battery life at $50-100 per animal", "Thermal camera", "GPS collar"], answerIndex: 1 },
-          { question: "What communication protocol is best for pasture cattle that roam across several kilometers?", options: ["Wi-Fi", "Bluetooth", "LoRaWAN -- 2-10 km range, one gateway covers 500+ animals with ultra-low power consumption", "USB cable"], answerIndex: 2 },
-          { question: "What is the recommended pilot strategy before full-scale livestock sensor deployment?", options: ["Buy all sensor types immediately", "Start with one sensor modality on 30-50 animals for one production cycle, validate alerts against veterinary diagnosis, then expand", "Replace all animals with sensor-equipped ones", "Wait until sensors become free"], answerIndex: 1 }
+          { question: "Why must livestock monitoring systems process data at the edge rather than streaming raw data to the cloud?", options: ["Edge devices are faster", "Cloud processing is illegal for farm data", "Clouds are too expensive", "A 200-cow dairy generates 550 MB/day of raw data; edge processing reduces this to 5 MB of summaries, making cellular upload feasible at $2-5/month"], answerIndex: 3 },
+          { question: "Which sensor provides the most diagnostic value per dollar for cattle metabolic disease monitoring?", options: ["Rumen bolus -- measures pH and temperature continuously with 3-5 year battery life at $50-100 per animal", "Thermal camera", "GPS collar", "Smart ear tag"], answerIndex: 0 },
+          { question: "What communication protocol is best for pasture cattle that roam across several kilometers?", options: ["Bluetooth", "LoRaWAN -- 2-10 km range, one gateway covers 500+ animals with ultra-low power consumption", "USB cable", "Wi-Fi"], answerIndex: 1 },
+          { question: "What is the recommended pilot strategy before full-scale livestock sensor deployment?", options: ["Wait until sensors become free", "Buy all sensor types immediately", "Start with one sensor modality on 30-50 animals for one production cycle, validate alerts against veterinary diagnosis, then expand", "Replace all animals with sensor-equipped ones"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -99,10 +99,10 @@ export const extraCourse71: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why do AI livestock monitoring systems need to learn individual baselines rather than using population averages?", options: ["Computers are lazy", "A high-producing Holstein naturally ruminates less than a Jersey; individual baselines catch deviations that population averages miss, reducing false alerts by 40-60%", "Population averages are illegal", "Individual baselines look more impressive"], answerIndex: 1 },
-          { question: "How much can accurate AI estrus detection improve economics for a 200-cow dairy?", options: ["About $100/year", "$33,000/year through 30-35 additional detected heats at $250+ each minus $12,000 system cost", "Nothing -- heat detection is free", "$500,000/year"], answerIndex: 1 },
+          { question: "Why do AI livestock monitoring systems need to learn individual baselines rather than using population averages?", options: ["Population averages are illegal", "Individual baselines look more impressive", "Computers are lazy", "A high-producing Holstein naturally ruminates less than a Jersey; individual baselines catch deviations that population averages miss, reducing false alerts by 40-60%"], answerIndex: 3 },
+          { question: "How much can accurate AI estrus detection improve economics for a 200-cow dairy?", options: ["$33,000/year through 30-35 additional detected heats at $250+ each minus $12,000 system cost", "Nothing -- heat detection is free", "$500,000/year", "About $100/year"], answerIndex: 0 },
           { question: "What does a rumination drop below 200 minutes per day typically indicate in cattle?", options: ["The cow is resting", "Acute acidosis -- a metabolic emergency requiring immediate intervention", "The sensor is broken", "The cow is pregnant"], answerIndex: 1 },
-          { question: "How does computer vision for lameness compare to human observation?", options: ["Human observation is always better", "AI vision detects lameness 2-4 days before visible limping with 85-92% accuracy vs 70-80% for trained observers", "They are exactly the same", "Camera systems cannot detect lameness"], answerIndex: 1 }
+          { question: "How does computer vision for lameness compare to human observation?", options: ["Camera systems cannot detect lameness", "Human observation is always better", "AI vision detects lameness 2-4 days before visible limping with 85-92% accuracy vs 70-80% for trained observers", "They are exactly the same"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -141,10 +141,10 @@ export const extraCourse71: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why should AI livestock monitoring augment rather than replace veterinary decisions?", options: ["Veterinarians are too expensive to replace", "AI excels at detection and recommendation, but treatment decisions require qualified clinical judgment -- the goal is faster, better-informed human decisions", "AI cannot make treatment decisions", "Veterinarians refuse to use AI"], answerIndex: 1 },
-          { question: "What is the most important principle for livestock data privacy?", options: ["Share all data freely", "Read data ownership clauses carefully -- some platforms claim rights to use your data commercially, so negotiate terms and prefer local storage or federated learning", "Data privacy does not matter for farms", "Always use the cheapest platform"], answerIndex: 1 },
+          { question: "Why should AI livestock monitoring augment rather than replace veterinary decisions?", options: ["AI cannot make treatment decisions", "Veterinarians refuse to use AI", "Veterinarians are too expensive to replace", "AI excels at detection and recommendation, but treatment decisions require qualified clinical judgment -- the goal is faster, better-informed human decisions"], answerIndex: 3 },
+          { question: "What is the most important principle for livestock data privacy?", options: ["Read data ownership clauses carefully -- some platforms claim rights to use your data commercially, so negotiate terms and prefer local storage or federated learning", "Data privacy does not matter for farms", "Always use the cheapest platform", "Share all data freely"], answerIndex: 0 },
           { question: "How does a multi-sensor disease prediction system improve over single-sensor monitoring?", options: ["It uses more colors on dashboards", "Combining rumination drop + elevated temperature + reduced feeding provides 85-90% sensitivity, significantly stronger than any single signal alone", "More sensors always means better data", "Single sensors are banned by regulation"], answerIndex: 1 },
-          { question: "What should the first phase of livestock data system implementation focus on?", options: ["Deploy sensors on every animal immediately", "Deploy 30-50 wearable sensors, establish baseline data collection over 14-21 days, and validate alert accuracy against veterinary diagnosis", "Build custom ML models first", "Install cameras before any sensors"], answerIndex: 1 }
+          { question: "What should the first phase of livestock data system implementation focus on?", options: ["Install cameras before any sensors", "Deploy sensors on every animal immediately", "Deploy 30-50 wearable sensors, establish baseline data collection over 14-21 days, and validate alert accuracy against veterinary diagnosis", "Build custom ML models first"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -183,10 +183,10 @@ export const extraCourse71: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "How early can 3D camera systems detect lameness compared to human observation?", options: ["The same day", "2-4 days before human-visible limping, enabling preventive hoof trimming that saves $250-400 per case", "Months before", "Cameras cannot detect lameness"], answerIndex: 1 },
-          { question: "What BCS change over 2 weeks should trigger a ketosis risk alert?", options: ["Any change at all", "A drop of more than 0.5 points from individual baseline indicates negative energy balance", "Only if BCS drops below 1.0", "BCS changes do not predict ketosis"], answerIndex: 1 },
+          { question: "How early can 3D camera systems detect lameness compared to human observation?", options: ["Months before", "Cameras cannot detect lameness", "The same day", "2-4 days before human-visible limping, enabling preventive hoof trimming that saves $250-400 per case"], answerIndex: 3 },
+          { question: "What BCS change over 2 weeks should trigger a ketosis risk alert?", options: ["A drop of more than 0.5 points from individual baseline indicates negative energy balance", "Only if BCS drops below 1.0", "BCS changes do not predict ketosis", "Any change at all"], answerIndex: 0 },
           { question: "Why is consistent lighting essential for camera-based livestock monitoring?", options: ["Animals prefer bright light", "Natural light variation (sunlight/shadow patterns) confuses depth sensors and reduces scoring accuracy by 15-25%", "Cameras need UV light", "Lighting has no effect on accuracy"], answerIndex: 1 },
-          { question: "What accuracy do camera-based body condition scoring systems achieve compared to manual veterinary assessment?", options: ["50-60%", "85-95% agreement with manual scoring on the ICAR 1-5 scale", "100% -- cameras are perfect", "Cameras cannot assess body condition"], answerIndex: 1 }
+          { question: "What accuracy do camera-based body condition scoring systems achieve compared to manual veterinary assessment?", options: ["Cameras cannot assess body condition", "50-60%", "85-95% agreement with manual scoring on the ICAR 1-5 scale", "100% -- cameras are perfect"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -225,10 +225,10 @@ export const extraCourse71: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why does multi-sensor fusion outperform any single sensor for disease prediction?", options: ["More sensors means more data volume", "No single metric is definitive, but combinations of subtle shifts across rumination, temperature, activity, and feeding create reliable diagnostic signatures with 85-92% accuracy", "Single sensors are banned", "Multi-sensor systems are cheaper"], answerIndex: 1 },
-          { question: "What is alert fatigue and why does it kill AI adoption?", options: ["Animals becoming tired of alerts", "Farmers receiving more than 5-8 actionable alerts per day stop checking the system within 2-4 weeks -- strict suppression logic is essential to maintain trust", "Sensors running out of battery", "Software bugs in alert systems"], answerIndex: 1 },
+          { question: "Why does multi-sensor fusion outperform any single sensor for disease prediction?", options: ["Single sensors are banned", "Multi-sensor systems are cheaper", "More sensors means more data volume", "No single metric is definitive, but combinations of subtle shifts across rumination, temperature, activity, and feeding create reliable diagnostic signatures with 85-92% accuracy"], answerIndex: 3 },
+          { question: "What is alert fatigue and why does it kill AI adoption?", options: ["Farmers receiving more than 5-8 actionable alerts per day stop checking the system within 2-4 weeks -- strict suppression logic is essential to maintain trust", "Sensors running out of battery", "Software bugs in alert systems", "Animals becoming tired of alerts"], answerIndex: 0 },
           { question: "How does the supervised learning loop improve AI predictions over time?", options: ["It does not improve predictions", "Staff confirmations/denials become training labels; monthly retraining on accumulated labels improves accuracy 10-15% over 12-18 months", "The loop makes predictions worse", "Monthly retraining is automatic and requires no human input"], answerIndex: 1 },
-          { question: "What is the annual economic impact of AI-powered BRD detection for a 5,000-head feedlot?", options: ["About $10,000", "$150,000-300,000 through earlier detection, lower treatment costs ($100-200 vs $200-300 per case), and reduced mortality (5-8% vs 8-12%)", "About $1 million", "No measurable impact"], answerIndex: 1 }
+          { question: "What is the annual economic impact of AI-powered BRD detection for a 5,000-head feedlot?", options: ["No measurable impact", "About $10,000", "$150,000-300,000 through earlier detection, lower treatment costs ($100-200 vs $200-300 per case), and reduced mortality (5-8% vs 8-12%)", "About $1 million"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -267,10 +267,10 @@ export const extraCourse71: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why must livestock AI systems be designed for weekly internet outages rather than assuming constant connectivity?", options: ["Internet is always reliable on farms", "Steel roofing blocks cellular, rural broadband is shared and limited, and edge computing with store-and-forward caching handles 72+ hours of outage gracefully", "Outages are illegal", "Edge devices cannot store data"], answerIndex: 1 },
-          { question: "What is the 3-year ROI for a 200-cow dairy AI monitoring system?", options: ["50%", "135% -- generating $36,100 in net benefits over 3 years against $13,600 first-year cost declining to $8,600/year", "0% -- it never pays back", "500%"], answerIndex: 1 },
+          { question: "Why must livestock AI systems be designed for weekly internet outages rather than assuming constant connectivity?", options: ["Outages are illegal", "Edge devices cannot store data", "Internet is always reliable on farms", "Steel roofing blocks cellular, rural broadband is shared and limited, and edge computing with store-and-forward caching handles 72+ hours of outage gracefully"], answerIndex: 3 },
+          { question: "What is the 3-year ROI for a 200-cow dairy AI monitoring system?", options: ["135% -- generating $36,100 in net benefits over 3 years against $13,600 first-year cost declining to $8,600/year", "0% -- it never pays back", "500%", "50%"], answerIndex: 0 },
           { question: "What is the most common failure mode that causes AI livestock systems to be abandoned?", options: ["Hardware failure", "Alert fatigue -- too many false positives causes farmers to stop checking within 2-4 weeks", "Internet connectivity", "Sensor battery death"], answerIndex: 1 },
-          { question: "How should a farm evaluate whether AI monitoring is worth the investment?", options: ["Buy the most expensive system", "Count annual disease events, multiply by cost-per-case, add feed waste reduction and labor savings, compare to system costs -- proceed if benefit exceeds cost by 2x within 18 months", "Ask neighbors what they use", "Wait until the technology is free"], answerIndex: 1 }
+          { question: "How should a farm evaluate whether AI monitoring is worth the investment?", options: ["Wait until the technology is free", "Buy the most expensive system", "Count annual disease events, multiply by cost-per-case, add feed waste reduction and labor savings, compare to system costs -- proceed if benefit exceeds cost by 2x within 18 months", "Ask neighbors what they use"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     }

@@ -98,32 +98,32 @@ export const extraCourse18: ExtraCourse = {
             {
               question: "Compost suppresses soil-borne pathogens through:",
               options: [
+                "Creating an acidic environment",
                 "Chemical sterilisation",
                 "Competitive exclusion — beneficial microbes outcompete pathogens for resources",
                 "Killing all microorganisms in the soil",
-                "Creating an acidic environment",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "The economic advantage of compost over synthetic fertilizer includes:",
               options: [
-                "It costs more but works faster",
-                "Lower cost per tonne with multiple benefits (NPK, microbes, structure) lasting 3–5 years",
                 "It is always available free",
                 "It requires no application labour",
+                "It costs more but works faster",
+                "Lower cost per tonne with multiple benefits (NPK, microbes, structure) lasting 3–5 years",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Composting diverts approximately what percentage of household waste from landfills?",
               options: [
-                "5%",
-                "10%",
-                "30%",
                 "90%",
+                "30%",
+                "10%",
+                "5%",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
           ],
         },
@@ -199,12 +199,12 @@ export const extraCourse18: ExtraCourse = {
             {
               question: "Why does a pile with too much nitrogen (<20:1) smell of ammonia?",
               options: [
-                "The pile is too wet",
                 "Excess nitrogen that microbes cannot use escapes as ammonia gas",
                 "The pile is too cold",
                 "Ammonia is produced by worms",
+                "The pile is too wet",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "When should you turn a hot compost pile?",
@@ -219,22 +219,22 @@ export const extraCourse18: ExtraCourse = {
             {
               question: "What does a well-managed hot pile achieve after each turn?",
               options: [
+                "The pile doubles in size",
                 "Temperature drops permanently",
                 "Temperature returns to 60°C+ within 24–48 hours",
                 "Nothing changes",
-                "The pile doubles in size",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Why is the minimum pile size 1 m³?",
               options: [
-                "Smaller piles look unprofessional",
-                "Smaller piles lose heat too fast to sustain thermophilic temperatures",
                 "Larger piles are harder to turn",
                 "Minimum size is arbitrary",
+                "Smaller piles look unprofessional",
+                "Smaller piles lose heat too fast to sustain thermophilic temperatures",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -310,12 +310,12 @@ export const extraCourse18: ExtraCourse = {
             {
               question: "Why are red wigglers preferred over regular earthworms for composting?",
               options: [
-                "They are larger and stronger",
                 "They are surface-dwelling and thrive in decomposing organic matter, unlike deep-burrowing earthworms",
                 "They produce more waste",
                 "They survive in any temperature",
+                "They are larger and stronger",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "How does bokashi differ from traditional composting?",
@@ -340,12 +340,12 @@ export const extraCourse18: ExtraCourse = {
             {
               question: "Bokashi can handle which materials that hot compost cannot?",
               options: [
-                "Dry leaves and straw",
-                "Meat, dairy, and bones",
                 "Wood chips only",
                 "Sand and gravel",
+                "Dry leaves and straw",
+                "Meat, dairy, and bones",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -421,42 +421,42 @@ export const extraCourse18: ExtraCourse = {
             {
               question: "Why is soil pH called the 'master variable'?",
               options: [
-                "It is the easiest test to perform",
                 "It controls nutrient availability regardless of how much nutrient is present in the soil",
                 "It is the only test that matters",
                 "It determines soil colour",
+                "It is the easiest test to perform",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "The difference between 1% and 3% organic matter in water-holding capacity is approximately:",
               options: [
-                "200 gallons per acre",
                 "2,000 gallons per acre",
                 "20,000 gallons per acre",
                 "No measurable difference",
+                "200 gallons per acre",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
               question: "If a soil test shows high phosphorus, you should:",
               options: [
+                "Apply lime immediately",
                 "Add more bone meal to raise it further",
                 "Stop adding phosphorus-containing amendments like manure and bone meal",
                 "Ignore the result",
-                "Apply lime immediately",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Why take 10–15 sub-samples instead of one sample?",
               options: [
-                "It costs the same as one sample",
-                "A single spot does not represent the whole field's variation",
                 "More samples always give higher readings",
                 "It is required by law",
+                "It costs the same as one sample",
+                "A single spot does not represent the whole field's variation",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -532,12 +532,12 @@ export const extraCourse18: ExtraCourse = {
             {
               question: "Why would you choose gypsum over lime to add calcium?",
               options: [
-                "Gypsum is always cheaper",
                 "Gypsum adds calcium without changing pH, making it safe when pH is already correct",
                 "Gypsum works faster than lime",
                 "Lime cannot add calcium",
+                "Gypsum is always cheaper",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "How does gypsum improve clay soil structure?",
@@ -552,22 +552,22 @@ export const extraCourse18: ExtraCourse = {
             {
               question: "Why should lime be applied in autumn rather than spring?",
               options: [
+                "Autumn application has no advantage",
                 "Lime is cheaper in autumn",
                 "Lime takes 3–6 months to fully react, so autumn application is ready for spring planting",
                 "Spring soil is too wet for lime",
-                "Autumn application has no advantage",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Clay soils need more lime than sandy soils to shift pH because:",
               options: [
-                "Clay is more expensive to amend",
-                "Clay particles hold more hydrogen ions (higher buffering capacity)",
                 "Sandy soils absorb lime faster",
                 "It is a tradition with no scientific basis",
+                "Clay is more expensive to amend",
+                "Clay particles hold more hydrogen ions (higher buffering capacity)",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -643,12 +643,12 @@ export const extraCourse18: ExtraCourse = {
             {
               question: "Why apply compost in autumn rather than spring?",
               options: [
-                "Autumn compost is higher quality",
                 "Compost integrates over winter, ready for spring planting without disturbing seedbeds",
                 "Spring soil cannot absorb compost",
                 "Pests are more active in spring",
+                "Autumn compost is higher quality",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What is the trade-off between top-dressing and incorporation?",
@@ -673,12 +673,12 @@ export const extraCourse18: ExtraCourse = {
             {
               question: "Why should fresh compost not be mixed directly with seed?",
               options: [
+                "Compost repels water from seeds",
                 "It is too heavy for seeds to push through",
                 "It can burn germinating roots with high nutrient concentrations and ammonia",
                 "Seeds do not need nutrients",
-                "Compost repels water from seeds",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },

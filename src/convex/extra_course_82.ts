@@ -59,9 +59,9 @@ export const extraCourse82: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How many cores should a composite sample include?", options: ["1-2", "15-25", "100+", "None - one big shovel-full"], answerIndex: 1 },
-          { question: "Why avoid metal buckets when sampling?", options: ["They rust", "Metal contaminates micronutrient tests, especially zinc", "Too heavy", "Soil sticks to them"], answerIndex: 1 },
-          { question: "Why is fall preferred for P and K testing?", options: ["Lab is less busy", "P and K levels are relatively stable post-harvest, giving accurate baseline", "Weather is cooler", "Results come faster"], answerIndex: 1 },
-          { question: "What depth should standard nutrient tests sample to?", options: ["0-5 cm", "0-15 cm", "15-30 cm", "30-60 cm"], answerIndex: 1 }
+          { question: "Why avoid metal buckets when sampling?", options: ["Soil sticks to them", "They rust", "Metal contaminates micronutrient tests, especially zinc", "Too heavy"], answerIndex: 2 },
+          { question: "Why is fall preferred for P and K testing?", options: ["Weather is cooler", "Results come faster", "Lab is less busy", "P and K levels are relatively stable post-harvest, giving accurate baseline"], answerIndex: 3 },
+          { question: "What depth should standard nutrient tests sample to?", options: ["0-15 cm", "15-30 cm", "30-60 cm", "0-5 cm"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -103,8 +103,8 @@ export const extraCourse82: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What does low CEC tell you?", options: ["The lab made an error", "Sandy soil with low nutrient-holding capacity, needing split applications", "High organic matter", "Excess calcium"], answerIndex: 1 },
           { question: "At what pH does aluminum toxicity become a concern?", options: ["Below 8.0", "Around neutral 7.0", "Below approximately 5.5", "pH never affects toxicity"], answerIndex: 2 },
-          { question: "Why can you not compare Olsen P and Bray-P values directly?", options: ["They measure different elements", "They use different extraction chemicals with different solubility", "They test different depths", "One is more accurate"], answerIndex: 1 },
-          { question: "What does very high P with low crop yield usually indicate?", options: ["The farmer should add more phosphorus", "An availability problem such as compaction or root disease, not a supply problem", "The soil test is wrong", "The crop variety is poor"], answerIndex: 1 }
+          { question: "Why can you not compare Olsen P and Bray-P values directly?", options: ["They test different depths", "One is more accurate", "They measure different elements", "They use different extraction chemicals with different solubility"], answerIndex: 3 },
+          { question: "What does very high P with low crop yield usually indicate?", options: ["An availability problem such as compaction or root disease, not a supply problem", "The soil test is wrong", "The crop variety is poor", "The farmer should add more phosphorus"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -145,9 +145,9 @@ export const extraCourse82: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why do silage crops remove more potassium than grain crops?", options: ["They grow taller", "Whole-plant removal takes K stored in stalks and leaves", "Potassium floats in silage", "They do not remove more"], answerIndex: 1 },
-          { question: "What is the correct planning sequence?", options: ["Buy cheap fertilizer first", "Target yield x removal minus soil supply minus credits equals fertilizer need", "Apply maximum allowed by law", "Copy the neighbor's rate"], answerIndex: 1 },
-          { question: "When is the critical nitrogen uptake window for cereals?", options: ["From germination to emergence", "From stem extension through flowering (approximately 4 weeks)", "From planting to harvest evenly", "Only during grain fill"], answerIndex: 1 },
-          { question: "How much atmospheric nitrogen deposition do humid regions typically receive?", options: ["0 kg/ha/year", "10-20 kg/ha/year", "100-200 kg/ha/year", "Atmospheric N does not exist"], answerIndex: 1 }
+          { question: "What is the correct planning sequence?", options: ["Copy the neighbor's rate", "Buy cheap fertilizer first", "Target yield x removal minus soil supply minus credits equals fertilizer need", "Apply maximum allowed by law"], answerIndex: 2 },
+          { question: "When is the critical nitrogen uptake window for cereals?", options: ["From planting to harvest evenly", "Only during grain fill", "From germination to emergence", "From stem extension through flowering (approximately 4 weeks)"], answerIndex: 3 },
+          { question: "How much atmospheric nitrogen deposition do humid regions typically receive?", options: ["10-20 kg/ha/year", "100-200 kg/ha/year", "Atmospheric N does not exist", "0 kg/ha/year"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -189,9 +189,9 @@ export const extraCourse82: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why must surface urea be incorporated quickly?", options: ["Birds eat it", "It volatilizes as ammonia gas, losing 15-40% within days", "It stains the soil", "It dissolves too slowly"], answerIndex: 1 },
-          { question: "What does banded phosphorus improve?", options: ["Nothing", "Early-season P uptake efficiency by 20-30%, especially in cold soils", "Weed control", "Water retention"], answerIndex: 1 },
-          { question: "Why is the 2x2 starter fertilizer placement effective in cold soils?", options: ["It warms the soil", "P diffuses slowly in cold soil, so placing it close to the seed ensures access", "It prevents frost", "It adds more water"], answerIndex: 1 },
-          { question: "How far ahead should lime be applied before planting an acid-sensitive crop?", options: ["Same day", "1-2 weeks", "3-6 months", "After planting"], answerIndex: 2 }
+          { question: "What does banded phosphorus improve?", options: ["Water retention", "Nothing", "Early-season P uptake efficiency by 20-30%, especially in cold soils", "Weed control"], answerIndex: 2 },
+          { question: "Why is the 2x2 starter fertilizer placement effective in cold soils?", options: ["It prevents frost", "It adds more water", "It warms the soil", "P diffuses slowly in cold soil, so placing it close to the seed ensures access"], answerIndex: 3 },
+          { question: "How far ahead should lime be applied before planting an acid-sensitive crop?", options: ["3-6 months", "After planting", "Same day", "1-2 weeks"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -233,9 +233,9 @@ export const extraCourse82: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How often should management zones be re-tested?", options: ["Monthly", "Every 3-4 years, using the same zones and timing", "Never again", "Only after crop failure"], answerIndex: 1 },
-          { question: "What is the biggest economic win in fertility management?", options: ["Buying in bulk only", "Not applying nutrients the soil already supplies", "Always using organic products", "Skipping lime"], answerIndex: 1 },
-          { question: "How much water does each 1% of organic matter in the top 15 cm hold per hectare?", options: ["1,700 liters", "17,000 liters", "170,000 liters", "1,700,000 liters"], answerIndex: 2 },
-          { question: "What is the typical N credit from a soybean crop preceding corn?", options: ["0 kg N/ha", "30-50 kg N/ha", "100-150 kg N/ha", "200+ kg N/ha"], answerIndex: 1 }
+          { question: "What is the biggest economic win in fertility management?", options: ["Skipping lime", "Buying in bulk only", "Not applying nutrients the soil already supplies", "Always using organic products"], answerIndex: 2 },
+          { question: "How much water does each 1% of organic matter in the top 15 cm hold per hectare?", options: ["1,700,000 liters", "1,700 liters", "17,000 liters", "170,000 liters"], answerIndex: 3 },
+          { question: "What is the typical N credit from a soybean crop preceding corn?", options: ["200+ kg N/ha", "100-150 kg N/ha", "30-50 kg N/ha", "0 kg N/ha"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -277,10 +277,10 @@ export const extraCourse82: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why must manure be laboratory-analyzed before application?", options: ["Labs need the business", "Nutrient content varies widely with species, bedding, and storage - guessing wastes money or pollutes", "It is legally required everywhere", "Manure never changes"], answerIndex: 1 },
+          { question: "Why must manure be laboratory-analyzed before application?", options: ["Nutrient content varies widely with species, bedding, and storage - guessing wastes money or pollutes", "It is legally required everywhere", "Manure never changes", "Labs need the business"], answerIndex: 0 },
           { question: "What share of manure nitrogen is typically plant-available in year one?", options: ["100%", "30-50%, as organic N mineralizes slowly", "0%", "10%"], answerIndex: 1 },
-          { question: "Why should manure rates never exceed crop phosphorus need?", options: ["P is expensive to buy", "P builds up in soil and moves to waterways with erosion", "Plants hate P", "P evaporates quickly"], answerIndex: 1 },
-          { question: "What is the best way to stop phosphorus runoff from manure?", options: ["Apply more manure", "Control erosion - P travels on soil particles, plus respect buffers and timing", "Use only liquid manure", "Add lime"], answerIndex: 1 }
+          { question: "Why should manure rates never exceed crop phosphorus need?", options: ["P evaporates quickly", "P is expensive to buy", "P builds up in soil and moves to waterways with erosion", "Plants hate P"], answerIndex: 2 },
+          { question: "What is the best way to stop phosphorus runoff from manure?", options: ["Use only liquid manure", "Add lime", "Apply more manure", "Control erosion - P travels on soil particles, plus respect buffers and timing"], answerIndex: 3 }
         ], passPercent: 70 }
       ]
     }

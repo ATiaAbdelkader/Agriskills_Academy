@@ -58,10 +58,10 @@ export const extraCourse72: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What NDVI range is ideal for quality wine grape production?", options: ["0.8-1.0 -- maximum vigor", "0.4-0.6 -- moderate vigor where flavor concentration is balanced", "0.1-0.2 -- stressed vines produce best wine", "NDVI is not useful for vineyards"], answerIndex: 1 },
-          { question: "How much input waste does zone-based management reduce compared to uniform block management?", options: ["About 5%", "20-40% reduction in wasted inputs by applying treatments only where needed", "Zone management wastes more inputs", "There is no difference"], answerIndex: 1 },
+          { question: "What NDVI range is ideal for quality wine grape production?", options: ["0.1-0.2 -- stressed vines produce best wine", "NDVI is not useful for vineyards", "0.8-1.0 -- maximum vigor", "0.4-0.6 -- moderate vigor where flavor concentration is balanced"], answerIndex: 3 },
+          { question: "How much input waste does zone-based management reduce compared to uniform block management?", options: ["20-40% reduction in wasted inputs by applying treatments only where needed", "Zone management wastes more inputs", "There is no difference", "About 5%"], answerIndex: 0 },
           { question: "What does soil electrical conductivity (EC) mapping primarily reveal?", options: ["Nutrient levels", "Soil texture and drainage differences -- high EC indicates clay/water-holding, low EC indicates sand/fast drainage", "Soil temperature", "Root depth"], answerIndex: 1 },
-          { question: "How many years of NDVI and yield data are recommended before constructing management zones?", options: ["1 year is sufficient", "3+ years to distinguish persistent patterns from seasonal noise", "10 years minimum", "No historical data is needed"], answerIndex: 1 }
+          { question: "How many years of NDVI and yield data are recommended before constructing management zones?", options: ["No historical data is needed", "1 year is sufficient", "3+ years to distinguish persistent patterns from seasonal noise", "10 years minimum"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -100,10 +100,10 @@ export const extraCourse72: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why should winemakers not harvest based on Brix alone?", options: ["Brix does not matter", "Brix 25 does not guarantee quality if tannins are green, anthocyanins have degraded, or acids are too low -- always measure at least three quality dimensions", "Brix measurement is unreliable", "Sugar does not affect wine"], answerIndex: 1 },
-          { question: "How much more revenue per acre does selective multi-pass harvesting generate compared to single-pass?", options: ["About 5% more", "30-60% more by allocating 20% of the block to reserve tier ($4,000-6,000/ton) while capturing premium and entry tiers from the rest", "The same revenue", "Selective harvesting generates less revenue"], answerIndex: 1 },
+          { question: "Why should winemakers not harvest based on Brix alone?", options: ["Brix measurement is unreliable", "Sugar does not affect wine", "Brix does not matter", "Brix 25 does not guarantee quality if tannins are green, anthocyanins have degraded, or acids are too low -- always measure at least three quality dimensions"], answerIndex: 3 },
+          { question: "How much more revenue per acre does selective multi-pass harvesting generate compared to single-pass?", options: ["30-60% more by allocating 20% of the block to reserve tier ($4,000-6,000/ton) while capturing premium and entry tiers from the rest", "The same revenue", "Selective harvesting generates less revenue", "About 5% more"], answerIndex: 0 },
           { question: "When do anthocyanins (red color compounds) typically peak after veraison?", options: ["At harvest", "2-4 weeks post-veraison, then decline -- harvesting too late loses color", "Before veraison", "They do not change after veraison"], answerIndex: 1 },
-          { question: "What accuracy does NIR handheld spectroscopy achieve for Brix measurement?", options: ["+/-5 Brix", "+/-0.5 Brix, enabling non-destructive block-by-block maturity mapping at 1-2 seconds per reading", "+/-0.01 Brix", "NIR cannot measure Brix"], answerIndex: 1 }
+          { question: "What accuracy does NIR handheld spectroscopy achieve for Brix measurement?", options: ["NIR cannot measure Brix", "+/-5 Brix", "+/-0.5 Brix, enabling non-destructive block-by-block maturity mapping at 1-2 seconds per reading", "+/-0.01 Brix"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -142,10 +142,10 @@ export const extraCourse72: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "How does AI-controlled fermentation improve on manual temperature management?", options: ["It eliminates the need for temperature control", "AI maintains +/-0.5C precision (vs +/-2-3C manual), reducing stuck fermentation from 5-8% to <1% and improving wine quality consistency", "AI is less accurate than manual control", "Temperature does not matter for fermentation"], answerIndex: 1 },
+          { question: "How does AI-controlled fermentation improve on manual temperature management?", options: ["AI is less accurate than manual control", "Temperature does not matter for fermentation", "It eliminates the need for temperature control", "AI maintains +/-0.5C precision (vs +/-2-3C manual), reducing stuck fermentation from 5-8% to <1% and improving wine quality consistency"], answerIndex: 3 },
           { question: "What is the most expensive fermentation mistake in red winemaking?", options: ["Using the wrong yeast strain", "Temperature excursions above 30C during active fermentation produce volatile acidity and cooked fruit aromas that cannot be corrected post-fermentation", "Fermenting too slowly", "Using stainless steel tanks"], answerIndex: 1 },
-          { question: "Why is malolactic fermentation prevented in aromatic white wines?", options: ["MLF is illegal for whites", "MLF converts malic acid to lactic acid and adds buttery character that masks the delicate thiol and ester aromatics that define Sauvignon Blanc and Riesling", "MLF makes whites too acidic", "White wine yeast cannot perform MLF"], answerIndex: 1 },
-          { question: "What is the primary cause of stuck fermentation that winemakers can prevent?", options: ["Using glass carboys", "Nutrient deficiency (nitrogen, vitamins) -- proper DAP and organic nitrogen additions at 1/3 sugar depletion prevent most stuck fermentations", "Overcleaning equipment", "Using oak barrels"], answerIndex: 2 }
+          { question: "Why is malolactic fermentation prevented in aromatic white wines?", options: ["MLF converts malic acid to lactic acid and adds buttery character that masks the delicate thiol and ester aromatics that define Sauvignon Blanc and Riesling", "MLF makes whites too acidic", "White wine yeast cannot perform MLF", "MLF is illegal for whites"], answerIndex: 0 },
+          { question: "What is the primary cause of stuck fermentation that winemakers can prevent?", options: ["Nutrient deficiency (nitrogen, vitamins) -- proper DAP and organic nitrogen additions at 1/3 sugar depletion prevent most stuck fermentations", "Overcleaning equipment", "Using oak barrels", "Using glass carboys"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
     },
@@ -185,9 +185,9 @@ export const extraCourse72: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the target winter pruning weight for quality wine grape production?", options: ["10-20 grams per vine", "35-45 grams per vine -- below 30g indicates declining health, above 50g indicates excessive vigor", "100+ grams per vine", "Pruning weight does not matter"], answerIndex: 1 },
-          { question: "Why is fruit zone leaf removal the highest-ROI canopy practice?", options: ["It is free", "At $30-100/acre cost, it delivers 20-40% anthocyanin improvement, 30-50% Botrytis risk reduction, and $200-500/acre quality gain (200-500% ROI)", "It reduces yield the most", "It is required by regulation"], answerIndex: 1 },
-          { question: "How much net annual benefit does zone management generate for a 100-acre Napa vineyard?", options: ["About $1,000", "$21,900-49,700 through input savings ($15-30/acre) and selective harvest revenue ($1,010/acre) minus management costs", "$500,000", "Zone management costs more than it saves"], answerIndex: 1 },
-          { question: "When should leaf removal be performed on red wine grape varieties?", options: ["At bud break", "2-3 weeks post-veraison -- exposes fruit to light for anthocyanin synthesis while avoiding early-season sunburn risk", "During harvest", "In winter during dormancy"], answerIndex: 1 }
+          { question: "Why is fruit zone leaf removal the highest-ROI canopy practice?", options: ["It is required by regulation", "It is free", "At $30-100/acre cost, it delivers 20-40% anthocyanin improvement, 30-50% Botrytis risk reduction, and $200-500/acre quality gain (200-500% ROI)", "It reduces yield the most"], answerIndex: 2 },
+          { question: "How much net annual benefit does zone management generate for a 100-acre Napa vineyard?", options: ["$500,000", "Zone management costs more than it saves", "About $1,000", "$21,900-49,700 through input savings ($15-30/acre) and selective harvest revenue ($1,010/acre) minus management costs"], answerIndex: 3 },
+          { question: "When should leaf removal be performed on red wine grape varieties?", options: ["2-3 weeks post-veraison -- exposes fruit to light for anthocyanin synthesis while avoiding early-season sunburn risk", "During harvest", "In winter during dormancy", "At bud break"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -227,9 +227,9 @@ export const extraCourse72: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What stem water potential (SWP) range is ideal for quality red wine production post-veraison?", options: ["-0.1 to -0.2 MPa -- well-watered vines produce best wine", "-0.4 to -0.6 MPa -- mild stress concentrates flavors without halting photosynthesis", "-0.8 to -1.0 MPa -- stressed vines always produce better wine", "SWP does not matter for wine quality"], answerIndex: 1 },
-          { question: "Why is it critical never to let SWP drop below -0.8 MPa?", options: ["The vine looks ugly", "Stomata close completely, photosynthesis stops, and recovery requires 2-3 weeks of full irrigation with permanent damage to current fruit and next year's bud fruitfulness", "It wastes water", "The soil becomes too dry to measure"], answerIndex: 1 },
-          { question: "What is the total annual benefit of precision RDI for a 200-acre Napa Cabernet vineyard?", options: ["About $5,000", "$204,000-609,600 through 30-40% water savings ($4,000-9,600) plus wine quality premium ($200,000-600,000 on 200 tons)", "$1 million", "Precision irrigation costs more than it saves"], answerIndex: 1 },
-          { question: "When should vines receive full irrigation during the growing season?", options: ["Throughout the entire season", "Budbreak to fruit set for canopy establishment, then reduce to deficit irrigation for quality", "Only after harvest", "Vines never need irrigation"], answerIndex: 1 }
+          { question: "Why is it critical never to let SWP drop below -0.8 MPa?", options: ["The soil becomes too dry to measure", "The vine looks ugly", "Stomata close completely, photosynthesis stops, and recovery requires 2-3 weeks of full irrigation with permanent damage to current fruit and next year's bud fruitfulness", "It wastes water"], answerIndex: 2 },
+          { question: "What is the total annual benefit of precision RDI for a 200-acre Napa Cabernet vineyard?", options: ["$1 million", "Precision irrigation costs more than it saves", "About $5,000", "$204,000-609,600 through 30-40% water savings ($4,000-9,600) plus wine quality premium ($200,000-600,000 on 200 tons)"], answerIndex: 3 },
+          { question: "When should vines receive full irrigation during the growing season?", options: ["Budbreak to fruit set for canopy establishment, then reduce to deficit irrigation for quality", "Only after harvest", "Vines never need irrigation", "Throughout the entire season"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -269,9 +269,9 @@ export const extraCourse72: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the optimal oxygen transmission rate (OTR) for most red wine barrel aging?", options: ["0 mg/L -- completely sealed", "2-5 mg O2 per liter per month, providing controlled micro-oxygenation that polymerizes tannins and develops complexity", "20-30 mg/L -- high oxygen for fast aging", "OTR does not matter for barrel aging"], answerIndex: 1 },
-          { question: "How does AI blending optimization improve on traditional trial blending?", options: ["AI cannot blend wine", "AI reduces blending time from weeks to days, improves vintage-to-vintage consistency, and optimizes reserve allocation, translating to $2-5/bottle premium", "AI eliminates the need for tasting", "Traditional blending is always superior"], answerIndex: 1 },
-          { question: "What is the typical payback period for smart barrel technology in a 5,000-barrel winery?", options: ["5-10 years", "8-18 months through $160,000-385,000 annual benefit vs $110,000-220,000 investment", "Smart barrels never pay back", "1 month"], answerIndex: 1 },
-          { question: "What is the simplest first investment for wineries not yet ready for smart barrels?", options: ["Buy all new French barrels", "A $300 digital density meter providing 60% of the analytical value at 5% of smart barrel cost", "Install cameras in the barrel room", "Hire a consulting enologist"], answerIndex: 1 }
+          { question: "How does AI blending optimization improve on traditional trial blending?", options: ["Traditional blending is always superior", "AI cannot blend wine", "AI reduces blending time from weeks to days, improves vintage-to-vintage consistency, and optimizes reserve allocation, translating to $2-5/bottle premium", "AI eliminates the need for tasting"], answerIndex: 2 },
+          { question: "What is the typical payback period for smart barrel technology in a 5,000-barrel winery?", options: ["Smart barrels never pay back", "1 month", "5-10 years", "8-18 months through $160,000-385,000 annual benefit vs $110,000-220,000 investment"], answerIndex: 3 },
+          { question: "What is the simplest first investment for wineries not yet ready for smart barrels?", options: ["A $300 digital density meter providing 60% of the analytical value at 5% of smart barrel cost", "Install cameras in the barrel room", "Hire a consulting enologist", "Buy all new French barrels"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -311,9 +311,9 @@ export const extraCourse72: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How much additional revenue per acre does selective multi-tier harvesting generate compared to single-pass harvesting?", options: ["About 5% more", "30-60% more by sorting fruit into reserve ($5,000/ton), premium ($2,500/ton), and entry ($1,200/ton) tiers from the same block", "Selective harvesting generates less revenue", "The same revenue"], answerIndex: 1 },
-          { question: "What do multi-year quality maps reveal that single-season maps cannot?", options: ["Nothing additional", "Persistent patterns that justify capital investment: consistently underperforming zones needing replanting, high-quality zones for reserve designation, and vintage-independent zone rankings", "Current weather conditions", "Soil type only"], answerIndex: 1 },
-          { question: "How do data-literate growers capture premium pricing from wineries?", options: ["By charging more without documentation", "By providing zone-separated quality documentation (NIR analysis, yield data, water status history) that justifies 10-20% price premiums over unsubstantiated sales", "Data has no impact on pricing", "By refusing to share any information"], answerIndex: 1 },
-          { question: "What is the net ROI of a full precision viticulture technology stack for a 200-acre premium vineyard?", options: ["50%", "270-800% -- $108,000-320,000 annual returns against $15,000-40,000 investment", "0% -- technology costs exceed returns", "2,000%"], answerIndex: 1 }
+          { question: "What do multi-year quality maps reveal that single-season maps cannot?", options: ["Soil type only", "Nothing additional", "Persistent patterns that justify capital investment: consistently underperforming zones needing replanting, high-quality zones for reserve designation, and vintage-independent zone rankings", "Current weather conditions"], answerIndex: 2 },
+          { question: "How do data-literate growers capture premium pricing from wineries?", options: ["Data has no impact on pricing", "By refusing to share any information", "By charging more without documentation", "By providing zone-separated quality documentation (NIR analysis, yield data, water status history) that justifies 10-20% price premiums over unsubstantiated sales"], answerIndex: 3 },
+          { question: "What is the net ROI of a full precision viticulture technology stack for a 200-acre premium vineyard?", options: ["270-800% -- $108,000-320,000 annual returns against $15,000-40,000 investment", "0% -- technology costs exceed returns", "2,000%", "50%"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     }

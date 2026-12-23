@@ -106,32 +106,32 @@ export const extraCourse39: ExtraCourse = {
             {
               question: "What percentage of global GHG emissions does agriculture account for (direct)?",
               options: [
+                "40-50%",
                 "10-12%",
                 "1-5%",
                 "25-30%",
-                "40-50%",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
             {
               question: "How much does each 1°C temperature increase above optimal reduce wheat yields?",
               options: [
-                "6% reduction",
-                "1% reduction",
                 "20% reduction",
                 "No measurable effect",
+                "6% reduction",
+                "1% reduction",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
             {
               question: "Why does intense rainfall deliver less usable water than moderate rainfall?",
               options: [
-                "Intense rain causes runoff and erosion instead of soil absorption",
                 "Intense rain evaporates faster",
                 "Animals drink less during heavy rain",
                 "Intense rain freezes the soil",
+                "Intense rain causes runoff and erosion instead of soil absorption",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
             {
               question: "What happens to wheat protein content under elevated CO2 levels?",
@@ -222,32 +222,32 @@ export const extraCourse39: ExtraCourse = {
             {
               question: "Which practice provides the most permanent carbon storage in soil?",
               options: [
+                "Compost application",
                 "Biochar (100-1,000+ years stability)",
                 "No-till farming",
                 "Cover cropping",
-                "Compost application",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
             {
               question: "How much water does each 1% increase in soil organic matter hold per acre?",
               options: [
-                "20,000-30,000 gallons",
-                "1,000-2,000 gallons",
                 "100,000+ gallons",
                 "None — organic matter does not affect water",
+                "20,000-30,000 gallons",
+                "1,000-2,000 gallons",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
             {
               question: "What is the current voluntary carbon credit market price range?",
               options: [
-                "$15-$50 per tonne CO2 equivalent",
                 "$1-$5 per tonne",
                 "$100-$500 per tonne",
                 "$0.50-$1 per tonne",
+                "$15-$50 per tonne CO2 equivalent",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
             {
               question: "Which sequestration practice combines the highest rates with permanence?",
@@ -338,32 +338,32 @@ export const extraCourse39: ExtraCourse = {
             {
               question: "What makes Sub1 rice varieties special?",
               options: [
+                "They produce more grain per plant",
                 "They can survive 2+ weeks of complete submergence without dying",
                 "They grow faster than normal rice",
                 "They need no water",
-                "They produce more grain per plant",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
             {
               question: "Why should farmers maintain traditional/heirloom varieties alongside modern ones?",
               options: [
-                "Traditional varieties carry broad adaptation genes needed as conditions shift",
-                "Traditional varieties always produce higher yields",
                 "Modern varieties are illegal in some countries",
                 "Heirloom varieties require less water",
+                "Traditional varieties carry broad adaptation genes needed as conditions shift",
+                "Traditional varieties always produce higher yields",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
             {
               question: "What percentage of irrigated land globally is affected by soil salinization?",
               options: [
-                "20%",
                 "5%",
                 "50%",
                 "Less than 1%",
+                "20%",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
             {
               question: "Which naturally climate-resilient crops evolved in hot, dry African environments?",
@@ -454,32 +454,32 @@ export const extraCourse39: ExtraCourse = {
             {
               question: "How much water can drip irrigation save compared to flood irrigation?",
               options: [
+                "80-90%",
                 "30-60%",
                 "5-10%",
                 "15-20%",
-                "80-90%",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
             {
               question: "In deficit irrigation, during which growth stage should wheat receive full water?",
               options: [
-                "Flowering (the most critical stage for yield determination)",
-                "Germination",
                 "Tillering",
                 "Maturation",
+                "Flowering (the most critical stage for yield determination)",
+                "Germination",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
             {
               question: "How much does 4-6 inches of straw mulch reduce soil evaporation?",
               options: [
-                "25-40% reduction",
                 "5-10% reduction",
                 "90-95% reduction",
                 "No measurable effect",
+                "25-40% reduction",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
             {
               question: "How many gallons of water does 1 inch of rain on a 1,000 sq ft roof collect?",
@@ -570,32 +570,32 @@ export const extraCourse39: ExtraCourse = {
             {
               question: "How much more potent is nitrous oxide (N2O) compared to CO2 as a greenhouse gas?",
               options: [
+                "Equal potency",
                 "298× more potent",
                 "10× more potent",
                 "2× more potent",
-                "Equal potency",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
             {
               question: "What is the dual benefit of precision nitrogen application?",
               options: [
-                "Reduces N2O emissions 30-50% AND saves $20-$40/acre on fertilizer",
-                "Increases yields AND requires more fertilizer",
                 "Reduces water use AND increases pest pressure",
                 "Improves soil quality AND reduces crop yields",
+                "Reduces N2O emissions 30-50% AND saves $20-$40/acre on fertilizer",
+                "Increases yields AND requires more fertilizer",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
             {
               question: "How much methane can Asparagopsis seaweed reduce from cattle?",
               options: [
-                "50-80% reduction in enteric methane",
                 "5-10% reduction",
                 "No effect on methane",
                 "Increases methane production",
+                "50-80% reduction in enteric methane",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
             {
               question: "What is agrivoltaics?",
@@ -676,22 +676,22 @@ export const extraCourse39: ExtraCourse = {
             {
               question: "What is a no-regret adaptation action?",
               options: [
-                "An action that only pays off if the worst climate scenario happens",
                 "An action that pays for itself even if the climate changes less than expected",
                 "An action with no cost at all",
                 "An action that reverses climate change",
+                "An action that only pays off if the worst climate scenario happens",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why review the adaptation roadmap annually?",
               options: [
-                "Because insurance premiums change every year",
                 "Because the plan is legally required",
                 "To update likelihoods with the newest weather records and forecasts",
                 "To satisfy lenders",
+                "Because insurance premiums change every year",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
               question: "Which of these belongs in the first horizon (now to three years)?",

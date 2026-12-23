@@ -96,12 +96,12 @@ export const extraCourse32: ExtraCourse = {
             {
               question: "Why is the 3-day window after first symptoms so critical for disease management?",
               options: [
-                "Diseases only exist for 3 days",
                 "A farmer identifying late blight 3 days after symptoms can save 80% of the crop; at 2 weeks, total loss is likely",
                 "Pesticides expire after 3 days",
                 "Soil nutrients deplete in 3 days",
+                "Diseases only exist for 3 days",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why does the AgroAI system combine visual diagnosis with environmental data rather than using images alone?",
@@ -116,12 +116,12 @@ export const extraCourse32: ExtraCourse = {
             {
               question: "How many images are in the PlantVillage dataset and how many classes?",
               options: [
+                "5,000 images, 5 classes",
                 "10,000 images, 10 classes",
                 "54,306 images across 38 classes (14 crops × healthy + disease variants)",
                 "100,000 images, 100 classes",
-                "5,000 images, 5 classes",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What makes nutrient deficiencies challenging for disease detection models?",
@@ -206,22 +206,22 @@ export const extraCourse32: ExtraCourse = {
             {
               question: "Why do CNNs outperform fully connected networks for plant disease detection?",
               options: [
-                "CNNs have more neurons",
-                "CNNs use convolutional filters that detect local spatial patterns while preserving image structure — fully connected networks destroy spatial relationships",
                 "CNNs require no training data",
                 "CNNs work only on grayscale images",
+                "CNNs have more neurons",
+                "CNNs use convolutional filters that detect local spatial patterns while preserving image structure — fully connected networks destroy spatial relationships",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What disease pattern would a middle convolutional layer (layers 4-8) typically detect?",
               options: [
-                "Individual pixels",
                 "Disease-specific textures like concentric rings (Alternaria), powdery coatings, or angular spot boundaries",
                 "The entire field layout",
                 "Soil composition beneath the leaf",
+                "Individual pixels",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why does stacking three 3×3 convolutions achieve the same receptive field as one 7×7 convolution with fewer parameters?",
@@ -236,12 +236,12 @@ export const extraCourse32: ExtraCourse = {
             {
               question: "What is the purpose of global average pooling before the final classification layer?",
               options: [
+                "It converts images to grayscale",
                 "It increases image resolution",
                 "It collapses spatial dimensions (14×14→1×1) by averaging, reducing parameters from 10M+ to under 2M while maintaining accuracy",
                 "It adds more convolutional filters",
-                "It converts images to grayscale",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -316,22 +316,22 @@ export const extraCourse32: ExtraCourse = {
             {
               question: "Why does transfer learning work so well for plant disease detection despite being pre-trained on general ImageNet images?",
               options: [
-                "ImageNet contains plant disease images",
-                "Early convolutional layers learn universal visual features (edges, textures) that apply to ANY image classification, including plant diseases",
                 "Transfer learning is always better than training from scratch",
                 "ImageNet and plant diseases use the same camera",
+                "ImageNet contains plant disease images",
+                "Early convolutional layers learn universal visual features (edges, textures) that apply to ANY image classification, including plant diseases",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Why is the first fine-tuning phase limited to training only the classification layer with a higher learning rate?",
               options: [
-                "The backbone is broken",
                 "Warm-up phase prevents destroying pre-trained features — the new classification layer needs to adapt first before fine-tuning deeper layers",
                 "It uses less memory",
                 "The backbone cannot be trained",
+                "The backbone is broken",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What happens to the training-validation accuracy gap without data augmentation?",
@@ -346,12 +346,12 @@ export const extraCourse32: ExtraCourse = {
             {
               question: "Why is ColorJitter the most impactful augmentation for plant disease detection?",
               options: [
+                "It adds borders to images",
                 "It reduces image size",
                 "It simulates lighting variations between greenhouses, open fields, and different times of day — the most common source of domain shift",
                 "It converts images to grayscale",
-                "It adds borders to images",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -426,22 +426,22 @@ export const extraCourse32: ExtraCourse = {
             {
               question: "Why must the model be set to eval() mode during validation?",
               options: [
-                "To save memory",
-                "eval() mode disables dropout and batch normalization training behavior — using train mode during validation would give inconsistent results",
                 "To enable gradient computation",
                 "To load pre-trained weights",
+                "To save memory",
+                "eval() mode disables dropout and batch normalization training behavior — using train mode during validation would give inconsistent results",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Why is validation loss (not epoch number) used for model checkpointing?",
               options: [
-                "Epoch numbers are unreliable",
                 "Validation loss directly measures generalization — the best epoch may not be the last one due to overfitting",
                 "Training loss is impossible to compute",
                 "Epoch numbers require extra memory",
+                "Epoch numbers are unreliable",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What problem does gradient accumulation solve?",
@@ -540,32 +540,32 @@ export const extraCourse32: ExtraCourse = {
             {
               question: "Why is recall more important than precision for plant disease detection?",
               options: [
+                "They are equally important for all applications",
                 "Recall is faster to compute",
                 "Missing a disease (false negative) causes crop loss; a false alarm (false positive) only wastes a small amount of fungicide — the cost asymmetry is roughly 10:1",
                 "Precision requires more training data",
-                "They are equally important for all applications",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What does a confusion matrix specifically reveal about disease detection performance?",
               options: [
-                "The model's training time",
-                "Which diseases are commonly confused with each other — for example, late blight confused with early blight vs confused with healthy",
                 "The total number of parameters",
                 "The GPU memory usage",
+                "The model's training time",
+                "Which diseases are commonly confused with each other — for example, late blight confused with early blight vs confused with healthy",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Why is ONNX INT8 quantization important for mobile deployment?",
               options: [
-                "It makes the model more accurate",
                 "It reduces model size by 50-75% and inference time by 30-50%, enabling offline diagnosis on phones without internet",
                 "It adds more classes to the model",
                 "It converts images to text",
+                "It makes the model more accurate",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What monitoring signal indicates a deployed disease detection model is degrading?",
@@ -654,12 +654,12 @@ export const extraCourse32: ExtraCourse = {
             {
               question: "How does Grad-CAM help a farmer trust the disease diagnosis?",
               options: [
+                "It removes the diseased tissue",
                 "It provides a text explanation only",
                 "It generates heatmaps showing exactly which leaf spots triggered the diagnosis, so the farmer can verify the model noticed the same symptoms they see",
                 "It automatically applies treatment",
-                "It removes the diseased tissue",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What is the practical benefit of multi-task learning over single-task classification?",
@@ -674,12 +674,12 @@ export const extraCourse32: ExtraCourse = {
             {
               question: "Why is few-shot learning important for plant disease detection?",
               options: [
-                "It trains faster on large datasets",
-                "Most diseases have <100 labeled examples — prototypical networks can classify new diseases from just 5 examples by learning embedding clusters",
                 "It eliminates the need for training data",
                 "It only works for common diseases",
+                "It trains faster on large datasets",
+                "Most diseases have <100 labeled examples — prototypical networks can classify new diseases from just 5 examples by learning embedding clusters",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "How does IoT sensor data improve visual disease diagnosis?",

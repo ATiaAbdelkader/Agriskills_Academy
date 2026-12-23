@@ -62,7 +62,7 @@ export const extraCourse75: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the core biological process that makes aquaponics work?", options: ["Photosynthesis", "The nitrogen cycle via nitrifying bacteria", "Fermentation of organic matter", "Direct nutrient absorption from soil"], answerIndex: 1 },
           { question: "How much water does aquaponics use compared to conventional soil farming?", options: ["About the same amount", "50% less water", "90% less water", "More water due to evaporation"], answerIndex: 2 },
-          { question: "Why is tilapia the most popular fish species for aquaponics?", options: ["It is the cheapest fish to buy", "It grows fast, tolerates warm water, and handles high stocking densities", "It has the best taste", "It produces the most waste"], answerIndex: 1 },
+          { question: "Why is tilapia the most popular fish species for aquaponics?", options: ["It has the best taste", "It produces the most waste", "It is the cheapest fish to buy", "It grows fast, tolerates warm water, and handles high stocking densities"], answerIndex: 3 },
           { question: "What is the FCR (Feed Conversion Ratio) for tilapia in aquaponics?", options: ["0.5 - meaning it gains more weight than it eats", "1.0 - equal weight gain to feed", "1.6 - requires 1.6 kg feed per 1 kg weight gain", "3.0 - inefficient conversion"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
@@ -104,10 +104,10 @@ export const extraCourse75: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What is the recommended fish stocking density for commercial aquaponics?", options: ["5 kg per 1000 liters", "20 kg per 1000 liters (20 kg/m3)", "100 kg per 1000 liters", "1 kg per 1000 liters"], answerIndex: 1 },
-          { question: "What is the minimum dissolved oxygen level required for aquaponics fish?", options: ["1 mg/L", "3 mg/L", "5 mg/L", "10 mg/L"], answerIndex: 2 },
-          { question: "Which system type offers the highest plant density for commercial leafy green production?", options: ["Media-based grow beds", "NFT channels", "DWC deep water culture", "Vertical towers"], answerIndex: 2 },
-          { question: "Why must aquaponics fish tanks be opaque?", options: ["To keep the water temperature stable", "To prevent algae growth from UV exposure", "Fish prefer darkness", "Opaque tanks are cheaper"], answerIndex: 1 }
+          { question: "What is the recommended fish stocking density for commercial aquaponics?", options: ["20 kg per 1000 liters (20 kg/m3)", "100 kg per 1000 liters", "1 kg per 1000 liters", "5 kg per 1000 liters"], answerIndex: 0 },
+          { question: "What is the minimum dissolved oxygen level required for aquaponics fish?", options: ["10 mg/L", "5 mg/L", "3 mg/L", "1 mg/L"], answerIndex: 1 },
+          { question: "Which system type offers the highest plant density for commercial leafy green production?", options: ["NFT channels", "DWC deep water culture", "Vertical towers", "Media-based grow beds"], answerIndex: 1 },
+          { question: "Why must aquaponics fish tanks be opaque?", options: ["Opaque tanks are cheaper", "To keep the water temperature stable", "To prevent algae growth from UV exposure", "Fish prefer darkness"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -151,8 +151,8 @@ export const extraCourse75: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How much revenue can a well-run commercial aquaponics system generate per square meter per year?", options: ["$1-5 per m2/year", "$15-40 per m2/year", "$100-200 per m2/year", "$500+ per m2/year"], answerIndex: 1 },
-          { question: "Why are conventional pesticides prohibited in aquaponics?", options: ["They are too expensive for the scale", "They kill fish, beneficial bacteria, and contaminate the closed-loop water", "Plants in aquaponics never get pests", "Regulations specifically ban them"], answerIndex: 1 },
-          { question: "What is the most common water chemistry issue in aquaponics systems?", options: ["High nitrate levels", "pH dropping below 6.5 due to nitrification", "Water temperature too high", "Excessive dissolved oxygen"], answerIndex: 1 },
+          { question: "Why are conventional pesticides prohibited in aquaponics?", options: ["Plants in aquaponics never get pests", "Regulations specifically ban them", "They are too expensive for the scale", "They kill fish, beneficial bacteria, and contaminate the closed-loop water"], answerIndex: 3 },
+          { question: "What is the most common water chemistry issue in aquaponics systems?", options: ["pH dropping below 6.5 due to nitrification", "Water temperature too high", "Excessive dissolved oxygen", "High nitrate levels"], answerIndex: 0 },
           { question: "What is the recommended approach to correct falling pH in aquaponics?", options: ["Add baking soda regularly", "Add calcium carbonate or potassium hydroxide gently", "Replace all system water", "Increase fish feeding rate"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
@@ -195,10 +195,10 @@ export const extraCourse75: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "At pH 8.0 and 25°C, approximately what percentage of total ammonia is in the highly toxic NH3 form?", options: ["0.3%", "8.2%", "23%", "53%"], answerIndex: 1 },
-          { question: "Why is the pre-dawn period (2-6 AM) the most dangerous time for dissolved oxygen in aquaponics?", options: ["Fish are most active at night", "No photosynthesis occurs while biological consumption continues", "Water temperature drops to minimum", "Bacteria stop working at night"], answerIndex: 1 },
+          { question: "At pH 8.0 and 25°C, approximately what percentage of total ammonia is in the highly toxic NH3 form?", options: ["53%", "23%", "8.2%", "0.3%"], answerIndex: 2 },
+          { question: "Why is the pre-dawn period (2-6 AM) the most dangerous time for dissolved oxygen in aquaponics?", options: ["Bacteria stop working at night", "Fish are most active at night", "No photosynthesis occurs while biological consumption continues", "Water temperature drops to minimum"], answerIndex: 2 },
           { question: "What is the ideal pH range for most aquaponics systems?", options: ["5.5-6.0 (optimized for plants)", "6.8-7.2 (compromise between fish, plants, and bacteria)", "8.0-8.5 (optimized for bacteria)", "9.0-9.5 (alkaline conditions)"], answerIndex: 1 },
-          { question: "Why should sodium bicarbonate not be used as a long-term pH buffer?", options: ["It is too expensive", "It raises sodium levels to toxic concentrations over time", "It lowers pH instead of raising it", "It promotes algae growth"], answerIndex: 1 }
+          { question: "Why should sodium bicarbonate not be used as a long-term pH buffer?", options: ["It lowers pH instead of raising it", "It promotes algae growth", "It is too expensive", "It raises sodium levels to toxic concentrations over time"], answerIndex: 3 }
         ], passPercent: 70 }
       ]
     },
@@ -240,10 +240,10 @@ export const extraCourse75: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What is the first and most important factor in selecting fish species for aquaponics?", options: ["Market price per kilogram", "Matching species temperature requirements to your climate and energy budget", "How fast the fish grows", "How many fish you can fit in one tank"], answerIndex: 1 },
+          { question: "What is the first and most important factor in selecting fish species for aquaponics?", options: ["Matching species temperature requirements to your climate and energy budget", "How fast the fish grows", "How many fish you can fit in one tank", "Market price per kilogram"], answerIndex: 0 },
           { question: "What happens when aquaponics systems are overstocked beyond the biofilter capacity?", options: ["Plants grow faster due to more nutrients", "Ammonia spikes and oxygen crashes stress or kill fish", "Nothing measurable happens", "The water becomes cleaner faster"], answerIndex: 1 },
-          { question: "What is the recommended quarantine protocol for new fish before introducing them to the main system?", options: ["Release directly into the main tank immediately", "4 weeks in a separate quarantine tank with observation and prophylactic treatment", "24 hours in a bucket then add them", "No quarantine needed for aquaponics fish"], answerIndex: 1 },
-          { question: "How should fish disease be managed in aquaponics systems?", options: ["Add antibiotics directly to the main system", "Focus on prevention through quarantine, biosecurity, and water quality", "Remove all plants and restart the system", "Increase fish feeding to boost immune systems"], answerIndex: 1 }
+          { question: "What is the recommended quarantine protocol for new fish before introducing them to the main system?", options: ["No quarantine needed for aquaponics fish", "Release directly into the main tank immediately", "4 weeks in a separate quarantine tank with observation and prophylactic treatment", "24 hours in a bucket then add them"], answerIndex: 2 },
+          { question: "How should fish disease be managed in aquaponics systems?", options: ["Remove all plants and restart the system", "Increase fish feeding to boost immune systems", "Add antibiotics directly to the main system", "Focus on prevention through quarantine, biosecurity, and water quality"], answerIndex: 3 }
         ], passPercent: 70 }
       ]
     },
@@ -284,10 +284,10 @@ export const extraCourse75: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Which nutrient is most commonly deficient in aquaponics systems despite abundant fish waste?", options: ["Nitrogen", "Potassium, iron, and calcium", "Phosphorus", "Carbon dioxide"], answerIndex: 1 },
+          { question: "Which nutrient is most commonly deficient in aquaponics systems despite abundant fish waste?", options: ["Potassium, iron, and calcium", "Phosphorus", "Carbon dioxide", "Nitrogen"], answerIndex: 0 },
           { question: "What does interveinal yellowing on new leaves indicate in aquaponics?", options: ["Potassium deficiency", "Iron deficiency", "Nitrogen excess", "pH too high"], answerIndex: 1 },
-          { question: "Why do fruiting crops like tomatoes require supplementation in aquaponics?", options: ["Fish waste contains toxins for fruiting plants", "Fish waste is abundant in nitrogen but insufficient in potassium and calcium for fruit development", "Tomatoes cannot grow in water", "Fruiting plants need soil"], answerIndex: 1 },
-          { question: "What is the recommended form of supplemental iron for aquaponics and why?", options: ["Ferrous sulfate (cheap but precipitates at high pH)", "Chelated iron DTPA (remains available across aquaponic pH range)", "Iron oxide (rust, naturally available)", "Metallic iron filings"], answerIndex: 1 }
+          { question: "Why do fruiting crops like tomatoes require supplementation in aquaponics?", options: ["Fruiting plants need soil", "Fish waste contains toxins for fruiting plants", "Fish waste is abundant in nitrogen but insufficient in potassium and calcium for fruit development", "Tomatoes cannot grow in water"], answerIndex: 2 },
+          { question: "What is the recommended form of supplemental iron for aquaponics and why?", options: ["Iron oxide (rust, naturally available)", "Metallic iron filings", "Ferrous sulfate (cheap but precipitates at high pH)", "Chelated iron DTPA (remains available across aquaponic pH range)"], answerIndex: 3 }
         ], passPercent: 70 }
       ]
     }

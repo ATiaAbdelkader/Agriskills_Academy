@@ -93,12 +93,12 @@ export const extraCourse22: ExtraCourse = {
             {
               question: "A 100 m² thatch roof collects how much less water than a metal roof in the same rainfall?",
               options: [
-                "10% less",
                 "50% less — 20,000 L vs 40,000 L due to lower runoff coefficient",
                 "The same amount",
                 "75% less",
+                "10% less",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What does a first flush diverter prevent from entering the storage tank?",
@@ -113,22 +113,22 @@ export const extraCourse22: ExtraCourse = {
             {
               question: "The minimum drinking water requirement per person per year is approximately:",
               options: [
+                "10 liters",
                 "100 liters",
                 "1,000 liters — easily captured from 25 m² of metal roof",
                 "100,000 liters",
-                "10 liters",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "For a 100 m² roof, how much water should the first flush diverter discard?",
               options: [
+                "1,000 liters",
                 "1 liter total",
                 "10–20 liters",
                 "100–200 liters (1–2 liters per m² of roof)",
-                "1,000 liters",
               ],
-              answerIndex: 2,
+              answerIndex: 3,
             },
           ],
         },
@@ -204,12 +204,12 @@ export const extraCourse22: ExtraCourse = {
             {
               question: "Why is ferro-cement more cost-effective than plastic for 50,000 L storage?",
               options: [
-                "Ferro-cement is always cheaper to maintain",
                 "Ferro-cement costs $0.10–0.20/L vs plastic at $0.30–0.50/L — saving approximately 50%",
                 "Plastic tanks cannot hold 50,000 L",
                 "Ferro-cement is lighter to transport",
+                "Ferro-cement is always cheaper to maintain",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "How much pressure does 30 cm of tank elevation provide for drip irrigation?",
@@ -224,22 +224,22 @@ export const extraCourse22: ExtraCourse = {
             {
               question: "What is the minimum clay content required for an effective earthen dam liner?",
               options: [
-                "1–2%",
-                "15–20% — below this, the dam will leak through porous soil",
-                "50%",
                 "100% pure clay only",
+                "50%",
+                "15–20% — below this, the dam will leak through porous soil",
+                "1–2%",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Why must the sediment trap in a tank be cleaned annually?",
               options: [
+                "Annual cleaning is optional",
                 "It improves water taste",
                 "Accumulated debris reduces tank capacity and can clog outlets and emitters",
                 "Sediment traps self-clean naturally",
-                "Annual cleaning is optional",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -315,22 +315,22 @@ export const extraCourse22: ExtraCourse = {
             {
               question: "Why is the filter the most critical component in a drip system?",
               options: [
-                "It makes water flow faster",
-                "Drip emitters have 0.5–1.0 mm passages — unfiltered particles block them within one season",
                 "Filters add nutrients to the water",
                 "Filters are only needed for dirty water sources",
+                "It makes water flow faster",
+                "Drip emitters have 0.5–1.0 mm passages — unfiltered particles block them within one season",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What does a 0.2 bar pressure drop across the filter indicate?",
               options: [
-                "The system is working perfectly",
                 "The filter is clogged and needs cleaning",
                 "The tank is empty",
                 "The emitters are leaking",
+                "The system is working perfectly",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why use pressure-compensating (PC) emitters on sloped fields?",
@@ -426,32 +426,32 @@ export const extraCourse22: ExtraCourse = {
             {
               question: "Why are micro-sprinklers preferred over full-canopy sprinklers for orchards?",
               options: [
+                "Full-canopy sprinklers do not work on trees",
                 "They are more powerful",
                 "They wet only the tree canopy radius, reducing weeds between trees and using 30–40% less water",
                 "They cost less to purchase",
-                "Full-canopy sprinklers do not work on trees",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "A sprinkler delivering 40 mm/hour on clay soil (infiltration 10 mm/hour) creates:",
               options: [
-                "Perfect irrigation conditions",
-                "30 mm/hour of runoff carrying topsoil, nutrients, and pesticides",
                 "No measurable effect",
                 "Improved soil structure",
+                "Perfect irrigation conditions",
+                "30 mm/hour of runoff carrying topsoil, nutrients, and pesticides",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "The 'tuna can test' for sprinkler precipitation rate works by:",
               options: [
-                "Measuring water temperature",
                 "Timing how long it takes to collect 1 cm of water — under 3 minutes likely exceeds clay soil infiltration",
                 "Testing water chemistry",
                 "Counting fish in the can",
+                "Measuring water temperature",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Micro-sprinklers should be positioned at which part of the tree?",
@@ -537,32 +537,32 @@ export const extraCourse22: ExtraCourse = {
             {
               question: "At what tensiometer reading should you irrigate most vegetables?",
               options: [
-                "0 kPa — when saturated",
-                "30–50 kPa — before plants become stressed",
-                "100 kPa — at wilting point",
                 "200 kPa — well past wilting",
+                "100 kPa — at wilting point",
+                "30–50 kPa — before plants become stressed",
+                "0 kPa — when saturated",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Deep and infrequent watering encourages roots to:",
               options: [
+                "Stop growing entirely",
                 "Stay near the surface where water is always available",
                 "Grow downward into deeper moisture reserves, increasing drought resilience",
                 "Shrink and become less productive",
-                "Stop growing entirely",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Why is midday watering less efficient than dawn watering?",
               options: [
-                "Plants cannot absorb water at midday",
-                "30–40% of midday water is lost to evaporation due to heat and wind",
                 "Midday water is too warm for plants",
                 "No measurable difference between timing",
+                "Plants cannot absorb water at midday",
+                "30–40% of midday water is lost to evaporation due to heat and wind",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "How much water can a 5–8 cm mulch layer save through reduced evaporation?",
@@ -648,12 +648,12 @@ export const extraCourse22: ExtraCourse = {
             {
               question: "Why is subsurface delivery critical for greywater irrigation?",
               options: [
-                "It looks more professional",
                 "Soil microorganisms destroy pathogens within hours below the surface — eliminating contamination risk",
                 "Surface delivery uses more water",
                 "Subsurface delivery is cheaper",
+                "It looks more professional",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "A laundry-to-landscape (L2L) system costs approximately:",
@@ -668,22 +668,22 @@ export const extraCourse22: ExtraCourse = {
             {
               question: "Greywater differs from blackwater because it:",
               options: [
+                "Requires treatment at a sewage plant",
                 "Contains faecal bacteria",
                 "Contains soaps and food particles but not faecal contamination",
                 "Is always safe for drinking",
-                "Requires treatment at a sewage plant",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Which crops should never be irrigated with greywater?",
               options: [
-                "Fruit trees with subsurface drip",
-                "Root vegetables (carrots, radishes) that contact soil directly",
                 "Ornamental plants",
                 "None — greywater is safe for all crops with proper delivery",
+                "Fruit trees with subsurface drip",
+                "Root vegetables (carrots, radishes) that contact soil directly",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },

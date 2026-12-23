@@ -88,42 +88,42 @@ export const extraCourse13: ExtraCourse = {
             {
               question: "What does agribusiness include beyond the farm gate?",
               options: [
-                "Only crop production",
                 "The full chain from inputs to retail",
                 "Only processing plants",
                 "Just the farm machinery",
+                "Only crop production",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "A farmer who only understands the inner ring of agribusiness is:",
               options: [
+                "Already running a complete agribusiness",
                 "Operating blind to market and policy forces",
                 "More profitable than diversified farms",
                 "Immune to price fluctuations",
-                "Already running a complete agribusiness",
-              ],
-              answerIndex: 0,
-            },
-            {
-              question: "The difference between subsistence farming and agribusiness is primarily:",
-              options: [
-                "The size of the farm",
-                "Intentional economic decision-making with measurable returns",
-                "The type of crops grown",
-                "Access to modern machinery only",
               ],
               answerIndex: 1,
             },
             {
+              question: "The difference between subsistence farming and agribusiness is primarily:",
+              options: [
+                "Access to modern machinery only",
+                "The size of the farm",
+                "Intentional economic decision-making with measurable returns",
+                "The type of crops grown",
+              ],
+              answerIndex: 2,
+            },
+            {
               question: "Which support service helps farmers manage income volatility?",
               options: [
-                "Crop insurance and financial planning",
                 "Faster tractors",
                 "Larger storage sheds",
                 "More land",
+                "Crop insurance and financial planning",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
           ],
         },
@@ -198,12 +198,12 @@ export const extraCourse13: ExtraCourse = {
             {
               question: "Each step in the value chain adds what?",
               options: [
-                "Only cost",
                 "Value, cost, and risk",
                 "Only value",
                 "Only paperwork",
+                "Only cost",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "In the coffee example, the biggest margin gap occurs between:",
@@ -218,22 +218,22 @@ export const extraCourse13: ExtraCourse = {
             {
               question: "Going direct-to-buyer means the farmer now carries:",
               options: [
+                "Just the marketing costs",
                 "Only profit",
                 "Logistics, quality assurance, and payment risk previously handled by middlemen",
                 "Zero additional responsibility",
-                "Just the marketing costs",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What primarily determines the farm-gate price a seller receives?",
               options: [
-                "The buyer's next-best alternative and market structure",
                 "How hard the farmer worked",
                 "The total cost of production",
                 "Government price controls alone",
+                "The buyer's next-best alternative and market structure",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
           ],
         },
@@ -309,12 +309,12 @@ export const extraCourse13: ExtraCourse = {
             {
               question: "When should you decide who you sell to?",
               options: [
-                "After harvest when you see the quality",
                 "Before you plant",
                 "At the elevator",
                 "Never — buyers find you",
+                "After harvest when you see the quality",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "A forward contract trades upside potential for:",
@@ -329,22 +329,22 @@ export const extraCourse13: ExtraCourse = {
             {
               question: "The 'market mix' approach recommends:",
               options: [
+                "Avoiding contracts entirely",
                 "Selling 100% on the spot market",
                 "Layering multiple channels to balance risk and opportunity",
                 "Only using direct-to-consumer sales",
-                "Avoiding contracts entirely",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Direct-to-consumer sales capture the highest margin because they:",
               options: [
-                "Eliminate all production costs",
-                "Remove intermediaries and sell at retail-equivalent prices",
                 "Are tax-free",
                 "Require no additional effort from the farmer",
+                "Eliminate all production costs",
+                "Remove intermediaries and sell at retail-equivalent prices",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -420,12 +420,12 @@ export const extraCourse13: ExtraCourse = {
             {
               question: "What does an enterprise budget show?",
               options: [
-                "The total farm debt",
                 "Whether one enterprise earns its keep",
                 "The weather forecast",
                 "The market price history",
+                "The total farm debt",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "The contribution margin equals:",
@@ -440,12 +440,12 @@ export const extraCourse13: ExtraCourse = {
             {
               question: "If the market price falls below break-even price:",
               options: [
+                "The government covers the difference",
                 "You still make a profit at higher yields",
                 "You lose money even at full yield",
                 "Nothing changes because costs are fixed",
-                "The government covers the difference",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Why should revenue projections use conservative estimates?",
@@ -531,22 +531,22 @@ export const extraCourse13: ExtraCourse = {
             {
               question: "Which category of risk does weather drought fall under?",
               options: [
+                "Financial risk",
                 "Price risk",
                 "Institutional risk",
                 "Production risk",
-                "Financial risk",
               ],
-              answerIndex: 2,
+              answerIndex: 3,
             },
             {
               question: "The audit flagged price risk as high because of:",
               options: [
-                "Too many buyers competing",
                 "Single buyer with no contract",
                 "Low production costs",
                 "Strong brand loyalty",
+                "Too many buyers competing",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "A cash reserve of 3–6 months of working capital helps survive:",
@@ -561,12 +561,12 @@ export const extraCourse13: ExtraCourse = {
             {
               question: "The farms that survive droughts are typically those with:",
               options: [
+                "The most employees",
                 "The highest crop yields",
                 "The best cash reserves and diversified income",
                 "The largest land area",
-                "The most employees",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -642,22 +642,22 @@ export const extraCourse13: ExtraCourse = {
             {
               question: "What should come before borrowing for expansion?",
               options: [
-                "Buying new equipment",
-                "Reinvesting retained earnings",
                 "Adding land",
                 "Hiring more staff",
+                "Buying new equipment",
+                "Reinvesting retained earnings",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "A 20-year land purchase loan repaid in 3 years creates:",
               options: [
-                "Healthy cash flow",
                 "Cash flow pressure that can break the business",
                 "Maximum tax deductions",
                 "No impact on operations",
+                "Healthy cash flow",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What is the most common cause of farm insolvency?",
@@ -672,12 +672,12 @@ export const extraCourse13: ExtraCourse = {
             {
               question: "Why are financial records described as a 'passport to financing'?",
               options: [
+                "They replace collateral requirements",
                 "They reduce your tax bill",
                 "Lenders require them to assess creditworthiness and loan eligibility",
                 "They guarantee loan approval",
-                "They replace collateral requirements",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },

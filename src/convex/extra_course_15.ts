@@ -103,22 +103,22 @@ export const extraCourse15: ExtraCourse = {
             {
               question: "When a project is managed like an operation, what typically happens?",
               options: [
+                "Nothing changes — they are the same thing",
                 "It finishes early and under budget",
                 "Scope creeps, budgets drift, and it never truly ends",
                 "It becomes more efficient over time",
-                "Nothing changes — they are the same thing",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Growing crops is best classified as:",
               options: [
-                "A project with a fixed end date",
-                "An operation that repeats each season",
                 "A one-time deliverable",
                 "A temporary effort",
+                "A project with a fixed end date",
+                "An operation that repeats each season",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "The Project Management Institute estimates organisations waste what percentage of investment due to poor project management?",
@@ -199,12 +199,12 @@ export const extraCourse15: ExtraCourse = {
             {
               question: "Why is defining 'out of scope' items critical?",
               options: [
-                "To make the document longer",
                 "So the project does not quietly grow through scope creep",
                 "They are always included anyway",
                 "It is a bank requirement only",
+                "To make the document longer",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Which of these is a properly SMART success criterion?",
@@ -219,22 +219,22 @@ export const extraCourse15: ExtraCourse = {
             {
               question: "The 'while we're at it' syndrome refers to:",
               options: [
+                "Underestimating project budgets",
                 "Efficient project execution",
                 "Adding scope creep items that multiply cost, time, and risk",
                 "Completing tasks ahead of schedule",
-                "Underestimating project budgets",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "The sample project lists block 5 as:",
               options: [
-                "The main deliverable",
-                "Out of scope",
                 "The success metric",
                 "The project owner",
+                "The main deliverable",
+                "Out of scope",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -305,12 +305,12 @@ export const extraCourse15: ExtraCourse = {
             {
               question: "What is the critical path?",
               options: [
-                "The shortest set of tasks",
                 "The longest sequence of dependent tasks that determines minimum project duration",
                 "The most expensive tasks",
                 "The tasks assigned to the most experienced workers",
+                "The shortest set of tasks",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why is the weather contingency higher for agricultural projects than construction?",
@@ -325,22 +325,22 @@ export const extraCourse15: ExtraCourse = {
             {
               question: "The weather contingency should be treated as:",
               options: [
+                "A sign the budget was wrong",
                 "Extra money to spend on scope additions",
                 "Allocated budget for known uncertainty that is tracked separately",
                 "An estimate to ignore if weather is good",
-                "A sign the budget was wrong",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "A plan's assumptions are important because:",
               options: [
-                "They make the document look professional",
-                "When assumptions change, the plan and estimates must change too",
                 "They are only needed for bank submissions",
                 "Assumptions are always correct",
+                "They make the document look professional",
+                "When assumptions change, the plan and estimates must change too",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -411,12 +411,12 @@ export const extraCourse15: ExtraCourse = {
             {
               question: "What are the three dimensions of weekly tracking?",
               options: [
-                "Cost, speed, and appearance",
                 "Schedule, budget, and quality",
                 "Staff, equipment, and weather",
                 "Inputs, outputs, and waste",
+                "Cost, speed, and appearance",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why is catching a quality failure at the weekly walk much cheaper than at commissioning?",
@@ -431,22 +431,22 @@ export const extraCourse15: ExtraCourse = {
             {
               question: "An amber traffic-light status means:",
               options: [
+                "The project has failed and must restart",
                 "The project is finished",
                 "At risk — the owner has identified a risk and is implementing a response",
                 "Everything is perfect, no action needed",
-                "The project has failed and must restart",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "The most dangerous phrase in project tracking is:",
               options: [
-                "We need more budget",
-                "'It's fine, we'll catch up' — optimism without action",
                 "Let's add scope",
                 "The weather was bad",
+                "We need more budget",
+                "'It's fine, we'll catch up' — optimism without action",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -522,12 +522,12 @@ export const extraCourse15: ExtraCourse = {
             {
               question: "A risk scored as likelihood 4 × impact 4 = 16 is classified as:",
               options: [
-                "Low — accept and monitor",
-                "Medium — mitigate but do not escalate",
                 "High — immediate action required",
                 "Negligible — ignore it",
+                "Low — accept and monitor",
+                "Medium — mitigate but do not escalate",
               ],
-              answerIndex: 2,
+              answerIndex: 0,
             },
             {
               question: "When a pump supplier wants to substitute a different model, what should you do?",
@@ -552,12 +552,12 @@ export const extraCourse15: ExtraCourse = {
             {
               question: "Why is 'everyone' not a valid risk owner?",
               options: [
-                "Too many people cannot coordinate a response",
-                "When everyone owns a risk, no one is accountable for acting on it",
                 "The bank does not accept shared ownership",
                 "Risk registers only allow single words",
+                "Too many people cannot coordinate a response",
+                "When everyone owns a risk, no one is accountable for acting on it",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -633,12 +633,12 @@ export const extraCourse15: ExtraCourse = {
             {
               question: "Why is proper handover critical for agricultural projects?",
               options: [
-                "It makes the contractor look professional",
                 "Without a trained operator and documentation, the system degrades within two seasons",
                 "It is only needed for expensive projects",
                 "Banks require it for future loans",
+                "It makes the contractor look professional",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "The three questions for a lessons-learned session are:",
@@ -653,22 +653,22 @@ export const extraCourse15: ExtraCourse = {
             {
               question: "The lessons-learned session should be held:",
               options: [
+                "At the start of the next project",
                 "Six months after project completion",
                 "Within two weeks of completion while memories are fresh",
                 "Only when problems occurred",
-                "At the start of the next project",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "The true measure of a project's success is:",
               options: [
-                "Finishing exactly on the planned date",
-                "Whether the deliverable is still performing well two years later",
                 "How many pages the final report contains",
                 "The number of team members involved",
+                "Finishing exactly on the planned date",
+                "Whether the deliverable is still performing well two years later",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },

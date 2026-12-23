@@ -59,10 +59,10 @@ export const extraCourse81: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "When is the seatbelt required?", options: ["Only on roads", "Always - most fatal incidents happen during short low-speed moves", "Only with loaders", "Never on flat ground"], answerIndex: 1 },
-          { question: "What must be checked before starting the engine?", options: ["Radio volume", "Controls in neutral, PTO disengaged, brake status known", "Fuel price", "Weather app"], answerIndex: 1 },
-          { question: "What happens when a front loader is attached without rear ballast?", options: ["Nothing changes", "The rear becomes dangerously light, increasing rollover risk", "The tractor gains speed", "Fuel consumption decreases"], answerIndex: 1 },
-          { question: "How much horsepower per meter is needed for moldboard plowing?", options: ["8-12 hp/m", "15-20 hp/m", "25-35 hp/m", "50-60 hp/m"], answerIndex: 2 }
+          { question: "When is the seatbelt required?", options: ["Never on flat ground", "Only on roads", "Always - most fatal incidents happen during short low-speed moves", "Only with loaders"], answerIndex: 2 },
+          { question: "What must be checked before starting the engine?", options: ["Fuel price", "Weather app", "Radio volume", "Controls in neutral, PTO disengaged, brake status known"], answerIndex: 3 },
+          { question: "What happens when a front loader is attached without rear ballast?", options: ["The rear becomes dangerously light, increasing rollover risk", "The tractor gains speed", "Fuel consumption decreases", "Nothing changes"], answerIndex: 0 },
+          { question: "How much horsepower per meter is needed for moldboard plowing?", options: ["50-60 hp/m", "25-35 hp/m", "15-20 hp/m", "8-12 hp/m"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
     },
@@ -103,8 +103,8 @@ export const extraCourse81: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "When do you connect or adjust a PTO-driven implement?", options: ["Engine idling", "Engine off, key out, PTO disengaged", "PTO at half speed", "Whenever convenient"], answerIndex: 1 },
-          { question: "What happens if the driveshaft is too long?", options: ["Nothing", "It bottoms out and destroys itself", "It runs faster", "It saves fuel"], answerIndex: 1 },
-          { question: "Why must PTO universal joints be in-phase?", options: ["To save fuel", "Out-of-phase joints cause severe vibration and potential catastrophic failure", "It is a legal requirement", "To increase torque"], answerIndex: 1 },
+          { question: "What happens if the driveshaft is too long?", options: ["It saves fuel", "Nothing", "It bottoms out and destroys itself", "It runs faster"], answerIndex: 2 },
+          { question: "Why must PTO universal joints be in-phase?", options: ["It is a legal requirement", "To increase torque", "To save fuel", "Out-of-phase joints cause severe vibration and potential catastrophic failure"], answerIndex: 3 },
           { question: "What is the approximate tip speed of a 1,000 rpm PTO shaft at its surface?", options: ["1.0 m/s", "4.5 m/s", "8.0 m/s", "15.0 m/s"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
@@ -147,9 +147,9 @@ export const extraCourse81: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What causes most rear rollovers?", options: ["Rain", "Hitching above drawbar height or sudden clutch release when stuck", "Old fuel", "Flat tires"], answerIndex: 1 },
-          { question: "How should you cross steep slopes?", options: ["Across the slope at speed", "Up and down where possible, slowly", "In reverse", "Sideways in neutral"], answerIndex: 1 },
+          { question: "How should you cross steep slopes?", options: ["Up and down where possible, slowly", "In reverse", "Sideways in neutral", "Across the slope at speed"], answerIndex: 0 },
           { question: "Why is a seatbelt required even with a ROPS?", options: ["Legal formality only", "Without it, you can be thrown outside the protective zone during a rollover", "To prevent fatigue", "It helps with steering"], answerIndex: 1 },
-          { question: "At what slope angle does a standard tractor become extremely dangerous?", options: ["5 degrees", "10 degrees", "15-20 degrees", "Only at 30+ degrees"], answerIndex: 2 }
+          { question: "At what slope angle does a standard tractor become extremely dangerous?", options: ["Only at 30+ degrees", "15-20 degrees", "10 degrees", "5 degrees"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
     },
@@ -191,9 +191,9 @@ export const extraCourse81: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the optimal wheel slip range?", options: ["0%", "8-12%", "30-40%", "50%+"], answerIndex: 1 },
-          { question: "Why does overlap matter?", options: ["Looks professional", "Overlap wastes seed, fertilizer, and fuel by 5-10%", "It improves germination", "Regulations require overlap"], answerIndex: 1 },
-          { question: "What happens with wheel slip well below 8%?", options: ["Maximum efficiency", "The tractor is over-ballasted, causing excess soil compaction and wasted fuel", "Fuel consumption drops", "Tires last longer"], answerIndex: 1 },
-          { question: "How much can reducing overlap from 10% to 3% save in fertilizer alone on 100 hectares?", options: ["$100-200", "$1,400-3,500", "$10,000-15,000", "No savings"], answerIndex: 1 }
+          { question: "Why does overlap matter?", options: ["Regulations require overlap", "Looks professional", "Overlap wastes seed, fertilizer, and fuel by 5-10%", "It improves germination"], answerIndex: 2 },
+          { question: "What happens with wheel slip well below 8%?", options: ["Fuel consumption drops", "Tires last longer", "Maximum efficiency", "The tractor is over-ballasted, causing excess soil compaction and wasted fuel"], answerIndex: 3 },
+          { question: "How much can reducing overlap from 10% to 3% save in fertilizer alone on 100 hectares?", options: ["$1,400-3,500", "$10,000-15,000", "No savings", "$100-200"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -233,10 +233,10 @@ export const extraCourse81: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "At what pressure does a typical tractor hydraulic system operate?", options: ["10-20 psi", "100-200 psi", "2,000-4,000 psi (150-300 bar)", "10,000+ psi"], answerIndex: 2 },
-          { question: "Why is hydraulic fluid contamination so dangerous to the system?", options: ["It changes color", "Particles as small as 10-20 microns score pump surfaces and cause internal leakage", "It causes overheating", "It has no effect"], answerIndex: 1 },
-          { question: "Why should you never work under a raised quick-hitch implement?", options: ["It is uncomfortable", "Hydraulic pressure can drop suddenly, causing the implement to fall", "It blocks light", "Regulations prohibit it"], answerIndex: 1 },
-          { question: "How often should hydraulic fluid level be checked?", options: ["Once a year", "Weekly, with engine running and hydraulic at operating temperature", "Never - it is sealed", "Only when changing filters"], answerIndex: 1 }
+          { question: "At what pressure does a typical tractor hydraulic system operate?", options: ["100-200 psi", "2,000-4,000 psi (150-300 bar)", "10,000+ psi", "10-20 psi"], answerIndex: 1 },
+          { question: "Why is hydraulic fluid contamination so dangerous to the system?", options: ["It has no effect", "It changes color", "Particles as small as 10-20 microns score pump surfaces and cause internal leakage", "It causes overheating"], answerIndex: 2 },
+          { question: "Why should you never work under a raised quick-hitch implement?", options: ["It blocks light", "Regulations prohibit it", "It is uncomfortable", "Hydraulic pressure can drop suddenly, causing the implement to fall"], answerIndex: 3 },
+          { question: "How often should hydraulic fluid level be checked?", options: ["Weekly, with engine running and hydraulic at operating temperature", "Never - it is sealed", "Only when changing filters", "Once a year"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -277,9 +277,9 @@ export const extraCourse81: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why is a burst hydraulic hose dangerous?", options: ["Noise", "High-pressure fluid (2,000-4,000 psi) can inject through skin", "Fluid is flammable only", "It is not dangerous"], answerIndex: 1 },
-          { question: "Why store implements on blocks during off-season?", options: ["Prevents theft", "Unloads tires and spring tines during storage, preventing flat spots and fatigue", "Easier painting", "Tradition"], answerIndex: 1 },
-          { question: "Why is over-greasing zerks harmful?", options: ["It wastes money only", "Excess grease forces past seals, attracting dirt and moisture that accelerates wear", "It increases friction", "It attracts beneficial insects"], answerIndex: 1 },
-          { question: "What should be done to diesel fuel before seasonal storage?", options: ["Drain the tank completely", "Top up fuel and add stabilizer to prevent algae and varnish formation", "Mix with gasoline", "Nothing - diesel stores indefinitely"], answerIndex: 1 }
+          { question: "Why store implements on blocks during off-season?", options: ["Tradition", "Prevents theft", "Unloads tires and spring tines during storage, preventing flat spots and fatigue", "Easier painting"], answerIndex: 2 },
+          { question: "Why is over-greasing zerks harmful?", options: ["It increases friction", "It attracts beneficial insects", "It wastes money only", "Excess grease forces past seals, attracting dirt and moisture that accelerates wear"], answerIndex: 3 },
+          { question: "What should be done to diesel fuel before seasonal storage?", options: ["Top up fuel and add stabilizer to prevent algae and varnish formation", "Mix with gasoline", "Nothing - diesel stores indefinitely", "Drain the tank completely"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     }

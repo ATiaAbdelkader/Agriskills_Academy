@@ -59,8 +59,8 @@ export const extraCourse66: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "By how much does each 1 degree C temperature increase reduce wheat yields?", options: ["1-2%", "3-4%", "6%", "10-15%"], answerIndex: 2 },
           { question: "What is the difference between climate adaptation and mitigation?", options: ["They are the same thing", "Adaptation adjusts farming to survive changes; mitigation reduces greenhouse gas emissions", "Mitigation is more important", "Adaptation only applies to animals"], answerIndex: 1 },
-          { question: "How much are global crop yields declining per decade due to climate change?", options: ["About 1%", "2-6% per decade", "10-15% per decade", "No measurable decline yet"], answerIndex: 1 },
-          { question: "Which of the following is climate ADAPTATION rather than mitigation?", options: ["Installing solar panels", "Switching to drought-tolerant crop varieties", "Reducing nitrogen fertilizer use", "Sequestering carbon in soil"], answerIndex: 1 }
+          { question: "How much are global crop yields declining per decade due to climate change?", options: ["No measurable decline yet", "About 1%", "2-6% per decade", "10-15% per decade"], answerIndex: 2 },
+          { question: "Which of the following is climate ADAPTATION rather than mitigation?", options: ["Reducing nitrogen fertilizer use", "Sequestering carbon in soil", "Installing solar panels", "Switching to drought-tolerant crop varieties"], answerIndex: 3 }
         ], passPercent: 70 }
       ]
     },
@@ -99,10 +99,10 @@ export const extraCourse66: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "How much faster are AI weather models compared to traditional numerical weather prediction?", options: ["2x faster", "5x faster", "10x faster", "100x faster"], answerIndex: 2 },
-          { question: "Why is downscaling important for agricultural weather forecasting?", options: ["It makes forecasts cheaper", "Global models have 10-25km resolution, but farming decisions need field-level (1km or less) resolution", "It's required by regulation", "It only works for rain forecasts"], answerIndex: 1 },
+          { question: "How much faster are AI weather models compared to traditional numerical weather prediction?", options: ["100x faster", "10x faster", "5x faster", "2x faster"], answerIndex: 1 },
+          { question: "Why is downscaling important for agricultural weather forecasting?", options: ["Global models have 10-25km resolution, but farming decisions need field-level (1km or less) resolution", "It's required by regulation", "It only works for rain forecasts", "It makes forecasts cheaper"], answerIndex: 0 },
           { question: "What resolution do farmers need weather forecasts for field-level decisions?", options: ["25 km or coarser (global models)", "1 km or finer", "Resolution does not matter", "100 km"], answerIndex: 1 },
-          { question: "Which of the following is an AI weather prediction model?", options: ["HEC-RAS", "Pangu-Weather", "SPI", "CHIRPS"], answerIndex: 1 }
+          { question: "Which of the following is an AI weather prediction model?", options: ["CHIRPS", "HEC-RAS", "Pangu-Weather", "SPI"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -141,10 +141,10 @@ export const extraCourse66: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What lead time can AI drought early warning systems provide?", options: ["1-2 days", "1-2 weeks", "2-6 months", "1-2 years"], answerIndex: 2 },
-          { question: "When is the optimal time to irrigate during drought conditions to minimize water loss?", options: ["Midday", "Afternoon", "Night or early morning", "Evening"], answerIndex: 2 },
-          { question: "Which index classifies drought severity using precipitation alone?", options: ["PDSI", "SPEI", "SPI", "NDVI"], answerIndex: 2 },
-          { question: "Which early-warning signal do AI drought models monitor?", options: ["Ocean temperature patterns such as ENSO", "Crop price fluctuations", "Tractor fuel consumption", "Soil color alone"], answerIndex: 0 }
+          { question: "What lead time can AI drought early warning systems provide?", options: ["1-2 years", "1-2 days", "1-2 weeks", "2-6 months"], answerIndex: 3 },
+          { question: "When is the optimal time to irrigate during drought conditions to minimize water loss?", options: ["Night or early morning", "Evening", "Midday", "Afternoon"], answerIndex: 0 },
+          { question: "Which index classifies drought severity using precipitation alone?", options: ["SPEI", "SPI", "NDVI", "PDSI"], answerIndex: 1 },
+          { question: "Which early-warning signal do AI drought models monitor?", options: ["Tractor fuel consumption", "Soil color alone", "Ocean temperature patterns such as ENSO", "Crop price fluctuations"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -183,10 +183,10 @@ export const extraCourse66: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What is the Sub1 rice variety?", options: ["A fast-growing variety", "A flood-tolerant variety that survives 2 weeks submerged", "An organic variety", "A cold-tolerant variety"], answerIndex: 1 },
-          { question: "How do AI flood models achieve prediction accuracy?", options: ["By tracking individual raindrops", "By combining rainfall forecasts, terrain analysis, soil saturation, and river levels with ML algorithms", "By counting clouds", "By measuring wind speed only"], answerIndex: 1 },
-          { question: "What inputs does AI combine to predict flood risk?", options: ["Rainfall forecasts, terrain (DEM), soil saturation and river levels", "Crop prices and labor availability", "Livestock counts only", "Wind speed and cloud cover only"], answerIndex: 0 },
-          { question: "Which hydrological model is commonly enhanced with AI for inundation mapping?", options: ["APSIM", "HEC-RAS", "DSSAT", "SPEI"], answerIndex: 1 }
+          { question: "What is the Sub1 rice variety?", options: ["An organic variety", "A cold-tolerant variety", "A fast-growing variety", "A flood-tolerant variety that survives 2 weeks submerged"], answerIndex: 3 },
+          { question: "How do AI flood models achieve prediction accuracy?", options: ["By combining rainfall forecasts, terrain analysis, soil saturation, and river levels with ML algorithms", "By counting clouds", "By measuring wind speed only", "By tracking individual raindrops"], answerIndex: 0 },
+          { question: "What inputs does AI combine to predict flood risk?", options: ["Wind speed and cloud cover only", "Rainfall forecasts, terrain (DEM), soil saturation and river levels", "Crop prices and labor availability", "Livestock counts only"], answerIndex: 1 },
+          { question: "Which hydrological model is commonly enhanced with AI for inundation mapping?", options: ["SPEI", "APSIM", "HEC-RAS", "DSSAT"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -226,8 +226,8 @@ export const extraCourse66: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How much can overhead irrigation reduce canopy temperature during heat events?", options: ["1-2 degrees C", "3-4 degrees C", "5-8 degrees C", "15-20 degrees C"], answerIndex: 2 },
-          { question: "Why do high nighttime temperatures reduce grain fill?", options: ["They prevent pollination", "Increased respiration at night consumes stored carbohydrates that would go to grain", "They attract pests", "They reduce soil moisture"], answerIndex: 1 },
-          { question: "Above what temperature does pollen sterility occur in corn during tasseling?", options: ["25 C", "30 C", "35 C", "40 C"], answerIndex: 2 },
+          { question: "Why do high nighttime temperatures reduce grain fill?", options: ["They attract pests", "They reduce soil moisture", "They prevent pollination", "Increased respiration at night consumes stored carbohydrates that would go to grain"], answerIndex: 3 },
+          { question: "Above what temperature does pollen sterility occur in corn during tasseling?", options: ["40 C", "35 C", "30 C", "25 C"], answerIndex: 1 },
           { question: "Which protective action can an AI heat alert trigger?", options: ["Timed irrigation cooling", "Increasing fertilizer rates", "Removing shade cloth", "Delaying harvest by weeks"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
@@ -271,8 +271,8 @@ export const extraCourse66: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What are the three pillars of Climate-Smart Agriculture (CSA)?", options: ["Profit, productivity, popularity", "Increase productivity, enhance resilience, reduce emissions", "Soil, water, air", "Seeds, fertilizer, water"], answerIndex: 1 },
           { question: "How much can carbon credits earn farmers through climate-smart practices?", options: ["$1-5/ton", "$10-15/ton", "$20-50/ton CO2e", "$100+/ton"], answerIndex: 2 },
-          { question: "What are the three pillars of the Climate-Smart Agriculture (CSA) framework?", options: ["Productivity, resilience and emissions reduction", "Yield, price and labor", "Water, soil and air", "Seeds, fertilizer and machinery"], answerIndex: 0 },
-          { question: "How does crop diversification spread climate risk?", options: ["By concentrating investment in one high-yield crop", "By combining crops with different stress tolerances and maturity dates", "By reducing variety to simplify management", "By eliminating intercropping"], answerIndex: 1 }
+          { question: "What are the three pillars of the Climate-Smart Agriculture (CSA) framework?", options: ["Water, soil and air", "Seeds, fertilizer and machinery", "Productivity, resilience and emissions reduction", "Yield, price and labor"], answerIndex: 2 },
+          { question: "How does crop diversification spread climate risk?", options: ["By reducing variety to simplify management", "By eliminating intercropping", "By concentrating investment in one high-yield crop", "By combining crops with different stress tolerances and maturity dates"], answerIndex: 3 }
         ], passPercent: 70 }
       ]
     },
@@ -311,12 +311,12 @@ export const extraCourse66: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why is SMAP soil moisture data critical for drought monitoring?", options: ["It measures rainfall", "SMAP provides direct measurements of root-zone soil moisture at 9km resolution — the water actually available to crops, not just surface precipitation", "It tracks cloud cover", "It measures wind speed"], answerIndex: 1 },
+          { question: "Why is SMAP soil moisture data critical for drought monitoring?", options: ["SMAP provides direct measurements of root-zone soil moisture at 9km resolution — the water actually available to crops, not just surface precipitation", "It tracks cloud cover", "It measures wind speed", "It measures rainfall"], answerIndex: 0 },
           { question: "What advantage does SPEI have over SPI for drought assessment under climate change?", options: ["SPEI is faster to compute", "SPEI combines precipitation AND temperature, capturing the effect of warming on crop water demand — SPI only uses precipitation", "SPEI uses satellite data", "SPEI is required by law"], answerIndex: 1 },
-          { question: "How much have satellite-based early warning systems reduced drought-related losses in pilot programs?", options: ["5-10%", "10-15%", "20-40%", "50-60%"], answerIndex: 2 },
-          { question: "What does GRACE/GRACE-FO measure that is critical for irrigated agriculture?", options: ["Surface temperature", "Groundwater storage changes — essential for monitoring aquifer depletion when irrigation exceeds recharge rates", "Crop yields", "Soil pH"], answerIndex: 1 },
-          { question: "Which satellite dataset provides 250m-1km resolution with daily revisit since 2000?", options: ["MODIS (NASA)", "SPOT-6", "QuickBird", "WorldView-4"], answerIndex: 0 },
-          { question: "What does the SPI index classify from satellite precipitation data?", options: ["Flood depth", "Drought severity", "Soil organic matter", "Heat stress hours"], answerIndex: 1 }
+          { question: "How much have satellite-based early warning systems reduced drought-related losses in pilot programs?", options: ["50-60%", "20-40%", "10-15%", "5-10%"], answerIndex: 1 },
+          { question: "What does GRACE/GRACE-FO measure that is critical for irrigated agriculture?", options: ["Soil pH", "Surface temperature", "Groundwater storage changes — essential for monitoring aquifer depletion when irrigation exceeds recharge rates", "Crop yields"], answerIndex: 2 },
+          { question: "Which satellite dataset provides 250m-1km resolution with daily revisit since 2000?", options: ["SPOT-6", "QuickBird", "WorldView-4", "MODIS (NASA)"], answerIndex: 3 },
+          { question: "What does the SPI index classify from satellite precipitation data?", options: ["Drought severity", "Soil organic matter", "Heat stress hours", "Flood depth"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     }

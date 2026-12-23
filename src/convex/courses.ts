@@ -248,7 +248,9 @@ type SeedCourse = {
 // v21: field-task blocks (practice surfaces embedded in lessons).
 // v22: module quizzes added to Staple Crop Production, Cattle & Dairy Herd
 // Management, and Agrometeorology & Weather Risk.
-const SEED_CONTENT_VERSION = 22;
+// v23: expanded the seven paid inline courses and balanced quiz answer
+// positions across the catalog.
+const SEED_CONTENT_VERSION = 23;
 
 const seedCatalog: SeedCourse[] = [
   // Extended catalog — newest tracks first in source; canonical ordering is
@@ -352,22 +354,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What do you earn by passing every module quiz?",
                 options: [
+                  "Priority support",
                   "A course certificate",
                   "A discount code",
                   "A free product",
-                  "Priority support",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "Where should a new student begin?",
                 options: [
-                  "The Foundations category",
-                  "The most expensive course",
                   "Anywhere, order does not matter",
                   "The certificate page",
+                  "The Foundations category",
+                  "The most expensive course",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
             ],
           },
@@ -407,12 +409,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Where does your display name appear?",
                 options: [
-                  "On certificates and comments",
                   "Only on your login page",
                   "Nowhere public",
                   "On your bank statement",
+                  "On certificates and comments",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "Where do you change your display name?",
@@ -427,12 +429,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What happens to your progress between visits?",
                 options: [
+                  "It must be exported manually",
                   "It is saved automatically",
                   "It resets each session",
                   "It only saves on paid courses",
-                  "It must be exported manually",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
             ],
           },
@@ -469,22 +471,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What confirms a paid booking?",
                 options: [
-                  "Settling checkout",
-                  "Selecting the session",
                   "Leaving a comment",
                   "Passing a quiz",
+                  "Settling checkout",
+                  "Selecting the session",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "Where do you find upcoming sessions?",
                 options: [
-                  "On the course page",
                   "On the landing page",
                   "In your email only",
                   "By calling the office",
+                  "On the course page",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "A session shows 'full — waitlist open'. What can you do?",
@@ -547,32 +549,32 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Where are your private study notes kept?",
                 options: [
+                  "Notes are not supported",
                   "In the progress panel on the course page",
                   "On the public catalog",
                   "In the session booking form",
-                  "Notes are not supported",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "How many times can you retake a quiz?",
                 options: [
-                  "As many as you need",
-                  "Once",
                   "Three times per course",
                   "Only after support approves",
+                  "As many as you need",
+                  "Once",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "What do the quizzes test?",
                 options: [
-                  "What the module actually taught",
                   "Random facts from other courses",
                   "Your booking history",
                   "Nothing — they are decorative",
+                  "What the module actually taught",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
             ],
           },
@@ -622,22 +624,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "How quickly does the team answer?",
                 options: [
+                  "Never — comments are decorative",
                   "Within one business day",
                   "Within one month",
                   "Only during harvest season",
-                  "Never — comments are decorative",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "What makes a support question faster to answer?",
                 options: [
-                  "Naming the course, module, and what you tried",
-                  "Asking in all capital letters",
                   "Repeating the question in every course",
                   "No context at all",
+                  "Naming the course, module, and what you tried",
+                  "Asking in all capital letters",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
             ],
           },
@@ -698,12 +700,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What unlocks a course certificate?",
                 options: [
-                  "Passing every module quiz",
                   "Booking a session",
                   "Leaving a review",
                   "Paying for the course only",
+                  "Passing every module quiz",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "How do you get a PDF of your certificate?",
@@ -718,12 +720,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Where does your overall progress live?",
                 options: [
+                  "It is not stored anywhere",
                   "On the dashboard",
                   "On the landing page",
                   "In the course comments",
-                  "It is not stored anywhere",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
             ],
           },
@@ -789,22 +791,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What should you create first in the records app?",
                 options: [
-                  "Your operation and its fields",
-                  "A certificate",
                   "A coupon code",
                   "A session booking",
+                  "Your operation and its fields",
+                  "A certificate",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "Why does each field get its own record?",
                 options: [
-                  "So events attach to the right place and stay comparable",
                   "Because the app requires exactly one field",
                   "To make the setup take longer",
                   "Fields cannot be recorded",
+                  "So events attach to the right place and stay comparable",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "Who should be invited to the operation?",
@@ -870,32 +872,32 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What does a linked product unit add to a log?",
                 options: [
+                  "Nothing — linking is cosmetic",
                   "Machine, rate, and time automatically",
                   "The field's soil type",
                   "Weather history",
-                  "Nothing — linking is cosmetic",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "When should you link a unit?",
                 options: [
-                  "Once, during setup",
-                  "Every single day",
                   "Only after a fault",
                   "Only in winter",
+                  "Once, during setup",
+                  "Every single day",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "Why rename units?",
                 options: [
-                  "So the log reads clearly later",
                   "Because the app requires it",
                   "To confuse your team",
                   "Names are fixed and cannot change",
+                  "So the log reads clearly later",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
             ],
           },
@@ -958,22 +960,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "When does an event become a record?",
                 options: [
+                  "When a team member sees it",
                   "When it is synced to the cloud",
                   "When it is typed into the phone",
                   "When the season ends",
-                  "When a team member sees it",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "What makes a log most valuable over a season?",
                 options: [
-                  "Consistency — ten seconds per event, every event",
-                  "One detailed spreadsheet at harvest",
                   "Logging only unusual events",
                   "Photo attachments on everything",
+                  "Consistency — ten seconds per event, every event",
+                  "One detailed spreadsheet at harvest",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
             ],
           },
@@ -1026,12 +1028,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Why use the standard event types?",
                 options: [
-                  "So exports and trend views stay clean",
                   "Because free text is banned",
                   "To reduce the number of events",
                   "Standard types are slower to log",
+                  "So exports and trend views stay clean",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "If you add your own labels, what matters?",
@@ -1046,12 +1048,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What should a logged application include?",
                 options: [
+                  "A photo of the operator",
                   "Product, rate, and unit",
                   "Only the date",
                   "Only the field name",
-                  "A photo of the operator",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
             ],
           },
@@ -1107,22 +1109,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "When should you sync?",
                 options: [
-                  "Before leaving the field and at day's end",
-                  "Once a month",
                   "Only when the app asks",
                   "Never — it happens by itself",
+                  "Before leaving the field and at day's end",
+                  "Once a month",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "What do exports contain?",
                 options: [
-                  "Every event type for the fields you select",
                   "Only payment history",
                   "Only team member names",
                   "Nothing — exports are decorative",
+                  "Every event type for the fields you select",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "Who can open an exported file?",
@@ -1185,32 +1187,32 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What do trend views turn the log into?",
                 options: [
+                  "Session bookings",
                   "Decisions",
                   "New passwords",
                   "Coupon codes",
-                  "Session bookings",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "Why does a trend beat a single snapshot?",
                 options: [
-                  "The trend shows direction; a snapshot only shows a moment",
-                  "Snapshots are always wrong",
                   "Trends are easier to screenshot",
                   "Trends do not need data",
+                  "The trend shows direction; a snapshot only shows a moment",
+                  "Snapshots are always wrong",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "The sample trend shows field-04 averaging 34mm — what is it?",
                 options: [
-                  "Within plan",
                   "Over plan by half",
                   "Under plan completely",
                   "Not measurable",
+                  "Within plan",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
             ],
           },
@@ -1241,6 +1243,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Product and field guides are dense by design: they are reference documents, not novels. Reading them front to back wastes time and buries the useful parts. Treat them as a map to query, not a story to consume.",
+          },
+          {
+            type: "paragraph",
+            text: "A tutorial teaches a skill step by step from start to finish. A guide answers a question you already have: what torque, what mix rate, what clearance. Knowing which one you hold saves you from reading instruction you did not need.",
+          },
+          {
+            type: "paragraph",
+            text: "Before opening a guide, write your question in one line, such as what is the mixing rate for this sprayer. The question narrows the search, and you can stop reading once the guide answers it.",
           },
           {
             type: "video",
@@ -1289,22 +1299,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What is the guide's navigation?",
                 options: [
+                  "Its weight",
                   "Headings, tables, and callouts",
                   "The page numbers only",
                   "The cover artwork",
-                  "Its weight",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "What should you extract from a guide?",
                 options: [
-                  "What applies to your equipment",
-                  "Every word, in order",
                   "Only the warranty terms",
                   "Nothing — read it all anyway",
+                  "What applies to your equipment",
+                  "Every word, in order",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
             ],
           },
@@ -1322,6 +1332,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Use a loop instead of a front-to-back pass: scan, read, review. Scan builds the map, read pulls the details, review makes them stick — and each pass takes a fraction of the time of reading cold.",
+          },
+          {
+            type: "paragraph",
+            text: "Start with the contents page and the headings. Read only the section that matches your question, then close the guide and say the answer out loud in your own words. If you cannot, read that section again.",
+          },
+          {
+            type: "paragraph",
+            text: "The review step takes a minute and shows you what you skipped. Write the answer, the page, and today's date in your field manual. Next time the question comes up, check your manual before the guide.",
           },
           {
             type: "video",
@@ -1357,12 +1375,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What is the first pass of the loop?",
                 options: [
-                  "Scan — build the map of the document",
                   "Read every section in order",
                   "Review the glossary",
                   "Test the equipment",
+                  "Scan — build the map of the document",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "What does the review pass do?",
@@ -1377,12 +1395,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Which pass takes the most time?",
                 options: [
+                  "All are equal",
                   "Read",
                   "Scan",
                   "Review",
-                  "All are equal",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
             ],
           },
@@ -1400,6 +1418,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Do not skim the safety sections. They exist because equipment failures are unforgiving. Read them before anything else, and re-read them before any task you have not done recently.",
+          },
+          {
+            type: "paragraph",
+            text: "Safety sections list hazards, protective equipment, first aid, and shutdown steps. They use short commands for a reason: people read them under pressure. Learn where they sit in your guides before you need them.",
+          },
+          {
+            type: "paragraph",
+            text: "Before a hands-on task, open the safety page and check three things: the warning symbols, the required protective gear, and the shutdown or lockout steps. If you lack the training or the gear, stop and get them first.",
           },
           {
             type: "video",
@@ -1435,22 +1461,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "When should you read the safety sections?",
                 options: [
-                  "Before everything else, every time",
-                  "Only when the machine is new",
                   "Only in an emergency",
                   "Never — they are boilerplate",
+                  "Before everything else, every time",
+                  "Only when the machine is new",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "Safety callouts should be treated as:",
                 options: [
-                  "Requirements",
                   "Suggestions",
                   "Marketing copy",
                   "Optional reading",
+                  "Requirements",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "When should you re-read a safety section?",
@@ -1478,6 +1504,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Tables and diagrams carry most of the real information in a guide: clearances, torques, capacities, and flow paths. Read the caption, find your model, and trace the row — do not read a table like prose.",
+          },
+          {
+            type: "paragraph",
+            text: "A spec row means something only when you match it to your exact model, year, and attachment. Many manuals cover several models on one page. Confirm the heading above the table before you trust a number.",
+          },
+          {
+            type: "paragraph",
+            text: "When the guide and the product label disagree, stop. Labels are legal documents and often win for rates and safety. Record both numbers, call the supplier or extension office, and use the stricter value until the conflict is settled.",
           },
           {
             type: "video",
@@ -1513,32 +1547,32 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "How do you read a spec table?",
                 options: [
+                  "Skip tables entirely",
                   "Find your model and trace the row",
                   "Read every cell left to right",
                   "Memorize the whole table",
-                  "Skip tables entirely",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "What carries most of the real information in a guide?",
                 options: [
-                  "Tables and diagrams",
-                  "The cover letter",
                   "The index page numbers",
                   "The binding",
+                  "Tables and diagrams",
+                  "The cover letter",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "The sample spec for model m-400 shows a front clearance of:",
                 options: [
-                  "110 cm",
                   "95 cm",
                   "140 cm",
                   "Not listed",
+                  "110 cm",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
             ],
           },
@@ -1556,6 +1590,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "The parts of a guide that apply to you are a small fraction of the whole. Collect them into a personal field manual — your equipment, your settings, your numbers — and the manufacturer's guide becomes a reference you rarely need to reopen.",
+          },
+          {
+            type: "paragraph",
+            text: "A sound field manual has three parts: a settings page for each machine, a contacts page for dealers and technicians, and a lessons page for things you learned the hard way. Keep it short and searchable.",
+          },
+          {
+            type: "paragraph",
+            text: "Paper in a binder works, and so does a note on your phone. The important part is that you update it at the bench or in the field, before the detail fades. A manual updated once a season is out of date by harvest.",
           },
           {
             type: "video",
@@ -1604,22 +1646,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "When should the manual be updated?",
                 options: [
+                  "Never — it is static",
                   "Whenever a task reveals something new",
                   "Once, when you buy the machine",
                   "Every five years",
-                  "Never — it is static",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "A good field manual makes the manufacturer's guide:",
                 options: [
-                  "Something you rarely need to reopen",
-                  "Worthless and obsolete",
                   "Legally binding",
                   "Longer",
+                  "Something you rarely need to reopen",
+                  "Worthless and obsolete",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
             ],
           },
@@ -1637,6 +1679,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "The loop is deliberately mechanical. A habit does not need to be clever — it needs to run every time you open a manual. Next guide you open: scan it, read the sections that apply, review what you learned, and file one line in your field manual.",
+          },
+          {
+            type: "paragraph",
+            text: "Pick the next guide you need, find one real question, and run the loop with a timer. Most people scan in two minutes, read in five, and review in one. The habit feels slow once and fast forever.",
+          },
+          {
+            type: "paragraph",
+            text: "At the end of the week, review the lines you filed. If a step produced no note, you skipped it or the question was too vague. Adjust the question, not the habit, and run the loop again on the next machine.",
           },
           {
             type: "video",
@@ -1672,12 +1722,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "A habit only needs to be one thing. What?",
                 options: [
-                  "It needs to run every time you open a manual",
                   "It needs to be clever",
                   "It needs to be fast",
                   "It needs to be impressive",
+                  "It needs to run every time you open a manual",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "After reading a section that applies, what should you file?",
@@ -1692,12 +1742,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Ten minutes of loop versus an hour of cold reading:",
                 options: [
+                  "It depends on the weather",
                   "The loop wins every time",
                   "Cold reading always wins",
                   "They are identical",
-                  "It depends on the weather",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
             ],
           },
@@ -1728,6 +1778,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Soil health is the foundation of every other decision on the farm. Water, nutrients, and root depth all report to the soil. Fix the soil and the rest of the system has a chance; ignore it and no input spends well.",
+          },
+          {
+            type: "paragraph",
+            text: "Healthy soil has three parts that work together: structure, biology, and chemistry. Structure gives roots and water room to move. Biology recycles residue into nutrients. Chemistry makes those nutrients available at the right time.",
+          },
+          {
+            type: "paragraph",
+            text: "Weak soil shows warning signs before yield drops: crusting after rain, standing water in low spots, pale crops on dry ridges, and hard digging. Walk your fields after rain and note where water sits or runs off.",
           },
           {
             type: "video",
@@ -1766,22 +1824,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Why does soil health come first?",
                 options: [
-                  "Every other decision on the farm depends on it",
-                  "It is the cheapest input",
                   "It only matters on sandy fields",
                   "It matters only in wet years",
+                  "Every other decision on the farm depends on it",
+                  "It is the cheapest input",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "What does healthy soil do for water and nutrients?",
                 options: [
-                  "Holds them longer",
                   "Rejects them",
                   "Converts them to salt",
                   "Nothing measurable",
+                  "Holds them longer",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "Soil problems typically show up as crop problems:",
@@ -1809,6 +1867,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "You do not need laboratory equipment to track soil health. Four observable indicators — structure, biology, chemistry, and moisture — give you a practical framework you can check at the same points, in the same way, every time.",
+          },
+          {
+            type: "paragraph",
+            text: "Score each indicator on a simple three-step scale: low, fair, or good. Write the score and the date beside the same sample point. The scores matter less than how they change on your own field over time.",
+          },
+          {
+            type: "paragraph",
+            text: "Indicators talk to each other. Low biology often follows compaction, and low moisture holding often follows lost organic matter. When one score drops, check its neighbours before you pick a treatment.",
           },
           {
             type: "video",
@@ -1848,32 +1914,32 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Which of these is one of the four indicators?",
                 options: [
+                  "Elevation",
                   "Structure",
                   "Texture",
                   "Slope",
-                  "Elevation",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "What does the chemistry indicator track?",
                 options: [
-                  "Availability of the nutrients your crop needs",
-                  "The number of earthworms",
                   "How fast water drains",
                   "How deep the roots grow",
+                  "Availability of the nutrients your crop needs",
+                  "The number of earthworms",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "How many indicators does the course track?",
                 options: [
-                  "Four",
                   "Two",
                   "Seven",
                   "Twelve",
+                  "Four",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
             ],
           },
@@ -1891,6 +1957,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Structure is how aggregates hold together under pressure — crumbly but cohesive, with pore space for air and roots. Biology is the organisms doing the work: bacteria, fungi, and the earthworms that are the visible proof of a functioning soil food web.",
+          },
+          {
+            type: "paragraph",
+            text: "To test structure, dig a spade slice and break it open. Good soil breaks into small rounded crumbs; poor soil breaks into hard blocks or flat plates. To test biology, count earthworms in one spade-sized block over five minutes.",
+          },
+          {
+            type: "paragraph",
+            text: "Traffic and tillage cause most compaction. Keep heavy loads off wet soil, spread the weight over more wheels or tracks, and cut the number of passes. Add compost or cover-crop residue to feed the organisms that rebuild crumbs.",
           },
           {
             type: "video",
@@ -1936,22 +2010,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What is the visible proof of a working soil food web?",
                 options: [
+                  "Bare ground",
                   "Earthworms",
                   "Dry crust",
                   "Standing water",
-                  "Bare ground",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "The sample check marked biology as 'fair' — what does the note suggest?",
                 options: [
-                  "Add organic matter this fall",
-                  "Add more fertilizer now",
                   "Tillage the field deeper",
                   "Do nothing",
+                  "Add organic matter this fall",
+                  "Add more fertilizer now",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
             ],
           },
@@ -1969,6 +2043,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Chemistry is nutrient availability — the part of the soil you can move with a fertilizer plan, and the reason soil tests exist. Moisture is how the soil holds and drains water: too tight drowns roots, too loose loses every drop.",
+          },
+          {
+            type: "paragraph",
+            text: "A standard soil test measures pH, salts, and nutrients, and a simple field kit can check pH and moisture between lab visits. Keep the same lab and the same tests each time, because different methods give different numbers.",
+          },
+          {
+            type: "paragraph",
+            text: "Chemistry results depend on moisture and depth. A sample from wet soil at a different depth can make the same field look worse or better. Record depth, wetness, and date with every reading so you can explain the change later.",
           },
           {
             type: "video",
@@ -2004,12 +2086,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Which indicator can you move with a fertilizer plan?",
                 options: [
-                  "Chemistry",
                   "Biology",
                   "Structure",
                   "Moisture",
+                  "Chemistry",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "What happens when soil holds water too tightly?",
@@ -2024,12 +2106,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "How should moisture checks be scheduled?",
                 options: [
+                  "Randomly",
                   "The same day each week, noting the weather since",
                   "Only after rain",
                   "Only in drought",
-                  "Randomly",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
             ],
           },
@@ -2047,6 +2129,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Sample the same three points in each field every time. Consistency is what makes the record comparable season to season — a change between checks means something only if the method did not change between checks.",
+          },
+          {
+            type: "paragraph",
+            text: "Mark three points per field that represent your main soil zones: a good spot, an average spot, and a weak spot. Walk the same line to each point and sample at the same depth, such as 0 to 15 centimetres for a soil index.",
+          },
+          {
+            type: "paragraph",
+            text: "Mix the small samples from the points in a clean bucket, label the bag with field, point, depth, and date, and keep it cool and dry. A mixed sample from the whole field hides your weak zone.",
           },
           {
             type: "video",
@@ -2085,22 +2175,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "How many points should you sample per field?",
                 options: [
-                  "The same three points every time",
-                  "A new random point each week",
                   "One point, wherever is easiest",
                   "As many as the weather allows",
+                  "The same three points every time",
+                  "A new random point each week",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "Why must the method stay identical?",
                 options: [
-                  "So changes mean something and records stay comparable",
                   "Because the lab requires it",
                   "To save time",
                   "It does not matter",
+                  "So changes mean something and records stay comparable",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "What should accompany every moisture entry?",
@@ -2128,6 +2218,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "You are not looking for a perfect score. You are building a trend line — and the trend, not the snapshot, is what guides your decisions. A fair biology reading that improves across three seasons is worth more than one perfect reading.",
+          },
+          {
+            type: "paragraph",
+            text: "Plot each indicator as a simple line or table beside its season. One rainy week can make a single reading look bad. Three seasons of the same method show whether the soil is truly changing and whether your practice is working.",
+          },
+          {
+            type: "paragraph",
+            text: "When a trend improves, write down what changed: a cover crop, less traffic, added compost, or a new rotation. When it falls, check the method first, then the weather. Change one practice at a time so you know what caused the shift.",
           },
           {
             type: "video",
@@ -2163,32 +2261,32 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What should you be building across samples?",
                 options: [
+                  "A laboratory-grade report",
                   "A trend line that guides decisions",
                   "A perfect score on every check",
                   "A larger dataset than your neighbors",
-                  "A laboratory-grade report",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "Which is worth more?",
                 options: [
-                  "A fair reading that improves across seasons",
-                  "One perfect reading that never repeats",
                   "The lab report alone",
                   "The highest single score",
+                  "A fair reading that improves across seasons",
+                  "One perfect reading that never repeats",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "The sample trend for field-04 is:",
                 options: [
-                  "Improving — keep the routine",
                   "Declining",
                   "Flat",
                   "Not measurable",
+                  "Improving — keep the routine",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
             ],
           },
@@ -2219,6 +2317,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "A soil test is only as useful as the plan you build from it. The report is a snapshot of availability at one moment; the plan turns that snapshot into actions — what to apply, how much, and how to record it so next season's test means something.",
+          },
+          {
+            type: "paragraph",
+            text: "A standard report usually lists pH, buffer pH, organic matter, cation exchange capacity, and the main nutrients. It may also list base saturation and micronutrients. Learn where each value sits on the page so you can read a new report quickly.",
+          },
+          {
+            type: "paragraph",
+            text: "A soil test cannot tell you the total nutrient store in the soil, and it cannot predict yield. It shows what is available now and how the soil will respond to lime or fertilizer. Use it to set rates, then confirm with the crop.",
           },
           {
             type: "video",
@@ -2267,22 +2373,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What turns a report into action?",
                 options: [
+                  "Sending it to a neighbor",
                   "A fertility plan",
                   "Reading it twice",
                   "Filing it away",
-                  "Sending it to a neighbor",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "Why keep the record of what you applied?",
                 options: [
-                  "So next season's test is comparable",
-                  "Because the lab requires it",
                   "For the tax office only",
                   "No reason",
+                  "So next season's test is comparable",
+                  "Because the lab requires it",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
             ],
           },
@@ -2300,6 +2406,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "pH is the master switch. Outside the 6.0–7.0 band, nutrients lock up no matter how much you apply. Read it first, correct it first, and re-test before spending a cent on the rest of the plan.",
+          },
+          {
+            type: "paragraph",
+            text: "Low pH slows the microbes that release nitrogen and ties up phosphorus. High pH locks up iron, zinc, and manganese. Most field crops do best between 6.0 and 7.0, but check the target for your specific crop before you lime.",
+          },
+          {
+            type: "paragraph",
+            text: "Lime raises pH and supplies calcium and magnesium. Elemental sulfur lowers pH, slowly and at higher cost. Apply the rate from the report, work it into the topsoil, and re-test after a season or two to confirm the change.",
           },
           {
             type: "video",
@@ -2335,12 +2449,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Why is pH called the master switch?",
                 options: [
-                  "Outside the 6.0–7.0 band, nutrients lock up",
                   "It controls the price of fertilizer",
                   "It decides the crop variety",
                   "It never changes",
+                  "Outside the 6.0–7.0 band, nutrients lock up",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "What corrects low pH?",
@@ -2355,12 +2469,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Why correct pH a season ahead?",
                 options: [
+                  "It does not matter when",
                   "Lime takes months to work",
                   "It is cheaper that way",
                   "The lab requires it",
-                  "It does not matter when",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
             ],
           },
@@ -2378,6 +2492,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "CEC is your soil's nutrient holding capacity. High-CEC soils forgive mistakes — they hold what you apply and release it slowly. Low-CEC soils punish them: every application is a race against leaching.",
+          },
+          {
+            type: "paragraph",
+            text: "CEC is reported in milliequivalents per 100 grams. Sand usually reads under 10, silt and clay loam from 10 to 20, and heavy clay or organic soil above 20. Higher CEC means the soil holds more nutrients against rain.",
+          },
+          {
+            type: "paragraph",
+            text: "On low-CEC soil, split fertilizer into several smaller doses across the season. On high-CEC soil, one well-timed application is safer. Also check base saturation, because too much calcium or magnesium can block potassium uptake.",
           },
           {
             type: "video",
@@ -2413,22 +2535,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What does CEC measure?",
                 options: [
-                  "Nutrient holding capacity",
-                  "Crop growth rate",
                   "Drainage speed",
                   "Soil temperature",
+                  "Nutrient holding capacity",
+                  "Crop growth rate",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "On a low-CEC soil, applications:",
                 options: [
-                  "Race against leaching",
                   "Last forever",
                   "Never need repeating",
                   "Become unnecessary",
+                  "Race against leaching",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "The sample report lists CEC at 12.8 meq/100g. How is it rated?",
@@ -2456,6 +2578,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Nitrogen, phosphorus, potassium, and sulfur are reported as availability, not truth. Compare each against the target for your crop and soil type — the report's 'low / medium / high' banding does the first pass for you.",
+          },
+          {
+            type: "paragraph",
+            text: "Phosphorus and potassium are tested in parts per million or an index. Sulfur and magnesium are often reported too, and low values are common on sandy or high-pH soils. Read each band against the target for your crop.",
+          },
+          {
+            type: "paragraph",
+            text: "Compare this report with last season's row by row. Rising potassium after a fertilizer year shows the plan worked. A nutrient that stays low despite applications points to a pH problem, a rate problem, or a leaching problem.",
           },
           {
             type: "video",
@@ -2494,32 +2624,32 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "In the sample report, which nutrients are below target?",
                 options: [
+                  "Only phosphorus",
                   "Potassium and magnesium",
                   "Phosphorus and nitrogen",
                   "pH and CEC",
-                  "Only phosphorus",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "How should nitrogen be read?",
                 options: [
-                  "With the crop stage in mind",
-                  "As a fixed soil number",
                   "Only in spring",
                   "It is never reported",
+                  "With the crop stage in mind",
+                  "As a fixed soil number",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "A 'low' band in the report means:",
                 options: [
-                  "A plan action, not a panic",
                   "The field is ruined",
                   "Skip the field this year",
                   "Nothing at all",
+                  "A plan action, not a panic",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
             ],
           },
@@ -2537,6 +2667,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Correct pH first — lime or sulfur changes everything downstream. Then address the deficit that costs the most, usually potassium or magnesium when they read low. Hold nitrogen for the crop stage; it is managed in-season, not dumped at planting.",
+          },
+          {
+            type: "paragraph",
+            text: "Write a short plan with three lines: what to apply, how much per hectare, and when. Include the source of each rate, such as the lab recommendation or your extension guide, so another person can check the plan.",
+          },
+          {
+            type: "paragraph",
+            text: "Add triggers for in-season changes: a tissue test, a colour check at a set growth stage, or a rainfall limit. Triggers keep the plan tied to the crop instead of the calendar, and they make top-dressing a measured choice.",
           },
           {
             type: "video",
@@ -2585,22 +2723,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "In pass two, what do you fix first?",
                 options: [
+                  "The smallest deficiency",
                   "The deficit that costs the most",
                   "The cheapest product",
                   "Whatever is on sale",
-                  "The smallest deficiency",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "How should nitrogen be applied?",
                 options: [
-                  "Staged to the crop, in-season",
-                  "All at planting",
                   "All at harvest",
                   "Never",
+                  "Staged to the crop, in-season",
+                  "All at planting",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
             ],
           },
@@ -2618,6 +2756,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "A plan written but not logged is a guess. After each application, record the product, rate, and date. The record is what makes next season's test comparable — and your decisions defensible when anyone asks why you did what you did.",
+          },
+          {
+            type: "paragraph",
+            text: "For each application record the field, date, product, analysis, rate, method, and operator. Attach the receipt or delivery note. If you spread near a neighbour or waterway, note the wind and buffer distance too.",
+          },
+          {
+            type: "paragraph",
+            text: "At season end, line up the log beside the soil test and the yield map. You will see which applications paid and which were wasted. Keep the file for at least three seasons so patterns have a chance to show.",
           },
           {
             type: "video",
@@ -2653,12 +2799,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What should every logged application include?",
                 options: [
-                  "Product, rate, and date",
                   "Only the date",
                   "Only the field",
                   "A photo of the truck",
+                  "Product, rate, and date",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "A plan that is written but not logged is:",
@@ -2673,12 +2819,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What does the log make your decisions?",
                 options: [
+                  "Obsolete",
                   "Defensible",
                   "Secret",
                   "Automatic",
-                  "Obsolete",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
             ],
           },
@@ -2709,6 +2855,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Most crop damage is discovered late, because most of us scout like it is an emergency response instead of a routine. A weekly loop — walk, count, log, decide — shows you the problem while it is still cheap to fix, and gives you the numbers to prove the fix was necessary.",
+          },
+          {
+            type: "paragraph",
+            text: "Set a fixed scouting day each week and put it in your calendar like a meeting. One hour per field is enough when the route is planned. Move the day only for heavy rain or a holiday, and note the change in the log.",
+          },
+          {
+            type: "paragraph",
+            text: "Carry a small kit: notebook or phone, hand lens, a white sheet for beating plants, a flag, and a copy of your thresholds. Walk the field before spraying and keep a photo of any unusual damage.",
           },
           {
             type: "video",
@@ -2747,22 +2901,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Why does routine beat response?",
                 options: [
-                  "Problems are found early, while they are cheap to fix",
-                  "Routine takes less time overall",
                   "Response never works at all",
                   "Routine replaces the need to think",
+                  "Problems are found early, while they are cheap to fix",
+                  "Routine takes less time overall",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "The weekly loop is:",
                 options: [
-                  "Walk, count, log, decide",
                   "Spray, wait, spray again",
                   "Call, guess, hope",
                   "Skip, skip, skip",
+                  "Walk, count, log, decide",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "What does the log turn sightings into?",
@@ -2790,6 +2944,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Walk a fixed pattern — the same transect or W-shape every week, so sightings are comparable. Sample the right spots: field edges, low areas, and the patches that were hot last season. Count, don't guess — record counts per plant or per trap, never 'a lot'.",
+          },
+          {
+            type: "paragraph",
+            text: "Plan the route on a field map before you walk. Mark the stops and the number of plants or traps at each stop. A W pattern covers more of the field than a straight line down the middle, and it repeats easily.",
+          },
+          {
+            type: "paragraph",
+            text: "At each stop, check the whole plant: upper leaves, lower leaves, stem, and roots. Look under leaves for insects and eggs, and turn over dead leaves for mold. Write the count at each stop, then add the totals.",
           },
           {
             type: "video",
@@ -2820,32 +2982,32 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Why walk the same pattern every week?",
                 options: [
+                  "It covers the field evenly in one pass",
                   "So sightings are comparable week to week",
                   "It is faster than a random walk",
                   "Pests follow fixed paths",
-                  "It covers the field evenly in one pass",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "Which spots should you sample?",
                 options: [
-                  "Edges, low areas, and last season's hot patches",
-                  "Only the middle of the field",
                   "Only the highest ground",
                   "Wherever the truck stops",
+                  "Edges, low areas, and last season's hot patches",
+                  "Only the middle of the field",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "In the sample log, which pest is closest to its threshold?",
                 options: [
-                  "Armyworm — 6 of 8",
                   "Aphids — 4 of 10",
                   "Mildew — trace",
                   "None of them",
+                  "Armyworm — 6 of 8",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
             ],
           },
@@ -2863,6 +3025,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Pests arrive at edges first. Sample the perimeter and the low, sheltered corners where humidity and pest pressure build, then sample the interior for comparison. The same number of stops, the same stops, every week.",
+          },
+          {
+            type: "paragraph",
+            text: "Fields with different crops or planting dates need separate routes and separate thresholds. A windbreak, ditch, or treeline can hold pests longer on one side. Mark those zones so a later scout finds them.",
+          },
+          {
+            type: "paragraph",
+            text: "If one zone has far more pests than another, treat or sample it as its own block. Spot treatment on the hot zone saves money and protects helpful insects in the rest of the field. Record the zone on your map.",
           },
           {
             type: "video",
@@ -2906,22 +3076,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Why sample low, sheltered corners?",
                 options: [
+                  "They never matter",
                   "Humidity and pest pressure build there",
                   "They are easier to reach",
                   "The soil is always better there",
-                  "They never matter",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "The stop count and positions should be:",
                 options: [
-                  "Identical every week",
-                  "Different each week",
                   "Doubled after rain",
                   "Optional",
+                  "Identical every week",
+                  "Different each week",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
             ],
           },
@@ -2939,6 +3109,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "'A lot' is not data. Count per plant or per trap, record the number, and let the threshold decide. A count that surprises you is either a real problem or a method change — the log tells you which.",
+          },
+          {
+            type: "paragraph",
+            text: "Use a standard counting unit for each pest: aphids per leaf, larvae per metre of row, moths per trap, or damaged plants out of fifty. Count the same unit each week so your numbers compare.",
+          },
+          {
+            type: "paragraph",
+            text: "Two people counting the same field can differ. Agree on the unit and practise on the same plant. When a count is near a threshold, count a second set of stops before you decide to spray.",
           },
           {
             type: "video",
@@ -2969,12 +3147,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What is the minimum acceptable record?",
                 options: [
-                  "A count per plant or per trap",
                   "'A lot'",
                   "A general impression",
                   "A photo of the field",
+                  "A count per plant or per trap",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "A surprising jump in a count means:",
@@ -2989,12 +3167,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Before re-checking your sprayer after a jump, re-check:",
                 options: [
+                  "The price of fuel",
                   "Your method",
                   "Your schedule",
                   "The weather app",
-                  "The price of fuel",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
             ],
           },
@@ -3012,6 +3190,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "A pest is not a problem until it crosses the economic threshold — the population where the cost of treatment equals the value of the damage it prevents. Below it: do nothing but keep counting. Above it: act within the week.",
+          },
+          {
+            type: "paragraph",
+            text: "The threshold depends on crop value and control cost. When prices are high, the threshold is lower because each lost insect is worth more. Recalculate it at the start of the season for your crop and your market.",
+          },
+          {
+            type: "paragraph",
+            text: "A rising count near the threshold is a warning, not an order to spray. Check the forecast, the number of helpful insects, and the crop stage. If the trend is steep and the crop is young, a treatment may still be the cheaper choice.",
           },
           {
             type: "video",
@@ -3042,22 +3228,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What is the economic threshold?",
                 options: [
-                  "Where treatment cost equals prevented damage value",
-                  "The first pest you see",
                   "The highest count of the year",
                   "A number set by the sprayer",
+                  "Where treatment cost equals prevented damage value",
+                  "The first pest you see",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "Below the threshold, the correct action is:",
                 options: [
-                  "Keep counting and do nothing yet",
                   "Spray immediately to be safe",
                   "Double the scouting interval",
                   "Skip the field next week",
+                  "Keep counting and do nothing yet",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "What does spraying below threshold waste besides money?",
@@ -3085,6 +3271,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "The scouting log is the evidence for every spray decision — and the record that shows restraint. When you need support, the log is what lets our team give you a real answer instead of a guess.",
+          },
+          {
+            type: "paragraph",
+            text: "Each log entry needs five things: date, field, stop or zone, pest or disease name, and count. Add the action taken and any product or rate. A photo helps when the name is uncertain.",
+          },
+          {
+            type: "paragraph",
+            text: "At the end of the season, review the counts beside the spray log. You will see which applications were justified by threshold and which were habit. Use that review to set next season's scouting calendar.",
           },
           {
             type: "code",
@@ -3115,32 +3309,32 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What is the scouting log evidence for?",
                 options: [
+                  "Nothing",
                   "Every spray decision — and every decision not to spray",
                   "The price of chemicals",
                   "The size of the crop",
-                  "Nothing",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "In the trend, when did armyworm cross threshold?",
                 options: [
-                  "Week 13",
-                  "Week 11",
                   "Week 12",
                   "Never",
+                  "Week 13",
+                  "Week 11",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "When you contact support about a pest, the log lets the team:",
                 options: [
-                  "Give a real answer instead of a guess",
                   "Refuse to respond",
                   "Send a generic reply",
                   "Charge you extra",
+                  "Give a real answer instead of a guess",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
             ],
           },
@@ -3171,6 +3365,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Water is the input that most operations apply by habit rather than by measurement. This course replaces the calendar with a simple, defensible routine: measure, apply, log — in that order, every time.",
+          },
+          {
+            type: "paragraph",
+            text: "Measure before every irrigation day with a soil sensor, a push probe, or a hand feel test at root depth. Write the reading beside the field and the time. The calendar tells you the date; the reading tells you the need.",
+          },
+          {
+            type: "paragraph",
+            text: "Log the depth applied in millimetres, the start and end time, and the trigger reading. Without the log, the next decision has no evidence. With three weeks of logs, the pattern becomes clear.",
           },
           {
             type: "list",
@@ -3209,22 +3411,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "The routine, in order, is:",
                 options: [
+                  "Guess, apply, forget",
                   "Measure, apply, log",
                   "Apply, log, measure",
                   "Log, apply, measure",
-                  "Guess, apply, forget",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "What beats opinions when scheduling water?",
                 options: [
-                  "The logged record",
-                  "The oldest operator",
                   "The newest equipment",
                   "The market price",
+                  "The logged record",
+                  "The oldest operator",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
             ],
           },
@@ -3242,6 +3444,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "The same volume behaves differently in sand and clay. Sand drains fast and needs small, frequent applications; clay holds longer and needs larger, less frequent ones. Match the rate to the soil, not to the previous field.",
+          },
+          {
+            type: "paragraph",
+            text: "Crop stage matters as much as soil type. A seedling uses little water and roots shallowly; a flowering crop uses the most and roots deep. Apply less to young crops and more during flowering and grain fill.",
+          },
+          {
+            type: "paragraph",
+            text: "Use reference evapotranspiration from a nearby weather station when you have it. Multiply it by a crop factor for the growth stage to estimate daily use. Then subtract effective rain and compare the result with your soil moisture.",
           },
           {
             type: "code",
@@ -3272,12 +3482,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "How does sand behave under irrigation?",
                 options: [
-                  "Drains fast — needs small, frequent applications",
                   "Holds water forever",
                   "Needs no water at all",
                   "Behaves exactly like clay",
+                  "Drains fast — needs small, frequent applications",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "Match the rate to:",
@@ -3292,12 +3502,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "The sample plan for a clay loam field sets a trigger of:",
                 options: [
+                  "When the neighbor irrigates",
                   "Moisture below 60% available",
                   "Every Friday",
                   "When the leaves wilt",
-                  "When the neighbor irrigates",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
             ],
           },
@@ -3315,6 +3525,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Know your field's soil type and its available water capacity — the band between field capacity and wilting point. Irrigation only counts inside that band; everything above is lost, everything below is stress.",
+          },
+          {
+            type: "paragraph",
+            text: "Field capacity is the water left after a heavy rain has drained. Wilting point is the water a plant can no longer pull out. The gap between them is available water capacity, and it differs by texture.",
+          },
+          {
+            type: "paragraph",
+            text: "A meter can read wet while the crop wilts if the roots are shallow or compacted. Check the sensor at the depth of active roots and look at the soil in the spade. Water stress at depth shows on the leaf edges first.",
           },
           {
             type: "list",
@@ -3353,22 +3571,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Water applied above field capacity:",
                 options: [
-                  "Is lost",
-                  "Is stored for later",
                   "Doubles the crop",
                   "Improves the soil",
+                  "Is lost",
+                  "Is stored for later",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "Below wilting point, the crop:",
                 options: [
-                  "Can no longer extract water",
                   "Grows fastest",
                   "Stores water in its roots",
                   "Is unaffected",
+                  "Can no longer extract water",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
             ],
           },
@@ -3386,6 +3604,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "A big weekly application on light soil runs straight through the root zone. Split the same budget into two or three passes a week — the crop gets a steady supply, and the record shows why.",
+          },
+          {
+            type: "paragraph",
+            text: "Splitting also fits the pump and the labour. Shorter runs at night reduce evaporation loss and fit lower off-peak power rates. On sandy soil, two or three shorter passes a week beat one long soak.",
+          },
+          {
+            type: "paragraph",
+            text: "A single long application is better on heavy clay or when the system needs a leaching dose to move salts below the roots. The test is simple: watch for runoff and check whether water reaches the full root depth.",
           },
           {
             type: "note",
@@ -3426,22 +3652,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Splitting means:",
                 options: [
+                  "Watering at night only",
                   "The same water, timed better",
                   "More water overall",
                   "Less water overall",
-                  "Watering at night only",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "The sample plan splits the 42mm budget into:",
                 options: [
-                  "3 applications",
-                  "1 application",
                   "6 applications",
                   "10 applications",
+                  "3 applications",
+                  "1 application",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
             ],
           },
@@ -3459,6 +3685,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "After three weeks of logged events you have something no calendar can give you: a record of what your fields actually needed. The water record answers the two questions that matter — did we apply enough, and did we waste any?",
+          },
+          {
+            type: "paragraph",
+            text: "A simple ledger works: date, field, depth in millimetres, runtime hours, trigger reading, and cost if known. Total the week and compare it with the budget for the crop and soil. Mark any day you skipped a measurement.",
+          },
+          {
+            type: "paragraph",
+            text: "The record also protects you in a drought or a dispute. If a water authority or a buyer asks how much you applied, the ledger gives a dated answer. Review it before the season to set next year's pump and labour plan.",
           },
           {
             type: "code",
@@ -3489,12 +3723,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What does a water record let you answer?",
                 options: [
-                  "Did we apply enough, and did we waste any",
                   "How much the pump costs",
                   "Which brand of pipe to buy",
                   "Nothing",
+                  "Did we apply enough, and did we waste any",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "The sample log shows field-04 is:",
@@ -3509,12 +3743,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Three weeks of logging gives you:",
                 options: [
+                  "An automatic sprinkler",
                   "A record of what the fields actually needed",
                   "A reason to stop logging",
                   "A full season forecast",
-                  "An automatic sprinkler",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
             ],
           },
@@ -3532,6 +3766,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Crop water use climbs with growth and temperature, then falls at maturity. Adjust the weekly budget with the season — a fixed calendar schedule under-waters the peak and wastes water at the edges.",
+          },
+          {
+            type: "paragraph",
+            text: "Write a short plan for each stage of the crop: seedling, vegetative, flowering, and maturity. Set a weekly budget and a trigger reading for each stage. Adjust the plan when the forecast shows a heat wave or heavy rain.",
+          },
+          {
+            type: "paragraph",
+            text: "At the end of the season, compare the log with yield and with the crop's estimated use. Fields that used more water than needed show where the trigger was too wet. Fields that ran short show where the budget was too low.",
           },
           {
             type: "list",
@@ -3565,22 +3807,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "How does crop water use move through the season?",
                 options: [
-                  "Climbs with growth, falls at maturity",
-                  "Stays perfectly flat",
                   "Falls, then climbs",
                   "Only depends on rain",
+                  "Climbs with growth, falls at maturity",
+                  "Stays perfectly flat",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "A fixed calendar schedule:",
                 options: [
-                  "Under-waters the peak and wastes at the edges",
                   "Is the most accurate method",
                   "Needs no adjustments ever",
                   "Saves the most water",
+                  "Under-waters the peak and wastes at the edges",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "When should you review the season's log?",
@@ -3623,6 +3865,14 @@ const seedCatalog: SeedCourse[] = [
             text: "Most equipment failures are not sudden; they are the result of a check that was skipped once too often. This course installs a three-tier rhythm — daily, weekly, seasonal — that keeps machines ready and operators safe.",
           },
           {
+            type: "paragraph",
+            text: "A pre-start check is short, but it must be complete. Walk around the machine once, then check under it, inside the cab, and behind the hitch. Write down anything you see and fix it before you start, not after.",
+          },
+          {
+            type: "paragraph",
+            text: "When a machine fails, ask which check was skipped. Most breakdowns trace back to a low fluid, a loose fastener, a worn belt, or a blocked filter that a routine check would have found. Log the cause and adjust the routine.",
+          },
+          {
             type: "list",
             items: [
               "Daily — the visual walkaround before first start.",
@@ -3654,32 +3904,32 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Most equipment failures are caused by:",
                 options: [
+                  "The operator's age",
                   "A check skipped once too often",
                   "A single dramatic event",
                   "Bad luck",
-                  "The operator's age",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "What is the daily tier?",
                 options: [
-                  "A visual walkaround before first start",
-                  "A full engine rebuild",
                   "A seasonal deep service",
                   "Nothing",
+                  "A visual walkaround before first start",
+                  "A full engine rebuild",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "The three tiers, in order, are:",
                 options: [
-                  "Daily, weekly, seasonal",
                   "Weekly, daily, seasonal",
                   "Seasonal, daily, weekly",
                   "Monthly, yearly, never",
+                  "Daily, weekly, seasonal",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
             ],
           },
@@ -3697,6 +3947,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Before the first start: fluids, tires, guards, and the ground under the machine. Six minutes, no tools, no shortcuts. It is the cheapest insurance in the operation, and it is the one step that is never optional.",
+          },
+          {
+            type: "paragraph",
+            text: "Start the walkaround at the operator's step and move in a circle: oil, coolant, fuel, hydraulic oil, tires, guards, lights, and mirrors. Look for puddles and fresh drips under the machine. Check the steps and handholds.",
+          },
+          {
+            type: "paragraph",
+            text: "An odd sound or a small leak is a reason to stop and look, not a reason to hurry. Park on level ground, lower the implement, and switch off before you reach under a guard. Fix small faults before they grow.",
           },
           {
             type: "code",
@@ -3737,22 +3995,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What should you check under the machine?",
                 options: [
+                  "The paint condition",
                   "The ground — for leaks and debris",
                   "Nothing",
                   "The shadow it casts",
-                  "The paint condition",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "The walkaround is:",
                 options: [
-                  "Never optional",
-                  "Optional on busy days",
                   "Only for new machines",
                   "Only for old machines",
+                  "Never optional",
+                  "Optional on busy days",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
             ],
           },
@@ -3770,6 +4028,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Once a week, go beyond the walkaround: filters, fluids, fasteners, and anything the daily pass does not cover. The weekly pass is where small problems announce themselves while they are still cheap.",
+          },
+          {
+            type: "paragraph",
+            text: "Check tire pressure when tires are cold, and look for cracks, cuts, and uneven wear. Check belts for fraying and correct tension. Grease the points listed in the manual, and check hoses for rub marks and leaks.",
+          },
+          {
+            type: "paragraph",
+            text: "Keep a maintenance sheet for each machine with dates and hours. Compare today's readings with the last entry. Rising oil use, frequent top-ups, or a new vibration are signs of wear that need attention before the next job.",
           },
           {
             type: "list",
@@ -3798,12 +4064,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "The weekly pass covers:",
                 options: [
-                  "Filters, fluids, fasteners, and more",
                   "Only the tires",
                   "Only the cab interior",
                   "Nothing beyond the walkaround",
+                  "Filters, fluids, fasteners, and more",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "Fluid consumption records tell you:",
@@ -3818,12 +4084,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Fasteners on vibrating parts should be checked:",
                 options: [
+                  "Never",
                   "Weekly",
                   "Yearly",
                   "Only after a failure",
-                  "Never",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
             ],
           },
@@ -3841,6 +4107,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "The seasonal pass is a deep service and a proper winterization before storage. Clean it, protect it, and store it where the weather cannot undo a year of good care — a machine stored well starts the season ready.",
+          },
+          {
+            type: "paragraph",
+            text: "End-of-season service covers oil and filter changes, coolant check, battery care, greasing, and a thorough wash. Fix any known fault now, while the workshop is quiet, instead of in the spring rush.",
+          },
+          {
+            type: "paragraph",
+            text: "Store machines under cover, on blocks or with tires off wet ground when possible, and protect exposed metal with oil or grease. Remove the battery or keep it on a maintainer. Note every known issue for spring.",
           },
           {
             type: "note",
@@ -3871,22 +4145,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "The seasonal pass is:",
                 options: [
-                  "A deep service and proper winterization",
-                  "A quick oil check",
                   "A wash and wax",
                   "Optional",
+                  "A deep service and proper winterization",
+                  "A quick oil check",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "A machine stored well:",
                 options: [
-                  "Starts the season ready",
                   "Needs a rebuild every spring",
                   "Loses value faster",
                   "Is indistinguishable from a stored one",
+                  "Starts the season ready",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "A machine that freezes in storage:",
@@ -3914,6 +4188,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Never bypass a guard to save time. A ten-second shortcut can cost a season — or an operator. The never-options are not maintenance advice; they are the line between a routine day and a bad one.",
+          },
+          {
+            type: "paragraph",
+            text: "Every guard, shield, and switch on the machine is there for a reason. The power take-off, augers, belts, and cutting parts must stay covered. A missing guard is a stop-work condition, not a small repair for later.",
+          },
+          {
+            type: "paragraph",
+            text: "If a colleague bypasses a guard or a lockout, stop the job and report it. Do not operate the machine until the device is back in place. Safety rules protect the whole crew, not just the person at the controls.",
           },
           {
             type: "note",
@@ -3944,32 +4226,32 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "A guard removed to save time:",
                 options: [
+                  "Is recommended by the manual",
                   "Can cost a season or an operator",
                   "Is fine on busy days",
                   "Only matters on old machines",
-                  "Is recommended by the manual",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "The never-options are:",
                 options: [
-                  "The line between a routine day and a bad one",
-                  "Maintenance advice",
                   "Optional best practices",
                   "Suggestions for new operators",
+                  "The line between a routine day and a bad one",
+                  "Maintenance advice",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "A lockout bypass is:",
                 options: [
-                  "Never allowed",
                   "Fine when you are in a hurry",
                   "Required for experienced operators",
                   "Only for supervisors",
+                  "Never allowed",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
             ],
           },
@@ -3987,6 +4269,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "The daily walkaround takes six minutes. The weekly pass takes an hour. The seasonal pass takes a day. None of them are optional, and all of them are cheaper than the failure they prevent. A maintenance log makes the habit visible — and the gaps obvious.",
+          },
+          {
+            type: "paragraph",
+            text: "Build the routine around your real week. Put the walkaround on a card in the cab and the weekly pass on a set day. Assign each machine to a named person and post the log where the crew can see it.",
+          },
+          {
+            type: "paragraph",
+            text: "Review the log at the end of each month. Gaps show where the habit slipped, and repeated repairs show where a machine needs replacement or a different routine. A visible log keeps the crew honest.",
           },
           {
             type: "code",
@@ -4022,22 +4312,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "In the sample log, what does the gap on 22 mar show?",
                 options: [
+                  "Nothing at all",
                   "A skipped check — tighten the habit",
                   "A successful season",
                   "A machine failure",
-                  "Nothing at all",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "The weekly pass takes about:",
                 options: [
-                  "An hour",
-                  "Six minutes",
                   "A full day",
                   "A full week",
+                  "An hour",
+                  "Six minutes",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
             ],
           },
@@ -4070,6 +4360,14 @@ const seedCatalog: SeedCourse[] = [
             text: "Post-harvest losses are quiet — no dramatic failure, just a value that erodes a little each week. This course closes that gap with a storage routine you can run on any facility, from a single silo to a full yard.",
           },
           {
+            type: "paragraph",
+            text: "Harvest cleanly, at the right maturity, and when weather allows. Damaged or wet grain, bruised fruit, and dirty roots carry spoilage into the store. Sort out the worst lots before storage instead of mixing them with good crop.",
+          },
+          {
+            type: "paragraph",
+            text: "Check the shed before harvest: roof, walls, doors, vents, and floor. Keep water out and pests away. A dry, clean, well-sealed store is the cheapest loss insurance you can buy.",
+          },
+          {
             type: "list",
             items: [
               "The crop is won in the field and lost in the shed.",
@@ -4096,12 +4394,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Where is most post-harvest value lost?",
                 options: [
-                  "In the shed, quietly, week by week",
                   "In the field, dramatically",
                   "At the elevator, instantly",
                   "Nowhere — value is stable",
+                  "In the shed, quietly, week by week",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "Post-harvest loss is:",
@@ -4116,12 +4414,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What closes the gap that time opens?",
                 options: [
+                  "Nothing",
                   "A storage routine run consistently",
                   "A bigger facility",
                   "A newer loader",
-                  "Nothing",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
             ],
           },
@@ -4139,6 +4437,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Dry the crop to specification before it enters storage — moisture is the master variable. Every other risk in the shed is managed or multiplied by the moisture you let through the door.",
+          },
+          {
+            type: "paragraph",
+            text: "Each crop has its own safe moisture level. Grain crops are usually dried to about 13 to 14 percent for cool storage, and oilseeds need lower levels. Measure moisture at several points in the lot, not just at the surface.",
+          },
+          {
+            type: "paragraph",
+            text: "Dry gently and evenly. Too much heat cracks grain and hurts germination or milling quality. Move air through the whole bin and check the drying front. Cool the grain after drying to slow insects and mold.",
           },
           {
             type: "code",
@@ -4164,22 +4470,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "What is the master variable in storage?",
                 options: [
-                  "Moisture",
-                  "Bin color",
                   "Time of day",
                   "Bin age",
+                  "Moisture",
+                  "Bin color",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "When should the crop be dried to spec?",
                 options: [
-                  "Before it enters storage",
                   "After the first month",
                   "Only at sale",
                   "Never — it dries itself",
+                  "Before it enters storage",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "The preflight checks dry as:",
@@ -4207,6 +4513,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Clean and treat the space before loading. Old stock is a vector for new problems — insects and mold carry over in the dust and debris left behind. An empty bin is not a clean bin.",
+          },
+          {
+            type: "paragraph",
+            text: "Remove old grain, dust, and residue from bins, floors, augers, and pits. Clean the outside too, because insects overwinter in weeds and debris near the store. Seal cracks and gaps around doors and vents.",
+          },
+          {
+            type: "paragraph",
+            text: "If treatment is needed, use only a product approved for the space and follow the label rate and waiting time. Treat empty bins before filling, and keep written records of the product, rate, and date.",
           },
           {
             type: "list",
@@ -4240,32 +4554,32 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "Why clean before loading?",
                 options: [
+                  "Cleaning is optional",
                   "Old stock is a vector for new problems",
                   "The inspector requires photos",
                   "It makes the bin look better",
-                  "Cleaning is optional",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "An empty bin is:",
                 options: [
-                  "Not necessarily a clean bin",
-                  "Always ready to load",
                   "Safe from all pests",
                   "Free of moisture risk",
+                  "Not necessarily a clean bin",
+                  "Always ready to load",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "When should treatment be applied?",
                 options: [
-                  "Before filling, per the label",
                   "After the bin is full",
                   "Only at harvest",
                   "Never",
+                  "Before filling, per the label",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
             ],
           },
@@ -4283,6 +4597,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Monitor temperature and moisture weekly, and calibrate your sensors before the season. A thermometer you cannot trust is worse than none — it tells you the bin is fine while it is not.",
+          },
+          {
+            type: "paragraph",
+            text: "Place sensors at several depths and in more than one spot in a large bin. Read them at the same time each week and write the numbers down. At the start of storage, check more often, even twice a week.",
+          },
+          {
+            type: "paragraph",
+            text: "A steady temperature is a good sign; a rising one is a warning. Compare the top, middle, and bottom readings. Condensation on the roof or warm spots near the wall point to airflow or moisture problems.",
           },
           {
             type: "code",
@@ -4318,22 +4640,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "A sensor you cannot trust is:",
                 options: [
+                  "A minor inconvenience",
                   "Worse than none",
                   "Fine, if it is digital",
                   "Better than none",
-                  "A minor inconvenience",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
               {
                 question: "When should sensors be calibrated?",
                 options: [
-                  "Before the season",
-                  "Never — they are self-calibrating",
                   "Only after a problem",
                   "At harvest only",
+                  "Before the season",
+                  "Never — they are self-calibrating",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
             ],
           },
@@ -4351,6 +4673,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "Quality is set in the first two weeks of storage. That is when problems announce themselves — inspect closely, weekly, and act on the first sign. The first two weeks decide what the crop is worth at the elevator.",
+          },
+          {
+            type: "paragraph",
+            text: "In the first two weeks, grain settles, moisture moves, and insects become active. Check the surface and the roof for condensation. Smell the air from the bin; a sour or musty smell means mold is working.",
+          },
+          {
+            type: "paragraph",
+            text: "If a hot spot appears, act at once. Run the aeration fan to cool that zone, or move the lot if the spot is small. Waiting a week can turn a small loss into a whole bin.",
           },
           {
             type: "note",
@@ -4381,12 +4711,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "When is storage quality mostly set?",
                 options: [
-                  "In the first two weeks",
                   "In the final two weeks",
                   "Evenly across the season",
                   "It is never set — it always changes",
+                  "In the first two weeks",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "Problems in the first two weeks:",
@@ -4401,12 +4731,12 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "The first two weeks decide:",
                 options: [
+                  "Nothing important",
                   "What the crop is worth at the elevator",
                   "The price of next year's seed",
                   "The size of next year's crop",
-                  "Nothing important",
                 ],
-                answerIndex: 0,
+                answerIndex: 1,
               },
             ],
           },
@@ -4424,6 +4754,14 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "paragraph",
             text: "A disciplined routine costs a few hours a week. The value it protects is measured in the full price of your harvest. Preflight, monitor, log — the same three steps, every week, and the record is your proof that the crop was handled right.",
+          },
+          {
+            type: "paragraph",
+            text: "Write a one-page routine and post it by the door. It lists the preflight checks, the weekly readings, and who is responsible. Keep the log with the readings, the treatments, and any faults found.",
+          },
+          {
+            type: "paragraph",
+            text: "At the end of storage, review the log against the sale result. Compare the price received, shrinkage, and rejections with the readings. The gaps show where next season's routine needs a tighter check.",
           },
           {
             type: "list",
@@ -4452,22 +4790,22 @@ const seedCatalog: SeedCourse[] = [
               {
                 question: "The weekly routine is:",
                 options: [
-                  "Preflight, monitor, log",
-                  "Monitor, ignore, forget",
                   "Load, seal, leave",
                   "Clean once, never again",
+                  "Preflight, monitor, log",
+                  "Monitor, ignore, forget",
                 ],
-                answerIndex: 0,
+                answerIndex: 2,
               },
               {
                 question: "A few hours a week protects:",
                 options: [
-                  "The full price of your harvest",
                   "Only the bin's paint",
                   "Nothing measurable",
                   "The elevator's schedule",
+                  "The full price of your harvest",
                 ],
-                answerIndex: 0,
+                answerIndex: 3,
               },
               {
                 question: "What is your proof that the crop was handled right?",

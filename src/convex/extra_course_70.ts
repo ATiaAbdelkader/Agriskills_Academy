@@ -57,8 +57,8 @@ export const extraCourse70: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why are fungi classified differently from plants in agriculture?", options: ["They grow faster than plants", "They lack chlorophyll and cannot photosynthesize -- they absorb nutrients by externally digesting organic matter with secreted enzymes", "They are smaller than plants", "They grow only indoors"], answerIndex: 1 },
-          { question: "What does a Biological Efficiency (BE) of 32% mean for oyster mushroom cultivation?", options: ["32% of the mushrooms survived", "The mushrooms yielded 32% of the dry substrate weight as fresh fruiting bodies -- a solid benchmark for oyster species", "32% of spores germinated", "The farm operated at 32% capacity"], answerIndex: 1 },
+          { question: "Why are fungi classified differently from plants in agriculture?", options: ["They are smaller than plants", "They grow only indoors", "They grow faster than plants", "They lack chlorophyll and cannot photosynthesize -- they absorb nutrients by externally digesting organic matter with secreted enzymes"], answerIndex: 3 },
+          { question: "What does a Biological Efficiency (BE) of 32% mean for oyster mushroom cultivation?", options: ["The mushrooms yielded 32% of the dry substrate weight as fresh fruiting bodies -- a solid benchmark for oyster species", "32% of spores germinated", "The farm operated at 32% capacity", "32% of the mushrooms survived"], answerIndex: 0 },
           { question: "Which mushroom species is recommended for first-time growers and why?", options: ["Reishi because it grows anywhere", "Oyster mushrooms because they tolerate temperature fluctuation, resist contamination, and have the shortest cycle (14-21 days)", "Shiitake because it sells for more", "Truffle because it is most valuable"], answerIndex: 1 },
           { question: "How many spores can a single mature mushroom release?", options: ["About 100", "About 1 million", "16 to 32 billion", "Spores are not released by mushrooms"], answerIndex: 2 }
         ], passPercent: 70 }
@@ -99,10 +99,10 @@ export const extraCourse70: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why must supplemented substrates (containing wheat bran or soy) be sterilized rather than pasteurized?", options: ["Sterilization is cheaper", "The extra nutrients make contamination far more likely, so the substrate must be completely sterile before inoculation", "Pasteurization damages supplemented substrates", "Sterilization produces better flavor"], answerIndex: 1 },
-          { question: "What does the moisture squeeze test indicate when 1-2 drops of water are released?", options: ["The substrate is too wet", "The substrate is at ideal moisture content (60-65%)", "The substrate is too dry", "The test is inconclusive"], answerIndex: 1 },
+          { question: "Why must supplemented substrates (containing wheat bran or soy) be sterilized rather than pasteurized?", options: ["Pasteurization damages supplemented substrates", "Sterilization produces better flavor", "Sterilization is cheaper", "The extra nutrients make contamination far more likely, so the substrate must be completely sterile before inoculation"], answerIndex: 3 },
+          { question: "What does the moisture squeeze test indicate when 1-2 drops of water are released?", options: ["The substrate is at ideal moisture content (60-65%)", "The substrate is too dry", "The test is inconclusive", "The substrate is too wet"], answerIndex: 0 },
           { question: "Why is DIY grain spawn production significantly cheaper than purchasing commercial spawn?", options: ["Commercial spawn is overpriced", "Raw materials (rye berries, gypsum, bags) cost $0.50-1.00 per 5 lb bag versus $8-15 for purchased spawn", "DIY spawn is lower quality", "There is no difference"], answerIndex: 1 },
-          { question: "How does spawn rate affect contamination risk during colonization?", options: ["Higher spawn rates always increase contamination", "Too little spawn (<5%) allows slow colonization giving contaminants time to establish; optimal rates balance speed and cost", "Spawn rate does not affect contamination", "Lower spawn rates are always better"], answerIndex: 1 }
+          { question: "How does spawn rate affect contamination risk during colonization?", options: ["Lower spawn rates are always better", "Higher spawn rates always increase contamination", "Too little spawn (<5%) allows slow colonization giving contaminants time to establish; optimal rates balance speed and cost", "Spawn rate does not affect contamination"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -141,9 +141,9 @@ export const extraCourse70: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What are the four critical triggers that initiate mushroom fruiting from colonized mycelium?", options: ["Water, fertilizer, heat, and darkness", "Fresh air exchange, temperature drop, high humidity, and indirect light", "Sunlight, wind, rain, and soil", "CO2 increase, darkness, dryness, and cold"], answerIndex: 1 },
-          { question: "Why must mushrooms be cooled within 30 minutes of harvest?", options: ["To prevent color fading", "They continue respiring post-harvest; cooling to 4C reduces respiration rate by 80%, extending shelf life from 1-2 days to 5-10 days", "To make them heavier for sale", "Cooling is optional for mushrooms"], answerIndex: 1 },
-          { question: "What percentage of total yield comes from the first flush?", options: ["10-15%", "40-50%", "70-80%", "100% (only one flush)"], answerIndex: 1 },
+          { question: "What are the four critical triggers that initiate mushroom fruiting from colonized mycelium?", options: ["Sunlight, wind, rain, and soil", "CO2 increase, darkness, dryness, and cold", "Water, fertilizer, heat, and darkness", "Fresh air exchange, temperature drop, high humidity, and indirect light"], answerIndex: 3 },
+          { question: "Why must mushrooms be cooled within 30 minutes of harvest?", options: ["They continue respiring post-harvest; cooling to 4C reduces respiration rate by 80%, extending shelf life from 1-2 days to 5-10 days", "To make them heavier for sale", "Cooling is optional for mushrooms", "To prevent color fading"], answerIndex: 0 },
+          { question: "What percentage of total yield comes from the first flush?", options: ["100% (only one flush)", "70-80%", "40-50%", "10-15%"], answerIndex: 2 },
           { question: "What happens when CO2 levels exceed 800-1,000 ppm in a fruiting room?", options: ["Mushrooms grow faster", "Mushrooms produce long stems with tiny caps as they stretch toward fresh air, reducing quality and market value", "Nothing changes", "Contamination increases"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
@@ -183,9 +183,9 @@ export const extraCourse70: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why is prevention more effective than treatment for mushroom contamination?", options: ["Treatment chemicals are expensive", "Once contamination establishes in a fruiting room, spores spread through air handling to infect everything -- prevention avoids losses entirely while treatment is rarely complete", "Contamination cannot be treated at all", "Prevention is less effective but cheaper"], answerIndex: 1 },
-          { question: "What does a sour smell in colonized substrate indicate?", options: ["Healthy mycelium growth", "Substrate is too wet, pasteurization was insufficient, or bacterial contamination has established", "The mushrooms are about to fruit", "The temperature is too high"], answerIndex: 1 },
-          { question: "Why can mushroom farms not use conventional insecticides?", options: ["Insects do not affect mushrooms", "Chemical residues would contaminate the food product -- pest management relies entirely on physical barriers, biological control, and sanitation", "Insecticides are too expensive for farms", "Insecticides do not work in humid environments"], answerIndex: 1 },
+          { question: "Why is prevention more effective than treatment for mushroom contamination?", options: ["Prevention is less effective but cheaper", "Treatment chemicals are expensive", "Once contamination establishes in a fruiting room, spores spread through air handling to infect everything -- prevention avoids losses entirely while treatment is rarely complete", "Contamination cannot be treated at all"], answerIndex: 2 },
+          { question: "What does a sour smell in colonized substrate indicate?", options: ["The mushrooms are about to fruit", "The temperature is too high", "Healthy mycelium growth", "Substrate is too wet, pasteurization was insufficient, or bacterial contamination has established"], answerIndex: 3 },
+          { question: "Why can mushroom farms not use conventional insecticides?", options: ["Chemical residues would contaminate the food product -- pest management relies entirely on physical barriers, biological control, and sanitation", "Insecticides are too expensive for farms", "Insecticides do not work in humid environments", "Insects do not affect mushrooms"], answerIndex: 0 },
           { question: "At what contamination rate should a farm stop production for a full facility audit?", options: ["1%", "5%", "15% or higher across multiple production cycles", "50%"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
@@ -228,7 +228,7 @@ export const extraCourse70: ExtraCourse = {
           { question: "Why is CO2 monitoring considered the highest-ROI investment for a mushroom growing room?", options: ["CO2 sensors are very expensive so they must provide value", "High CO2 causes elongated stems and tiny caps; a $30 meter + $40 fan reveals invisible problems that suppress yield 15-25%", "CO2 monitoring prevents all contamination", "It is required by law for food production"], answerIndex: 1 },
           { question: "What humidity range should most gourmet mushroom fruiting rooms maintain?", options: ["50-60%", "65-75%", "85-90% RH -- below 80% pins abort, above 95% bacteria grow on wet surfaces", "98-100%"], answerIndex: 2 },
           { question: "How does the balance between ventilation and humidification work in a fruiting room?", options: ["Maximize both simultaneously", "Too much ventilation without humidification dries out pins; too much humidity without air exchange breeds bacteria -- the controller must balance both", "Only ventilation matters", "Only humidity matters"], answerIndex: 1 },
-          { question: "What is the typical payback period for a Level 2 sensor-controlled automation system?", options: ["Immediate", "3-6 months through reduced labor ($5,460/year) and improved yields ($6,000/year)", "2-3 years", "Never -- it is always a cost"], answerIndex: 1 }
+          { question: "What is the typical payback period for a Level 2 sensor-controlled automation system?", options: ["Never -- it is always a cost", "Immediate", "3-6 months through reduced labor ($5,460/year) and improved yields ($6,000/year)", "2-3 years"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -266,10 +266,10 @@ export const extraCourse70: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why is value-added processing more profitable than selling fresh mushrooms?", options: ["Processing is free", "Dried mushrooms sell for 5-10x fresh price per pound with shelf life of years instead of days, enabling sales during gluts and into distant markets", "Fresh mushrooms are always in demand", "Value-added products are easier to grow"], answerIndex: 1 },
-          { question: "What makes lion's mane extract the highest-margin mushroom product?", options: ["It is the cheapest to produce", "It sells for $20-40 per 2 oz bottle with $2-4 raw material cost, 18+ months shelf life, and growing demand from NGF research", "It is the most popular species", "Extracts require no equipment"], answerIndex: 1 },
+          { question: "Why is value-added processing more profitable than selling fresh mushrooms?", options: ["Fresh mushrooms are always in demand", "Value-added products are easier to grow", "Processing is free", "Dried mushrooms sell for 5-10x fresh price per pound with shelf life of years instead of days, enabling sales during gluts and into distant markets"], answerIndex: 3 },
+          { question: "What makes lion's mane extract the highest-margin mushroom product?", options: ["It sells for $20-40 per 2 oz bottle with $2-4 raw material cost, 18+ months shelf life, and growing demand from NGF research", "It is the most popular species", "Extracts require no equipment", "It is the cheapest to produce"], answerIndex: 0 },
           { question: "What is the typical break-even timeline for a mid-size mushroom farm (200 blocks/week)?", options: ["Immediate", "3-6 months with $8,000-15,000 monthly profit after $2,700-4,600 in operating costs", "2-3 years", "5+ years"], answerIndex: 1 },
-          { question: "Why do grow kits represent a strategically valuable business model?", options: ["They are the most profitable per unit", "They eliminate cold chain logistics, ship nationally, reach consumers who cannot buy fresh locally, and create recurring customer relationships", "They require the least startup capital", "They produce the highest quality mushrooms"], answerIndex: 1 }
+          { question: "Why do grow kits represent a strategically valuable business model?", options: ["They produce the highest quality mushrooms", "They are the most profitable per unit", "They eliminate cold chain logistics, ship nationally, reach consumers who cannot buy fresh locally, and create recurring customer relationships", "They require the least startup capital"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     }

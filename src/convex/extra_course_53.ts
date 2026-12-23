@@ -69,8 +69,8 @@ export const extraCourse53: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "What is the feed conversion ratio (FCR) for rabbits compared to other livestock?", options: ["2:1 (worse than chickens)", "4:1 (best of any livestock)", "8:1 (same as cattle)", "12:1 (worst of all livestock)"], answerIndex: 1 },
           { question: "Why are rabbits particularly sensitive to heat?", options: ["They have thick fur and few sweat glands, making thermoregulation difficult above 30°C", "They eat more in hot weather", "Heat makes them aggressive", "Heat causes immediate death at any temperature"], answerIndex: 0 },
-          { question: "What is the typical gestation period for a domestic rabbit?", options: ["21 days", "31 days", "60 days", "90 days"], answerIndex: 1 },
-          { question: "What is the recommended buck-to-doe ratio for a small rabbitry?", options: ["1:2", "1:5", "1:10", "1:20"], answerIndex: 2 }
+          { question: "What is the typical gestation period for a domestic rabbit?", options: ["90 days", "60 days", "31 days", "21 days"], answerIndex: 2 },
+          { question: "What is the recommended buck-to-doe ratio for a small rabbitry?", options: ["1:5", "1:10", "1:20", "1:2"], answerIndex: 1 }
         ] },
       ],
     },
@@ -113,10 +113,10 @@ export const extraCourse53: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "Why is hardware cloth preferred over chicken wire for rabbit housing?", options: ["It is cheaper", "Hardware cloth is stronger and prevents raccoons and predators from tearing through", "It looks better", "Rabbits prefer the taste of hardware cloth"], answerIndex: 1 },
-          { question: "What is the purpose of a solid resting board in wire-bottom cages?", options: ["To collect manure", "To prevent sore hocks (pododermatitis) from wire floor pressure", "To keep rabbits warm", "To make cages heavier"], answerIndex: 1 },
+          { question: "Why is hardware cloth preferred over chicken wire for rabbit housing?", options: ["Rabbits prefer the taste of hardware cloth", "It is cheaper", "Hardware cloth is stronger and prevents raccoons and predators from tearing through", "It looks better"], answerIndex: 2 },
+          { question: "What is the purpose of a solid resting board in wire-bottom cages?", options: ["To keep rabbits warm", "To make cages heavier", "To collect manure", "To prevent sore hocks (pododermatitis) from wire floor pressure"], answerIndex: 3 },
           { question: "How many air changes per hour are recommended for a commercial indoor rabbitry?", options: ["1-2 air changes", "5-8 air changes", "15-20 air changes", "50+ air changes"], answerIndex: 2 },
-          { question: "How much cage space does a breeding doe need?", options: ["0.1m²", "0.3m²", "0.5m² plus nesting box", "1.0m²"], answerIndex: 2 }
+          { question: "How much cage space does a breeding doe need?", options: ["1.0m²", "0.5m² plus nesting box", "0.3m²", "0.1m²"], answerIndex: 1 }
         ] },
       ],
     },
@@ -159,9 +159,9 @@ export const extraCourse53: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "Why must the doe always be brought to the buck's cage for mating, not the reverse?", options: ["Bucks are too heavy to move", "Does are territorial and will attack a buck placed in their cage", "Bucks refuse to mate in strange locations", "It doesn't matter which cage is used"], answerIndex: 1 },
+          { question: "Why must the doe always be brought to the buck's cage for mating, not the reverse?", options: ["Does are territorial and will attack a buck placed in their cage", "Bucks refuse to mate in strange locations", "It doesn't matter which cage is used", "Bucks are too heavy to move"], answerIndex: 0 },
           { question: "What is the primary cause of kit mortality in the first week?", options: ["Predators", "Cold exposure and starvation", "Genetic defects", "Overfeeding"], answerIndex: 1 },
-          { question: "When should the nesting box be provided to a pregnant doe?", options: ["At breeding time", "Day 24 (5-7 days before expected kindling)", "On the day of kindling", "After kits are born"], answerIndex: 1 },
+          { question: "When should the nesting box be provided to a pregnant doe?", options: ["After kits are born", "At breeding time", "Day 24 (5-7 days before expected kindling)", "On the day of kindling"], answerIndex: 2 },
           { question: "At what age do rabbits typically reach sexual maturity?", options: ["2-3 months", "4-5 months", "8-9 months", "12 months"], answerIndex: 1 }
         ] },
       ],
@@ -205,9 +205,9 @@ export const extraCourse53: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "Why is unlimited hay the most important component of a rabbit's diet?", options: ["It provides the most protein", "It provides essential fiber for gut motility and wears down continuously growing teeth", "It is the cheapest feed option", "Rabbits prefer the taste of hay over pellets"], answerIndex: 1 },
-          { question: "How much feed does it take to produce 1 pound of live rabbit meat?", options: ["2 lbs of feed", "4 lbs of feed", "8 lbs of feed", "12 lbs of feed"], answerIndex: 1 },
-          { question: "Why should iceberg lettuce be avoided in a rabbit's diet?", options: ["It is too high in protein", "It contains lactucarium which causes diarrhea", "Rabbits are allergic to it", "It has too much fiber"], answerIndex: 1 },
+          { question: "Why is unlimited hay the most important component of a rabbit's diet?", options: ["It is the cheapest feed option", "Rabbits prefer the taste of hay over pellets", "It provides the most protein", "It provides essential fiber for gut motility and wears down continuously growing teeth"], answerIndex: 3 },
+          { question: "How much feed does it take to produce 1 pound of live rabbit meat?", options: ["12 lbs of feed", "8 lbs of feed", "4 lbs of feed", "2 lbs of feed"], answerIndex: 2 },
+          { question: "Why should iceberg lettuce be avoided in a rabbit's diet?", options: ["It contains lactucarium which causes diarrhea", "Rabbits are allergic to it", "It has too much fiber", "It is too high in protein"], answerIndex: 0 },
           { question: "What is the primary dietary need difference between a growing kit and an adult rabbit?", options: ["Kits need more treats", "Kits need higher protein (18-20%) and alfalfa hay, while adults need 14-16% protein and timothy hay", "Kits need only vegetables", "There is no difference in dietary needs"], answerIndex: 1 }
         ] },
       ],
@@ -251,9 +251,9 @@ export const extraCourse53: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "What is the most common emergency in rabbit health management?", options: ["Ear mites", "GI stasis (gastrointestinal hypomotility)", "Sore hocks", "Fur loss"], answerIndex: 1 },
-          { question: "How long should new rabbits be quarantined before introducing to your existing herd?", options: ["1 day", "3 days", "2 weeks minimum", "No quarantine needed"], answerIndex: 2 },
-          { question: "What is the recommended treatment for ear mites in rabbits?", options: ["Antibiotics", "Ivermectin drops in the affected ear", "Vitamin supplements", "No treatment needed — they resolve on their own"], answerIndex: 1 },
+          { question: "What is the most common emergency in rabbit health management?", options: ["Fur loss", "Ear mites", "GI stasis (gastrointestinal hypomotility)", "Sore hocks"], answerIndex: 2 },
+          { question: "How long should new rabbits be quarantined before introducing to your existing herd?", options: ["No quarantine needed", "1 day", "3 days", "2 weeks minimum"], answerIndex: 3 },
+          { question: "What is the recommended treatment for ear mites in rabbits?", options: ["Ivermectin drops in the affected ear", "Vitamin supplements", "No treatment needed — they resolve on their own", "Antibiotics"], answerIndex: 0 },
           { question: "Why is GI stasis potentially fatal within 24 hours if untreated?", options: ["It causes immediate heart failure", "Gut bacteria overgrow without motility, producing toxins that enter the bloodstream", "Rabbits cannot survive without eating for 24 hours", "It causes rapid dehydration only"], answerIndex: 1 }
         ] },
       ],
@@ -297,9 +297,9 @@ export const extraCourse53: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "What is the typical dress-out yield from a live rabbit to retail cuts?", options: ["70-75%", "45-50%", "30-35%", "80-85%"], answerIndex: 1 },
-          { question: "Why should rabbits be fasted for 12-24 hours before harvest?", options: ["To make them calmer", "To clear the digestive tract for cleaner meat and easier processing", "To make them lose weight", "To reduce stress hormones"], answerIndex: 1 },
-          { question: "At what age and weight are fryer rabbits typically harvested?", options: ["4-6 weeks, 0.5 kg", "8-12 weeks, 1.8-2.5 kg", "6 months, 4 kg", "12 months, 5 kg"], answerIndex: 1 },
+          { question: "What is the typical dress-out yield from a live rabbit to retail cuts?", options: ["80-85%", "70-75%", "45-50%", "30-35%"], answerIndex: 2 },
+          { question: "Why should rabbits be fasted for 12-24 hours before harvest?", options: ["To make them lose weight", "To reduce stress hormones", "To make them calmer", "To clear the digestive tract for cleaner meat and easier processing"], answerIndex: 3 },
+          { question: "At what age and weight are fryer rabbits typically harvested?", options: ["8-12 weeks, 1.8-2.5 kg", "6 months, 4 kg", "12 months, 5 kg", "4-6 weeks, 0.5 kg"], answerIndex: 0 },
           { question: "What is the primary advantage of rabbits over beef cattle as a protein source?", options: ["Rabbits taste better", "Rabbits have the best feed conversion ratio of any livestock (4:1 vs 8:1 for beef)", "Rabbits are easier to process", "Rabbits require less land"], answerIndex: 1 }
         ] },
       ],

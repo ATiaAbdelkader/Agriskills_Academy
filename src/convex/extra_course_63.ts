@@ -59,8 +59,8 @@ export const extraCourse63: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What percentage of food is lost between harvest and consumption globally?", options: ["10-15%", "20-25%", "30-40%—1.3 billion tons worth $1 trillion annually", "50-60%"], answerIndex: 2 },
           { question: "How does each 1°C above optimal temperature affect perishable shelf life?", options: ["No measurable effect", "Reduces shelf life by 1-5%", "Reduces shelf life by 10-15% following the Arrhenius equation for biological decay", "Reduces shelf life by 50%"], answerIndex: 2 },
-          { question: "Which single AI intervention has the highest impact on reducing food waste in the supply chain?", options: ["Blockchain traceability", "AI demand forecasting—preventing overproduction before food enters the chain", "Dynamic retail pricing", "Cold chain monitoring"], answerIndex: 1 },
-          { question: "What is the cold chain break effect?", options: ["A physical break in refrigeration equipment", "A temperature excursion during transport that causes cumulative damage—reducing remaining shelf life by 20-30% even after temperature is restored", "A scheduled defrost cycle in cold storage", "A power outage lasting more than 1 hour"], answerIndex: 1 }
+          { question: "Which single AI intervention has the highest impact on reducing food waste in the supply chain?", options: ["Dynamic retail pricing", "Cold chain monitoring", "Blockchain traceability", "AI demand forecasting—preventing overproduction before food enters the chain"], answerIndex: 3 },
+          { question: "What is the cold chain break effect?", options: ["A temperature excursion during transport that causes cumulative damage—reducing remaining shelf life by 20-30% even after temperature is restored", "A scheduled defrost cycle in cold storage", "A power outage lasting more than 1 hour", "A physical break in refrigeration equipment"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -100,9 +100,9 @@ export const extraCourse63: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What can hyperspectral imaging detect that RGB cameras cannot?", options: ["Size and shape of produce", "Internal quality attributes like browning, sugar content (Brix), and firmness without cutting the fruit", "Number of items per bin", "Packaging integrity"], answerIndex: 1 },
-          { question: "How accurate is AI-based dynamic shelf life prediction when incorporating temperature history and ethylene data?", options: ["±1 week", "±1-2 days compared to static best-before dates", "±1 month", "±1 hour"], answerIndex: 1 },
-          { question: "Why must hyperspectral quality models be retrained when moving to a new growing region?", options: ["Hyperspectral cameras need recalibration", "Different growing conditions change spectral signatures—models trained on Washington apples may achieve R² 0.90 locally but drop to R² 0.65 on New Zealand fruit", "New regions use different produce varieties", "Wavelength ranges differ by region"], answerIndex: 1 },
-          { question: "How does ethylene management at the storage facility impact retail quality?", options: ["Ethylene has no effect on stored produce", "AI-controlled ethylene timing ensures bananas and other climacteric fruits arrive at retail at the exact ripeness stage for 3-5 days of consumer shelf life", "Ethylene management eliminates the need for cold storage", "Ethylene only affects flowers, not food"], answerIndex: 1 }
+          { question: "How accurate is AI-based dynamic shelf life prediction when incorporating temperature history and ethylene data?", options: ["±1 hour", "±1 week", "±1-2 days compared to static best-before dates", "±1 month"], answerIndex: 2 },
+          { question: "Why must hyperspectral quality models be retrained when moving to a new growing region?", options: ["New regions use different produce varieties", "Wavelength ranges differ by region", "Hyperspectral cameras need recalibration", "Different growing conditions change spectral signatures—models trained on Washington apples may achieve R² 0.90 locally but drop to R² 0.65 on New Zealand fruit"], answerIndex: 3 },
+          { question: "How does ethylene management at the storage facility impact retail quality?", options: ["AI-controlled ethylene timing ensures bananas and other climacteric fruits arrive at retail at the exact ripeness stage for 3-5 days of consumer shelf life", "Ethylene management eliminates the need for cold storage", "Ethylene only affects flowers, not food", "Ethylene has no effect on stored produce"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -141,10 +141,10 @@ export const extraCourse63: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Which forecasting model is currently state-of-the-art for fresh produce demand prediction with many covariates?", options: ["Linear Regression", "Prophet", "Temporal Fusion Transformer (TFT)—handles 100+ covariates with attention-based interpretability", "Naive seasonal model"], answerIndex: 2 },
-          { question: "How much can automated AI replenishment reduce out-of-stock events for fresh produce?", options: ["5-10%", "10-20%", "30-50%", "70-90%"], answerIndex: 2 },
-          { question: "Why does weather account for 30-50% of fresh produce demand variation?", options: ["Weather affects supply more than demand", "Temperature directly drives consumer choices—ice cream sales double during heat waves, soup sales triple during cold snaps", "Weather affects only outdoor farmers markets", "This is an overestimate"], answerIndex: 1 },
-          { question: "What should perishable inventory markdown timing be based on?", options: ["Fixed expiration dates regardless of conditions", "Dynamic shelf life prediction incorporating temperature history—markdown starts 1-5 days before predicted quality loss depending on product shelf life", "Supplier recommendations only", "Gut feeling of store managers"], answerIndex: 1 }
+          { question: "Which forecasting model is currently state-of-the-art for fresh produce demand prediction with many covariates?", options: ["Prophet", "Temporal Fusion Transformer (TFT)—handles 100+ covariates with attention-based interpretability", "Naive seasonal model", "Linear Regression"], answerIndex: 1 },
+          { question: "How much can automated AI replenishment reduce out-of-stock events for fresh produce?", options: ["70-90%", "30-50%", "10-20%", "5-10%"], answerIndex: 1 },
+          { question: "Why does weather account for 30-50% of fresh produce demand variation?", options: ["This is an overestimate", "Weather affects supply more than demand", "Temperature directly drives consumer choices—ice cream sales double during heat waves, soup sales triple during cold snaps", "Weather affects only outdoor farmers markets"], answerIndex: 2 },
+          { question: "What should perishable inventory markdown timing be based on?", options: ["Supplier recommendations only", "Gut feeling of store managers", "Fixed expiration dates regardless of conditions", "Dynamic shelf life prediction incorporating temperature history—markdown starts 1-5 days before predicted quality loss depending on product shelf life"], answerIndex: 3 }
         ], passPercent: 70 }
       ]
     },
@@ -184,7 +184,7 @@ export const extraCourse63: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What percentage of total food logistics cost does last-mile delivery typically account for?", options: ["5-10%", "15-25%", "40-50%", "70-80%"], answerIndex: 2 },
-          { question: "How much can AI load optimization improve truck volume utilization compared to manual loading?", options: ["From 50% to 60%", "From 65-75% to 85-95%—effectively eliminating one in every four trucks", "From 90% to 100%", "No improvement possible"], answerIndex: 1 },
+          { question: "How much can AI load optimization improve truck volume utilization compared to manual loading?", options: ["From 65-75% to 85-95%—effectively eliminating one in every four trucks", "From 90% to 100%", "No improvement possible", "From 50% to 60%"], answerIndex: 0 },
           { question: "Why is load consolidation the single most impactful logistics optimization for perishables?", options: ["Consolidated loads travel faster", "A truck at 65% capacity uses the same fuel as one at 95%—consolidating three trucks into two saves 33% in fuel, emissions, and driver costs", "Consolidation eliminates the need for cold chain monitoring", "Consolidation is required by law"], answerIndex: 1 },
           { question: "What cold chain alert requires immediate driver intervention?", options: ["Info level (±1°C from target)", "Warning level (±2°C for 15 minutes)", "Critical level (±3°C for >5 minutes or door open >10 minutes)", "Any temperature reading above 0°C"], answerIndex: 2 }
         ], passPercent: 70 }
@@ -225,9 +225,9 @@ export const extraCourse63: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "How does blockchain + AI improve food safety recalls compared to traditional methods?", options: ["It prevents all contamination events", "Reduces recall tracing from weeks to hours by providing immutable records, and narrows recall scope by 40-70% through precise lot/pathway identification", "Eliminates the need for any recalls", "Only works for organic food products"], answerIndex: 1 },
-          { question: "What does HACCP stand for?", options: ["Hazard Analysis Critical Control Points—a systematic preventive approach to food safety", "Health and Crop Control Protocol", "Harvest Assessment and Certification Program", "High Accuracy Crop Classification Process"], answerIndex: 0 },
-          { question: "Why are static 'best before' dates often wasteful?", options: ["They are always too short", "They assume worst-case storage conditions—AI dynamic dating using actual temperature history can show produce is safe 2-5 days longer", "They are too long for perishables", "They only apply to dairy products"], answerIndex: 1 },
+          { question: "How does blockchain + AI improve food safety recalls compared to traditional methods?", options: ["Only works for organic food products", "It prevents all contamination events", "Reduces recall tracing from weeks to hours by providing immutable records, and narrows recall scope by 40-70% through precise lot/pathway identification", "Eliminates the need for any recalls"], answerIndex: 2 },
+          { question: "What does HACCP stand for?", options: ["Health and Crop Control Protocol", "Harvest Assessment and Certification Program", "High Accuracy Crop Classification Process", "Hazard Analysis Critical Control Points—a systematic preventive approach to food safety"], answerIndex: 3 },
+          { question: "Why are static 'best before' dates often wasteful?", options: ["They assume worst-case storage conditions—AI dynamic dating using actual temperature history can show produce is safe 2-5 days longer", "They are too long for perishables", "They only apply to dairy products", "They are always too short"], answerIndex: 0 },
           { question: "What is the biggest vulnerability in blockchain-based food traceability?", options: ["Blockchain technology is unreliable", "Data accuracy at entry points—blockchain ensures immutability but not accuracy, making IoT sensors at farm/processing critical", "Blockchain cannot store temperature data", "Regulations prohibit blockchain in food supply chains"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
@@ -267,10 +267,10 @@ export const extraCourse63: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "How much can AI-powered dynamic pricing reduce retail food waste?", options: ["5-10%", "15-20%", "30-40% while maintaining 85-90% of full-price revenue through optimized pricing curves", "60-70%"], answerIndex: 2 },
+          { question: "How much can AI-powered dynamic pricing reduce retail food waste?", options: ["60-70%", "30-40% while maintaining 85-90% of full-price revenue through optimized pricing curves", "15-20%", "5-10%"], answerIndex: 1 },
           { question: "What is the global economic value of food that could be saved with full adoption of AI waste solutions?", options: ["$50 billion", "$150 billion", "$600 billion", "$1 trillion"], answerIndex: 2 },
-          { question: "Why do ugly produce marketplaces benefit both farmers and consumers?", options: ["They only sell organic produce", "Farmers recover revenue on 20-30% of produce that fails cosmetic standards ($0.10-$0.30/lb extra), while consumers get nutritionally equivalent produce at 30-50% discount", "They eliminate quality standards entirely", "They only work in developing countries"], answerIndex: 1 },
-          { question: "What makes dynamic pricing the most cost-effective food waste intervention?", options: ["It requires no technology", "It generates positive ROI from day one through increased revenue on discounted items plus reduced waste disposal costs—typical supermarket saves $35-55K/year", "It eliminates all food waste", "It is required by law"], answerIndex: 1 }
+          { question: "Why do ugly produce marketplaces benefit both farmers and consumers?", options: ["They eliminate quality standards entirely", "They only work in developing countries", "They only sell organic produce", "Farmers recover revenue on 20-30% of produce that fails cosmetic standards ($0.10-$0.30/lb extra), while consumers get nutritionally equivalent produce at 30-50% discount"], answerIndex: 3 },
+          { question: "What makes dynamic pricing the most cost-effective food waste intervention?", options: ["It generates positive ROI from day one through increased revenue on discounted items plus reduced waste disposal costs—typical supermarket saves $35-55K/year", "It eliminates all food waste", "It is required by law", "It requires no technology"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     }

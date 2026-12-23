@@ -72,42 +72,42 @@ export const extraCourse86: ExtraCourse = {
             {
               question: "Which staples carry crops in hot, dry, shallow-soil zones with 300–600 mm of rainfall?",
               options: [
-                "Maize and wheat",
                 "Rice and barley",
                 "Sorghum and pearl millet",
                 "Rice and maize",
-              ],
-              answerIndex: 2,
-            },
-            {
-              question: "Which cereal is a water-lover grown flooded or in rainfed lowland with 1,000–2,500 mm of rainfall?",
-              options: [
-                "Maize",
-                "Rice",
-                "Sorghum",
-                "Pearl millet",
+                "Maize and wheat",
               ],
               answerIndex: 1,
             },
             {
+              question: "Which cereal is a water-lover grown flooded or in rainfed lowland with 1,000–2,500 mm of rainfall?",
+              options: [
+                "Pearl millet",
+                "Maize",
+                "Rice",
+                "Sorghum",
+              ],
+              answerIndex: 2,
+            },
+            {
               question: "In the crop-suitability score, what should you do when a crop scores below 18 out of 30?",
               options: [
-                "Fix the constraint before planting — water access, drainage, or a market you can reach",
                 "Plant anyway and hope for the best",
                 "Double the fertilizer rate",
                 "Add more area to the same crop",
+                "Fix the constraint before planting — water access, drainage, or a market you can reach",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
             {
               question: "Cereal-after-legume rotation can cut the nitrogen bill by up to:",
               options: [
+                "Half",
                 "5%",
                 "10%",
                 "Nothing at all",
-                "Half",
               ],
-              answerIndex: 3,
+              answerIndex: 0,
             },
           ],
         },
@@ -171,22 +171,22 @@ export const extraCourse86: ExtraCourse = {
             {
               question: "What is the correct planting depth for maize?",
               options: [
-                "1–2 cm",
                 "12–15 cm",
                 "5–8 cm",
                 "20 cm",
+                "1–2 cm",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
               question: "When should a rainfed staple crop be planted?",
               options: [
-                "Within two weeks of reliable rainfall onset",
-                "At the end of the rainy season",
                 "After the first dry spell",
                 "Only after flowering",
+                "Within two weeks of reliable rainfall onset",
+                "At the end of the rainy season",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
             {
               question: "Which sowing mistake does the module call the silent killer?",
@@ -250,32 +250,32 @@ export const extraCourse86: ExtraCourse = {
             {
               question: "A 6 t/ha maize crop removes roughly how much nitrogen per hectare?",
               options: [
-                "20 kg N",
-                "60 kg N",
-                "120 kg N",
                 "300 kg N",
-              ],
-              answerIndex: 2,
-            },
-            {
-              question: "How should phosphorus fertilizer be placed?",
-              options: [
-                "Broadcast on top of the soil",
-                "In a band 5 cm beside and below the seed",
-                "Sprayed on the leaves",
-                "Mixed with seed at high rates",
+                "120 kg N",
+                "60 kg N",
+                "20 kg N",
               ],
               answerIndex: 1,
             },
             {
+              question: "How should phosphorus fertilizer be placed?",
+              options: [
+                "In a band 5 cm beside and below the seed",
+                "Sprayed on the leaves",
+                "Mixed with seed at high rates",
+                "Broadcast on top of the soil",
+              ],
+              answerIndex: 0,
+            },
+            {
               question: "Why is nitrogen split into 3–4 applications?",
               options: [
+                "Because plants only need nitrogen at harvest",
                 "To match crop demand and reduce losses",
                 "Because urea cannot be applied at planting",
                 "To avoid using fertilizer",
-                "Because plants only need nitrogen at harvest",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
             {
               question: "Below which soil pH do aluminum and manganese toxicity stunt roots?",
@@ -339,12 +339,12 @@ export const extraCourse86: ExtraCourse = {
             {
               question: "Which water-stress window cuts maize yield the most?",
               options: [
+                "During storage",
                 "During land preparation",
                 "Around flowering (silking and tasseling)",
                 "After maturity",
-                "During storage",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "In alternate wetting and drying (AWD) for rice, water is allowed to drop how far below the soil surface?",
@@ -369,12 +369,12 @@ export const extraCourse86: ExtraCourse = {
             {
               question: "An unleveled rice paddy wastes how much irrigation water?",
               options: [
-                "1–2%",
-                "5%",
-                "20–40%",
                 "80%",
+                "20–40%",
+                "5%",
+                "1–2%",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
           ],
         },
@@ -428,12 +428,12 @@ export const extraCourse86: ExtraCourse = {
             {
               question: "What is the critical weed-competition period in maize and rice?",
               options: [
+                "The whole season equally",
                 "The first 4–6 weeks",
                 "The last 2 weeks before harvest",
                 "Only during storage",
-                "The whole season equally",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
             {
               question: "How do you recognise fall armyworm larvae?",
@@ -448,22 +448,22 @@ export const extraCourse86: ExtraCourse = {
             {
               question: "How is striga best controlled?",
               options: [
-                "Broadcast spraying every week",
-                "Hand-pull before flowering and rotate to legumes or trap crops",
                 "Deep flooding only",
                 "Storage at 14% moisture",
+                "Broadcast spraying every week",
+                "Hand-pull before flowering and rotate to legumes or trap crops",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "How often should fields be scouted from emergence to tasseling?",
               options: [
+                "At least weekly",
                 "Once a season",
                 "Every month",
                 "Never after planting",
-                "At least weekly",
               ],
-              answerIndex: 3,
+              answerIndex: 0,
             },
           ],
         },

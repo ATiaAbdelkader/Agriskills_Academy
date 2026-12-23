@@ -101,8 +101,8 @@ Metrics Interpretation Guide:
             },
             {
               question: "Which data source is NOT commonly used for ML yield prediction?",
-              options: ["Weather data", "Satellite imagery", "Social media posts", "Soil sensor data"],
-              answerIndex: 2,
+              options: ["Satellite imagery", "Social media posts", "Soil sensor data", "Weather data"],
+              answerIndex: 1,
             },
             {
               question: "Why should RMSE and MAPE be reported together?",
@@ -222,22 +222,22 @@ Feature Importance for Corn Yield Prediction:
             {
               question: "What is Growing Degree Days (GDD) and why is it used in yield prediction?",
               options: [
-                "A measure of total rainfall during the season",
-                "Temperature accumulation that tracks crop development stages more accurately than calendar days",
                 "A measure of soil moisture content",
                 "The number of sunny days during the growing season",
+                "A measure of total rainfall during the season",
+                "Temperature accumulation that tracks crop development stages more accurately than calendar days",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "For corn, which growth stage is MOST sensitive to weather stress?",
               options: [
-                "Emergence (VE) — first two weeks after planting",
                 "Tasseling/Silking (V14-R2) — 1 day of 35°C+ during pollination can reduce yield 1-3%",
                 "Maturity (R6) — last two weeks before harvest",
                 "Leaf development (V6) — early vegetative growth",
+                "Emergence (VE) — first two weeks after planting",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why should weather features include 1-4 week lag effects?",
@@ -252,12 +252,12 @@ Feature Importance for Corn Yield Prediction:
             {
               question: "What is the primary advantage of on-farm weather stations over gridded reanalysis data?",
               options: [
+                "Gridded data is always inaccurate",
                 "On-farm stations are cheaper",
                 "On-farm stations capture hyperlocal conditions — a 5km difference in location can mean 20-30mm different rainfall",
                 "On-farm stations have better historical records",
-                "Gridded data is always inaccurate",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -346,22 +346,22 @@ EC Survey Cost-Benefit:
             {
               question: "Why is within-field soil variability important for yield prediction?",
               options: [
-                "It isn't important — field-average values are sufficient",
-                "Different parts of a field have different yield potentials based on soil properties — within-field variability often exceeds between-field variability",
                 "It makes predictions less accurate",
                 "Only soil texture varies within fields",
+                "It isn't important — field-average values are sufficient",
+                "Different parts of a field have different yield potentials based on soil properties — within-field variability often exceeds between-field variability",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What does Available Water Capacity (AWC) represent?",
               options: [
-                "Total water in the soil",
                 "Plant-available water between field capacity and wilting point — determines drought tolerance",
                 "Annual rainfall at the field location",
                 "Irrigation water applied during the season",
+                "Total water in the soil",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why is EC (Electrical Conductivity) mapping considered the most cost-effective soil survey tool?",
@@ -376,12 +376,12 @@ EC Survey Cost-Benefit:
             {
               question: "How does the soil-weather interaction improve yield prediction accuracy?",
               options: [
+                "Soil-weather interactions only matter for irrigated farms",
                 "It eliminates the need for weather data",
                 "Sandy soils amplify drought while clay soils buffer it — the same rainfall event produces very different outcomes depending on soil type",
                 "Soil interactions reduce model complexity",
-                "Soil-weather interactions only matter for irrigated farms",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -470,22 +470,22 @@ Remote Sensing Feature Engineering Pipeline:
             {
               question: "Which NDVI feature often has the highest correlation with final crop yield?",
               options: [
+                "NDVI after harvest",
                 "NDVI at planting date",
                 "Maximum NDVI during vegetative stage",
                 "NDVI during reproductive stage (silking/flowering) — r = 0.75-0.90",
-                "NDVI after harvest",
               ],
-              answerIndex: 2,
+              answerIndex: 3,
             },
             {
               question: "What is the benefit of fusing satellite and drone imagery for yield prediction?",
               options: [
-                "Reduces the cost of data collection",
                 "Combines large-area satellite coverage with high-resolution drone detail — improves R² by 5-15% over single source",
                 "Eliminates the need for ground truth data",
                 "Fusion only works in clear weather",
+                "Reduces the cost of data collection",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What does the 'Area Under the NDVI Curve' (AUC) represent?",
@@ -500,12 +500,12 @@ Remote Sensing Feature Engineering Pipeline:
             {
               question: "Why is seasonal decomposition of NDVI time series useful?",
               options: [
+                "It converts NDVI to temperature data",
                 "It increases spatial resolution of imagery",
                 "It separates normal growth patterns from anomalies — residuals reveal stress events invisible in raw NDVI",
                 "It reduces the number of satellite images needed",
-                "It converts NDVI to temperature data",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -610,22 +610,22 @@ Deployment Checklist:
             {
               question: "Why should you NEVER use random train/test splits for agricultural yield prediction?",
               options: [
-                "Random splits are too slow to compute",
-                "Temporal and spatial autocorrelation causes data leakage — nearby years/fields are correlated, inflating apparent accuracy by 10-20%",
                 "Random splits require more memory",
                 "Models don't work with random splits",
+                "Random splits are too slow to compute",
+                "Temporal and spatial autocorrelation causes data leakage — nearby years/fields are correlated, inflating apparent accuracy by 10-20%",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What tool provides both global and local explanations for individual yield predictions?",
               options: [
-                "Pandas for data manipulation",
-                "NumPy for numerical computation",
                 "SHAP values show how each feature contributes to each prediction",
                 "Matplotlib for visualization only",
+                "Pandas for data manipulation",
+                "NumPy for numerical computation",
               ],
-              answerIndex: 2,
+              answerIndex: 0,
             },
             {
               question: "For tabular agricultural data (weather, soil, management), which model typically achieves the highest accuracy?",
@@ -640,12 +640,12 @@ Deployment Checklist:
             {
               question: "Why is SHAP analysis valuable for farmer-facing yield prediction tools?",
               options: [
+                "It's required by regulations",
                 "It makes models run faster",
                 "It explains WHY the model makes each prediction, building trust and revealing agronomic insights farmers can act on",
                 "It eliminates the need for validation",
-                "It's required by regulations",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -738,22 +738,22 @@ Deployment Architecture:
             {
               question: "Why is uncertainty quantification important for yield prediction?",
               options: [
-                "It makes models run faster",
-                "Farmers need to know the range of likely outcomes — not just a single number — for risk management and decision-making",
                 "It reduces training data requirements",
                 "It eliminates the need for validation entirely",
+                "It makes models run faster",
+                "Farmers need to know the range of likely outcomes — not just a single number — for risk management and decision-making",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What is the key advantage of transfer learning for yield prediction in data-scarce regions?",
               options: [
-                "It eliminates the need for any local data",
                 "It enables accurate predictions with 10-50 labeled fields by leveraging knowledge from data-rich regions with 100,000+ field-years",
                 "It only works for corn yield prediction",
                 "It requires more computing resources than training from scratch",
+                "It eliminates the need for any local data",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why must yield prediction models be retrained annually?",
@@ -768,12 +768,12 @@ Deployment Architecture:
             {
               question: "What is 'data drift' and why should it be monitored in production yield models?",
               options: [
+                "Data drift is caused by software updates",
                 "Data drift is when files move to different folders on the computer",
                 "Data drift occurs when input feature distributions change over time — it indicates the model may be making predictions on data different from its training distribution",
                 "Data drift only affects image data",
-                "Data drift is caused by software updates",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },

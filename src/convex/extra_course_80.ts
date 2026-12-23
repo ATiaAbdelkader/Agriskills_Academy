@@ -60,10 +60,10 @@ export const extraCourse80: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why is alkalinity more important than raw pH in hydroponic water?", options: ["It determines water color", "Bicarbonates buffer against pH change and drive acid demand", "It affects pump speed", "It controls light absorption"], answerIndex: 1 },
+          { question: "Why is alkalinity more important than raw pH in hydroponic water?", options: ["Bicarbonates buffer against pH change and drive acid demand", "It affects pump speed", "It controls light absorption", "It determines water color"], answerIndex: 0 },
           { question: "At roughly what sodium level do plants begin to suffer in recirculating systems?", options: ["5-10 ppm", "50-70 ppm", "500-700 ppm", "Sodium never matters"], answerIndex: 1 },
           { question: "Which iron chelate maintains solubility in alkaline water above pH 7.0?", options: ["Fe-EDTA", "Fe-DTPA", "Fe-EDDHA", "Iron sulfate"], answerIndex: 2 },
-          { question: "What percentage of water is typically wasted by reverse osmosis systems?", options: ["5-10%", "25-50%", "90-95%", "RO wastes no water"], answerIndex: 1 }
+          { question: "What percentage of water is typically wasted by reverse osmosis systems?", options: ["90-95%", "RO wastes no water", "5-10%", "25-50%"], answerIndex: 3 }
         ], passPercent: 70 }
       ]
     },
@@ -104,10 +104,10 @@ export const extraCourse80: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why are stock solutions split into A and B tanks?", options: ["To save space", "Calcium concentrated with sulfates and phosphates forms insoluble precipitates", "Plants prefer two tanks", "Regulations require it"], answerIndex: 1 },
-          { question: "Which form of iron stays available at higher pH?", options: ["Iron sulfate", "Iron filings", "Chelated iron such as Fe-EDDHA", "Iron oxide"], answerIndex: 2 },
-          { question: "What should be added to the reservoir first: Tank A or Tank B?", options: ["Tank B first, then Tank A", "Tank A first, dilute, then Tank B", "It does not matter", "Mix them before adding"], answerIndex: 1 },
-          { question: "Why is boron particularly dangerous to over-apply in hydroponics?", options: ["It is expensive", "The margin between deficiency and toxicity is extremely narrow (0.1 to 2-3 ppm)", "It clogs emitters", "Plants cannot absorb it"], answerIndex: 1 }
+          { question: "Why are stock solutions split into A and B tanks?", options: ["Calcium concentrated with sulfates and phosphates forms insoluble precipitates", "Plants prefer two tanks", "Regulations require it", "To save space"], answerIndex: 0 },
+          { question: "Which form of iron stays available at higher pH?", options: ["Iron filings", "Chelated iron such as Fe-EDDHA", "Iron oxide", "Iron sulfate"], answerIndex: 1 },
+          { question: "What should be added to the reservoir first: Tank A or Tank B?", options: ["Mix them before adding", "Tank B first, then Tank A", "Tank A first, dilute, then Tank B", "It does not matter"], answerIndex: 2 },
+          { question: "Why is boron particularly dangerous to over-apply in hydroponics?", options: ["It clogs emitters", "Plants cannot absorb it", "It is expensive", "The margin between deficiency and toxicity is extremely narrow (0.1 to 2-3 ppm)"], answerIndex: 3 }
         ], passPercent: 70 }
       ]
     },
@@ -150,9 +150,9 @@ export const extraCourse80: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the typical pH working window for hydroponic crops?", options: ["4.0-5.0", "5.5-6.5", "7.0-8.0", "8.0-9.0"], answerIndex: 1 },
-          { question: "Rising EC during hot weather means plants are:", options: ["Taking up nutrients faster than water", "Taking up water faster than nutrients", "Dying", "Absorbing oxygen"], answerIndex: 1 },
+          { question: "Rising EC during hot weather means plants are:", options: ["Taking up water faster than nutrients", "Dying", "Absorbing oxygen", "Taking up nutrients faster than water"], answerIndex: 0 },
           { question: "Why does nutrient ratio drift occur even when total EC remains correct?", options: ["EC meters are inaccurate", "Plants absorb different nutrients at different rates, shifting the ratio", "Evaporation changes pH", "Microbial activity"], answerIndex: 1 },
-          { question: "Why is nitric acid preferred over hydrochloric acid as pH-down for leafy greens?", options: ["It is cheaper", "Nitric acid provides nitrogen while HCl adds harmful chloride", "It tastes better", "It works faster"], answerIndex: 1 }
+          { question: "Why is nitric acid preferred over hydrochloric acid as pH-down for leafy greens?", options: ["It works faster", "It is cheaper", "Nitric acid provides nitrogen while HCl adds harmful chloride", "It tastes better"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -193,9 +193,9 @@ export const extraCourse80: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What dissolved oxygen range do hydroponic roots need?", options: ["0.5-1 mg/L", "5-8 mg/L", "20-25 mg/L", "None - roots need CO2"], answerIndex: 1 },
-          { question: "Why do recirculating systems need sterilization between cycles?", options: ["To warm the water", "Pathogens, sodium, and root exudates concentrate over time", "To raise pH permanently", "They do not need it"], answerIndex: 1 },
-          { question: "Which system type is most forgiving of nutrient errors due to its flushing action?", options: ["NFT", "Aeroponics", "Drip-to-waste", "DWC"], answerIndex: 2 },
+          { question: "What dissolved oxygen range do hydroponic roots need?", options: ["20-25 mg/L", "None - roots need CO2", "0.5-1 mg/L", "5-8 mg/L"], answerIndex: 3 },
+          { question: "Why do recirculating systems need sterilization between cycles?", options: ["Pathogens, sodium, and root exudates concentrate over time", "To raise pH permanently", "They do not need it", "To warm the water"], answerIndex: 0 },
+          { question: "Which system type is most forgiving of nutrient errors due to its flushing action?", options: ["Aeroponics", "Drip-to-waste", "DWC", "NFT"], answerIndex: 1 },
           { question: "At what water temperature does root rot risk significantly increase?", options: ["18 C", "22 C", "28 C and above", "Root rot only occurs in soil"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
@@ -236,10 +236,10 @@ export const extraCourse80: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Yellowing between veins on NEW leaves indicates:", options: ["Nitrogen deficiency", "Iron deficiency (pH-induced immobilization)", "Potassium excess", "Nothing diagnosable"], answerIndex: 1 },
-          { question: "Lettuce tip burn despite adequate calcium usually comes from:", options: ["Too much calcium", "Poor calcium transport due to low transpiration", "Excess iron", "Cold water"], answerIndex: 1 },
-          { question: "Why is phosphorus deficiency sometimes caused by cold root zones?", options: ["Cold kills phosphorus bacteria", "P uptake mechanisms slow dramatically below 15C root temperature", "Phosphorus evaporates in cold", "Cold water has no phosphorus"], answerIndex: 1 },
-          { question: "What is the correct troubleshooting sequence before adjusting nutrient recipe?", options: ["Adjust recipe immediately", "Check roots, then adjust pH, then verify EC, then check root health", "Verify meter calibration, check pH, check EC, inspect roots, then adjust recipe", "Drain and refill the entire system"], answerIndex: 2 }
+          { question: "Yellowing between veins on NEW leaves indicates:", options: ["Nothing diagnosable", "Nitrogen deficiency", "Iron deficiency (pH-induced immobilization)", "Potassium excess"], answerIndex: 2 },
+          { question: "Lettuce tip burn despite adequate calcium usually comes from:", options: ["Excess iron", "Cold water", "Too much calcium", "Poor calcium transport due to low transpiration"], answerIndex: 3 },
+          { question: "Why is phosphorus deficiency sometimes caused by cold root zones?", options: ["P uptake mechanisms slow dramatically below 15C root temperature", "Phosphorus evaporates in cold", "Cold water has no phosphorus", "Cold kills phosphorus bacteria"], answerIndex: 0 },
+          { question: "What is the correct troubleshooting sequence before adjusting nutrient recipe?", options: ["Check roots, then adjust pH, then verify EC, then check root health", "Verify meter calibration, check pH, check EC, inspect roots, then adjust recipe", "Drain and refill the entire system", "Adjust recipe immediately"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
     },
@@ -281,10 +281,10 @@ export const extraCourse80: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "How should bulk fertilizer salts be stored?", options: ["Directly on concrete", "Dry, sealed, and off the floor", "Mixed together in one bin", "In open containers near windows"], answerIndex: 1 },
-          { question: "What usually causes hydroponic system failures at scale?", options: ["Sudden catastrophes", "Unrecorded gradual nutrient drift", "Over-fertilizing once", "Using RO water"], answerIndex: 1 },
-          { question: "What is the approximate water savings of hydroponics compared to field agriculture?", options: ["10% less water", "30% less water", "90% less water", "Same water usage"], answerIndex: 2 },
-          { question: "How much can a grower save by mixing their own nutrient recipe from bulk salts?", options: ["5-10%", "20-30%", "60-80%", "No savings possible"], answerIndex: 2 }
+          { question: "How should bulk fertilizer salts be stored?", options: ["In open containers near windows", "Directly on concrete", "Dry, sealed, and off the floor", "Mixed together in one bin"], answerIndex: 2 },
+          { question: "What usually causes hydroponic system failures at scale?", options: ["Over-fertilizing once", "Using RO water", "Sudden catastrophes", "Unrecorded gradual nutrient drift"], answerIndex: 3 },
+          { question: "What is the approximate water savings of hydroponics compared to field agriculture?", options: ["90% less water", "Same water usage", "10% less water", "30% less water"], answerIndex: 0 },
+          { question: "How much can a grower save by mixing their own nutrient recipe from bulk salts?", options: ["20-30%", "60-80%", "No savings possible", "5-10%"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
     }

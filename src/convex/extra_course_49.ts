@@ -83,42 +83,42 @@ export const extraCourse49: ExtraCourse = {
             {
               question: "How much more total revenue can agrivoltaics generate compared to solar-only or farm-only operations?",
               options: [
-                "5-10% more",
                 "20-40% more total revenue from the same land",
                 "100% more",
                 "No difference",
+                "5-10% more",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Which agrivoltaic system type is best for maximizing crop production?",
               options: [
-                "Fixed-tilt panels",
                 "Dual-axis tracking",
                 "Vertical bifacial panels (90%+ light reaches crops)",
                 "Floating solar",
+                "Fixed-tilt panels",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
               question: "How much water savings do agrivoltaic systems provide compared to open-field farming?",
               options: [
+                "No water savings",
                 "1-5% less evaporation",
                 "15-30% less evaporation from shade cooling soil 5-10°C",
                 "50-60% less evaporation",
-                "No water savings",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What was the global agrivoltaics market value in 2023?",
               options: [
-                "$500 million",
-                "$3.5 billion",
                 "$15 billion",
                 "$50 billion",
+                "$500 million",
+                "$3.5 billion",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -179,12 +179,12 @@ export const extraCourse49: ExtraCourse = {
             {
               question: "What is the recommended minimum height for solar panels over crops?",
               options: [
-                "0.5-1m",
                 "2-4m (allows light and equipment access)",
                 "8-10m",
                 "Panels should be on the ground",
+                "0.5-1m",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What does Ground Coverage Ratio (GCR) measure?",
@@ -199,22 +199,22 @@ export const extraCourse49: ExtraCourse = {
             {
               question: "What is the typical payback period for a 1 MW agrivoltaic system with incentives?",
               options: [
-                "1-2 years",
-                "5-8 years",
-                "15-20 years",
                 "30+ years",
+                "15-20 years",
+                "5-8 years",
+                "1-2 years",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Why should you apply for utility interconnection early?",
               options: [
+                "It only matters for large systems",
                 "It's free",
                 "It takes 6-12 months and delays the entire project if not started early",
                 "Utilities don't require it",
-                "It only matters for large systems",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -275,42 +275,42 @@ export const extraCourse49: ExtraCourse = {
             {
               question: "Why do leafy greens often produce HIGHER yields under solar panels?",
               options: [
-                "Panels add nutrients to the soil",
-                "Reduced heat stress, lower evapotranspiration, and extended growing season in optimal temperature range",
                 "Panels attract pollinators",
                 "Panels make plants grow faster by blocking wind",
+                "Panels add nutrients to the soil",
+                "Reduced heat stress, lower evapotranspiration, and extended growing season in optimal temperature range",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What is the 'rain shadow effect' in agrivoltaics?",
               options: [
-                "Panels make it rain more",
                 "Panels divert 20-40% of direct rainfall, requiring drip irrigation to compensate",
                 "Panels have no effect on rainfall",
                 "Panels increase rainfall under them",
+                "Panels make it rain more",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Which crop should NOT be grown under solar panels?",
               options: [
-                "Lettuce",
                 "Potatoes",
                 "Corn (needs >80% full sun)",
                 "Strawberries",
+                "Lettuce",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
               question: "How much less water do crops typically need under agrivoltaic panels?",
               options: [
+                "No water savings",
                 "1-5% less",
                 "10-25% less (from reduced evapotranspiration)",
                 "50-60% less",
-                "No water savings",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -371,22 +371,22 @@ export const extraCourse49: ExtraCourse = {
             {
               question: "Why are sheep the preferred livestock for solar farm grazing?",
               options: [
-                "They're the cheapest livestock",
-                "They don't damage panels/wiring, walk under structures easily, and don't climb or rub",
                 "They produce the most meat",
                 "They don't need water",
+                "They're the cheapest livestock",
+                "They don't damage panels/wiring, walk under structures easily, and don't climb or rub",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "How much money can sheep grazing save per hectare per year in mowing costs?",
               options: [
-                "$5-10",
                 "$50-100 (eliminated entirely)",
                 "$500-1,000",
                 "No savings",
+                "$5-10",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What is the typical stocking rate for sheep under solar panels?",
@@ -467,22 +467,22 @@ export const extraCourse49: ExtraCourse = {
             {
               question: "How much can the federal Investment Tax Credit (ITC) reduce solar system cost?",
               options: [
-                "10%",
-                "30% of total system cost",
-                "50%",
                 "100%",
+                "50%",
+                "30% of total system cost",
+                "10%",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What is the maximum USDA REAP grant amount for agricultural solar projects?",
               options: [
-                "$10,000",
                 "$100,000",
                 "Up to 50% of project cost (max $1 million)",
                 "$10 million",
+                "$10,000",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
               question: "How long does utility interconnection application typically take?",
@@ -497,12 +497,12 @@ export const extraCourse49: ExtraCourse = {
             {
               question: "What is an SREC (Solar Renewable Energy Credit)?",
               options: [
-                "A discount on solar panels",
-                "A tradeable credit for each MWh of solar electricity generated (worth $10-300 depending on state)",
                 "A type of solar panel",
                 "A government loan",
+                "A discount on solar panels",
+                "A tradeable credit for each MWh of solar electricity generated (worth $10-300 depending on state)",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -563,12 +563,12 @@ export const extraCourse49: ExtraCourse = {
             {
               question: "What is the biggest advantage of bifacial solar panels in agrivoltaics?",
               options: [
-                "They're cheaper than regular panels",
                 "They capture 10-20% more energy from ground-reflected light — especially effective over green crops",
                 "They don't need mounting",
                 "They last 50 years",
+                "They're cheaper than regular panels",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What is the recommended first step before scaling agrivoltaics commercially?",
@@ -583,12 +583,12 @@ export const extraCourse49: ExtraCourse = {
             {
               question: "How much additional energy can AI-optimized panel tilting provide?",
               options: [
+                "AI cannot control solar panels",
                 "No improvement",
                 "5-10% additional dual benefit from real-time angle adjustments",
                 "50-100% more energy",
-                "AI cannot control solar panels",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What percentage of global solar installations is agrivoltaics expected to reach by 2030?",

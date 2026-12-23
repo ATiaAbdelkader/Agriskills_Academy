@@ -67,10 +67,10 @@ export const extraCourse51: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "What is a key environmental advantage of seaweed farming compared to terrestrial agriculture?", options: ["It produces more oxygen per hectare", "It requires zero freshwater, fertilizer, and arable land", "It grows faster than any land crop", "It eliminates all ocean pollution"], answerIndex: 1 },
-          { question: "What water temperature range is suitable for most kelp species?", options: ["25-35°C", "5-20°C", "0-2°C", "30-40°C"], answerIndex: 1 },
+          { question: "What is a key environmental advantage of seaweed farming compared to terrestrial agriculture?", options: ["It grows faster than any land crop", "It eliminates all ocean pollution", "It produces more oxygen per hectare", "It requires zero freshwater, fertilizer, and arable land"], answerIndex: 3 },
+          { question: "What water temperature range is suitable for most kelp species?", options: ["5-20°C", "0-2°C", "30-40°C", "25-35°C"], answerIndex: 0 },
           { question: "What is the minimum water clarity (Secchi depth) needed for productive seaweed farms?", options: ["<1 meter", ">3 meters", ">10 meters", "Clarity does not matter"], answerIndex: 1 },
-          { question: "How much can kelp grow per day under optimal conditions?", options: ["1-5 cm", "5-10 cm", "30-60 cm", "100+ cm"], answerIndex: 2 }
+          { question: "How much can kelp grow per day under optimal conditions?", options: ["100+ cm", "30-60 cm", "5-10 cm", "1-5 cm"], answerIndex: 1 }
         ] },
       ],
     },
@@ -113,9 +113,9 @@ export const extraCourse51: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "Which cultivation system accounts for approximately 70% of global seaweed production?", options: ["Floating rafts", "Longline cultivation", "Off-bottom systems", "Land-based tanks"], answerIndex: 1 },
-          { question: "Why should seaweed farm lines be kept shallow in winter?", options: ["To avoid storms", "Low winter light requires shallow placement to maximize photosynthesis", "Shallows are warmer", "Nutrients are only in shallow water"], answerIndex: 1 },
-          { question: "What is the primary purpose of Integrated Multi-Trophic Aquaculture (IMTA)?", options: ["Reducing farm costs", "Growing seaweed with fish and shellfish so waste nutrients from one species feed another", "Using artificial light", "Eliminating the need for harvesting"], answerIndex: 1 },
+          { question: "Which cultivation system accounts for approximately 70% of global seaweed production?", options: ["Land-based tanks", "Floating rafts", "Longline cultivation", "Off-bottom systems"], answerIndex: 2 },
+          { question: "Why should seaweed farm lines be kept shallow in winter?", options: ["Shallows are warmer", "Nutrients are only in shallow water", "To avoid storms", "Low winter light requires shallow placement to maximize photosynthesis"], answerIndex: 3 },
+          { question: "What is the primary purpose of Integrated Multi-Trophic Aquaculture (IMTA)?", options: ["Growing seaweed with fish and shellfish so waste nutrients from one species feed another", "Using artificial light", "Eliminating the need for harvesting", "Reducing farm costs"], answerIndex: 0 },
           { question: "What is the recommended approach when ice-ice disease appears in Kappaphycus farms?", options: ["Apply chemical treatment", "Improve water circulation, reduce density, and harvest early", "Increase stocking density", "Move farm to deeper water only"], answerIndex: 1 }
         ] },
       ],
@@ -159,10 +159,10 @@ export const extraCourse51: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "Why must wet seaweed never be piled in large heaps after harvesting?", options: ["It attracts predators", "Heat builds up from microbial activity and quality degrades within hours", "It changes color", "It weighs too much to move"], answerIndex: 1 },
+          { question: "Why must wet seaweed never be piled in large heaps after harvesting?", options: ["It weighs too much to move", "It attracts predators", "Heat builds up from microbial activity and quality degrades within hours", "It changes color"], answerIndex: 2 },
           { question: "What moisture content target indicates properly dried seaweed?", options: ["<5%", "<12%", "<25%", "<50%"], answerIndex: 1 },
-          { question: "Which processing method preserves the highest nutritional quality and commands the largest price premium?", options: ["Sun drying", "Mechanical dehydration", "Freeze-drying", "Salting and fermenting"], answerIndex: 2 },
-          { question: "What is the maximum allowed lead (Pb) concentration for food-grade seaweed?", options: ["10 ppm", "5 ppm", "2 ppm", "0.1 ppm"], answerIndex: 2 }
+          { question: "Which processing method preserves the highest nutritional quality and commands the largest price premium?", options: ["Salting and fermenting", "Sun drying", "Mechanical dehydration", "Freeze-drying"], answerIndex: 3 },
+          { question: "What is the maximum allowed lead (Pb) concentration for food-grade seaweed?", options: ["0.1 ppm", "2 ppm", "5 ppm", "10 ppm"], answerIndex: 1 }
         ] },
       ],
     },
@@ -205,10 +205,10 @@ export const extraCourse51: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "Which microalgae species contains the highest protein content by dry weight?", options: ["Chlorella (50-60%)", "Spirulina (60-70%)", "Dunaliella (30-40%)", "Nannochloropsis (20-30%)"], answerIndex: 1 },
+          { question: "Which microalgae species contains the highest protein content by dry weight?", options: ["Spirulina (60-70%)", "Dunaliella (30-40%)", "Nannochloropsis (20-30%)", "Chlorella (50-60%)"], answerIndex: 0 },
           { question: "What is the recommended scale-up ratio when transitioning microalgae cultures to the next size?", options: ["2× per step", "5× per step", "10× per step", "100× per step"], answerIndex: 2 },
           { question: "Why must microalgae cultures be harvested at late exponential phase?", options: ["Cells are largest at this stage", "Growth rate and target compound concentration are both optimal", "Contamination risk is lowest", "Water content is minimal"], answerIndex: 1 },
-          { question: "What is the most common commercial drying method for microalgae powder?", options: ["Sun drying", "Freeze-drying", "Spray drying", "Vacuum drying"], answerIndex: 2 }
+          { question: "What is the most common commercial drying method for microalgae powder?", options: ["Freeze-drying", "Spray drying", "Vacuum drying", "Sun drying"], answerIndex: 1 }
         ] },
       ],
     },
@@ -252,8 +252,8 @@ export const extraCourse51: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "Which business model offers the highest profit margin for seaweed products?", options: ["Bulk raw material sales (30-50%)", "Value-added food products (60-75%)", "Cosmetic and pharmaceutical ingredient supply (70-85%)", "Agritourism supplements (40-60%)"], answerIndex: 2 },
-          { question: "What certification typically commands the largest price premium for seaweed products?", options: ["Fair Trade certification", "Organic certification (+20-40%)", "ISO 9001 quality management", "Carbon neutral certification"], answerIndex: 1 },
-          { question: "What is the typical break-even timeline for a medium-scale (5,000m²) seaweed farm?", options: ["Within 6 months", "Year 1", "Year 2-4", "Year 7-10"], answerIndex: 2 },
+          { question: "What certification typically commands the largest price premium for seaweed products?", options: ["ISO 9001 quality management", "Carbon neutral certification", "Fair Trade certification", "Organic certification (+20-40%)"], answerIndex: 3 },
+          { question: "What is the typical break-even timeline for a medium-scale (5,000m²) seaweed farm?", options: ["Year 2-4", "Year 7-10", "Within 6 months", "Year 1"], answerIndex: 0 },
           { question: "Which emerging revenue stream involves payments from coastal municipalities for water quality improvement?", options: ["Carbon credits", "Nutrient offset payments", "Biodiversity credits", "Insurance claims"], answerIndex: 1 }
         ] },
       ],
@@ -297,10 +297,10 @@ export const extraCourse51: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "How much more CO2 can seaweed absorb per hectare compared to terrestrial forests?", options: ["2-3× more", "5-20× more", "50-100× more", "The same amount"], answerIndex: 1 },
-          { question: "In an IMTA system, what role do mussels and oysters play?", options: ["They produce waste nutrients", "They filter particulate matter from fish waste", "They absorb dissolved nitrogen", "They provide shelter for juvenile fish"], answerIndex: 1 },
-          { question: "What is the 'halo effect' of seaweed farms on surrounding ecosystems?", options: ["Farms create toxic zones", "Beneficial pH buffering and water quality improvements extend 100-500m beyond the farm", "Light levels increase dramatically", "Predator species are attracted to the area"], answerIndex: 1 },
-          { question: "How many jobs per hectare can seaweed farming create compared to conventional agriculture?", options: ["0.5-1 jobs (fewer)", "1-2 jobs (same)", "10-30 jobs (significantly more)", "100+ jobs (massive)"], answerIndex: 2 }
+          { question: "How much more CO2 can seaweed absorb per hectare compared to terrestrial forests?", options: ["The same amount", "2-3× more", "5-20× more", "50-100× more"], answerIndex: 2 },
+          { question: "In an IMTA system, what role do mussels and oysters play?", options: ["They absorb dissolved nitrogen", "They provide shelter for juvenile fish", "They produce waste nutrients", "They filter particulate matter from fish waste"], answerIndex: 3 },
+          { question: "What is the 'halo effect' of seaweed farms on surrounding ecosystems?", options: ["Beneficial pH buffering and water quality improvements extend 100-500m beyond the farm", "Light levels increase dramatically", "Predator species are attracted to the area", "Farms create toxic zones"], answerIndex: 0 },
+          { question: "How many jobs per hectare can seaweed farming create compared to conventional agriculture?", options: ["100+ jobs (massive)", "10-30 jobs (significantly more)", "1-2 jobs (same)", "0.5-1 jobs (fewer)"], answerIndex: 1 }
         ] },
       ],
     },

@@ -56,9 +56,9 @@ export const extraCourse74: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What is the projected global agricultural robot market size by 2030?", options: ["$1 billion", "$5 billion", "$20.6 billion -- growing at 25% CAGR driven by labor shortages and rising wages", "$100 billion"], answerIndex: 2 },
-          { question: "How much herbicide can See & Spray precision spraying reduce compared to broadcast application?", options: ["5-10%", "20-30%", "60-90% -- by targeting individual weeds with camera-guided precision", "No reduction"], answerIndex: 2 },
-          { question: "What is the typical payback period for a commercial weeding robot on a 100-acre vegetable farm?", options: ["1-3 months", "1-3 seasons -- replacing 2-3 seasonal workers at $15,000-25,000 each", "5-10 years", "Weeding robots never pay back"], answerIndex: 1 },
+          { question: "What is the projected global agricultural robot market size by 2030?", options: ["$100 billion", "$20.6 billion -- growing at 25% CAGR driven by labor shortages and rising wages", "$5 billion", "$1 billion"], answerIndex: 1 },
+          { question: "How much herbicide can See & Spray precision spraying reduce compared to broadcast application?", options: ["No reduction", "5-10%", "20-30%", "60-90% -- by targeting individual weeds with camera-guided precision"], answerIndex: 3 },
+          { question: "What is the typical payback period for a commercial weeding robot on a 100-acre vegetable farm?", options: ["1-3 seasons -- replacing 2-3 seasonal workers at $15,000-25,000 each", "5-10 years", "Weeding robots never pay back", "1-3 months"], answerIndex: 0 },
           { question: "Why should new adopters start with open-source robotics before commercial systems?", options: ["Commercial systems are illegal", "Tools like FarmBot ($3-5K), AgOpenGPS, and ROS Agriculture build internal expertise at low cost before scaling to $150K+ commercial systems", "Open-source is always better", "Commercial systems do not exist"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
@@ -97,9 +97,9 @@ export const extraCourse74: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "How accurate is RTK GPS positioning compared to standard GPS?", options: ["Standard GPS is more accurate", "RTK GPS achieves 1-3 cm accuracy vs 2-5 meters for standard GPS -- essential for autonomous row following", "They are the same", "RTK accuracy is 10 meters"], answerIndex: 1 },
-          { question: "Why is training data mismatch the most common computer vision failure mode on farms?", options: ["Models are always wrong", "A model trained on one region's soil, weed species, and lighting may fail in different conditions -- always collect 500-1,000 images from YOUR field", "Farms have no weeds", "Cameras cannot see plants"], answerIndex: 1 },
-          { question: "What is Visual SLAM and when is it needed?", options: ["A type of GPS", "Simultaneous Localization and Mapping -- builds environment maps using cameras while tracking position, essential for GPS-denied environments like tunnels, barns, and under canopy", "A weed detection system", "A battery technology"], answerIndex: 1 },
+          { question: "How accurate is RTK GPS positioning compared to standard GPS?", options: ["RTK accuracy is 10 meters", "Standard GPS is more accurate", "RTK GPS achieves 1-3 cm accuracy vs 2-5 meters for standard GPS -- essential for autonomous row following", "They are the same"], answerIndex: 2 },
+          { question: "Why is training data mismatch the most common computer vision failure mode on farms?", options: ["Farms have no weeds", "Cameras cannot see plants", "Models are always wrong", "A model trained on one region's soil, weed species, and lighting may fail in different conditions -- always collect 500-1,000 images from YOUR field"], answerIndex: 3 },
+          { question: "What is Visual SLAM and when is it needed?", options: ["Simultaneous Localization and Mapping -- builds environment maps using cameras while tracking position, essential for GPS-denied environments like tunnels, barns, and under canopy", "A weed detection system", "A battery technology", "A type of GPS"], answerIndex: 0 },
           { question: "What hardware handles multi-camera and LiDAR fusion on complex harvesting robots?", options: ["Smartphone processor", "NVIDIA Jetson AGX Orin at 275 TOPS ($1,000-2,000) -- sufficient for multiple AI models running simultaneously with sub-200ms latency", "Arduino", "Desktop PC"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
@@ -138,9 +138,9 @@ export const extraCourse74: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What is the critical limitation of laser weeding technology?", options: ["It requires sunlight", "It only kills weeds smaller than the 4-leaf stage -- requiring the robot to pass every 7-10 days or larger weeds survive", "It damages crops", "It only works at night"], answerIndex: 1 },
-          { question: "How does See & Spray achieve 60-90% herbicide reduction compared to broadcast application?", options: ["Uses less water", "36 cameras per section detect individual weeds in real time, triggering individual nozzles to target only weed plants while leaving crops untouched", "Sprays at night", "Uses organic herbicides"], answerIndex: 1 },
-          { question: "What is the most effective weeding strategy for vegetable farms?", options: ["Only chemical herbicides", "Combining 2-3 methods in sequence (flame + mechanical + targeted spray) achieving 95-99% weed control", "Only hand weeding", "No weeding needed"], answerIndex: 1 },
+          { question: "What is the critical limitation of laser weeding technology?", options: ["It only works at night", "It requires sunlight", "It only kills weeds smaller than the 4-leaf stage -- requiring the robot to pass every 7-10 days or larger weeds survive", "It damages crops"], answerIndex: 2 },
+          { question: "How does See & Spray achieve 60-90% herbicide reduction compared to broadcast application?", options: ["Sprays at night", "Uses organic herbicides", "Uses less water", "36 cameras per section detect individual weeds in real time, triggering individual nozzles to target only weed plants while leaving crops untouched"], answerIndex: 3 },
+          { question: "What is the most effective weeding strategy for vegetable farms?", options: ["Combining 2-3 methods in sequence (flame + mechanical + targeted spray) achieving 95-99% weed control", "Only hand weeding", "No weeding needed", "Only chemical herbicides"], answerIndex: 0 },
           { question: "What is the payback period for robotic transplanting systems?", options: ["5-10 years", "1-2 seasons -- replacing 10-15 human transplanters at $15-20/hour for 8-12 hours/day", "Robots never pay back", "1 week"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
@@ -180,9 +180,9 @@ export const extraCourse74: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why is harvesting the hardest agricultural task to automate?", options: ["It is too slow", "It requires simultaneous perception, planning, gentle manipulation, and adaptive decision-making with continuous variation in fruit size, shape, position, and ripeness", "Robots cannot see fruit", "Fruit is too heavy for robots"], answerIndex: 1 },
-          { question: "Why do greenhouse or high-wire environments produce 30-50% better robot performance than open-field?", options: ["Greenhouses are warmer", "Structured crop architecture (single-stem trellises, consistent height) simplifies machine vision and arm navigation versus unstructured open-field layouts", "Robots prefer indoor spaces", "There are no weeds in greenhouses"], answerIndex: 1 },
-          { question: "What is the typical speed of current harvesting robots compared to human pickers?", options: ["Robots are 2x faster", "Robots achieve 80-90% of human speed, supplementing rather than fully replacing human pickers in most operations", "Robots are 10x faster", "Robots cannot match human speed at all"], answerIndex: 1 },
+          { question: "Why is harvesting the hardest agricultural task to automate?", options: ["Fruit is too heavy for robots", "It is too slow", "It requires simultaneous perception, planning, gentle manipulation, and adaptive decision-making with continuous variation in fruit size, shape, position, and ripeness", "Robots cannot see fruit"], answerIndex: 2 },
+          { question: "Why do greenhouse or high-wire environments produce 30-50% better robot performance than open-field?", options: ["Robots prefer indoor spaces", "There are no weeds in greenhouses", "Greenhouses are warmer", "Structured crop architecture (single-stem trellises, consistent height) simplifies machine vision and arm navigation versus unstructured open-field layouts"], answerIndex: 3 },
+          { question: "What is the typical speed of current harvesting robots compared to human pickers?", options: ["Robots achieve 80-90% of human speed, supplementing rather than fully replacing human pickers in most operations", "Robots are 10x faster", "Robots cannot match human speed at all", "Robots are 2x faster"], answerIndex: 0 },
           { question: "What makes pneumatic soft grippers suitable for fruit harvesting?", options: ["They are rigid", "Silicone fingers inflate with air to conform to any fruit shape at 5-15N force, distributing grip without pressure points that cause bruising", "They use magnets", "They require GPS to operate"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
@@ -222,9 +222,9 @@ export const extraCourse74: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What is the primary advantage of swarm robotics over single large robots?", options: ["Swarms are cheaper per unit", "Decentralized control means no single point of failure, scalability is linear (10 robots cover 100 acres in the time 1 covers 10), and redundancy ensures continuous operation", "Swarms look more impressive", "Single robots are obsolete"], answerIndex: 1 },
-          { question: "Why is the data generated by farm robots often more valuable than the labor replacement?", options: ["Data is heavier", "Millions of data points per pass reveal temporal weed patterns, spatial soil variability, and management effectiveness -- creating a data flywheel that makes the robot more valuable every season", "Data replaces all farm inputs", "Robots generate free data"], answerIndex: 1 },
-          { question: "What is the recommended first step for farm robotics adoption?", options: ["Buy 50 robots immediately", "Start with ONE task on ONE field: auto-steer for planting, then expand to camera weeding, building expertise at each phase", "Build robots from scratch", "Wait until robots are free"], answerIndex: 1 },
+          { question: "What is the primary advantage of swarm robotics over single large robots?", options: ["Single robots are obsolete", "Swarms are cheaper per unit", "Decentralized control means no single point of failure, scalability is linear (10 robots cover 100 acres in the time 1 covers 10), and redundancy ensures continuous operation", "Swarms look more impressive"], answerIndex: 2 },
+          { question: "Why is the data generated by farm robots often more valuable than the labor replacement?", options: ["Data replaces all farm inputs", "Robots generate free data", "Data is heavier", "Millions of data points per pass reveal temporal weed patterns, spatial soil variability, and management effectiveness -- creating a data flywheel that makes the robot more valuable every season"], answerIndex: 3 },
+          { question: "What is the recommended first step for farm robotics adoption?", options: ["Start with ONE task on ONE field: auto-steer for planting, then expand to camera weeding, building expertise at each phase", "Build robots from scratch", "Wait until robots are free", "Buy 50 robots immediately"], answerIndex: 0 },
           { question: "How does a single operator manage an autonomous tractor fleet?", options: ["By driving each tractor manually", "From a control room monitoring 3-5 GPS/RTK-guided tractors operating 20+ hours/day, intervening only for edge cases", "By walking alongside each tractor", "Fleets cannot be managed by one person"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
@@ -264,9 +264,9 @@ export const extraCourse74: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "When should a farm choose Robot-as-a-Service over ownership?", options: ["Always", "When farming 50-500 acres, wanting to avoid capital outlay, preferring professional operation, or needing seasonal robot access -- RaaS provides immediate cost savings with no CapEx", "Never -- ownership is always better", "Only for organic farms"], answerIndex: 1 },
-          { question: "What is the 5-year ROI for a $150K weeding robot on a 200-acre organic vegetable farm?", options: ["50%", "170-200% -- generating $352,417K net benefit through $20-25/acre herbicide savings and $500/acre labor savings", "0% -- robots never pay back", "500%"], answerIndex: 1 },
-          { question: "Why do robots require farm preparation before deployment?", options: ["Robots work on any terrain", "Prerequisites include consistent row spacing (within 5cm), clean headlands, GPS base stations, digital field maps, and staff training -- without these, robots fail", "Robots prepare farms themselves", "Farm preparation is optional"], answerIndex: 1 },
+          { question: "When should a farm choose Robot-as-a-Service over ownership?", options: ["Only for organic farms", "Always", "When farming 50-500 acres, wanting to avoid capital outlay, preferring professional operation, or needing seasonal robot access -- RaaS provides immediate cost savings with no CapEx", "Never -- ownership is always better"], answerIndex: 2 },
+          { question: "What is the 5-year ROI for a $150K weeding robot on a 200-acre organic vegetable farm?", options: ["0% -- robots never pay back", "500%", "50%", "170-200% -- generating $352,417K net benefit through $20-25/acre herbicide savings and $500/acre labor savings"], answerIndex: 3 },
+          { question: "Why do robots require farm preparation before deployment?", options: ["Prerequisites include consistent row spacing (within 5cm), clean headlands, GPS base stations, digital field maps, and staff training -- without these, robots fail", "Robots prepare farms themselves", "Farm preparation is optional", "Robots work on any terrain"], answerIndex: 0 },
           { question: "How are robotics costs trending relative to farm labor costs?", options: ["Both decreasing", "Robotics costs decrease 15-20% annually while labor costs rise 5-10% annually, making the economics increasingly favorable over time", "Robotics costs are increasing", "Labor costs are decreasing"], answerIndex: 1 }
         ], passPercent: 70 }
       ]

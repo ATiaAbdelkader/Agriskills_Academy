@@ -81,32 +81,32 @@ export const extraCourse88: ExtraCourse = {
             {
               question: "How do you calculate growing degree days per day?",
               options: [
-                "(Tmax + Tmin) / 2 − Tbase",
-                "Tmax × Tmin",
                 "Tmax − 100",
                 "Rainfall in mm divided by 10",
-              ],
-              answerIndex: 0,
-            },
-            {
-              question: "Maize needs about how many growing degree days to reach silking?",
-              options: [
-                "50–100 GDD",
-                "300–400 GDD",
-                "800–1,100 GDD",
-                "2,000–3,000 GDD",
+                "(Tmax + Tmin) / 2 − Tbase",
+                "Tmax × Tmin",
               ],
               answerIndex: 2,
             },
             {
+              question: "Maize needs about how many growing degree days to reach silking?",
+              options: [
+                "2,000–3,000 GDD",
+                "50–100 GDD",
+                "300–400 GDD",
+                "800–1,100 GDD",
+              ],
+              answerIndex: 3,
+            },
+            {
               question: "Which is NOT one of the three weather variables the module says matter most?",
               options: [
+                "Milk price",
                 "Temperature",
                 "Rainfall",
                 "Solar radiation",
-                "Milk price",
               ],
-              answerIndex: 3,
+              answerIndex: 0,
             },
           ],
         },
@@ -160,42 +160,42 @@ export const extraCourse88: ExtraCourse = {
             {
               question: "Which forecast window is reliable enough to plan spraying and irrigation?",
               options: [
+                "10 years",
                 "0–3 days",
                 "30 days",
                 "6 months",
-                "10 years",
-              ],
-              answerIndex: 0,
-            },
-            {
-              question: "How should you treat a 60% chance of rain?",
-              options: [
-                "Ignore it",
-                "Plan around rain, and back it up with a dry plan",
-                "As a guarantee of rain",
-                "As a guarantee of no rain",
               ],
               answerIndex: 1,
             },
             {
-              question: "What should you do when more than 10 mm of rain is expected in 24–48 hours?",
+              question: "How should you treat a 60% chance of rain?",
               options: [
-                "Spray immediately",
-                "Irrigate at midday",
-                "Delay spray and cover drying grain",
-                "Harvest everything",
+                "As a guarantee of no rain",
+                "Ignore it",
+                "Plan around rain, and back it up with a dry plan",
+                "As a guarantee of rain",
               ],
               answerIndex: 2,
             },
             {
+              question: "What should you do when more than 10 mm of rain is expected in 24–48 hours?",
+              options: [
+                "Harvest everything",
+                "Spray immediately",
+                "Irrigate at midday",
+                "Delay spray and cover drying grain",
+              ],
+              answerIndex: 3,
+            },
+            {
               question: "What can the 1–3 month seasonal outlook tell you?",
               options: [
+                "It is probabilistic — it shifts the odds, but never guarantees",
                 "It is certain",
                 "It is useful only for tomorrow",
                 "It is never published",
-                "It is probabilistic — it shifts the odds, but never guarantees",
               ],
-              answerIndex: 3,
+              answerIndex: 0,
             },
           ],
         },
@@ -373,12 +373,12 @@ export const extraCourse88: ExtraCourse = {
             {
               question: "What does the module recommend for irrigation in a D2 severe drought?",
               options: [
-                "Flood every field",
                 "Stop all irrigation",
                 "Irrigate only at noon",
                 "Deficit-irrigate high-value crops at 60–70% of need",
+                "Flood every field",
               ],
-              answerIndex: 3,
+              answerIndex: 2,
             },
           ],
         },
@@ -432,12 +432,12 @@ export const extraCourse88: ExtraCourse = {
             {
               question: "What should you do with crops that are ready to harvest before a storm?",
               options: [
-                "Leave them in the field",
-                "Harvest them now",
                 "Water them heavily",
                 "Spray them",
+                "Leave them in the field",
+                "Harvest them now",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "When should you take photos of storm damage?",
@@ -462,12 +462,12 @@ export const extraCourse88: ExtraCourse = {
             {
               question: "After a storm, what should you do before writing off a crop?",
               options: [
-                "Burn the field",
-                "Replant on day 1",
                 "Spray pesticide",
                 "Wait 3–7 days — many crops resprout",
+                "Burn the field",
+                "Replant on day 1",
               ],
-              answerIndex: 3,
+              answerIndex: 1,
             },
           ],
         },
@@ -521,12 +521,12 @@ export const extraCourse88: ExtraCourse = {
             {
               question: "What does the module say climate resilience is?",
               options: [
+                "Only drought-tolerant seed",
                 "A single trick",
                 "A portfolio: diversification, soil, water, early varieties, and a financial buffer",
                 "Only insurance",
-                "Only drought-tolerant seed",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "When the seasonal outlook is dry, what should the farm plan do?",
@@ -551,12 +551,12 @@ export const extraCourse88: ExtraCourse = {
             {
               question: "How often should the resilient farm plan be reviewed?",
               options: [
-                "Never",
-                "Once every 10 years",
                 "Twice a year — before the main planting season and before storm season",
                 "Every day",
+                "Never",
+                "Once every 10 years",
               ],
-              answerIndex: 2,
+              answerIndex: 0,
             },
           ],
         },

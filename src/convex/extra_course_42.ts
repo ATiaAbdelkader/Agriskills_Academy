@@ -97,12 +97,12 @@ export const extraCourse42: ExtraCourse = {
             {
               question: "How much organic waste can BSF larvae reduce by volume?",
               options: [
-                "70-80%",
-                "20-30%",
                 "40-50%",
                 "90-95%",
+                "70-80%",
+                "20-30%",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
             {
               question: "How does BSF protein compare to fishmeal in cost?",
@@ -117,12 +117,12 @@ export const extraCourse42: ExtraCourse = {
             {
               question: "What is the projected global BSF market value by 2030?",
               options: [
-                "$8 billion",
                 "$1 billion",
                 "$4 billion",
                 "$15 billion",
+                "$8 billion",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
             {
               question: "How much water does BSF protein production use compared to soy?",
@@ -211,32 +211,32 @@ export const extraCourse42: ExtraCourse = {
             {
               question: "At what stage should larvae be harvested for maximum protein content?",
               options: [
+                "Adult stage",
                 "Late feeding / early pre-pupa (day 17-21)",
                 "Day 1 (newly hatched)",
                 "Day 7 (early feeding)",
-                "Adult stage",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
             {
               question: "What temperature range do BSF larvae thrive in?",
               options: [
-                "27-30°C",
-                "10-15°C",
                 "35-40°C",
                 "40-45°C",
+                "27-30°C",
+                "10-15°C",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
             {
               question: "How many eggs can a single female BSF lay per clutch?",
               options: [
-                "500-900",
                 "50-100",
                 "200-300",
                 "2,000-3,000",
+                "500-900",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
             {
               question: "How much waste do 1,000 larvae process in 14 days?",
@@ -321,32 +321,32 @@ export const extraCourse42: ExtraCourse = {
             {
               question: "Which waste stream is BEST for BSF larvae?",
               options: [
+                "Oily restaurant waste",
                 "Fruit and vegetable waste",
                 "Meat and dairy waste",
                 "Citrus waste",
-                "Oily restaurant waste",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
             {
               question: "What is the recommended ratio of waste to carbon source?",
               options: [
-                "3:1 (waste:carbon)",
-                "1:1",
                 "1:3",
                 "5:1",
+                "3:1 (waste:carbon)",
+                "1:1",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
             {
               question: "How much does a basic small-scale BSF setup cost?",
               options: [
-                "$425-$1,000 (rearing bins, cage, basic supplies)",
                 "$50,000-$100,000",
                 "$10,000-$50,000",
                 "$10-$50",
+                "$425-$1,000 (rearing bins, cage, basic supplies)",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
             {
               question: "Why must waste be pre-fermented 24-48 hours before feeding?",
@@ -431,32 +431,32 @@ export const extraCourse42: ExtraCourse = {
             {
               question: "Why should feeding stop 24 hours before harvest?",
               options: [
+                "To prevent disease",
                 "To allow gut purge for cleaner protein and better product quality",
                 "To save money on feed",
                 "To make larvae grow larger",
-                "To prevent disease",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
             {
               question: "What is the optimal stocking density for a 60×40 cm rearing tray?",
               options: [
-                "2,000-5,000 larvae per tray",
-                "500 larvae per tray",
                 "20,000 larvae per tray",
                 "Density does not matter",
+                "2,000-5,000 larvae per tray",
+                "500 larvae per tray",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
             {
               question: "What moisture level should substrate have during week 1?",
               options: [
-                "70% moisture (fine-ground, very wet)",
                 "40% moisture (dry and crumbly)",
                 "90% moisture (nearly liquid)",
                 "50% moisture (moderate)",
+                "70% moisture (fine-ground, very wet)",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
             {
               question: "How should you deal with mites in a BSF colony?",
@@ -541,32 +541,32 @@ export const extraCourse42: ExtraCourse = {
             {
               question: "What is the crude protein content of dried BSF larvae?",
               options: [
+                "60-70%",
                 "40-45%",
                 "15-20%",
                 "25-30%",
-                "60-70%",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
             {
               question: "Which harvesting method is most suitable for commercial operations?",
               options: [
-                "Self-harvesting with ramps (80-90% collected automatically)",
-                "Manual sieving",
                 "Light-based harvesting",
                 "Chemical treatment",
+                "Self-harvesting with ramps (80-90% collected automatically)",
+                "Manual sieving",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
             {
               question: "What target moisture content ensures long-term shelf stability?",
               options: [
-                "Below 10% (below 8% for 6-12 months with no mold risk)",
                 "20-25%",
                 "40-50%",
                 "Moisture content does not affect storage",
+                "Below 10% (below 8% for 6-12 months with no mold risk)",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
             {
               question: "How does BSF protein meal compare to fishmeal in price?",
@@ -657,32 +657,32 @@ export const extraCourse42: ExtraCourse = {
             {
               question: "When did the EU approve BSF larvae as poultry and pig feed?",
               options: [
+                "2020",
                 "2022",
                 "2018",
                 "2019",
-                "2020",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
             {
               question: "What is the break-even timeline for a small-scale BSF farm ($5K investment)?",
               options: [
-                "6-12 months",
-                "1-3 months",
                 "18-24 months",
                 "3-5 years",
+                "6-12 months",
+                "1-3 months",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
             {
               question: "What is the approximate annual revenue for a medium-scale integrated BSF farm?",
               options: [
-                "$105,000-$215,000",
                 "$10,000-$20,000",
                 "$500,000-$1,000,000",
                 "$1,000-$5,000",
+                "$105,000-$215,000",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
           ],
         },

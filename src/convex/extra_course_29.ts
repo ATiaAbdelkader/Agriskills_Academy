@@ -97,12 +97,12 @@ export const extraCourse29: ExtraCourse = {
             {
               question: "Why did Mendel's work go unnoticed for 34 years after publication?",
               options: [
-                "He published in a secret journal",
                 "The scientific community was not yet ready to understand statistical inheritance patterns",
                 "He deliberately hid his results",
                 "His work was destroyed in a fire",
+                "He published in a secret journal",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What makes CRISPR fundamentally different from traditional GMO development?",
@@ -117,22 +117,22 @@ export const extraCourse29: ExtraCourse = {
             {
               question: "Why does the wheat genome (17 billion base pairs) complicate genetic engineering compared to rice (430 million)?",
               options: [
+                "Wheat cannot be grown in laboratories",
                 "Wheat genes are arranged differently",
                 "Wheat has six copies of each chromosome, making it harder to target specific genes",
                 "Rice has more beneficial genes",
-                "Wheat cannot be grown in laboratories",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What was the first commercially grown GMO food and why was it withdrawn?",
               options: [
-                "Bt corn — safety concerns",
-                "Flavr Savr tomato — poor flavor and difficult harvest led to commercial failure",
                 "Golden Rice — regulatory delays",
                 "Roundup Ready soybean — farmer complaints",
+                "Bt corn — safety concerns",
+                "Flavr Savr tomato — poor flavor and difficult harvest led to commercial failure",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -207,12 +207,12 @@ export const extraCourse29: ExtraCourse = {
             {
               question: "Why do Bt proteins kill insects but are harmless to humans?",
               options: [
-                "Bt proteins are removed before harvest",
                 "Humans lack the specific midgut receptors that Bt Cry proteins bind to, and stomach acid destroys them in seconds",
                 "Only organic Bt crops are safe",
                 "Bt proteins only work at very high concentrations",
+                "Bt proteins are removed before harvest",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What role does Agrobacterium tumefaciens play in GMO development?",
@@ -227,22 +227,22 @@ export const extraCourse29: ExtraCourse = {
             {
               question: "What specific problem does Golden Rice solve?",
               options: [
+                "Rice blast fungal disease",
                 "Rice yield losses from flooding",
                 "Vitamin A deficiency that blinds 250,000-500,000 children annually in developing countries",
                 "Herbicide-resistant weeds in rice paddies",
-                "Rice blast fungal disease",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Why did the Flavr Savr tomato fail commercially despite being scientifically sound?",
               options: [
-                "It caused allergic reactions",
-                "Poor flavor, difficult harvest, and competition from conventional tomatoes led to market withdrawal after 3 years",
                 "The FDA banned it",
                 "Farmers refused to grow it",
+                "It caused allergic reactions",
+                "Poor flavor, difficult harvest, and competition from conventional tomatoes led to market withdrawal after 3 years",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -317,12 +317,12 @@ export const extraCourse29: ExtraCourse = {
             {
               question: "Why has the yield benefit of Bt crops been greater in developing countries than in developed countries?",
               options: [
-                "Developing countries have better soil",
                 "Developing countries have limited access to alternative pest management tools, so Bt provides a larger comparative advantage",
                 "Bt crops are not sold in developed countries",
                 "Developing countries use less pesticide",
+                "Developing countries have better soil",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What is the 'gene flow' concern with GMO crops?",
@@ -347,12 +347,12 @@ export const extraCourse29: ExtraCourse = {
             {
               question: "What is the cumulative farmer income benefit from GMO crops globally (1996-2025)?",
               options: [
-                "$10 billion",
-                "$50 billion",
-                "$150.1 billion, with 72% going to developing-country farmers",
                 "$500 billion",
+                "$150.1 billion, with 72% going to developing-country farmers",
+                "$50 billion",
+                "$10 billion",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
           ],
         },
@@ -427,32 +427,32 @@ export const extraCourse29: ExtraCourse = {
             {
               question: "What is the PAM sequence and why is it essential for CRISPR function?",
               options: [
+                "PAM is the bacterial protein that protects Cas9",
                 "PAM is the guide RNA that directs Cas9 to the target",
                 "PAM (NGG) is a short DNA motif that Cas9 must find adjacent to the target before cutting — without it, no cut occurs",
                 "PAM is the repair template inserted after cutting",
-                "PAM is the bacterial protein that protects Cas9",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What happens when CRISPR cuts DNA without providing a repair template?",
               options: [
-                "The cell dies immediately",
-                "The cell's error-prone repair creates small insertions or deletions that typically disable (knock out) the gene",
                 "Nothing happens — the cell ignores the cut",
                 "The gene duplicates itself",
+                "The cell dies immediately",
+                "The cell's error-prone repair creates small insertions or deletions that typically disable (knock out) the gene",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Why does the EU regulate CRISPR gene edits differently than the US?",
               options: [
-                "The EU has better scientists",
                 "The EU applies a precautionary principle, initially treating all gene edits as GMOs regardless of whether foreign DNA is present",
                 "CRISPR does not work in European crops",
                 "The US has no regulations on gene editing",
+                "The EU has better scientists",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What practical agricultural application of CRISPR is currently in development for cacao?",
@@ -537,32 +537,32 @@ export const extraCourse29: ExtraCourse = {
             {
               question: "Why is engineering nitrogen fixation in cereal crops considered so transformative?",
               options: [
+                "It would increase cereal protein content",
                 "It would make cereals grow faster",
                 "It could reduce the $80B fertilizer market, cut 1.5% of global CO₂ emissions, and eliminate nitrate water pollution",
                 "It would make cereals taste better",
-                "It would increase cereal protein content",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What makes gene drives fundamentally different from all previous agricultural biotechnologies?",
               options: [
-                "They work only in insects",
-                "They are designed to spread through wild populations and cannot be recalled once released, unlike contained technologies",
                 "They are cheaper than CRISPR",
                 "They have been approved for environmental release worldwide",
+                "They work only in insects",
+                "They are designed to spread through wild populations and cannot be recalled once released, unlike contained technologies",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "How does speed breeding accelerate crop improvement?",
               options: [
-                "It uses more fertilizer",
                 "Extended photoperiods (22-hour days) and controlled environments enable 6 wheat generations per year instead of 1-2",
                 "It uses genetic modification",
                 "It eliminates the need for field trials",
+                "It uses more fertilizer",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What is the potential global impact of salt-tolerant rice using the SKC1 gene?",
@@ -642,42 +642,42 @@ export const extraCourse29: ExtraCourse = {
             {
               question: "In the EU, food containing more than what share of approved GMO ingredients must be labeled?",
               options: [
-                "0.9%",
-                "5%",
                 "10%",
                 "Any trace amount",
-              ],
-              answerIndex: 0,
-            },
-            {
-              question: "Which US agency regulates Bt pesticidal traits and sets refuge requirements?",
-              options: [
-                "USDA-APHIS",
-                "EPA",
-                "FDA",
-                "FTC",
-              ],
-              answerIndex: 1,
-            },
-            {
-              question: "Why would a farmer plant non-GMO seed even when the GM variety yields more?",
-              options: [
-                "Non-GMO seed is always cheaper",
-                "GM seed is illegal in their state",
-                "A premium non-GMO or organic channel pays more than the GM variety's yield advantage",
-                "Non-GMO varieties always taste better",
+                "0.9%",
+                "5%",
               ],
               answerIndex: 2,
             },
             {
-              question: "What is the purpose of planting a non-Bt refuge alongside Bt crops?",
+              question: "Which US agency regulates Bt pesticidal traits and sets refuge requirements?",
               options: [
-                "To provide extra harvestable acres",
-                "To harbour beneficial insects",
-                "To comply with crop rotation rules",
-                "To delay pest resistance by maintaining susceptible insects that dilute resistant genes",
+                "FDA",
+                "FTC",
+                "USDA-APHIS",
+                "EPA",
               ],
               answerIndex: 3,
+            },
+            {
+              question: "Why would a farmer plant non-GMO seed even when the GM variety yields more?",
+              options: [
+                "A premium non-GMO or organic channel pays more than the GM variety's yield advantage",
+                "Non-GMO varieties always taste better",
+                "Non-GMO seed is always cheaper",
+                "GM seed is illegal in their state",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "What is the purpose of planting a non-Bt refuge alongside Bt crops?",
+              options: [
+                "To comply with crop rotation rules",
+                "To delay pest resistance by maintaining susceptible insects that dilute resistant genes",
+                "To provide extra harvestable acres",
+                "To harbour beneficial insects",
+              ],
+              answerIndex: 1,
             },
           ],
         },

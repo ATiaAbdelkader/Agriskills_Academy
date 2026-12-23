@@ -93,22 +93,22 @@ export const extraCourse19: ExtraCourse = {
             {
               question: "How does the colony detect that the queen is absent or failing?",
               options: [
-                "By seeing she is missing",
-                "Through weakening queen mandibular pheromone that signals her presence",
                 "By counting eggs laid",
                 "Workers cannot detect queen absence",
+                "By seeing she is missing",
+                "Through weakening queen mandibular pheromone that signals her presence",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "At what age do worker bees become foragers?",
               options: [
-                "Day 1",
-                "Day 12",
                 "Day 21+",
                 "They forage from birth",
+                "Day 1",
+                "Day 12",
               ],
-              answerIndex: 2,
+              answerIndex: 0,
             },
             {
               question: "A single bee visits approximately how many flowers per foraging trip?",
@@ -123,12 +123,12 @@ export const extraCourse19: ExtraCourse = {
             {
               question: "Why do workers live only 6 weeks in summer but 4–6 months in winter?",
               options: [
+                "Cold weather preserves bees",
                 "Winter bees are a different species",
                 "Summer workers exhaust themselves foraging; winter bees conserve energy",
                 "The queen kills summer workers",
-                "Cold weather preserves bees",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -199,22 +199,22 @@ export const extraCourse19: ExtraCourse = {
             {
               question: "What is 'bee space' and why does it matter?",
               options: [
-                "The distance bees fly to find flowers",
-                "A 6–9mm gap between frames that bees leave as passageway, allowing removable frames",
                 "The size of the entrance hole",
                 "The area inside the hive where the queen lives",
+                "The distance bees fly to find flowers",
+                "A 6–9mm gap between frames that bees leave as passageway, allowing removable frames",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Why are medium supers (6.7cm) used for honey instead of deep boxes (9.5cm)?",
               options: [
-                "Medium boxes are cheaper to manufacture",
                 "The size difference encourages the queen to lay in deeps and store honey in supers",
                 "Bees prefer medium boxes for brood",
                 "There is no reason — they are interchangeable",
+                "Medium boxes are cheaper to manufacture",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "The ideal hive location has which combination?",
@@ -229,12 +229,12 @@ export const extraCourse19: ExtraCourse = {
             {
               question: "Why do bees need water within 500m of the hive?",
               options: [
+                "Water is not important for bees",
                 "For drinking only",
                 "For cooling the hive — up to 500 litres daily in hot weather",
                 "Water attracts more flowers nearby",
-                "Water is not important for bees",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -305,22 +305,22 @@ export const extraCourse19: ExtraCourse = {
             {
               question: "Why wait 3 days before releasing the queen?",
               options: [
-                "The queen needs rest after transport",
-                "Workers need time to acclimate to her pheromone through the cage mesh to prevent rejection",
                 "3 days is arbitrary with no reason",
                 "The queen cannot survive outside the cage for 3 days",
+                "The queen needs rest after transport",
+                "Workers need time to acclimate to her pheromone through the cage mesh to prevent rejection",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What does 1:1 sugar syrup stimulate the colony to do?",
               options: [
-                "Produce more drones",
                 "Build wax comb — consuming 6–8 kg sugar per kg of wax produced",
                 "Attack intruders",
                 "Prepare for swarming",
+                "Produce more drones",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "If no eggs are found at the 7-day inspection, you should:",
@@ -411,32 +411,32 @@ export const extraCourse19: ExtraCourse = {
             {
               question: "Swarming is triggered by which three conditions?",
               options: [
+                "Night time, full moon, and drought",
                 "Cold weather, rain, and wind",
                 "Congestion, queen cells, and spring season",
                 "Too much honey, too many drones, and summer heat",
-                "Night time, full moon, and drought",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "An artificial split most closely mimics:",
               options: [
-                "Natural colony reproduction, but under the beekeeper's control",
                 "Feeding the colony extra sugar",
                 "Harvesting honey early",
                 "Killing the queen",
+                "Natural colony reproduction, but under the beekeeper's control",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
             {
               question: "How long does it take from the first queen cell to actual swarming?",
               options: [
-                "1–2 days",
                 "7–10 days",
                 "30 days",
                 "It is instant",
+                "1–2 days",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Clipping the queen's wing is effective because:",
@@ -522,32 +522,32 @@ export const extraCourse19: ExtraCourse = {
             {
               question: "Why is the 80% capping threshold important?",
               options: [
+                "Bees prefer partially capped frames",
                 "It makes extraction faster",
                 "Capped honey has 17–18% moisture (stable); uncapped honey has 20–25% moisture (will ferment)",
                 "It produces more wax",
-                "Bees prefer partially capped frames",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Why do premium honey markets require pollen content?",
               options: [
-                "Pollen adds sweetness",
-                "Pollen proves the honey's floral origin — ultra-filtered honey loses this traceability",
                 "Pollen prevents crystallisation",
                 "It is a random requirement",
+                "Pollen adds sweetness",
+                "Pollen proves the honey's floral origin — ultra-filtered honey loses this traceability",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Crystallised honey should be reliquified by:",
               options: [
-                "Microwaving on high",
                 "Placing the jar in warm water at 40–45°C",
                 "Leaving it in the sun for a week",
                 "Adding water to dissolve crystals",
+                "Microwaving on high",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "The minimum filter mesh size for extracted honey is:",
@@ -633,42 +633,42 @@ export const extraCourse19: ExtraCourse = {
             {
               question: "Why do pollination contracts demand strong colonies of 8+ frames?",
               options: [
+                "It is an arbitrary number",
                 "Weak colonies are easier to transport",
                 "Weak colonies are rejected by farmers and may not survive transport stress",
                 "Strong colonies produce less honey",
-                "It is an arbitrary number",
-              ],
-              answerIndex: 1,
-            },
-            {
-              question: "How far in advance are pollination contracts typically signed?",
-              options: [
-                "The day before",
-                "1 week",
-                "6–12 months",
-                "Never — they are informal",
               ],
               answerIndex: 2,
             },
             {
+              question: "How far in advance are pollination contracts typically signed?",
+              options: [
+                "Never — they are informal",
+                "The day before",
+                "1 week",
+                "6–12 months",
+              ],
+              answerIndex: 3,
+            },
+            {
               question: "Why should hives be transported at night?",
               options: [
-                "Truck rental is cheaper at night",
                 "All foragers are inside the hive — no bees are lost at the loading site",
                 "Bees are more active at night",
                 "Night transport is not required",
+                "Truck rental is cheaper at night",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "A pollination contract earns $150/hive for 50 hives. This is equivalent to approximately how much honey revenue at $6/kg?",
               options: [
+                "Pollination always earns less than honey",
                 "125 kg of honey (a moderate season's harvest for 50 hives)",
                 "10 kg of honey",
                 "500 kg of honey",
-                "Pollination always earns less than honey",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
           ],
         },

@@ -93,12 +93,12 @@ export const extraCourse45: ExtraCourse = {
             {
               question: "Which mushroom species is easiest for beginners to grow?",
               options: [
+                "Truffles",
                 "Reishi",
                 "Oyster mushrooms — grows on straw in 14-21 days",
                 "Morels",
-                "Truffles",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What is the typical profit margin for small-scale mushroom growing?",
@@ -113,12 +113,12 @@ export const extraCourse45: ExtraCourse = {
             {
               question: "What temperature is needed to sterilize mushroom substrate in a pressure cooker?",
               options: [
+                "100°C (boiling) for 30 minutes",
                 "60°C for 1 hour",
                 "80°C for 2 hours",
                 "121°C (15 PSI) for 2 hours",
-                "100°C (boiling) for 30 minutes",
               ],
-              answerIndex: 2,
+              answerIndex: 3,
             },
           ],
         },
@@ -179,42 +179,42 @@ export const extraCourse45: ExtraCourse = {
             {
               question: "What is the ideal moisture content for mushroom substrate?",
               options: [
-                "10-20% — bone dry",
-                "30-40% — slightly damp",
-                "60-65% — squeeze test yields 1-2 drops",
                 "90-100% — saturated",
+                "60-65% — squeeze test yields 1-2 drops",
+                "30-40% — slightly damp",
+                "10-20% — bone dry",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
               question: "What temperature and pressure is needed for substrate sterilization?",
               options: [
-                "60°C at normal pressure",
-                "80°C at normal pressure",
                 "121°C at 15 PSI for 2 hours",
                 "100°C (boiling) for 30 minutes",
+                "60°C at normal pressure",
+                "80°C at normal pressure",
               ],
-              answerIndex: 2,
+              answerIndex: 0,
             },
             {
               question: "How much spawn should be mixed into 5 kg of straw substrate?",
               options: [
-                "5-10g",
                 "50-100g",
                 "250-500g (5-10% by weight)",
                 "1-2 kg",
+                "5-10g",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
               question: "What is the advantage of pasteurization over sterilization for straw substrate?",
               options: [
+                "There is no difference",
                 "Sterilization is not possible for straw",
                 "Pasteurization preserves beneficial thermophilic bacteria that help prevent contamination",
                 "Pasteurization is more thorough",
-                "There is no difference",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -285,22 +285,22 @@ export const extraCourse45: ExtraCourse = {
             {
               question: "What is the main advantage of a laminar flow hood over a still air box?",
               options: [
-                "It's cheaper",
-                "It provides a continuous stream of HEPA-filtered sterile air, achieving 95-99% success rates",
                 "It heats the workspace",
                 "It's required by law",
+                "It's cheaper",
+                "It provides a continuous stream of HEPA-filtered sterile air, achieving 95-99% success rates",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "How long does colonized grain spawn last in the refrigerator?",
               options: [
-                "1-3 days",
-                "1-2 weeks",
                 "2-3 months",
                 "1 year",
+                "1-3 days",
+                "1-2 weeks",
               ],
-              answerIndex: 2,
+              answerIndex: 0,
             },
             {
               question: "Why should you always work near a flame during inoculation?",
@@ -371,12 +371,12 @@ export const extraCourse45: ExtraCourse = {
             {
               question: "What environmental change triggers mushroom fruiting?",
               options: [
+                "Adding more substrate",
                 "More light and higher temperature",
                 "Temperature drop, increased fresh air, humidity rise, and indirect light",
                 "Complete darkness and sealed environment",
-                "Adding more substrate",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Why do mushrooms develop long stems and small caps when CO2 is high?",
@@ -391,22 +391,22 @@ export const extraCourse45: ExtraCourse = {
             {
               question: "What percentage of total yield typically comes from the first flush?",
               options: [
-                "10-20%",
-                "40-50%",
-                "80-90%",
                 "100%",
+                "80-90%",
+                "40-50%",
+                "10-20%",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What should you do between flushes to prepare for the next harvest?",
               options: [
-                "Add more spawn",
-                "Soak the block in cold water for 12-24 hours",
                 "Throw it away and start over",
                 "Increase temperature to 35°C",
+                "Add more spawn",
+                "Soak the block in cold water for 12-24 hours",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -467,12 +467,12 @@ export const extraCourse45: ExtraCourse = {
             {
               question: "When should oyster mushrooms be harvested?",
               options: [
-                "When caps are 20cm+ and fully flattened",
                 "When caps are 5-10cm with edges still slightly curled under",
                 "After spore release has started",
                 "Any time after pins form",
+                "When caps are 20cm+ and fully flattened",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why should fresh mushrooms be stored in paper bags rather than plastic?",
@@ -563,22 +563,22 @@ export const extraCourse45: ExtraCourse = {
             {
               question: "Which business model has the fastest break-even time?",
               options: [
+                "Value-added online products (3-4 months)",
                 "Commercial farming (6-12 months)",
                 "Growing kits (2-3 months)",
                 "Home scale selling at farmers markets (month 1)",
-                "Value-added online products (3-4 months)",
               ],
-              answerIndex: 2,
+              answerIndex: 3,
             },
             {
               question: "How much monthly revenue can 5 restaurant accounts generating 15 kg/week at $10/kg produce?",
               options: [
+                "$6,000-9,000/month",
                 "$500-750/month",
                 "$1,500-2,250/month",
                 "$3,000-4,500/month",
-                "$6,000-9,000/month",
               ],
-              answerIndex: 3,
+              answerIndex: 0,
             },
             {
               question: "What is the most important first step when approaching restaurants?",
@@ -593,12 +593,12 @@ export const extraCourse45: ExtraCourse = {
             {
               question: "Why should you never compete on price with supermarket button mushrooms?",
               options: [
+                "Price competition is illegal",
                 "Button mushrooms are always cheaper to grow",
                 "Your competitive advantage is freshness, variety, and story — not price",
                 "Supermarkets don't sell mushrooms",
-                "Price competition is illegal",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },

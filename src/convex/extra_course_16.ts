@@ -93,12 +93,12 @@ export const extraCourse16: ExtraCourse = {
             {
               question: "Why orient beds north–south?",
               options: [
-                "It looks better",
                 "Even light distribution across the bed",
                 "Prevents wind damage",
                 "Reduces pest pressure",
+                "It looks better",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Which zone concept places daily-harvest crops closest to the house?",
@@ -123,12 +123,12 @@ export const extraCourse16: ExtraCourse = {
             {
               question: "According to permaculture zoning, Zone 1 should contain:",
               options: [
-                "Orchard trees and field crops",
-                "Herbs, salad greens, and anything harvested daily",
                 "Wild forest and wildlife corridors",
                 "The main house",
+                "Orchard trees and field crops",
+                "Herbs, salad greens, and anything harvested daily",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -209,22 +209,22 @@ export const extraCourse16: ExtraCourse = {
             {
               question: "A 2-metre windbreak fence protects how far downwind?",
               options: [
-                "2–3 metres",
-                "5–10 metres",
-                "20–30 metres",
                 "100+ metres",
+                "20–30 metres",
+                "5–10 metres",
+                "2–3 metres",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
               question: "How many hours of direct light do fruit trees need for reliable fruiting?",
               options: [
-                "2–3 hours",
                 "6–8 hours",
                 "Any amount of light",
                 "10+ hours only",
+                "2–3 hours",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Placing sun-loving tomatoes in a shade spot can:",
@@ -310,32 +310,32 @@ export const extraCourse16: ExtraCourse = {
             {
               question: "Why limit raised bed width to 1.2 m?",
               options: [
+                "No particular reason",
                 "To save money on lumber",
                 "To avoid stepping on and compacting the soil",
                 "Because plants grow better in narrow beds",
-                "No particular reason",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Raised beds warm faster in spring because they:",
               options: [
-                "Absorb more sunlight due to darker soil",
-                "Drain excess water and have more air space, raising temperature faster",
                 "Are always placed in the sunniest spot",
                 "Use special heat-retaining materials",
+                "Absorb more sunlight due to darker soil",
+                "Drain excess water and have more air space, raising temperature faster",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Which bed shape is best for sloped sites and self-watering?",
               options: [
-                "Keyhole beds",
-                "Rectangular beds",
                 "Hugelkultur beds",
                 "Square beds",
+                "Keyhole beds",
+                "Rectangular beds",
               ],
-              answerIndex: 2,
+              answerIndex: 0,
             },
             {
               question: "Why should you avoid CCA-treated lumber for raised beds?",
@@ -421,32 +421,32 @@ export const extraCourse16: ExtraCourse = {
             {
               question: "Which companion planting mechanism does interplanting onions with carrots use?",
               options: [
+                "Shade provision",
                 "Physical support",
                 "Scent masking to confuse carrot rust fly",
                 "Nitrogen fixation",
-                "Shade provision",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Walnut trees are dangerous near vegetables because they:",
               options: [
-                "Provide too much shade",
-                "Exude juglone, a chemical toxic to tomatoes, peppers, and eggplant",
                 "Attract harmful insects",
                 "Deplete soil nutrients rapidly",
+                "Provide too much shade",
+                "Exude juglone, a chemical toxic to tomatoes, peppers, and eggplant",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "The Three Sisters combination includes:",
               options: [
-                "Tomatoes, peppers, and basil",
                 "Corn, beans, and squash",
                 "Carrots, onions, and potatoes",
                 "Lettuce, spinach, and kale",
+                "Tomatoes, peppers, and basil",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Deep-rooted plants benefit shallow-rooted neighbours by:",
@@ -532,32 +532,32 @@ export const extraCourse16: ExtraCourse = {
             {
               question: "What should be laid out before filling beds with soil?",
               options: [
+                "Seeds",
                 "Fencing",
                 "Irrigation lines",
                 "Decorative stones",
-                "Seeds",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "The best time to automate watering is early morning because:",
               options: [
-                "It looks professional",
-                "It reduces evaporation and fungal disease risk compared to midday or evening",
                 "Plants sleep at night",
                 "Water pressure is lowest in the morning",
+                "It looks professional",
+                "It reduces evaporation and fungal disease risk compared to midday or evening",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Wood chip paths benefit nearby plants by:",
               options: [
-                "Blocking all water flow",
                 "Attracting beneficial fungi with mycorrhizal networks that extend nutrient access",
                 "Releasing toxic chemicals",
                 "Attracting harmful pests",
+                "Blocking all water flow",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "For sloped beds, which irrigation component maintains uniform water flow?",
@@ -643,32 +643,32 @@ export const extraCourse16: ExtraCourse = {
             {
               question: "Succession planting achieves what outcome?",
               options: [
+                "Reduced soil fertility",
                 "Planting everything at once",
                 "Continuous harvest over weeks or months instead of a single glut",
                 "Growing one crop per year",
-                "Reduced soil fertility",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "To get continuous lettuce harvest for 120 days (60-day crop), you should sow:",
               options: [
-                "One large batch at the start",
-                "Four batches 2 weeks apart for staggered maturity",
                 "Twelve batches every 10 days",
                 "One batch per month",
+                "One large batch at the start",
+                "Four batches 2 weeks apart for staggered maturity",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Relay planting (overlapping succession) increases bed yield by approximately:",
               options: [
-                "5–10%",
                 "30–50%",
                 "100% or more",
                 "No measurable increase",
+                "5–10%",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why is a garden journal more valuable than a generic planting guide?",

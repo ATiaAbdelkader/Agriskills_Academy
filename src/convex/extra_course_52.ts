@@ -113,10 +113,10 @@ export const extraCourse52: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "What happens to snails when temperature drops below 15°C for extended periods?", options: ["They become more active", "They enter estivation or hibernation and stop eating", "They immediately die", "They breed more aggressively"], answerIndex: 1 },
-          { question: "What is the recommended shelter density in a snail enclosure?", options: ["1 shelter per 2-3 snails", "1 shelter per 10-15 snails", "1 shelter per 50-100 snails", "No shelters needed"], answerIndex: 1 },
+          { question: "What happens to snails when temperature drops below 15°C for extended periods?", options: ["They immediately die", "They breed more aggressively", "They become more active", "They enter estivation or hibernation and stop eating"], answerIndex: 3 },
+          { question: "What is the recommended shelter density in a snail enclosure?", options: ["1 shelter per 10-15 snails", "1 shelter per 50-100 snails", "No shelters needed", "1 shelter per 2-3 snails"], answerIndex: 0 },
           { question: "Why should substrate not be waterlogged?", options: ["Snails prefer dry conditions", "Standing water causes drowning and fungal growth", "Waterlogged substrate attracts predators", "Snails cannot digest wet food"], answerIndex: 1 },
-          { question: "What is the simplest winter strategy for beginner snail farmers in cold climates?", options: ["Heating the enclosure to 30°C", "Seasonal production — hatch spring, harvest autumn, rest in winter", "Moving snails outdoors for hibernation", "Increasing feed during winter"], answerIndex: 1 }
+          { question: "What is the simplest winter strategy for beginner snail farmers in cold climates?", options: ["Increasing feed during winter", "Heating the enclosure to 30°C", "Seasonal production — hatch spring, harvest autumn, rest in winter", "Moving snails outdoors for hibernation"], answerIndex: 2 }
         ] },
       ],
     },
@@ -160,9 +160,9 @@ export const extraCourse52: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "Why are snails described as hermaphroditic yet still need a partner to reproduce?", options: ["They change gender seasonally", "They have both organs but most species require cross-fertilization for viable eggs", "Only one organ functions at a time", "They need a partner for emotional reasons"], answerIndex: 1 },
-          { question: "What is the optimal incubation temperature for snail eggs to maximize hatch rate?", options: ["15-18°C", "25-28°C", "32-35°C", "38-40°C"], answerIndex: 1 },
+          { question: "What is the optimal incubation temperature for snail eggs to maximize hatch rate?", options: ["38-40°C", "32-35°C", "25-28°C", "15-18°C"], answerIndex: 2 },
           { question: "What is the overall egg-to-market survival rate for a beginner snail farmer?", options: ["80-95%", "60-75%", "30-55%", "10-20%"], answerIndex: 2 },
-          { question: "How many unrelated bloodlines should a commercial breeding program maintain?", options: ["2-3 bloodlines", "5-7 bloodlines", "At least 10 bloodlines", "20+ bloodlines"], answerIndex: 2 }
+          { question: "How many unrelated bloodlines should a commercial breeding program maintain?", options: ["20+ bloodlines", "At least 10 bloodlines", "5-7 bloodlines", "2-3 bloodlines"], answerIndex: 1 }
         ] },
       ],
     },
@@ -205,8 +205,8 @@ export const extraCourse52: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "Why is calcium the most critical mineral in a snail's diet?", options: ["It helps snails move faster", "40% of a snail's shell is calcium carbonate — without adequate calcium, shells become thin and brittle", "Calcium improves meat flavor", "Snails use calcium for temperature regulation"], answerIndex: 1 },
-          { question: "Why should uneaten food be removed from the snail pen after 24 hours?", options: ["Snails prefer fresh food only", "Decaying food promotes mold growth and attracts flies and predators", "Old food changes the humidity", "Snails will refuse to eat near old food"], answerIndex: 1 },
+          { question: "Why is calcium the most critical mineral in a snail's diet?", options: ["Calcium improves meat flavor", "Snails use calcium for temperature regulation", "It helps snails move faster", "40% of a snail's shell is calcium carbonate — without adequate calcium, shells become thin and brittle"], answerIndex: 3 },
+          { question: "Why should uneaten food be removed from the snail pen after 24 hours?", options: ["Decaying food promotes mold growth and attracts flies and predators", "Old food changes the humidity", "Snails will refuse to eat near old food", "Snails prefer fresh food only"], answerIndex: 0 },
           { question: "What is the approximate feed cost per snail per month for a well-managed farm?", options: ["$0.50-1.00", "$0.045-0.09", "$2.00-5.00", "$10.00-20.00"], answerIndex: 1 },
           { question: "Which plant is highlighted as the single best feed crop for snail nutrition?", options: ["Lettuce", "Cabbage", "Moringa", "Banana"], answerIndex: 2 }
         ] },
@@ -251,9 +251,9 @@ export const extraCourse52: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "What is the purpose of purging snails for 3-5 days before harvest?", options: ["To make snails grow larger", "To purge the digestive system for cleaner, better-tasting meat", "To kill parasites", "To make shells easier to remove"], answerIndex: 1 },
+          { question: "What is the purpose of purging snails for 3-5 days before harvest?", options: ["To kill parasites", "To make shells easier to remove", "To make snails grow larger", "To purge the digestive system for cleaner, better-tasting meat"], answerIndex: 3 },
           { question: "What is the maximum safe temperature for storing live snails?", options: ["0-5°C", "10-15°C", "20-25°C", "30-35°C"], answerIndex: 1 },
-          { question: "Which snail product commands the highest price per kilogram?", options: ["Fresh snail meat", "Canned escargot", "Snail slime/mucus", "Snail eggs"], answerIndex: 2 },
+          { question: "Which snail product commands the highest price per kilogram?", options: ["Snail slime/mucus", "Snail eggs", "Fresh snail meat", "Canned escargot"], answerIndex: 0 },
           { question: "How many times can you typically harvest from the same snail population per year?", options: ["Once", "2-3 times", "5-6 times", "12 times (monthly)"], answerIndex: 1 }
         ] },
       ],
@@ -298,9 +298,9 @@ export const extraCourse52: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "Which sales channel typically offers the highest profit margin for snail products?", options: ["Wholesale to distributors", "Export to Europe", "Direct farmers market sales (70-80%)", "Online bulk sales"], answerIndex: 2 },
-          { question: "What premium can organic certification add to snail product pricing?", options: ["5-10% premium", "20-40% premium", "40-80% premium", "100-200% premium"], answerIndex: 2 },
-          { question: "What is the typical break-even timeline for a medium-scale snail farm (10,000 snails)?", options: ["3-6 months", "Year 1", "Year 1-2", "Year 5+"], answerIndex: 2 },
-          { question: "What is the best first step for overcoming consumer unfamiliarity with snail products?", options: ["Advertising on TV", "Free tasting events and chef partnerships", "Lowering prices dramatically", "Selling only online"], answerIndex: 1 }
+          { question: "What premium can organic certification add to snail product pricing?", options: ["100-200% premium", "40-80% premium", "20-40% premium", "5-10% premium"], answerIndex: 1 },
+          { question: "What is the typical break-even timeline for a medium-scale snail farm (10,000 snails)?", options: ["Year 5+", "3-6 months", "Year 1", "Year 1-2"], answerIndex: 3 },
+          { question: "What is the best first step for overcoming consumer unfamiliarity with snail products?", options: ["Free tasting events and chef partnerships", "Lowering prices dramatically", "Selling only online", "Advertising on TV"], answerIndex: 0 }
         ] },
       ],
     },

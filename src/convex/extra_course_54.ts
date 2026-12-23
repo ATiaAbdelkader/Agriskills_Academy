@@ -127,22 +127,22 @@ Revenue Projection (50 hens, pasture-raised):
             {
               question: "Why should beginners start with only 6-12 hens?",
               options: [
-                "Chickens prefer small groups",
-                "Each hen requires daily attention and feed costs add up quickly",
                 "Legal restrictions limit flock size",
                 "More hens attract predators",
+                "Chickens prefer small groups",
+                "Each hen requires daily attention and feed costs add up quickly",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What is the main advantage of heritage breeds over commercial hybrids?",
               options: [
-                "Higher egg production",
-                "Faster growth rate",
                 "Greater genetic diversity, hardiness, and longer productive life",
                 "Lower feed requirements",
+                "Higher egg production",
+                "Faster growth rate",
               ],
-              answerIndex: 2,
+              answerIndex: 0,
             },
           ],
         },
@@ -258,22 +258,22 @@ Predator-Proofing Checklist:
             {
               question: "What is the minimum air change rate for poultry houses in cold weather?",
               options: [
-                "0.1 m³/min per bird",
-                "0.5 m³/min per bird",
                 "5.0 m³/min per bird",
                 "Ventilation should be stopped in winter",
+                "0.1 m³/min per bird",
+                "0.5 m³/min per bird",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Why should roosts be placed with the 2×4 flat side up?",
               options: [
-                "It looks better",
                 "It prevents frostbite on hens' feet by allowing them to cover their toes",
                 "It makes roosts stronger",
                 "Hens prefer the wider surface",
+                "It looks better",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
           ],
         },
@@ -377,8 +377,8 @@ FCR Comparison:
             },
             {
               question: "What percentage of total production costs does feed typically represent?",
-              options: ["20-30%", "40-50%", "60-70%", "80-90%"],
-              answerIndex: 2,
+              options: ["80-90%", "60-70%", "40-50%", "20-30%"],
+              answerIndex: 1,
             },
             {
               question: "How much water does a laying hen drink per day in hot weather?",
@@ -388,12 +388,12 @@ FCR Comparison:
             {
               question: "Why must protein be increased to 20% during molting?",
               options: [
-                "Feathers are 85% keratin (protein), and rebuilding them requires extra amino acids",
                 "Hens eat more during molting",
                 "It prevents feather-pecking only",
                 "It has no real effect on production recovery",
+                "Feathers are 85% keratin (protein), and rebuilding them requires extra amino acids",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
           ],
         },
@@ -496,12 +496,12 @@ Egg Economics (50 hens):
             {
               question: "Why should eggs be stored with the pointy end facing down?",
               options: [
-                "It looks better in the carton",
                 "The air cell is at the blunt end — this keeps the yolk centered and fresh longer",
                 "It prevents cracks during storage",
                 "The shell is thicker on the pointy end",
+                "It looks better in the carton",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What causes thin or runny egg white?",
@@ -516,12 +516,12 @@ Egg Economics (50 hens):
             {
               question: "Why should home-produced eggs NOT be washed?",
               options: [
+                "Washing causes shells to crack",
                 "Washing makes eggs smaller",
                 "Washing removes the bloom (cuticle) that seals pores against bacteria",
                 "Washed eggs taste worse",
-                "Washing causes shells to crack",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -628,22 +628,22 @@ Emergency Kit Checklist:
             {
               question: "What is the most effective way to prevent Marek's disease in backyard flocks?",
               options: [
-                "Feed high-quality grain",
-                "Day-old vaccination at the hatchery (99.9% effective)",
                 "Keep birds outdoors",
                 "Add garlic to water",
+                "Feed high-quality grain",
+                "Day-old vaccination at the hatchery (99.9% effective)",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What do bloody droppings in young chicks most likely indicate?",
               options: [
-                "Normal variation",
                 "Coccidiosis — treat with amprolium immediately",
                 "Egg binding",
                 "Too much scratch grain",
+                "Normal variation",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why should new birds be quarantined for 2 weeks before introduction?",
@@ -658,12 +658,12 @@ Emergency Kit Checklist:
             {
               question: "What is the daily ammonia level target in a poultry house?",
               options: [
+                "Ammonia levels don't matter",
                 "Below 5 ppm (not detectable)",
                 "Below 25 ppm (at bird level)",
                 "Below 100 ppm",
-                "Ammonia levels don't matter",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -766,13 +766,13 @@ Annual Revenue Scenarios (100 hens, 24,000 eggs):
           questions: [
             {
               question: "Which egg marketing label commands the highest consumer price?",
-              options: ["Free-range", "Cage-free", "Pasture-raised", "Organic"],
-              answerIndex: 2,
+              options: ["Organic", "Free-range", "Cage-free", "Pasture-raised"],
+              answerIndex: 3,
             },
             {
               question: "What is the typical break-even period for a small-scale egg business (50-200 hens)?",
-              options: ["1-2 months", "6-12 months", "12-24 months", "3-5 years"],
-              answerIndex: 2,
+              options: ["12-24 months", "3-5 years", "1-2 months", "6-12 months"],
+              answerIndex: 0,
             },
             {
               question: "Why is restaurant sales considered a valuable marketing channel for small egg producers?",

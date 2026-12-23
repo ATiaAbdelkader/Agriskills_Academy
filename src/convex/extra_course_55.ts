@@ -129,18 +129,18 @@ Beekeeping Calendar (Temperate Climate):
           questions: [
             {
               question: "How many eggs does a healthy queen lay at peak production?",
-              options: ["100-200/day", "500-800/day", "1,500-2,000/day", "5,000+/day"],
-              answerIndex: 2,
+              options: ["5,000+/day", "100-200/day", "500-800/day", "1,500-2,000/day"],
+              answerIndex: 3,
             },
             {
               question: "Why should beginners start with two hives instead of one?",
               options: [
-                "Two hives produce more honey",
                 "Two hives allow comparison, resource sharing, and backup if one fails",
                 "One hive is illegal in most areas",
                 "Two hives attract more foragers",
+                "Two hives produce more honey",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What is the primary purpose of a smoker in beekeeping?",
@@ -155,12 +155,12 @@ Beekeeping Calendar (Temperate Climate):
             {
               question: "What is the #1 threat to managed honey bee colonies worldwide?",
               options: [
+                "Small hive beetle",
                 "Lack of flowers",
                 "Varroa destructor mite",
                 "Climate change",
-                "Small hive beetle",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -257,37 +257,37 @@ Swarm Prevention Signs:
             {
               question: "What is the varroa mite treatment threshold?",
               options: [
-                "1 mite per 100 bees",
-                "3 mites per 100 bees (from sugar roll or alcohol wash)",
                 "10 mites per 100 bees",
                 "Varroa doesn't need treatment",
+                "1 mite per 100 bees",
+                "3 mites per 100 bees (from sugar roll or alcohol wash)",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "How much honey should be left in the hive for winter survival?",
-              options: ["5 kg", "18-20 kg (about 2 deep frames)", "40 kg", "None — feed sugar syrup in winter"],
-              answerIndex: 1,
+              options: ["18-20 kg (about 2 deep frames)", "40 kg", "None — feed sugar syrup in winter", "5 kg"],
+              answerIndex: 0,
             },
             {
               question: "What does a solid capped brood pattern indicate?",
               options: [
-                "The hive has disease",
                 "The queen is failing",
                 "The queen is healthy and productive",
                 "The colony is queenless",
+                "The hive has disease",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
               question: "Why is moisture the biggest winter killer of honey bee colonies?",
               options: [
+                "Moisture dissolves the honey stores",
                 "Bees can't fly in wet conditions",
                 "Moisture from bee respiration condenses and chills the cluster, consuming honey stores faster",
                 "Moisture causes wax moth infestations",
-                "Moisture dissolves the honey stores",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -389,18 +389,18 @@ Quality Checkpoints:
           questions: [
             {
               question: "What percentage of honeycomb must be capped before harvesting?",
-              options: ["50%", "65%", "80%+", "100%"],
-              answerIndex: 2,
+              options: ["100%", "80%+", "65%", "50%"],
+              answerIndex: 1,
             },
             {
               question: "Why should honey never be heated above 45°C?",
               options: [
-                "It becomes toxic",
-                "High heat destroys beneficial enzymes and medicinal properties",
                 "It causes crystallization",
                 "The color changes permanently",
+                "It becomes toxic",
+                "High heat destroys beneficial enzymes and medicinal properties",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What is the recommended moisture content for properly harvested honey?",
@@ -522,17 +522,17 @@ Diversified Bee Revenue (50 hives):
             {
               question: "Why must royal jelly be stored frozen or freeze-dried?",
               options: [
+                "It attracts pests at room temperature",
                 "It's illegal to store at room temperature",
                 "Royal jelly degrades rapidly at room temperature due to its enzyme content",
                 "Freezing increases its nutritional value",
-                "It attracts pests at room temperature",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "How much propolis does an average hive produce per year?",
-              options: ["5-10g", "50-200g", "1-2 kg", "5-10 kg"],
-              answerIndex: 1,
+              options: ["1-2 kg", "5-10 kg", "5-10g", "50-200g"],
+              answerIndex: 3,
             },
             {
               question: "Why should new users start with only 1-3 grains of bee pollen?",
@@ -644,8 +644,8 @@ Hive Placement Guide:
           questions: [
             {
               question: "What is the minimum colony strength for almond pollination?",
-              options: ["2 frames of bees", "4 frames of bees", "6+ frames of bees", "8+ frames of bees"],
-              answerIndex: 3,
+              options: ["8+ frames of bees", "6+ frames of bees", "4 frames of bees", "2 frames of bees"],
+              answerIndex: 0,
             },
             {
               question: "Why should hives be moved at night for pollination contracts?",
@@ -670,12 +670,12 @@ Hive Placement Guide:
             {
               question: "Why is varroa mite treatment essential BEFORE moving hives for pollination?",
               options: [
+                "Varroa affects pollination behavior",
                 "It's required by law",
                 "Untreated hives spread mites to other apiaries and weaken colonies at the destination",
                 "Farmers require it",
-                "Varroa affects pollination behavior",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -777,28 +777,28 @@ Marketing Channel Performance:
           questions: [
             {
               question: "What percentage of operating costs does a diversified bee business typically spend on feed and supplies?",
-              options: ["5-10%", "20-30%", "40-50%", "60-70%"],
-              answerIndex: 1,
+              options: ["60-70%", "40-50%", "20-30%", "5-10%"],
+              answerIndex: 2,
             },
             {
               question: "Why is 'raw and unfiltered' honey a premium selling point?",
               options: [
-                "It tastes stronger",
-                "Raw honey preserves beneficial enzymes, pollen, and nutritional properties destroyed by heating",
                 "Unfiltered honey has more water",
                 "Raw honey crystallizes faster",
+                "It tastes stronger",
+                "Raw honey preserves beneficial enzymes, pollen, and nutritional properties destroyed by heating",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What is the highest-margin revenue stream for a small beekeeping operation?",
               options: [
-                "Bulk honey sales",
-                "Pollination services",
                 "Beekeeping courses and experiences (80-90% margin)",
                 "Beeswax candle sales",
+                "Bulk honey sales",
+                "Pollination services",
               ],
-              answerIndex: 2,
+              answerIndex: 0,
             },
             {
               question: "What is the recommended business scaling timeline for a new beekeeper?",

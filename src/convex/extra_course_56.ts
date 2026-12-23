@@ -143,22 +143,22 @@ Startup Cost Scenarios:
             {
               question: "Why is a pH meter considered essential for dairy processing?",
               options: [
-                "It measures milk fat content",
-                "It monitors fermentation progress, food safety, and product quality",
                 "It measures temperature",
                 "It tests for antibiotics",
+                "It measures milk fat content",
+                "It monitors fermentation progress, food safety, and product quality",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What is the correct order of products a beginner should learn?",
               options: [
-                "Aged cheese → blue cheese → yogurt → butter",
                 "Fresh cheese, yogurt, and butter first, then aged cheeses",
                 "Ice cream → gelato → aged cheese → fresh cheese",
                 "All products should be attempted simultaneously",
+                "Aged cheese → blue cheese → yogurt → butter",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "How many liters of milk does it take to make 1 kg of fresh cheese?",
@@ -262,8 +262,8 @@ Batch Pasteurization Protocol:
           questions: [
             {
               question: "What is the minimum time/temperature for HTST pasteurization?",
-              options: ["63°C for 30 minutes", "72°C for 15 seconds", "100°C for 10 seconds", "135°C for 2 seconds"],
-              answerIndex: 1,
+              options: ["135°C for 2 seconds", "100°C for 10 seconds", "72°C for 15 seconds", "63°C for 30 minutes"],
+              answerIndex: 2,
             },
             {
               question: "Why does sheep milk make more cheese per liter than cow milk?",
@@ -278,22 +278,22 @@ Batch Pasteurization Protocol:
             {
               question: "What does a somatic cell count above 200,000/mL indicate?",
               options: [
+                "The milk is safe to drink",
                 "The milk is fresher",
                 "The cow may have mastitis (udder infection)",
                 "The milk has higher fat content",
-                "The milk is safe to drink",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Why should milk be cooled to 4°C within 2 hours of milking?",
               options: [
-                "To improve the flavor",
-                "To slow bacterial growth — bacteria double every 20 minutes in the danger zone (4-63°C)",
                 "To increase the fat content",
                 "To reduce the volume",
+                "To improve the flavor",
+                "To slow bacterial growth — bacteria double every 20 minutes in the danger zone (4-63°C)",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -382,12 +382,12 @@ Aging Room Requirements:
             {
               question: "What is the clean break test in cheese making?",
               options: [
-                "Testing the cheese for cracks",
                 "Inserting a knife to check if curd has set properly — clean split indicates ready to cut",
                 "Breaking the cheese wheel to check aging",
                 "Testing rennet quality",
+                "Testing the cheese for cracks",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why does sheep milk yield almost twice as much cheese as cow milk?",
@@ -412,12 +412,12 @@ Aging Room Requirements:
             {
               question: "What determines whether you use mesophilic or thermophilic starter culture?",
               options: [
+                "The season of the year",
                 "The color of the milk",
                 "The temperature your cheese recipe requires — mesophilic (20-35°C) vs thermophilic (38-45°C)",
                 "The type of rennet used",
-                "The season of the year",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -520,22 +520,22 @@ Kefir vs Yogurt Comparison:
             {
               question: "Why must milk be heated to 85°C before making yogurt?",
               options: [
-                "To kill all bacteria",
-                "To denature whey proteins so they form a gel network that creates thick yogurt",
                 "To evaporate water and concentrate the milk",
                 "To add flavor to the yogurt",
+                "To kill all bacteria",
+                "To denature whey proteins so they form a gel network that creates thick yogurt",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What is the primary difference between regular yogurt and Greek yogurt?",
               options: [
-                "Greek yogurt uses different bacteria",
                 "Greek yogurt is strained to remove 50-70% of the whey, concentrating protein and creating thickness",
                 "Greek yogurt is made from goat milk",
                 "Greek yogurt ferments longer",
+                "Greek yogurt uses different bacteria",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What happens if yogurt ferments above 50°C?",
@@ -550,12 +550,12 @@ Kefir vs Yogurt Comparison:
             {
               question: "Why should flavor be added AFTER fermentation, not before?",
               options: [
+                "It doesn't matter — flavor can be added anytime",
                 "It tastes better that way",
                 "Acids and sugars in flavorings can inhibit bacterial growth and prevent proper setting",
                 "Flavoring is cheaper after fermentation",
-                "It doesn't matter — flavor can be added anytime",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -647,28 +647,28 @@ Revenue per Product Line (50L cream/week):
           questions: [
             {
               question: "How much heavy cream does it take to make 1 kg of butter?",
-              options: ["1 liter", "2 liters", "4 liters", "8 liters"],
-              answerIndex: 2,
+              options: ["8 liters", "4 liters", "2 liters", "1 liter"],
+              answerIndex: 1,
             },
             {
               question: "Why is ghee preferred for high-temperature cooking over regular butter?",
               options: [
-                "It's cheaper than butter",
-                "Milk solids are removed, giving a smoke point of 250°C vs 177°C for regular butter",
                 "It has more water content",
                 "It tastes saltier",
+                "It's cheaper than butter",
+                "Milk solids are removed, giving a smoke point of 250°C vs 177°C for regular butter",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What is the key difference between ice cream and gelato?",
               options: [
-                "Ice cream uses more sugar",
                 "Gelato has less fat (6-8%), less air (20-30% overrun), and is served warmer for denser, more intense flavor",
                 "Gelato is frozen at a colder temperature",
                 "Ice cream is dairy-free",
+                "Ice cream uses more sugar",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why must butter be washed thoroughly after churning?",
@@ -775,32 +775,32 @@ Disposal Decision Tree:
             {
               question: "Why should you never rely on taste or smell to determine if dairy is safe?",
               options: [
-                "Dairy always tastes the same",
-                "Pathogenic bacteria are invisible, odorless, and tasteless — a product can look perfect while being dangerous",
                 "Taste testing is illegal",
                 "Dairy products don't develop off-flavors",
+                "Dairy always tastes the same",
+                "Pathogenic bacteria are invisible, odorless, and tasteless — a product can look perfect while being dangerous",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What does HACCP stand for and what is its purpose?",
               options: [
-                "Health And Clean Cooking Protocol — for home kitchens",
                 "Hazard Analysis Critical Control Points — systematic approach to food safety",
                 "Hazard And Contamination Control Plan — for restaurants",
                 "Health Assessment of Chemical Contamination Protocol",
+                "Health And Clean Cooking Protocol — for home kitchens",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What should you do when in doubt about the safety of a dairy product?",
               options: [
-                "Taste a small amount to check",
                 "Heat it to kill bacteria",
                 "Throw it out — foodborne illness costs far more than one batch",
                 "Sell it at a discount",
+                "Taste a small amount to check",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
           ],
         },
@@ -895,42 +895,42 @@ Marketing Channel ROI:
             {
               question: "What is the typical gross margin difference between direct retail and wholesale dairy sales?",
               options: [
+                "Wholesale has higher margins",
                 "5-10% difference",
                 "20-30% difference (retail margins are much higher)",
                 "No difference",
-                "Wholesale has higher margins",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Why are restaurant relationships particularly valuable for a new creamery?",
               options: [
-                "Restaurants pay the highest prices",
-                "They provide consistent, recurring volume orders and chef partnerships that build reputation",
                 "Restaurants don't require food safety certification",
                 "Restaurant contracts are always long-term",
+                "Restaurants pay the highest prices",
+                "They provide consistent, recurring volume orders and chef partnerships that build reputation",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What does 'artisan' branding communicate to consumers?",
               options: [
-                "The product is the cheapest option",
                 "Small-batch, handcrafted quality with human attention and traditional methods",
                 "The product is imported",
                 "The product is mass-produced",
+                "The product is the cheapest option",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What is the minimum weekly milk volume needed for a small dedicated creamery to be profitable?",
               options: [
-                "10-20 liters",
                 "50-100 liters",
                 "200-300+ liters with diversified product line",
                 "1,000+ liters",
+                "10-20 liters",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
           ],
         },

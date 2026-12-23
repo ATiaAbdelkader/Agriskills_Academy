@@ -103,28 +103,28 @@ ET₀ Calculation (Simplified Penman-Monteith):
           questions: [
             {
               question: "What is the typical water efficiency of drip irrigation?",
-              options: ["40-60%", "60-80%", "90-98%", "100%"],
-              answerIndex: 2,
+              options: ["100%", "90-98%", "60-80%", "40-60%"],
+              answerIndex: 1,
             },
             {
               question: "How is crop water requirement (ETc) calculated?",
               options: [
-                "Rainfall × crop height",
-                "Reference ET₀ × crop coefficient (Kc) — Kc varies by crop and growth stage",
                 "Soil moisture × temperature",
                 "Farmer experience and visual inspection only",
+                "Rainfall × crop height",
+                "Reference ET₀ × crop coefficient (Kc) — Kc varies by crop and growth stage",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What is the first physiological response of a plant to water stress?",
               options: [
-                "Leaf yellowing",
                 "Stomatal closure — reduces transpiration and occurs hours before visible wilting",
                 "Root death",
                 "Fruit drop",
+                "Leaf yellowing",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What soil water potential range is optimal for most crops?",
@@ -221,33 +221,33 @@ Power Budget (Solar Sensor Node):
           questions: [
             {
               question: "How many soil moisture depths are typically monitored per station?",
-              options: ["1", "2", "3 (15cm, 30cm, 60cm)", "5"],
-              answerIndex: 2,
+              options: ["5", "3 (15cm, 30cm, 60cm)", "2", "1"],
+              answerIndex: 1,
             },
             {
               question: "Which communication protocol is best for large farms with sensors kilometers apart?",
-              options: ["WiFi (limited range)", "Bluetooth LE (10-50m)", "LoRaWAN (2-10km range, very low power)", "Zigbee (100-300m mesh)"],
-              answerIndex: 2,
+              options: ["Bluetooth LE (10-50m)", "LoRaWAN (2-10km range, very low power)", "Zigbee (100-300m mesh)", "WiFi (limited range)"],
+              answerIndex: 1,
             },
             {
               question: "Why is edge computing important for smart irrigation systems?",
               options: [
+                "Edge computing only works with WiFi sensors",
                 "It eliminates the need for cloud services entirely",
                 "It enables 1-5 second response times, works offline, and reduces bandwidth 90% by processing locally",
                 "Edge computing is cheaper than cloud computing",
-                "Edge computing only works with WiFi sensors",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Why must soil moisture sensors be calibrated for the specific soil type?",
               options: [
-                "Calibration is a legal requirement",
-                "Different soil textures (sand vs clay) have different dielectric properties — uncalibrated readings can be 10-20% inaccurate",
                 "Calibration improves battery life",
                 "Calibration is only needed for research applications",
+                "Calibration is a legal requirement",
+                "Different soil textures (sand vs clay) have different dielectric properties — uncalibrated readings can be 10-20% inaccurate",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -341,12 +341,12 @@ Performance Comparison (100-acre corn, 5-year average):
             {
               question: "Which AI approach uses weather forecasts to optimize irrigation schedules over a planning horizon?",
               options: [
-                "Threshold-based (only looks at current conditions)",
-                "Reinforcement Learning (learns from experience, doesn't explicitly use forecasts)",
                 "Model Predictive Control — uses 7-day forecasts + crop/soil models for optimal scheduling",
                 "Fuzzy Logic (uses linguistic rules, not forecasts)",
+                "Threshold-based (only looks at current conditions)",
+                "Reinforcement Learning (learns from experience, doesn't explicitly use forecasts)",
               ],
-              answerIndex: 2,
+              answerIndex: 0,
             },
             {
               question: "Why are hybrid physics-ML models effective for irrigation?",
@@ -371,12 +371,12 @@ Performance Comparison (100-acre corn, 5-year average):
             {
               question: "Why is reinforcement learning well-suited for irrigation decisions?",
               options: [
+                "RL is the simplest algorithm to implement",
                 "RL requires no sensors or data",
                 "Irrigation is a sequential decision problem where each action affects future states — RL learns optimal policies through trial and error over many seasons",
                 "RL only works for simple threshold decisions",
-                "RL is the simplest algorithm to implement",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -469,12 +469,12 @@ Catch Can Test Protocol:
             {
               question: "How many management zones per field is practical for VRI implementation?",
               options: [
-                "1-2 zones (too few to matter)",
-                "3-8 zones — start with 3-5, expand based on results",
-                "20-50 zones (optimal precision)",
                 "100+ zones (maximum detail)",
+                "20-50 zones (optimal precision)",
+                "3-8 zones — start with 3-5, expand based on results",
+                "1-2 zones (too few to matter)",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What is the typical water savings from VRI compared to uniform irrigation?",
@@ -484,22 +484,22 @@ Catch Can Test Protocol:
             {
               question: "Why should sandy zones receive higher application rates than clay zones?",
               options: [
-                "Sandy soil looks better when wet",
-                "Sandy soils have low water-holding capacity and drain quickly — they need more frequent, higher-volume applications",
                 "Clay soils repel water",
                 "Sandy zones are always on hillsides",
+                "Sandy soil looks better when wet",
+                "Sandy soils have low water-holding capacity and drain quickly — they need more frequent, higher-volume applications",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What is the most common VRI implementation mistake?",
               options: [
-                "Using too few zones",
                 "Over-zoning with 20+ tiny zones — diminishing returns and management nightmare",
                 "Calibrating catch cans too often",
                 "Updating prescriptions annually",
+                "Using too few zones",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
           ],
         },
@@ -580,8 +580,8 @@ Water Quality Sensor Budget:
           questions: [
             {
               question: "What is the optimal pH range for most agricultural crops?",
-              options: ["3.0-4.0 (acidic)", "5.5-7.0 (slightly acidic to neutral)", "8.0-9.0 (alkaline)", "10.0-12.0 (strongly alkaline)"],
-              answerIndex: 1,
+              options: ["10.0-12.0 (strongly alkaline)", "8.0-9.0 (alkaline)", "5.5-7.0 (slightly acidic to neutral)", "3.0-4.0 (acidic)"],
+              answerIndex: 2,
             },
             {
               question: "How much fertilizer can AI-controlled fertigation save compared to calendar-based methods?",
@@ -601,12 +601,12 @@ Water Quality Sensor Budget:
             {
               question: "What EC (salinity) level begins to pose risk for salt-sensitive crops?",
               options: [
-                "0.1 dS/m",
-                "0.5 dS/m — mild risk for sensitive crops",
-                "2.0 dS/m — high risk for most crops",
                 "5.0 dS/m — only salt-tolerant crops survive",
+                "2.0 dS/m — high risk for most crops",
+                "0.5 dS/m — mild risk for sensitive crops",
+                "0.1 dS/m",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -724,32 +724,32 @@ Deficit Irrigation Strategies:
             {
               question: "What is Regulated Deficit Irrigation (RDI)?",
               options: [
+                "Only irrigating during drought emergencies",
                 "Irrigating at maximum capacity at all times",
                 "Reducing water during non-critical growth periods while maintaining full irrigation during critical stages — saves 20-40% water",
                 "Never irrigating and relying on rainfall",
-                "Only irrigating during drought emergencies",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What enables closed-loop automation in smart irrigation?",
               options: [
-                "Fixed timer schedules that never change",
-                "The continuous feedback loop: sense → model → predict → optimize → apply → verify → adjust",
                 "Manual farmer input at every decision point",
                 "Weather almanacs and historical averages",
+                "Fixed timer schedules that never change",
+                "The continuous feedback loop: sense → model → predict → optimize → apply → verify → adjust",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What is the recommended approach for implementing smart irrigation technology on a farm?",
               options: [
-                "Buy everything at once and deploy across all fields immediately",
                 "Start small with 1-2 pilot fields, prove ROI in season one, then scale based on demonstrated results",
                 "Wait until the technology is perfect before implementing anything",
                 "Hire a consultant to manage the entire system",
+                "Buy everything at once and deploy across all fields immediately",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What is the potential global impact of widespread smart irrigation adoption?",

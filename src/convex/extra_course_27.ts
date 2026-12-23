@@ -97,22 +97,22 @@ export const extraCourse27: ExtraCourse = {
             {
               question: "What happens during Phase 2 (activation) of germination?",
               options: [
-                "Water enters through the micropyle",
-                "Enzymes break down stored starch, protein, and oils into usable forms",
                 "The radicle breaks through the seed coat",
                 "Photosynthesis begins immediately",
+                "Water enters through the micropyle",
+                "Enzymes break down stored starch, protein, and oils into usable forms",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Why does summer-planted lettuce often fail to germinate?",
               options: [
-                "Seeds are sterile in summer",
                 "Thermodormancy is triggered when temperatures exceed 80°F",
                 "Insects eat the seeds",
                 "UV light destroys seed enzymes",
+                "Seeds are sterile in summer",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "A single wheat grain's starch reserves can power root emergence for approximately:",
@@ -217,22 +217,22 @@ export const extraCourse27: ExtraCourse = {
             {
               question: "How much faster do primed seeds germinate compared to untreated?",
               options: [
-                "12-24 hours faster",
-                "2-5 days faster with 15-25% greater uniformity",
                 "1-2 weeks faster",
                 "No measurable difference",
+                "12-24 hours faster",
+                "2-5 days faster with 15-25% greater uniformity",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What ratio of sand to seeds is recommended for cold stratification?",
               options: [
-                "1:1 sand to seeds",
                 "3:1 sand (or vermiculite) to seeds",
                 "10:1 sand to seeds",
                 "Pure sand with no seeds mixed in",
+                "1:1 sand to seeds",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "At what temperature does hot water scarification typically begin?",
@@ -327,22 +327,22 @@ export const extraCourse27: ExtraCourse = {
             {
               question: "What is the primary reason garden soil is avoided in container growing?",
               options: [
+                "It attracts insects",
                 "It contains too many nutrients",
                 "It compacts in pots, starving roots of oxygen",
                 "It is too expensive",
-                "It attracts insects",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Why is coco coir considered more sustainable than peat moss?",
               options: [
-                "It costs less to ship",
-                "It can be harvested every 6 months, while peat bogs take thousands of years to form",
                 "It holds more water",
                 "It is lighter in weight",
+                "It costs less to ship",
+                "It can be harvested every 6 months, while peat bogs take thousands of years to form",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "At what chlorine level in irrigation water do root tips begin to suffer damage?",
@@ -427,22 +427,22 @@ export const extraCourse27: ExtraCourse = {
             {
               question: "Why is the 45° cutting angle below a node recommended?",
               options: [
-                "It looks more professional",
                 "It increases the surface area in contact with rooting medium, promoting more root initiation sites",
                 "It prevents water from pooling on the cut",
                 "It makes the cutting easier to label",
+                "It looks more professional",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What is the cambium layer and why is it critical in grafting?",
               options: [
-                "The outer bark that protects against weather",
                 "The innermost wood layer that stores water",
                 "The thin layer between bark and wood where cell division occurs — scion and rootstock cambium must touch",
                 "The pith at the center of the stem",
+                "The outer bark that protects against weather",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
               question: "What IBA concentration is appropriate for hardwood cuttings?",
@@ -457,12 +457,12 @@ export const extraCourse27: ExtraCourse = {
             {
               question: "Why are large leaves on stem cuttings reduced by half?",
               options: [
-                "To make the cutting fit in the tray",
-                "To reduce transpiration (water loss) while the cutting has no roots to absorb water",
                 "To prevent fungal infection on leaf tips",
                 "To redirect nutrients to the stem",
+                "To make the cutting fit in the tray",
+                "To reduce transpiration (water loss) while the cutting has no roots to absorb water",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -537,12 +537,12 @@ export const extraCourse27: ExtraCourse = {
             {
               question: "Why is late afternoon preferred for transplanting over midday?",
               options: [
-                "The soil is warmer in the afternoon",
                 "12-16 hours of cool darkness follows, allowing recovery before the next day's sun stress",
                 "There are fewer insects in the afternoon",
                 "Mulch adheres better in afternoon humidity",
+                "The soil is warmer in the afternoon",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why are tomatoes buried deep but peppers are not?",
@@ -657,12 +657,12 @@ export const extraCourse27: ExtraCourse = {
             {
               question: "What is the biggest pricing mistake new nurseries make?",
               options: [
-                "Charging too much for seeds",
-                "Underestimating labour costs — hand-seeding 5,000 plugs takes 20-30 hours",
                 "Using expensive growing media",
                 "Offering too many varieties",
+                "Charging too much for seeds",
+                "Underestimating labour costs — hand-seeding 5,000 plugs takes 20-30 hours",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What does FIFO accomplish in nursery inventory management?",
@@ -677,12 +677,12 @@ export const extraCourse27: ExtraCourse = {
             {
               question: "What is the typical total cost per vegetable plug (seed, media, labour, overhead)?",
               options: [
-                "$0.01-0.05",
-                "$0.10-0.19",
-                "$0.50-1.00",
                 "$2.00-5.00",
+                "$0.50-1.00",
+                "$0.10-0.19",
+                "$0.01-0.05",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },

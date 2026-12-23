@@ -96,32 +96,32 @@ export const extraCourse30: ExtraCourse = {
             {
               question: "Which layer of the IoT agriculture stack is responsible for translating sensor data into actionable field decisions?",
               options: [
-                "Perception layer",
                 "Network layer",
                 "Processing layer",
                 "Application layer",
+                "Perception layer",
               ],
-              answerIndex: 3,
+              answerIndex: 2,
             },
             {
               question: "What is the typical payback period for a $1,600 IoT sensor network on a 5-hectare farm?",
               options: [
-                "10+ years",
-                "Less than 1 year, given $2,100+ annual savings",
                 "Never — it always costs more than it saves",
                 "5-7 years",
+                "10+ years",
+                "Less than 1 year, given $2,100+ annual savings",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Why is starting with the most expensive input the recommended IoT deployment strategy?",
               options: [
-                "Expensive inputs have the highest measurement accuracy",
                 "The biggest cost savings come from optimizing the input that costs the most (water, fertilizer, or energy)",
                 "Expensive inputs are the easiest to measure",
                 "All inputs cost the same in agriculture",
+                "Expensive inputs have the highest measurement accuracy",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What is the primary advantage of IoT-based soil monitoring over periodic manual testing?",
@@ -206,12 +206,12 @@ export const extraCourse30: ExtraCourse = {
             {
               question: "Why might a capacitive moisture sensor reading 28% VWC in sandy soil actually indicate 33% in clay soil?",
               options: [
-                "Clay soil has a higher baseline dielectric constant, shifting the calibration curve",
-                "Clay soil reflects more radar signals",
                 "Sand absorbs more water",
                 "The sensor malfunctions in clay",
+                "Clay soil has a higher baseline dielectric constant, shifting the calibration curve",
+                "Clay soil reflects more radar signals",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
             {
               question: "At what EC level does salt stress begin to affect most field crops?",
@@ -226,22 +226,22 @@ export const extraCourse30: ExtraCourse = {
             {
               question: "Why are ion-selective electrodes (ISE) for NPK considered a breakthrough for field sensing?",
               options: [
-                "They are more accurate than laboratory analysis",
-                "They provide real-time readings in 30-60 seconds, replacing 24-48 hour lab processing at $15-50 per sample",
                 "They never need calibration",
                 "They measure all nutrients simultaneously",
+                "They are more accurate than laboratory analysis",
+                "They provide real-time readings in 30-60 seconds, replacing 24-48 hour lab processing at $15-50 per sample",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "For deep-rooted fruit trees, what is the recommended sensor installation depth pattern?",
               options: [
-                "5 cm only",
-                "15 and 30 cm",
                 "30, 60, and 90 cm",
                 "Surface level only",
+                "5 cm only",
+                "15 and 30 cm",
               ],
-              answerIndex: 2,
+              answerIndex: 0,
             },
           ],
         },
@@ -326,32 +326,32 @@ export const extraCourse30: ExtraCourse = {
             {
               question: "What are holding registers used for in Modbus soil sensor communication?",
               options: [
+                "Buffering incoming network packets",
                 "Only for on/off control signals",
                 "Read/write 16-bit values — storing sensor measurements and configurable parameters",
                 "Storing sensor serial numbers only",
-                "Buffering incoming network packets",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Why is CRC (Cyclic Redundancy Check) important in Modbus communication?",
               options: [
-                "It encrypts the data",
-                "It detects communication errors — if CRC fails, the master retries up to 3 times",
                 "It compresses data for faster transmission",
                 "It assigns slave IDs automatically",
+                "It encrypts the data",
+                "It detects communication errors — if CRC fails, the master retries up to 3 times",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What security concern exists when Modbus is tunneled over IP networks?",
               options: [
-                "Modbus TCP is always encrypted",
                 "Modbus has no built-in authentication or encryption — network segmentation and VPNs are required",
                 "IP networks cannot carry Modbus data",
                 "Modbus over IP is faster but less reliable",
+                "Modbus TCP is always encrypted",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
           ],
         },
@@ -436,12 +436,12 @@ export const extraCourse30: ExtraCourse = {
             {
               question: "Why is local SQLite caching important for field-deployed IoT systems?",
               options: [
+                "It compresses data to save battery",
                 "It replaces the cloud database entirely",
                 "It prevents data loss during network outages — readings buffer locally and upload when connectivity returns",
                 "It encrypts sensor data",
-                "It compresses data to save battery",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What Z-score threshold typically indicates an outlier in sensor data?",
@@ -456,12 +456,12 @@ export const extraCourse30: ExtraCourse = {
             {
               question: "Which database is recommended for time-series agricultural IoT data under 500 sensors?",
               options: [
-                "MongoDB",
-                "PostgreSQL with TimescaleDB extension",
                 "SQLite only",
                 "Microsoft Excel",
+                "MongoDB",
+                "PostgreSQL with TimescaleDB extension",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -536,12 +536,12 @@ export const extraCourse30: ExtraCourse = {
             {
               question: "What is 'alarm fatigue' and how should it be prevented?",
               options: [
-                "When sensors run out of battery",
                 "When so many alerts fire that farmers start ignoring them — prevented by escalation, grouping, and crop-specific thresholds",
                 "When the dashboard loads too slowly",
                 "When data validation fails",
+                "When sensors run out of battery",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What is the recommended alert escalation sequence for an unacknowledged critical alert?",
@@ -556,22 +556,22 @@ export const extraCourse30: ExtraCourse = {
             {
               question: "Why should threshold alerts be set at crop-specific levels rather than generic defaults?",
               options: [
+                "There is no difference between crop-specific and generic thresholds",
                 "Generic defaults are always wrong",
                 "Different crops at different growth stages have different stress thresholds — tomato flowering needs irrigation at 15% VWC, not 20%",
                 "Crop-specific thresholds are easier to program",
-                "There is no difference between crop-specific and generic thresholds",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Which visualization type is best for showing spatial soil variability to support variable-rate application?",
               options: [
+                "Text summary",
                 "Pie chart",
                 "Bar chart",
                 "Heat map with gradient scale",
-                "Text summary",
               ],
-              answerIndex: 2,
+              answerIndex: 3,
             },
           ],
         },
@@ -650,22 +650,22 @@ export const extraCourse30: ExtraCourse = {
             {
               question: "Why is zone-based sensor placement preferred over grid-based placement for most farms?",
               options: [
-                "Zone-based is cheaper",
                 "It provides more information per sensor by targeting areas with different soil types and management needs, rather than over-sampling uniform areas",
                 "Grid-based placement is impossible in agriculture",
                 "Zone-based requires fewer sensors per hectare",
+                "Zone-based is cheaper",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "If a sensor node draws 50 mA average current and needs 72-hour autonomy, what battery capacity is needed with a 50% safety margin?",
               options: [
-                "1,800 mAh",
-                "3,600 mAh",
-                "5,400 mAh",
                 "7,200 mAh",
+                "5,400 mAh",
+                "3,600 mAh",
+                "1,800 mAh",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
               question: "What does IP67 rating mean for a sensor enclosure?",

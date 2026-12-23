@@ -58,8 +58,8 @@ export const extraCourse60: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What percentage of global crop losses are caused by diseases and pests annually?", options: ["5-10%", "20-40%", "50-60%", "70-80%"], answerIndex: 1 },
           { question: "Which disease type typically produces circular lesions with concentric rings?", options: ["Bacterial", "Viral", "Fungal", "Physiological"], answerIndex: 2 },
-          { question: "Why is early detection the most valuable contribution of AI to crop protection?", options: ["It eliminates all pesticide use", "Catching disease in week 1 saves 80-90% of the crop vs. <20% if detected in week 4+", "It replaces all field scouting", "It works without any images"], answerIndex: 1 },
-          { question: "What is the primary reason real-world field accuracy (80-92%) is lower than laboratory accuracy (99%+)?", options: ["Models are poorly trained", "Field conditions introduce dirt, poor lighting, mixed infections, and unusual angles", "Smartphone cameras are too low quality", "Farmers use the app incorrectly"], answerIndex: 1 }
+          { question: "Why is early detection the most valuable contribution of AI to crop protection?", options: ["It replaces all field scouting", "It works without any images", "It eliminates all pesticide use", "Catching disease in week 1 saves 80-90% of the crop vs. <20% if detected in week 4+"], answerIndex: 3 },
+          { question: "What is the primary reason real-world field accuracy (80-92%) is lower than laboratory accuracy (99%+)?", options: ["Field conditions introduce dirt, poor lighting, mixed infections, and unusual angles", "Smartphone cameras are too low quality", "Farmers use the app incorrectly", "Models are poorly trained"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -98,10 +98,10 @@ export const extraCourse60: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What is the minimum recommended per-class image count for a robust pest/disease detection dataset?", options: ["20 images", "100 images", "200-500 images", "5,000 images"], answerIndex: 2 },
+          { question: "What is the minimum recommended per-class image count for a robust pest/disease detection dataset?", options: ["100 images", "200-500 images", "5,000 images", "20 images"], answerIndex: 1 },
           { question: "Which augmentation technique combines two images to create a blended training sample, helping prevent overfitting?", options: ["Random rotation", "Color jittering", "MixUp/CutMix", "Gaussian blur"], answerIndex: 2 },
-          { question: "Why must train/val/test splits group images by plant rather than randomly?", options: ["Random splits are slower to train", "Same plant in multiple splits creates data leakage, inflating accuracy by 5-15%", "Grouped splits use less memory", "It is required by PlantVillage"], answerIndex: 1 },
-          { question: "What is the most common data quality problem in agricultural image datasets?", options: ["Images are too high resolution", "Class imbalance—healthy leaves outnumber diseased 10:1 to 100:1", "Too many image formats", "Insufficient color depth"], answerIndex: 1 }
+          { question: "Why must train/val/test splits group images by plant rather than randomly?", options: ["Grouped splits use less memory", "It is required by PlantVillage", "Random splits are slower to train", "Same plant in multiple splits creates data leakage, inflating accuracy by 5-15%"], answerIndex: 3 },
+          { question: "What is the most common data quality problem in agricultural image datasets?", options: ["Class imbalance—healthy leaves outnumber diseased 10:1 to 100:1", "Too many image formats", "Insufficient color depth", "Images are too high resolution"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -142,8 +142,8 @@ export const extraCourse60: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why is transfer learning particularly effective for plant disease detection?", options: ["It doesn't need training data", "Pre-trained features (edges, textures) transfer well to leaf images, requiring 5-10× less training data", "It only works for one disease", "It requires special hardware"], answerIndex: 1 },
           { question: "What loss function should be used when healthy samples outnumber diseased samples 50:1?", options: ["Standard cross-entropy", "Mean squared error", "Focal loss with γ=2 to focus on rare diseased classes", "Hinge loss"], answerIndex: 2 },
-          { question: "What is the advantage of Vision Transformers over CNNs for disease detection?", options: ["They are faster to train", "Self-attention captures global context across the entire image", "They need less data", "They don't require GPUs"], answerIndex: 1 },
-          { question: "Why is macro-F1 preferred over accuracy for evaluating imbalanced disease datasets?", options: ["F1 is faster to compute", "F1 averages performance across all classes equally, preventing a model that always predicts 'healthy' from scoring high", "F1 only works for binary classification", "Accuracy cannot handle more than 2 classes"], answerIndex: 1 }
+          { question: "What is the advantage of Vision Transformers over CNNs for disease detection?", options: ["They need less data", "They don't require GPUs", "They are faster to train", "Self-attention captures global context across the entire image"], answerIndex: 3 },
+          { question: "Why is macro-F1 preferred over accuracy for evaluating imbalanced disease datasets?", options: ["F1 averages performance across all classes equally, preventing a model that always predicts 'healthy' from scoring high", "F1 only works for binary classification", "Accuracy cannot handle more than 2 classes", "F1 is faster to compute"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -183,9 +183,9 @@ export const extraCourse60: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why is YOLO preferred over Faster R-CNN for field-deployable pest detection?", options: ["YOLO has higher accuracy", "YOLO runs in real-time (30-120 FPS) with competitive accuracy on mobile/edge devices", "YOLO doesn't need training data", "YOLO works without images"], answerIndex: 1 },
-          { question: "What technique helps detect tiny pests like aphids (1-3mm) in high-resolution field images?", options: ["Lowering the image resolution", "Image tiling with SAHI or super-resolution preprocessing", "Using only grayscale images", "Reducing batch size during training"], answerIndex: 1 },
-          { question: "What does mAP@0.5 measure in object detection evaluation?", options: ["Classification accuracy across all classes", "Mean Average Precision where a detection counts as correct if IoU with ground truth exceeds 0.5", "The percentage of images with at least one detection", "The average confidence score of all predictions"], answerIndex: 1 },
-          { question: "For quantifying disease severity from segmented lesions, what is the correct formula?", options: ["Number of lesions × 10", "Total lesion area / Total leaf area × 100", "Leaf width × leaf height", "Number of green pixels / total pixels"], answerIndex: 1 }
+          { question: "What technique helps detect tiny pests like aphids (1-3mm) in high-resolution field images?", options: ["Reducing batch size during training", "Lowering the image resolution", "Image tiling with SAHI or super-resolution preprocessing", "Using only grayscale images"], answerIndex: 2 },
+          { question: "What does mAP@0.5 measure in object detection evaluation?", options: ["The percentage of images with at least one detection", "The average confidence score of all predictions", "Classification accuracy across all classes", "Mean Average Precision where a detection counts as correct if IoU with ground truth exceeds 0.5"], answerIndex: 3 },
+          { question: "For quantifying disease severity from segmented lesions, what is the correct formula?", options: ["Total lesion area / Total leaf area × 100", "Leaf width × leaf height", "Number of green pixels / total pixels", "Number of lesions × 10"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -224,10 +224,10 @@ export const extraCourse60: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "How much smaller can INT8 quantization make a model compared to FP32?", options: ["1x (same size)", "2x smaller", "4x smaller", "10x smaller"], answerIndex: 2 },
+          { question: "How much smaller can INT8 quantization make a model compared to FP32?", options: ["10x smaller", "4x smaller", "2x smaller", "1x (same size)"], answerIndex: 1 },
           { question: "What enables offline pest detection in mobile apps without internet?", options: ["Internet connection", "Models converted to TFLite/CoreML and embedded directly in the app package", "Cloud-based processing", "Bluetooth sensors"], answerIndex: 1 },
-          { question: "Why might you use CPU inference instead of GPU delegate on a mobile device?", options: ["CPU is always faster", "GPU delegate drains battery 2-3× faster, so CPU is better for batch processing", "GPU cannot run disease models", "TFLite only supports CPU"], answerIndex: 1 },
-          { question: "Which edge hardware is best suited for a solar-powered, battery-constrained camera trap deployment?", options: ["NVIDIA Jetson AGX Orin", "Intel Movidius Myriad X or Hailo-8 (ultra-low-power under 2.5W)", "Desktop GPU", "Raspberry Pi 5 without accelerator"], answerIndex: 1 }
+          { question: "Why might you use CPU inference instead of GPU delegate on a mobile device?", options: ["TFLite only supports CPU", "CPU is always faster", "GPU delegate drains battery 2-3× faster, so CPU is better for batch processing", "GPU cannot run disease models"], answerIndex: 2 },
+          { question: "Which edge hardware is best suited for a solar-powered, battery-constrained camera trap deployment?", options: ["Desktop GPU", "Raspberry Pi 5 without accelerator", "NVIDIA Jetson AGX Orin", "Intel Movidius Myriad X or Hailo-8 (ultra-low-power under 2.5W)"], answerIndex: 3 }
         ], passPercent: 70 }
       ]
     },
@@ -266,10 +266,10 @@ export const extraCourse60: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What is the economic threshold in IPM?", options: ["The maximum number of pests allowed", "The pest population density at which treatment cost equals the value of crop damage prevented", "When 50% of the crop is visibly damaged", "The farmer's subjective tolerance for pests"], answerIndex: 1 },
+          { question: "What is the economic threshold in IPM?", options: ["The pest population density at which treatment cost equals the value of crop damage prevented", "When 50% of the crop is visibly damaged", "The farmer's subjective tolerance for pests", "The maximum number of pests allowed"], answerIndex: 0 },
           { question: "How much pesticide reduction can AI-targeted spot spraying achieve compared to broadcast application?", options: ["5-10%", "20-30%", "40-50%", "60-90%"], answerIndex: 3 },
           { question: "When the beneficial-to-pest insect ratio exceeds what threshold may natural biological control be sufficient without intervention?", options: ["1:10", "1:50", "1:500", "1:1000"], answerIndex: 1 },
-          { question: "Why should AI treatment recommendations always be validated with local extension services before application?", options: ["AI models are always wrong", "Regional resistance patterns, registered products, and application windows vary by jurisdiction", "Extension services need the work", "AI cannot calculate treatment costs"], answerIndex: 1 }
+          { question: "Why should AI treatment recommendations always be validated with local extension services before application?", options: ["AI cannot calculate treatment costs", "AI models are always wrong", "Regional resistance patterns, registered products, and application windows vary by jurisdiction", "Extension services need the work"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     }

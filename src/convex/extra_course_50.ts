@@ -67,10 +67,10 @@ export const extraCourse50: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "How much carbon do agricultural soils typically hold in the top 30cm?", options: ["1-2% of soil weight", "2-10% of soil weight", "15-25% of soil weight", "30-50% of soil weight"], answerIndex: 1 },
-          { question: "Which carbon pool has the longest turnover time in soil?", options: ["Labile carbon (1-5 years)", "Slow carbon (5-100 years)", "Passive carbon (100-1,000+ years)", "Dissolved organic carbon (<1 year)"], answerIndex: 2 },
+          { question: "How much carbon do agricultural soils typically hold in the top 30cm?", options: ["30-50% of soil weight", "15-25% of soil weight", "2-10% of soil weight", "1-2% of soil weight"], answerIndex: 2 },
+          { question: "Which carbon pool has the longest turnover time in soil?", options: ["Dissolved organic carbon (<1 year)", "Labile carbon (1-5 years)", "Slow carbon (5-100 years)", "Passive carbon (100-1,000+ years)"], answerIndex: 3 },
           { question: "What percentage of plant-fixed carbon typically enters the rhizosphere as root exudates?", options: ["5-10%", "20-40%", "50-70%", "80-90%"], answerIndex: 1 },
-          { question: "Why do clay soils store more carbon than sandy soils?", options: ["Clay holds more water", "Carbon bonds to mineral surfaces and is protected in aggregates", "Clay has more nutrients", "Sandy soils are too dry for plants"], answerIndex: 1 }
+          { question: "Why do clay soils store more carbon than sandy soils?", options: ["Carbon bonds to mineral surfaces and is protected in aggregates", "Clay has more nutrients", "Sandy soils are too dry for plants", "Clay holds more water"], answerIndex: 0 }
         ] },
       ],
     },
@@ -114,9 +114,9 @@ export const extraCourse50: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "Which carbon credit standard offers the highest prices due to strong co-benefit requirements?", options: ["Verra VCS", "Gold Standard", "Climate Action Reserve", "CDM"], answerIndex: 1 },
-          { question: "What type of carbon credit commands the highest market prices in 2024?", options: ["Avoidance credits from reduced tillage", "Removal credits (carbon actively removed from atmosphere)", "Vintage credits from 2020", "Compliance market offsets"], answerIndex: 1 },
-          { question: "Why do removal credits cost 3-5× more than avoidance credits?", options: ["They require more paperwork", "They physically remove CO2 from the atmosphere rather than preventing emissions", "They use newer technology", "They are more profitable for farmers"], answerIndex: 1 },
-          { question: "Which platform is the largest spot exchange for voluntary carbon credits?", options: ["KlimaDAO", "CBL Markets (Xpansiv)", "Gold Standard Registry", "Toucan Protocol"], answerIndex: 1 }
+          { question: "What type of carbon credit commands the highest market prices in 2024?", options: ["Compliance market offsets", "Avoidance credits from reduced tillage", "Removal credits (carbon actively removed from atmosphere)", "Vintage credits from 2020"], answerIndex: 2 },
+          { question: "Why do removal credits cost 3-5× more than avoidance credits?", options: ["They use newer technology", "They are more profitable for farmers", "They require more paperwork", "They physically remove CO2 from the atmosphere rather than preventing emissions"], answerIndex: 3 },
+          { question: "Which platform is the largest spot exchange for voluntary carbon credits?", options: ["CBL Markets (Xpansiv)", "Gold Standard Registry", "Toucan Protocol", "KlimaDAO"], answerIndex: 0 }
         ] },
       ],
     },
@@ -160,9 +160,9 @@ export const extraCourse50: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
           { question: "Why must baseline soil sampling be completed BEFORE changing management practices?", options: ["It is cheaper to sample early", "It establishes the reference point for proving additionality", "Labs have shorter turnaround times in winter", "The standard requires it in Year 3"], answerIndex: 1 },
-          { question: "Which measurement method costs 10× less than laboratory dry combustion while maintaining good accuracy?", options: ["Eddy covariance towers", "Mid-infrared (MIR) spectroscopy", "Satellite remote sensing", "COMET-Farm modeling"], answerIndex: 1 },
-          { question: "What prevents the same carbon credit from being sold twice?", options: ["Farmers keep their own records", "Each credit gets a unique serial number in a registry", "Buyers must check with the farmer", "The credit paper has a watermark"], answerIndex: 1 },
-          { question: "How often is third-party verification typically required for soil carbon projects?", options: ["Every year", "Every 3 years", "Every 5 years", "Every 10 years"], answerIndex: 2 }
+          { question: "Which measurement method costs 10× less than laboratory dry combustion while maintaining good accuracy?", options: ["COMET-Farm modeling", "Eddy covariance towers", "Mid-infrared (MIR) spectroscopy", "Satellite remote sensing"], answerIndex: 2 },
+          { question: "What prevents the same carbon credit from being sold twice?", options: ["Buyers must check with the farmer", "The credit paper has a watermark", "Farmers keep their own records", "Each credit gets a unique serial number in a registry"], answerIndex: 3 },
+          { question: "How often is third-party verification typically required for soil carbon projects?", options: ["Every 5 years", "Every 10 years", "Every year", "Every 3 years"], answerIndex: 0 }
         ] },
       ],
     },
@@ -205,10 +205,10 @@ export const extraCourse50: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "Which practice provides the longest-duration carbon storage?", options: ["Cover cropping", "No-till farming", "Biochar application (100-1,000 year stability)", "Compost application"], answerIndex: 2 },
-          { question: "Why is a phased approach recommended when implementing carbon farming practices?", options: ["Labs require phased testing", "Lowest-cost practices build cash flow to fund higher-impact later investments", "Government regulations mandate it", "Soil biology cannot handle multiple changes at once"], answerIndex: 1 },
-          { question: "In the worked example, which practice generates the most total carbon credits?", options: ["Cover crops (80 tons)", "Compost (200 tons)", "Agroforestry on 10% of land (100 tons)", "Improved grazing (100 tons)"], answerIndex: 1 },
-          { question: "What is the key principle behind improved rotational grazing for carbon sequestration?", options: ["Keep animals in one paddock permanently", "Short grazing periods with long recovery (30-90 days)", "Increase stocking rate year-round", "Move animals every day without rest periods"], answerIndex: 1 }
+          { question: "Which practice provides the longest-duration carbon storage?", options: ["No-till farming", "Biochar application (100-1,000 year stability)", "Compost application", "Cover cropping"], answerIndex: 1 },
+          { question: "Why is a phased approach recommended when implementing carbon farming practices?", options: ["Soil biology cannot handle multiple changes at once", "Labs require phased testing", "Lowest-cost practices build cash flow to fund higher-impact later investments", "Government regulations mandate it"], answerIndex: 2 },
+          { question: "In the worked example, which practice generates the most total carbon credits?", options: ["Agroforestry on 10% of land (100 tons)", "Improved grazing (100 tons)", "Cover crops (80 tons)", "Compost (200 tons)"], answerIndex: 3 },
+          { question: "What is the key principle behind improved rotational grazing for carbon sequestration?", options: ["Short grazing periods with long recovery (30-90 days)", "Increase stocking rate year-round", "Move animals every day without rest periods", "Keep animals in one paddock permanently"], answerIndex: 0 }
         ] },
       ],
     },
@@ -251,9 +251,9 @@ export const extraCourse50: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "What is the typical commission taken by carbon credit aggregator platforms?", options: ["1-5%", "20-40%", "50-75%", "80-90%"], answerIndex: 1 },
+          { question: "What is the typical commission taken by carbon credit aggregator platforms?", options: ["80-90%", "50-75%", "20-40%", "1-5%"], answerIndex: 2 },
           { question: "Why should carbon farmers avoid selling 100% of credits on the spot market?", options: ["Spot market has too many buyers", "Spot market prices are volatile and margins are low", "Spot market requires different verification", "Spot market credits expire faster"], answerIndex: 1 },
-          { question: "Which USDA cost-share program provides annual payments for ongoing conservation practices?", options: ["EQIP (one-time cost-share)", "CSP (Conservation Stewardship Program)", "ARC (Agriculture Risk Coverage)", "PLC (Price Loss Coverage)"], answerIndex: 1 },
+          { question: "Which USDA cost-share program provides annual payments for ongoing conservation practices?", options: ["PLC (Price Loss Coverage)", "EQIP (one-time cost-share)", "CSP (Conservation Stewardship Program)", "ARC (Agriculture Risk Coverage)"], answerIndex: 2 },
           { question: "What percentage of credits do most projects hold in a buffer pool for permanence risk?", options: ["1-5%", "10-20%", "40-50%", "70-80%"], answerIndex: 1 }
         ] },
       ],
@@ -297,8 +297,8 @@ export const extraCourse50: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", passPercent: 70, questions: [
-          { question: "What is the projected carbon credit price range for high-quality removal credits by 2030?", options: ["$5-10/credit", "$50-100/credit", "$200-500/credit", "$1,000+/credit"], answerIndex: 1 },
-          { question: "How does enhanced weathering sequester carbon in agricultural soils?", options: ["Plants absorb more CO2", "Crushed basalt rock absorbs CO2 through natural chemical weathering", "Microbes convert methane to CO2", "Rocks release oxygen that binds with carbon"], answerIndex: 1 },
+          { question: "What is the projected carbon credit price range for high-quality removal credits by 2030?", options: ["$200-500/credit", "$1,000+/credit", "$5-10/credit", "$50-100/credit"], answerIndex: 3 },
+          { question: "How does enhanced weathering sequester carbon in agricultural soils?", options: ["Crushed basalt rock absorbs CO2 through natural chemical weathering", "Microbes convert methane to CO2", "Rocks release oxygen that binds with carbon", "Plants absorb more CO2"], answerIndex: 0 },
           { question: "What makes blockchain verification valuable for carbon credit markets?", options: ["It makes credits cheaper to produce", "It creates immutable records preventing double-counting and fraud", "It eliminates the need for soil sampling", "It automatically sequesters carbon in soil"], answerIndex: 1 },
           { question: "Which technology currently offers the most cost-effective continuous soil carbon monitoring?", options: ["Eddy covariance towers ($100K+)", "Laboratory dry combustion ($50/sample)", "Satellite remote sensing + ML ($2-5/sample)", "Manual soil probing ($100/sample)"], answerIndex: 2 }
         ] },

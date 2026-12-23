@@ -56,9 +56,9 @@ export const extraCourse73: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the most profitable crop per square foot for a new urban farm to start with?", options: ["Tomatoes", "Microgreens at $20-50/lb with 7-14 day cycle, generating $2,000-4,000/month from 100 sq ft", "Corn", "Potatoes"], answerIndex: 1 },
-          { question: "At what lead contamination level should urban growers avoid planting in native soil?", options: ["100 ppm", "400 ppm -- use raised beds with imported clean media or switch to hydroponics", "1,000 ppm", "Lead never matters in urban farming"], answerIndex: 1 },
-          { question: "How much revenue can a well-managed 1/10-acre rooftop farm generate annually?", options: ["$5,000-10,000", "$77,000-145,000 through revenue stacking (CSA, restaurants, market, workshops, value-added)", "$500,000+", "Rooftop farms cannot generate revenue"], answerIndex: 1 },
-          { question: "Why do urban farmers command 2-6x wholesale pricing?", options: ["Laws require it", "Freshness (harvested same day), local story, zero food miles, and specialty crops not available through wholesale channels", "Urban produce is always organic", "Wholesale pricing does not exist for vegetables"], answerIndex: 1 }
+          { question: "At what lead contamination level should urban growers avoid planting in native soil?", options: ["Lead never matters in urban farming", "100 ppm", "400 ppm -- use raised beds with imported clean media or switch to hydroponics", "1,000 ppm"], answerIndex: 2 },
+          { question: "How much revenue can a well-managed 1/10-acre rooftop farm generate annually?", options: ["$500,000+", "Rooftop farms cannot generate revenue", "$5,000-10,000", "$77,000-145,000 through revenue stacking (CSA, restaurants, market, workshops, value-added)"], answerIndex: 3 },
+          { question: "Why do urban farmers command 2-6x wholesale pricing?", options: ["Freshness (harvested same day), local story, zero food miles, and specialty crops not available through wholesale channels", "Urban produce is always organic", "Wholesale pricing does not exist for vegetables", "Laws require it"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -98,9 +98,9 @@ export const extraCourse73: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why must a structural engineer assess the roof before farming?", options: ["It is optional for new farms", "Saturated growing media can weigh 80-150 lbs/sq ft, far exceeding most roofs designed for 20-30 lbs/sq ft -- risking collapse and liability", "Structural engineers are required for gardening", "Roofs never need assessment"], answerIndex: 1 },
-          { question: "What is the lightest rooftop growing system option?", options: ["Soil raised beds", "Hydroponic NFT/DWC systems at 15-30 lbs/sq ft, yielding the highest produce per square foot", "Concrete planters", "Wooden raised beds with native soil"], answerIndex: 1 },
-          { question: "How much water can a 1,000 sq ft adjacent roof capture from one inch of rain?", options: ["60 gallons", "600 gallons -- at 0.6 gallons per sq ft per inch of rainfall", "6,000 gallons", "6 gallons"], answerIndex: 1 },
-          { question: "How do brick walls on rooftops benefit farming?", options: ["They block all wind", "They radiate stored heat that extends shoulder seasons by 2-3 weeks, enabling earlier spring and later fall production", "They provide free water", "They add nutrients to the soil"], answerIndex: 1 }
+          { question: "What is the lightest rooftop growing system option?", options: ["Wooden raised beds with native soil", "Soil raised beds", "Hydroponic NFT/DWC systems at 15-30 lbs/sq ft, yielding the highest produce per square foot", "Concrete planters"], answerIndex: 2 },
+          { question: "How much water can a 1,000 sq ft adjacent roof capture from one inch of rain?", options: ["6,000 gallons", "6 gallons", "60 gallons", "600 gallons -- at 0.6 gallons per sq ft per inch of rainfall"], answerIndex: 3 },
+          { question: "How do brick walls on rooftops benefit farming?", options: ["They radiate stored heat that extends shoulder seasons by 2-3 weeks, enabling earlier spring and later fall production", "They provide free water", "They add nutrients to the soil", "They block all wind"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -139,9 +139,9 @@ export const extraCourse73: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How does vacant lot greening affect neighborhood safety according to research?", options: ["No measurable effect", "University of Pennsylvania study found 29% reduction in gun violence within 500 feet of greened vacant lots", "It increases crime", "It only affects property values"], answerIndex: 1 },
-          { question: "Why is community ownership important in urban food justice farming?", options: ["It is cheaper", "Community-owned farms ensure the people who benefit control the resource, preventing external organizations from extracting value or contributing to gentrification", "It is required by law", "Ownership does not matter"], answerIndex: 1 },
-          { question: "What is the typical annual revenue from educational programming at an urban farm?", options: ["$1,000-5,000", "$39,000-154,000 from school partnerships, workforce training, summer camps, corporate events, and farm-to-table dinners combined", "$500,000+", "Educational programs do not generate revenue"], answerIndex: 1 },
-          { question: "Which grant program specifically funds urban food access projects?", options: ["Only private foundations", "USDA Community Food Projects (CFP) grants of $10,000-400,000 over 1-4 years, designed for production, distribution, education, and capacity building", "No grants exist for urban farming", "Only environmental grants"], answerIndex: 1 }
+          { question: "Why is community ownership important in urban food justice farming?", options: ["Ownership does not matter", "It is cheaper", "Community-owned farms ensure the people who benefit control the resource, preventing external organizations from extracting value or contributing to gentrification", "It is required by law"], answerIndex: 2 },
+          { question: "What is the typical annual revenue from educational programming at an urban farm?", options: ["$500,000+", "Educational programs do not generate revenue", "$1,000-5,000", "$39,000-154,000 from school partnerships, workforce training, summer camps, corporate events, and farm-to-table dinners combined"], answerIndex: 3 },
+          { question: "Which grant program specifically funds urban food access projects?", options: ["USDA Community Food Projects (CFP) grants of $10,000-400,000 over 1-4 years, designed for production, distribution, education, and capacity building", "No grants exist for urban farming", "Only environmental grants", "Only private foundations"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -181,8 +181,8 @@ export const extraCourse73: ExtraCourse = {
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the EPA residential soil screening level for lead?", options: ["50 ppm", "400 ppm -- above this, use raised beds with imported clean media or complete soil avoidance", "1,000 ppm", "5,000 ppm"], answerIndex: 1 },
           { question: "How does adding phosphate fertilizer help with lead-contaminated soil?", options: ["It removes lead from the soil", "Phosphate binds lead into insoluble lead phosphate, reducing bioavailability by 30-60% and making it less available for plant uptake", "It increases lead absorption", "Phosphate does not affect lead"], answerIndex: 1 },
-          { question: "What is the most practical remediation strategy for moderate urban soil contamination?", options: ["Ignore it", "Raised bed system with 12+ inches of imported clean growing media and barrier fabric between native and clean soil", "Plant more crops to absorb contaminants", "Add more fertilizer"], answerIndex: 1 },
-          { question: "How often should urban farm soils be retested for contamination?", options: ["Never", "Every 2-3 years, plus whenever adjacent properties undergo construction or demolition", "Every 10 years", "Only at initial setup"], answerIndex: 1 }
+          { question: "What is the most practical remediation strategy for moderate urban soil contamination?", options: ["Add more fertilizer", "Ignore it", "Raised bed system with 12+ inches of imported clean growing media and barrier fabric between native and clean soil", "Plant more crops to absorb contaminants"], answerIndex: 2 },
+          { question: "How often should urban farm soils be retested for contamination?", options: ["Every 10 years", "Only at initial setup", "Never", "Every 2-3 years, plus whenever adjacent properties undergo construction or demolition"], answerIndex: 3 }
         ], passPercent: 70 }
       ]
     },
@@ -222,9 +222,9 @@ export const extraCourse73: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What is the breakeven electricity price for profitable indoor leafy green production?", options: ["$0.05/kWh", "$0.18-0.22/kWh -- above this threshold, indoor production becomes unprofitable for leafy greens", "$0.50/kWh", "Electricity cost does not affect profitability"], answerIndex: 1 },
-          { question: "Which crop generates the highest revenue per square foot in indoor urban farming?", options: ["Tomatoes", "Microgreens at $100-300/sq ft/year with 7-14 day cycle and $20-50/lb pricing", "Potatoes", "Corn"], answerIndex: 1 },
+          { question: "Which crop generates the highest revenue per square foot in indoor urban farming?", options: ["Microgreens at $100-300/sq ft/year with 7-14 day cycle and $20-50/lb pricing", "Potatoes", "Corn", "Tomatoes"], answerIndex: 0 },
           { question: "How much can waste-heat from building HVAC systems reduce greenhouse heating costs?", options: ["Not at all", "Significantly -- waste heat can warm greenhouses in winter, reducing or eliminating heating costs and creating circular resource flows", "It makes buildings hotter", "HVAC waste heat is toxic to plants"], answerIndex: 1 },
-          { question: "Why are tomatoes and peppers generally not recommended for indoor vertical farms?", options: ["They cannot grow indoors", "Long growing cycle, high light requirements, and lower margin per sq ft compared to leafy greens and herbs that justify the higher production cost", "They require too much water", "Seeds are too expensive"], answerIndex: 1 }
+          { question: "Why are tomatoes and peppers generally not recommended for indoor vertical farms?", options: ["Seeds are too expensive", "They cannot grow indoors", "Long growing cycle, high light requirements, and lower margin per sq ft compared to leafy greens and herbs that justify the higher production cost", "They require too much water"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -262,10 +262,10 @@ export const extraCourse73: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What percentage of revenue does the largest US urban farming operation (Brooklyn Grange) derive from its single largest revenue stream?", options: ["80-90%", "No single stream exceeds 35% -- revenue is diversified across produce, events, education, apiary, and consulting", "100% from produce sales", "50% from one stream"], answerIndex: 1 },
-          { question: "What is the recommended first revenue stream for a new urban farm?", options: ["Grant writing", "Farmers market sales or restaurant direct sales for lowest barrier to entry and fastest cash flow", "Online courses", "Corporate consulting"], answerIndex: 1 },
+          { question: "What percentage of revenue does the largest US urban farming operation (Brooklyn Grange) derive from its single largest revenue stream?", options: ["100% from produce sales", "50% from one stream", "80-90%", "No single stream exceeds 35% -- revenue is diversified across produce, events, education, apiary, and consulting"], answerIndex: 3 },
+          { question: "What is the recommended first revenue stream for a new urban farm?", options: ["Farmers market sales or restaurant direct sales for lowest barrier to entry and fastest cash flow", "Online courses", "Corporate consulting", "Grant writing"], answerIndex: 0 },
           { question: "How much total annual revenue can a well-managed 1/10-acre rooftop farm generate through revenue stacking?", options: ["$10,000-20,000", "$100,000-238,000 through 9 diversified revenue streams", "$1 million+", "Revenue stacking does not work"], answerIndex: 1 },
-          { question: "What funding source is available specifically for urban food-justice nonprofit farms?", options: ["Only private donations", "USDA Community Food Projects grants ($10,000-400,000) plus local community foundation and corporate CSR grants", "No grants exist for food justice", "Government loans only"], answerIndex: 1 }
+          { question: "What funding source is available specifically for urban food-justice nonprofit farms?", options: ["Government loans only", "Only private donations", "USDA Community Food Projects grants ($10,000-400,000) plus local community foundation and corporate CSR grants", "No grants exist for food justice"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     }

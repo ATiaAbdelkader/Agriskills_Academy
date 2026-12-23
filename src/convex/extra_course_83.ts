@@ -58,10 +58,10 @@ export const extraCourse83: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Which hazard category causes most produce-related illness?", options: ["Physical", "Biological", "Chemical", "Radiological"], answerIndex: 1 },
+          { question: "Which hazard category causes most produce-related illness?", options: ["Biological", "Chemical", "Radiological", "Physical"], answerIndex: 0 },
           { question: "Why do commercial buyers demand GAP certification?", options: ["Tradition", "Audit certificates are required for market access and liability protection", "It lowers their taxes", "It improves flavor"], answerIndex: 1 },
           { question: "Under FSMA, what annual sales threshold triggers mandatory produce safety standards?", options: ["$1,000", "$10,000", "$25,000", "$100,000"], answerIndex: 2 },
-          { question: "Which produce category causes the most foodborne illness outbreaks?", options: ["Tomatoes", "Leafy greens (lettuce, spinach)", "Root vegetables", "Citrus"], answerIndex: 1 }
+          { question: "Which produce category causes the most foodborne illness outbreaks?", options: ["Citrus", "Tomatoes", "Leafy greens (lettuce, spinach)", "Root vegetables"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -101,10 +101,10 @@ export const extraCourse83: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Which water source carries the highest contamination risk?", options: ["Municipal supply", "Deep wells", "Surface water such as rivers and ponds", "Rainwater collected off clean roofs"], answerIndex: 2 },
-          { question: "What organism indicates fecal contamination in water tests?", options: ["Algae", "Generic E. coli", "Iron bacteria", "Amoebas"], answerIndex: 1 },
+          { question: "Which water source carries the highest contamination risk?", options: ["Rainwater collected off clean roofs", "Municipal supply", "Deep wells", "Surface water such as rivers and ponds"], answerIndex: 3 },
+          { question: "What organism indicates fecal contamination in water tests?", options: ["Generic E. coli", "Iron bacteria", "Amoebas", "Algae"], answerIndex: 0 },
           { question: "What is the FSMA maximum for generic E. coli in spray irrigation water?", options: ["12 CFU/100mL", "126 CFU/100mL", "1,260 CFU/100mL", "No limit exists"], answerIndex: 1 },
-          { question: "Why is UV water treatment effective?", options: ["It heats the water", "UV at 40 mJ/cm2 kills 99.9% of waterborne pathogens", "It adds chlorine", "It filters particles"], answerIndex: 1 }
+          { question: "Why is UV water treatment effective?", options: ["It filters particles", "It heats the water", "UV at 40 mJ/cm2 kills 99.9% of waterborne pathogens", "It adds chlorine"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -144,10 +144,10 @@ export const extraCourse83: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What is the correct sanitation order?", options: ["Sanitize first, always", "Remove debris, rinse, detergent, rinse, sanitize", "Rinse, sanitize, scrub later", "Just spray sanitizer"], answerIndex: 1 },
-          { question: "How should worker training be documented?", options: ["Verbally is fine", "Signed attendance records with topics, trainer, date, and language refreshed annually", "Only new hires need training", "Posters alone suffice"], answerIndex: 1 },
-          { question: "What color are food-safe wound bandages required to be?", options: ["White", "Clear", "Blue (for visibility in food)", "Any color is acceptable"], answerIndex: 2 },
-          { question: "Why must organic debris be removed before sanitizing?", options: ["It looks better", "Organic load neutralizes sanitizers, making them ineffective", "It smells bad", "Regulations only require visual cleanliness"], answerIndex: 1 }
+          { question: "What is the correct sanitation order?", options: ["Rinse, sanitize, scrub later", "Just spray sanitizer", "Sanitize first, always", "Remove debris, rinse, detergent, rinse, sanitize"], answerIndex: 3 },
+          { question: "How should worker training be documented?", options: ["Signed attendance records with topics, trainer, date, and language refreshed annually", "Only new hires need training", "Posters alone suffice", "Verbally is fine"], answerIndex: 0 },
+          { question: "What color are food-safe wound bandages required to be?", options: ["Clear", "Blue (for visibility in food)", "Any color is acceptable", "White"], answerIndex: 1 },
+          { question: "Why must organic debris be removed before sanitizing?", options: ["Regulations only require visual cleanliness", "It looks better", "Organic load neutralizes sanitizers, making them ineffective", "It smells bad"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -187,10 +187,10 @@ export const extraCourse83: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What does 'one step back, one step forward' mean?", options: ["A dance move", "Know your immediate supplier and immediate customer for each lot", "Record only sales", "Track only your own fields"], answerIndex: 1 },
-          { question: "How often should you run a mock recall?", options: ["Never", "Once or twice per year", "Every week", "Only after outbreaks"], answerIndex: 1 },
+          { question: "What does 'one step back, one step forward' mean?", options: ["Record only sales", "Track only your own fields", "A dance move", "Know your immediate supplier and immediate customer for each lot"], answerIndex: 3 },
+          { question: "How often should you run a mock recall?", options: ["Once or twice per year", "Every week", "Only after outbreaks", "Never"], answerIndex: 0 },
           { question: "What is the target time for completing a mock recall trace?", options: ["Under 1 hour", "Under 4 hours", "Under 24 hours", "There is no target"], answerIndex: 1 },
-          { question: "What information must a spray application record include?", options: ["Just the product name", "Product name, EPA number, rate, date, PHI, REI, and operator name", "Only the date", "Nothing - it is confidential"], answerIndex: 1 }
+          { question: "What information must a spray application record include?", options: ["Nothing - it is confidential", "Just the product name", "Product name, EPA number, rate, date, PHI, REI, and operator name", "Only the date"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -230,9 +230,9 @@ export const extraCourse83: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What must be done if animal feces are found in a produce field before harvest?", options: ["Harvest around it", "Exclude the affected area from harvest, mark the zone, and document", "Apply sanitizer to the feces and harvest anyway", "Nothing if it is small"], answerIndex: 1 },
-          { question: "What is the minimum recommended buffer from wooded edges for fresh produce?", options: ["1 meter", "5 meters", "30 meters", "100 meters"], answerIndex: 2 },
-          { question: "How long before harvest of raw-consumed crops must manure application cease under FSMA?", options: ["30 days", "90 days", "9 months (for crops in contact with soil)", "There is no restriction"], answerIndex: 2 },
+          { question: "What must be done if animal feces are found in a produce field before harvest?", options: ["Apply sanitizer to the feces and harvest anyway", "Nothing if it is small", "Harvest around it", "Exclude the affected area from harvest, mark the zone, and document"], answerIndex: 3 },
+          { question: "What is the minimum recommended buffer from wooded edges for fresh produce?", options: ["100 meters", "30 meters", "5 meters", "1 meter"], answerIndex: 1 },
+          { question: "How long before harvest of raw-consumed crops must manure application cease under FSMA?", options: ["9 months (for crops in contact with soil)", "There is no restriction", "30 days", "90 days"], answerIndex: 0 },
           { question: "Why should scare devices be rotated weekly?", options: ["They break easily", "Animals habituate to the same deterrent, reducing effectiveness", "It looks more professional", "To save battery"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
@@ -273,9 +273,9 @@ export const extraCourse83: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What is the most common cause of failed audits?", options: ["Exotic pathogens", "Mundane documentation gaps like missing signatures and expired tests", "New regulations", "Bad luck"], answerIndex: 1 },
-          { question: "What signals genuine food safety culture?", options: ["Framed certificates on the wall", "Workers reporting problems without fear of blame", "Expensive equipment", "Long manuals nobody reads"], answerIndex: 1 },
-          { question: "Why must one person own food safety documentation rather than sharing responsibility?", options: ["It is a legal requirement", "Shared responsibility reliably becomes no responsibility", "It reduces training costs", "Auditors prefer one name"], answerIndex: 1 },
+          { question: "What is the most common cause of failed audits?", options: ["Bad luck", "Exotic pathogens", "Mundane documentation gaps like missing signatures and expired tests", "New regulations"], answerIndex: 2 },
+          { question: "What signals genuine food safety culture?", options: ["Expensive equipment", "Long manuals nobody reads", "Framed certificates on the wall", "Workers reporting problems without fear of blame"], answerIndex: 3 },
+          { question: "Why must one person own food safety documentation rather than sharing responsibility?", options: ["Shared responsibility reliably becomes no responsibility", "It reduces training costs", "Auditors prefer one name", "It is a legal requirement"], answerIndex: 0 },
           { question: "What is the correct order of the continuous improvement cycle?", options: ["Act-Check-Do-Plan", "Plan-Do-Check-Act", "Do-Plan-Act-Check", "Check-Act-Plan-Do"], answerIndex: 1 }
         ], passPercent: 70 }
       ]

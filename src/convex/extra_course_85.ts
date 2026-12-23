@@ -58,10 +58,10 @@ export const extraCourse85: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What question can good records answer?", options: ["Nothing useful", "Which enterprise makes money and which subsidizes others", "Tomorrow's weather", "Competitor prices"], answerIndex: 1 },
-          { question: "What matters most in a record system?", options: ["Expensive software", "Consistency - maintained habitually at the simplest workable level", "Cloud storage", "Accountant approval"], answerIndex: 1 },
+          { question: "What question can good records answer?", options: ["Competitor prices", "Nothing useful", "Which enterprise makes money and which subsidizes others", "Tomorrow's weather"], answerIndex: 2 },
+          { question: "What matters most in a record system?", options: ["Cloud storage", "Accountant approval", "Expensive software", "Consistency - maintained habitually at the simplest workable level"], answerIndex: 3 },
           { question: "At what revenue level should a farm move from spreadsheets to dedicated farm software?", options: ["Any revenue", "Under $10K", "Above $200K", "Only at $10M+"], answerIndex: 2 },
-          { question: "Why do most farm record systems fail?", options: ["Too much data", "They are designed for auditors instead of the farmer's daily decisions", "Software is too expensive", "Farms do not generate enough data"], answerIndex: 1 }
+          { question: "Why do most farm record systems fail?", options: ["They are designed for auditors instead of the farmer's daily decisions", "Software is too expensive", "Farms do not generate enough data", "Too much data"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -103,9 +103,9 @@ export const extraCourse85: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What does cost of production tell you?", options: ["Tax owed", "Whether price covers cost per unit sold, determining profitability", "Soil fertility", "Employee satisfaction"], answerIndex: 1 },
-          { question: "When must an enterprise stop immediately?", options: ["When it covers variable but not fixed costs", "When it covers neither variable nor fixed costs", "When competitors complain", "Never"], answerIndex: 1 },
-          { question: "What is the contribution margin?", options: ["Total profit", "Revenue minus direct (variable) costs, showing what is available to cover fixed costs", "Gross revenue", "Tax deduction"], answerIndex: 1 },
-          { question: "If break-even volume is 3,975 kg and you produce 8,000 kg, what is your margin of safety?", options: ["3,975 kg", "4,025 kg (8,000 minus 3,975)", "8,000 kg", "Zero"], answerIndex: 1 }
+          { question: "When must an enterprise stop immediately?", options: ["Never", "When it covers variable but not fixed costs", "When it covers neither variable nor fixed costs", "When competitors complain"], answerIndex: 2 },
+          { question: "What is the contribution margin?", options: ["Gross revenue", "Tax deduction", "Total profit", "Revenue minus direct (variable) costs, showing what is available to cover fixed costs"], answerIndex: 3 },
+          { question: "If break-even volume is 3,975 kg and you produce 8,000 kg, what is your margin of safety?", options: ["4,025 kg (8,000 minus 3,975)", "8,000 kg", "Zero", "3,975 kg"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -147,9 +147,9 @@ export const extraCourse85: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Why do profitable farms still face cash crises?", options: ["Banks hide money", "Income concentrates at harvest while expenses run year-round", "Customers pay too fast", "They do not happen"], answerIndex: 1 },
-          { question: "Is depreciation a cash outflow?", options: ["Yes, paid monthly", "No - it is a real cost but not a cash movement", "It is revenue", "Only for livestock"], answerIndex: 1 },
-          { question: "How many months of fixed costs should be held as working capital reserve?", options: ["1 month", "3-6 months", "12 months", "No reserve needed"], answerIndex: 1 },
-          { question: "What is the main benefit of pre-selling through a CSA?", options: ["Higher prices only", "Collecting cash before production costs are incurred, smoothing cash flow", "Less paperwork", "Government tax break"], answerIndex: 1 }
+          { question: "Is depreciation a cash outflow?", options: ["Only for livestock", "Yes, paid monthly", "No - it is a real cost but not a cash movement", "It is revenue"], answerIndex: 2 },
+          { question: "How many months of fixed costs should be held as working capital reserve?", options: ["12 months", "No reserve needed", "1 month", "3-6 months"], answerIndex: 3 },
+          { question: "What is the main benefit of pre-selling through a CSA?", options: ["Collecting cash before production costs are incurred, smoothing cash flow", "Less paperwork", "Government tax break", "Higher prices only"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -190,9 +190,9 @@ export const extraCourse85: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Within how long should transactions be recorded?", options: ["End of year", "Within 48 hours while memory is fresh", "Only during tax season", "Whenever remembered"], answerIndex: 1 },
-          { question: "What destroys more records than bad software?", options: ["Printers", "Annual tool-hopping migrations that lose historical data", "Spreadsheets", "Bank fees"], answerIndex: 1 },
-          { question: "What is the minimum backup strategy every farm should follow?", options: ["Nothing - digital is safe", "Cloud sync + quarterly export to physical drive + off-site document copies", "USB stick in the barn", "Print everything"], answerIndex: 1 },
-          { question: "How long should you commit to a software platform before switching?", options: ["1 month", "At least 3 years to build meaningful historical data", "6 months", "Switch whenever a new tool appears"], answerIndex: 1 }
+          { question: "What destroys more records than bad software?", options: ["Bank fees", "Printers", "Annual tool-hopping migrations that lose historical data", "Spreadsheets"], answerIndex: 2 },
+          { question: "What is the minimum backup strategy every farm should follow?", options: ["USB stick in the barn", "Print everything", "Nothing - digital is safe", "Cloud sync + quarterly export to physical drive + off-site document copies"], answerIndex: 3 },
+          { question: "How long should you commit to a software platform before switching?", options: ["At least 3 years to build meaningful historical data", "6 months", "Switch whenever a new tool appears", "1 month"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -234,9 +234,9 @@ export const extraCourse85: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "How often should you meet your accountant with organized books?", options: ["Never", "Twice yearly - once for planning, once for tax filing", "Weekly", "Only when audited"], answerIndex: 1 },
-          { question: "When do records truly pay off?", options: ["When stored beautifully forever", "When they change management decisions and improve profitability", "At audit only", "When impressing visitors"], answerIndex: 1 },
-          { question: "What does a debt-to-asset ratio above 50% indicate?", options: ["Excellent performance", "High financial risk - more than half of assets are financed by debt", "Low tax liability", "Strong cash flow"], answerIndex: 1 },
-          { question: "What is income averaging and when is it most valuable?", options: ["Spreading expenses evenly", "Averaging income over 3 prior years to reduce taxes in spike-income years", "Averaging crop yields", "Splitting income between family members"], answerIndex: 1 }
+          { question: "When do records truly pay off?", options: ["When impressing visitors", "When stored beautifully forever", "When they change management decisions and improve profitability", "At audit only"], answerIndex: 2 },
+          { question: "What does a debt-to-asset ratio above 50% indicate?", options: ["Low tax liability", "Strong cash flow", "Excellent performance", "High financial risk - more than half of assets are financed by debt"], answerIndex: 3 },
+          { question: "What is income averaging and when is it most valuable?", options: ["Averaging income over 3 prior years to reduce taxes in spike-income years", "Averaging crop yields", "Splitting income between family members", "Spreading expenses evenly"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -278,9 +278,9 @@ export const extraCourse85: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "What does benchmarking add beyond tracking your own history?", options: ["Nothing", "External comparison that reveals gaps your own trend hides", "Tax deductions", "More paperwork"], answerIndex: 1 },
-          { question: "Which gap should you prioritize?", options: ["The easiest to measure", "The largest realistic gap by value times feasibility", "The one the neighbor mentions", "All gaps equally"], answerIndex: 1 },
-          { question: "Why use 3-5 year averages when benchmarking?", options: ["Averages are easier", "One bad weather year distorts a single-year comparison", "Labs require it", "To hide problems"], answerIndex: 1 },
-          { question: "What should a written improvement roadmap contain per gap?", options: ["Just a goal", "Current number, benchmark target, practices, expected gain, and a review date", "A chart", "Only the cost"], answerIndex: 1 }
+          { question: "Which gap should you prioritize?", options: ["All gaps equally", "The easiest to measure", "The largest realistic gap by value times feasibility", "The one the neighbor mentions"], answerIndex: 2 },
+          { question: "Why use 3-5 year averages when benchmarking?", options: ["Labs require it", "To hide problems", "Averages are easier", "One bad weather year distorts a single-year comparison"], answerIndex: 3 },
+          { question: "What should a written improvement roadmap contain per gap?", options: ["Current number, benchmark target, practices, expected gain, and a review date", "A chart", "Only the cost", "Just a goal"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     }

@@ -121,22 +121,22 @@ export const extraCourse37: ExtraCourse = {
             {
               question: "According to the Cobweb Model, what happens after a year of high crop prices?",
               options: [
+                "Nothing changes",
                 "Farmers plant more, causing oversupply and price drops the following year",
                 "Farmers plant less because costs are high",
                 "Prices stay high permanently",
-                "Nothing changes",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
             {
               question: "What is the approximate price elasticity of demand for food?",
               options: [
-                "0.2-0.4 (highly inelastic)",
-                "2.0-4.0 (highly elastic)",
                 "1.0 (unit elastic)",
                 "10.0 (perfectly elastic)",
+                "0.2-0.4 (highly inelastic)",
+                "2.0-4.0 (highly elastic)",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
           ],
         },
@@ -220,12 +220,12 @@ export const extraCourse37: ExtraCourse = {
             {
               question: "What is a futures contract in agriculture?",
               options: [
-                "An agreement to buy/sell a commodity at a set price on a future date",
                 "A promise to grow crops in the future",
                 "A loan for farming equipment",
                 "An insurance policy for crops",
+                "An agreement to buy/sell a commodity at a set price on a future date",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
             {
               question: "Why do many farmers use options instead of futures for hedging?",
@@ -240,22 +240,22 @@ export const extraCourse37: ExtraCourse = {
             {
               question: "What does a 'strong basis' ($-0.05) indicate?",
               options: [
+                "The farmer should store grain",
                 "Good local demand — the local price is close to the futures price",
                 "Oversupply in the local market",
                 "Futures prices are falling",
-                "The farmer should store grain",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
             {
               question: "How many bushels are in one CBOT corn futures contract?",
               options: [
-                "5,000 bushels",
-                "1,000 bushels",
                 "50,000 bushels",
                 "100 bushels",
+                "5,000 bushels",
+                "1,000 bushels",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
           ],
         },
@@ -335,12 +335,12 @@ export const extraCourse37: ExtraCourse = {
             {
               question: "If total costs are $8,000/acre and expected yield is 200 bushels/acre, what is the break-even price?",
               options: [
-                "$40/bushel",
                 "$25/bushel",
                 "$30/bushel",
                 "$50/bushel",
+                "$40/bushel",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
             {
               question: "Why is cash flow management critical for farms?",
@@ -355,22 +355,22 @@ export const extraCourse37: ExtraCourse = {
             {
               question: "What does a current ratio below 1.2 signal?",
               options: [
+                "Your yields are too low",
                 "Financial danger — you may not be able to pay short-term obligations",
                 "The farm is highly profitable",
                 "You should invest in more equipment",
-                "Your yields are too low",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
             {
               question: "What correlates most strongly with farm profitability?",
               options: [
-                "Cost control and low per-unit costs",
-                "Having the highest yields in the region",
                 "Growing the most expensive crops",
                 "Buying the newest equipment",
+                "Cost control and low per-unit costs",
+                "Having the highest yields in the region",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
           ],
         },
@@ -451,12 +451,12 @@ export const extraCourse37: ExtraCourse = {
             {
               question: "What percentage of the retail food price do farmers typically receive?",
               options: [
-                "15-30%",
                 "50-70%",
                 "30-50%",
                 "5-10%",
+                "15-30%",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
             {
               question: "Which value addition tier captures the most value per unit?",
@@ -471,22 +471,22 @@ export const extraCourse37: ExtraCourse = {
             {
               question: "What is the main financial advantage of a CSA model?",
               options: [
+                "No food safety requirements",
                 "Upfront payment before the season provides critical cash flow for planting",
                 "Lower production costs",
                 "Less marketing effort",
-                "No food safety requirements",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
             {
               question: "Which direct marketing channel typically captures the highest percentage of retail value?",
               options: [
-                "CSA or on-farm retail (80-100%)",
-                "Wholesale to grocery stores (25-40%)",
                 "Commodity elevator (15-25%)",
                 "Wholesale to restaurants (40-60%)",
+                "CSA or on-farm retail (80-100%)",
+                "Wholesale to grocery stores (25-40%)",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
           ],
         },
@@ -571,12 +571,12 @@ export const extraCourse37: ExtraCourse = {
             {
               question: "What percentage of the US Farm Bill goes to nutrition programs (SNAP)?",
               options: [
-                "76%",
                 "9%",
                 "8%",
                 "50%",
+                "76%",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
             {
               question: "What does crop insurance revenue protection cover?",
@@ -601,12 +601,12 @@ export const extraCourse37: ExtraCourse = {
             {
               question: "Why should government subsidies not be the foundation of a farm business plan?",
               options: [
+                "The government never changes agricultural policy",
                 "Policies change, markets shift, and subsidies can be restructured or eliminated",
                 "Subsidies are illegal for most farmers",
                 "Subsidies are too small to matter",
-                "The government never changes agricultural policy",
               ],
-              answerIndex: 0,
+              answerIndex: 1,
             },
           ],
         },
@@ -677,42 +677,42 @@ export const extraCourse37: ExtraCourse = {
             {
               question: "What is basis?",
               options: [
-                "The difference between local cash price and futures price",
-                "The cost of growing a crop",
                 "The government support price",
                 "The premium paid for organic grain",
+                "The difference between local cash price and futures price",
+                "The cost of growing a crop",
               ],
-              answerIndex: 0,
+              answerIndex: 2,
             },
             {
               question: "A put option protects a farmer by:",
               options: [
-                "Guaranteeing the highest price of the season",
-                "Setting a price floor while leaving upside open",
                 "Eliminating the need to deliver the crop",
                 "Removing all production risk",
+                "Guaranteeing the highest price of the season",
+                "Setting a price floor while leaving upside open",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Why would a farmer sell in tranches rather than all at once?",
               options: [
-                "It is required by the exchange",
                 "It averages the price across the season and avoids selling everything at one low point",
                 "It reduces storage costs automatically",
                 "It guarantees the highest possible price",
+                "It is required by the exchange",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "If futures are $4.50 and your basis is -$0.30, your expected local price is:",
               options: [
-                "$4.80",
-                "$4.50",
-                "$4.20",
                 "$3.90",
+                "$4.20",
+                "$4.50",
+                "$4.80",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
           ],
         },

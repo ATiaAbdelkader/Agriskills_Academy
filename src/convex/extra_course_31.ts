@@ -96,22 +96,22 @@ export const extraCourse31: ExtraCourse = {
             {
               question: "Why is class imbalance a problem specific to agricultural ML datasets?",
               options: [
-                "All crops have equal training data",
-                "Staple crops (rice, wheat) have 10-50× more data than niche crops (saffron, quinoa), biasing predictions toward majority classes",
                 "Class imbalance only affects neural networks",
                 "It makes the model smaller",
+                "All crops have equal training data",
+                "Staple crops (rice, wheat) have 10-50× more data than niche crops (saffron, quinoa), biasing predictions toward majority classes",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What makes crop recommendation harder than typical image or text classification?",
               options: [
-                "It uses fewer features",
                 "The same input can produce different optimal outputs depending on season, climate trends, and farmer context",
                 "It requires less training data",
                 "It has fewer classes",
+                "It uses fewer features",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What confidence threshold triggers a warning and expert consultation recommendation?",
@@ -206,22 +206,22 @@ export const extraCourse31: ExtraCourse = {
             {
               question: "Why must interaction features (like N×P) be recomputed after input jitter augmentation?",
               options: [
+                "To increase the total feature count",
                 "To save computation time",
                 "If only raw features get noise but interactions don't, the model receives physically inconsistent inputs",
                 "Because the original values are deleted",
-                "To increase the total feature count",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Why is the temperature×moisture interaction feature agronomically meaningful?",
               options: [
-                "It measures soil compaction",
-                "It acts as a heat stress index — high temperature with low moisture creates drought stress, high temperature with high moisture creates disease risk",
                 "It measures soil pH",
                 "It tracks GPS coordinates",
+                "It measures soil compaction",
+                "It acts as a heat stress index — high temperature with low moisture creates drought stress, high temperature with high moisture creates disease risk",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Why should soil type use one-hot encoding while drainage class uses label encoding?",
@@ -236,12 +236,12 @@ export const extraCourse31: ExtraCourse = {
             {
               question: "What does a low moisture-rain ratio indicate about a field?",
               options: [
-                "The field floods easily",
                 "The soil drains rapidly — water runs off rather than being retained",
                 "The field has high organic matter",
                 "The field is ideal for rice",
+                "The field floods easily",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
           ],
         },
@@ -330,32 +330,32 @@ export const extraCourse31: ExtraCourse = {
             {
               question: "What happens if a model's training-validation accuracy gap exceeds 6%?",
               options: [
+                "The model is recalibrated",
                 "The model is deployed anyway",
                 "The model is rejected regardless of its apparent accuracy — it has overfit",
                 "More training data is automatically added",
-                "The model is recalibrated",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Why is model calibration essential for farmer-facing recommendations?",
               options: [
-                "Farmers prefer high numbers",
-                "Without calibration, '80% confident' predictions may only be correct 60% of the time — overconfidence costs farmers entire seasons",
                 "Calibration makes the model faster",
                 "Calibration is only needed for neural networks",
+                "Farmers prefer high numbers",
+                "Without calibration, '80% confident' predictions may only be correct 60% of the time — overconfidence costs farmers entire seasons",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What is Expected Calibration Error (ECE) and what threshold should it meet?",
               options: [
-                "ECE measures training speed — should be <1 second",
                 "ECE measures the gap between predicted probabilities and actual frequencies — should be <0.05",
                 "ECE counts the number of features — should be <10",
                 "ECE measures model file size — should be <1 MB",
+                "ECE measures training speed — should be <1 second",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
           ],
         },
@@ -444,32 +444,32 @@ export const extraCourse31: ExtraCourse = {
             {
               question: "Why must meta-learner training use out-of-fold predictions rather than in-sample predictions?",
               options: [
+                "It produces higher accuracy on paper",
                 "Out-of-fold is faster",
                 "In-sample predictions would cause data leakage — the meta-learner would memorize base model outputs rather than learning generalizable patterns",
                 "Out-of-fold requires less memory",
-                "It produces higher accuracy on paper",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What is the practical benefit of hierarchical classification for a farmer?",
               options: [
-                "It trains faster",
-                "It produces interpretable reasoning: 'Your conditions suggest legumes → specifically groundnut' instead of just 'groundnut'",
                 "It uses fewer features",
                 "It eliminates the need for soil testing",
+                "It trains faster",
+                "It produces interpretable reasoning: 'Your conditions suggest legumes → specifically groundnut' instead of just 'groundnut'",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What minimum improvement threshold must stacking meet to be adopted over a single model?",
               options: [
-                "0.1% improvement",
-                "0.5% macro-F1 improvement",
-                "5% accuracy improvement",
                 "10% F1 improvement",
+                "5% accuracy improvement",
+                "0.5% macro-F1 improvement",
+                "0.1% improvement",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -544,12 +544,12 @@ export const extraCourse31: ExtraCourse = {
             {
               question: "Why is Mahalanobis distance preferred over Euclidean distance for agricultural OOD detection?",
               options: [
-                "It is faster to compute",
                 "Mahalanobis accounts for correlations between features — N and P are correlated in real soil, so distance must reflect this",
                 "Euclidean distance cannot handle negative values",
                 "Mahalanobis is always larger than Euclidean",
+                "It is faster to compute",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What does high ensemble disagreement (variance across Random Forest trees) indicate?",
@@ -564,22 +564,22 @@ export const extraCourse31: ExtraCourse = {
             {
               question: "Why is conformal prediction's distribution-free coverage guarantee particularly valuable for agriculture?",
               options: [
+                "It works only for crop recommendation",
                 "It makes training faster",
                 "Future climate conditions may differ from historical patterns — conformal prediction still provides valid uncertainty estimates",
                 "It eliminates the need for training data",
-                "It works only for crop recommendation",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "If a conformal prediction set contains {Rice, Wheat, Maize, Groundnut, Cotton}, what should the farmer do?",
               options: [
-                "Plant the first crop in the list",
-                "Consult an agronomist — the large set indicates high model uncertainty",
                 "Ignore the recommendation",
                 "Plant all five crops simultaneously",
+                "Plant the first crop in the list",
+                "Consult an agronomist — the large set indicates high model uncertainty",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -658,12 +658,12 @@ export const extraCourse31: ExtraCourse = {
             {
               question: "Why must new models pass both anti-overfitting gates AND show ≥0.3% improvement before replacing the production model?",
               options: [
-                "To make training faster",
                 "The champion-challenger approach prevents accidental accuracy regression while allowing genuine improvements",
                 "It reduces deployment costs",
                 "The 0.3% threshold is arbitrary",
+                "To make training faster",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What should happen if the crop recommendation API times out during a farmer's request?",
@@ -678,22 +678,22 @@ export const extraCourse31: ExtraCourse = {
             {
               question: "Why is prediction distribution monitoring important for deployed models?",
               options: [
+                "It saves storage space",
                 "It improves model accuracy",
                 "Models degrade silently — if 80% of recommendations suddenly become one crop, something is wrong (sensor drift, data shift)",
                 "It reduces latency",
-                "It saves storage space",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What is the correct sequence for the inference pipeline?",
               options: [
-                "Inference → Validation → Feature Engineering → Output",
-                "Input Validation → Feature Engineering → Model Ensemble → Calibrated Probabilities → OOD Check → Confidence Gating → Response",
                 "Feature Engineering → Input Validation → Output → Monitoring",
                 "Model Ensemble → Input Validation → Feature Engineering → Output",
+                "Inference → Validation → Feature Engineering → Output",
+                "Input Validation → Feature Engineering → Model Ensemble → Calibrated Probabilities → OOD Check → Confidence Gating → Response",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },

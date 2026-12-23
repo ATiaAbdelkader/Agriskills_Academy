@@ -102,22 +102,22 @@ export const extraCourse23: ExtraCourse = {
             {
               question: "What is the primary difference between an open-pollinated variety and an F1 hybrid?",
               options: [
-                "OP varieties are organic; hybrids are conventional",
                 "OP varieties breed true from seed; F1 hybrids do not",
                 "Hybrids are always larger than OP varieties",
                 "There is no practical difference",
+                "OP varieties are organic; hybrids are conventional",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "A farmer saves seed from an F1 hybrid tomato. What should they expect?",
               options: [
-                "Identical fruit to the parent plant",
                 "Improved yield from natural selection",
                 "Unpredictable offspring that may not resemble the parent",
                 "Sterile plants that produce no fruit",
+                "Identical fruit to the parent plant",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
               question: "Why might a market farmer choose heirloom varieties despite lower yields?",
@@ -132,12 +132,12 @@ export const extraCourse23: ExtraCourse = {
             {
               question: "What does 'days to harvest' on a seed packet indicate?",
               options: [
-                "Total days from seed purchase to market",
-                "Days from transplant (or direct sow) to first harvestable product",
                 "Days the crop can remain in the field after maturity",
                 "Number of days between successive harvests",
+                "Total days from seed purchase to market",
+                "Days from transplant (or direct sow) to first harvestable product",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -213,12 +213,12 @@ export const extraCourse23: ExtraCourse = {
             {
               question: "How many USDA hardiness zones are there, and what does each span?",
               options: [
-                "10 zones, each spanning 15°F",
                 "13 zones, each spanning 10°F",
                 "8 zones, each spanning 20°F",
                 "20 zones, each spanning 5°F",
+                "10 zones, each spanning 15°F",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "A farm has a 140-day growing season. Which strategy is most critical?",
@@ -324,22 +324,22 @@ export const extraCourse23: ExtraCourse = {
             {
               question: "In the Three Sisters system, what role does the bean plant play?",
               options: [
-                "Provides shade for the corn",
-                "Fixes nitrogen in the soil for the corn",
                 "Repels pests from the squash",
                 "Acts as a trellis for the squash",
+                "Provides shade for the corn",
+                "Fixes nitrogen in the soil for the corn",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Why should you avoid planting beans near onions or garlic?",
               options: [
-                "Onions attract the same pests as beans",
                 "Alliums inhibit the Rhizobium bacteria that fix nitrogen in bean roots",
                 "Beans and onions compete for the same micronutrients",
                 "Onions grow too tall and shade out beans",
+                "Onions attract the same pests as beans",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "How does trap cropping protect a main crop?",
@@ -354,12 +354,12 @@ export const extraCourse23: ExtraCourse = {
             {
               question: "What is allelopathy in the context of companion planting?",
               options: [
+                "Beneficial insects moving between companion plants",
                 "Plants sharing water through connected root systems",
                 "One plant releasing chemicals that inhibit the growth of nearby plants",
                 "Plants growing taller to compete for sunlight",
-                "Beneficial insects moving between companion plants",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -435,22 +435,22 @@ export const extraCourse23: ExtraCourse = {
             {
               question: "Why is soil pH so important for crop production?",
               options: [
-                "It determines soil temperature",
-                "It controls the chemical availability of nutrients to plant roots",
                 "It prevents all soil-borne diseases",
                 "It determines soil texture and drainage",
+                "It determines soil temperature",
+                "It controls the chemical availability of nutrients to plant roots",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "A tomato plant shows yellowing of its oldest lower leaves while new growth is green. What is most likely deficient?",
               options: [
-                "Iron — affects new leaves first",
                 "Nitrogen — mobile nutrient moves from old leaves to new growth",
                 "Calcium — causes blossom-end rot",
                 "Phosphorus — causes purple leaf tinting",
+                "Iron — affects new leaves first",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What is Liebig's Law of the Minimum?",
@@ -542,32 +542,32 @@ export const extraCourse23: ExtraCourse = {
             {
               question: "Why do determinate tomatoes perform better in containers than indeterminate varieties?",
               options: [
-                "Determinate tomatoes taste better",
-                "Determinate varieties have compact growth and set fruit all at once, matching container constraints",
                 "Indeterminate tomatoes cannot survive in containers at all",
                 "Determinate tomatoes require no water",
+                "Determinate tomatoes taste better",
+                "Determinate varieties have compact growth and set fruit all at once, matching container constraints",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "A grower plants a tomato in a 5-gallon bucket and gets 6 lb of fruit. What would most likely increase yield?",
               options: [
-                "Moving the container to full shade",
                 "Switching to a 15-gallon fabric pot with the same variety",
                 "Reducing watering frequency",
                 "Adding more perlite to the soil mix",
+                "Moving the container to full shade",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What is the primary function of perlite in container soil mix?",
               options: [
-                "Adds nitrogen to feed the plant",
                 "Retains moisture for longer periods",
                 "Provides drainage and aeration to prevent root rot",
                 "Lowers soil pH for acid-loving plants",
+                "Adds nitrogen to feed the plant",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
               question: "Why should container surfaces be mulched?",
@@ -653,22 +653,22 @@ export const extraCourse23: ExtraCourse = {
             {
               question: "Why must cold frames be vented on sunny days?",
               options: [
-                "To let rain in for natural watering",
-                "Air temperatures can exceed 100°F and kill transplants inside an unventilated frame",
                 "To prevent beneficial insects from being trapped",
                 "To equalize pressure with the outside atmosphere",
+                "To let rain in for natural watering",
+                "Air temperatures can exceed 100°F and kill transplants inside an unventilated frame",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Which season extension method provides the most frost protection at the lowest cost per bed?",
               options: [
-                "Lightweight floating row cover",
-                "Hotbed with fresh manure",
                 "Low tunnel with plastic over hoops",
                 "Cold frame with glass lid",
+                "Lightweight floating row cover",
+                "Hotbed with fresh manure",
               ],
-              answerIndex: 2,
+              answerIndex: 0,
             },
             {
               question: "What is a 'frost pocket' and why does it matter for crop placement?",
@@ -683,12 +683,12 @@ export const extraCourse23: ExtraCourse = {
             {
               question: "What is the purpose of the hardening-off process for transplants?",
               options: [
+                "To compact the potting mix so the plant is more stable",
                 "To harden the soil around the roots",
                 "To gradually acclimate indoor-grown seedlings to outdoor conditions (wind, UV, temperature swings) over 1-2 weeks",
                 "To apply a protective chemical coating to the leaves",
-                "To compact the potting mix so the plant is more stable",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },

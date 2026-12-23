@@ -57,9 +57,9 @@ export const extraCourse62: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What is the primary driver of agricultural robotics adoption?", options: ["Farmer preference for technology", "Global labor shortages, rising costs, and the need to produce 60% more food by 2050", "Government mandates requiring automation", "Decreasing robot prices alone"], answerIndex: 1 },
-          { question: "What does RTK GPS provide for autonomous farm vehicles?", options: ["1-meter accuracy for field mapping", "Centimeter-level (±2cm) positioning accuracy for precision operations", "1-kilometer accuracy for regional navigation", "Weather data integration"], answerIndex: 1 },
-          { question: "What is Robotics-as-a-Service (RaaS) and why does it matter for adoption?", options: ["Selling robot spare parts online", "Charging $15-25/acre instead of $150K-$500K purchase, lowering barriers for small-medium farms", "A cloud-based robot monitoring service", "A robot rental marketplace for consumers"], answerIndex: 1 },
+          { question: "What is the primary driver of agricultural robotics adoption?", options: ["Decreasing robot prices alone", "Farmer preference for technology", "Global labor shortages, rising costs, and the need to produce 60% more food by 2050", "Government mandates requiring automation"], answerIndex: 2 },
+          { question: "What does RTK GPS provide for autonomous farm vehicles?", options: ["1-kilometer accuracy for regional navigation", "Weather data integration", "1-meter accuracy for field mapping", "Centimeter-level (±2cm) positioning accuracy for precision operations"], answerIndex: 3 },
+          { question: "What is Robotics-as-a-Service (RaaS) and why does it matter for adoption?", options: ["Charging $15-25/acre instead of $150K-$500K purchase, lowering barriers for small-medium farms", "A cloud-based robot monitoring service", "A robot rental marketplace for consumers", "Selling robot spare parts online"], answerIndex: 0 },
           { question: "What is the recommended adoption progression for agricultural robotics?", options: ["Buy the most expensive robot first", "GPS auto-steer → section control → supervised autonomy → full autonomy", "Deploy swarm robots immediately", "Skip directly to autonomous harvesting"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
@@ -99,10 +99,10 @@ export const extraCourse62: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What does SLAM stand for in robot navigation?", options: ["Sensor-Laser Array Mapping", "Simultaneous Localization and Mapping—building maps while navigating unknown areas", "System-Level Area Monitoring", "Standard Land Assessment Method"], answerIndex: 1 },
-          { question: "Why must RTK-GPS be supplemented with UWB beacons or LiDAR SLAM in orchard environments?", options: ["RTK-GPS is too expensive for orchards", "Dense tree canopy blocks GPS signals, making RTK-GPS unreliable under canopy", "UWB is more accurate than RTK-GPS everywhere", "LiDAR cannot work outdoors"], answerIndex: 1 },
+          { question: "What does SLAM stand for in robot navigation?", options: ["Standard Land Assessment Method", "Sensor-Laser Array Mapping", "Simultaneous Localization and Mapping—building maps while navigating unknown areas", "System-Level Area Monitoring"], answerIndex: 2 },
+          { question: "Why must RTK-GPS be supplemented with UWB beacons or LiDAR SLAM in orchard environments?", options: ["UWB is more accurate than RTK-GPS everywhere", "LiDAR cannot work outdoors", "RTK-GPS is too expensive for orchards", "Dense tree canopy blocks GPS signals, making RTK-GPS unreliable under canopy"], answerIndex: 3 },
           { question: "What is the typical coverage efficiency of boustrophedon path planning in rectangular fields?", options: ["70-75%", "80-85%", "92-96%", "99-100%"], answerIndex: 2 },
-          { question: "What safety requirement must autonomous farm robots meet when detecting a human in their path?", options: ["Continue at reduced speed", "Stop within 2 meters of the detected human", "Sound an alarm and continue", "Remote to operator for decision"], answerIndex: 1 }
+          { question: "What safety requirement must autonomous farm robots meet when detecting a human in their path?", options: ["Stop within 2 meters of the detected human", "Sound an alarm and continue", "Remote to operator for decision", "Continue at reduced speed"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -142,9 +142,9 @@ export const extraCourse62: ExtraCourse = {
         },
         { type: "quiz", title: "Module Quiz", questions: [
           { question: "Which gripper technology is best for delicate berries like strawberries?", options: ["Mechanical steel gripper with force feedback", "Soft pneumatic silicone gripper applying 2-10N force that conforms to fruit shape", "High-speed vacuum gripper", "Rotating blade cutter"], answerIndex: 1 },
-          { question: "How does a multi-modal ripeness detection system determine when fruit is ready to harvest?", options: ["By weight alone", "Combining RGB color analysis, NIR sugar content estimation, and 3D size measurement achieving 93-98% accuracy", "By temperature measurement", "By fragrance sensors"], answerIndex: 1 },
-          { question: "Why do harvesting robots make economic sense even when they are individually slower than human pickers?", options: ["Robots are always faster", "Robots work 16-20 hours/day vs 6-8 for humans, and pick fruit that would otherwise go unharvested due to labor shortages", "Robots have higher quality standards", "Robots can fly to the fruit"], answerIndex: 1 },
-          { question: "What is the typical simple payback period for a strawberry harvesting robot on a 10-acre farm?", options: ["Less than 6 months", "1-1.5 years", "2.5-3 years", "7-10 years"], answerIndex: 2 }
+          { question: "How does a multi-modal ripeness detection system determine when fruit is ready to harvest?", options: ["By fragrance sensors", "By weight alone", "Combining RGB color analysis, NIR sugar content estimation, and 3D size measurement achieving 93-98% accuracy", "By temperature measurement"], answerIndex: 2 },
+          { question: "Why do harvesting robots make economic sense even when they are individually slower than human pickers?", options: ["Robots have higher quality standards", "Robots can fly to the fruit", "Robots are always faster", "Robots work 16-20 hours/day vs 6-8 for humans, and pick fruit that would otherwise go unharvested due to labor shortages"], answerIndex: 3 },
+          { question: "What is the typical simple payback period for a strawberry harvesting robot on a 10-acre farm?", options: ["2.5-3 years", "7-10 years", "Less than 6 months", "1-1.5 years"], answerIndex: 0 }
         ], passPercent: 70 }
       ]
     },
@@ -183,10 +183,10 @@ export const extraCourse62: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "How many weeds per hour can the Carbon Robotics LaserWeeder process?", options: ["1,000", "10,000", "100,000", "200,000"], answerIndex: 3 },
+          { question: "How many weeds per hour can the Carbon Robotics LaserWeeder process?", options: ["200,000", "100,000", "10,000", "1,000"], answerIndex: 0 },
           { question: "How much herbicide reduction does See & Spray targeted micro-spraying achieve compared to broadcast application?", options: ["10-20%", "30-40%", "50-60%", "77%"], answerIndex: 3 },
           { question: "Why is early-season weed detection (1-4 leaf stage) critical for effective robotic weeding?", options: ["Weeds are easier to see when small", "Weeds competing with crops at the seedling stage cause 80% of yield loss—control before competition is established is essential", "Small weeds require less herbicide", "Robots can only detect small weeds"], answerIndex: 1 },
-          { question: "What is the primary advantage of mechanical weeding over laser or chemical approaches?", options: ["It is the fastest method", "It works on herbicide-resistant weeds, improves soil aeration, and leaves zero chemical residue", "It requires the least expensive robot", "It works in all weather conditions"], answerIndex: 1 }
+          { question: "What is the primary advantage of mechanical weeding over laser or chemical approaches?", options: ["It works in all weather conditions", "It is the fastest method", "It works on herbicide-resistant weeds, improves soil aeration, and leaves zero chemical residue", "It requires the least expensive robot"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -225,9 +225,9 @@ export const extraCourse62: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "How much labor can integrated robotic dairy systems (milking + feeding + health monitoring) reduce?", options: ["10-20%", "30-40%", "50-70%", "90-100%"], answerIndex: 2 },
-          { question: "Why is rumination time the most sensitive indicator of cow health?", options: ["Cows always ruminate the same amount", "Healthy cows ruminate 400-500 minutes/day; reduction to <300 minutes signals illness 24-48 hours before visible symptoms", "Rumination is easy to measure", "Other indicators are unreliable"], answerIndex: 1 },
-          { question: "How much does each missed estrus (heat) cycle cost a dairy farmer?", options: ["$20-30", "$200-300", "$2,000-3,000", "No significant cost"], answerIndex: 1 },
+          { question: "How much labor can integrated robotic dairy systems (milking + feeding + health monitoring) reduce?", options: ["90-100%", "50-70%", "30-40%", "10-20%"], answerIndex: 1 },
+          { question: "Why is rumination time the most sensitive indicator of cow health?", options: ["Rumination is easy to measure", "Other indicators are unreliable", "Cows always ruminate the same amount", "Healthy cows ruminate 400-500 minutes/day; reduction to <300 minutes signals illness 24-48 hours before visible symptoms"], answerIndex: 3 },
+          { question: "How much does each missed estrus (heat) cycle cost a dairy farmer?", options: ["$200-300", "$2,000-3,000", "No significant cost", "$20-30"], answerIndex: 0 },
           { question: "Why is integrating multiple robotic systems more profitable than deploying them individually?", options: ["Integrated systems are cheaper to buy", "Data from each system amplifies the value of others—e.g., feeding adjustments based on real-time milk yield data generate 20-30% more profit", "Integrated systems use less electricity", "Farmers prefer single-vendor solutions"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
@@ -268,9 +268,9 @@ export const extraCourse62: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What is the key advantage of swarm robotics over single large tractors for soil health?", options: ["Lower AI requirements", "Each small robot exerts <10kPa ground pressure vs 150-250kPa for tractors, reducing soil compaction by 80-90%", "Simpler mechanical design", "Better weather resistance"], answerIndex: 1 },
-          { question: "What does 'RaaS' stand for and how does it accelerate adoption?", options: ["Robotics as a Sensor—sensor-only robots are cheaper", "Robotics as a Service—charging $15-25/acre instead of $150K-$500K purchase removes cost barriers", "Remote Access and Sync—cloud-based control", "Robot Autonomous System—self-driving package"], answerIndex: 1 },
-          { question: "How many agricultural jobs are estimated to be displaced by robotics in the US by 2035?", options: ["100,000", "500,000", "2.4 million", "10 million"], answerIndex: 2 },
+          { question: "What is the key advantage of swarm robotics over single large tractors for soil health?", options: ["Better weather resistance", "Lower AI requirements", "Each small robot exerts <10kPa ground pressure vs 150-250kPa for tractors, reducing soil compaction by 80-90%", "Simpler mechanical design"], answerIndex: 2 },
+          { question: "What does 'RaaS' stand for and how does it accelerate adoption?", options: ["Remote Access and Sync—cloud-based control", "Robot Autonomous System—self-driving package", "Robotics as a Sensor—sensor-only robots are cheaper", "Robotics as a Service—charging $15-25/acre instead of $150K-$500K purchase removes cost barriers"], answerIndex: 3 },
+          { question: "How many agricultural jobs are estimated to be displaced by robotics in the US by 2035?", options: ["2.4 million", "10 million", "100,000", "500,000"], answerIndex: 0 },
           { question: "What is the 'dark farm' concept in agricultural robotics?", options: ["Farms that only operate at night", "Large-scale operations managed by 2-3 people overseeing 50+ autonomous robots through a control dashboard", "Farms using only infrared sensors", "Solar-powered robot charging stations"], answerIndex: 1 }
         ], passPercent: 70 }
       ]

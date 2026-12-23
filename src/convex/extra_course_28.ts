@@ -97,12 +97,12 @@ export const extraCourse28: ExtraCourse = {
             {
               question: "If your economic threshold for aphids is 250 per plant and you count 180, what should you do?",
               options: [
-                "Spray immediately — any aphids are harmful",
                 "Take no action — natural enemies may handle it and treatment cost exceeds prevented loss",
                 "Remove all plants in the field",
                 "Double the pesticide dose next application",
+                "Spray immediately — any aphids are harmful",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why is a hand lens essential for pest scouting?",
@@ -117,22 +117,22 @@ export const extraCourse28: ExtraCourse = {
             {
               question: "What is the difference between an economic threshold and an action threshold?",
               options: [
+                "Action thresholds are set by government, economic thresholds by farmers",
                 "They are the same thing",
                 "The action threshold is slightly higher, accounting for natural enemy populations already providing control",
                 "The economic threshold is always higher",
-                "Action thresholds are set by government, economic thresholds by farmers",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What pest category includes root maggots, wireworms, and nematodes?",
               options: [
+                "Stored product pests",
                 "Chewing insects",
                 "Sucking insects",
                 "Soil pests",
-                "Stored product pests",
               ],
-              answerIndex: 2,
+              answerIndex: 3,
             },
           ],
         },
@@ -207,12 +207,12 @@ export const extraCourse28: ExtraCourse = {
             {
               question: "Why is conservation biological control considered the most cost-effective approach?",
               options: [
-                "It requires the most expensive equipment",
                 "It enhances naturally occurring beneficials through habitat management, requiring no repeated purchases",
                 "It eliminates the need for any other control",
                 "It only works in greenhouses",
+                "It requires the most expensive equipment",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "How do Trichogramma wasps control corn borer?",
@@ -237,12 +237,12 @@ export const extraCourse28: ExtraCourse = {
             {
               question: "What does Beauveria bassiana do to target pests?",
               options: [
-                "It repels them with a strong odor",
-                "It is a fungus that infects whiteflies, aphids, and beetles through contact",
                 "It sterilizes adult insects",
                 "It poisons their food source",
+                "It repels them with a strong odor",
+                "It is a fungus that infects whiteflies, aphids, and beetles through contact",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -317,12 +317,12 @@ export const extraCourse28: ExtraCourse = {
             {
               question: "Why is rotating between tomatoes, peppers, and potatoes ineffective for pest management?",
               options: [
-                "They have different pest pressures",
                 "They are all Solanaceae — rotating between them provides zero pest cycle break",
                 "They require different soil types",
                 "They are too similar in growth habit",
+                "They have different pest pressures",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why must trap crops be destroyed when heavily infested?",
@@ -347,12 +347,12 @@ export const extraCourse28: ExtraCourse = {
             {
               question: "How does planting corn after May 15 in northern regions help with pest control?",
               options: [
-                "The soil is warmer",
-                "It avoids first-generation corn borer egg-laying entirely",
                 "It attracts more beneficial insects",
                 "It produces larger ears of corn",
+                "The soil is warmer",
+                "It avoids first-generation corn borer egg-laying entirely",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -427,12 +427,12 @@ export const extraCourse28: ExtraCourse = {
             {
               question: "Why should pyrethrin be applied in the evening rather than midday?",
               options: [
-                "It works better in the dark",
                 "UV light degrades it in 2-4 hours and evening application minimizes harm to pollinators",
                 "Insects are only active at night",
                 "The temperature is lower",
+                "It works better in the dark",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What makes neem oil more selective than pyrethrin?",
@@ -447,22 +447,22 @@ export const extraCourse28: ExtraCourse = {
             {
               question: "How does diatomaceous earth kill insects?",
               options: [
+                "It repels insects with a strong chemical smell",
                 "It poisons them when eaten",
                 "Microscopic sharp edges physically damage exoskeletons, causing fatal dehydration",
                 "It attracts beneficial insects that eat the pests",
-                "It repels insects with a strong chemical smell",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What is the danger of overusing copper-based fungicides?",
               options: [
-                "It stains crops white",
-                "Copper accumulates in soil to levels toxic for earthworms and soil microbes",
                 "It promotes fungal resistance",
                 "It has no negative effects",
+                "It stains crops white",
+                "Copper accumulates in soil to levels toxic for earthworms and soil microbes",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -537,12 +537,12 @@ export const extraCourse28: ExtraCourse = {
             {
               question: "Why do sub-lethal pesticide doses accelerate resistance rather than slow it?",
               options: [
-                "They kill all pests equally",
                 "They kill the most susceptible individuals while allowing partially-resistant ones to survive and reproduce",
                 "They strengthen pest immune systems",
                 "They have no effect on resistance",
+                "They kill all pests equally",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What is the purpose of a 20% non-Bt refuge planted alongside Bt corn?",
@@ -567,12 +567,12 @@ export const extraCourse28: ExtraCourse = {
             {
               question: "What does IRAC stand for and why is it important?",
               options: [
-                "International Research on Agriculture and Crops — it recommends crop varieties",
-                "Insecticide Resistance Action Committee — it classifies pesticides by mode of action to guide rotation",
                 "Integrated Research on Agricultural Chemicals — it approves new pesticides",
                 "Insect Resistance and Control — it sets legal limits on pesticide use",
+                "International Research on Agriculture and Crops — it recommends crop varieties",
+                "Insecticide Resistance Action Committee — it classifies pesticides by mode of action to guide rotation",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -647,12 +647,12 @@ export const extraCourse28: ExtraCourse = {
             {
               question: "What is the correct order of the IPM decision process?",
               options: [
-                "Spray → Scout → Evaluate → Record",
                 "Scout and identify → Assess damage → Evaluate natural enemies → Consider cultural options → Select targeted control → Monitor results",
                 "Apply pesticide → Check if it worked → Reapply",
                 "Call extension agent → Wait for advice → Spray what they recommend",
+                "Spray → Scout → Evaluate → Record",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What are the three sources of cost savings in an IPM program?",
@@ -667,22 +667,22 @@ export const extraCourse28: ExtraCourse = {
             {
               question: "Why might the first 1-3 years of IPM transition be challenging?",
               options: [
+                "IPM requires expensive laboratory equipment",
                 "Pesticide resistance is highest in the first years",
                 "Beneficial insect populations need time to rebuild after years of broad-spectrum spraying",
                 "The farmer loses all crop knowledge",
-                "IPM requires expensive laboratory equipment",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What is the primary advantage of farmer networks sharing pest scouting data?",
               options: [
-                "It reduces individual scouting time",
-                "Pest pressure is landscape-level, so regional data provides 30-40% better outcomes than isolated farm programs",
                 "It eliminates the need for scouting",
                 "It allows farmers to share pesticide costs",
+                "It reduces individual scouting time",
+                "Pest pressure is landscape-level, so regional data provides 30-40% better outcomes than isolated farm programs",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },

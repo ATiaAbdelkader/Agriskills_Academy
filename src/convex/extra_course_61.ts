@@ -57,10 +57,10 @@ export const extraCourse61: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What does CEC (Cation Exchange Capacity) measure?", options: ["Soil temperature", "Soil's ability to hold and exchange nutrient cations, determined by clay type and organic matter content", "Soil water content", "Soil depth"], answerIndex: 1 },
-          { question: "Which soil property most directly affects nutrient availability across the widest range of elements?", options: ["Bulk density", "Soil pH", "Sand content", "Infiltration rate"], answerIndex: 1 },
+          { question: "What does CEC (Cation Exchange Capacity) measure?", options: ["Soil water content", "Soil depth", "Soil temperature", "Soil's ability to hold and exchange nutrient cations, determined by clay type and organic matter content"], answerIndex: 3 },
+          { question: "Which soil property most directly affects nutrient availability across the widest range of elements?", options: ["Soil pH", "Sand content", "Infiltration rate", "Bulk density"], answerIndex: 0 },
           { question: "How much does 1% increase in soil organic matter improve water-holding capacity?", options: ["2,000 liters/hectare", "20,000 liters/hectare", "200,000 liters/hectare", "It has no effect on water-holding"], answerIndex: 1 },
-          { question: "What is the primary economic advantage of AI-based soil analysis over traditional lab testing?", options: ["AI is more accurate than lab testing", "AI costs $1-5/sample vs $15-50, provides results in 30 seconds vs 3-14 days, and predicts 15-20 properties simultaneously", "AI eliminates the need for soil sampling", "AI only works for organic farms"], answerIndex: 1 }
+          { question: "What is the primary economic advantage of AI-based soil analysis over traditional lab testing?", options: ["AI only works for organic farms", "AI is more accurate than lab testing", "AI costs $1-5/sample vs $15-50, provides results in 30 seconds vs 3-14 days, and predicts 15-20 properties simultaneously", "AI eliminates the need for soil sampling"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -99,10 +99,10 @@ export const extraCourse61: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why is NIR spectroscopy particularly useful for predicting soil organic matter?", options: ["It measures soil temperature directly", "NIR detects C-H and O-H bond vibrations from organic carbon and moisture", "It counts soil organisms", "It measures soil depth"], answerIndex: 1 },
-          { question: "What is the purpose of Standard Normal Variate (SNV) correction in spectral preprocessing?", options: ["To increase spectral resolution", "To correct for particle size and light scattering effects that obscure the true soil signal", "To change the wavelength range", "To calibrate the instrument"], answerIndex: 1 },
+          { question: "Why is NIR spectroscopy particularly useful for predicting soil organic matter?", options: ["It counts soil organisms", "It measures soil depth", "It measures soil temperature directly", "NIR detects C-H and O-H bond vibrations from organic carbon and moisture"], answerIndex: 3 },
+          { question: "What is the purpose of Standard Normal Variate (SNV) correction in spectral preprocessing?", options: ["To correct for particle size and light scattering effects that obscure the true soil signal", "To change the wavelength range", "To calibrate the instrument", "To increase spectral resolution"], answerIndex: 0 },
           { question: "Why is MIR spectroscopy generally more accurate than NIR for soil mineral identification?", options: ["MIR uses shorter wavelengths", "MIR captures fundamental molecular vibrations (stronger, sharper peaks) versus NIR's overtone bands", "MIR is cheaper than NIR", "MIR works better on wet soils"], answerIndex: 1 },
-          { question: "Why must soil samples be air-dried at 35°C rather than oven-dried at 105°C for spectroscopic analysis?", options: ["Oven drying is slower", "High temperatures destroy organic matter and alter mineral structures, changing the spectral signature", "Oven drying costs more energy", "Air drying produces finer particles"], answerIndex: 1 }
+          { question: "Why must soil samples be air-dried at 35°C rather than oven-dried at 105°C for spectroscopic analysis?", options: ["Air drying produces finer particles", "Oven drying is slower", "High temperatures destroy organic matter and alter mineral structures, changing the spectral signature", "Oven drying costs more energy"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -142,10 +142,10 @@ export const extraCourse61: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What does RPD > 2.0 indicate in soil spectral prediction?", options: ["Poor prediction quality", "Good prediction for classification only", "Excellent prediction quality suitable for quantitative analysis", "The model is overfitting"], answerIndex: 2 },
-          { question: "Which algorithm is the recommended first choice for new soil spectroscopy laboratories with fewer than 200 samples?", options: ["Deep Neural Network", "PLSR (Partial Least Squares Regression)", "XGBoost", "Convolutional Autoencoder"], answerIndex: 1 },
+          { question: "What does RPD > 2.0 indicate in soil spectral prediction?", options: ["The model is overfitting", "Poor prediction quality", "Good prediction for classification only", "Excellent prediction quality suitable for quantitative analysis"], answerIndex: 3 },
+          { question: "Which algorithm is the recommended first choice for new soil spectroscopy laboratories with fewer than 200 samples?", options: ["PLSR (Partial Least Squares Regression)", "XGBoost", "Convolutional Autoencoder", "Deep Neural Network"], answerIndex: 0 },
           { question: "Why must spatial block cross-validation be used instead of random cross-validation for soil spectral models?", options: ["Spatial CV is faster to compute", "Nearby samples have similar spectra, so random splits cause data leakage inflating accuracy by 10-25%", "Random CV cannot handle regression problems", "Spatial CV requires fewer samples"], answerIndex: 1 },
-          { question: "What is the most practical approach for deploying soil spectral models to a new geographic region?", options: ["Collect 1,000+ local samples and train from scratch", "Start with a global calibration library and fine-tune with 30-50 local samples", "Use the same model without any adaptation", "Buy a new spectroscopic instrument"], answerIndex: 1 }
+          { question: "What is the most practical approach for deploying soil spectral models to a new geographic region?", options: ["Buy a new spectroscopic instrument", "Collect 1,000+ local samples and train from scratch", "Start with a global calibration library and fine-tune with 30-50 local samples", "Use the same model without any adaptation"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -184,9 +184,9 @@ export const extraCourse61: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why is spatial cross-validation critical for digital soil mapping accuracy assessment?", options: ["It is computationally faster", "Nearby soil samples are spatially correlated, so random splits cause data leakage inflating accuracy by 10-25%", "It requires fewer samples than random CV", "It only works for clay content prediction"], answerIndex: 1 },
-          { question: "What does TWI (Topographic Wetness Index) predict in soil mapping?", options: ["Soil color from satellite imagery", "Water accumulation zones that correlate with soil moisture and organic matter content", "Soil temperature throughout the year", "Root zone depth for crop selection"], answerIndex: 1 },
-          { question: "What is the rule of thumb for minimum sampling density per covariate class in digital soil mapping?", options: ["2 samples per class", "5 samples per class", "20 samples per class", "100 samples per class"], answerIndex: 2 },
+          { question: "Why is spatial cross-validation critical for digital soil mapping accuracy assessment?", options: ["It requires fewer samples than random CV", "It only works for clay content prediction", "It is computationally faster", "Nearby soil samples are spatially correlated, so random splits cause data leakage inflating accuracy by 10-25%"], answerIndex: 3 },
+          { question: "What does TWI (Topographic Wetness Index) predict in soil mapping?", options: ["Water accumulation zones that correlate with soil moisture and organic matter content", "Soil temperature throughout the year", "Root zone depth for crop selection", "Soil color from satellite imagery"], answerIndex: 0 },
+          { question: "What is the rule of thumb for minimum sampling density per covariate class in digital soil mapping?", options: ["100 samples per class", "20 samples per class", "5 samples per class", "2 samples per class"], answerIndex: 1 },
           { question: "Why are prediction uncertainty layers important for precision agriculture management zones?", options: ["They make maps look more professional", "High-uncertainty zones should be resampled before making expensive variable-rate application decisions", "Uncertainty layers reduce the number of samples needed", "They are required by law"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
@@ -226,9 +226,9 @@ export const extraCourse61: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why is sensor fusion important for soil monitoring?", options: ["It reduces the number of sensors needed", "Kalman filters combine measurements with different accuracies and time resolutions into a best estimate with quantified uncertainty", "It eliminates the need for field calibration", "It only works for moisture monitoring"], answerIndex: 1 },
-          { question: "What factors does an AI nutrient recommendation engine consider beyond basic soil test results?", options: ["Only soil test results and crop type", "Real-time moisture/temperature trends, weather forecasts, mineralization rates, leaching risk, and application timing", "Only fertilizer price and crop value", "Only the farmer's preference"], answerIndex: 1 },
-          { question: "How often should soil sensors be field-calibrated against laboratory analysis to prevent management errors?", options: ["Every 5 years", "Annually", "Only when sensors break", "Calibration is not needed for IoT sensors"], answerIndex: 1 },
+          { question: "Why is sensor fusion important for soil monitoring?", options: ["It only works for moisture monitoring", "It reduces the number of sensors needed", "Kalman filters combine measurements with different accuracies and time resolutions into a best estimate with quantified uncertainty", "It eliminates the need for field calibration"], answerIndex: 2 },
+          { question: "What factors does an AI nutrient recommendation engine consider beyond basic soil test results?", options: ["Only fertilizer price and crop value", "Only the farmer's preference", "Only soil test results and crop type", "Real-time moisture/temperature trends, weather forecasts, mineralization rates, leaching risk, and application timing"], answerIndex: 3 },
+          { question: "How often should soil sensors be field-calibrated against laboratory analysis to prevent management errors?", options: ["Annually", "Only when sensors break", "Calibration is not needed for IoT sensors", "Every 5 years"], answerIndex: 0 },
           { question: "What is the primary benefit of using LoRaWAN for soil sensor communication in remote agricultural fields?", options: ["Highest data transfer speed", "2-15km range with 10-year battery life, ideal for remote sensors with low-power requirements", "Works without any infrastructure", "Supports video streaming"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
@@ -269,9 +269,9 @@ export const extraCourse61: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What is a Digital Twin of soil?", options: ["A photograph of soil profile", "A real-time virtual replica simulating physical, chemical, and biological soil processes for scenario testing", "A soil museum exhibit with digital labels", "A soil classification database"], answerIndex: 1 },
-          { question: "How does the 4 per 1000 initiative relate to AI soil monitoring?", options: ["It doesn't—it's unrelated to technology", "AI monitoring provides cost-effective measurement to track the goal of increasing global soil organic carbon by 0.4% annually", "It's an AI startup company", "It focuses on soil temperature monitoring only"], answerIndex: 1 },
-          { question: "What is the biggest near-term commercial opportunity in soil AI?", options: ["Selling spectroscopic instruments", "Carbon credit verification using AI + spectroscopy at $1-3/tonne versus $15-30 for traditional methods", "Building digital twin platforms", "Selling IoT sensors"], answerIndex: 1 },
+          { question: "What is a Digital Twin of soil?", options: ["A soil classification database", "A photograph of soil profile", "A real-time virtual replica simulating physical, chemical, and biological soil processes for scenario testing", "A soil museum exhibit with digital labels"], answerIndex: 2 },
+          { question: "How does the 4 per 1000 initiative relate to AI soil monitoring?", options: ["It's an AI startup company", "It focuses on soil temperature monitoring only", "It doesn't—it's unrelated to technology", "AI monitoring provides cost-effective measurement to track the goal of increasing global soil organic carbon by 0.4% annually"], answerIndex: 3 },
+          { question: "What is the biggest near-term commercial opportunity in soil AI?", options: ["Carbon credit verification using AI + spectroscopy at $1-3/tonne versus $15-30 for traditional methods", "Building digital twin platforms", "Selling IoT sensors", "Selling spectroscopic instruments"], answerIndex: 0 },
           { question: "How does a soil foundation model like Prithvi reduce the calibration burden for a new region?", options: ["It eliminates the need for any local samples", "Pre-training on massive datasets learns general soil-landscape patterns, requiring only 30-50 local samples to fine-tune versus 200-500 from scratch", "It uses satellite data instead of soil samples", "It only works in the region where it was trained"], answerIndex: 1 }
         ], passPercent: 70 }
       ]

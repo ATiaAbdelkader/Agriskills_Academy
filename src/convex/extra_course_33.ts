@@ -96,12 +96,12 @@ export const extraCourse33: ExtraCourse = {
             {
               question: "Why is microservice architecture preferred over monolithic for agricultural platforms?",
               options: [
-                "It requires less code",
                 "A bug in disease detection doesn't crash sensor data collection, and ML services can scale independently during planting season",
                 "It uses only one programming language",
                 "It eliminates the need for databases",
+                "It requires less code",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why must agricultural platforms support zero-downtime deployment?",
@@ -126,12 +126,12 @@ export const extraCourse33: ExtraCourse = {
             {
               question: "What role does Redis play in the AgroAI architecture?",
               options: [
+                "Handles sensor calibration",
                 "Stores ML models",
                 "Provides fast caching for session tokens and frequent queries, reducing database load",
                 "Runs the mobile app",
-                "Handles sensor calibration",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -206,22 +206,22 @@ export const extraCourse33: ExtraCourse = {
             {
               question: "What happens when the Disease Detection service fails 5 consecutive requests?",
               options: [
-                "The entire system crashes",
-                "The Circuit Breaker opens, returning cached responses for 30 seconds before testing recovery",
                 "The API Gateway shuts down",
                 "All sensor data is lost",
+                "The entire system crashes",
+                "The Circuit Breaker opens, returning cached responses for 30 seconds before testing recovery",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Why does the API Gateway rate-limit the Sensor service at 1000 requests/minute but the Disease service at only 30?",
               options: [
-                "Sensors generate many small readings (high frequency, low compute), while disease detection involves expensive ML inference (low frequency, high compute)",
                 "Rate limits are arbitrary",
                 "Sensors are more important than disease detection",
                 "Disease detection doesn't need rate limiting",
+                "Sensors generate many small readings (high frequency, low compute), while disease detection involves expensive ML inference (low frequency, high compute)",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "How does event-driven communication differ from direct service-to-service calls?",
@@ -236,12 +236,12 @@ export const extraCourse33: ExtraCourse = {
             {
               question: "Why is database-per-service sometimes controversial?",
               options: [
+                "It is only for large companies",
                 "It is always the best pattern",
                 "It complicates cross-service queries — the Dashboard must query multiple service APIs and merge results in the application layer",
                 "It costs more money",
-                "It is only for large companies",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -316,22 +316,22 @@ export const extraCourse33: ExtraCourse = {
             {
               question: "Why is bcrypt deliberately slow (250ms per hash)?",
               options: [
-                "It is poorly optimized",
-                "Slow hashing prevents brute force attacks — an attacker trying millions of passwords would take years instead of seconds",
                 "It saves memory",
                 "It is the fastest available algorithm",
+                "It is poorly optimized",
+                "Slow hashing prevents brute force attacks — an attacker trying millions of passwords would take years instead of seconds",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Why does the system use two different token types (access + refresh)?",
               options: [
-                "Two tokens are always better than one",
                 "Access tokens (24h) limit damage from theft, while refresh tokens (30d) avoid frequent re-login — a compromised access token expires quickly",
                 "Refresh tokens are for admin use only",
                 "Access tokens don't expire",
+                "Two tokens are always better than one",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why is agricultural data treated with financial-level security?",
@@ -346,12 +346,12 @@ export const extraCourse33: ExtraCourse = {
             {
               question: "What does the Sensor API key allow?",
               options: [
+                "Admin-level access",
                 "Full system access",
                 "Write sensor data only — it cannot read other sensor data, access user accounts, or run ML models",
                 "Read-only access to all data",
-                "Admin-level access",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -426,22 +426,22 @@ export const extraCourse33: ExtraCourse = {
             {
               question: "Why is 99.9% uptime the target rather than 99.99% for agricultural platforms?",
               options: [
-                "99.99% is impossible",
-                "99.9% allows ~8.7 hours of downtime per year — sufficient for maintenance windows, while 99.99% requires expensive redundancy that doesn't justify the cost for most agricultural services",
                 "Farmers don't care about uptime",
                 "99.9% is the legal minimum",
+                "99.99% is impossible",
+                "99.9% allows ~8.7 hours of downtime per year — sufficient for maintenance windows, while 99.99% requires expensive redundancy that doesn't justify the cost for most agricultural services",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Why do sensor data staleness alerts have a 5-minute warning but 15-minute critical threshold?",
               options: [
-                "Sensors only update every 15 minutes",
                 "5 minutes indicates possible connectivity issues (may self-resolve), while 15 minutes indicates a real problem requiring field intervention",
                 "Alerts are arbitrary",
                 "Sensors only work in the morning",
+                "Sensors only update every 15 minutes",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "How does seasonal scaling reduce annual infrastructure costs by 30-40%?",
@@ -456,12 +456,12 @@ export const extraCourse33: ExtraCourse = {
             {
               question: "What makes blue-green deployment essential for agricultural platforms?",
               options: [
+                "It only works for web applications",
                 "It is the cheapest deployment method",
                 "A failed deployment during planting season could prevent thousands of farmers from accessing time-sensitive recommendations — instant rollback is critical",
                 "It requires less testing",
-                "It only works for web applications",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -536,22 +536,22 @@ export const extraCourse33: ExtraCourse = {
             {
               question: "Why must agricultural apps use WCAG AAA contrast ratios (≥7:1) instead of standard AA (≥4.5:1)?",
               options: [
-                "It looks better",
-                "Agricultural screens are viewed in direct sunlight where standard contrast is insufficient — AAA ensures readability in extreme lighting",
                 "It is required by law everywhere",
                 "It reduces battery usage",
+                "It looks better",
+                "Agricultural screens are viewed in direct sunlight where standard contrast is insufficient — AAA ensures readability in extreme lighting",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What happens when a farmer takes a disease photo offline?",
               options: [
-                "The photo is deleted",
                 "The INT8 EfficientNet model runs locally on the device (50-80ms), provides diagnosis immediately, and queues the result for server sync when connectivity returns",
                 "The app crashes",
                 "The photo is sent via SMS",
+                "The photo is deleted",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why are touch targets 48×48 pixels instead of the standard 44×44?",
@@ -566,12 +566,12 @@ export const extraCourse33: ExtraCourse = {
             {
               question: "What is the most important offline-first design principle for agricultural apps?",
               options: [
+                "Require WiFi for all operations",
                 "Cache everything permanently",
                 "Clearly indicate data freshness ('Last updated: 2h ago') so farmers never act on stale information without knowing it",
                 "Disable all features offline",
-                "Require WiFi for all operations",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -646,22 +646,22 @@ export const extraCourse33: ExtraCourse = {
             {
               question: "Why must the system return cached recommendations when ML services are temporarily down?",
               options: [
-                "Cached recommendations are always more accurate",
-                "A stale but reasonable recommendation is better than no recommendation — farmers need guidance even during system issues, but must be warned the data may be outdated",
                 "It saves computational resources",
                 "It is faster than real-time inference",
+                "Cached recommendations are always more accurate",
+                "A stale but reasonable recommendation is better than no recommendation — farmers need guidance even during system issues, but must be warned the data may be outdated",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What is the expected cost savings from seasonal scaling vs flat-rate infrastructure?",
               options: [
-                "5-10% savings",
                 "30-40% savings by scaling from 2 instances off-season to 8 during planting, then back down",
                 "70-80% savings",
                 "No savings — costs are fixed",
+                "5-10% savings",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why is PostgreSQL point-in-time recovery (PITR) with 30-day retention important for agricultural systems?",
@@ -676,12 +676,12 @@ export const extraCourse33: ExtraCourse = {
             {
               question: "What does the in-app feedback system ('Was this recommendation helpful?') enable?",
               options: [
+                "More colorful dashboards",
                 "Better app ratings",
                 "Continuous model performance tracking by correlating user feedback with model predictions — identifying systematic errors for retraining",
                 "Faster API responses",
-                "More colorful dashboards",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
           ],
         },
@@ -768,22 +768,22 @@ export const extraCourse33: ExtraCourse = {
             {
               question: "Why is Sentinel-1 SAR data critical for tropical agriculture?",
               options: [
-                "It has higher resolution than optical satellites",
-                "Radar imagery penetrates clouds and works at night — essential in tropical regions with persistent cloud cover that blocks optical satellites",
                 "It is cheaper than optical data",
                 "SAR data is easier to process",
+                "It has higher resolution than optical satellites",
+                "Radar imagery penetrates clouds and works at night — essential in tropical regions with persistent cloud cover that blocks optical satellites",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What is the difference between NDVI and NDRE?",
               options: [
-                "They measure the same thing",
                 "NDVI uses the red band for general vigor; NDRE uses the red-edge band which is more sensitive to chlorophyll in dense canopies where NDVI saturates",
                 "NDRE is always more accurate",
                 "NDVI is used for forests, NDRE for crops",
+                "They measure the same thing",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What is the typical latency from satellite scene capture to API-ready features?",
@@ -870,32 +870,32 @@ export const extraCourse33: ExtraCourse = {
             {
               question: "What is farmOS and why is it significant for smart agriculture?",
               options: [
+                "A machine learning library",
                 "A farming video game",
                 "The most feature-complete open-source farm management system with sensor integration, mobile app, and API — providing the application layer without vendor lock-in",
                 "A satellite processing tool",
-                "A machine learning library",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Why start with public datasets like PlantVillage instead of collecting your own data?",
               options: [
-                "Public datasets are always more accurate",
-                "Public datasets provide pre-labeled, validated data that enables rapid model prototyping — collecting your own takes months of field work and annotation",
                 "Private data is illegal",
                 "There are no agriculture datasets",
+                "Public datasets are always more accurate",
+                "Public datasets provide pre-labeled, validated data that enables rapid model prototyping — collecting your own takes months of field work and annotation",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What makes Google Earth Engine particularly valuable for smart agriculture development?",
               options: [
-                "It is the only satellite data source",
                 "It provides free cloud-based processing of petabytes of satellite data with built-in atmospheric correction and cloud masking — handling the hardest parts of satellite data processing",
                 "It is faster than local processing",
                 "It only works with Sentinel-2 data",
+                "It is the only satellite data source",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What is the approximate cost of building an open-source field sensor node?",

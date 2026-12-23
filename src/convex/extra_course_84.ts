@@ -58,9 +58,9 @@ export const extraCourse84: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why choose hair sheep breeds like Katahdin in humid climates?", options: ["They grow largest", "Superior parasite resistance eliminates shearing costs", "Better milk yield", "They need no water"], answerIndex: 1 },
-          { question: "What is the risk of buying cheap untested stock?", options: ["None if they look healthy", "Introducing permanent herd infections such as CL, CAE, or OPP", "Higher feed costs only", "They grow faster"], answerIndex: 1 },
-          { question: "How many animals should a beginner start with?", options: ["As many as possible", "Around 25 animals to learn management before scaling", "2-3 animals only", "100+"], answerIndex: 1 },
+          { question: "Why choose hair sheep breeds like Katahdin in humid climates?", options: ["They need no water", "They grow largest", "Superior parasite resistance eliminates shearing costs", "Better milk yield"], answerIndex: 2 },
+          { question: "What is the risk of buying cheap untested stock?", options: ["Higher feed costs only", "They grow faster", "None if they look healthy", "Introducing permanent herd infections such as CL, CAE, or OPP"], answerIndex: 3 },
+          { question: "How many animals should a beginner start with?", options: ["Around 25 animals to learn management before scaling", "2-3 animals only", "100+", "As many as possible"], answerIndex: 0 },
           { question: "Which dairy goat breed produces the highest volume?", options: ["Nubian", "Saanen (680-900 kg/year)", "Alpine", "LaMancha"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
@@ -102,9 +102,9 @@ export const extraCourse84: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What BCS range should breeding females reach?", options: ["0.5-1.0", "2.5-3.5", "5.0", "BCS does not matter"], answerIndex: 1 },
-          { question: "Which mineral rule protects sheep?", options: ["Double all copper", "Never feed goat or cattle minerals to sheep due to copper toxicity", "No minerals needed on grass", "Salt alone suffices"], answerIndex: 1 },
-          { question: "Why should minerals be loose, not in block form?", options: ["Loose minerals are cheaper", "Goats and sheep use their lips to manipulate loose minerals but cannot effectively lick blocks", "Blocks attract rodents", "Loose minerals dissolve faster"], answerIndex: 1 },
+          { question: "What BCS range should breeding females reach?", options: ["BCS does not matter", "0.5-1.0", "2.5-3.5", "5.0"], answerIndex: 2 },
+          { question: "Which mineral rule protects sheep?", options: ["No minerals needed on grass", "Salt alone suffices", "Double all copper", "Never feed goat or cattle minerals to sheep due to copper toxicity"], answerIndex: 3 },
+          { question: "Why should minerals be loose, not in block form?", options: ["Goats and sheep use their lips to manipulate loose minerals but cannot effectively lick blocks", "Blocks attract rodents", "Loose minerals dissolve faster", "Loose minerals are cheaper"], answerIndex: 0 },
           { question: "Why does pregnancy toxemia affect overly fat ewes?", options: ["Fat ewes eat less feed", "Rapid fetal glucose demand overwhelms fat ewes metabolic ability, causing ketosis", "Fat ewes cannot exercise", "The fetus is too large"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
@@ -145,9 +145,9 @@ export const extraCourse84: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What does FAMACHA scoring measure?", options: ["Weight gain", "Eyelid color indicating anemia level from blood-feeding worms", "Wool quality", "Appetite"], answerIndex: 1 },
-          { question: "Why graze cattle before sheep?", options: ["Cattle mow the grass evenly", "Cattle parasites do not infect sheep, breaking the worm cycle", "Sheep follow cattle naturally", "It doubles stocking rate"], answerIndex: 1 },
-          { question: "What does a fecal egg count reduction below 95% after deworming indicate?", options: ["The dewormer worked well", "Drug resistance is present in the worm population", "The animal needs more food", "The test is wrong"], answerIndex: 1 },
+          { question: "What does FAMACHA scoring measure?", options: ["Appetite", "Weight gain", "Eyelid color indicating anemia level from blood-feeding worms", "Wool quality"], answerIndex: 2 },
+          { question: "Why graze cattle before sheep?", options: ["Sheep follow cattle naturally", "It doubles stocking rate", "Cattle mow the grass evenly", "Cattle parasites do not infect sheep, breaking the worm cycle"], answerIndex: 3 },
+          { question: "What does a fecal egg count reduction below 95% after deworming indicate?", options: ["Drug resistance is present in the worm population", "The animal needs more food", "The test is wrong", "The dewormer worked well"], answerIndex: 0 },
           { question: "Why should freshly dewormed animals NOT be moved to clean pasture?", options: ["They are too weak to travel", "They shed resistant worm eggs onto the clean pasture, defeating the purpose", "Clean pasture lacks minerals", "The dewormer needs sunlight to work"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
@@ -188,9 +188,9 @@ export const extraCourse84: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why vaccinate pregnant females for CDT pre-lambing?", options: ["Protects the mother only", "Colostrum transfers protective antibodies to newborns", "Increases birth weight", "Regulation requires it"], answerIndex: 1 },
-          { question: "When should you intervene during delivery?", options: ["Immediately at first contraction", "After 30-60 minutes of active straining with no progress", "Never under any circumstance", "Only for valuable animals"], answerIndex: 1 },
-          { question: "Within how many hours must a newborn ingest colostrum for adequate antibody absorption?", options: ["12 hours", "2 hours (absorption window closes rapidly)", "24 hours", "48 hours"], answerIndex: 1 },
+          { question: "Why vaccinate pregnant females for CDT pre-lambing?", options: ["Regulation requires it", "Protects the mother only", "Colostrum transfers protective antibodies to newborns", "Increases birth weight"], answerIndex: 2 },
+          { question: "When should you intervene during delivery?", options: ["Never under any circumstance", "Only for valuable animals", "Immediately at first contraction", "After 30-60 minutes of active straining with no progress"], answerIndex: 3 },
+          { question: "Within how many hours must a newborn ingest colostrum for adequate antibody absorption?", options: ["2 hours (absorption window closes rapidly)", "24 hours", "48 hours", "12 hours"], answerIndex: 0 },
           { question: "What is the first sign of pregnancy toxemia in ewes?", options: ["Weight gain", "Isolation from the flock, aimless walking, not eating", "Excessive appetite", "Bright pink eyelids"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
@@ -231,9 +231,9 @@ export const extraCourse84: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "An animal standing apart and not feeding indicates:", options: ["Contentment", "Already-sick status needing prompt attention", "Dominance behavior", "Normal resting pattern"], answerIndex: 1 },
-          { question: "What matters more than warm enclosed barns?", options: ["Decorations", "Dry shelter, ventilation, and dry bedding", "Heat lamps year-round", "Concrete floors"], answerIndex: 1 },
-          { question: "Why is CL (caseous lymphadenitis) particularly dangerous to a flock?", options: ["It only affects one animal", "It is highly contagious through abscess drainage and can infect the entire flock", "It is untreatable", "It only affects old animals"], answerIndex: 1 },
+          { question: "An animal standing apart and not feeding indicates:", options: ["Normal resting pattern", "Contentment", "Already-sick status needing prompt attention", "Dominance behavior"], answerIndex: 2 },
+          { question: "What matters more than warm enclosed barns?", options: ["Heat lamps year-round", "Concrete floors", "Decorations", "Dry shelter, ventilation, and dry bedding"], answerIndex: 3 },
+          { question: "Why is CL (caseous lymphadenitis) particularly dangerous to a flock?", options: ["It is highly contagious through abscess drainage and can infect the entire flock", "It is untreatable", "It only affects old animals", "It only affects one animal"], answerIndex: 0 },
           { question: "What is the minimum quarantine period for new animal introductions?", options: ["1 week", "3-4 weeks minimum", "No quarantine needed if animals look healthy", "6 months"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
@@ -274,9 +274,9 @@ export const extraCourse84: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "When do ethnic meat markets show demand peaks?", options: ["Randomly", "Religious holidays such as Eid, Easter, and Orthodox Christmas", "Midsummer only", "They never vary"], answerIndex: 1 },
-          { question: "Why do vegetation-management grazing contracts add value?", options: ["Free publicity only", "Municipalities and vineyards pay for targeted browsing services at $50-150/animal", "They replace fencing", "Government mandate"], answerIndex: 1 },
-          { question: "How much can goat cheese multiply raw milk value?", options: ["2-3 times", "5-10 times", "15-40 times", "No multiplication possible"], answerIndex: 2 },
+          { question: "When do ethnic meat markets show demand peaks?", options: ["They never vary", "Randomly", "Religious holidays such as Eid, Easter, and Orthodox Christmas", "Midsummer only"], answerIndex: 2 },
+          { question: "Why do vegetation-management grazing contracts add value?", options: ["They replace fencing", "Government mandate", "Free publicity only", "Municipalities and vineyards pay for targeted browsing services at $50-150/animal"], answerIndex: 3 },
+          { question: "How much can goat cheese multiply raw milk value?", options: ["15-40 times", "No multiplication possible", "2-3 times", "5-10 times"], answerIndex: 0 },
           { question: "What is the price difference between auction and direct-to-consumer goat meat?", options: ["Same price", "Direct is 2-4x higher than auction", "Auction is always better", "Direct is cheaper due to marketing costs"], answerIndex: 1 }
         ], passPercent: 70 }
       ]

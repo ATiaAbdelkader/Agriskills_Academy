@@ -60,10 +60,10 @@ export const extraCourse77: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What is a healthy debt-to-asset ratio for a farm operation?", options: ["Over 80% indicates strong leveraging", "Under 30% shows solid solvency", "Exactly 50% is the industry standard", "The ratio has no impact on farm viability"], answerIndex: 1 },
+          { question: "What is a healthy debt-to-asset ratio for a farm operation?", options: ["Under 30% shows solid solvency", "Exactly 50% is the industry standard", "The ratio has no impact on farm viability", "Over 80% indicates strong leveraging"], answerIndex: 0 },
           { question: "Why is cash flow management critical in farming?", options: ["It is not important for small farms", "Expenses are front-loaded in spring but revenue arrives at harvest months later, creating dangerous cash gaps", "Farms do not have real expenses", "Cash flow only matters for businesses, not farms"], answerIndex: 1 },
-          { question: "A 1,000-acre corn farm has $700/acre total cost and expects 180 bu/acre yield. What is the breakeven price?", options: ["$2.50 per bushel", "$3.89 per bushel", "$5.00 per bushel", "$7.00 per bushel"], answerIndex: 1 },
-          { question: "Why do many farms show accounting profit but economic loss?", options: ["Accounting profit counts government subsidies", "Accounting profit ignores opportunity costs of land, labor, and capital that could earn returns elsewhere", "Economic loss is always due to bad weather", "Accounting profit is always higher than economic profit"], answerIndex: 1 }
+          { question: "A 1,000-acre corn farm has $700/acre total cost and expects 180 bu/acre yield. What is the breakeven price?", options: ["$7.00 per bushel", "$5.00 per bushel", "$3.89 per bushel", "$2.50 per bushel"], answerIndex: 2 },
+          { question: "Why do many farms show accounting profit but economic loss?", options: ["Accounting profit is always higher than economic profit", "Accounting profit counts government subsidies", "Accounting profit ignores opportunity costs of land, labor, and capital that could earn returns elsewhere", "Economic loss is always due to bad weather"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -104,8 +104,8 @@ export const extraCourse77: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What is 'basis' in agricultural commodity markets?", options: ["The foundation structure of a farm building", "The difference between local cash price and futures price, reflecting local supply/demand conditions", "The weight measurement of harvested produce", "The soil quality classification system"], answerIndex: 1 },
-          { question: "Which marketing channel typically offers the highest profit margin per unit sold?", options: ["Wholesale commodity markets", "Direct-to-consumer farmers markets at 80-100% margin", "Export markets with volume contracts", "Commodity exchange sales"], answerIndex: 1 },
+          { question: "What is 'basis' in agricultural commodity markets?", options: ["The weight measurement of harvested produce", "The soil quality classification system", "The foundation structure of a farm building", "The difference between local cash price and futures price, reflecting local supply/demand conditions"], answerIndex: 3 },
+          { question: "Which marketing channel typically offers the highest profit margin per unit sold?", options: ["Direct-to-consumer farmers markets at 80-100% margin", "Export markets with volume contracts", "Commodity exchange sales", "Wholesale commodity markets"], answerIndex: 0 },
           { question: "When is a strong local basis (closer to zero) an advantage for farmers with stored grain?", options: ["When they want to buy grain from other farmers", "When selling from storage — a strong basis means local prices are favorable relative to futures", "When planting new crops", "When applying for crop insurance"], answerIndex: 1 },
           { question: "What is the typical value multiplication when transforming fresh tomatoes into artisan sauce?", options: ["1.5x the fresh price", "2x the fresh price", "Nearly 5x the fresh price", "Over 10x the fresh price"], answerIndex: 2 }
         ], passPercent: 70 }
@@ -148,7 +148,7 @@ export const extraCourse77: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What percentage of crop insurance premiums does the federal government subsidize for typical Revenue Protection policies?", options: ["10-20% — minimal government support", "30-40% — moderate help", "60-80% — making it extremely cost-effective for farmers", "100% — fully government-funded"], answerIndex: 2 },
+          { question: "What percentage of crop insurance premiums does the federal government subsidize for typical Revenue Protection policies?", options: ["100% — fully government-funded", "60-80% — making it extremely cost-effective for farmers", "30-40% — moderate help", "10-20% — minimal government support"], answerIndex: 1 },
           { question: "What is the most effective natural risk management strategy that costs nothing in premiums?", options: ["Ignoring all risks and hoping for the best", "Buying the most expensive equipment available", "Diversification across crops, markets, and revenue streams", "Growing only one high-value crop"], answerIndex: 2 },
           { question: "Why should a farmer never forward contract more than 50-60% of expected production?", options: ["It is illegal to contract more", "To retain upside if prices rise after contracting and to avoid delivery obligations if yields fall short", "Buyers refuse contracts above 60%", "The IRS limits contract percentages"], answerIndex: 1 },
           { question: "What makes Revenue Protection (RP) insurance more valuable than Yield Protection (YP) for most farmers?", options: ["RP is cheaper than YP", "RP covers both yield losses AND price declines, protecting total revenue", "RP has no deductible", "RP is required by law"], answerIndex: 1 }
@@ -192,10 +192,10 @@ export const extraCourse77: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Which financial statement reveals when money actually moves in and out of the farm?", options: ["The balance sheet showing assets and liabilities", "The cash flow statement tracking timing of actual inflows and outflows", "The income statement showing annual profit", "The tax return filed with the IRS"], answerIndex: 1 },
-          { question: "What does a current ratio above 1.5 indicate to a farm lender?", options: ["High profitability and strong yields", "Good short-term liquidity — the farm can comfortably cover its near-term obligations", "Too much land relative to production", "Low operational efficiency"], answerIndex: 1 },
+          { question: "Which financial statement reveals when money actually moves in and out of the farm?", options: ["The income statement showing annual profit", "The tax return filed with the IRS", "The balance sheet showing assets and liabilities", "The cash flow statement tracking timing of actual inflows and outflows"], answerIndex: 3 },
+          { question: "What does a current ratio above 1.5 indicate to a farm lender?", options: ["Good short-term liquidity — the farm can comfortably cover its near-term obligations", "Too much land relative to production", "Low operational efficiency", "High profitability and strong yields"], answerIndex: 0 },
           { question: "Why can a farm show $200,000 profit on its income statement but still be unable to make a $50,000 loan payment?", options: ["The income statement is always inaccurate", "Profit is an accounting concept but cash flow reflects actual money available — inventory and receivables may not yet be cash", "Banks do not accept income statements as proof", "The farmer must have made an accounting error"], answerIndex: 1 },
-          { question: "What are the Five Cs of Credit that agricultural lenders evaluate?", options: ["Crop, Cattle, Cash, Conservation, Certification", "Character, Capacity, Capital, Collateral, Conditions", "Cost, Coverage, Credit, Cash, Commitment", "Climate, Crop, Country, Currency, Community"], answerIndex: 1 }
+          { question: "What are the Five Cs of Credit that agricultural lenders evaluate?", options: ["Climate, Crop, Country, Currency, Community", "Crop, Cattle, Cash, Conservation, Certification", "Character, Capacity, Capital, Collateral, Conditions", "Cost, Coverage, Credit, Cash, Commitment"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -236,10 +236,10 @@ export const extraCourse77: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What share of the final retail price do commodity farmers typically capture?", options: ["90% or more goes to the farmer", "20-40% — meaning most margin accrues to processors and retailers", "100% — farmers set final retail prices", "About 75% because farming is highly profitable"], answerIndex: 1 },
-          { question: "Why are residue limits (MRLs) a critical challenge for agricultural exporters?", options: ["MRLs are identical in every country worldwide", "MRLs differ significantly by country — EU standards are often 10-100x stricter than US or Codex standards for the same pesticide", "MRLs only apply to organic products", "Residue testing is never required for exports"], answerIndex: 1 },
+          { question: "What share of the final retail price do commodity farmers typically capture?", options: ["100% — farmers set final retail prices", "About 75% because farming is highly profitable", "90% or more goes to the farmer", "20-40% — meaning most margin accrues to processors and retailers"], answerIndex: 3 },
+          { question: "Why are residue limits (MRLs) a critical challenge for agricultural exporters?", options: ["MRLs differ significantly by country — EU standards are often 10-100x stricter than US or Codex standards for the same pesticide", "MRLs only apply to organic products", "Residue testing is never required for exports", "MRLs are identical in every country worldwide"], answerIndex: 0 },
           { question: "What is the most practical first step for a small producer wanting to access export markets?", options: ["Build a private port facility", "Join or form a producer organization to aggregate the volume needed for export contracts", "Immediately start exporting to the most distant markets", "Stop selling domestically and focus only on exports"], answerIndex: 1 },
-          { question: "What certification is the de facto standard for European supermarket procurement?", options: ["ISO 9001 quality management", "GlobalG.A.P. — required by most EU supermarket chains", "Fair Trade certification", "USDA Organic only"], answerIndex: 1 }
+          { question: "What certification is the de facto standard for European supermarket procurement?", options: ["USDA Organic only", "ISO 9001 quality management", "GlobalG.A.P. — required by most EU supermarket chains", "Fair Trade certification"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     },
@@ -280,10 +280,10 @@ export const extraCourse77: ExtraCourse = {
           ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Why should farmers track emerging policy trends like carbon payment schemes early rather than waiting?", options: ["Policies never change so early tracking is unnecessary", "Early movers capture compliance premiums and program payments while late movers face penalties and miss opportunities", "Tracking policies is required by law for all farmers", "Subsidy programs always decline over time"], answerIndex: 1 },
-          { question: "What gives farms the most resilience against policy shocks and market volatility?", options: ["Single-crop focus for maximum efficiency", "Diversified market channels, documented sustainability practices, and financial reserves", "Ignoring government regulations entirely", "Taking on maximum debt to expand quickly"], answerIndex: 1 },
+          { question: "Why should farmers track emerging policy trends like carbon payment schemes early rather than waiting?", options: ["Tracking policies is required by law for all farmers", "Subsidy programs always decline over time", "Policies never change so early tracking is unnecessary", "Early movers capture compliance premiums and program payments while late movers face penalties and miss opportunities"], answerIndex: 3 },
+          { question: "What gives farms the most resilience against policy shocks and market volatility?", options: ["Diversified market channels, documented sustainability practices, and financial reserves", "Ignoring government regulations entirely", "Taking on maximum debt to expand quickly", "Single-crop focus for maximum efficiency"], answerIndex: 0 },
           { question: "Which government programs typically provide the best return on investment for most farmers?", options: ["Commodity price support payments", "Conservation cost-share programs like EQIP and CSP that cover 50-75% of practice costs", "Trade tariff payments", "Farm loan interest rate subsidies only"], answerIndex: 1 },
-          { question: "How does the EU Deforestation Regulation (EUDR) affect global agricultural supply chains?", options: ["It has no impact on farming practices", "It requires proof that imported commodities did not cause deforestation, reshaping supply chains and creating premiums for compliant exporters", "It only affects European farmers", "It eliminates all tariffs on agricultural imports"], answerIndex: 1 }
+          { question: "How does the EU Deforestation Regulation (EUDR) affect global agricultural supply chains?", options: ["It eliminates all tariffs on agricultural imports", "It has no impact on farming practices", "It requires proof that imported commodities did not cause deforestation, reshaping supply chains and creating premiums for compliant exporters", "It only affects European farmers"], answerIndex: 2 }
         ], passPercent: 70 }
       ]
     }

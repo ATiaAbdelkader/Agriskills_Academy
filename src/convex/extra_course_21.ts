@@ -93,32 +93,32 @@ export const extraCourse21: ExtraCourse = {
             {
               question: "Why does a $30,000 compact tractor on a 2-acre farm represent poor economics?",
               options: [
+                "Tractors cannot operate on small farms",
                 "Tractors are always a bad investment",
                 "The payback period exceeds 60 years — labour savings are only $500/year",
                 "Two-acre farms do not need any equipment",
-                "Tractors cannot operate on small farms",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "How do equipment sharing cooperatives improve tractor productivity?",
               options: [
-                "They make tractors faster",
-                "Three farms using 30–40 days each means 90–120 productive days instead of 30",
                 "Co-ops provide free maintenance",
                 "Sharing has no measurable benefit",
+                "They make tractors faster",
+                "Three farms using 30–40 days each means 90–120 productive days instead of 30",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "The total cost of owning a $25,000 compact tractor is approximately:",
               options: [
-                "$100/year",
                 "$3,500/year including fuel, maintenance, insurance, and depreciation",
                 "$0 if you maintain it yourself",
                 "Only the purchase price, paid once",
+                "$100/year",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "A two-wheel tractor at $1,500 saves 200 hours of hand labour per season. At $5/hour, the payback period is:",
@@ -204,32 +204,32 @@ export const extraCourse21: ExtraCourse = {
             {
               question: "Why is the broadfork superior to a rototiller for soil preparation?",
               options: [
+                "It requires no physical effort",
                 "It is faster than a motorised tiller",
                 "It aerates without inverting soil layers, preserving fungal networks and microbial habitat",
                 "It costs less to purchase",
-                "It requires no physical effort",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "What makes high-carbon steel blades better than mild steel?",
               options: [
-                "They are lighter",
-                "They hold an edge 3–5× longer and can be re-sharpened hundreds of times",
                 "They never need sharpening",
                 "They are cheaper to produce",
+                "They are lighter",
+                "They hold an edge 3–5× longer and can be re-sharpened hundreds of times",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "A seamless ferrule on a hand tool is important because:",
               options: [
-                "It looks more professional",
                 "A riveted ferrule is a failure point that will break under stress",
                 "It makes the tool heavier",
                 "Ferrules are purely decorative",
+                "It looks more professional",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "How much area can a broadfork operator prepare in 15 minutes?",
@@ -315,32 +315,32 @@ export const extraCourse21: ExtraCourse = {
             {
               question: "Why are gear-driven transmissions superior to belt-drive in two-wheel tractors?",
               options: [
+                "Gear-driven units require more maintenance",
                 "Gear-driven units are lighter",
                 "Gears transfer power directly without slipping, even under heavy load in rocky or wet conditions",
                 "Belt-drive units produce more horsepower",
-                "Gear-driven units require more maintenance",
-              ],
-              answerIndex: 1,
-            },
-            {
-              question: "How many dedicated machines does a single two-wheel tractor with attachments replace?",
-              options: [
-                "1",
-                "3",
-                "7+ (tiller, mower, plow, seeder, chipper, etc.)",
-                "None — each task needs a dedicated machine",
               ],
               answerIndex: 2,
             },
             {
+              question: "How many dedicated machines does a single two-wheel tractor with attachments replace?",
+              options: [
+                "None — each task needs a dedicated machine",
+                "1",
+                "3",
+                "7+ (tiller, mower, plow, seeder, chipper, etc.)",
+              ],
+              answerIndex: 3,
+            },
+            {
               question: "The real value of a two-wheel tractor is:",
               options: [
-                "It is the fastest machine available",
                 "Attachment versatility — one engine powers 7+ different implements",
                 "It requires no maintenance",
                 "It looks impressive at market",
+                "It is the fastest machine available",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "Why should you avoid cheap belt-drive imports?",
@@ -426,12 +426,12 @@ export const extraCourse21: ExtraCourse = {
             {
               question: "Why should you never replace a shear bolt with a regular bolt?",
               options: [
+                "Shear bolts are decorative only",
                 "Regular bolts are more expensive",
                 "The shear bolt is designed to break under excess load, protecting the transmission from catastrophic damage",
                 "Regular bolts do not fit the hole",
-                "Shear bolts are decorative only",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "When using a front loader full of gravel, you should add:",
@@ -446,22 +446,22 @@ export const extraCourse21: ExtraCourse = {
             {
               question: "Standard PTO speed for most implements is:",
               options: [
-                "100 RPM",
-                "540 RPM",
                 "10,000 RPM",
                 "10 RPM",
+                "100 RPM",
+                "540 RPM",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "What should you check before operating any PTO-driven implement?",
               options: [
-                "The weather forecast",
                 "The master shield is in place and the shear bolt is the correct specification",
                 "The fuel colour",
                 "Nothing — PTOs are self-monitoring",
+                "The weather forecast",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
           ],
         },
@@ -557,22 +557,22 @@ export const extraCourse21: ExtraCourse = {
             {
               question: "Why should you start the engine monthly during winter storage?",
               options: [
+                "Winter starting has no benefit",
                 "To keep the battery fully charged",
                 "To keep oil circulating and prevent seals from drying out",
                 "To use up old fuel",
-                "Winter starting has no benefit",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "PTO-related injuries in agriculture are characterised by:",
               options: [
-                "Minor scratches only",
-                "Among the most severe — amputations and fatalities from unshielded PTOs",
                 "No injuries occur from PTOs",
                 "Only hearing damage",
+                "Minor scratches only",
+                "Among the most severe — amputations and fatalities from unshielded PTOs",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -648,12 +648,12 @@ export const extraCourse21: ExtraCourse = {
             {
               question: "NDVI imaging detects crop stress how far before it becomes visible to the naked eye?",
               options: [
-                "1 day before",
                 "7–14 days before visible symptoms appear",
                 "Only at the same time as visible symptoms",
                 "6 months before",
+                "1 day before",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "How does GPS auto-steer reduce input waste?",
@@ -668,22 +668,22 @@ export const extraCourse21: ExtraCourse = {
             {
               question: "What is the most cost-effective entry point into precision agriculture?",
               options: [
+                "Precision tools are too expensive for smallholders",
                 "A $50,000 satellite imaging subscription",
                 "A $50 smartphone soil test kit that provides immediate actionable data",
                 "A $100,000 GPS-guided tractor",
-                "Precision tools are too expensive for smallholders",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "How many layers does the precision agriculture technology stack contain?",
               options: [
-                "2 (data and action)",
-                "4 (data collection, analysis, prescription, execution)",
                 "7",
                 "1 (drones only)",
+                "2 (data and action)",
+                "4 (data collection, analysis, prescription, execution)",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },

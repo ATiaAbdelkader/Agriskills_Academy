@@ -100,12 +100,12 @@ export const extraCourse24: ExtraCourse = {
             {
               question: "Why is the disease triangle concept important for farmers?",
               options: [
-                "It predicts the exact date a disease will appear",
-                "It reveals multiple intervention points — any one removed prevents disease",
                 "It determines which pesticide to use",
                 "It only applies to fungal diseases",
+                "It predicts the exact date a disease will appear",
+                "It reveals multiple intervention points — any one removed prevents disease",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "A farmer notices yellow leaves after applying herbicide to a nearby field. Is this biotic or abiotic?",
@@ -120,12 +120,12 @@ export const extraCourse24: ExtraCourse = {
             {
               question: "Which step in the disease cycle can be interrupted by crop rotation?",
               options: [
-                "Penetration — rotation prevents spores from landing",
-                "Dissemination — rotation stops wind spread",
                 "Inoculum buildup — rotation starves soilborne pathogens of their host",
                 "Sporulation — rotation changes humidity levels",
+                "Penetration — rotation prevents spores from landing",
+                "Dissemination — rotation stops wind spread",
               ],
-              answerIndex: 2,
+              answerIndex: 0,
             },
             {
               question: "A farmer sprays fungicide on a crop that actually has iron deficiency. What is the likely outcome?",
@@ -211,42 +211,42 @@ export const extraCourse24: ExtraCourse = {
             {
               question: "A farmer sees angular spots on tomato leaves, with each spot stopping at a leaf vein. What type of pathogen is most likely?",
               options: [
-                "Fungal — powdery mildew",
                 "Viral — mosaic virus",
                 "Bacterial — the veins act as barriers that bacteria cannot easily cross",
                 "Nematode — root feeding causes leaf spotting",
+                "Fungal — powdery mildew",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
             {
               question: "You cut open a wilted tomato stem and see brown discoloration inside the vascular tissue. What does this indicate?",
               options: [
+                "Physical damage from wind",
                 "Nitrogen deficiency affects stems first",
                 "Fusarium or Verticillium wilt — vascular pathogens blocking water transport",
                 "Herbicide damage always discolors stems",
-                "Physical damage from wind",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Why is it important to examine multiple plants before diagnosing a disease?",
               options: [
-                "Single leaves always show multiple diseases simultaneously",
-                "A single leaf can be misleading — field patterns reveal the true cause",
                 "Diseases only affect every other plant in a row",
                 "You need at least 50 plants to take a statistical sample",
+                "Single leaves always show multiple diseases simultaneously",
+                "A single leaf can be misleading — field patterns reveal the true cause",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Dark, water-soaked lesions that spread rapidly across potato leaves within days are characteristic of which disease?",
               options: [
-                "Early blight (Alternaria)",
-                "Powdery mildew",
                 "Late blight (Phytophthora infestans)",
                 "Bacterial speck",
+                "Early blight (Alternaria)",
+                "Powdery mildew",
               ],
-              answerIndex: 2,
+              answerIndex: 0,
             },
           ],
         },
@@ -332,32 +332,32 @@ export const extraCourse24: ExtraCourse = {
             {
               question: "What makes powdery mildew unique compared to most other fungal diseases?",
               options: [
+                "It only infects roots, not leaves",
                 "It only affects tropical crops",
                 "Its spores germinate WITHOUT free water on leaves — humidity alone is sufficient",
                 "It cannot be controlled by any organic method",
-                "It only infects roots, not leaves",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "When is the most effective time to apply a copper fungicide spray?",
               options: [
-                "After all leaves have fallen off",
-                "Preventively on a dry day before expected rain or disease-favorable weather",
                 "Only after 50% of the crop is visibly infected",
                 "During heavy rain when the pathogen is most active",
+                "After all leaves have fallen off",
+                "Preventively on a dry day before expected rain or disease-favorable weather",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Why is Bordeaux mixture (copper sulfate + lime) preferred over copper sulfate alone?",
               options: [
-                "It costs less to produce",
                 "Lime neutralizes the acidity of copper sulfate, reducing plant damage and improving adhesion",
                 "Copper sulfate alone does not kill fungi",
                 "Lime adds essential nutrients to the crop",
+                "It costs less to produce",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
           ],
         },
@@ -443,22 +443,22 @@ export const extraCourse24: ExtraCourse = {
             {
               question: "A farmer finds a tomato plant with mosaic-patterned leaves. What should be the FIRST action?",
               options: [
+                "Wait two weeks to see if symptoms improve on their own",
                 "Apply a copper spray to the entire field",
                 "Remove and bag the infected plant immediately — viruses have no cure and spread via insect vectors",
                 "Increase watering to help the plant recover",
-                "Wait two weeks to see if symptoms improve on their own",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "Which of these is the most effective way to prevent bacterial spread between plants?",
               options: [
-                "Spraying with copper sulfate after symptoms appear",
-                "Using drip irrigation instead of overhead sprinklers to keep foliage dry",
                 "Planting in full shade to reduce temperature",
                 "Increasing fertilizer application",
+                "Spraying with copper sulfate after symptoms appear",
+                "Using drip irrigation instead of overhead sprinklers to keep foliage dry",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
             {
               question: "Why should you NEVER compost plants infected with viral diseases?",
@@ -564,22 +564,22 @@ export const extraCourse24: ExtraCourse = {
             {
               question: "How does Trichoderma protect plants from soilborne fungal diseases?",
               options: [
+                "It attracts beneficial insects that eat pathogen spores",
                 "It releases a chemical that sterilizes all soil organisms",
                 "It colonizes the root zone and attacks pathogens through mycoparasitism and antibiosis",
                 "It grows taller than the crop and shades out pathogens",
-                "It attracts beneficial insects that eat pathogen spores",
               ],
-              answerIndex: 1,
+              answerIndex: 2,
             },
             {
               question: "A farmer sprays Bt (Bacillus thuringiensis) to control caterpillars. Should they be concerned about harming bees?",
               options: [
-                "Yes — Bt kills all insects indiscriminately",
-                "No — Bt produces crystal proteins toxic only to caterpillars, not to bees or beneficial insects",
                 "Yes — but only if spraying during peak bee foraging hours",
                 "Yes — Bt is highly toxic to all pollinators",
+                "Yes — Bt kills all insects indiscriminately",
+                "No — Bt produces crystal proteins toxic only to caterpillars, not to bees or beneficial insects",
               ],
-              answerIndex: 1,
+              answerIndex: 3,
             },
           ],
         },
@@ -665,12 +665,12 @@ export const extraCourse24: ExtraCourse = {
             {
               question: "Why can relying on a single resistance gene be risky over multiple seasons?",
               options: [
-                "Resistance genes degrade in quality over time",
                 "Pathogen populations can evolve new races that overcome single-gene resistance",
                 "Single genes only work in certain soil types",
                 "Resistance genes are only effective in greenhouse conditions",
+                "Resistance genes degrade in quality over time",
               ],
-              answerIndex: 1,
+              answerIndex: 0,
             },
             {
               question: "What is the correct four-step process for selecting disease-resistant varieties?",

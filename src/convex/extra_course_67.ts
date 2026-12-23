@@ -57,10 +57,10 @@ export const extraCourse67: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "How much less water do vertical farms use compared to conventional farming?", options: ["50% less", "75% less", "95% less through closed-loop recirculation", "Same amount"], answerIndex: 2 },
-          { question: "Why is vertical farming currently uneconomical for staple grains like wheat and rice?", options: ["Grains cannot grow indoors", "Grains require massive scale at low margins, which cannot justify the premium infrastructure costs of vertical farming", "Vertical farms cannot provide enough sunlight", "Grains need soil to grow"], answerIndex: 1 },
+          { question: "How much less water do vertical farms use compared to conventional farming?", options: ["75% less", "95% less through closed-loop recirculation", "Same amount", "50% less"], answerIndex: 1 },
+          { question: "Why is vertical farming currently uneconomical for staple grains like wheat and rice?", options: ["Grains need soil to grow", "Grains cannot grow indoors", "Grains require massive scale at low margins, which cannot justify the premium infrastructure costs of vertical farming", "Vertical farms cannot provide enough sunlight"], answerIndex: 2 },
           { question: "What is the projected global vertical farming market size by 2030?", options: ["$5 billion", "$15 billion", "$35.3 billion at 26% CAGR", "$100 billion"], answerIndex: 2 },
-          { question: "Which crop categories currently make vertical farming economically viable?", options: ["Wheat, rice, and corn", "High-value, fast-turnover crops: leafy greens, herbs, microgreens, and strawberries", "All crops are equally viable", "Only root vegetables"], answerIndex: 1 }
+          { question: "Which crop categories currently make vertical farming economically viable?", options: ["All crops are equally viable", "Only root vegetables", "Wheat, rice, and corn", "High-value, fast-turnover crops: leafy greens, herbs, microgreens, and strawberries"], answerIndex: 3 }
         ], passPercent: 70 }
       ]
     },
@@ -98,10 +98,10 @@ export const extraCourse67: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "Which soilless system uses the least water overall?", options: ["Deep Water Culture", "Aeroponics (98% less than soil, 40% less than hydroponics)", "NFT hydroponics", "Aquaponics"], answerIndex: 1 },
+          { question: "Which soilless system uses the least water overall?", options: ["Aeroponics (98% less than soil, 40% less than hydroponics)", "NFT hydroponics", "Aquaponics", "Deep Water Culture"], answerIndex: 0 },
           { question: "Why is aeroponic failure tolerance only 15-30 minutes compared to 4-8 hours for DWC?", options: ["Aeroponics uses weaker pumps", "Roots suspended in air dry out within minutes without misting, while DWC roots are already submerged in oxygenated water", "Aeroponic plants are weaker", "DWC systems have bigger tanks"], answerIndex: 1 },
           { question: "What is the biological maturation period for a new aquaponics system before adding plants?", options: ["1-2 days", "1 week", "4-6 weeks to establish ammonia-oxidizing bacterial colonies", "3 months"], answerIndex: 2 },
-          { question: "Why do 90% of commercial vertical farms use hydroponics rather than aeroponics?", options: ["Aeroponics cannot grow food", "Hydroponics offers the best balance of reliability, cost, and scalability for most operations", "Hydroponics uses more water", "Aeroponics is cheaper"], answerIndex: 1 }
+          { question: "Why do 90% of commercial vertical farms use hydroponics rather than aeroponics?", options: ["Hydroponics uses more water", "Aeroponics is cheaper", "Aeroponics cannot grow food", "Hydroponics offers the best balance of reliability, cost, and scalability for most operations"], answerIndex: 3 }
         ], passPercent: 70 }
       ]
     },
@@ -140,10 +140,10 @@ export const extraCourse67: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What percentage of operating costs do HVAC and dehumidification systems typically represent in a vertical farm?", options: ["10-15%", "20-35% -- the second largest cost after lighting", "60-70%", "5%"], answerIndex: 1 },
+          { question: "What percentage of operating costs do HVAC and dehumidification systems typically represent in a vertical farm?", options: ["20-35% -- the second largest cost after lighting", "60-70%", "5%", "10-15%"], answerIndex: 0 },
           { question: "At what CO2 concentration does photosynthesis increase by approximately 30-50% above ambient levels?", options: ["420 ppm (normal air)", "800-1200 ppm -- the optimal enrichment range", "2000-3000 ppm", "CO2 has no measurable effect on indoor crop growth"], answerIndex: 1 },
           { question: "How many square feet can one worker manage at Level 4 (fully automated) vertical farming?", options: ["2,000-5,000 sq ft", "15,000-50,000 sq ft", "50,000-100,000+ sq ft with AI crop management", "Automation requires more workers, not fewer"], answerIndex: 2 },
-          { question: "What is the target total energy cost per kWh for commercial vertical farming viability?", options: ["$0.01/kWh", "Below $0.15/kWh blended -- competitive with imported produce in urban markets", "$0.50/kWh", "Energy cost is irrelevant to viability"], answerIndex: 1 }
+          { question: "What is the target total energy cost per kWh for commercial vertical farming viability?", options: ["$0.50/kWh", "Energy cost is irrelevant to viability", "$0.01/kWh", "Below $0.15/kWh blended -- competitive with imported produce in urban markets"], answerIndex: 3 }
         ], passPercent: 70 }
       ]
     },
@@ -182,10 +182,10 @@ export const extraCourse67: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "How many days does it take microgreens to reach harvest, and what is their typical revenue per square meter per year?", options: ["28-35 days, $150-300/m2/year", "60-90 days, $120-250/m2/year", "7-14 days to harvest, $1,500-2,500/m2/year -- the highest-value vertical farm crop", "120+ days, $50-100/m2/year"], answerIndex: 2 },
+          { question: "How many days does it take microgreens to reach harvest, and what is their typical revenue per square meter per year?", options: ["7-14 days to harvest, $1,500-2,500/m2/year -- the highest-value vertical farm crop", "120+ days, $50-100/m2/year", "28-35 days, $150-300/m2/year", "60-90 days, $120-250/m2/year"], answerIndex: 0 },
           { question: "Why should new vertical farm operators start with a small pilot before scaling?", options: ["Pilots are required by law", "To prove they can grow the crop, sell the crop, and make a margin before committing large capital -- many failures came from scaling before unit economics were proven", "Small farms are more profitable", "Investors require pilot data"], answerIndex: 1 },
           { question: "What is the typical break-even period for a well-run 10,000 sq ft commercial vertical farm?", options: ["3-6 months", "6-12 months", "18-30 months with $600K-1.2M capital investment", "5-7 years"], answerIndex: 2 },
-          { question: "Which business model offers the highest margins but requires the most marketing effort?", options: ["B2B restaurant supply (30-40% margin)", "Food service/processing (15-25% margin)", "Direct-to-consumer subscription boxes (50-65% margin but requires customer acquisition)", "Contract growing (20-30% margin)"], answerIndex: 2 }
+          { question: "Which business model offers the highest margins but requires the most marketing effort?", options: ["Contract growing (20-30% margin)", "B2B restaurant supply (30-40% margin)", "Food service/processing (15-25% margin)", "Direct-to-consumer subscription boxes (50-65% margin but requires customer acquisition)"], answerIndex: 3 }
         ], passPercent: 70 }
       ]
     },
@@ -224,8 +224,8 @@ export const extraCourse67: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What pH range keeps nutrients available for most hydroponic crops, and why does pH matter more than nutrient concentration?", options: ["4.0-4.5 -- acidic is always better", "5.5-6.5 -- pH is the gatekeeper of nutrient availability; all 16 essential elements are soluble only in this range", "7.0-7.5 -- neutral is safest", "8.0-8.5 -- alkaline prevents disease"], answerIndex: 1 },
-          { question: "Why must nutrient solution temperature be kept below 20 C?", options: ["To save electricity on cooling", "Warm water holds less dissolved oxygen (below 5 mg/L) and dramatically increases Pythium root rot risk", "Plants grow faster in warm water", "It only affects the taste of herbs"], answerIndex: 1 },
+          { question: "What pH range keeps nutrients available for most hydroponic crops, and why does pH matter more than nutrient concentration?", options: ["8.0-8.5 -- alkaline prevents disease", "7.0-7.5 -- neutral is safest", "5.5-6.5 -- pH is the gatekeeper of nutrient availability; all 16 essential elements are soluble only in this range", "4.0-4.5 -- acidic is always better"], answerIndex: 2 },
+          { question: "Why must nutrient solution temperature be kept below 20 C?", options: ["Warm water holds less dissolved oxygen (below 5 mg/L) and dramatically increases Pythium root rot risk", "Plants grow faster in warm water", "It only affects the taste of herbs", "To save electricity on cooling"], answerIndex: 0 },
           { question: "What is the single most common beginner mistake in hydroponic nutrient management?", options: ["Using too much fertilizer", "Not checking pH daily -- a crop at pH 5.8 can show severe deficiency within 48 hours if pH drifts to 7.0", "Using RO water", "Changing nutrients weekly"], answerIndex: 1 },
           { question: "How much cost savings can advanced growers achieve by mixing nutrients from individual salts versus using pre-mixed commercial nutrients?", options: ["5-10% savings", "10-20% savings", "40-60% cost savings with individual salts", "Pre-mixed is always cheaper"], answerIndex: 2 }
         ], passPercent: 70 }
@@ -265,9 +265,9 @@ export const extraCourse67: ExtraCourse = {
         ],
         },
         { type: "quiz", title: "Module Quiz", questions: [
-          { question: "What are the two main pest entry routes into a sealed vertical farm?", options: ["Wind and rain -- always present", "People (clothing, tools) and incoming plant material -- the only entry vectors in a sealed facility", "Soil contamination", "LED lighting attracts insects"], answerIndex: 1 },
-          { question: "Why does biological pest control work better indoors than outdoors?", options: ["Indoor pests are weaker", "No wind to blow predators away, no rain to wash them off, and no competing wild populations -- predators stay where released", "Indoor temperatures kill pests faster", "Biocontrol does not work indoors"], answerIndex: 1 },
-          { question: "What should you NEVER use for sanitation between crop cycles in a vertical farm?", options: ["Food-grade peracetic acid (PAA)", "UV-C sterilization", "Bleach -- it corrodes equipment and leaves residue harmful to the next crop", "Clean water rinse"], answerIndex: 2 },
+          { question: "What are the two main pest entry routes into a sealed vertical farm?", options: ["Soil contamination", "LED lighting attracts insects", "Wind and rain -- always present", "People (clothing, tools) and incoming plant material -- the only entry vectors in a sealed facility"], answerIndex: 3 },
+          { question: "Why does biological pest control work better indoors than outdoors?", options: ["No wind to blow predators away, no rain to wash them off, and no competing wild populations -- predators stay where released", "Indoor temperatures kill pests faster", "Biocontrol does not work indoors", "Indoor pests are weaker"], answerIndex: 0 },
+          { question: "What should you NEVER use for sanitation between crop cycles in a vertical farm?", options: ["UV-C sterilization", "Bleach -- it corrodes equipment and leaves residue harmful to the next crop", "Clean water rinse", "Food-grade peracetic acid (PAA)"], answerIndex: 1 },
           { question: "What is the primary cause of Pythium root rot in hydroponic systems?", options: ["Too much light", "Warm nutrient solution above 22C combined with low dissolved oxygen below 5 mg/L", "Over-fertilization", "pH too low"], answerIndex: 1 }
         ], passPercent: 70 }
       ]
