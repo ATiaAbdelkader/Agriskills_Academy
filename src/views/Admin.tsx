@@ -58,6 +58,22 @@ import { toast } from "sonner";
 
 type CourseDoc = Doc<"courses">;
 
+/** Lightweight catalog row returned by `courses.list`. */
+type CatalogRow = {
+  _id: Id<"courses">;
+  slug: string;
+  title: string;
+  category: string;
+  description: string;
+  priceCents: number;
+  durationMinutes: number;
+  order: number;
+  published: boolean;
+  instructor?: string;
+  instructorTitle?: string;
+  moduleCount?: number;
+};
+
 function SectionHeader({
   prompt,
   title,
@@ -237,9 +253,23 @@ function CoursesTab() {
   const [instructorTitle, setInstructorTitle] = useState("");
   const [submitting, setSubmitting] = useState(false);
 
-  const [contentCourse, setContentCourse] = useState<CourseDoc | null>(null);
-  const [previewCourse, setPreviewCourse] = useState<CourseDoc | null>(null);
-  const [editing, setEditing] = useState<CourseDoc | null>(null);
+  // The content editor and preview need the full course document. The list
+  // only carries summaries, so load the selected course by id when opened.
+  const [contentCourseId, setContentCourseId] = useState<Id<"courses"> | null>(
+    null,
+  );
+  const [previewCourseId, setPreviewCourseId] = useState<Id<"courses"> | null>(
+    null,
+  );
+  const contentCourseFull = useQuery(
+    api.courses.getById,
+    contentCourseId ? { courseId: contentCourseId } : "skip",
+  ) as CourseDoc | null | undefined;
+  const previewCourseFull = useQuery(
+    api.courses.getById,
+    previewCourseId ? { courseId: previewCourseId } : "skip",
+  ) as CourseDoc | null | undefined;
+  const [editing, setEditing] = useState<CatalogRow | null>(null);
   const [editTitle, setEditTitle] = useState("");
   const [editCategory, setEditCategory] = useState("");
   const [editDescription, setEditDescription] = useState("");
@@ -249,7 +279,7 @@ function CoursesTab() {
   const [editInstructorTitle, setEditInstructorTitle] = useState("");
   const [saving, setSaving] = useState(false);
 
-  const openEdit = (course: CourseDoc) => {
+  const openEdit = (course: CatalogRow) => {
     setEditing(course);
     setEditTitle(course.title);
     setEditCategory(course.category);
@@ -315,7 +345,7 @@ function CoursesTab() {
     }
   };
 
-  const handleTogglePublish = async (course: CourseDoc) => {
+  const handleTogglePublish = async (course: CatalogRow) => {
     try {
       await updateCourse({ id: course._id, published: !course.published });
       toast.success(course.published ? "Course unpublished." : "Course published.");
@@ -324,7 +354,7 @@ function CoursesTab() {
     }
   };
 
-  const handleDelete = async (course: CourseDoc) => {
+  const handleDelete = async (course: CatalogRow) => {
     if (!window.confirm(`Delete "${course.title}" and its sessions?`)) return;
     try {
       await removeCourse({ id: course._id });
@@ -456,8 +486,8 @@ function CoursesTab() {
                 {course.title}
               </Link>
               <span className="block text-[11px] text-muted-foreground">
-                {(course.modules?.length ?? 1)}{" "}
-                {(course.modules?.length ?? 1) === 1 ? "module" : "modules"}
+                {(course.moduleCount ?? 1)}{" "}
+                {(course.moduleCount ?? 1) === 1 ? "module" : "modules"}
               </span>
             </span>
             <span className="hidden truncate text-xs text-muted-foreground sm:block">
@@ -498,7 +528,7 @@ function CoursesTab() {
                 variant="outline"
                 size="sm"
                 className="h-7 px-2 text-[11px]"
-                onClick={() => setPreviewCourse(course)}
+                onClick={() => setPreviewCourseId(course._id)}
               >
                 preview
               </Button>
@@ -506,7 +536,7 @@ function CoursesTab() {
                 variant="outline"
                 size="sm"
                 className="h-7 px-2 text-[11px]"
-                onClick={() => setContentCourse(course)}
+                onClick={() => setContentCourseId(course._id)}
               >
                 content
               </Button>
@@ -612,22 +642,26 @@ function CoursesTab() {
         </DialogContent>
       </Dialog>
 
-      <ContentEditor
-        key={contentCourse?._id ?? "none"}
-        course={contentCourse}
-        open={contentCourse !== null}
-        onOpenChange={(open) => {
-          if (!open) setContentCourse(null);
-        }}
-      />
+      {contentCourseId && contentCourseFull && (
+        <ContentEditor
+          key={contentCourseFull._id}
+          course={contentCourseFull}
+          open={true}
+          onOpenChange={(open) => {
+            if (!open) setContentCourseId(null);
+          }}
+        />
+      )}
 
-      <CoursePreviewDialog
-        course={previewCourse}
-        open={previewCourse !== null}
-        onOpenChange={(open) => {
-          if (!open) setPreviewCourse(null);
-        }}
-      />
+      {previewCourseId && previewCourseFull && (
+        <CoursePreviewDialog
+          course={previewCourseFull}
+          open={true}
+          onOpenChange={(open) => {
+            if (!open) setPreviewCourseId(null);
+          }}
+        />
+      )}
     </div>
   );
 }// ---------------------------------------------------------------------------

@@ -39,7 +39,7 @@ export default function Certificate() {
       : "";
   const studentName =
     user?.name?.trim() || (user?.email ? user.email.split("@")[0] : "Student");
-  const moduleCount = course?.modules?.length ?? (course ? 1 : 0);
+  const moduleCount = course?.moduleCount ?? (course ? 1 : 0);
 
   // One-click "save pdf" from the certificates gallery: ?print=1 opens the
   // print dialog automatically once the certificate has painted.

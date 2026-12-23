@@ -17,6 +17,11 @@ export interface FallbackCourse {
   instructor: string;
   instructorTitle: string;
   published: boolean;
+  moduleCount?: number;
+  moduleTitles?: string[];
+  moduleHasQuiz?: boolean[];
+  quizCount?: number;
+  paragraphCount?: number;
 }
 
 export const fallbackCatalog: FallbackCourse[] = [

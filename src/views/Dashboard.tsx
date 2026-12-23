@@ -69,14 +69,14 @@ export default function Dashboard() {
     .filter((p) => p.status !== "completed" && p.lastModuleIndex != null)
     .map((p) => {
       const course = (courses ?? []).find((c) => c._id === p.courseId);
-      const moduleCount = course?.modules?.length ?? 0;
+      const moduleCount = course?.moduleCount ?? 0;
       const moduleIndex = p.lastModuleIndex ?? 0;
       return {
         courseId: p.courseId,
         courseSlug: course?.slug ?? p.courseSlug,
         courseTitle: course?.title ?? p.courseTitle,
         moduleIndex,
-        moduleTitle: course?.modules?.[moduleIndex]?.title ?? "",
+        moduleTitle: course?.moduleTitles?.[moduleIndex] ?? "",
         moduleCount,
         updatedAt: p.updatedAt,
         percent: Math.min(99, Math.round((moduleIndex / Math.max(1, moduleCount)) * 100)),
@@ -102,7 +102,8 @@ export default function Dashboard() {
         if (best && topic.timesWrong <= best.timesWrong) continue;
         const course = (courses ?? []).find((c) => c._id === row.courseId);
         const moduleIndex =
-          course?.modules?.findIndex((m) => m.title === topic.moduleTitle) ?? -1;
+          course?.moduleTitles?.findIndex((title: string) => title === topic.moduleTitle) ??
+          -1;
         best = {
           ...topic,
           courseTitle: row.courseTitle,

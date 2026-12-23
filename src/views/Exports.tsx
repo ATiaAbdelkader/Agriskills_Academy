@@ -63,7 +63,7 @@ export default function Exports() {
     (progress ?? []).forEach((p) => {
       const course = (courses ?? []).find((c) => c._id === p.courseId);
       const title = course?.title ?? "Course";
-      const totalModules = course?.modules?.length ?? 0;
+      const totalModules = course?.moduleCount ?? 0;
       content += `| ${title} | ${p.status.toUpperCase()} | ${totalModules > 0 ? `${(p.lastModuleIndex ?? 0) + 1}/${totalModules}` : "—"} | ${new Date(p.updatedAt).toLocaleDateString()} |\n`;
     });
 
@@ -113,23 +113,21 @@ export default function Exports() {
 
     inProgress.forEach((p) => {
       const course = (courses ?? []).find((c) => c._id === p.courseId);
-      const modules = course?.modules ?? [];
+      const moduleTitles: string[] = course?.moduleTitles ?? [];
+      const moduleHasQuiz: boolean[] = course?.moduleHasQuiz ?? [];
       const currentModule = p.lastModuleIndex ?? 0;
 
       content += `## ${course?.title ?? "Course"}\n\n`;
-      content += `Progress: Module ${currentModule + 1} of ${modules.length}\n\n`;
+      content += `Progress: Module ${currentModule + 1} of ${moduleTitles.length}\n\n`;
       content += `### Remaining Modules\n\n`;
 
-      for (let i = currentModule; i < modules.length; i++) {
-        const mod = modules[i];
+      for (let i = currentModule; i < moduleTitles.length; i++) {
         const isCurrent = i === currentModule;
-        content += `${isCurrent ? "▶" : "○"} **Module ${i + 1}: ${mod.title}**\n`;
+        content += `${isCurrent ? "▶" : "○"} **Module ${i + 1}: ${moduleTitles[i]}**\n`;
         if (isCurrent) {
           content += `  → Currently in progress\n`;
         }
-        // Check if there's a quiz
-        const hasQuiz = mod.content.some((b) => b.type === "quiz");
-        if (hasQuiz) {
+        if (moduleHasQuiz[i]) {
           content += `  → Module quiz (pass to continue)\n`;
         }
         content += `\n`;

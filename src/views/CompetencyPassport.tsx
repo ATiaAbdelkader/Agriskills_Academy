@@ -72,7 +72,7 @@ export default function CompetenciesPage() {
           if (p.bestQuizScore && p.bestQuizScore >= 80) level = 4;
         } else if (p.lastModuleIndex != null && p.lastModuleIndex > 0) {
           // In progress: level based on modules completed
-          const moduleProgress = p.lastModuleIndex / (course.modules?.length ?? 1);
+          const moduleProgress = p.lastModuleIndex / (course.moduleCount ?? 1);
           if (moduleProgress > 0.5) level = 2;
           else if (moduleProgress > 0.2) level = 1;
         }

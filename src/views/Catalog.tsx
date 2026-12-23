@@ -60,15 +60,7 @@ export default function Catalog() {
     return published.filter((c) => {
       if (category && c.category !== category) return false;
       if (!q) return true;
-      const topics = (c.modules ?? [])
-        .flatMap((m) => [
-          m.title,
-          ...m.content
-            .filter((b) => b.type === "quiz")
-            .map((b) => (b.type === "quiz" ? b.title : "")),
-        ])
-        .filter(Boolean)
-        .join(" ");
+      const topics = (c.moduleTitles ?? []).join(" ");
       return (
         c.title.toLowerCase().includes(q) ||
         c.description.toLowerCase().includes(q) ||
@@ -306,7 +298,7 @@ export default function Catalog() {
                             {course.category}
                           </span>
                           {(() => {
-                            const modCount = course.modules?.length ?? 0;
+                            const modCount = course.moduleCount ?? 0;
                             if (modCount >= 6) return (
                               <span className="rounded-full bg-agri-amber/10 px-2 py-0.5 text-[10px] font-medium text-agri-amber">
                                 Advanced
@@ -371,10 +363,10 @@ export default function Catalog() {
                             <Clock className="size-3.5" />
                             {course.durationMinutes}m
                           </span>
-                          {course.modules && course.modules.length > 0 && (
+                          {(course.moduleCount ?? 0) > 0 && (
                             <span className="flex items-center gap-1">
                               <BookOpen className="size-3.5" />
-                              {course.modules.length} mod
+                              {course.moduleCount} mod
                             </span>
                           )}
                         </span>

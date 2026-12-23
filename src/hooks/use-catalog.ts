@@ -16,7 +16,9 @@ export function isConvexConfigured(): boolean {
 const CONVEX_READY = isConvexConfigured();
 
 /**
- * Subscribes to the training catalog.
+ * Subscribes to the training catalog. `courses.list` returns lightweight
+ * summaries (metadata and module outline); the course reader loads the full
+ * content for one course through `courses.getBySlug`.
  *
  * Seeding is a server-side concern: scheduled.ts re-applies all canonical
  * seed content every 12 hours (idempotent), so deployments receive new

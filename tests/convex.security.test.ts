@@ -556,6 +556,32 @@ describe("draft course visibility", () => {
     expect(await t.query(api.courses.getById, { courseId: publishedId })).not.toBeNull();
   });
 
+  it("returns lightweight summaries from list and full content per course", async () => {
+    const t = setup();
+    const courseId = await createCourse(t, {
+      slug: "summary-course",
+      published: true,
+    });
+
+    const list = await t.query(api.courses.list, {});
+    expect(list).toHaveLength(1);
+    expect(list[0]).toMatchObject({
+      _id: courseId,
+      slug: "summary-course",
+      published: true,
+      moduleCount: 0,
+      moduleTitles: [],
+      moduleHasQuiz: [],
+      quizCount: 0,
+      paragraphCount: 0,
+    });
+    expect(list[0]).not.toHaveProperty("content");
+    expect(list[0]).not.toHaveProperty("modules");
+
+    const full = await t.query(api.courses.getById, { courseId });
+    expect(full).toHaveProperty("content");
+  });
+
   it("hides drafts from signed-in non-admins", async () => {
     const t = setup();
     const member = await createUser(t, { name: "Member", role: "member" });

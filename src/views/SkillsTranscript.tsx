@@ -11,7 +11,6 @@ export default function SkillsTranscript() {
   const matrix = useQuery(api.competencies.myMatrix, {});
   const myCreds = useQuery(api.microCredentials.myCredentials, {});
   const myProgress = useQuery(api.progress.myProgress, {});
-  const allCourses = useQuery(api.courses.list, {});
   const myAttempts = useQuery(api.analytics.myAnalytics, {});
 
   const totalSkills = matrix?.length ?? 0;

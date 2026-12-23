@@ -306,7 +306,7 @@ export default function Certificates() {
                         {course.title}
                       </span>
                       <span className="block text-[11px] text-muted-foreground">
-                        {course.modules?.length ?? 0} modules · finish the
+                        {course.moduleCount ?? 0} modules · finish the
                         course to earn your certificate
                       </span>
                     </span>

@@ -28,7 +28,7 @@ export default function KnowledgeGaps() {
       .filter((p: any) => p.status === "started" && p.lastModuleIndex !== undefined)
       .map((p: any) => {
         const course = courses.find((c) => c._id === p.courseId);
-        const totalModules = course?.modules?.length ?? 6;
+        const totalModules = course?.moduleCount ?? 6;
         const progressPct = p.lastModuleIndex !== undefined ? ((p.lastModuleIndex + 1) / totalModules) * 100 : 0;
         return {
           courseId: p.courseId,

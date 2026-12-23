@@ -2,6 +2,7 @@ import { mutation, query, internalMutation } from "./_generated/server";
 import { v } from "convex/values";
 import { getAuthUserId } from "@convex-dev/auth/server";
 import type { MutationCtx, QueryCtx } from "./_generated/server";
+import type { Doc } from "./_generated/dataModel";
 import { internal } from "./_generated/api";
 import {
   contentBlockValidator,
@@ -118,7 +119,59 @@ function slugify(title: string): string {
     .replace(/^-+|-+$/g, "");
 }
 
-/** Catalog ordered as it appears. Drafts are visible only to admins. */
+/**
+ * Lightweight catalog row: metadata plus module outline counts, without the
+ * lesson blocks. `courses.list` returns these for every catalog item; the
+ * reader and editor load one full course via `getBySlug` / `getById`.
+ */
+function summarizeCourse(course: Doc<"courses">) {
+  const modules: CourseModule[] =
+    course.modules && course.modules.length > 0
+      ? course.modules
+      : course.content.length > 0
+        ? [{ title: "Course content", content: course.content }]
+        : [];
+  const moduleHasQuiz: boolean[] = [];
+  let quizCount = 0;
+  let paragraphCount = 0;
+  for (const mod of modules) {
+    let hasQuiz = false;
+    for (const block of mod.content) {
+      if (block.type === "quiz") {
+        hasQuiz = true;
+        quizCount += 1;
+      } else if (block.type === "paragraph") {
+        paragraphCount += 1;
+      }
+    }
+    moduleHasQuiz.push(hasQuiz);
+  }
+  return {
+    _id: course._id,
+    slug: course.slug,
+    category: course.category,
+    title: course.title,
+    description: course.description,
+    priceCents: course.priceCents,
+    durationMinutes: course.durationMinutes,
+    order: course.order,
+    published: course.published,
+    instructor: course.instructor,
+    instructorTitle: course.instructorTitle,
+    contentVersion: course.contentVersion,
+    moduleCount: modules.length,
+    moduleTitles: modules.map((mod) => mod.title),
+    moduleHasQuiz,
+    quizCount,
+    paragraphCount,
+  };
+}
+
+/**
+ * Catalog ordered as it appears, as lightweight summaries (no module
+ * content). Drafts are visible only to admins. Full course content is
+ * loaded per course through `getBySlug` / `getById`.
+ */
 export const list = query({
   args: {},
   handler: async (ctx) => {
@@ -127,8 +180,10 @@ export const list = query({
       .withIndex("by_order")
       .order("asc")
       .collect();
-    if (await isAdmin(ctx)) return courses;
-    return courses.filter((course) => course.published);
+    const admin = await isAdmin(ctx);
+    return courses
+      .filter((course) => admin || course.published)
+      .map((course) => summarizeCourse(course));
   },
 });
 
@@ -155,6 +210,201 @@ export const getById = query({
     if (!course) return null;
     if (!course.published && !(await isAdmin(ctx))) return null;
     return course;
+  },
+});
+
+const SEARCH_CONTENT_LIMIT = 400;
+
+/**
+ * Full-text search across published course content (Knowledge Base). The
+ * scan runs on the server and returns only matching items so the page does
+ * not need to download the full catalog.
+ */
+export const searchContent = query({
+  args: { q: v.string(), category: v.optional(v.string()) },
+  handler: async (ctx, { q, category }) => {
+    const needle = q.trim().toLowerCase();
+    if (!needle) return [];
+    const courses = await ctx.db
+      .query("courses")
+      .withIndex("by_order")
+      .order("asc")
+      .collect();
+    const results: Array<{
+      courseId: string;
+      courseTitle: string;
+      courseSlug: string;
+      category: string;
+      moduleTitle: string;
+      moduleIndex: number;
+      type: "paragraph" | "list" | "quiz";
+      text?: string;
+      items?: string[];
+      title?: string;
+    }> = [];
+    for (const course of courses) {
+      if (!course.published) continue;
+      if (category && course.category !== category) continue;
+      const titleMatch = course.title.toLowerCase().includes(needle);
+      const modules: CourseModule[] =
+        course.modules && course.modules.length > 0
+          ? course.modules
+          : course.content.length > 0
+            ? [{ title: "Course content", content: course.content }]
+            : [];
+      for (let mi = 0; mi < modules.length; mi++) {
+        const mod = modules[mi];
+        const moduleMatch =
+          titleMatch || mod.title.toLowerCase().includes(needle);
+        for (const block of mod.content) {
+          if (results.length >= SEARCH_CONTENT_LIMIT) return results;
+          if (block.type === "paragraph") {
+            if (moduleMatch || block.text.toLowerCase().includes(needle)) {
+              results.push({
+                courseId: course._id,
+                courseTitle: course.title,
+                courseSlug: course.slug,
+                category: course.category,
+                moduleTitle: mod.title,
+                moduleIndex: mi,
+                type: "paragraph",
+                text: block.text,
+              });
+            }
+          } else if (block.type === "list") {
+            if (
+              moduleMatch ||
+              block.items.some((item) => item.toLowerCase().includes(needle))
+            ) {
+              results.push({
+                courseId: course._id,
+                courseTitle: course.title,
+                courseSlug: course.slug,
+                category: course.category,
+                moduleTitle: mod.title,
+                moduleIndex: mi,
+                type: "list",
+                items: block.items,
+              });
+            }
+          } else if (block.type === "quiz") {
+            if (moduleMatch || block.title.toLowerCase().includes(needle)) {
+              results.push({
+                courseId: course._id,
+                courseTitle: course.title,
+                courseSlug: course.slug,
+                category: course.category,
+                moduleTitle: mod.title,
+                moduleIndex: mi,
+                type: "quiz",
+                title: block.title,
+              });
+            }
+          }
+        }
+      }
+    }
+    return results;
+  },
+});
+
+function blockReviewText(block: ContentBlock): string {
+  switch (block.type) {
+    case "heading":
+    case "paragraph":
+    case "note":
+    case "code":
+      return block.text;
+    case "list":
+      return block.items.join(" ");
+    case "resources":
+      return block.items
+        .map((resource) => `${resource.label} ${resource.note ?? ""}`)
+        .join(" ");
+    case "video":
+      return block.caption ?? "";
+    case "quiz":
+      return block.questions
+        .map((question) => `${question.question} ${question.options.join(" ")}`)
+        .join(" ");
+    default:
+      return "";
+  }
+}
+
+function countWords(text: string): number {
+  return text.split(/\s+/).filter(Boolean).length;
+}
+
+/**
+ * Per-course content stats for the review console. Computed on the server
+ * so the page can show the whole catalog without downloading lesson text.
+ */
+export const reviewStats = query({
+  args: {},
+  handler: async (ctx) => {
+    const admin = await isAdmin(ctx);
+    const courses = await ctx.db
+      .query("courses")
+      .withIndex("by_order")
+      .order("asc")
+      .collect();
+    return courses
+      .filter((course) => admin || course.published)
+      .map((course) => {
+        const hasModules = Boolean(course.modules && course.modules.length > 0);
+        const modules: CourseModule[] = hasModules
+          ? course.modules!
+          : course.content.length > 0
+            ? [{ title: "Course content", content: course.content }]
+            : [];
+        let blockCount = 0;
+        let wordCount = 0;
+        let quizCount = 0;
+        let questionCount = 0;
+        let openQuestionCount = 0;
+        let videoCount = 0;
+        let resourceCount = 0;
+        for (const mod of modules) {
+          if (hasModules) {
+            for (const objective of mod.objectives ?? []) {
+              wordCount += countWords(objective);
+            }
+          }
+          for (const block of mod.content) {
+            blockCount += 1;
+            wordCount += countWords(blockReviewText(block));
+            if (block.type === "quiz") {
+              quizCount += 1;
+              questionCount += block.questions.length;
+              openQuestionCount += block.questions.filter(
+                (question) => question.open,
+              ).length;
+            } else if (block.type === "video") {
+              videoCount += 1;
+            } else if (block.type === "resources") {
+              resourceCount += block.items.length;
+            }
+          }
+        }
+        return {
+          _id: course._id,
+          order: course.order,
+          title: course.title,
+          slug: course.slug,
+          category: course.category,
+          published: course.published,
+          instructor: course.instructor,
+          moduleCount: modules.length,
+          blockCount,
+          wordCount,
+          quizCount,
+          questionCount,
+          openQuestionCount,
+          videoCount,
+          resourceCount,
+        };
+      });
   },
 });
 

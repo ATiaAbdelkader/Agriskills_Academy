@@ -236,7 +236,7 @@ export default function CourseCompare() {
                   </td>
                   {selectedCourses.map((c) => (
                     <td key={c._id} className="p-3">
-                      {(c.modules ?? []).length} modules
+                      {c.moduleCount ?? 0} modules
                     </td>
                   ))}
                 </tr>
@@ -246,9 +246,7 @@ export default function CourseCompare() {
                     <BarChart3 className="h-3 w-3" /> Module Quizzes
                   </td>
                   {selectedCourses.map((c) => {
-                    const quizCount = (c.modules ?? []).filter((m) =>
-                      m.content.some((b) => b.type === "quiz")
-                    ).length;
+                    const quizCount = (c.moduleHasQuiz ?? []).filter(Boolean).length;
                     return <td key={c._id} className="p-3">{quizCount} quizzes</td>;
                   })}
                 </tr>
@@ -258,7 +256,7 @@ export default function CourseCompare() {
                   {selectedCourses.map((c) => (
                     <td key={c._id} className="p-3">
                       <span className="px-2 py-0.5 rounded text-[10px] border bg-terminal-green/10 text-terminal-green border-terminal-green/20">
-                        {c.modules?.length ?? 0} modules
+                        {c.moduleCount ?? 0} modules
                       </span>
                     </td>
                   ))}
@@ -292,12 +290,12 @@ export default function CourseCompare() {
                   {selectedCourses.map((c) => (
                     <td key={c._id} className="p-3">
                       <ol className="space-y-1">
-                        {(c.modules ?? []).map((m, i) => (
+                        {(c.moduleTitles ?? []).map((title: string, i: number) => (
                           <li key={i} className="flex items-start gap-2">
                             <span className="text-terminal-green mt-0.5 shrink-0">
                               {i + 1}.
                             </span>
-                            <span className="text-muted-foreground">{m.title}</span>
+                            <span className="text-muted-foreground">{title}</span>
                           </li>
                         ))}
                       </ol>

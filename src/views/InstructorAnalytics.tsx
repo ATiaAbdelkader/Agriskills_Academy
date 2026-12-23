@@ -9,7 +9,7 @@ export default function InstructorAnalytics() {
 
   const totalCourses = courses?.length ?? 0;
   const publishedCourses = courses?.filter((c: any) => c.published).length ?? 0;
-  const totalModules = courses?.reduce((sum: number, c: any) => sum + (c.modules?.length ?? 0), 0) ?? 0;
+  const totalModules = courses?.reduce((sum: number, c: any) => sum + (c.moduleCount ?? 0), 0) ?? 0;
 
   // Aggregate quiz data from all courses
   const categories = courses
@@ -18,7 +18,7 @@ export default function InstructorAnalytics() {
 
   const categoryStats = categories.map((cat) => {
     const catCourses = courses?.filter((c: any) => c.category === cat) ?? [];
-    const moduleCount = catCourses.reduce((sum: number, c: any) => sum + (c.modules?.length ?? 0), 0);
+    const moduleCount = catCourses.reduce((sum: number, c: any) => sum + (c.moduleCount ?? 0), 0);
     return { category: cat, courseCount: catCourses.length, moduleCount };
   });
 

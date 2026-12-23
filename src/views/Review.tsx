@@ -4,7 +4,6 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { useQuery } from "@/lib/convex-react-safe";
 import { api } from "@/convex/_generated/api";
-import type { Doc } from "@/convex/_generated/dataModel";
 import { AppHeader } from "@/components/AppHeader";
 import { Search, AlertTriangle } from "lucide-react";
 
@@ -17,78 +16,30 @@ import { Search, AlertTriangle } from "lucide-react";
  * (/courses/:slug) — review mode already unlocks all modules there.
  */
 
-type Course = Doc<"courses">;
-
-interface CourseStats {
-  modules: number;
-  blocks: number;
-  words: number;
-  quizzes: number;
-  questions: number;
-  openQuestions: number;
-  videos: number;
-  resources: number;
-}
-
-function blockText(b: Course["content"][number] | NonNullable<Course["modules"]>[number]["content"][number]): string {
-  if (b.type === "heading" || b.type === "paragraph" || b.type === "note") return b.text;
-  if (b.type === "code") return b.text;
-  if (b.type === "list") return b.items.join(" ");
-  if (b.type === "resources") return b.items.map((r) => `${r.label} ${r.note ?? ""}`).join(" ");
-  if (b.type === "video") return b.caption ?? "";
-  if (b.type === "quiz") {
-    return b.questions
-      .map((q) => `${q.question} ${q.options.join(" ")}`)
-      .join(" ");
-  }
-  return "";
-}
-
-function statCourse(course: Course): CourseStats {
-  const stats: CourseStats = {
-    modules: 0,
-    blocks: 0,
-    words: 0,
-    quizzes: 0,
-    questions: 0,
-    openQuestions: 0,
-    videos: 0,
-    resources: 0,
-  };
-  const countBlocks = (blocks: Course["content"]) => {
-    for (const b of blocks) {
-      stats.blocks += 1;
-      stats.words += blockText(b).split(/\s+/).filter(Boolean).length;
-      if (b.type === "quiz") {
-        stats.quizzes += 1;
-        stats.questions += b.questions.length;
-        stats.openQuestions += b.questions.filter((q) => q.open).length;
-      }
-      if (b.type === "video") stats.videos += 1;
-      if (b.type === "resources") stats.resources += b.items.length;
-    }
-  };
-
-  if (course.modules && course.modules.length > 0) {
-    stats.modules = course.modules.length;
-    for (const m of course.modules) {
-      countBlocks(m.content as Course["content"]);
-      stats.words += (m.objectives ?? [])
-        .join(" ")
-        .split(/\s+/)
-        .filter(Boolean).length;
-    }
-  } else {
-    countBlocks(course.content);
-  }
-  return stats;
+/** Row returned by `courses.reviewStats` (stats computed on the server). */
+interface ReviewRow {
+  _id: string;
+  order: number;
+  title: string;
+  slug: string;
+  category: string;
+  published: boolean;
+  instructor?: string;
+  moduleCount: number;
+  blockCount: number;
+  wordCount: number;
+  quizCount: number;
+  questionCount: number;
+  openQuestionCount: number;
+  videoCount: number;
+  resourceCount: number;
 }
 
 const THIN_WORDS = 800; // flag courses below this as potentially thin
 const THIN_BLOCKS = 8;
 
 export default function Review() {
-  const courses = useQuery(api.courses.list);
+  const rows = useQuery(api.courses.reviewStats) as ReviewRow[] | undefined;
   const [search, setSearch] = useState("");
   const [category, setCategory] = useState("all");
   const [status, setStatus] = useState<
@@ -96,9 +47,21 @@ export default function Review() {
   >("all");
 
   const enriched = useMemo(() => {
-    if (!courses) return [];
-    return courses.map((c) => ({ course: c, stats: statCourse(c) }));
-  }, [courses]);
+    if (!rows) return [];
+    return rows.map((c) => ({
+      course: c,
+      stats: {
+        modules: c.moduleCount,
+        blocks: c.blockCount,
+        words: c.wordCount,
+        quizzes: c.quizCount,
+        questions: c.questionCount,
+        openQuestions: c.openQuestionCount,
+        videos: c.videoCount,
+        resources: c.resourceCount,
+      },
+    }));
+  }, [rows]);
 
   const categories = useMemo<string[]>(() => {
     const set = new Set<string>();
@@ -171,7 +134,7 @@ export default function Review() {
         </p>
 
         {/* Stats strip */}
-        {courses !== undefined && (
+        {rows !== undefined && (
           <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
             {[
               { label: "courses", value: totals.total, tone: "green" as const },
@@ -250,7 +213,7 @@ export default function Review() {
         </div>
 
         {/* Table */}
-        {courses === undefined ? (
+        {rows === undefined ? (
           <p className="mt-10 font-mono text-sm text-muted-foreground">
             loading catalog…
           </p>

@@ -118,7 +118,7 @@ function StatsCounter({
   categories,
   totalMinutes,
 }: {
-  published: { modules?: { title: string }[] }[];
+  published: { moduleCount?: number }[];
   categories: string[];
   totalMinutes: number;
 }) {
@@ -140,7 +140,7 @@ function StatsCounter({
   useEffect(() => {
     if (!started) return;
     const totalModules = published.reduce(
-      (s, c) => s + (c.modules?.length ?? 0), 0,
+      (s, c) => s + (c.moduleCount ?? 0), 0,
     );
     const target = {
       courses: published.length,
@@ -608,7 +608,7 @@ export default function Landing() {
               )
               .slice(0, 3)
               .map((course, i) => {
-                const modCount = course.modules?.length ?? 0;
+                const modCount = course.moduleCount ?? 0;
                 const diffLabel = modCount >= 6 ? "Advanced" : modCount >= 4 ? "Intermediate" : "Beginner";
                 const diffColor = modCount >= 6 ? "text-term-amber" : modCount >= 4 ? "text-muted-foreground" : "text-term-green";
                 return (
