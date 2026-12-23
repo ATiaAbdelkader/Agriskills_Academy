@@ -502,7 +502,8 @@ type SeedCourse = {
 // positions across the catalog.
 // v24: content-based course durations (reading time plus quiz time).
 // v25: corrected the image-based diagnosis quiz answer key.
-const SEED_CONTENT_VERSION = 25;
+// v26: corrected wrong quiz answer keys across seeded courses.
+const SEED_CONTENT_VERSION = 26;
 
 const seedCatalog: SeedCourse[] = [
   // Extended catalog — newest tracks first in source; canonical ordering is

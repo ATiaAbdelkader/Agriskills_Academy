@@ -221,7 +221,7 @@ export const extraCourse33: ExtraCourse = {
                 "Disease detection doesn't need rate limiting",
                 "Sensors generate many small readings (high frequency, low compute), while disease detection involves expensive ML inference (low frequency, high compute)",
               ],
-              answerIndex: 0,
+              answerIndex: 3,
             },
             {
               question: "How does event-driven communication differ from direct service-to-service calls?",
