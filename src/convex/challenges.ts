@@ -19,7 +19,7 @@ export const myProgress = query({
     if (!userId) return [];
     return await ctx.db
       .query("challengeParticipations")
-      .withIndex("by_user_challenge", (q: any) => q.eq("userId", userId))
+      .withIndex("by_user_challenge", (q) => q.eq("userId", userId))
       .collect();
   },
 });
@@ -32,7 +32,7 @@ export const join = mutation({
 
     const existing = await ctx.db
       .query("challengeParticipations")
-      .withIndex("by_user_challenge", (q: any) =>
+      .withIndex("by_user_challenge", (q) =>
         q.eq("userId", userId).eq("challengeId", args.challengeId)
       )
       .first();
@@ -64,7 +64,7 @@ export const updateProgress = mutation({
 
     const participation = await ctx.db
       .query("challengeParticipations")
-      .withIndex("by_user_challenge", (q: any) =>
+      .withIndex("by_user_challenge", (q) =>
         q.eq("userId", userId).eq("challengeId", args.challengeId)
       )
       .first();

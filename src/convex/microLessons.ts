@@ -1,6 +1,7 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
 import { getAuthUserId } from "@convex-dev/auth/server";
+import { POINTS, recordActivity } from "./gamification";
 
 /** Get today's micro-lesson */
 export const today = query({
@@ -41,8 +42,8 @@ export const markViewed = mutation({
     if (existing) return;
     
     await ctx.db.insert("microLessonViews", { userId, lessonId, viewedAt: Date.now() });
-    const stats = await ctx.db.query("userStats").withIndex("by_user", (q) => q.eq("userId", userId)).first();
-    if (stats) await ctx.db.patch(stats._id, { points: stats.points + 2, updatedAt: Date.now() });
+    // Canonical engine: points + streak + daily/weekly XP stay consistent.
+    void recordActivity(ctx, userId, { points: POINTS.microLesson });
   },
 });
 

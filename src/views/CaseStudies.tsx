@@ -51,7 +51,7 @@ export default function CaseStudies() {
                 <div className="flex items-center gap-3 mt-1 text-xs text-muted-foreground">
                   <span className="flex items-center gap-1"><Clock className="w-3 h-3" />{activeStudy.estimatedMinutes} min</span>
                   <span className="px-2 py-0.5 bg-muted font-mono">{activeStudy.difficulty}</span>
-                  <span className="flex items-center gap-1"><Award className="w-3 h-3 text-amber-500" />{activeStudy.pointsReward} pts</span>
+                  <span className="flex items-center gap-1"><Award className="w-3 h-3 text-agri-amber" />{activeStudy.pointsReward} pts</span>
                 </div>
               </div>
             </div>
@@ -85,7 +85,7 @@ export default function CaseStudies() {
           </div>
         ) : (
           <div className="space-y-6">
-            {(categories as any[]).map((cat: any) => (
+            {(categories as any[]).map((cat) => (
               <div key={cat}>
                 <h2 className="text-sm font-semibold text-muted-foreground uppercase tracking-wider mb-3">{cat}</h2>
                 <div className="space-y-3">

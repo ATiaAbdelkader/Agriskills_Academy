@@ -1033,7 +1033,7 @@ export default function Landing() {
                 </p>
               </div>
               <div className="flex w-full flex-wrap gap-3 sm:w-auto">
-                <Button asChild className="gap-2 bg-white text-agri-green font-semibold shadow-xl hover:bg-white/90 hover:shadow-2xl transition-all text-sm">
+                <Button asChild className="gap-2 bg-card text-agri-green font-semibold shadow-xl hover:bg-white/90 hover:shadow-2xl transition-all text-sm">
                   <Link href="/courses">
                     explore courses <ArrowRight className="size-4" />
                   </Link>

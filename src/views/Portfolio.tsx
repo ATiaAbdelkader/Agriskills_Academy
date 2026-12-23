@@ -13,8 +13,8 @@ export default function Portfolio() {
   const progress = useQuery(api.progress.myProgress);
   const courses = useQuery(api.courses.list, {});
 
-  const completedCourses = progress?.filter((p: any) => p.status === "completed") ?? [];
-  const inProgressCourses = progress?.filter((p: any) => p.status === "started") ?? [];
+  const completedCourses = progress?.filter((p) => p.status === "completed") ?? [];
+  const inProgressCourses = progress?.filter((p) => p.status === "started") ?? [];
 
   return (
     <div className="min-h-screen bg-background">
@@ -28,9 +28,9 @@ export default function Portfolio() {
         {/* Stats Grid */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
           {[
-            { label: "Points", value: stats?.points ?? 0, icon: <Star className="w-5 h-5 text-amber-500" />, color: "bg-amber-500/10" },
-            { label: "Courses Done", value: stats?.coursesCompleted ?? 0, icon: <BookOpen className="w-5 h-5 text-blue-500" />, color: "bg-blue-500/10" },
-            { label: "Quizzes Passed", value: stats?.quizPasses ?? 0, icon: <Award className="w-5 h-5 text-green-600" />, color: "bg-green-500/10" },
+            { label: "Points", value: stats?.points ?? 0, icon: <Star className="w-5 h-5 text-agri-amber" />, color: "bg-amber-500/10" },
+            { label: "Courses Done", value: stats?.coursesCompleted ?? 0, icon: <BookOpen className="w-5 h-5 text-agri-sky" />, color: "bg-blue-500/10" },
+            { label: "Quizzes Passed", value: stats?.quizPasses ?? 0, icon: <Award className="w-5 h-5 text-agri-green" />, color: "bg-agri-green/10" },
             { label: "Best Streak", value: `${stats?.bestStreak ?? 0}d`, icon: <Flame className="w-5 h-5 text-orange-500" />, color: "bg-orange-500/10" },
           ].map((s) => (
             <div key={s.label} className={`p-4 rounded-lg ${s.color} border border-border`}>
@@ -46,7 +46,7 @@ export default function Portfolio() {
             <h2 className="font-semibold mb-3">Badges Earned</h2>
             <div className="flex flex-wrap gap-2">
               {stats.badges.map((badge: string) => (
-                <span key={badge} className="px-3 py-1 bg-green-500/10 border border-green-500/30 rounded-full text-sm font-mono text-green-600">{badge}</span>
+                <span key={badge} className="px-3 py-1 bg-agri-green/10 border border-green-500/30 rounded-full text-sm font-mono text-agri-green">{badge}</span>
               ))}
             </div>
           </div>
@@ -59,8 +59,8 @@ export default function Portfolio() {
             <p className="text-muted-foreground font-mono text-sm">No certificates yet. Complete courses to earn them!</p>
           ) : (
             <div className="space-y-3">
-              {completedCourses.map((cert: any) => {
-                const course = courses?.find((c: any) => c._id === cert.courseId);
+              {completedCourses.map((cert) => {
+                const course = courses?.find((c) => c._id === cert.courseId);
                 return (
                   <Link key={cert._id} href={`/certificate/${cert.courseId}`} className="block p-4 border border-border rounded-lg bg-card hover:border-green-500/50 transition-colors">
                     <div className="flex items-center justify-between">
@@ -68,7 +68,7 @@ export default function Portfolio() {
                         <div className="font-semibold">{course?.title ?? "Completed Course"}</div>
                         <div className="text-xs text-muted-foreground font-mono mt-1">Completed</div>
                       </div>
-                      <Award className="w-5 h-5 text-green-600" />
+                      <Award className="w-5 h-5 text-agri-green" />
                     </div>
                   </Link>
                 );
@@ -84,13 +84,13 @@ export default function Portfolio() {
             <p className="text-muted-foreground font-mono text-sm">No courses in progress.</p>
           ) : (
             <div className="space-y-2">
-              {inProgressCourses.map((p: any) => {
-                const course = courses?.find((c: any) => c._id === p.courseId);
+              {inProgressCourses.map((p) => {
+                const course = courses?.find((c) => c._id === p.courseId);
                 return (
                   <div key={p._id} className="flex items-center justify-between p-3 border border-border rounded bg-card">
                     <div className="flex items-center gap-3">
                       <span className="w-2 h-2 rounded-full bg-amber-500" />
-                      <Link href={`/courses/${course?.slug ?? ""}`} className="text-sm font-mono hover:text-green-600">{course?.title ?? "Course"}</Link>
+                      <Link href={`/courses/${course?.slug ?? ""}`} className="text-sm font-mono hover:text-agri-green">{course?.title ?? "Course"}</Link>
                     </div>
                     <span className="text-xs text-muted-foreground font-mono">Module {p.lastModuleIndex ?? 0}</span>
                   </div>

@@ -307,7 +307,7 @@
     "file": "31-ai-crop-recommendation-systems.png",
     "path": "public/course-images/31-ai-crop-recommendation-systems.png",
     "prompt": "Cover photo for the online agriculture course \"AI Crop Recommendation Systems\" (AgTech & AI). Learn to build ML systems that recommend optimal crops based on soil parameters, weather data, and geographic conditions. Covers feature engineering, ensemble methods, conformal prediction, and deployment using the AgroAI Crop Recommendation Engine. Scene: data scientist and agronomist looking at crop recommendation map on screen over farmland photo. Professional editorial photograph, landscape 16:9, natural light, shallow depth of field, vibrant authentic colors, no text, no logos, no watermarks, leave clear space at top for course title overlay.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "order": 32,
@@ -347,7 +347,7 @@
     "file": "35-ai-prompt-writing-for-agriculture.png",
     "path": "public/course-images/35-ai-prompt-writing-for-agriculture.png",
     "prompt": "Cover photo for the online agriculture course \"AI Prompt Writing for Agriculture\" (AgTech & AI). Master the art of writing effective AI prompts for farming decisions — from crop recommendation queries to soil analysis requests. Learn structured prompt frameworks that get precise, actionable answers from AI tools. Scene: farmer typing question into AI assistant on tablet in greenhouse, structured prompt notes. Professional editorial photograph, landscape 16:9, natural light, shallow depth of field, vibrant authentic colors, no text, no logos, no watermarks, leave clear space at top for course title overlay.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "order": 36,
@@ -357,7 +357,7 @@
     "file": "36-drone-technology-in-agriculture.png",
     "path": "public/course-images/36-drone-technology-in-agriculture.png",
     "prompt": "Cover photo for the online agriculture course \"Drone Technology in Agriculture\" (AgTech & AI). Learn to use agricultural drones for crop monitoring, precision spraying, field mapping, and yield estimation. From flight planning to data analysis, master the tools that are transforming modern farming. Scene: agricultural drone spraying and mapping a green field, pilot with controller and telemetry screen. Professional editorial photograph, landscape 16:9, natural light, shallow depth of field, vibrant authentic colors, no text, no logos, no watermarks, leave clear space at top for course title overlay.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "order": 37,
@@ -597,7 +597,7 @@
     "file": "60-computer-vision-for-pest-and-disease-detection.png",
     "path": "public/course-images/60-computer-vision-for-pest-and-disease-detection.png",
     "prompt": "Cover photo for the online agriculture course \"Computer Vision for Pest & Disease Detection\" (AgTech & AI). Learn to build AI systems that identify crop pests and diseases from images using deep learning, enabling early detection and targeted treatment. Scene: computer vision camera scanning leaves, screen highlighting pests and disease lesions. Professional editorial photograph, landscape 16:9, natural light, shallow depth of field, vibrant authentic colors, no text, no logos, no watermarks, leave clear space at top for course title overlay.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "order": 61,
@@ -607,7 +607,7 @@
     "file": "61-ai-based-soil-analysis.png",
     "path": "public/course-images/61-ai-based-soil-analysis.png",
     "prompt": "Cover photo for the online agriculture course \"AI-Based Soil Analysis\" (AgTech & AI). Use AI and spectroscopic analysis to assess soil health, predict nutrient availability, and generate precision management recommendations without traditional lab testing. Scene: handheld soil spectrometer scanning soil sample, laptop soil nutrient map. Professional editorial photograph, landscape 16:9, natural light, shallow depth of field, vibrant authentic colors, no text, no logos, no watermarks, leave clear space at top for course title overlay.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "order": 62,
@@ -627,7 +627,7 @@
     "file": "63-ai-for-supply-chain-and-post-harvest.png",
     "path": "public/course-images/63-ai-for-supply-chain-and-post-harvest.png",
     "prompt": "Cover photo for the online agriculture course \"AI for Supply Chain & Post-Harvest\" (AgTech & AI). Apply AI to reduce food waste, optimize supply chains, predict demand, and manage post-harvest quality—from farm gate to consumer table. Scene: packed produce crates with QR traceability labels moving through cold-chain logistics hub. Professional editorial photograph, landscape 16:9, natural light, shallow depth of field, vibrant authentic colors, no text, no logos, no watermarks, leave clear space at top for course title overlay.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "order": 64,
@@ -657,7 +657,7 @@
     "file": "66-ai-driven-climate-adaptation-for-agriculture.png",
     "path": "public/course-images/66-ai-driven-climate-adaptation-for-agriculture.png",
     "prompt": "Cover photo for the online agriculture course \"AI-Driven Climate Adaptation for Agriculture\" (AgTech & AI). Use AI to predict droughts, floods, and extreme weather impacts on crops, enabling climate-smart farming decisions and building resilient agricultural systems. Scene: weather radar and drought forecast screens above cracked dry field and resilient crops. Professional editorial photograph, landscape 16:9, natural light, shallow depth of field, vibrant authentic colors, no text, no logos, no watermarks, leave clear space at top for course title overlay.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "order": 67,
@@ -687,7 +687,7 @@
     "file": "69-agricultural-blockchain-and-supply-chain-traceability.png",
     "path": "public/course-images/69-agricultural-blockchain-and-supply-chain-traceability.png",
     "prompt": "Cover photo for the online agriculture course \"Agricultural Blockchain & Supply Chain Traceability\" (AgTech & AI). Use blockchain technology to create transparent, tamper-proof supply chains for agricultural products -- from farm to consumer -- building trust and reducing fraud. Scene: blockchain traceability: QR code on cocoa/produce bag scanned, transparent supply chain visual. Professional editorial photograph, landscape 16:9, natural light, shallow depth of field, vibrant authentic colors, no text, no logos, no watermarks, leave clear space at top for course title overlay.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "order": 70,
@@ -707,7 +707,7 @@
     "file": "71-ai-powered-livestock-health-monitoring.png",
     "path": "public/course-images/71-ai-powered-livestock-health-monitoring.png",
     "prompt": "Cover photo for the online agriculture course \"AI-Powered Livestock Health Monitoring\" (AgTech & AI). Deploy AI and IoT sensors to monitor animal health in real-time -- detecting disease early, tracking behavior patterns, and optimizing feed management for cattle, poultry, and swine operations. Scene: dairy cow with sensor collar, camera system monitoring gait, vet viewing health alerts dashboard. Professional editorial photograph, landscape 16:9, natural light, shallow depth of field, vibrant authentic colors, no text, no logos, no watermarks, leave clear space at top for course title overlay.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "order": 72,
@@ -777,7 +777,7 @@
     "file": "78-ai-for-agricultural-drone-fleet-management.png",
     "path": "public/course-images/78-ai-for-agricultural-drone-fleet-management.png",
     "prompt": "Cover photo for the online agriculture course \"AI for Agricultural Drone Fleet Management\" (AgTech & AI). Deploy and manage drone fleets for precision agriculture — crop scouting, spraying, mapping, and data analysis using AI-powered flight planning and image processing. Scene: multiple ag drones launching from charging station, fleet management screen with flight routes. Professional editorial photograph, landscape 16:9, natural light, shallow depth of field, vibrant authentic colors, no text, no logos, no watermarks, leave clear space at top for course title overlay.",
-    "status": "pending"
+    "status": "done"
   },
   {
     "order": 79,

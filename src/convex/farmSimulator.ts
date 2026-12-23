@@ -1,6 +1,7 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
 import { getAuthUserId } from "@convex-dev/auth/server";
+import { POINTS, recordActivity } from "./gamification";
 
 // Create a new virtual farm
 export const createFarm = mutation({
@@ -86,13 +87,6 @@ export const plantCrop = mutation({
     
     const totalCost = args.seedCost + args.fertilizerCost + args.laborCost;
     if (farm.currentBudget < totalCost) throw new Error("Insufficient budget");
-    
-    const seasonNames: Record<number, string> = {
-      3: "Spring Planting", 4: "Spring Growing", 5: "Late Spring",
-      6: "Early Summer", 7: "Summer", 8: "Late Summer",
-      9: "Harvest Season", 10: "Fall", 11: "Late Fall",
-      12: "Winter", 1: "Winter", 2: "Late Winter",
-    };
 
     await ctx.db.patch(args.farmId, {
       currentBudget: farm.currentBudget - totalCost,
@@ -140,6 +134,7 @@ export const advanceMonth = mutation({
     let totalEarnings = farm.totalEarnings;
     let cropsHarvested = farm.cropsHarvested;
     const logs = [...farm.logs];
+    let harvested = false;
 
     if (activeCrop) {
       if (cropDays < 30) cropStage = "growing";
@@ -153,6 +148,7 @@ export const advanceMonth = mutation({
         currentBudget += earnings;
         totalEarnings += earnings;
         cropsHarvested += 1;
+        harvested = true;
         logs.push({
           message: `Harvested ${activeCrop}! Earned $${(earnings / 100).toFixed(2)}. Soil health boosted.`,
           date: Date.now(),
@@ -194,6 +190,11 @@ export const advanceMonth = mutation({
       cropsHarvested,
       logs,
     });
+    // A completed harvest is real practice — credit it in the same
+    // gamification ledger as quiz passes so the simulator counts.
+    if (harvested) {
+      void recordActivity(ctx, userId, { points: POINTS.farmHarvest });
+    }
     return true;
   },
 });
@@ -246,7 +247,7 @@ export const applyAction = mutation({
         soilHealth = Math.min(100, soilHealth + 5);
         logs.push({ message: "Mulch applied. Moisture retention and soil health improved.", date: Date.now(), type: "action" as const });
         break;
-      case "harvest":
+      case "harvest": {
         if (!farm.activeCrop || farm.cropDays < 90) {
           throw new Error("Nothing ready to harvest yet");
         }
@@ -267,7 +268,9 @@ export const applyAction = mutation({
           pestPressure,
           logs,
         });
+        void recordActivity(ctx, userId, { points: POINTS.farmHarvest });
         return true;
+      }
     }
 
     await ctx.db.patch(args.farmId, {

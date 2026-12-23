@@ -43,15 +43,15 @@ export default function StudyReminders() {
 
         {/* Summary Stats */}
         <div className="grid grid-cols-3 gap-3 mb-6">
-          <div className="border border-red-300 bg-red-50 p-3 text-center">
+          <div className="border border-destructive/40 bg-destructive/10 p-3 text-center">
             <AlertCircle className="w-5 h-5 mx-auto text-red-500 mb-1" />
             <p className="text-lg font-mono font-bold text-red-600">{overdueCards.length}</p>
             <span className="text-[10px] font-mono text-red-600">Overdue</span>
           </div>
-          <div className="border border-amber-300 bg-amber-50 p-3 text-center">
-            <Clock className="w-5 h-5 mx-auto text-amber-500 mb-1" />
-            <p className="text-lg font-mono font-bold text-amber-600">{dueSoon.length}</p>
-            <span className="text-[10px] font-mono text-amber-600">Due This Week</span>
+          <div className="border border-amber-300 bg-agri-amber/10 p-3 text-center">
+            <Clock className="w-5 h-5 mx-auto text-agri-amber mb-1" />
+            <p className="text-lg font-mono font-bold text-agri-amber">{dueSoon.length}</p>
+            <span className="text-[10px] font-mono text-agri-amber">Due This Week</span>
           </div>
           <div className="border border-term-green bg-term-green/5 p-3 text-center">
             <CheckCircle className="w-5 h-5 mx-auto text-term-green mb-1" />
@@ -66,7 +66,7 @@ export default function StudyReminders() {
             <h2 className="text-sm font-semibold flex items-center gap-2 mb-3"><AlertCircle className="w-4 h-4 text-red-500" />Overdue Reviews</h2>
             <div className="space-y-2">
               {overdueCards.slice(0, 10).map((card) => (
-                <Link key={card._id} href={"/flashcards"} className="border border-red-200 bg-card p-3 flex items-center justify-between hover:bg-red-50 transition-colors">
+                <Link key={card._id} href={"/flashcards"} className="border border-destructive/30 bg-card p-3 flex items-center justify-between hover:bg-destructive/5 transition-colors">
                   <div>
                     <p className="text-sm font-bold font-mono">{card.question.slice(0, 60)}...</p>
                     <p className="text-[10px] text-muted-foreground font-mono">{card.courseTitle} · {card.moduleTitle}</p>
@@ -81,15 +81,15 @@ export default function StudyReminders() {
         {/* Due This Week */}
         {dueSoon.length > 0 && (
           <div className="mb-6">
-            <h2 className="text-sm font-semibold flex items-center gap-2 mb-3"><Clock className="w-4 h-4 text-amber-500" />Due This Week</h2>
+            <h2 className="text-sm font-semibold flex items-center gap-2 mb-3"><Clock className="w-4 h-4 text-agri-amber" />Due This Week</h2>
             <div className="space-y-2">
               {dueSoon.slice(0, 10).map((card) => (
-                <div key={card._id} className="border border-amber-200 bg-card p-3 flex items-center justify-between">
+                <div key={card._id} className="border border-agri-amber/30 bg-card p-3 flex items-center justify-between">
                   <div>
                     <p className="text-sm font-bold font-mono">{card.question.slice(0, 60)}...</p>
                     <p className="text-[10px] text-muted-foreground font-mono">{card.courseTitle} · {card.moduleTitle}</p>
                   </div>
-                  <span className="text-xs font-mono text-amber-600">{formatDue(card.due)}</span>
+                  <span className="text-xs font-mono text-agri-amber">{formatDue(card.due)}</span>
                 </div>
               ))}
             </div>

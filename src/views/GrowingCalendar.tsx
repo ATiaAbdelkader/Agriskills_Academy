@@ -110,25 +110,25 @@ const MONTHLY_TIPS: Record<number, { title: string; icon: string; tip: string }[
 const MONTH_NAMES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const FULL_MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const CATEGORY_COLORS: Record<string, string> = {
-  "Vegetables": "bg-green-100 text-green-700 border-green-200",
-  "Herbs": "bg-emerald-100 text-emerald-700 border-emerald-200",
-  "Fruits": "bg-red-100 text-red-700 border-red-200",
-  "Grains": "bg-amber-100 text-amber-700 border-amber-200",
-  "Legumes": "bg-lime-100 text-lime-700 border-lime-200",
-  "Root Crops": "bg-orange-100 text-orange-700 border-orange-200",
-  "Oilseeds": "bg-yellow-100 text-yellow-700 border-yellow-200",
-  "Spices": "bg-rose-100 text-rose-700 border-rose-200",
-  "Fodder": "bg-teal-100 text-teal-700 border-teal-200",
+  "Vegetables": "bg-agri-green/10 text-agri-green border-agri-green/30",
+  "Herbs": "bg-emerald-500/10 text-emerald-600 border-emerald-500/30",
+  "Fruits": "bg-destructive/10 text-destructive border-destructive/30",
+  "Grains": "bg-agri-amber/10 text-agri-amber border-agri-amber/30",
+  "Legumes": "bg-lime-500/10 text-lime-600 border-lime-500/30",
+  "Root Crops": "bg-agri-earth/10 text-agri-earth border-agri-earth/30",
+  "Oilseeds": "bg-yellow-500/10 text-yellow-600 border-yellow-500/30",
+  "Spices": "bg-rose-500/10 text-rose-600 border-rose-500/30",
+  "Fodder": "bg-teal-500/10 text-teal-600 border-teal-500/30",
 };
 
 function SunIcon({ level }: { level: "full" | "partial" | "shade" }) {
-  if (level === "full") return <Sun className="w-4 h-4 text-amber-500" />;
+  if (level === "full") return <Sun className="w-4 h-4 text-agri-amber" />;
   if (level === "partial") return <Sun className="w-4 h-4 text-amber-300" />;
   return <Cloud className="w-4 h-4 text-sky-400" />;
 }
 
 function WaterIcon({ level }: { level: "low" | "medium" | "high" }) {
-  const color = level === "high" ? "text-blue-500" : level === "medium" ? "text-blue-400" : "text-blue-300";
+  const color = level === "high" ? "text-agri-sky" : level === "medium" ? "text-blue-400" : "text-blue-300";
   return (
     <span className="flex items-center gap-0.5">
       {Array.from({ length: level === "high" ? 3 : level === "medium" ? 2 : 1 }).map((_, i) => (
@@ -188,8 +188,8 @@ export default function GrowingCalendar() {
         {/* ── Header ──────────────────────────────────────────────── */}
         <div className="mb-8">
           <div className="flex items-center gap-3 mb-2">
-            <div className="flex size-10 items-center justify-center rounded-xl bg-green-500/10">
-              <CalendarDays className="size-5 text-green-600" />
+            <div className="flex size-10 items-center justify-center rounded-xl bg-agri-green/10">
+              <CalendarDays className="size-5 text-agri-green" />
             </div>
             <h1 className="text-3xl font-bold tracking-tight">{t("page.calendar.title")}</h1>
           </div>
@@ -239,7 +239,7 @@ export default function GrowingCalendar() {
                 onClick={() => setViewMode(mode)}
                 className={`px-3 py-1.5 text-xs font-medium capitalize transition-colors ${
                   viewMode === mode
-                    ? "bg-green-600 text-white"
+                    ? "bg-agri-green text-white"
                     : "bg-card text-muted-foreground hover:bg-muted"
                 }`}
               >
@@ -255,7 +255,7 @@ export default function GrowingCalendar() {
             onClick={() => setSelectedCategory(null)}
             className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-colors ${
               !selectedCategory
-                ? "bg-green-600 text-white"
+                ? "bg-agri-green text-white"
                 : "bg-card border border-border text-muted-foreground hover:bg-muted"
             }`}
           >
@@ -267,7 +267,7 @@ export default function GrowingCalendar() {
               onClick={() => setSelectedCategory(selectedCategory === cat ? null : cat)}
               className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-colors border ${
                 selectedCategory === cat
-                  ? "bg-green-600 text-white border-green-600"
+                  ? "bg-agri-green text-white border-agri-green"
                   : `bg-card text-muted-foreground hover:bg-muted border-border`
               }`}
             >
@@ -277,16 +277,16 @@ export default function GrowingCalendar() {
         </div>
 
         {/* ── Monthly Tip ─────────────────────────────────────────── */}
-        <div className="mb-8 rounded-2xl border border-green-200 bg-green-50/50 p-5">
+        <div className="mb-8 rounded-2xl border border-agri-green/30 bg-agri-green/5 p-5">
           <div className="flex items-start gap-3">
-            <div className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-green-100 text-lg">
+            <div className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-agri-green/10 text-lg">
               {MONTHLY_TIPS[selectedMonth]?.[0]?.icon ?? "🌱"}
             </div>
             <div>
-              <h3 className="font-semibold text-green-800">
+              <h3 className="font-semibold text-agri-green">
                 {MONTHLY_TIPS[selectedMonth]?.[0]?.title ?? "Growing Season"}
               </h3>
-              <p className="text-sm text-green-700 mt-1">
+              <p className="text-sm text-agri-green mt-1">
                 {MONTHLY_TIPS[selectedMonth]?.[0]?.tip ?? "Check your local frost dates and plan accordingly."}
               </p>
             </div>
@@ -307,7 +307,7 @@ export default function GrowingCalendar() {
                     key={m}
                     className={`py-3 text-center text-xs font-semibold ${
                       i === selectedMonth
-                        ? "bg-green-600 text-white"
+                        ? "bg-agri-green text-white"
                         : "text-muted-foreground"
                     }`}
                   >
@@ -335,7 +335,7 @@ export default function GrowingCalendar() {
                         <span className="text-lg">{crop.icon}</span>
                         <div className="min-w-0">
                           <span className="block text-sm font-medium truncate">{crop.crop}</span>
-                          <span className={`text-[10px] px-1.5 py-0.5 rounded border ${CATEGORY_COLORS[crop.category] ?? "bg-gray-100 text-gray-600 border-gray-200"}`}>
+                          <span className={`text-[10px] px-1.5 py-0.5 rounded border ${CATEGORY_COLORS[crop.category] ?? "bg-muted text-muted-foreground border-border"}`}>
                             {crop.category}
                           </span>
                         </div>
@@ -353,7 +353,7 @@ export default function GrowingCalendar() {
                     {isExpanded && (
                       <div className="grid grid-cols-[200px_1fr] border-b border-border/50">
                         <div className="border-r border-border" />
-                        <div className="px-4 py-4 bg-green-50/30">
+                        <div className="px-4 py-4 bg-agri-green/5">
                           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-4">
                             <div className="text-center">
                               <p className="text-xs text-muted-foreground">Germination</p>
@@ -406,7 +406,7 @@ export default function GrowingCalendar() {
                 <div
                   key={crop.crop}
                   className={`rounded-2xl border bg-card p-5 transition-all hover:shadow-md ${
-                    isActive ? "border-green-300 shadow-green-50" : "border-border"
+                    isActive ? "border-agri-green/40" : "border-border"
                   }`}
                 >
                   <div className="flex items-start justify-between mb-3">
@@ -420,7 +420,7 @@ export default function GrowingCalendar() {
                       </div>
                     </div>
                     {isActive && (
-                      <span className="rounded-full bg-green-100 px-2 py-0.5 text-[10px] font-semibold text-green-700">
+                      <span className="rounded-full bg-agri-green/10 px-2 py-0.5 text-[10px] font-semibold text-agri-green">
                         Active
                       </span>
                     )}
@@ -446,8 +446,8 @@ export default function GrowingCalendar() {
                   </div>
 
                   {isActive && (
-                    <div className="mt-3 rounded-lg bg-green-50 border border-green-200 px-3 py-2">
-                      <p className="text-xs text-green-700">{crop.notes}</p>
+                    <div className="mt-3 rounded-lg bg-agri-green/5 border border-agri-green/30 px-3 py-2">
+                      <p className="text-xs text-agri-green">{crop.notes}</p>
                     </div>
                   )}
                 </div>
@@ -473,7 +473,7 @@ export default function GrowingCalendar() {
                 <div
                   key={monthIdx}
                   className={`rounded-2xl border bg-card overflow-hidden ${
-                    monthIdx === selectedMonth ? "border-green-400 ring-1 ring-green-200" : "border-border"
+                    monthIdx === selectedMonth ? "border-agri-green/50 ring-1 ring-agri-green/20" : "border-border"
                   }`}
                 >
                   <div className="flex items-center justify-between px-5 py-3 border-b border-border">
@@ -483,7 +483,7 @@ export default function GrowingCalendar() {
                     </div>
                     <button
                       onClick={() => setSelectedMonth(monthIdx)}
-                      className="text-xs text-green-600 hover:underline"
+                      className="text-xs text-agri-green hover:underline"
                     >
                       View details →
                     </button>
@@ -501,9 +501,9 @@ export default function GrowingCalendar() {
                           <span>{crop.icon}</span>
                           <span className="text-sm font-medium">{crop.crop}</span>
                           <div className="flex gap-1">
-                            {isSow && <span className="rounded bg-green-100 px-1.5 py-0.5 text-[10px] font-semibold text-green-700">Sow</span>}
-                            {isTransplant && <span className="rounded bg-blue-100 px-1.5 py-0.5 text-[10px] font-semibold text-blue-700">Transplant</span>}
-                            {isHarvest && <span className="rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-semibold text-amber-700">Harvest</span>}
+                            {isSow && <span className="rounded bg-agri-green/10 px-1.5 py-0.5 text-[10px] font-semibold text-agri-green">Sow</span>}
+                            {isTransplant && <span className="rounded bg-agri-sky/10 px-1.5 py-0.5 text-[10px] font-semibold text-agri-sky">Transplant</span>}
+                            {isHarvest && <span className="rounded bg-agri-amber/10 px-1.5 py-0.5 text-[10px] font-semibold text-agri-amber">Harvest</span>}
                           </div>
                         </div>
                       );
@@ -518,22 +518,22 @@ export default function GrowingCalendar() {
         {/* ── Quick Stats ─────────────────────────────────────────── */}
         <div className="mt-10 grid grid-cols-2 md:grid-cols-4 gap-4">
           <div className="rounded-2xl border border-border bg-card p-5 text-center">
-            <Sprout className="w-6 h-6 text-green-600 mx-auto mb-2" />
+            <Sprout className="w-6 h-6 text-agri-green mx-auto mb-2" />
             <p className="text-2xl font-bold">{filteredCrops.length}</p>
             <p className="text-xs text-muted-foreground">Crops for {selectedZone}</p>
           </div>
           <div className="rounded-2xl border border-border bg-card p-5 text-center">
-            <CalendarDays className="w-6 h-6 text-green-600 mx-auto mb-2" />
+            <CalendarDays className="w-6 h-6 text-agri-green mx-auto mb-2" />
             <p className="text-2xl font-bold">{activeCrops.length}</p>
             <p className="text-xs text-muted-foreground">Active in {MONTH_NAMES[selectedMonth]}</p>
           </div>
           <div className="rounded-2xl border border-border bg-card p-5 text-center">
-            <Leaf className="w-6 h-6 text-green-600 mx-auto mb-2" />
+            <Leaf className="w-6 h-6 text-agri-green mx-auto mb-2" />
             <p className="text-2xl font-bold">{categories.length}</p>
             <p className="text-xs text-muted-foreground">Crop categories</p>
           </div>
           <div className="rounded-2xl border border-border bg-card p-5 text-center">
-            <Sun className="w-6 h-6 text-amber-500 mx-auto mb-2" />
+            <Sun className="w-6 h-6 text-agri-amber mx-auto mb-2" />
             <p className="text-2xl font-bold">{ZONES.length}</p>
             <p className="text-xs text-muted-foreground">Climate zones</p>
           </div>

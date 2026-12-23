@@ -162,22 +162,22 @@ export default function CompetenciesPage() {
             <p className="mt-0.5 text-xl font-semibold">{totalComps}</p>
           </div>
           <div className="rounded-2xl border border-border/60 bg-card p-4">
-            <div className="mb-2 flex size-9 items-center justify-center rounded-xl bg-blue-100">
-              <CheckCircle2 className="size-5 text-blue-600" />
+            <div className="mb-2 flex size-9 items-center justify-center rounded-xl bg-agri-sky/10">
+              <CheckCircle2 className="size-5 text-agri-sky" />
             </div>
             <p className="text-xs text-muted-foreground">Demonstrated (L3+)</p>
             <p className="mt-0.5 text-xl font-semibold">{achievedComps}</p>
           </div>
           <div className="rounded-2xl border border-border/60 bg-card p-4">
-            <div className="mb-2 flex size-9 items-center justify-center rounded-xl bg-amber-100">
-              <Star className="size-5 text-amber-600" />
+            <div className="mb-2 flex size-9 items-center justify-center rounded-xl bg-agri-amber/10">
+              <Star className="size-5 text-agri-amber" />
             </div>
             <p className="text-xs text-muted-foreground">Mastery (L4+)</p>
             <p className="mt-0.5 text-xl font-semibold">{masteryComps}</p>
           </div>
           <div className="rounded-2xl border border-border/60 bg-card p-4">
-            <div className="mb-2 flex size-9 items-center justify-center rounded-xl bg-purple-100">
-              <Flame className="size-5 text-purple-600" />
+            <div className="mb-2 flex size-9 items-center justify-center rounded-xl bg-agri-earth/10">
+              <Flame className="size-5 text-agri-earth" />
             </div>
             <p className="text-xs text-muted-foreground">Points Earned</p>
             <p className="mt-0.5 text-xl font-semibold">

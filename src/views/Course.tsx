@@ -36,6 +36,7 @@ import {
 } from "@/lib/offline-queue";
 import {
   ArrowLeft,
+  ArrowRight,
   Award,
   CalendarDays,
   Check,
@@ -43,12 +44,17 @@ import {
   Clock3,
   Download,
   Flag,
+  FlaskConical,
   Languages,
+  Layers,
   Loader2,
   MessageSquare,
   Lock,
+  NotebookPen,
   Sparkles,
+  Sprout,
   Star,
+  Stethoscope,
   Trash2,
   UserRound,
   Users,
@@ -316,6 +322,9 @@ function QuizBlock({
     passed: boolean;
     passPercent: number;
     pendingReview?: boolean;
+    // Server reveal after submission (learner payloads carry a -1
+    // sentinel answerIndex, so the correct option comes from here).
+    perQuestion?: { correct: boolean | null; correctIndex: number | null }[];
   } | null>(null);
   // One-question-at-a-time stepper (Duolingo-style).
   const [step, setStep] = useState(0);
@@ -399,6 +408,13 @@ function QuizBlock({
   const explainAnswer = async (qi: number) => {
     const question = block.questions[qi];
     if (!question || question.open) return;
+    // Correct option: server reveal after submit, falling back to the
+    // payload's answerIndex only when it is a real index (admins / legacy
+    // offline cache); the learner sentinel is -1.
+    const correctIndex =
+      lastResult?.perQuestion?.[qi]?.correctIndex ??
+      (question.answerIndex >= 0 ? question.answerIndex : null);
+    if (correctIndex === null) return;
     setExplanations((prev) => ({ ...prev, [qi]: { loading: true } }));
     try {
       const result = await ask({
@@ -410,7 +426,7 @@ function QuizBlock({
           `My answer: ${
             answers[qi] != null ? question.options[answers[qi]!] : "none"
           }`,
-          `Correct answer: ${question.options[question.answerIndex]}`,
+          `Correct answer: ${question.options[correctIndex]}`,
           "Say why the correct answer is right and what misconception my choice reflects.",
         ].join("\n"),
       });
@@ -512,12 +528,18 @@ function QuizBlock({
         {(lastResult ? block.questions : block.questions.slice(step, step + 1)).map(
           (question, offset) => {
             const qi = lastResult ? offset : step + offset;
+          // Post-submit the server reveals the correct option; pre-submit
+          // (and for the -1 learner sentinel) there is nothing to show.
+          const correctIndex =
+            lastResult?.perQuestion?.[qi]?.correctIndex ??
+            (question.answerIndex >= 0 ? question.answerIndex : null);
           const review = question.open
             ? latestOpenGrades && latestOpenGrades[qi] !== null
               ? latestOpenGrades[qi]
               : null
             : lastResult
-              ? answers[qi] === question.answerIndex
+              ? (lastResult.perQuestion?.[qi]?.correct ??
+                (correctIndex !== null ? answers[qi] === correctIndex : null))
               : null;
           return (
             <div key={qi} className="space-y-2">
@@ -570,19 +592,19 @@ function QuizBlock({
                         className={`flex items-center gap-1.5 ${
                           review === null
                             ? "text-foreground/85"
-                            : oi === question.answerIndex
+                            : oi === correctIndex
                               ? "text-term-green"
                               : oi === answers[qi]
                                 ? "text-term-amber"
                                 : "text-muted-foreground/60"
                         }`}
                       >
-                        {review !== null && oi === question.answerIndex && (
+                        {review !== null && oi === correctIndex && (
                           <Check className="size-3.5" />
                         )}
                         {review !== null &&
                           oi === answers[qi] &&
-                          oi !== question.answerIndex && (
+                          oi !== correctIndex && (
                             <X className="size-3.5" />
                           )}
                         {option}
@@ -613,7 +635,8 @@ function QuizBlock({
               )}
               {lastResult &&
                 !question.open &&
-                answers[qi] !== question.answerIndex && (
+                correctIndex !== null &&
+                answers[qi] !== correctIndex && (
                   <div className="space-y-2">
                     {!explanations[qi]?.text && !explanations[qi]?.error && (
                       <button
@@ -730,6 +753,69 @@ function QuizBlock({
   );
 }
 
+const FIELD_TASK_ACTIONS = {
+  simulator: {
+    href: "/farm-simulator",
+    cta: "Open the farm simulator",
+    icon: Sprout,
+  },
+  "virtual-lab": {
+    href: "/labs",
+    cta: "Open the virtual lab",
+    icon: FlaskConical,
+  },
+  "crop-doctor": {
+    href: "/crop-doctor",
+    cta: "Diagnose with Crop Doctor",
+    icon: Stethoscope,
+  },
+  "field-journal": {
+    href: "/field-journal",
+    cta: "Log it in your field journal",
+    icon: NotebookPen,
+  },
+  flashcards: {
+    href: "/flashcards",
+    cta: "Review your flashcards",
+    icon: Layers,
+  },
+} as const;
+
+/**
+ * A practice step inside the lesson: reading about a technique is not the
+ * same as doing it, so the task sends the learner to the simulator / lab /
+ * diagnostic / journal / flashcards with concrete instructions.
+ */
+function FieldTaskBlock({
+  block,
+}: {
+  block: Extract<ContentBlock, { type: "fieldTask" }>;
+}) {
+  const action = FIELD_TASK_ACTIONS[block.action];
+  const Icon = action.icon;
+  return (
+    <div className="border border-border border-l-2 border-l-term-green bg-term-green/[0.05] px-4 py-4">
+      <div className="flex items-center gap-2">
+        <Icon className="size-4 shrink-0 text-term-green" />
+        <p className="text-sm font-semibold tracking-tight">{block.title}</p>
+        {block.crop ? (
+          <span className="ml-auto border border-term-green/40 bg-term-green/10 px-2 py-0.5 text-[11px] font-medium text-term-green">
+            {block.crop}
+          </span>
+        ) : null}
+      </div>
+      <p className="mt-2 text-sm leading-6 text-foreground/85">{block.text}</p>
+      <Link
+        href={action.href}
+        className="mt-3 inline-flex cursor-pointer items-center gap-1.5 border border-term-green/50 px-3 py-1.5 text-xs font-medium text-term-green transition-colors hover:bg-term-green/10"
+      >
+        {action.cta}
+        <ArrowRight className="size-3.5" />
+      </Link>
+    </div>
+  );
+}
+
 function BlockView({
   block,
   courseId,
@@ -772,6 +858,8 @@ function BlockView({
       return <NoteBlock block={block} />;
     case "video":
       return <VideoBlock block={block} />;
+    case "fieldTask":
+      return <FieldTaskBlock block={block} />;
     case "quiz":
       return (
         <QuizBlock

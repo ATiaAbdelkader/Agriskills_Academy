@@ -443,7 +443,7 @@ export const gradeAnswer = mutation({
     if (passed) {
       const priorPass = await ctx.db
         .query("quizAttempts")
-        .withIndex("by_user_course", (q: any) =>
+        .withIndex("by_user_course", (q) =>
           q.eq("userId", attempt.userId).eq("courseId", attempt.courseId),
         )
         .filter((q) =>

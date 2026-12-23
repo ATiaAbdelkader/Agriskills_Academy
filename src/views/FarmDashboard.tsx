@@ -52,8 +52,8 @@ export default function FarmDashboard() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
           {[
             { label: "Courses Completed", value: completedCourses, icon: BookOpen, color: "text-term-green", link: "/courses" },
-            { label: "In Progress", value: inProgressCourses, icon: TrendingUp, color: "text-blue-600", link: "/dashboard" },
-            { label: "Total Points", value: stats?.points || 0, icon: Trophy, color: "text-amber-600", link: "/leaderboard" },
+            { label: "In Progress", value: inProgressCourses, icon: TrendingUp, color: "text-agri-sky", link: "/dashboard" },
+            { label: "Total Points", value: stats?.points || 0, icon: Trophy, color: "text-agri-amber", link: "/leaderboard" },
             { label: "Day Streak", value: stats?.streakDays || 0, icon: Calendar, color: "text-orange-600", link: "/challenges" },
           ].map((s) => (
             <Link key={s.label} href={s.link} className="border border-border bg-card p-3 hover:bg-muted/50 transition-colors">
@@ -149,7 +149,7 @@ export default function FarmDashboard() {
                     <span className="font-bold">{d.diagnosis}</span>
                     <span className="text-muted-foreground ml-2">({d.cropType})</span>
                   </div>
-                  <span className={`px-2 py-0.5 border text-[10px] uppercase ${d.severity === "high" ? "border-red-300 text-red-600" : d.severity === "medium" ? "border-orange-300 text-orange-600" : "border-amber-300 text-amber-600"}`}>{d.severity}</span>
+                  <span className={`px-2 py-0.5 border text-[10px] uppercase ${d.severity === "high" ? "border-red-300 text-red-600" : d.severity === "medium" ? "border-orange-300 text-orange-600" : "border-amber-300 text-agri-amber"}`}>{d.severity}</span>
                 </div>
               ))}
             </div>

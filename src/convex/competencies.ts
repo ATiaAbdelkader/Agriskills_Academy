@@ -52,7 +52,7 @@ export const updateCompetency = mutation({
 
     const existing = await ctx.db
       .query("userCompetencies")
-      .withIndex("by_user_competency", (q: any) =>
+      .withIndex("by_user_competency", (q) =>
         q.eq("userId", userId).eq("competencyId", competencyId)
       )
       .first();

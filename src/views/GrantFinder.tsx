@@ -229,9 +229,9 @@ const CATEGORIES = [...new Set(GRANTS.map((g) => g.category))];
 const REGIONS = [...new Set(GRANTS.flatMap((g) => g.region))];
 
 const STATUS_CONFIG = {
-  open: { label: "Open", color: "bg-green-100 text-green-700 border-green-200", icon: CheckCircle2 },
-  "closing-soon": { label: "Closing Soon", color: "bg-amber-100 text-amber-700 border-amber-200", icon: AlertCircle },
-  closed: { label: "Closed", color: "bg-gray-100 text-gray-500 border-gray-200", icon: Clock },
+  open: { label: "Open", color: "bg-agri-green/10 text-agri-green border-agri-green/30", icon: CheckCircle2 },
+  "closing-soon": { label: "Closing Soon", color: "bg-agri-amber/10 text-agri-amber border-agri-amber/30", icon: AlertCircle },
+  closed: { label: "Closed", color: "bg-muted text-muted-foreground border-border", icon: Clock },
 };
 
 /* ── Component ──────────────────────────────────────────────── */
@@ -286,8 +286,8 @@ export default function GrantFinder() {
         {/* ── Header ──────────────────────────────────────────────── */}
         <div className="mb-8">
           <div className="flex items-center gap-3 mb-2">
-            <div className="flex size-10 items-center justify-center rounded-xl bg-green-500/10">
-              <Landmark className="size-5 text-green-600" />
+            <div className="flex size-10 items-center justify-center rounded-xl bg-agri-green/10">
+              <Landmark className="size-5 text-agri-green" />
             </div>
             <h1 className="text-3xl font-bold tracking-tight">{t("page.grants.title")}</h1>
           </div>
@@ -300,22 +300,22 @@ export default function GrantFinder() {
         {/* ── Stats Bar ───────────────────────────────────────────── */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
           <div className="rounded-2xl border border-border bg-card p-4 text-center">
-            <Banknote className="w-5 h-5 text-green-600 mx-auto mb-1" />
+            <Banknote className="w-5 h-5 text-agri-green mx-auto mb-1" />
             <p className="text-xl font-bold">{GRANTS.length}</p>
             <p className="text-xs text-muted-foreground">Available Grants</p>
           </div>
           <div className="rounded-2xl border border-border bg-card p-4 text-center">
-            <CheckCircle2 className="w-5 h-5 text-green-600 mx-auto mb-1" />
+            <CheckCircle2 className="w-5 h-5 text-agri-green mx-auto mb-1" />
             <p className="text-xl font-bold">{GRANTS.filter((g) => g.status === "open").length}</p>
             <p className="text-xs text-muted-foreground">Currently Open</p>
           </div>
           <div className="rounded-2xl border border-border bg-card p-4 text-center">
-            <AlertCircle className="w-5 h-5 text-amber-500 mx-auto mb-1" />
+            <AlertCircle className="w-5 h-5 text-agri-amber mx-auto mb-1" />
             <p className="text-xl font-bold">{GRANTS.filter((g) => g.status === "closing-soon").length}</p>
             <p className="text-xs text-muted-foreground">Closing Soon</p>
           </div>
           <div className="rounded-2xl border border-border bg-card p-4 text-center">
-            <Globe className="w-5 h-5 text-green-600 mx-auto mb-1" />
+            <Globe className="w-5 h-5 text-agri-green mx-auto mb-1" />
             <p className="text-xl font-bold">{REGIONS.length}</p>
             <p className="text-xs text-muted-foreground">Regions Covered</p>
           </div>
@@ -330,7 +330,7 @@ export default function GrantFinder() {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search grants by name, organization, or keyword..."
-                className="w-full rounded-xl border border-border bg-background pl-10 pr-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-green-500/20 focus:border-green-500"
+                className="w-full rounded-xl border border-border bg-background pl-10 pr-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-agri-green/20 focus:border-agri-green"
               />
             </div>
 
@@ -364,7 +364,7 @@ export default function GrantFinder() {
                     onClick={() => setSelectedStatus(selectedStatus === status ? null : status)}
                     className={`px-3 py-1.5 text-xs font-medium transition-colors ${
                       selectedStatus === status
-                        ? "bg-green-600 text-white"
+                        ? "bg-agri-green text-white"
                         : "bg-card text-muted-foreground hover:bg-muted"
                     }`}
                   >
@@ -381,7 +381,7 @@ export default function GrantFinder() {
                     setSelectedStatus(null);
                     setSearchQuery("");
                   }}
-                  className="text-xs text-green-600 hover:underline px-2"
+                  className="text-xs text-agri-green hover:underline px-2"
                 >
                   Clear filters
                 </button>
@@ -408,7 +408,7 @@ export default function GrantFinder() {
                   key={grant.id}
                   className={`rounded-2xl border bg-card transition-all ${
                     grant.status === "closing-soon"
-                      ? "border-amber-200"
+                      ? "border-agri-amber/30"
                       : "border-border"
                   }`}
                 >
@@ -419,23 +419,23 @@ export default function GrantFinder() {
                           <span className={`rounded-full px-2.5 py-0.5 text-[10px] font-semibold border ${statusCfg.color}`}>
                             {statusCfg.label}
                           </span>
-                          <span className="rounded-full bg-green-50 border border-green-200 px-2 py-0.5 text-[10px] font-semibold text-green-700">
+                          <span className="rounded-full bg-agri-green/5 border border-agri-green/30 px-2 py-0.5 text-[10px] font-semibold text-agri-green">
                             {grant.category}
                           </span>
                         </div>
 
                         <h3
-                          className="text-lg font-semibold cursor-pointer hover:text-green-600 transition-colors"
+                          className="text-lg font-semibold cursor-pointer hover:text-agri-green transition-colors"
                           onClick={() => setExpandedGrant(isExpanded ? null : grant.id)}
                         >
                           {grant.title}
                         </h3>
-                        <p className="text-sm text-green-600 font-medium mt-0.5">{grant.organization}</p>
+                        <p className="text-sm text-agri-green font-medium mt-0.5">{grant.organization}</p>
                         <p className="text-sm text-muted-foreground mt-2 line-clamp-2">{grant.description}</p>
 
                         <div className="flex flex-wrap items-center gap-4 mt-3 text-xs text-muted-foreground">
                           <span className="flex items-center gap-1.5">
-                            <DollarSign className="w-3.5 h-3.5 text-green-600" />
+                            <DollarSign className="w-3.5 h-3.5 text-agri-green" />
                             <span className="font-semibold text-foreground">{grant.amount}</span>
                           </span>
                           <span className="flex items-center gap-1.5">
@@ -463,7 +463,7 @@ export default function GrantFinder() {
                           onClick={() => toggleSaved(grant.id)}
                           className={`p-2 rounded-lg transition-colors ${
                             isSaved
-                              ? "bg-green-100 text-green-600"
+                              ? "bg-agri-green/10 text-agri-green"
                               : "text-muted-foreground hover:bg-muted"
                           }`}
                           title="Save grant"
@@ -486,15 +486,15 @@ export default function GrantFinder() {
                           <ul className="space-y-1.5">
                             {grant.eligibility.map((req, i) => (
                               <li key={i} className="flex items-start gap-2 text-sm text-muted-foreground">
-                                <CheckCircle2 className="w-4 h-4 text-green-500 mt-0.5 shrink-0" />
+                                <CheckCircle2 className="w-4 h-4 text-agri-green mt-0.5 shrink-0" />
                                 {req}
                               </li>
                             ))}
                           </ul>
 
                           {grant.minFarmSize && (
-                            <div className="mt-3 p-3 rounded-xl bg-amber-50 border border-amber-200">
-                              <p className="text-xs text-amber-700">
+                            <div className="mt-3 p-3 rounded-xl bg-agri-amber/10 border border-agri-amber/30">
+                              <p className="text-xs text-agri-amber">
                                 <strong>Minimum farm size:</strong> {grant.minFarmSize}
                               </p>
                             </div>
@@ -508,7 +508,7 @@ export default function GrantFinder() {
                           </p>
 
                           <div className="mt-4 flex gap-3">
-                            <Button asChild className="rounded-xl bg-green-600 hover:bg-green-700">
+                            <Button asChild className="rounded-xl bg-agri-green hover:bg-agri-green/90">
                               <a href={grant.url} target="_blank" rel="noopener noreferrer">
                                 Apply Now <ExternalLink className="w-3.5 h-3.5 ml-1.5" />
                               </a>
@@ -530,7 +530,7 @@ export default function GrantFinder() {
         {/* ── Tips Section ────────────────────────────────────────── */}
         <div className="mt-10 rounded-2xl border border-border bg-card p-6">
           <h3 className="font-semibold mb-4 flex items-center gap-2">
-            <Sprout className="w-5 h-5 text-green-600" />
+            <Sprout className="w-5 h-5 text-agri-green" />
             Grant Application Tips
           </h3>
           <div className="grid md:grid-cols-3 gap-6">

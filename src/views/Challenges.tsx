@@ -45,24 +45,24 @@ export default function Challenges() {
                         <p className="text-sm text-muted-foreground mt-1">{challenge.description}</p>
                         <div className="flex items-center gap-4 mt-2 text-xs font-mono text-muted-foreground">
                           <span className="flex items-center gap-1"><Target className="w-3 h-3" />{challenge.targetValue} {challenge.type === "streak" ? "days" : "completions"}</span>
-                          <span className="flex items-center gap-1"><Trophy className="w-3 h-3 text-amber-500" />{challenge.pointsReward} pts</span>
+                          <span className="flex items-center gap-1"><Trophy className="w-3 h-3 text-agri-amber" />{challenge.pointsReward} pts</span>
                           {challenge.badgeReward && <span className="flex items-center gap-1"><Gift className="w-3 h-3" />{challenge.badgeReward}</span>}
                         </div>
                       </div>
                     </div>
                     <div className="text-right min-w-[120px]">
                       {prog?.claimed ? (
-                        <span className="text-xs font-mono text-green-600 flex items-center gap-1"><CheckCircle className="w-3.5 h-3.5" />Claimed</span>
+                        <span className="text-xs font-mono text-agri-green flex items-center gap-1"><CheckCircle className="w-3.5 h-3.5" />Claimed</span>
                       ) : prog?.completed ? (
                         <button onClick={() => claimReward({ participationId: prog._id })} className="px-3 py-1 bg-amber-500 text-white rounded text-xs font-mono hover:bg-amber-600">
                           Claim Reward
                         </button>
                       ) : prog ? (
-                        <button onClick={() => joinChallenge({ challengeId: challenge._id })} className="px-3 py-1 bg-green-600 text-white rounded text-xs font-mono hover:bg-green-700">
+                        <button onClick={() => joinChallenge({ challengeId: challenge._id })} className="px-3 py-1 bg-agri-green text-white rounded text-xs font-mono hover:bg-green-700">
                           In Progress
                         </button>
                       ) : (
-                        <button onClick={() => joinChallenge({ challengeId: challenge._id })} className="px-3 py-1 bg-green-600 text-white rounded text-xs font-mono hover:bg-green-700">
+                        <button onClick={() => joinChallenge({ challengeId: challenge._id })} className="px-3 py-1 bg-agri-green text-white rounded text-xs font-mono hover:bg-green-700">
                           Join Challenge
                         </button>
                       )}

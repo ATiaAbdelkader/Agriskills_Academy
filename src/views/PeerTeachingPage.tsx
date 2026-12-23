@@ -50,50 +50,50 @@ export default function PeerTeachingPage() {
   const totalPoints = myAnswers?.reduce((sum, a) => sum + (a.pointsEarned ?? 0), 0) ?? 0;
 
   return (
-    <div className="min-h-screen bg-[var(--color-bg,#fafaf8)] font-mono">
+    <div className="min-h-screen bg-background font-mono">
       <div className="max-w-5xl mx-auto px-4 py-8">
         <div className="flex items-center justify-between mb-6">
           <div className="flex items-center gap-3">
-            <Users className="w-6 h-6 text-[var(--color-primary,#16a34a)]" />
+            <Users className="w-6 h-6 text-agri-green" />
             <h1 className="text-2xl font-bold tracking-tight">Peer Teaching Rewards</h1>
           </div>
           {userId && (
-            <div className="flex items-center gap-2 bg-amber-50 border border-amber-200 rounded px-3 py-1.5">
-              <Award className="w-4 h-4 text-amber-600" />
-              <span className="text-sm font-bold text-amber-700">{totalPoints} pts earned</span>
+            <div className="flex items-center gap-2 bg-agri-amber/10 border border-agri-amber/30 rounded px-3 py-1.5">
+              <Award className="w-4 h-4 text-agri-amber" />
+              <span className="text-sm font-bold text-agri-amber">{totalPoints} pts earned</span>
             </div>
           )}
         </div>
 
         {/* Stats */}
         <div className="grid grid-cols-3 gap-3 mb-6">
-          <div className="bg-white border border-gray-200 rounded-lg p-4 text-center">
-            <MessageSquare className="w-5 h-5 text-blue-500 mx-auto mb-1" />
+          <div className="bg-card border border-border rounded-lg p-4 text-center">
+            <MessageSquare className="w-5 h-5 text-agri-sky mx-auto mb-1" />
             <div className="text-xl font-bold">{myAnswers?.length ?? 0}</div>
-            <div className="text-xs text-gray-500 uppercase tracking-wider">Answers Posted</div>
+            <div className="text-xs text-muted-foreground uppercase tracking-wider">Answers Posted</div>
           </div>
-          <div className="bg-white border border-gray-200 rounded-lg p-4 text-center">
-            <ThumbsUp className="w-5 h-5 text-green-500 mx-auto mb-1" />
+          <div className="bg-card border border-border rounded-lg p-4 text-center">
+            <ThumbsUp className="w-5 h-5 text-agri-green mx-auto mb-1" />
             <div className="text-xl font-bold">{myAnswers?.reduce((s, a) => s + (a.upvotes ?? 0), 0) ?? 0}</div>
-            <div className="text-xs text-gray-500 uppercase tracking-wider">Total Upvotes</div>
+            <div className="text-xs text-muted-foreground uppercase tracking-wider">Total Upvotes</div>
           </div>
-          <div className="bg-white border border-gray-200 rounded-lg p-4 text-center">
-            <GraduationCap className="w-5 h-5 text-purple-500 mx-auto mb-1" />
+          <div className="bg-card border border-border rounded-lg p-4 text-center">
+            <GraduationCap className="w-5 h-5 text-agri-earth mx-auto mb-1" />
             <div className="text-xl font-bold">{myAnswers?.filter((a) => a.verified).length ?? 0}</div>
-            <div className="text-xs text-gray-500 uppercase tracking-wider">Verified</div>
+            <div className="text-xs text-muted-foreground uppercase tracking-wider">Verified</div>
           </div>
         </div>
 
         {/* Course Selector */}
         <div className="mb-4">
-          <label className="block text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1">Select Course</label>
+          <label className="block text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-1">Select Course</label>
           <select
             value={selectedCourse ?? ""}
             onChange={(e) => setSelectedCourse(e.target.value || null)}
-            className="w-full border border-gray-200 rounded px-3 py-2 text-sm font-mono focus:outline-none focus:border-green-500"
+            className="w-full border border-border rounded px-3 py-2 text-sm font-mono focus:outline-none focus:border-agri-green"
           >
             <option value="">Choose a course...</option>
-            {courses?.slice(0, 30).map((c: any) => (
+            {courses?.slice(0, 30).map((c) => (
               <option key={c._id} value={c._id}>{c.title}</option>
             ))}
           </select>
@@ -104,51 +104,51 @@ export default function PeerTeachingPage() {
             {/* Post Answer Button */}
             <button
               onClick={() => setShowForm(!showForm)}
-              className="bg-[var(--color-primary,#16a34a)] text-white px-4 py-2 rounded text-sm font-bold hover:bg-green-700 transition-colors mb-4"
+              className="bg-agri-green text-white px-4 py-2 rounded text-sm font-bold hover:bg-agri-green/90 transition-colors mb-4"
             >
               <Plus className="w-4 h-4 inline mr-1" /> Post an Answer
             </button>
 
             {showForm && (
-              <div className="bg-white border border-gray-200 rounded-lg p-4 mb-4">
+              <div className="bg-card border border-border rounded-lg p-4 mb-4">
                 <input
                   value={form.question}
                   onChange={(e) => setForm({ ...form, question: e.target.value })}
-                  className="w-full border border-gray-200 rounded px-3 py-2 text-sm font-mono mb-2 focus:outline-none focus:border-green-500"
+                  className="w-full border border-border rounded px-3 py-2 text-sm font-mono mb-2 focus:outline-none focus:border-agri-green"
                   placeholder="Question being answered..."
                 />
                 <textarea
                   value={form.answer}
                   onChange={(e) => setForm({ ...form, answer: e.target.value })}
-                  className="w-full border border-gray-200 rounded px-3 py-2 text-sm font-mono h-24 focus:outline-none focus:border-green-500"
+                  className="w-full border border-border rounded px-3 py-2 text-sm font-mono h-24 focus:outline-none focus:border-agri-green"
                   placeholder="Your detailed answer..."
                 />
-                <button onClick={handlePost} className="mt-2 bg-green-600 text-white px-4 py-2 rounded text-sm font-bold hover:bg-green-700">
+                <button onClick={handlePost} className="mt-2 bg-agri-green text-white px-4 py-2 rounded text-sm font-bold hover:bg-agri-green/90">
                   Submit Answer
                 </button>
               </div>
             )}
 
             {/* Answers */}
-            <div className="bg-white border border-gray-200 rounded-lg overflow-hidden">
-              <div className="px-4 py-3 border-b border-gray-200 bg-gray-50">
+            <div className="bg-card border border-border rounded-lg overflow-hidden">
+              <div className="px-4 py-3 border-b border-border bg-muted">
                 <h2 className="font-bold text-sm uppercase tracking-wider">Community Answers</h2>
               </div>
-              <div className="divide-y divide-gray-100">
+              <div className="divide-y divide-border">
                 {answers && answers.length > 0 ? (
                   answers.map((a) => (
                     <div key={a._id} className="px-4 py-3">
                       <div className="flex items-center gap-2 mb-1">
                         <span className="font-bold text-sm">{a.authorName}</span>
-                        {a.verified && <CheckCircle2 className="w-4 h-4 text-green-500" />}
-                        <span className="text-xs text-gray-400 ml-auto">{a.pointsEarned} pts</span>
+                        {a.verified && <CheckCircle2 className="w-4 h-4 text-agri-green" />}
+                        <span className="text-xs text-muted-foreground/70 ml-auto">{a.pointsEarned} pts</span>
                       </div>
-                      <div className="text-xs text-gray-600 font-semibold mb-1">Q: {a.questionText}</div>
-                      <div className="text-sm text-gray-800">{a.answerText}</div>
+                      <div className="text-xs text-muted-foreground font-semibold mb-1">Q: {a.questionText}</div>
+                      <div className="text-sm text-foreground">{a.answerText}</div>
                       <div className="flex items-center gap-3 mt-2">
                         <button
                           onClick={() => handleUpvote(a._id)}
-                          className="flex items-center gap-1 text-xs text-gray-500 hover:text-green-600 transition-colors"
+                          className="flex items-center gap-1 text-xs text-muted-foreground hover:text-agri-green transition-colors"
                         >
                           <ThumbsUp className="w-3 h-3" /> {a.upvotes}
                         </button>
@@ -156,7 +156,7 @@ export default function PeerTeachingPage() {
                     </div>
                   ))
                 ) : (
-                  <div className="px-4 py-8 text-center text-gray-500 text-sm">
+                  <div className="px-4 py-8 text-center text-muted-foreground text-sm">
                     No answers yet for this course. Be the first to help!
                   </div>
                 )}

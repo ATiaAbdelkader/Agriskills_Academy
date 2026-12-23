@@ -46,7 +46,7 @@ export default function MarketPrices() {
   });
 
   const TrendIcon = ({ trend }: { trend: string }) => {
-    if (trend === "up") return <TrendingUp className="w-4 h-4 text-green-600" />;
+    if (trend === "up") return <TrendingUp className="w-4 h-4 text-agri-green" />;
     if (trend === "down") return <TrendingDown className="w-4 h-4 text-red-500" />;
     return <Minus className="w-4 h-4 text-[var(--color-muted-foreground)]" />;
   };
@@ -58,7 +58,7 @@ export default function MarketPrices() {
         <div className="flex items-center justify-between">
           <div>
             <h1 className="text-3xl font-bold text-[var(--color-foreground)] font-mono flex items-center gap-3">
-              <BarChart3 className="w-8 h-8 text-green-600" />
+              <BarChart3 className="w-8 h-8 text-agri-green" />
               Market Price Dashboard
             </h1>
             <p className="text-[var(--color-muted-foreground)] mt-2 font-mono text-sm">
@@ -76,16 +76,16 @@ export default function MarketPrices() {
 
         {/* Price Summary */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-          <div className="bg-green-50 border border-green-200 rounded-lg p-3 text-center">
-            <TrendingUp className="w-4 h-4 text-green-600 mx-auto mb-1" />
-            <p className="text-lg font-bold font-mono text-green-800">
+          <div className="bg-agri-green/5 border border-agri-green/30 rounded-lg p-3 text-center">
+            <TrendingUp className="w-4 h-4 text-agri-green mx-auto mb-1" />
+            <p className="text-lg font-bold font-mono text-agri-green">
               {COMMODITIES.filter((c) => c.trend === "up").length}
             </p>
-            <p className="text-[10px] font-mono text-green-600">Rising</p>
+            <p className="text-[10px] font-mono text-agri-green">Rising</p>
           </div>
-          <div className="bg-red-50 border border-red-200 rounded-lg p-3 text-center">
+          <div className="bg-destructive/10 border border-destructive/30 rounded-lg p-3 text-center">
             <TrendingDown className="w-4 h-4 text-red-500 mx-auto mb-1" />
-            <p className="text-lg font-bold font-mono text-red-700">
+            <p className="text-lg font-bold font-mono text-destructive">
               {COMMODITIES.filter((c) => c.trend === "down").length}
             </p>
             <p className="text-[10px] font-mono text-red-500">Falling</p>
@@ -98,7 +98,7 @@ export default function MarketPrices() {
             <p className="text-[10px] font-mono text-[var(--color-muted-foreground)]">Stable</p>
           </div>
           <div className="bg-[var(--color-card)] border border-[var(--color-border)] rounded-lg p-3 text-center">
-            <DollarSign className="w-4 h-4 text-amber-600 mx-auto mb-1" />
+            <DollarSign className="w-4 h-4 text-agri-amber mx-auto mb-1" />
             <p className="text-lg font-bold font-mono text-[var(--color-foreground)]">{COMMODITIES.length}</p>
             <p className="text-[10px] font-mono text-[var(--color-muted-foreground)]">Tracked</p>
           </div>
@@ -113,7 +113,7 @@ export default function MarketPrices() {
                 onClick={() => setCategory(cat)}
                 className={`px-3 py-1.5 rounded-lg border font-mono text-xs transition-colors ${
                   category === cat
-                    ? "bg-green-100 border-green-300 text-green-800"
+                    ? "bg-agri-green/10 border-green-300 text-agri-green"
                     : "bg-[var(--color-card)] border-[var(--color-border)] text-[var(--color-muted-foreground)] hover:bg-[var(--color-muted)]"
                 }`}
               >
@@ -158,7 +158,7 @@ export default function MarketPrices() {
                 <span
                   className={`font-mono text-sm ${
                     item.change > 0
-                      ? "text-green-600"
+                      ? "text-agri-green"
                       : item.change < 0
                       ? "text-red-500"
                       : "text-[var(--color-muted-foreground)]"
@@ -175,7 +175,7 @@ export default function MarketPrices() {
         </div>
 
         {/* Disclaimer */}
-        <div className="bg-amber-50 border border-amber-200 rounded-lg p-3 font-mono text-xs text-amber-800">
+        <div className="bg-agri-amber/10 border border-agri-amber/30 rounded-lg p-3 font-mono text-xs text-agri-amber">
           <strong>Note:</strong> These are reference prices for educational purposes. Actual market prices vary by region,
           season, quality, and market conditions. Use these as a baseline for crop planning and ROI calculations.
         </div>

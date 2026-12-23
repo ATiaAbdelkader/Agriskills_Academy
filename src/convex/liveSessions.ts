@@ -61,7 +61,7 @@ export const myRsvps = query({
   },
 });
 
-async function requireAdmin(ctx: any): Promise<any> {
+async function requireAdmin(ctx): Promise<any> {
   const callerId = await getAuthUserId(ctx);
   if (!callerId) throw new Error("Not signed in.");
   const caller = await ctx.db.get(callerId);

@@ -33,7 +33,7 @@ export default function LiveSessions() {
                 onClick={() => setFilter(f)}
                 className={`px-3 py-1.5 rounded text-sm font-mono transition-colors ${
                   filter === f
-                    ? "bg-green-600 text-white"
+                    ? "bg-agri-green text-white"
                     : "bg-muted text-muted-foreground hover:bg-muted/80"
                 }`}
               >
@@ -61,7 +61,7 @@ export default function LiveSessions() {
                         session.status === "live"
                           ? "bg-red-500/10 text-red-500"
                           : session.status === "scheduled"
-                          ? "bg-green-500/10 text-green-600"
+                          ? "bg-agri-green/10 text-agri-green"
                           : "bg-muted text-muted-foreground"
                       }`}>
                         {session.status === "live" ? "● LIVE" : session.status}
@@ -99,7 +99,7 @@ export default function LiveSessions() {
                         href={session.meetingUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="flex items-center gap-1 px-3 py-1.5 bg-green-600 text-white rounded text-sm font-mono hover:bg-green-700 transition-colors"
+                        className="flex items-center gap-1 px-3 py-1.5 bg-agri-green text-white rounded text-sm font-mono hover:bg-green-700 transition-colors"
                       >
                         <Video className="w-3.5 h-3.5" />
                         Join

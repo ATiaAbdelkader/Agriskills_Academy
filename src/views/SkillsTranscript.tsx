@@ -45,9 +45,9 @@ export default function SkillsTranscript() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">
           {[
             { icon: <Target className="w-4 h-4 text-term-green" />, label: "Proficiency", value: `${proficiencyPct}%` },
-            { icon: <Zap className="w-4 h-4 text-amber-500" />, label: "Avg Score", value: `${avgScore}%` },
-            { icon: <BookOpen className="w-4 h-4 text-blue-500" />, label: "Courses", value: `${coursesCompleted}/${coursesStarted}` },
-            { icon: <Award className="w-4 h-4 text-purple-500" />, label: "Credentials", value: myCreds?.length ?? 0 },
+            { icon: <Zap className="w-4 h-4 text-agri-amber" />, label: "Avg Score", value: `${avgScore}%` },
+            { icon: <BookOpen className="w-4 h-4 text-agri-sky" />, label: "Courses", value: `${coursesCompleted}/${coursesStarted}` },
+            { icon: <Award className="w-4 h-4 text-agri-earth" />, label: "Credentials", value: myCreds?.length ?? 0 },
           ].map((kpi) => (
             <div key={kpi.label} className="border border-border bg-card px-4 py-3">
               <div className="flex items-center gap-1.5 text-[10px] uppercase tracking-wider text-muted-foreground">{kpi.icon}{kpi.label}</div>
@@ -69,7 +69,7 @@ export default function SkillsTranscript() {
               <p className="text-[10px] text-muted-foreground uppercase tracking-wider">Days active</p>
             </div>
             <div className="text-center">
-              <p className="text-2xl font-bold font-mono text-amber-500">{predictedCompletion}</p>
+              <p className="text-2xl font-bold font-mono text-agri-amber">{predictedCompletion}</p>
               <p className="text-[10px] text-muted-foreground uppercase tracking-wider">Est. completion</p>
             </div>
           </div>

@@ -18,8 +18,8 @@ export const list = query({
 async function isMember(ctx: any, groupId: any, userId: any): Promise<boolean> {
   const membership = await ctx.db
     .query("studyGroupMembers")
-    .withIndex("by_group", (q: any) => q.eq("groupId", groupId))
-    .filter((q: any) => q.eq(q.field("userId"), userId))
+    .withIndex("by_group", (q) => q.eq("groupId", groupId))
+    .filter((q) => q.eq(q.field("userId"), userId))
     .first();
   return membership !== null;
 }

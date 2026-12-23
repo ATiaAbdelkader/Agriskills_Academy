@@ -290,10 +290,10 @@ export default function JobBoard() {
   };
 
   const TYPE_COLORS: Record<string, string> = {
-    "Full-time": "bg-green-100 text-green-700",
-    "Part-time": "bg-blue-100 text-blue-700",
-    "Contract": "bg-purple-100 text-purple-700",
-    "Seasonal": "bg-amber-100 text-amber-700",
+    "Full-time": "bg-agri-green/10 text-agri-green",
+    "Part-time": "bg-agri-sky/10 text-agri-sky",
+    "Contract": "bg-agri-earth/10 text-agri-earth",
+    "Seasonal": "bg-agri-amber/10 text-agri-amber",
     "Internship": "bg-cyan-100 text-cyan-700",
   };
 
@@ -305,8 +305,8 @@ export default function JobBoard() {
         {/* ── Header ──────────────────────────────────────────────── */}
         <div className="mb-8">
           <div className="flex items-center gap-3 mb-2">
-            <div className="flex size-10 items-center justify-center rounded-xl bg-green-500/10">
-              <Briefcase className="size-5 text-green-600" />
+            <div className="flex size-10 items-center justify-center rounded-xl bg-agri-green/10">
+              <Briefcase className="size-5 text-agri-green" />
             </div>
             <h1 className="text-3xl font-bold tracking-tight">{t("page.jobs.title")}</h1>
           </div>
@@ -319,22 +319,22 @@ export default function JobBoard() {
         {/* ── Stats ───────────────────────────────────────────────── */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
           <div className="rounded-2xl border border-border bg-card p-4 text-center">
-            <Briefcase className="w-5 h-5 text-green-600 mx-auto mb-1" />
+            <Briefcase className="w-5 h-5 text-agri-green mx-auto mb-1" />
             <p className="text-xl font-bold">{JOBS.length}</p>
             <p className="text-xs text-muted-foreground">Open Positions</p>
           </div>
           <div className="rounded-2xl border border-border bg-card p-4 text-center">
-            <Building2 className="w-5 h-5 text-green-600 mx-auto mb-1" />
+            <Building2 className="w-5 h-5 text-agri-green mx-auto mb-1" />
             <p className="text-xl font-bold">{new Set(JOBS.map((j) => j.company)).size}</p>
             <p className="text-xs text-muted-foreground">Companies</p>
           </div>
           <div className="rounded-2xl border border-border bg-card p-4 text-center">
-            <MapPin className="w-5 h-5 text-green-600 mx-auto mb-1" />
+            <MapPin className="w-5 h-5 text-agri-green mx-auto mb-1" />
             <p className="text-xl font-bold">{new Set(JOBS.map((j) => j.location.split(", ").pop())).size}</p>
             <p className="text-xs text-muted-foreground">Countries</p>
           </div>
           <div className="rounded-2xl border border-border bg-card p-4 text-center">
-            <Sprout className="w-5 h-5 text-green-600 mx-auto mb-1" />
+            <Sprout className="w-5 h-5 text-agri-green mx-auto mb-1" />
             <p className="text-xl font-bold">{JOBS.filter((j) => j.remote).length}</p>
             <p className="text-xs text-muted-foreground">Remote Jobs</p>
           </div>
@@ -348,7 +348,7 @@ export default function JobBoard() {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search jobs by title, company, or keyword..."
-              className="w-full rounded-xl border border-border bg-background pl-10 pr-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-green-500/20 focus:border-green-500"
+              className="w-full rounded-xl border border-border bg-background pl-10 pr-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-agri-green/20 focus:border-agri-green"
             />
           </div>
 
@@ -379,7 +379,7 @@ export default function JobBoard() {
               onClick={() => setRemoteOnly(!remoteOnly)}
               className={`px-3 py-2 rounded-xl text-xs font-medium border transition-colors ${
                 remoteOnly
-                  ? "bg-green-600 text-white border-green-600"
+                  ? "bg-agri-green text-white border-green-600"
                   : "bg-card text-muted-foreground border-border hover:bg-muted"
               }`}
             >
@@ -394,7 +394,7 @@ export default function JobBoard() {
                   setRemoteOnly(false);
                   setSearchQuery("");
                 }}
-                className="text-xs text-green-600 hover:underline px-2"
+                className="text-xs text-agri-green hover:underline px-2"
               >
                 Clear filters
               </button>
@@ -415,7 +415,7 @@ export default function JobBoard() {
               const isSaved = savedJobs.has(job.id);
 
               return (
-                <div key={job.id} className="rounded-2xl border border-border bg-card transition-all hover:border-green-200">
+                <div key={job.id} className="rounded-2xl border border-border bg-card transition-all hover:border-agri-green/30">
                   <div className="p-5">
                     <div className="flex items-start gap-4">
                       {/* Company logo */}
@@ -429,14 +429,14 @@ export default function JobBoard() {
                             {job.type}
                           </span>
                           {job.remote && (
-                            <span className="rounded-full bg-blue-100 text-blue-700 px-2 py-0.5 text-[10px] font-semibold">
+                            <span className="rounded-full bg-agri-sky/10 text-agri-sky px-2 py-0.5 text-[10px] font-semibold">
                               🏠 Remote
                             </span>
                           )}
                         </div>
 
                         <h3
-                          className="text-lg font-semibold cursor-pointer hover:text-green-600 transition-colors"
+                          className="text-lg font-semibold cursor-pointer hover:text-agri-green transition-colors"
                           onClick={() => setExpandedJob(isExpanded ? null : job.id)}
                         >
                           {job.title}
@@ -456,7 +456,7 @@ export default function JobBoard() {
 
                         <div className="flex flex-wrap items-center gap-4 mt-3 text-xs text-muted-foreground">
                           <span className="flex items-center gap-1.5">
-                            <DollarSign className="w-3.5 h-3.5 text-green-600" />
+                            <DollarSign className="w-3.5 h-3.5 text-agri-green" />
                             <span className="font-semibold text-foreground">{job.salary}</span>
                           </span>
                           <span className="flex items-center gap-1.5">
@@ -483,7 +483,7 @@ export default function JobBoard() {
                           onClick={() => toggleSaved(job.id)}
                           className={`p-2 rounded-lg transition-colors ${
                             isSaved
-                              ? "bg-green-100 text-green-600"
+                              ? "bg-agri-green/10 text-agri-green"
                               : "text-muted-foreground hover:bg-muted"
                           }`}
                           title="Save job"
@@ -503,7 +503,7 @@ export default function JobBoard() {
                       <div className="grid md:grid-cols-2 gap-6">
                         <div>
                           <h4 className="text-sm font-semibold mb-2 flex items-center gap-1.5">
-                            <CheckCircle2 className="w-4 h-4 text-green-500" />
+                            <CheckCircle2 className="w-4 h-4 text-agri-green" />
                             Requirements
                           </h4>
                           <ul className="space-y-1.5">
@@ -518,7 +518,7 @@ export default function JobBoard() {
 
                         <div>
                           <h4 className="text-sm font-semibold mb-2 flex items-center gap-1.5">
-                            <Leaf className="w-4 h-4 text-green-500" />
+                            <Leaf className="w-4 h-4 text-agri-green" />
                             Benefits
                           </h4>
                           <ul className="space-y-1.5">
@@ -533,7 +533,7 @@ export default function JobBoard() {
                       </div>
 
                       <div className="mt-5 flex gap-3">
-                        <Button asChild className="rounded-xl bg-green-600 hover:bg-green-700">
+                        <Button asChild className="rounded-xl bg-agri-green hover:bg-agri-green/90">
                           <a href="#" target="_blank" rel="noopener noreferrer">
                             Apply Now <ExternalLink className="w-3.5 h-3.5 ml-1.5" />
                           </a>
@@ -553,7 +553,7 @@ export default function JobBoard() {
         {/* ── Career Tips ─────────────────────────────────────────── */}
         <div className="mt-10 rounded-2xl border border-border bg-card p-6">
           <h3 className="font-semibold mb-4 flex items-center gap-2">
-            <GraduationCap className="w-5 h-5 text-green-600" />
+            <GraduationCap className="w-5 h-5 text-agri-green" />
             Career Tips for Agricultural Professionals
           </h3>
           <div className="grid md:grid-cols-3 gap-6">

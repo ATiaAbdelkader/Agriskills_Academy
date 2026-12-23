@@ -42,44 +42,44 @@ export default function Buddies() {
   };
 
   return (
-    <div className="min-h-screen bg-[var(--color-bg,#fafaf8)] font-mono">
+    <div className="min-h-screen bg-background font-mono">
       <div className="max-w-5xl mx-auto px-4 py-8">
         <div className="flex items-center gap-3 mb-6">
-          <Users className="w-6 h-6 text-[var(--color-primary,#16a34a)]" />
+          <Users className="w-6 h-6 text-agri-green" />
           <h1 className="text-2xl font-bold tracking-tight">{t("page.buddies.title")}</h1>
         </div>
 
         <button
           onClick={() => setShowForm(!showForm)}
-          className="bg-[var(--color-primary,#16a34a)] text-white px-4 py-2 rounded text-sm font-bold hover:bg-green-700 transition-colors mb-4"
+          className="bg-agri-green text-white px-4 py-2 rounded text-sm font-bold hover:bg-agri-green/90 transition-colors mb-4"
         >
           <UserPlus className="w-4 h-4 inline mr-1" /> Find a Buddy
         </button>
 
         {showForm && (
-          <div className="bg-white border border-gray-200 rounded-lg p-4 mb-6">
+          <div className="bg-card border border-border rounded-lg p-4 mb-6">
             <div className="mb-3">
-              <label className="block text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1">Learning Goals (comma-separated)</label>
+              <label className="block text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-1">Learning Goals (comma-separated)</label>
               <input
                 value={goals}
                 onChange={(e) => setGoals(e.target.value)}
-                className="w-full border border-gray-200 rounded px-3 py-2 text-sm font-mono focus:outline-none focus:border-green-500"
+                className="w-full border border-border rounded px-3 py-2 text-sm font-mono focus:outline-none focus:border-agri-green"
                 placeholder="e.g. Soil health, Crop rotation, Business planning"
               />
             </div>
             <div className="mb-3">
-              <label className="block text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1">Experience Level</label>
+              <label className="block text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-1">Experience Level</label>
               <select
                 value={level}
                 onChange={(e) => setLevel(e.target.value)}
-                className="w-full border border-gray-200 rounded px-3 py-2 text-sm font-mono focus:outline-none focus:border-green-500"
+                className="w-full border border-border rounded px-3 py-2 text-sm font-mono focus:outline-none focus:border-agri-green"
               >
                 <option value="beginner">Beginner</option>
                 <option value="intermediate">Intermediate</option>
                 <option value="advanced">Advanced</option>
               </select>
             </div>
-            <button onClick={handleRequest} className="bg-green-600 text-white px-4 py-2 rounded text-sm font-bold hover:bg-green-700">
+            <button onClick={handleRequest} className="bg-agri-green text-white px-4 py-2 rounded text-sm font-bold hover:bg-agri-green/90">
               Request Match
             </button>
           </div>
@@ -89,13 +89,13 @@ export default function Buddies() {
         <div className="space-y-3">
           {buddies && buddies.length > 0 ? (
             buddies.map((b) => (
-              <div key={b._id} className="bg-white border border-gray-200 rounded-lg p-4">
+              <div key={b._id} className="bg-card border border-border rounded-lg p-4">
                 <div className="flex items-center justify-between mb-2">
                   <div className="flex items-center gap-2">
-                    <CheckCircle className="w-5 h-5 text-green-500" />
+                    <CheckCircle className="w-5 h-5 text-agri-green" />
                     <span className="font-bold text-sm">{b.name}</span>
                     {b.memberCount < 2 && (
-                      <span className="text-xs bg-amber-100 text-amber-700 px-2 py-0.5 rounded-full flex items-center gap-1">
+                      <span className="text-xs bg-agri-amber/10 text-agri-amber px-2 py-0.5 rounded-full flex items-center gap-1">
                         <Clock className="w-3 h-3" /> Waiting for match
                       </span>
                     )}
@@ -103,29 +103,29 @@ export default function Buddies() {
                   {b.memberCount >= 2 && (
                     <button
                       onClick={() => setChatGroupId(chatGroupId === b._id ? null : b._id)}
-                      className="text-xs text-blue-600 hover:text-blue-800 flex items-center gap-1"
+                      className="text-xs text-agri-sky hover:text-agri-sky/80 flex items-center gap-1"
                     >
                       <MessageCircle className="w-4 h-4" /> Check-in
                     </button>
                   )}
                 </div>
-                <div className="text-xs text-gray-500">{b.description}</div>
+                <div className="text-xs text-muted-foreground">{b.description}</div>
                 {b.buddyName && (
-                  <div className="text-xs text-gray-600 mt-1">Buddy: <strong>{b.buddyName}</strong></div>
+                  <div className="text-xs text-muted-foreground mt-1">Buddy: <strong>{b.buddyName}</strong></div>
                 )}
 
                 {/* Chat */}
                 {chatGroupId === b._id && (
-                  <div className="mt-3 border-t border-gray-100 pt-3">
+                  <div className="mt-3 border-t border-border pt-3">
                     <div className="max-h-48 overflow-y-auto space-y-2 mb-2">
                       {messages && messages.length > 0 ? messages.map((m) => (
-                        <div key={m._id} className={`text-xs p-2 rounded ${m.userId === userId ? "bg-green-50 ml-8" : "bg-gray-50 mr-8"}`}>
+                        <div key={m._id} className={`text-xs p-2 rounded ${m.userId === userId ? "bg-agri-green/10 ml-8" : "bg-muted mr-8"}`}>
                           <div className="font-bold">{m.authorName}</div>
-                          <div className="text-gray-700">{m.text}</div>
-                          <div className="text-gray-400 mt-0.5">{new Date(m.createdAt).toLocaleTimeString()}</div>
+                          <div className="text-foreground/80">{m.text}</div>
+                          <div className="text-muted-foreground/70 mt-0.5">{new Date(m.createdAt).toLocaleTimeString()}</div>
                         </div>
                       )) : (
-                        <div className="text-xs text-gray-400 text-center">No messages yet</div>
+                        <div className="text-xs text-muted-foreground/70 text-center">No messages yet</div>
                       )}
                     </div>
                     <div className="flex gap-2">
@@ -133,10 +133,10 @@ export default function Buddies() {
                         value={chatMsg}
                         onChange={(e) => setChatMsg(e.target.value)}
                         onKeyDown={(e) => e.key === "Enter" && handleSend()}
-                        className="flex-1 border border-gray-200 rounded px-3 py-1.5 text-sm font-mono focus:outline-none focus:border-green-500"
+                        className="flex-1 border border-border rounded px-3 py-1.5 text-sm font-mono focus:outline-none focus:border-agri-green"
                         placeholder="How did your week go?"
                       />
-                      <button onClick={handleSend} className="bg-green-600 text-white px-3 py-1.5 rounded text-sm">
+                      <button onClick={handleSend} className="bg-agri-green text-white px-3 py-1.5 rounded text-sm">
                         <Send className="w-4 h-4" />
                       </button>
                     </div>
@@ -145,7 +145,7 @@ export default function Buddies() {
               </div>
             ))
           ) : (
-            <div className="bg-white border border-gray-200 rounded-lg p-8 text-center text-gray-500 text-sm">
+            <div className="bg-card border border-border rounded-lg p-8 text-center text-muted-foreground text-sm">
               No buddies yet. Click "Find a Buddy" to get matched with a learning partner!
             </div>
           )}

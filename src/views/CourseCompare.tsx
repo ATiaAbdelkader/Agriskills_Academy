@@ -11,11 +11,11 @@ const CATEGORY_COLORS: Record<string, string> = {
   "Crops & Plant Health": "text-teal-600",
   "Livestock & Aquaculture": "text-orange-600",
   "Agribusiness & Management": "text-indigo-600",
-  "Sustainable Agriculture": "text-green-600",
+  "Sustainable Agriculture": "text-agri-green",
   "Innovative & Specialty Farming": "text-emerald-600",
-  "AgTech & AI": "text-blue-600",
+  "AgTech & AI": "text-agri-sky",
   "Post-Harvest & Food Safety": "text-violet-600",
-  "Practical Skills & Safety": "text-amber-600",
+  "Practical Skills & Safety": "text-agri-amber",
 };
 
 export default function CourseCompare() {

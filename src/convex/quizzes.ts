@@ -49,6 +49,29 @@ function moduleIndexOfQuiz(
   return modules.length - 1;
 }
 
+/**
+ * Per-question reveal returned *after* a submission: for multiple-choice
+ * questions the correct option index (so the reader can highlight the right
+ * answer and explain it), for open questions the grader's verdict if one
+ * exists. Learner-facing course payloads carry a `-1` sentinel instead
+ * (see lib/course-sanitize), so this is the only place answers surface —
+ * and only once the attempt is already recorded.
+ */
+function revealAnswers(
+  quiz: Extract<ContentBlock, { type: "quiz" }>,
+  answers: number[],
+  openGrades?: (boolean | null)[],
+): { correct: boolean | null; correctIndex: number | null }[] {
+  return quiz.questions.map((question, i) =>
+    question.open
+      ? { correct: openGrades?.[i] ?? null, correctIndex: null }
+      : {
+          correct: answers[i] === question.answerIndex,
+          correctIndex: question.answerIndex,
+        },
+  );
+}
+
 /** Advance the student's furthest-module bookmark (resume + drop-off data). */
 async function recordFurthestModule(
   ctx: MutationCtx,
@@ -58,7 +81,7 @@ async function recordFurthestModule(
 ) {
   const existing = await ctx.db
     .query("progress")
-    .withIndex("by_user_course", (q: any) =>
+    .withIndex("by_user_course", (q) =>
       q.eq("userId", userId).eq("courseId", courseId),
     )
     .first();
@@ -121,7 +144,7 @@ export const submitQuiz = mutation({
     if (submissionId) {
       const prior = await ctx.db
         .query("quizAttempts")
-        .withIndex("by_user_course", (q: any) =>
+        .withIndex("by_user_course", (q) =>
           q.eq("userId", userId).eq("courseId", courseId),
         )
         .filter((q) =>
@@ -139,6 +162,7 @@ export const submitQuiz = mutation({
           passed: prior.passed,
           passPercent: quiz.passPercent,
           pendingReview: prior.pendingReview,
+          perQuestion: revealAnswers(quiz, prior.answers ?? [], prior.openGrades),
           duplicate: true,
         };
       }
@@ -147,7 +171,7 @@ export const submitQuiz = mutation({
     if (quizIndex > 0) {
       const attempts = await ctx.db
         .query("quizAttempts")
-        .withIndex("by_user_course", (q: any) =>
+        .withIndex("by_user_course", (q) =>
           q.eq("userId", userId).eq("courseId", courseId),
         )
         .collect();
@@ -198,7 +222,7 @@ export const submitQuiz = mutation({
     if (passed) {
       const priorPass = await ctx.db
         .query("quizAttempts")
-        .withIndex("by_user_course", (q: any) =>
+        .withIndex("by_user_course", (q) =>
           q.eq("userId", userId).eq("courseId", courseId),
         )
         .filter((q) =>
@@ -315,6 +339,7 @@ export const submitQuiz = mutation({
       passed,
       passPercent: quiz.passPercent,
       pendingReview,
+      perQuestion: revealAnswers(quiz, cleanAnswers),
     };
   },
 });
@@ -445,7 +470,7 @@ export const gradeOpenAnswer = mutation({
     if (passed) {
       const priorPass = await ctx.db
         .query("quizAttempts")
-        .withIndex("by_user_course", (q: any) =>
+        .withIndex("by_user_course", (q) =>
           q.eq("userId", attempt.userId).eq("courseId", attempt.courseId),
         )
         .filter((q) =>
@@ -567,7 +592,7 @@ export const myQuizResults = query({
     }
     const attempts = await ctx.db
       .query("quizAttempts")
-      .withIndex("by_user_course", (q: any) =>
+      .withIndex("by_user_course", (q) =>
         q.eq("userId", userId).eq("courseId", courseId),
       )
       .order("desc")

@@ -18,8 +18,8 @@ export default function ShowcaseWall() {
   const completedCourses = useMemo(() => {
     if (!myProgress || !courses) return [];
     return myProgress
-      .filter((p: any) => p.status === "completed")
-      .map((p: any) => {
+      .filter((p) => p.status === "completed")
+      .map((p) => {
         const course = courses.find((c) => c._id === p.courseId);
         return course ? { ...course, completedAt: p.updatedAt } : null;
       })
@@ -32,7 +32,7 @@ export default function ShowcaseWall() {
         {/* Header */}
         <div>
           <h1 className="text-3xl font-bold text-[var(--color-foreground)] font-mono flex items-center gap-3">
-            <Trophy className="w-8 h-8 text-amber-500" />
+            <Trophy className="w-8 h-8 text-agri-amber" />
             Achievement Showcase
           </h1>
           <p className="text-[var(--color-muted-foreground)] mt-2 font-mono text-sm">
@@ -43,10 +43,10 @@ export default function ShowcaseWall() {
         {/* Stats Overview */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {[
-            { icon: BookOpen, label: "Courses Done", value: completedCourses.length, color: "text-green-600" },
-            { icon: Star, label: "Points", value: gamStats?.points ?? 0, color: "text-amber-600" },
+            { icon: BookOpen, label: "Courses Done", value: completedCourses.length, color: "text-agri-green" },
+            { icon: Star, label: "Points", value: gamStats?.points ?? 0, color: "text-agri-amber" },
             { icon: Flame, label: "Best Streak", value: `${gamStats?.bestStreak ?? 0}d`, color: "text-orange-600" },
-            { icon: Zap, label: "Quiz Passes", value: gamStats?.quizPasses ?? 0, color: "text-blue-600" },
+            { icon: Zap, label: "Quiz Passes", value: gamStats?.quizPasses ?? 0, color: "text-agri-sky" },
           ].map((stat) => (
             <div key={stat.label} className="bg-[var(--color-card)] border border-[var(--color-border)] rounded-lg p-4 text-center">
               <stat.icon className={`w-5 h-5 ${stat.color} mx-auto mb-1`} />
@@ -60,7 +60,7 @@ export default function ShowcaseWall() {
         {gamStats?.badges && gamStats.badges.length > 0 && (
           <div className="bg-[var(--color-card)] border border-[var(--color-border)] rounded-xl p-6">
             <h2 className="text-lg font-bold font-mono text-[var(--color-foreground)] mb-4 flex items-center gap-2">
-              <Award className="w-5 h-5 text-amber-500" />
+              <Award className="w-5 h-5 text-agri-amber" />
               Achievement Badges ({gamStats.badges.length})
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
@@ -78,13 +78,13 @@ export default function ShowcaseWall() {
         {myMicroCreds && myMicroCreds.length > 0 && (
           <div className="bg-[var(--color-card)] border border-[var(--color-border)] rounded-xl p-6">
             <h2 className="text-lg font-bold font-mono text-[var(--color-foreground)] mb-4 flex items-center gap-2">
-              <Target className="w-5 h-5 text-green-600" />
+              <Target className="w-5 h-5 text-agri-green" />
               Micro-Credentials ({myMicroCreds.length})
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               {myMicroCreds.map((cred: any, i: number) => (
                 <div key={i} className="flex items-center gap-3 bg-[var(--color-background)] border border-[var(--color-border)] rounded-lg p-3">
-                  <div className="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center text-green-600 font-bold font-mono text-sm">
+                  <div className="w-10 h-10 rounded-full bg-agri-green/10 flex items-center justify-center text-agri-green font-bold font-mono text-sm">
                     {cred.credential?.icon ?? "C"}
                   </div>
                   <div>
@@ -101,18 +101,18 @@ export default function ShowcaseWall() {
         {completedCourses.length > 0 && (
           <div className="bg-[var(--color-card)] border border-[var(--color-border)] rounded-xl p-6">
             <h2 className="text-lg font-bold font-mono text-[var(--color-foreground)] mb-4 flex items-center gap-2">
-              <BookOpen className="w-5 h-5 text-green-600" />
+              <BookOpen className="w-5 h-5 text-agri-green" />
               Completed Courses ({completedCourses.length})
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-              {completedCourses.map((course: any) => course && (
+              {completedCourses.map((course) => course && (
                 <Link
                   key={course._id}
                   href={`/courses/${course.slug}`}
                   className="flex items-center gap-3 bg-[var(--color-background)] border border-[var(--color-border)] rounded-lg p-3 hover:border-green-300 transition-colors"
                 >
-                  <div className="w-10 h-10 rounded-lg bg-green-100 flex items-center justify-center">
-                    <BookOpen className="w-5 h-5 text-green-600" />
+                  <div className="w-10 h-10 rounded-lg bg-agri-green/10 flex items-center justify-center">
+                    <BookOpen className="w-5 h-5 text-agri-green" />
                   </div>
                   <div className="flex-1 min-w-0">
                     <p className="text-sm font-mono font-bold text-[var(--color-foreground)] truncate">{course.title}</p>
@@ -132,7 +132,7 @@ export default function ShowcaseWall() {
           <div className="text-center py-12 text-[var(--color-muted-foreground)] font-mono">
             <Trophy className="w-12 h-12 mx-auto mb-3 opacity-30" />
             <p>Start learning to build your showcase!</p>
-            <Link href="/courses" className="text-green-600 hover:underline text-sm mt-2 inline-block">
+            <Link href="/courses" className="text-agri-green hover:underline text-sm mt-2 inline-block">
               Browse courses →
             </Link>
           </div>

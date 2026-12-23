@@ -51,7 +51,7 @@ export default function StudyGroups() {
             <h1 className="text-2xl font-bold">{t("page.studygroups.title")}</h1>
             <p className="text-muted-foreground font-mono text-sm">Learn together with fellow students</p>
           </div>
-          <button onClick={() => setShowCreate(!showCreate)} className="flex items-center gap-1.5 px-3 py-1.5 bg-green-600 text-white rounded text-sm font-mono">
+          <button onClick={() => setShowCreate(!showCreate)} className="flex items-center gap-1.5 px-3 py-1.5 bg-agri-green text-white rounded text-sm font-mono">
             <Plus className="w-4 h-4" /> Create Group
           </button>
         </div>
@@ -60,7 +60,7 @@ export default function StudyGroups() {
           <div className="border border-border rounded-lg p-4 bg-card mb-6">
             <input value={newName} onChange={(e) => setNewName(e.target.value)} placeholder="Group name" className="w-full p-2 bg-muted border border-border rounded font-mono text-sm mb-2" />
             <input value={newDesc} onChange={(e) => setNewDesc(e.target.value)} placeholder="Description" className="w-full p-2 bg-muted border border-border rounded font-mono text-sm mb-2" />
-            <button onClick={handleCreate} className="px-4 py-1.5 bg-green-600 text-white rounded text-sm font-mono">Create</button>
+            <button onClick={handleCreate} className="px-4 py-1.5 bg-agri-green text-white rounded text-sm font-mono">Create</button>
           </div>
         )}
 
@@ -93,7 +93,7 @@ export default function StudyGroups() {
                 <div className="flex-1 overflow-y-auto p-4 space-y-3">
                   {groupMessages?.map((msg) => (
                     <div key={msg._id} className="text-sm">
-                      <span className="font-semibold text-green-600 font-mono">{msg.authorName}: </span>
+                      <span className="font-semibold text-agri-green font-mono">{msg.authorName}: </span>
                       <span>{msg.text}</span>
                       <span className="text-xs text-muted-foreground ml-2">{new Date(msg.createdAt).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}</span>
                     </div>
@@ -101,7 +101,7 @@ export default function StudyGroups() {
                 </div>
                 <div className="p-4 border-t border-border flex gap-2">
                   <input value={messages} onChange={(e) => setMessages(e.target.value)} onKeyDown={(e) => e.key === "Enter" && handleSend()} placeholder="Type a message..." className="flex-1 p-2 bg-muted border border-border rounded font-mono text-sm" />
-                  <button onClick={handleSend} className="px-3 bg-green-600 text-white rounded"><Send className="w-4 h-4" /></button>
+                  <button onClick={handleSend} className="px-3 bg-agri-green text-white rounded"><Send className="w-4 h-4" /></button>
                 </div>
               </>
             ) : (

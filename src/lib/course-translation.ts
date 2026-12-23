@@ -54,6 +54,7 @@ function mergeText(
   }
   // Strip control characters (prompt artifacts), trim.
   const cleaned = value
+    // eslint-disable-next-line no-control-regex -- intentionally matching control characters to strip them
     .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, "")
     .trim();
   if (!cleaned) {

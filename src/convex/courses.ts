@@ -10,6 +10,7 @@ import {
   type ContentBlock,
   type CourseModule,
 } from "./schema";
+import { sanitizeCourseForLearner } from "../lib/course-sanitize";
 
 /** True when the caller is a signed-in administrator. */
 async function isAdmin(ctx: QueryCtx | MutationCtx): Promise<boolean> {
@@ -197,8 +198,9 @@ export const getBySlug = query({
       .filter((q) => q.eq(q.field("slug"), slug))
       .first();
     if (!course) return null;
-    if (!course.published && !(await isAdmin(ctx))) return null;
-    return course;
+    const admin = await isAdmin(ctx);
+    if (!course.published && !admin) return null;
+    return admin ? course : sanitizeCourseForLearner(course);
   },
 });
 
@@ -208,8 +210,9 @@ export const getById = query({
   handler: async (ctx, { courseId }) => {
     const course = await ctx.db.get(courseId);
     if (!course) return null;
-    if (!course.published && !(await isAdmin(ctx))) return null;
-    return course;
+    const admin = await isAdmin(ctx);
+    if (!course.published && !admin) return null;
+    return admin ? course : sanitizeCourseForLearner(course);
   },
 });
 
@@ -588,6 +591,13 @@ const seedCatalog: SeedCourse[] = [
                 note: "Explore a real training-support app to see how records, modules and progress fit together.",
               },
             ],
+          },
+          {
+            type: "fieldTask",
+            title: "Try it: your first virtual farm",
+            text: "Reading is not farming. Open the farm simulator, create a small farm, plant one crop, and advance a month. Notice what happens to your budget and soil moisture — you will meet these decisions in every course, and here a bad season costs nothing.",
+            action: "simulator",
+            crop: "maize",
           },
           {
             type: "quiz",

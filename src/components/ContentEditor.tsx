@@ -34,6 +34,7 @@ const BLOCK_TYPES: ContentBlock["type"][] = [
   "resources",
   "note",
   "video",
+  "fieldTask",
   "quiz",
 ];
 
@@ -59,6 +60,8 @@ function blankBlock(type: ContentBlock["type"]): ContentBlock {
       return { type: "note", text: "", tone: "info" };
     case "video":
       return { type: "video", url: "", caption: "" };
+    case "fieldTask":
+      return { type: "fieldTask", title: "", text: "", action: "simulator" };
     case "quiz":
       return {
         type: "quiz",
@@ -129,6 +132,14 @@ function convertBlock(
         type: "video",
         url: text,
         caption: block.type === "video" ? block.caption : "",
+      };
+    case "fieldTask":
+      return {
+        type: "fieldTask",
+        title: block.type === "fieldTask" ? block.title : "Field task",
+        text,
+        action: block.type === "fieldTask" ? block.action : "simulator",
+        crop: block.type === "fieldTask" ? block.crop : undefined,
       };
     case "quiz":
       return {
@@ -516,6 +527,67 @@ function BlockFields({
 
   if (block.type === "quiz") {
     return <QuizFields block={block} onChange={onChange} />;
+  }
+
+  if (block.type === "fieldTask") {
+    return (
+      <div className="space-y-3">
+        <div className="space-y-1.5">
+          <Label>task title</Label>
+          <Input
+            value={block.title}
+            onChange={(e) => onChange({ ...block, title: e.target.value })}
+            placeholder="Try it on your virtual farm"
+          />
+        </div>
+        <div className="space-y-1.5">
+          <Label>instructions</Label>
+          <Textarea
+            value={block.text}
+            onChange={(e) => onChange({ ...block, text: e.target.value })}
+            rows={3}
+            placeholder="Plant maize in the simulator, advance three months, and note what happens to soil moisture…"
+            className="resize-y"
+          />
+        </div>
+        <div className="space-y-1.5">
+          <Label>practice surface</Label>
+          <Select
+            value={block.action}
+            onValueChange={(action) =>
+              onChange({
+                ...block,
+                action: action as Extract<
+                  ContentBlock,
+                  { type: "fieldTask" }
+                >["action"],
+              })
+            }
+          >
+            <SelectTrigger className="w-full">
+              <SelectValue />
+            </SelectTrigger>
+            <SelectContent>
+              <SelectItem value="simulator">Farm simulator</SelectItem>
+              <SelectItem value="virtual-lab">Virtual lab</SelectItem>
+              <SelectItem value="crop-doctor">Crop Doctor</SelectItem>
+              <SelectItem value="field-journal">Field journal</SelectItem>
+              <SelectItem value="flashcards">Flashcards</SelectItem>
+            </SelectContent>
+          </Select>
+        </div>
+        <div className="space-y-1.5">
+          <Label>crop (optional)</Label>
+          <Input
+            value={block.crop ?? ""}
+            onChange={(e) =>
+              onChange({ ...block, crop: e.target.value || undefined })
+            }
+            placeholder="maize"
+          />
+        </div>
+      </div>
+    );
   }
 
   return (

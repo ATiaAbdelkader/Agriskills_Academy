@@ -58,17 +58,17 @@ export default function AiAssistant() {
   };
 
   return (
-    <div className="min-h-screen bg-[var(--color-bg,#fafaf8)] font-mono">
+    <div className="min-h-screen bg-background font-mono">
       <div className="max-w-4xl mx-auto px-4 py-8">
         <div className="flex items-center gap-3 mb-6">
-          <Bot className="w-6 h-6 text-[var(--color-primary,#16a34a)]" />
+          <Bot className="w-6 h-6 text-agri-green" />
           <h1 className="text-2xl font-bold tracking-tight">AI Study Assistant</h1>
         </div>
 
         {/* Quick Prompts */}
         {messages.length === 0 && (
           <div className="mb-6">
-            <h2 className="text-xs font-bold uppercase tracking-wider text-gray-500 mb-3 flex items-center gap-1">
+            <h2 className="text-xs font-bold uppercase tracking-wider text-muted-foreground mb-3 flex items-center gap-1">
               <Lightbulb className="w-4 h-4" /> Quick Questions
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
@@ -76,7 +76,7 @@ export default function AiAssistant() {
                 <button
                   key={prompt}
                   onClick={() => handleSend(prompt)}
-                  className="bg-white border border-gray-200 rounded-lg px-3 py-2 text-left text-sm text-gray-700 hover:border-green-400 hover:bg-green-50 transition-all"
+                  className="bg-card border border-border rounded-lg px-3 py-2 text-left text-sm text-foreground/80 hover:border-agri-green/50 hover:bg-agri-green/5 transition-all"
                 >
                   {prompt}
                 </button>
@@ -86,13 +86,13 @@ export default function AiAssistant() {
         )}
 
         {/* Chat Window */}
-        <div className="bg-white border border-gray-200 rounded-lg overflow-hidden flex flex-col" style={{ height: messages.length > 0 ? "500px" : "auto" }}>
+        <div className="bg-card border border-border rounded-lg overflow-hidden flex flex-col" style={{ height: messages.length > 0 ? "500px" : "auto" }}>
           {messages.length > 0 ? (
             <>
               <div className="flex-1 overflow-y-auto p-4 space-y-3">
                 {messages.map((m, i) => (
                   <div key={i} className={`flex gap-2 ${m.role === "user" ? "justify-end" : "justify-start"}`}>
-                    <div className={`max-w-[80%] rounded-lg px-3 py-2 text-sm ${m.role === "user" ? "bg-green-600 text-white" : "bg-gray-100 text-gray-800"}`}>
+                    <div className={`max-w-[80%] rounded-lg px-3 py-2 text-sm ${m.role === "user" ? "bg-agri-green text-white" : "bg-muted text-foreground"}`}>
                       <div className="flex items-center gap-1 mb-1">
                         {m.role === "assistant" ? <Bot className="w-3 h-3" /> : <User className="w-3 h-3" />}
                         <span className="text-xs font-bold">{m.role === "assistant" ? "AI Assistant" : "You"}</span>
@@ -103,26 +103,26 @@ export default function AiAssistant() {
                 ))}
                 {loading && (
                   <div className="flex gap-2">
-                    <div className="bg-gray-100 rounded-lg px-3 py-2 text-sm text-gray-500 animate-pulse">
+                    <div className="bg-muted rounded-lg px-3 py-2 text-sm text-muted-foreground animate-pulse">
                       <Bot className="w-3 h-3 inline mr-1" /> Thinking...
                     </div>
                   </div>
                 )}
                 <div ref={messagesEndRef} />
               </div>
-              <div className="border-t border-gray-200 p-3 flex gap-2">
+              <div className="border-t border-border p-3 flex gap-2">
                 <input
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
                   onKeyDown={(e) => e.key === "Enter" && !loading && handleSend()}
-                  className="flex-1 border border-gray-200 rounded px-3 py-2 text-sm font-mono focus:outline-none focus:border-green-500"
+                  className="flex-1 border border-border rounded px-3 py-2 text-sm font-mono focus:outline-none focus:border-agri-green"
                   placeholder="Ask about farming, crops, soil, business..."
                   disabled={loading}
                 />
                 <button
                   onClick={() => handleSend()}
                   disabled={loading || !input.trim()}
-                  className="bg-[var(--color-primary,#16a34a)] text-white px-4 py-2 rounded text-sm font-bold hover:bg-green-700 disabled:opacity-50 transition-colors"
+                  className="bg-agri-green text-white px-4 py-2 rounded text-sm font-bold hover:bg-agri-green/90 disabled:opacity-50 transition-colors"
                 >
                   <Send className="w-4 h-4" />
                 </button>
@@ -130,25 +130,25 @@ export default function AiAssistant() {
             </>
           ) : (
             <div className="p-8 text-center">
-              <Bot className="w-12 h-12 text-green-200 mx-auto mb-3" />
-              <h3 className="font-bold text-gray-700 mb-1">Ask me anything about agriculture</h3>
-              <p className="text-xs text-gray-500">I can help with soil management, crop planning, pest control, business strategy, and more.</p>
+              <Bot className="w-12 h-12 text-agri-green/40 mx-auto mb-3" />
+              <h3 className="font-bold text-foreground mb-1">Ask me anything about agriculture</h3>
+              <p className="text-xs text-muted-foreground">I can help with soil management, crop planning, pest control, business strategy, and more.</p>
             </div>
           )}
         </div>
 
         {/* Conversation History */}
         {messages.length === 0 && history && history.length > 0 && (
-          <div className="mt-6 bg-white border border-gray-200 rounded-lg overflow-hidden">
-            <div className="px-4 py-3 border-b border-gray-200 bg-gray-50 flex items-center gap-2">
-              <History className="w-4 h-4 text-gray-500" />
+          <div className="mt-6 bg-card border border-border rounded-lg overflow-hidden">
+            <div className="px-4 py-3 border-b border-border bg-muted flex items-center gap-2">
+              <History className="w-4 h-4 text-muted-foreground" />
               <h2 className="font-bold text-sm uppercase tracking-wider">Recent Conversations</h2>
             </div>
-            <div className="divide-y divide-gray-100 max-h-64 overflow-y-auto">
+            <div className="divide-y divide-border max-h-64 overflow-y-auto">
               {history.slice(-20).map((m) => (
-                <div key={m._id} className={`px-4 py-2 text-sm ${m.role === "user" ? "bg-green-50/50" : ""}`}>
-                  <span className="text-xs font-bold text-gray-400">{m.role === "user" ? "You" : "AI"}:</span>{" "}
-                  <span className="text-gray-700 truncate">{m.content.slice(0, 100)}...</span>
+                <div key={m._id} className={`px-4 py-2 text-sm ${m.role === "user" ? "bg-agri-green/5" : ""}`}>
+                  <span className="text-xs font-bold text-muted-foreground/70">{m.role === "user" ? "You" : "AI"}:</span>{" "}
+                  <span className="text-foreground truncate">{m.content.slice(0, 100)}...</span>
                 </div>
               ))}
             </div>

@@ -27,7 +27,7 @@ export default function Mentorship() {
                 <div key={m._id} className="p-4 border border-border rounded-lg bg-card">
                   <div className="flex items-center justify-between">
                     <div>
-                      <span className={`px-2 py-0.5 rounded text-xs font-mono ${m.status === "active" ? "bg-green-500/10 text-green-600" : m.status === "pending" ? "bg-amber-500/10 text-amber-600" : "bg-muted text-muted-foreground"}`}>
+                      <span className={`px-2 py-0.5 rounded text-xs font-mono ${m.status === "active" ? "bg-agri-green/10 text-agri-green" : m.status === "pending" ? "bg-amber-500/10 text-agri-amber" : "bg-muted text-muted-foreground"}`}>
                         {m.status}
                       </span>
                       {m.goals && <p className="text-sm text-muted-foreground mt-2">{m.goals}</p>}
@@ -59,7 +59,7 @@ export default function Mentorship() {
                   <div>
                     <h3 className="font-semibold text-sm">{mentor.name}</h3>
                     <div className="flex items-center gap-1 text-xs text-muted-foreground">
-                      <Star className="w-3 h-3 text-amber-500" />{mentor.rating.toFixed(1)} · <Users className="w-3 h-3" />{mentor.menteeCount}/{mentor.maxMentees}
+                      <Star className="w-3 h-3 text-agri-amber" />{mentor.rating.toFixed(1)} · <Users className="w-3 h-3" />{mentor.menteeCount}/{mentor.maxMentees}
                     </div>
                   </div>
                 </div>
@@ -72,7 +72,7 @@ export default function Mentorship() {
                 <button
                   onClick={() => requestMentorship({ mentorId: mentor._id })}
                   disabled={!mentor.available || mentor.menteeCount >= mentor.maxMentees}
-                  className="w-full px-3 py-1.5 bg-green-600 text-white rounded text-xs font-mono hover:bg-green-700 disabled:bg-muted disabled:text-muted-foreground"
+                  className="w-full px-3 py-1.5 bg-agri-green text-white rounded text-xs font-mono hover:bg-green-700 disabled:bg-muted disabled:text-muted-foreground"
                 >
                   {mentor.available && mentor.menteeCount < mentor.maxMentees ? "Request Mentorship" : "At Capacity"}
                 </button>

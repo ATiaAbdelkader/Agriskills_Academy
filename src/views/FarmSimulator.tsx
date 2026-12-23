@@ -143,7 +143,7 @@ export default function FarmSimulator() {
             <p className="text-xs text-term-green font-mono">[system] virtual farm simulator</p>
             <h1 className="text-2xl font-bold mt-1">{farm?.farmName || "My Farm"}</h1>
           </div>
-          <button onClick={handleAdvance} className="flex items-center gap-1.5 px-4 py-2 bg-amber-500/10 border border-amber-500/30 text-amber-700 text-xs font-mono font-semibold hover:bg-amber-500/20">
+          <button onClick={handleAdvance} className="flex items-center gap-1.5 px-4 py-2 bg-amber-500/10 border border-amber-500/30 text-agri-amber text-xs font-mono font-semibold hover:bg-amber-500/20">
             <ChevronRight className="w-4 h-4" />Advance Month
           </button>
         </div>
@@ -185,9 +185,9 @@ export default function FarmSimulator() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
               {[
                 { label: "Total Earned", value: `$${((farm?.totalEarnings || 0) / 100).toFixed(0)}`, color: "text-term-green" },
-                { label: "Total Spent", value: `$${((farm?.totalSpent || 0) / 100).toFixed(0)}`, color: "text-red-500" },
+                { label: "Total Spent", value: `$${((farm?.totalSpent || 0) / 100).toFixed(0)}`, color: "text-destructive" },
                 { label: "Crops Harvested", value: String(farm?.cropsHarvested || 0), color: "text-term-green" },
-                { label: "Reputation", value: String(farm?.reputation || 0), color: "text-amber-600" },
+                { label: "Reputation", value: String(farm?.reputation || 0), color: "text-agri-amber" },
               ].map((kpi) => (
                 <div key={kpi.label} className="border border-border bg-card p-3">
                   <span className="text-[10px] text-muted-foreground font-mono">{kpi.label}</span>

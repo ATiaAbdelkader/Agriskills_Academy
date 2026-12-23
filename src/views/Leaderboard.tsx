@@ -198,10 +198,10 @@ export default function Leaderboard() {
                     <Medal className="mx-auto size-5 text-term-amber" />
                   )}
                   {entry.rank === 2 && (
-                    <Medal className="mx-auto size-5 text-gray-400" />
+                    <Medal className="mx-auto size-5 text-muted-foreground/70" />
                   )}
                   {entry.rank === 3 && (
-                    <Medal className="mx-auto size-5 text-amber-600" />
+                    <Medal className="mx-auto size-5 text-agri-amber" />
                   )}
                   {entry.rank > 3 && (
                     <span className="text-sm text-muted-foreground">

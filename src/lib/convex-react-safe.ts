@@ -23,6 +23,9 @@ import {
 
 const isServer = typeof window === "undefined";
 
+/** Loose signature for delegating to the real Convex hooks. */
+type HookFn = (...args: unknown[]) => unknown;
+
 // Hook calls below are intentionally conditional: the server and client trees
 // render in separate environments, so each environment always takes the same
 // branch (isServer is constant per environment) and hook order stays stable.
@@ -44,7 +47,7 @@ export function useQuery(...args: any[]): any {
     stubRef();
     return undefined;
   }
-  return (_useQuery as Function)(...args);
+  return (_useQuery as HookFn)(...args);
 }
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -53,7 +56,7 @@ export function useMutation(...args: any[]): any {
     stubRef();
     return useCallback(() => Promise.resolve(undefined), []);
   }
-  return (_useMutation as Function)(...args);
+  return (_useMutation as HookFn)(...args);
 }
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -62,7 +65,7 @@ export function useAction(...args: any[]): any {
     stubRef();
     return useCallback(() => Promise.resolve(undefined), []);
   }
-  return (_useAction as Function)(...args);
+  return (_useAction as HookFn)(...args);
 }
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -71,7 +74,7 @@ export function usePaginatedQuery(...args: any[]): any {
     stubRef();
     return { results: undefined, status: "Loading" as const, loadMore: async () => {} };
   }
-  return (_usePaginatedQuery as Function)(...args);
+  return (_usePaginatedQuery as HookFn)(...args);
 }
 
 /** useConvexAuth — returns undefined on server (no auth context). */
@@ -89,7 +92,7 @@ export function useQuery_experimental(...args: any[]): any {
   if (isServer) {
     return useQuery(...args);
   }
-  return (_useQuery_experimental as Function)(...args);
+  return (_useQuery_experimental as HookFn)(...args);
 }
 
 /** ConvexReactClient and ConvexProvider — re-exported for provider setup. */

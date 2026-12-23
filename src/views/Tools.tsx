@@ -34,8 +34,8 @@ function PhCalculator() {
   const getRecommendation = () => {
     if (ph < 5.5) return { status: "Very Acidic", action: "Apply agricultural lime (2-4 tons/acre). Test annually.", color: "text-red-500" };
     if (ph < 6.0) return { status: "Acidic", action: "Apply lime (1-2 tons/acre). Good for blueberries, potatoes.", color: "text-orange-500" };
-    if (ph < 6.5) return { status: "Slightly Acidic", action: "Ideal for most vegetables. Minimal amendments needed.", color: "text-green-600" };
-    if (ph < 7.5) return { status: "Neutral", action: "Excellent for most crops. Maintain with cover cropping.", color: "text-green-600" };
+    if (ph < 6.5) return { status: "Slightly Acidic", action: "Ideal for most vegetables. Minimal amendments needed.", color: "text-agri-green" };
+    if (ph < 7.5) return { status: "Neutral", action: "Excellent for most crops. Maintain with cover cropping.", color: "text-agri-green" };
     if (ph < 8.0) return { status: "Alkaline", action: "Apply sulfur (200-500 lbs/acre). Use acidifying fertilizers.", color: "text-orange-500" };
     return { status: "Very Alkaline", action: "Apply elemental sulfur (500+ lbs/acre) and organic matter.", color: "text-red-500" };
   };
@@ -114,7 +114,7 @@ function UnitConverter() {
         <ArrowRightLeft className="w-5 h-5 text-muted-foreground mt-5" />
         <div className="flex-1">
           <label className="text-xs font-mono text-muted-foreground">{conv.to}</label>
-          <div className="p-2 bg-green-500/10 border border-green-500/30 rounded font-mono mt-1 text-green-600 font-bold">{result}</div>
+          <div className="p-2 bg-agri-green/10 border border-green-500/30 rounded font-mono mt-1 text-agri-green font-bold">{result}</div>
         </div>
       </div>
     </div>
@@ -139,7 +139,7 @@ export default function Tools() {
           {tabs.map((t) => (
             <button key={t.id} onClick={() => setActive(t.id)}
               className={`flex items-center gap-1.5 px-3 py-1.5 rounded text-sm font-mono transition-colors ${
-                active === t.id ? "bg-green-600 text-white" : "bg-muted text-muted-foreground hover:bg-muted/80"
+                active === t.id ? "bg-agri-green text-white" : "bg-muted text-muted-foreground hover:bg-muted/80"
               }`}>
               {t.icon}{t.label}
             </button>

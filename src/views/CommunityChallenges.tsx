@@ -37,11 +37,11 @@ export default function CommunityChallenges() {
   };
 
   const typeIcons: Record<string, React.ReactNode> = {
-    quiz: <Target className="w-4 h-4 text-blue-500" />,
+    quiz: <Target className="w-4 h-4 text-agri-sky" />,
     journal: <Flame className="w-4 h-4 text-orange-500" />,
     streak: <Flame className="w-4 h-4 text-red-500" />,
-    review: <Users className="w-4 h-4 text-purple-500" />,
-    quizComp: <Trophy className="w-4 h-4 text-amber-500" />,
+    review: <Users className="w-4 h-4 text-agri-earth" />,
+    quizComp: <Trophy className="w-4 h-4 text-agri-amber" />,
   };
 
   return (
@@ -55,10 +55,10 @@ export default function CommunityChallenges() {
 
         {/* Top 3 Leaderboard */}
         <div className="border border-border bg-card p-4 mb-6">
-          <h2 className="text-sm font-semibold flex items-center gap-2 mb-3"><Trophy className="w-4 h-4 text-amber-500" />Leaderboard</h2>
+          <h2 className="text-sm font-semibold flex items-center gap-2 mb-3"><Trophy className="w-4 h-4 text-agri-amber" />Leaderboard</h2>
           <div className="grid grid-cols-3 gap-3">
             {(leaderboard?.rows || []).slice(0, 3).map((entry, i) => (
-              <div key={entry.name + i} className={`border p-3 text-center ${i === 0 ? "border-amber-400 bg-amber-50" : i === 1 ? "border-gray-300 bg-gray-50" : "border-orange-300 bg-orange-50"}`}>
+              <div key={entry.name + i} className={`border p-3 text-center ${i === 0 ? "border-agri-amber/40 bg-agri-amber/10" : i === 1 ? "border-border bg-muted" : "border-agri-earth/40 bg-agri-earth/10"}`}>
                 <div className={`w-8 h-8 mx-auto rounded-full flex items-center justify-center text-sm font-bold font-mono ${i === 0 ? "bg-amber-400 text-white" : i === 1 ? "bg-gray-400 text-white" : "bg-orange-400 text-white"}`}>{i + 1}</div>
                 <p className="text-sm font-bold font-mono mt-2 truncate">{entry.name}</p>
                 <p className="text-xs font-mono text-muted-foreground">{entry.points} pts · {entry.streakDays}d streak</p>
@@ -90,9 +90,9 @@ export default function CommunityChallenges() {
                         </div>
                       </div>
                       <div className="text-right">
-                        <span className="text-xs font-mono text-amber-600 font-bold">+{challenge.pointsReward} pts</span>
+                        <span className="text-xs font-mono text-agri-amber font-bold">+{challenge.pointsReward} pts</span>
                         {challenge.badgeReward && (
-                          <p className="text-[10px] font-mono text-purple-600">🏆 {challenge.badgeReward}</p>
+                          <p className="text-[10px] font-mono text-agri-earth">🏆 {challenge.badgeReward}</p>
                         )}
                       </div>
                     </div>
@@ -114,7 +114,7 @@ export default function CommunityChallenges() {
                         <button onClick={() => handleJoin(challenge._id)} className="px-4 py-1.5 bg-term-green text-white text-xs font-mono font-semibold hover:bg-term-green/90">Join Challenge</button>
                       )}
                       {isComplete && !isClaimed && (
-                        <button onClick={() => handleClaim(myPart?._id || "")} className="px-4 py-1.5 bg-amber-500 text-white text-xs font-mono font-semibold hover:bg-amber-600">Claim Reward</button>
+                        <button onClick={() => handleClaim(myPart?._id || "")} className="px-4 py-1.5 bg-agri-green text-white text-xs font-mono font-semibold hover:bg-agri-green/90">Claim Reward</button>
                       )}
                       {isClaimed && (
                         <span className="text-xs font-mono text-term-green flex items-center gap-1"><ChevronRight className="w-3 h-3" />Reward Claimed!</span>

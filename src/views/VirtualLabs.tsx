@@ -102,7 +102,7 @@ export default function VirtualLabs() {
             <p className="text-sm text-muted-foreground mt-1">{activeLab.description}</p>
             <div className="text-xs text-muted-foreground font-mono mt-2 flex items-center gap-2">
               <span className="px-2 py-0.5 bg-muted">{activeLab.category}</span>
-              <span className="flex items-center gap-1"><Award className="w-3 h-3 text-amber-500" />{activeLab.pointsReward} pts</span>
+              <span className="flex items-center gap-1"><Award className="w-3 h-3 text-agri-amber" />{activeLab.pointsReward} pts</span>
             </div>
 
             <div className="border-l-2 border-term-green pl-4 mt-4 mb-6">
@@ -152,7 +152,7 @@ export default function VirtualLabs() {
           </div>
         ) : (
           <div className="space-y-6">
-            {(categories as any[]).map((cat: any) => (
+            {(categories as any[]).map((cat) => (
               <div key={cat}>
                 <h2 className="text-sm font-semibold text-muted-foreground uppercase tracking-wider mb-3">{cat}</h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3">

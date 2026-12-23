@@ -16,6 +16,9 @@ export const metadata: Metadata = {
   title: "AgriSkills Academy — Agriculture Training Platform",
   description:
     "Master modern agriculture with expert-led courses, hands-on farm simulators, AI crop diagnostics, and a thriving community of farmers.",
+  // The manifest lives in public/ (Next only auto-links app/manifest.*),
+  // so reference it explicitly or the PWA is never installable.
+  manifest: "/manifest.webmanifest",
   icons: {
     icon: "/logo.svg",
   },

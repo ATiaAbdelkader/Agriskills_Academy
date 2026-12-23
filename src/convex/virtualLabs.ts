@@ -1,6 +1,7 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
 import { getAuthUserId } from "@convex-dev/auth/server";
+import { recordActivity } from "./gamification";
 
 /** List all active virtual labs */
 export const list = query({
@@ -44,10 +45,10 @@ export const submit = mutation({
       createdAt: Date.now(),
     });
 
-    const stats = await ctx.db.query("userStats").withIndex("by_user", (q) => q.eq("userId", userId)).first();
-    if (stats) {
-      await ctx.db.patch(stats._id, { points: stats.points + lab.pointsReward, updatedAt: Date.now() });
-    }
+    // Route through the canonical gamification engine so lab points also
+    // advance the streak and daily/weekly XP (previously a raw points
+    // patch that skipped all three — and paid first-time users nothing).
+    void recordActivity(ctx, userId, { points: lab.pointsReward });
 
     return { id, pointsEarned: lab.pointsReward };
   },

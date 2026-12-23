@@ -20,10 +20,10 @@ export default function Revenue() {
         {/* KPI Cards */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
           {[
-            { label: "Total Revenue", value: `$${((dashboard?.totalRevenue ?? 0) / 100).toFixed(2)}`, icon: <DollarSign className="w-5 h-5 text-green-600" />, bg: "bg-green-500/10" },
-            { label: "Net Revenue", value: `$${((dashboard?.netRevenue ?? 0) / 100).toFixed(2)}`, icon: <TrendingUp className="w-5 h-5 text-blue-500" />, bg: "bg-blue-500/10" },
-            { label: "Enrollments", value: dashboard?.totalEnrollments ?? 0, icon: <Users className="w-5 h-5 text-purple-500" />, bg: "bg-purple-500/10" },
-            { label: "Unique Students", value: dashboard?.uniqueStudents ?? 0, icon: <BookOpen className="w-5 h-5 text-amber-500" />, bg: "bg-amber-500/10" },
+            { label: "Total Revenue", value: `$${((dashboard?.totalRevenue ?? 0) / 100).toFixed(2)}`, icon: <DollarSign className="w-5 h-5 text-agri-green" />, bg: "bg-agri-green/10" },
+            { label: "Net Revenue", value: `$${((dashboard?.netRevenue ?? 0) / 100).toFixed(2)}`, icon: <TrendingUp className="w-5 h-5 text-agri-sky" />, bg: "bg-blue-500/10" },
+            { label: "Enrollments", value: dashboard?.totalEnrollments ?? 0, icon: <Users className="w-5 h-5 text-agri-earth" />, bg: "bg-purple-500/10" },
+            { label: "Unique Students", value: dashboard?.uniqueStudents ?? 0, icon: <BookOpen className="w-5 h-5 text-agri-amber" />, bg: "bg-amber-500/10" },
           ].map((kpi) => (
             <div key={kpi.label} className={`p-4 rounded-lg ${kpi.bg} border border-border`}>
               <div className="flex items-center gap-2 mb-2">{kpi.icon}<span className="text-xs font-mono text-muted-foreground">{kpi.label}</span></div>
@@ -60,7 +60,7 @@ export default function Revenue() {
                     <div className="text-sm font-semibold">{c.title}</div>
                     <div className="text-xs text-muted-foreground font-mono">{c.enrollments} enrollments</div>
                   </div>
-                  <span className="text-sm font-mono text-green-600">${(c.revenue / 100).toFixed(2)}</span>
+                  <span className="text-sm font-mono text-agri-green">${(c.revenue / 100).toFixed(2)}</span>
                 </div>
               ))}
               {dashboard?.topCourses.length === 0 && <p className="text-muted-foreground font-mono text-sm text-center py-4">No data yet</p>}

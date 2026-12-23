@@ -50,6 +50,24 @@ export const contentBlockValidator = v.union(
     url: v.string(),
     caption: v.optional(v.string()),
   }),
+  // A hands-on task that embeds one of the practice surfaces (farm
+  // simulator, virtual lab, crop doctor, field journal, flashcards) inside
+  // the lesson flow instead of leaving it as a disconnected destination.
+  // `text` carries the task instructions so generic text handling
+  // (editor conversion, character summaries) keeps working.
+  v.object({
+    type: v.literal("fieldTask"),
+    title: v.string(),
+    text: v.string(),
+    action: v.union(
+      v.literal("simulator"),
+      v.literal("virtual-lab"),
+      v.literal("crop-doctor"),
+      v.literal("field-journal"),
+      v.literal("flashcards"),
+    ),
+    crop: v.optional(v.string()),
+  }),
   v.object({
     type: v.literal("quiz"),
     title: v.string(),

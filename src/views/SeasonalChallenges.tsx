@@ -9,10 +9,10 @@ import {
 } from "lucide-react";
 
 const SEASON_CONFIG: Record<string, { icon: typeof Leaf; color: string; bg: string; label: string }> = {
-  spring: { icon: Sprout, color: "text-green-700", bg: "bg-green-50 border-green-200", label: "Spring" },
-  summer: { icon: Sun, color: "text-amber-700", bg: "bg-amber-50 border-amber-200", label: "Summer" },
-  fall: { icon: TreePine, color: "text-orange-700", bg: "bg-orange-50 border-orange-200", label: "Fall" },
-  winter: { icon: Snowflake, color: "text-blue-700", bg: "bg-blue-50 border-blue-200", label: "Winter" },
+  spring: { icon: Sprout, color: "text-agri-green", bg: "bg-agri-green/5 border-agri-green/30", label: "Spring" },
+  summer: { icon: Sun, color: "text-agri-amber", bg: "bg-agri-amber/10 border-agri-amber/30", label: "Summer" },
+  fall: { icon: TreePine, color: "text-agri-earth", bg: "bg-agri-earth/10 border-agri-earth/30", label: "Fall" },
+  winter: { icon: Snowflake, color: "text-agri-sky", bg: "bg-agri-sky/10 border-agri-sky/30", label: "Winter" },
 };
 
 export default function SeasonalChallenges() {
@@ -79,7 +79,7 @@ export default function SeasonalChallenges() {
         {/* Header */}
         <div>
           <h1 className="text-3xl font-bold text-[var(--color-foreground)] font-mono flex items-center gap-3">
-            <Calendar className="w-8 h-8 text-green-600" />
+            <Calendar className="w-8 h-8 text-agri-green" />
             Seasonal Challenges
           </h1>
           <p className="text-[var(--color-muted-foreground)] mt-2 font-mono text-sm">
@@ -107,7 +107,7 @@ export default function SeasonalChallenges() {
               >
                 <Icon className="w-4 h-4" />
                 {config.label}
-                {isActive && <span className="text-xs bg-green-200 text-green-800 px-1.5 py-0.5 rounded">NOW</span>}
+                {isActive && <span className="text-xs bg-green-200 text-agri-green px-1.5 py-0.5 rounded">NOW</span>}
               </button>
             );
           })}
@@ -143,7 +143,7 @@ export default function SeasonalChallenges() {
                     </div>
                   </div>
                   <div className="flex items-center gap-2">
-                    {isCompleted && <CheckCircle2 className="w-5 h-5 text-green-600" />}
+                    {isCompleted && <CheckCircle2 className="w-5 h-5 text-agri-green" />}
                     {isUpcoming && <span className="text-xs bg-[var(--color-muted)] px-2 py-1 rounded font-mono">Upcoming</span>}
                     {isExpanded ? (
                       <ChevronDown className="w-4 h-4 text-[var(--color-muted-foreground)]" />
@@ -173,10 +173,10 @@ export default function SeasonalChallenges() {
                     </div>
 
                     {submitted === challenge._id ? (
-                      <div className="bg-green-50 border border-green-200 rounded-lg p-4 text-center">
-                        <CheckCircle2 className="w-8 h-8 text-green-600 mx-auto mb-2" />
-                        <p className="font-mono font-bold text-green-800">Challenge Submitted!</p>
-                        <p className="text-sm text-green-700 font-mono">+{challenge.pointsReward} points added to your score</p>
+                      <div className="bg-agri-green/5 border border-agri-green/30 rounded-lg p-4 text-center">
+                        <CheckCircle2 className="w-8 h-8 text-agri-green mx-auto mb-2" />
+                        <p className="font-mono font-bold text-agri-green">Challenge Submitted!</p>
+                        <p className="text-sm text-agri-green font-mono">+{challenge.pointsReward} points added to your score</p>
                       </div>
                     ) : isCompleted ? (
                       <div className="bg-[var(--color-muted)] rounded-lg p-4">
@@ -194,7 +194,7 @@ export default function SeasonalChallenges() {
                         <button
                           onClick={() => handleSubmit(challenge._id)}
                           disabled={submitting}
-                          className="w-full py-2 bg-green-600 text-white rounded-lg font-mono text-sm hover:bg-green-700 disabled:opacity-50"
+                          className="w-full py-2 bg-agri-green text-white rounded-lg font-mono text-sm hover:bg-green-700 disabled:opacity-50"
                         >
                           {submitting ? "Submitting..." : `Join Challenge (${challenge.pointsReward} pts)`}
                         </button>

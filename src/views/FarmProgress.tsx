@@ -50,118 +50,118 @@ export default function FarmProgress() {
   };
 
   return (
-    <div className="min-h-screen bg-[var(--color-bg,#fafaf8)] font-mono">
+    <div className="min-h-screen bg-background font-mono">
       <div className="max-w-5xl mx-auto px-4 py-8">
         <div className="flex items-center gap-3 mb-6">
-          <TrendingUp className="w-6 h-6 text-[var(--color-primary,#16a34a)]" />
+          <TrendingUp className="w-6 h-6 text-agri-green" />
           <h1 className="text-2xl font-bold tracking-tight">Farm Progress Tracker</h1>
         </div>
 
         {/* Summary Stats */}
         <div className="grid grid-cols-2 md:grid-cols-5 gap-3 mb-8">
-          <div className="bg-white border border-gray-200 rounded-lg p-4 text-center">
-            <Calendar className="w-5 h-5 text-blue-500 mx-auto mb-1" />
+          <div className="bg-card border border-border rounded-lg p-4 text-center">
+            <Calendar className="w-5 h-5 text-agri-sky mx-auto mb-1" />
             <div className="text-xl font-bold">{summary?.totalEntries ?? 0}</div>
-            <div className="text-xs text-gray-500 uppercase tracking-wider">Entries</div>
+            <div className="text-xs text-muted-foreground uppercase tracking-wider">Entries</div>
           </div>
-          <div className="bg-white border border-gray-200 rounded-lg p-4 text-center">
-            <BarChart3 className="w-5 h-5 text-purple-500 mx-auto mb-1" />
+          <div className="bg-card border border-border rounded-lg p-4 text-center">
+            <BarChart3 className="w-5 h-5 text-agri-earth mx-auto mb-1" />
             <div className="text-xl font-bold">{summary?.seasons ?? 0}</div>
-            <div className="text-xs text-gray-500 uppercase tracking-wider">Seasons</div>
+            <div className="text-xs text-muted-foreground uppercase tracking-wider">Seasons</div>
           </div>
-          <div className="bg-white border border-gray-200 rounded-lg p-4 text-center">
-            <Wheat className="w-5 h-5 text-amber-500 mx-auto mb-1" />
+          <div className="bg-card border border-border rounded-lg p-4 text-center">
+            <Wheat className="w-5 h-5 text-agri-amber mx-auto mb-1" />
             <div className="text-xl font-bold">{summary?.totalYield ?? 0}</div>
-            <div className="text-xs text-gray-500 uppercase tracking-wider">Yield (kg)</div>
+            <div className="text-xs text-muted-foreground uppercase tracking-wider">Yield (kg)</div>
           </div>
-          <div className="bg-white border border-gray-200 rounded-lg p-4 text-center">
-            <DollarSign className="w-5 h-5 text-green-500 mx-auto mb-1" />
+          <div className="bg-card border border-border rounded-lg p-4 text-center">
+            <DollarSign className="w-5 h-5 text-agri-green mx-auto mb-1" />
             <div className="text-xl font-bold">${summary?.totalRevenue ?? 0}</div>
-            <div className="text-xs text-gray-500 uppercase tracking-wider">Revenue</div>
+            <div className="text-xs text-muted-foreground uppercase tracking-wider">Revenue</div>
           </div>
-          <div className="bg-white border border-gray-200 rounded-lg p-4 text-center">
-            <MapPin className="w-5 h-5 text-red-500 mx-auto mb-1" />
+          <div className="bg-card border border-border rounded-lg p-4 text-center">
+            <MapPin className="w-5 h-5 text-destructive mx-auto mb-1" />
             <div className="text-xl font-bold">{summary?.crops?.length ?? 0}</div>
-            <div className="text-xs text-gray-500 uppercase tracking-wider">Crops</div>
+            <div className="text-xs text-muted-foreground uppercase tracking-wider">Crops</div>
           </div>
         </div>
 
         {/* Log Entry Button */}
         <button
           onClick={() => setShowForm(!showForm)}
-          className="bg-[var(--color-primary,#16a34a)] text-white px-4 py-2 rounded text-sm font-bold hover:bg-green-700 transition-colors mb-4"
+          className="bg-agri-green text-white px-4 py-2 rounded text-sm font-bold hover:bg-agri-green/90 transition-colors mb-4"
         >
           <Plus className="w-4 h-4 inline mr-1" /> Log Farm Progress
         </button>
 
         {showForm && (
-          <div className="bg-white border border-gray-200 rounded-lg p-4 mb-6">
+          <div className="bg-card border border-border rounded-lg p-4 mb-6">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-3 mb-3">
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1">Season</label>
-                <input value={form.season} onChange={(e) => setForm({ ...form, season: e.target.value })} className="w-full border border-gray-200 rounded px-3 py-2 text-sm font-mono focus:outline-none focus:border-green-500" />
+                <label className="block text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-1">Season</label>
+                <input value={form.season} onChange={(e) => setForm({ ...form, season: e.target.value })} className="w-full border border-border rounded px-3 py-2 text-sm font-mono focus:outline-none focus:border-agri-green" />
               </div>
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1">Crop *</label>
-                <input value={form.crop} onChange={(e) => setForm({ ...form, crop: e.target.value })} className="w-full border border-gray-200 rounded px-3 py-2 text-sm font-mono focus:outline-none focus:border-green-500" placeholder="e.g. Maize" />
+                <label className="block text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-1">Crop *</label>
+                <input value={form.crop} onChange={(e) => setForm({ ...form, crop: e.target.value })} className="w-full border border-border rounded px-3 py-2 text-sm font-mono focus:outline-none focus:border-agri-green" placeholder="e.g. Maize" />
               </div>
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1">Field Size</label>
-                <input value={form.fieldSize} onChange={(e) => setForm({ ...form, fieldSize: e.target.value })} className="w-full border border-gray-200 rounded px-3 py-2 text-sm font-mono focus:outline-none focus:border-green-500" placeholder="e.g. 2 acres" />
+                <label className="block text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-1">Field Size</label>
+                <input value={form.fieldSize} onChange={(e) => setForm({ ...form, fieldSize: e.target.value })} className="w-full border border-border rounded px-3 py-2 text-sm font-mono focus:outline-none focus:border-agri-green" placeholder="e.g. 2 acres" />
               </div>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-3 mb-3">
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1">Yield (kg)</label>
-                <input value={form.yieldKg} onChange={(e) => setForm({ ...form, yieldKg: e.target.value })} className="w-full border border-gray-200 rounded px-3 py-2 text-sm font-mono focus:outline-none focus:border-green-500" />
+                <label className="block text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-1">Yield (kg)</label>
+                <input value={form.yieldKg} onChange={(e) => setForm({ ...form, yieldKg: e.target.value })} className="w-full border border-border rounded px-3 py-2 text-sm font-mono focus:outline-none focus:border-agri-green" />
               </div>
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1">Revenue ($)</label>
-                <input value={form.revenue} onChange={(e) => setForm({ ...form, revenue: e.target.value })} className="w-full border border-gray-200 rounded px-3 py-2 text-sm font-mono focus:outline-none focus:border-green-500" />
+                <label className="block text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-1">Revenue ($)</label>
+                <input value={form.revenue} onChange={(e) => setForm({ ...form, revenue: e.target.value })} className="w-full border border-border rounded px-3 py-2 text-sm font-mono focus:outline-none focus:border-agri-green" />
               </div>
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1">Courses Applied</label>
-                <input value={form.coursesApplied} onChange={(e) => setForm({ ...form, coursesApplied: e.target.value })} className="w-full border border-gray-200 rounded px-3 py-2 text-sm font-mono focus:outline-none focus:border-green-500" placeholder="Comma-separated" />
+                <label className="block text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-1">Courses Applied</label>
+                <input value={form.coursesApplied} onChange={(e) => setForm({ ...form, coursesApplied: e.target.value })} className="w-full border border-border rounded px-3 py-2 text-sm font-mono focus:outline-none focus:border-agri-green" placeholder="Comma-separated" />
               </div>
             </div>
             <div className="mb-3">
-              <label className="block text-xs font-semibold uppercase tracking-wider text-gray-500 mb-1">Notes *</label>
-              <textarea value={form.notes} onChange={(e) => setForm({ ...form, notes: e.target.value })} className="w-full border border-gray-200 rounded px-3 py-2 text-sm font-mono h-24 focus:outline-none focus:border-green-500" placeholder="What happened this season?" />
+              <label className="block text-xs font-semibold uppercase tracking-wider text-muted-foreground mb-1">Notes *</label>
+              <textarea value={form.notes} onChange={(e) => setForm({ ...form, notes: e.target.value })} className="w-full border border-border rounded px-3 py-2 text-sm font-mono h-24 focus:outline-none focus:border-agri-green" placeholder="What happened this season?" />
             </div>
-            <button onClick={handleLog} className="bg-green-600 text-white px-4 py-2 rounded text-sm font-bold hover:bg-green-700">
+            <button onClick={handleLog} className="bg-agri-green text-white px-4 py-2 rounded text-sm font-bold hover:bg-agri-green/90">
               Save Progress
             </button>
           </div>
         )}
 
         {/* Timeline */}
-        <div className="bg-white border border-gray-200 rounded-lg overflow-hidden">
-          <div className="px-4 py-3 border-b border-gray-200 bg-gray-50">
+        <div className="bg-card border border-border rounded-lg overflow-hidden">
+          <div className="px-4 py-3 border-b border-border bg-muted">
             <h2 className="font-bold text-sm uppercase tracking-wider">Progress Timeline</h2>
           </div>
-          <div className="divide-y divide-gray-100">
+          <div className="divide-y divide-border">
             {timeline && timeline.length > 0 ? (
               timeline.map((entry) => (
                 <div key={entry._id} className="px-4 py-4">
                   <div className="flex items-center gap-2 mb-1">
                     <span className="font-bold text-sm">{entry.crop}</span>
-                    <span className="text-xs bg-green-100 text-green-800 px-2 py-0.5 rounded-full">{entry.season}</span>
-                    {entry.yieldKg && <span className="text-xs bg-amber-100 text-amber-800 px-2 py-0.5 rounded-full">{entry.yieldKg} kg</span>}
-                    {entry.revenue && <span className="text-xs bg-blue-100 text-blue-800 px-2 py-0.5 rounded-full">${entry.revenue}</span>}
+                    <span className="text-xs bg-agri-green/10 text-agri-green px-2 py-0.5 rounded-full">{entry.season}</span>
+                    {entry.yieldKg && <span className="text-xs bg-agri-amber/10 text-agri-amber px-2 py-0.5 rounded-full">{entry.yieldKg} kg</span>}
+                    {entry.revenue && <span className="text-xs bg-agri-sky/10 text-agri-sky px-2 py-0.5 rounded-full">${entry.revenue}</span>}
                   </div>
-                  <div className="text-xs text-gray-500 mb-1">{new Date(entry.date).toLocaleDateString()} · {entry.fieldSize}</div>
-                  <div className="text-sm text-gray-700">{entry.notes}</div>
+                  <div className="text-xs text-muted-foreground mb-1">{new Date(entry.date).toLocaleDateString()} · {entry.fieldSize}</div>
+                  <div className="text-sm text-foreground/80">{entry.notes}</div>
                   {entry.coursesApplied && entry.coursesApplied.length > 0 && (
                     <div className="flex flex-wrap gap-1 mt-2">
                       {entry.coursesApplied.map((c, i) => (
-                        <span key={i} className="text-xs bg-purple-100 text-purple-800 px-2 py-0.5 rounded-full">{c}</span>
+                        <span key={i} className="text-xs bg-agri-earth/10 text-agri-earth px-2 py-0.5 rounded-full">{c}</span>
                       ))}
                     </div>
                   )}
                 </div>
               ))
             ) : (
-              <div className="px-4 py-8 text-center text-gray-500 text-sm">
+              <div className="px-4 py-8 text-center text-muted-foreground text-sm">
                 No entries yet. Log your first farm progress above!
               </div>
             )}

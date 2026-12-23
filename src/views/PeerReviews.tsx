@@ -33,9 +33,9 @@ export default function PeerReviews() {
   };
 
   const statusIcon = (s: string) => {
-    if (s === "graded") return <CheckCircle className="w-4 h-4 text-green-600" />;
-    if (s === "under_review") return <Clock className="w-4 h-4 text-amber-500" />;
-    return <FileText className="w-4 h-4 text-blue-500" />;
+    if (s === "graded") return <CheckCircle className="w-4 h-4 text-agri-green" />;
+    if (s === "under_review") return <Clock className="w-4 h-4 text-agri-amber" />;
+    return <FileText className="w-4 h-4 text-agri-sky" />;
   };
 
   return (
@@ -46,14 +46,14 @@ export default function PeerReviews() {
             <h1 className="text-2xl font-bold">{t("page.peerreviews.title")}</h1>
             <p className="text-muted-foreground font-mono text-sm">Submit work and review classmates' assignments</p>
           </div>
-          <button onClick={() => setShowSubmit(!showSubmit)} className="px-3 py-1.5 bg-green-600 text-white rounded text-sm font-mono">Submit Work</button>
+          <button onClick={() => setShowSubmit(!showSubmit)} className="px-3 py-1.5 bg-agri-green text-white rounded text-sm font-mono">Submit Work</button>
         </div>
 
         {showSubmit && (
           <div className="border border-border rounded-lg p-4 bg-card mb-6 space-y-3">
             <input value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Assignment title" className="w-full p-2 bg-muted border border-border rounded font-mono text-sm" />
             <textarea value={content} onChange={(e) => setContent(e.target.value)} placeholder="Your work..." rows={5} className="w-full p-2 bg-muted border border-border rounded font-mono text-sm" />
-            <button onClick={handleSubmit} className="px-4 py-1.5 bg-green-600 text-white rounded text-sm font-mono">Submit for Review</button>
+            <button onClick={handleSubmit} className="px-4 py-1.5 bg-agri-green text-white rounded text-sm font-mono">Submit for Review</button>
           </div>
         )}
 
@@ -71,7 +71,7 @@ export default function PeerReviews() {
                   <p className="text-xs text-muted-foreground line-clamp-2">{sub.content}</p>
                   {sub.grade !== undefined && sub.grade !== null && (
                     <div className="mt-2 flex items-center gap-2">
-                      <Star className="w-3.5 h-3.5 text-amber-500" />
+                      <Star className="w-3.5 h-3.5 text-agri-amber" />
                       <span className="font-mono text-sm">{sub.grade}/100</span>
                     </div>
                   )}
@@ -98,12 +98,12 @@ export default function PeerReviews() {
                       </div>
                       <textarea value={reviewText} onChange={(e) => setReviewText(e.target.value)} placeholder="Feedback..." rows={2} className="w-full p-2 bg-muted border border-border rounded font-mono text-xs" />
                       <div className="flex gap-2">
-                        <button onClick={() => handleGrade(sub._id)} className="px-3 py-1 bg-green-600 text-white rounded text-xs font-mono">Submit Review</button>
+                        <button onClick={() => handleGrade(sub._id)} className="px-3 py-1 bg-agri-green text-white rounded text-xs font-mono">Submit Review</button>
                         <button onClick={() => setActiveReviewId(null)} className="px-3 py-1 bg-muted rounded text-xs font-mono">Cancel</button>
                       </div>
                     </div>
                   ) : (
-                    <button onClick={() => setActiveReviewId(sub._id)} className="mt-2 px-3 py-1 bg-green-600 text-white rounded text-xs font-mono">Review</button>
+                    <button onClick={() => setActiveReviewId(sub._id)} className="mt-2 px-3 py-1 bg-agri-green text-white rounded text-xs font-mono">Review</button>
                   )}
                 </div>
               ))}

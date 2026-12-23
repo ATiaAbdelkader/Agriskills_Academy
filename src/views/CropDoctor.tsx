@@ -124,7 +124,7 @@ export default function CropDoctor() {
     setDiagnosing(false);
   };
 
-  const severityColors = { low: "text-amber-600 bg-amber-50 border-amber-200", medium: "text-orange-600 bg-orange-50 border-orange-200", high: "text-red-600 bg-red-50 border-red-200", info: "text-blue-600 bg-blue-50 border-blue-200" };
+  const severityColors = { low: "text-agri-amber bg-agri-amber/10 border-agri-amber/30", medium: "text-agri-earth bg-agri-earth/10 border-agri-earth/30", high: "text-destructive bg-destructive/10 border-destructive/30", info: "text-agri-sky bg-agri-sky/10 border-agri-sky/30" };
   const severityIcons = { low: AlertTriangle, medium: AlertTriangle, high: AlertTriangle, info: Search };
 
   return (

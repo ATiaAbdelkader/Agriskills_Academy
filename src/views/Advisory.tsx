@@ -28,12 +28,12 @@ export default function Advisory() {
   };
 
   const categoryIcons: Record<string, React.ReactNode> = {
-    irrigation: <Droplets className="w-4 h-4 text-blue-500" />,
+    irrigation: <Droplets className="w-4 h-4 text-agri-sky" />,
     planting: <Sprout className="w-4 h-4 text-term-green" />,
     pest: <Bug className="w-4 h-4 text-red-500" />,
-    harvest: <Sun className="w-4 h-4 text-amber-500" />,
-    soil: <Cloud className="w-4 h-4 text-amber-600" />,
-    general: <Calendar className="w-4 h-4 text-gray-500" />,
+    harvest: <Sun className="w-4 h-4 text-agri-amber" />,
+    soil: <Cloud className="w-4 h-4 text-agri-amber" />,
+    general: <Calendar className="w-4 h-4 text-muted-foreground" />,
   };
 
   return (
@@ -142,8 +142,8 @@ export default function Advisory() {
                   {Object.entries(cropCalendar).map(([crop, info]: [string, any]) => (
                     <tr key={crop} className="border-t border-border/50">
                       <td className="p-2 font-bold capitalize">{crop}</td>
-                      <td className="p-2">{info.plantMonths?.map((m: any) => MONTHS[m]?.slice(0, 3)).join(", ")}</td>
-                      <td className="p-2">{info.harvestMonths?.map((m: any) => MONTHS[m]?.slice(0, 3)).join(", ")}</td>
+                      <td className="p-2">{info.plantMonths?.map((m) => MONTHS[m]?.slice(0, 3)).join(", ")}</td>
+                      <td className="p-2">{info.harvestMonths?.map((m) => MONTHS[m]?.slice(0, 3)).join(", ")}</td>
                       <td className="p-2">{info.daysToHarvest}d</td>
                       <td className="p-2">{info.waterNeeds}</td>
                     </tr>

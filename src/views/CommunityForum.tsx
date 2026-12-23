@@ -26,16 +26,16 @@ import { toast } from "sonner";
 
 /* ── Forum categories ───────────────────────────────────────── */
 const FORUM_CATEGORIES = [
-  { id: "general", label: "General Discussion", icon: MessageSquare, color: "text-gray-600 bg-gray-100" },
-  { id: "soil", label: "Soil Health", icon: Sprout, color: "text-amber-700 bg-amber-100" },
-  { id: "pest", label: "Pest & Disease", icon: Bug, color: "text-red-600 bg-red-100" },
-  { id: "irrigation", label: "Irrigation & Water", icon: Droplets, color: "text-blue-600 bg-blue-100" },
-  { id: "equipment", label: "Equipment & Tools", icon: Wrench, color: "text-gray-600 bg-gray-100" },
-  { id: "organic", label: "Organic Farming", icon: Leaf, color: "text-green-600 bg-green-100" },
-  { id: "market", label: "Market & Business", icon: TrendingUp, color: "text-purple-600 bg-purple-100" },
+  { id: "general", label: "General Discussion", icon: MessageSquare, color: "text-muted-foreground bg-muted" },
+  { id: "soil", label: "Soil Health", icon: Sprout, color: "text-agri-amber bg-agri-amber/10" },
+  { id: "pest", label: "Pest & Disease", icon: Bug, color: "text-red-600 bg-destructive/10" },
+  { id: "irrigation", label: "Irrigation & Water", icon: Droplets, color: "text-agri-sky bg-agri-sky/10" },
+  { id: "equipment", label: "Equipment & Tools", icon: Wrench, color: "text-muted-foreground bg-muted" },
+  { id: "organic", label: "Organic Farming", icon: Leaf, color: "text-agri-green bg-agri-green/10" },
+  { id: "market", label: "Market & Business", icon: TrendingUp, color: "text-agri-earth bg-agri-earth/10" },
   { id: "ai", label: "AgTech & AI", icon: Lightbulb, color: "text-cyan-600 bg-cyan-100" },
-  { id: "help", label: "Help & Questions", icon: HelpCircle, color: "text-orange-600 bg-orange-100" },
-  { id: "showcase", label: "Show & Tell", icon: Award, color: "text-yellow-600 bg-yellow-100" },
+  { id: "help", label: "Help & Questions", icon: HelpCircle, color: "text-orange-600 bg-agri-earth/10" },
+  { id: "showcase", label: "Show & Tell", icon: Award, color: "text-yellow-600 bg-agri-amber/10" },
 ];
 
 /* ── Sample posts ───────────────────────────────────────────── */
@@ -261,8 +261,8 @@ export default function CommunityForum() {
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between mb-8">
           <div>
             <div className="flex items-center gap-3 mb-2">
-              <div className="flex size-10 items-center justify-center rounded-xl bg-green-500/10">
-                <MessageSquare className="size-5 text-green-600" />
+              <div className="flex size-10 items-center justify-center rounded-xl bg-agri-green/10">
+                <MessageSquare className="size-5 text-agri-green" />
               </div>
               <h1 className="text-3xl font-bold tracking-tight">{t("page.community.title")}</h1>
             </div>
@@ -272,7 +272,7 @@ export default function CommunityForum() {
           </div>
           <Button
             onClick={() => setShowNewPost(!showNewPost)}
-            className="rounded-xl bg-green-600 hover:bg-green-700"
+            className="rounded-xl bg-agri-green hover:bg-agri-green/90"
           >
             <Plus className="w-4 h-4 mr-2" />
             New Post
@@ -281,21 +281,21 @@ export default function CommunityForum() {
 
         {/* ── New Post Form ───────────────────────────────────────── */}
         {showNewPost && (
-          <div className="mb-8 rounded-2xl border border-green-200 bg-green-50/50 p-6">
+          <div className="mb-8 rounded-2xl border border-agri-green/30 bg-agri-green/5 p-6">
             <h3 className="font-semibold mb-4">Create a New Post</h3>
             <div className="space-y-3">
               <input
                 value={newTitle}
                 onChange={(e) => setNewTitle(e.target.value)}
                 placeholder="What's your question or topic?"
-                className="w-full rounded-xl border border-border bg-card px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-green-500/20 focus:border-green-500"
+                className="w-full rounded-xl border border-border bg-card px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-agri-green/20 focus:border-agri-green"
               />
               <textarea
                 value={newContent}
                 onChange={(e) => setNewContent(e.target.value)}
                 placeholder="Describe your question, share your experience, or start a discussion..."
                 rows={4}
-                className="w-full rounded-xl border border-border bg-card px-4 py-3 text-sm resize-none focus:outline-none focus:ring-2 focus:ring-green-500/20 focus:border-green-500"
+                className="w-full rounded-xl border border-border bg-card px-4 py-3 text-sm resize-none focus:outline-none focus:ring-2 focus:ring-agri-green/20 focus:border-agri-green"
               />
               <div className="flex flex-wrap gap-3">
                 <select
@@ -313,7 +313,7 @@ export default function CommunityForum() {
                   placeholder="Tags (comma-separated)"
                   className="flex-1 min-w-[200px] rounded-xl border border-border bg-card px-3 py-2 text-sm"
                 />
-                <Button onClick={handleNewPost} className="rounded-xl bg-green-600 hover:bg-green-700">
+                <Button onClick={handleNewPost} className="rounded-xl bg-agri-green hover:bg-agri-green/90">
                   Post
                 </Button>
                 <Button variant="outline" onClick={() => setShowNewPost(false)} className="rounded-xl">
@@ -333,7 +333,7 @@ export default function CommunityForum() {
                 <button
                   onClick={() => setSelectedCategory(null)}
                   className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-sm text-left transition-colors ${
-                    !selectedCategory ? "bg-green-600 text-white" : "hover:bg-muted text-foreground"
+                    !selectedCategory ? "bg-agri-green text-white" : "hover:bg-muted text-foreground"
                   }`}
                 >
                   <MessageSquare className="w-4 h-4" />
@@ -344,7 +344,7 @@ export default function CommunityForum() {
                     key={cat.id}
                     onClick={() => setSelectedCategory(selectedCategory === cat.id ? null : cat.id)}
                     className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-sm text-left transition-colors ${
-                      selectedCategory === cat.id ? "bg-green-600 text-white" : "hover:bg-muted text-foreground"
+                      selectedCategory === cat.id ? "bg-agri-green text-white" : "hover:bg-muted text-foreground"
                     }`}
                   >
                     <cat.icon className="w-4 h-4" />
@@ -367,7 +367,7 @@ export default function CommunityForum() {
                   </div>
                   <div className="flex justify-between">
                     <span className="text-muted-foreground">Solved</span>
-                    <span className="font-semibold text-green-600">{SAMPLE_POSTS.filter((p) => p.solved).length}</span>
+                    <span className="font-semibold text-agri-green">{SAMPLE_POSTS.filter((p) => p.solved).length}</span>
                   </div>
                 </div>
               </div>
@@ -384,7 +384,7 @@ export default function CommunityForum() {
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   placeholder="Search posts, tags, or topics..."
-                  className="w-full rounded-xl border border-border bg-card pl-10 pr-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-green-500/20 focus:border-green-500"
+                  className="w-full rounded-xl border border-border bg-card pl-10 pr-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-agri-green/20 focus:border-agri-green"
                 />
               </div>
               <div className="flex rounded-xl border border-border overflow-hidden">
@@ -394,7 +394,7 @@ export default function CommunityForum() {
                     onClick={() => setSortBy(sort)}
                     className={`px-3 py-1.5 text-xs font-medium capitalize transition-colors ${
                       sortBy === sort
-                        ? "bg-green-600 text-white"
+                        ? "bg-agri-green text-white"
                         : "bg-card text-muted-foreground hover:bg-muted"
                     }`}
                   >
@@ -433,7 +433,7 @@ export default function CommunityForum() {
                               onClick={() => handleVote(post.id)}
                               className={`p-1.5 rounded-lg transition-colors ${
                                 hasVoted
-                                  ? "bg-green-100 text-green-600"
+                                  ? "bg-agri-green/10 text-agri-green"
                                   : "text-muted-foreground hover:bg-muted hover:text-foreground"
                               }`}
                             >
@@ -446,12 +446,12 @@ export default function CommunityForum() {
                           <div className="flex-1 min-w-0">
                             <div className="flex items-center gap-2 mb-1.5 flex-wrap">
                               {post.pinned && (
-                                <span className="rounded-full bg-green-100 px-2 py-0.5 text-[10px] font-semibold text-green-700">
+                                <span className="rounded-full bg-agri-green/10 px-2 py-0.5 text-[10px] font-semibold text-agri-green">
                                   📌 Pinned
                                 </span>
                               )}
                               {post.solved && (
-                                <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-semibold text-emerald-700">
+                                <span className="rounded-full bg-emerald-500/10 px-2 py-0.5 text-[10px] font-semibold text-emerald-500">
                                   ✅ Solved
                                 </span>
                               )}
@@ -463,7 +463,7 @@ export default function CommunityForum() {
                             </div>
 
                             <h3
-                              className="font-semibold text-lg leading-snug cursor-pointer hover:text-green-600 transition-colors"
+                              className="font-semibold text-lg leading-snug cursor-pointer hover:text-agri-green transition-colors"
                               onClick={() => setExpandedPost(isExpanded ? null : post.id)}
                             >
                               {post.title}
@@ -523,7 +523,7 @@ export default function CommunityForum() {
                                     <div className="flex items-center gap-2 mb-1">
                                       <span className="text-sm font-semibold">{comment.author}</span>
                                       {comment.isSolution && (
-                                        <span className="rounded-full bg-green-100 px-2 py-0.5 text-[10px] font-semibold text-green-700">
+                                        <span className="rounded-full bg-agri-green/10 px-2 py-0.5 text-[10px] font-semibold text-agri-green">
                                           ✓ Solution
                                         </span>
                                       )}
@@ -555,11 +555,11 @@ export default function CommunityForum() {
                                 onChange={(e) => setCommentText(e.target.value)}
                                 placeholder="Write your response..."
                                 rows={2}
-                                className="w-full rounded-xl border border-border bg-card px-4 py-2.5 text-sm resize-none focus:outline-none focus:ring-2 focus:ring-green-500/20 focus:border-green-500"
+                                className="w-full rounded-xl border border-border bg-card px-4 py-2.5 text-sm resize-none focus:outline-none focus:ring-2 focus:ring-agri-green/20 focus:border-agri-green"
                               />
                             </div>
                             <Button
-                              className="rounded-xl bg-green-600 hover:bg-green-700 self-end"
+                              className="rounded-xl bg-agri-green hover:bg-agri-green/90 self-end"
                               onClick={() => {
                                 toast.success("Comment posted!");
                                 setCommentText("");

@@ -5,7 +5,7 @@ import { useEffect, useRef } from "react";
 import { Target, Award, TrendingUp, Star } from "lucide-react";
 
 const LEVEL_LABELS = ["", "Beginner", "Intermediate", "Advanced", "Expert", "Master"];
-const LEVEL_COLORS = ["bg-muted", "bg-amber-500/20 text-amber-700", "bg-blue-500/20 text-blue-700", "bg-green-500/20 text-green-700", "bg-purple-500/20 text-purple-700", "bg-red-500/20 text-red-700"];
+const LEVEL_COLORS = ["bg-muted", "bg-amber-500/20 text-agri-amber", "bg-blue-500/20 text-agri-sky", "bg-green-500/20 text-agri-green", "bg-purple-500/20 text-agri-earth", "bg-red-500/20 text-destructive"];
 
 export default function Competencies() {
   const { t } = useTranslation();
@@ -44,9 +44,9 @@ export default function Competencies() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">
           {[
             { icon: <Target className="w-4 h-4 text-term-green" />, label: "Skills Tracked", value: matrix?.length ?? 0 },
-            { icon: <TrendingUp className="w-4 h-4 text-blue-500" />, label: "Avg Score", value: `${avgScore}%` },
-            { icon: <Star className="w-4 h-4 text-amber-500" />, label: "Total Level", value: totalLevel },
-            { icon: <Award className="w-4 h-4 text-purple-500" />, label: "Mastered", value: matrix?.filter((m) => m.level >= 4).length ?? 0 },
+            { icon: <TrendingUp className="w-4 h-4 text-agri-sky" />, label: "Avg Score", value: `${avgScore}%` },
+            { icon: <Star className="w-4 h-4 text-agri-amber" />, label: "Total Level", value: totalLevel },
+            { icon: <Award className="w-4 h-4 text-agri-earth" />, label: "Mastered", value: matrix?.filter((m) => m.level >= 4).length ?? 0 },
           ].map((kpi) => (
             <div key={kpi.label} className="border border-border bg-card px-4 py-3">
               <div className="flex items-center gap-1.5 text-[10px] uppercase tracking-wider text-muted-foreground">{kpi.icon}{kpi.label}</div>

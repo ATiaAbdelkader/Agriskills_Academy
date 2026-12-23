@@ -26,13 +26,13 @@ const CATEGORY_COLORS: Record<string, string> = {
   "Agribusiness & Management": "bg-indigo-500/10 text-indigo-500 border-indigo-500/20",
   "Sustainable Agriculture": "bg-agri-green/10 text-agri-green border-green-500/20",
   "Innovative & Specialty Farming": "bg-emerald-500/10 text-emerald-500 border-emerald-500/20",
-  "AgTech & AI": "bg-blue-500/10 text-blue-700 border-blue-500/20",
+  "AgTech & AI": "bg-blue-500/10 text-agri-sky border-blue-500/20",
   "Post-Harvest & Food Safety": "bg-violet-500/10 text-violet-700 border-violet-500/20",
-  "Practical Skills & Safety": "bg-amber-500/10 text-amber-700 border-amber-500/20",
+  "Practical Skills & Safety": "bg-amber-500/10 text-agri-amber border-amber-500/20",
 };
 
 /** Build the searchable items for one full course document. */
-function itemsFromCourse(course: any): ContentItem[] {
+function itemsFromCourse(course): ContentItem[] {
   const items: ContentItem[] = [];
   const modules =
     course.modules && course.modules.length > 0
@@ -185,8 +185,8 @@ function ModuleItems({
                     )}
                     {item.type === "quiz" && item.title && (
                       <div className="flex items-center gap-2">
-                        <Lightbulb className="h-3 w-3 text-amber-500" />
-                        <span className="font-mono text-xs text-amber-700">
+                        <Lightbulb className="h-3 w-3 text-agri-amber" />
+                        <span className="font-mono text-xs text-agri-amber">
                           Quiz: {item.title}
                         </span>
                       </div>
@@ -221,7 +221,7 @@ export default function KnowledgeBase() {
   ) as ContentItem[] | undefined;
 
   const published = useMemo(
-    () => (courses ?? []).filter((c: any) => c.published),
+    () => (courses ?? []).filter((c) => c.published),
     [courses],
   );
 
@@ -234,7 +234,7 @@ export default function KnowledgeBase() {
   const listedCourses = useMemo(
     () =>
       selectedCategory
-        ? published.filter((c: any) => c.category === selectedCategory)
+        ? published.filter((c) => c.category === selectedCategory)
         : published,
     [published, selectedCategory],
   );
@@ -433,7 +433,7 @@ export default function KnowledgeBase() {
         </div>
       ) : (
         <div className="space-y-4">
-          {listedCourses.map((course: any) => {
+          {listedCourses.map((course) => {
             const isExpanded = expandedCourse === course._id;
 
             return (

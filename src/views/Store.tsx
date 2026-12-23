@@ -39,20 +39,20 @@ export default function Store() {
             <p className="text-muted-foreground font-mono text-sm">{t("store.spendPoints")}</p>
           </div>
           <div className="flex items-center gap-2 px-4 py-2 bg-amber-500/10 border border-amber-500/30 rounded-lg">
-            <Star className="w-5 h-5 text-amber-500" />
-            <span className="font-mono font-bold text-amber-600">{userStats?.points ?? 0}</span>
+            <Star className="w-5 h-5 text-agri-amber" />
+            <span className="font-mono font-bold text-agri-amber">{userStats?.points ?? 0}</span>
             <span className="text-xs text-muted-foreground font-mono">pts</span>
           </div>
         </div>
 
         <div className="flex gap-2 mb-6 flex-wrap">
           <button onClick={() => setCategory(null)}
-            className={`px-3 py-1.5 rounded text-sm font-mono ${!category ? "bg-green-600 text-white" : "bg-muted text-muted-foreground"}`}>
+            className={`px-3 py-1.5 rounded text-sm font-mono ${!category ? "bg-agri-green text-white" : "bg-muted text-muted-foreground"}`}>
             All
           </button>
           {categories.map((c) => (
             <button key={c} onClick={() => setCategory(c)}
-              className={`px-3 py-1.5 rounded text-sm font-mono capitalize ${category === c ? "bg-green-600 text-white" : "bg-muted text-muted-foreground"}`}>
+              className={`px-3 py-1.5 rounded text-sm font-mono capitalize ${category === c ? "bg-agri-green text-white" : "bg-muted text-muted-foreground"}`}>
               {c}s
             </button>
           ))}
@@ -72,11 +72,11 @@ export default function Store() {
                   <p className="text-xs text-muted-foreground mt-1">{item.description}</p>
                   <div className="flex items-center justify-between mt-4">
                     <div className="flex items-center gap-1 font-mono text-sm">
-                      <Star className="w-3.5 h-3.5 text-amber-500" />
+                      <Star className="w-3.5 h-3.5 text-agri-amber" />
                       {item.pricePoints} pts
                     </div>
                     {owned ? (
-                      <span className="flex items-center gap-1 text-xs text-green-600 font-mono">
+                      <span className="flex items-center gap-1 text-xs text-agri-green font-mono">
                         <Check className="w-3.5 h-3.5" /> Owned
                       </span>
                     ) : (
@@ -85,7 +85,7 @@ export default function Store() {
                         disabled={!canAfford || purchasing === item._id}
                         className={`px-3 py-1 rounded text-xs font-mono ${
                           canAfford
-                            ? "bg-green-600 text-white hover:bg-green-700"
+                            ? "bg-agri-green text-white hover:bg-green-700"
                             : "bg-muted text-muted-foreground cursor-not-allowed"
                         }`}
                       >

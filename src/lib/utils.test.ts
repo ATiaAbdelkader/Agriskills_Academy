@@ -12,7 +12,8 @@ describe("cn", () => {
   });
 
   it("drops falsy inputs (conditional classes)", () => {
-    expect(cn("a", false && "b", undefined, null, "c")).toBe("a c");
+    const showB = false;
+    expect(cn("a", showB && "b", undefined, null, "c")).toBe("a c");
   });
 
   it("resolves later conflicting utilities to the winner", () => {

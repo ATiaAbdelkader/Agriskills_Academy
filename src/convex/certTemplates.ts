@@ -3,7 +3,7 @@ import { v } from "convex/values";
 import { getAuthUserId } from "@convex-dev/auth/server";
 
 
-async function mustBeAdmin(ctx: any): Promise<void> {
+async function mustBeAdmin(ctx): Promise<void> {
   const callerId = await getAuthUserId(ctx);
   if (!callerId) throw new Error("Not signed in.");
   const caller = await ctx.db.get(callerId);

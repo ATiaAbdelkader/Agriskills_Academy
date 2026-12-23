@@ -300,7 +300,7 @@ function DownloadDetail({ slug }: { slug: string }) {
 
         {/* Printable document */}
         <article className="mt-6 border border-border bg-card print:mt-0 print:border-0">
-          <header className="border-b border-border bg-muted px-6 py-5 print:bg-white">
+          <header className="border-b border-border bg-muted px-6 py-5 print:bg-card">
             <p className="text-[10px] uppercase tracking-wider text-term-green">
               agriskills academy — {TYPE_LABEL[download.docType]}
             </p>

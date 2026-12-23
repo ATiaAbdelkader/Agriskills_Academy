@@ -112,7 +112,7 @@ export default function FieldJournal() {
     resetForm();
   };
 
-  const startEdit = (entry: any) => {
+  const startEdit = (entry) => {
     setForm({
       title: entry.title,
       location: entry.location,
@@ -503,7 +503,7 @@ export default function FieldJournal() {
                     <div className="mt-2 flex gap-3">
                       {entry.moisture != null && (
                         <span className="flex items-center gap-1 text-xs">
-                          <Droplets className="size-3 text-blue-500" />
+                          <Droplets className="size-3 text-agri-sky" />
                           {entry.moisture}%
                         </span>
                       )}

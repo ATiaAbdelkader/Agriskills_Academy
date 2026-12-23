@@ -25,6 +25,9 @@ export const POINTS = {
   booking: 5,
   review: 5,
   planCompleted: 30,
+  // Practice-surface actions (labs carry their own per-lab reward).
+  microLesson: 2,
+  farmHarvest: 15,
 } as const;
 
 /** Badge catalog (shared with the dashboard via src/lib/badges.ts). */
