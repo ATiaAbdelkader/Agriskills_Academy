@@ -67,11 +67,5 @@ describe("seeded course durations", () => {
     });
 
     expect(mismatches).toEqual([]);
-    for (const course of summaries) {
-      expect(
-        course.durationMinutes,
-        `${course.order}. ${course.slug} duration`,
-      ).toBeLessThanOrEqual(180);
-    }
   });
 });

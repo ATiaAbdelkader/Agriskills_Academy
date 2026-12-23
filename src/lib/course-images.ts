@@ -196,3 +196,14 @@ export function getCourseImage(
 ): string {
   return localCourseImages[slug] ?? getFallbackCourseImage(slug, category);
 }
+
+/** Swap a missing local cover for the fallback chain, once. */
+export function handleCourseImageError(
+  image: HTMLImageElement,
+  slug: string,
+  category?: string,
+): void {
+  if (image.dataset.fallbackApplied) return;
+  image.dataset.fallbackApplied = "1";
+  image.src = getFallbackCourseImage(slug, category);
+}

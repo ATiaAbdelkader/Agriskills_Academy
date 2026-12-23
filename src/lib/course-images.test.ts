@@ -11,6 +11,7 @@ import {
   defaultCourseImage,
   getCourseImage,
   getFallbackCourseImage,
+  handleCourseImageError,
   localCourseImages,
 } from "./course-images";
 import { fallbackCatalog } from "./seed-catalog";
@@ -106,5 +107,18 @@ describe("getCourseImage fallback chain", () => {
     expect(
       getFallbackCourseImage("welcome-to-agriskills-academy", "Foundations"),
     ).toBe(categoryImages["Foundations"]);
+  });
+
+  it("replaces a missing local cover only once", () => {
+    const slug = "welcome-to-agriskills-academy";
+    const image = {
+      dataset: {} as DOMStringMap,
+      src: localCourseImages[slug],
+    } as HTMLImageElement;
+    handleCourseImageError(image, slug, "Foundations");
+    expect(image.src).toBe(categoryImages["Foundations"]);
+    image.src = "fallback-already-tried";
+    handleCourseImageError(image, slug, "Foundations");
+    expect(image.src).toBe("fallback-already-tried");
   });
 });

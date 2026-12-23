@@ -24,7 +24,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
-import { getCourseImage, getFallbackCourseImage } from "@/lib/course-images";
+import { getCourseImage, handleCourseImageError } from "@/lib/course-images";
 import { useTranslation } from "@/lib/i18n/provider";
 
 export default function Catalog() {
@@ -287,15 +287,13 @@ export default function Catalog() {
                           alt={course.title}
                           className="h-36 w-full object-cover transition-transform duration-500 group-hover:scale-105"
                           loading="lazy"
-                          onError={(event) => {
-                            const image = event.currentTarget;
-                            if (image.dataset.fallbackApplied) return;
-                            image.dataset.fallbackApplied = "1";
-                            image.src = getFallbackCourseImage(
+                          onError={(event) =>
+                            handleCourseImageError(
+                              event.currentTarget,
                               course.slug,
                               course.category,
-                            );
-                          }}
+                            )
+                          }
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-card/90 via-card/30 to-transparent" />
                       </div>

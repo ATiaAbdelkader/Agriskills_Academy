@@ -461,7 +461,7 @@ export const extraCourse35: ExtraCourse = {
                 "Photos taken at night",
                 "Only photos of healthy plants",
               ],
-              answerIndex: 2,
+              answerIndex: 0,
             },
           ],
         },
