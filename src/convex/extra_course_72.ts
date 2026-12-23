@@ -17,7 +17,7 @@ export const extraCourse72: ExtraCourse = {
   description: "Apply precision agriculture to vineyard management -- from vine health monitoring and harvest timing to fermentation control and quality optimization using AI and sensor technology.",
   category: "Innovative & Specialty Farming",
   priceCents: 0,
-  durationMinutes: 1800,
+  durationMinutes: 50,
   instructor: "Dr. Antoine Dubois",
   instructorTitle: "Viticulture & Enology Expert",
   order: 72,

@@ -18,7 +18,7 @@ export const extraCourse13: ExtraCourse = {
   description:
     "Run the farm like a business: value chains, markets, enterprise budgets, risk, and the finance that lets an operation grow on purpose.",
   priceCents: 0,
-  durationMinutes: 2000,
+  durationMinutes: 28,
   order: 13,
   instructor: "Grace Mensah",
   instructorTitle: "Agribusiness Development Lead",

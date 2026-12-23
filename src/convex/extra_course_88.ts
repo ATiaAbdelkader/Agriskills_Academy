@@ -18,7 +18,7 @@ export const extraCourse88: ExtraCourse = {
     "Turn weather from a gamble into a managed input — read and act on forecasts, protect crops from frost, heat and drought, prepare for storms, and build a farm plan that survives the climate you actually have.",
   category: "Sustainable Agriculture",
   priceCents: 0,
-  durationMinutes: 900,
+  durationMinutes: 28,
   instructor: "James Otieno",
   instructorTitle: "Agrometeorology & Climate Risk Instructor",
   order: 88,

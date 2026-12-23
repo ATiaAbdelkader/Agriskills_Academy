@@ -500,7 +500,8 @@ type SeedCourse = {
 // Management, and Agrometeorology & Weather Risk.
 // v23: expanded the seven paid inline courses and balanced quiz answer
 // positions across the catalog.
-const SEED_CONTENT_VERSION = 23;
+// v24: content-based course durations (reading time plus quiz time).
+const SEED_CONTENT_VERSION = 24;
 
 const seedCatalog: SeedCourse[] = [
   // Extended catalog — newest tracks first in source; canonical ordering is
@@ -538,7 +539,7 @@ const seedCatalog: SeedCourse[] = [
     description:
       "A free introduction to the academy: how courses work, how sessions are booked, and how to get the most from your training.",
     priceCents: 0,
-    durationMinutes: 8,
+    durationMinutes: 16,
     order: 1,
     instructor: "Mara Ellison",
     instructorTitle: "Academy Lead",
@@ -989,7 +990,7 @@ const seedCatalog: SeedCourse[] = [
     description:
       "Get the most from your product's digital side — set up records, log events in the field, sync and export, and read the trend views.",
     priceCents: 0,
-    durationMinutes: 12,
+    durationMinutes: 16,
     order: 2,
     instructor: "Jules Carver",
     instructorTitle: "Technical Documentation Lead",
@@ -1476,7 +1477,7 @@ const seedCatalog: SeedCourse[] = [
     description:
       "A dependable method for reading guides, manuals, and technical material — and keeping the parts that matter.",
     priceCents: 2900,
-    durationMinutes: 12,
+    durationMinutes: 18,
     order: 3,
     instructor: "Jules Carver",
     instructorTitle: "Technical Documentation Lead",
@@ -2550,7 +2551,7 @@ const seedCatalog: SeedCourse[] = [
     description:
       "Turn a soil test report into a fertility plan you can defend — what to apply, how much, and how to record it.",
     priceCents: 4900,
-    durationMinutes: 20,
+    durationMinutes: 18,
     order: 5,
     instructor: "Dr. Amara Osei",
     instructorTitle: "Senior Agronomist",
@@ -3598,7 +3599,7 @@ const seedCatalog: SeedCourse[] = [
     description:
       "Schedule irrigation by measurement instead of habit, and build a water record you can trust.",
     priceCents: 4900,
-    durationMinutes: 20,
+    durationMinutes: 18,
     order: 7,
     instructor: "Tomás Rivera",
     instructorTitle: "Water Systems Specialist",
@@ -4096,7 +4097,7 @@ const seedCatalog: SeedCourse[] = [
     description:
       "A practical maintenance and safety protocol for keeping equipment ready — and operators safe.",
     priceCents: 7900,
-    durationMinutes: 25,
+    durationMinutes: 17,
     order: 8,
     instructor: "Ben Okonkwo",
     instructorTitle: "Field Operations Manager",
@@ -4591,7 +4592,7 @@ const seedCatalog: SeedCourse[] = [
     description:
       "Protect the value of your harvest with a disciplined storage routine from silo to sale.",
     priceCents: 9900,
-    durationMinutes: 22,
+    durationMinutes: 17,
     order: 9,
     instructor: "Priya Nair",
     instructorTitle: "Post-Harvest Specialist",
@@ -5176,6 +5177,7 @@ export const seedInternal = internalMutation({
             order: course.order,
             ...(stale
               ? {
+                  durationMinutes: course.durationMinutes,
                   modules: course.modules,
                   content: course.modules.flatMap((m) => m.content),
                   contentVersion: SEED_CONTENT_VERSION,

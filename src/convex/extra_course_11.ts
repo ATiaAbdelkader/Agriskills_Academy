@@ -18,7 +18,7 @@ export const extraCourse11: ExtraCourse = {
   description:
     "Run a greenhouse like a control system: climate, water, light and pests under one roof — and a plan for each.",
   priceCents: 0,
-  durationMinutes: 2000,
+  durationMinutes: 26,
   order: 11,
   instructor: "Dr. Nia Okonkwo",
   instructorTitle: "Protected Cropping Specialist",

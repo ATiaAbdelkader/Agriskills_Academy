@@ -17,7 +17,7 @@ export const extraCourse66: ExtraCourse = {
   description: "Use AI to predict droughts, floods, and extreme weather impacts on crops, enabling climate-smart farming decisions and building resilient agricultural systems.",
   category: "AgTech & AI",
   priceCents: 0,
-  durationMinutes: 2400,
+  durationMinutes: 33,
   instructor: "Dr. Amara Diallo",
   instructorTitle: "Climate Scientist & Agroecologist",
   order: 66,

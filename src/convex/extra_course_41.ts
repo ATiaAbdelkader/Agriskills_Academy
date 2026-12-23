@@ -22,7 +22,7 @@ export const extraCourse41: ExtraCourse = {
   duration: "6 weeks",
   difficulty: "Advanced",
   priceCents: 0,
-  durationMinutes: 1800,
+  durationMinutes: 33,
   order: 41,
   instructor: "Eng. Water Flow",
   instructorTitle: "Irrigation Engineer",

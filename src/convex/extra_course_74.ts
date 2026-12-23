@@ -17,7 +17,7 @@ export const extraCourse74: ExtraCourse = {
   description: "Explore the latest agricultural robots -- autonomous tractors, weeding robots, harvesting arms, and drone swarms -- that are transforming labor-intensive farming into precision automated operations.",
   category: "AgTech & AI",
   priceCents: 0,
-  durationMinutes: 1800,
+  durationMinutes: 41,
   instructor: "Dr. Ravi Patel",
   instructorTitle: "Agricultural Robotics Engineer",
   order: 74,

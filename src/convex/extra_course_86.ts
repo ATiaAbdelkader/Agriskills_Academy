@@ -18,7 +18,7 @@ export const extraCourse86: ExtraCourse = {
     "Grow the world's staple cereals from seedbed to market — crop choice, plant populations, nutrient budgets, water timing, IPM, and safe drying and storage that protect both yield and value.",
   category: "Crops & Plant Health",
   priceCents: 0,
-  durationMinutes: 960,
+  durationMinutes: 27,
   instructor: "Daniel Ochieng",
   instructorTitle: "Crop Systems & Agronomy Instructor",
   order: 86,

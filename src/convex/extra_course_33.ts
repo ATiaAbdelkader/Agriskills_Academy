@@ -22,7 +22,7 @@ export const extraCourse33: ExtraCourse = {
   duration: "8 weeks",
   difficulty: "Advanced",
   priceCents: 0,
-  durationMinutes: 4800,
+  durationMinutes: 51,
   order: 33,
   instructor: "Dr. Aniket Asawale",
   instructorTitle: "Systems Architect & Cloud Infrastructure Engineer",

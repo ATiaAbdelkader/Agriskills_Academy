@@ -58,7 +58,7 @@ import {
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { ContentBlock } from "@/convex/schema";
 import { toast } from "sonner";
-import { getCourseImage } from "@/lib/course-images";
+import { getCourseImage, getFallbackCourseImage } from "@/lib/course-images";
 
 function WindowDots() {
   return (
@@ -1348,6 +1348,15 @@ export default function Course() {
                     alt={course.title}
                     className="h-48 w-full object-cover sm:h-64"
                     loading="lazy"
+                    onError={(event) => {
+                      const image = event.currentTarget;
+                      if (image.dataset.fallbackApplied) return;
+                      image.dataset.fallbackApplied = "1";
+                      image.src = getFallbackCourseImage(
+                        course.slug,
+                        course.category,
+                      );
+                    }}
                   />
                 </motion.div>
 

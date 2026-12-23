@@ -18,7 +18,7 @@ export const extraCourse89: ExtraCourse = {
     "Design the farm as a living system — apply agroecology's principles and permaculture's design tools to stack crops, cycle nutrients, harvest water, and integrate animals into a resilient whole.",
   category: "Sustainable Agriculture",
   priceCents: 0,
-  durationMinutes: 960,
+  durationMinutes: 29,
   instructor: "Elena Vasquez",
   instructorTitle: "Agroecology & Design Instructor",
   order: 89,

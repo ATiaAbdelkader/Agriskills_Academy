@@ -22,7 +22,7 @@ export const extraCourse40: ExtraCourse = {
   duration: "6 weeks",
   difficulty: "Intermediate",
   priceCents: 0,
-  durationMinutes: 1800,
+  durationMinutes: 33,
   order: 40,
   instructor: "Dr. Urban Roots",
   instructorTitle: "Urban Agriculture Expert",

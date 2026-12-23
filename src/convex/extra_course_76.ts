@@ -17,7 +17,7 @@ export const extraCourse76: ExtraCourse = {
   description: "Understand modern seed science — from traditional breeding to CRISPR gene editing — and how improved genetics drive crop yields, disease resistance, and climate adaptation.",
   category: "Crops & Plant Health",
   priceCents: 0,
-  durationMinutes: 1500,
+  durationMinutes: 37,
   instructor: "Dr. Elena Kowalski",
   instructorTitle: "Plant Geneticist",
   order: 76,

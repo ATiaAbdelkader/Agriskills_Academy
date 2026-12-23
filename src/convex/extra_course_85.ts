@@ -17,7 +17,7 @@ export const extraCourse85: ExtraCourse = {
   description: "Build a record system that actually gets used — enterprise tracking, cash flow, digital tools, tax readiness, and turning data into management decisions.",
   category: "Agribusiness & Management",
   priceCents: 0,
-  durationMinutes: 1200,
+  durationMinutes: 32,
   instructor: "Laura Whitfield",
   instructorTitle: "Farm Business Consultant",
   order: 85,

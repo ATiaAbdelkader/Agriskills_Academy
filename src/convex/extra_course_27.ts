@@ -23,7 +23,7 @@ export const extraCourse27: ExtraCourse = {
     "Master seed biology, germination optimization, nursery establishment, and transplanting techniques. Based on OpenFarm crop data covering 340 crop varieties.",
   category: "Crops & Plant Health",
   priceCents: 0,
-  durationMinutes: 3600,
+  durationMinutes: 32,
   order: 27,
   instructor: "Jules Carver",
   instructorTitle: "Technical Documentation Lead",

@@ -17,7 +17,7 @@ export const extraCourse77: ExtraCourse = {
   description: "Master the business of farming — market analysis, pricing strategies, financial planning, risk management, and building sustainable agricultural enterprises that are both profitable and resilient.",
   category: "Agribusiness & Management",
   priceCents: 0,
-  durationMinutes: 1800,
+  durationMinutes: 39,
   instructor: "Prof. James Okonkwo",
   instructorTitle: "Agricultural Economist",
   order: 77,

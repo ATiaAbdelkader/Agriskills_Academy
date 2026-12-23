@@ -17,7 +17,7 @@ export const extraCourse60: ExtraCourse = {
   description: "Learn to build AI systems that identify crop pests and diseases from images using deep learning, enabling early detection and targeted treatment.",
   category: "AgTech & AI",
   priceCents: 0,
-  durationMinutes: 2400,
+  durationMinutes: 39,
   instructor: "Dr. James Okafor",
   instructorTitle: "Computer Vision Researcher",
   order: 60,

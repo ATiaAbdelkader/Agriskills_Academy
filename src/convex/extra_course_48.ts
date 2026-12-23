@@ -22,7 +22,7 @@ export const extraCourse48: ExtraCourse = {
   duration: "8 weeks",
   difficulty: "Intermediate",
   priceCents: 0,
-  durationMinutes: 2600,
+  durationMinutes: 40,
   order: 48,
   instructor: "Dr. James Whitfield",
   instructorTitle: "Academy Instructor",

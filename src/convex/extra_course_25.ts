@@ -24,7 +24,7 @@ export const extraCourse25: ExtraCourse = {
     "Master certified organic farming methods from history and philosophy to practical techniques for soil fertility, pest management, livestock integration, marketing, and organic certification. Based on USDA-funded SAGE teaching modules.",
   category: "Sustainable Agriculture",
   priceCents: 0,
-  durationMinutes: 4000,
+  durationMinutes: 36,
   order: 25,
   instructor: "Dr. Amara Osei",
   instructorTitle: "Senior Agronomist",

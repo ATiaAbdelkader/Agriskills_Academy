@@ -17,7 +17,7 @@ export const extraCourse83: ExtraCourse = {
   description: "Implement GAP standards and food safety systems on the farm — contamination prevention, water testing, worker hygiene, traceability, and audit readiness.",
   category: "Post-Harvest & Food Safety",
   priceCents: 0,
-  durationMinutes: 1200,
+  durationMinutes: 30,
   instructor: "Dr. Camille Rousseau",
   instructorTitle: "Food Safety & Certification Auditor",
   order: 83,

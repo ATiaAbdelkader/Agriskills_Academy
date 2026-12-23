@@ -18,7 +18,7 @@ export const extraCourse17: ExtraCourse = {
   description:
     "Multiply your stock and cut costs: master seeds, cuttings, grafting, and nursery setup. From kitchen table to commercial nursery.",
   priceCents: 0,
-  durationMinutes: 2000,
+  durationMinutes: 29,
   order: 17,
   instructor: "David Kamau",
   instructorTitle: "Nursery Production Manager",

@@ -18,7 +18,7 @@ export const extraCourse14: ExtraCourse = {
   description:
     "Put any agri project on one page: customers, value, channels, revenue, costs, and the partners who make it work — then test it before you spend.",
   priceCents: 0,
-  durationMinutes: 2000,
+  durationMinutes: 30,
   order: 14,
   instructor: "Imani Wanjiku",
   instructorTitle: "Business Model Strategist",

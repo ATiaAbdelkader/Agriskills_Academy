@@ -17,7 +17,7 @@ export const extraCourse64: ExtraCourse = {
   description: "Master Geographic Information Systems combined with AI for spatial analysis, zone management, variable rate application, and data-driven field management decisions.",
   category: "AgTech & AI",
   priceCents: 0,
-  durationMinutes: 2400,
+  durationMinutes: 43,
   instructor: "Dr. Anton Petrov",
   instructorTitle: "GIS & Spatial Analytics Specialist",
   order: 64,

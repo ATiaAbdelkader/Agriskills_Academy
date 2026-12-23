@@ -23,7 +23,7 @@ export const extraCourse29: ExtraCourse = {
     "Understand the science behind genetic engineering, GMO crops, and modern agricultural biotechnology. Explore evidence-based benefits and risks, regulatory frameworks, and future technologies.",
   category: "Crops & Plant Health",
   priceCents: 0,
-  durationMinutes: 3600,
+  durationMinutes: 38,
   order: 29,
   instructor: "Dr. Amara Osei",
   instructorTitle: "Senior Agronomist",

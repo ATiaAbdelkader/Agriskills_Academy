@@ -17,7 +17,7 @@ export const extraCourse70: ExtraCourse = {
   description: "Master the art and science of growing gourmet and medicinal mushrooms -- from spawn production to substrate preparation, environmental control, and market-ready harvesting.",
   category: "Innovative & Specialty Farming",
   priceCents: 0,
-  durationMinutes: 1500,
+  durationMinutes: 42,
   instructor: "Dr. Lisa Chen",
   instructorTitle: "Mycologist & Mushroom Farming Specialist",
   order: 70,

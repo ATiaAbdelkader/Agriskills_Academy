@@ -17,7 +17,7 @@ export const extraCourse79: ExtraCourse = {
   description: "Automate and optimize greenhouse operations with IoT sensors, climate control AI, and precision irrigation — maximizing yield and quality while minimizing energy and resource costs.",
   category: "Innovative & Specialty Farming",
   priceCents: 0,
-  durationMinutes: 1500,
+  durationMinutes: 40,
   instructor: "Dr. Anna Bergström",
   instructorTitle: "Protected Agriculture Specialist",
   order: 79,

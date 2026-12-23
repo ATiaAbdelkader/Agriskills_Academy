@@ -17,7 +17,7 @@ export const extraCourse80: ExtraCourse = {
   description: "Master the chemistry behind soilless growing — mixing, balancing, and monitoring nutrient solutions for maximum yield and plant health in hydroponic systems.",
   category: "Innovative & Specialty Farming",
   priceCents: 0,
-  durationMinutes: 1500,
+  durationMinutes: 32,
   instructor: "Dr. Elena Marchetti",
   instructorTitle: "Hydroponics Research Scientist",
   order: 80,

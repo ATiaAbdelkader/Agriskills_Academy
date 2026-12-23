@@ -17,7 +17,7 @@ export const extraCourse78: ExtraCourse = {
   description: "Deploy and manage drone fleets for precision agriculture — crop scouting, spraying, mapping, and data analysis using AI-powered flight planning and image processing.",
   category: "AgTech & AI",
   priceCents: 0,
-  durationMinutes: 1500,
+  durationMinutes: 38,
   instructor: "Capt. David Santos",
   instructorTitle: "Agricultural Drone Operations Specialist",
   order: 78,

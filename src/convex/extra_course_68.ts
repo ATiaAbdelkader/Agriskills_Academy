@@ -17,7 +17,7 @@ export const extraCourse68: ExtraCourse = {
   description: "Learn regenerative farming practices that restore soil health, sequester carbon, and build resilient ecosystems while maintaining profitable operations.",
   category: "Sustainable Agriculture",
   priceCents: 0,
-  durationMinutes: 1800,
+  durationMinutes: 41,
   instructor: "Dr. Sarah Mitchell",
   instructorTitle: "Regenerative Agriculture Researcher",
   order: 68,

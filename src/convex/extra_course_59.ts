@@ -17,7 +17,7 @@ export const extraCourse59: ExtraCourse = {
   description: "Design and implement intelligent irrigation systems using IoT sensors, weather data, and AI algorithms to optimize water usage, reduce costs, and improve crop health.",
   category: "AgTech & AI",
   priceCents: 0,
-  durationMinutes: 2400,
+  durationMinutes: 45,
   instructor: "Dr. Elena Rodriguez",
   instructorTitle: "Agricultural IoT Engineer",
   order: 59,

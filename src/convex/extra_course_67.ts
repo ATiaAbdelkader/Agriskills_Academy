@@ -17,7 +17,7 @@ export const extraCourse67: ExtraCourse = {
   description: "Master indoor and vertical farming systems -- hydroponics, aeroponics, and aquaponics -- to grow crops year-round with minimal water and maximum yield in controlled environments.",
   category: "Innovative & Specialty Farming",
   priceCents: 0,
-  durationMinutes: 1800,
+  durationMinutes: 38,
   instructor: "Dr. Kenji Tanaka",
   instructorTitle: "Controlled Environment Agriculture Specialist",
   order: 67,

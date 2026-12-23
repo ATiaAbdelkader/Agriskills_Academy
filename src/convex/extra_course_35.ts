@@ -22,7 +22,7 @@ export const extraCourse35: ExtraCourse = {
   duration: "4 weeks",
   difficulty: "Beginner",
   priceCents: 4900,
-  durationMinutes: 240,
+  durationMinutes: 32,
   order: 35,
   instructor: "Dr. Priya Sharma",
   instructorTitle: "AI & Precision Agriculture Specialist",

@@ -18,7 +18,7 @@ export const extraCourse12: ExtraCourse = {
   description:
     "Feed the living part of your soil: make compost that works, choose cover crops on purpose, and measure the biology you are building.",
   priceCents: 0,
-  durationMinutes: 2000,
+  durationMinutes: 27,
   order: 12,
   instructor: "Dr. Amara Osei",
   instructorTitle: "Senior Agronomist",

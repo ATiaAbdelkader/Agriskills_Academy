@@ -1,12 +1,110 @@
 /**
- * Curated Unsplash stock photos for every course in the catalog.
- * Keys are the URL-safe slugs produced by the seed function.
+ * Course cover images.
  *
- * All photos are from Unsplash (https://unsplash.com) and free to use.
- * Format: https://images.unsplash.com/{id}?w=600&h=400&fit=crop&auto=format&q=80
+ * Local cover files listed in `public/course-images/manifest.json` take
+ * priority. If a local file is missing, the UI falls back to the curated
+ * Unsplash photos below (free to use, https://unsplash.com), then to the
+ * category image and finally the default hero.
  */
 
 const W = "w=600&h=400&fit=crop&auto=format&q=80";
+
+/**
+ * Local cover images for every seeded course, keyed by course slug. Files
+ * live under `public/course-images/` (see manifest.json there).
+ */
+export const localCourseImages: Record<string, string> = {
+  "welcome-to-agriskills-academy": "/course-images/01-welcome-to-agriskills-academy.png",
+  "field-records-data-logging-with-your-products": "/course-images/02-field-records-and-data-logging-with-your-products.png",
+  "reading-product-field-guides": "/course-images/03-reading-product-and-field-guides.png",
+  "soil-health-essentials": "/course-images/04-soil-health-essentials.png",
+  "reading-soil-tests-building-a-fertility-plan": "/course-images/05-reading-soil-tests-and-building-a-fertility-plan.png",
+  "seasonal-scouting-pests-disease-thresholds": "/course-images/06-seasonal-scouting-pests-disease-and-thresholds.png",
+  "irrigation-water-management": "/course-images/07-irrigation-and-water-management.png",
+  "equipment-care-safety": "/course-images/08-equipment-care-and-safety.png",
+  "harvest-storage-post-harvest-basics": "/course-images/09-harvest-storage-and-post-harvest-basics.png",
+  "sprayer-calibration-safe-application": "/course-images/10-sprayer-calibration-and-safe-application.png",
+  "greenhouse-protected-cropping": "/course-images/11-greenhouse-and-protected-cropping.png",
+  "compost-cover-crops-building-soil-biology": "/course-images/12-compost-cover-crops-and-building-soil-biology.png",
+  "agribusiness-fundamentals": "/course-images/13-agribusiness-fundamentals.png",
+  "business-model-canvas-in-agriculture": "/course-images/14-business-model-canvas-in-agriculture.png",
+  "managing-an-agriculture-project": "/course-images/15-managing-an-agriculture-project.png",
+  "garden-design-layout": "/course-images/16-garden-design-and-layout.png",
+  "plant-propagation-nursery-management": "/course-images/17-plant-propagation-and-nursery-management.png",
+  "composting-soil-amendments": "/course-images/18-composting-and-soil-amendments.png",
+  "beekeeping-pollination-services": "/course-images/19-beekeeping-and-pollination-services.png",
+  "post-harvest-handling-storage": "/course-images/20-post-harvest-handling-and-storage.png",
+  "farm-equipment-machinery-basics": "/course-images/21-farm-equipment-and-machinery-basics.png",
+  "water-harvesting-irrigation-systems": "/course-images/22-water-harvesting-and-irrigation-systems.png",
+  "crop-science-variety-selection": "/course-images/23-crop-science-and-variety-selection.png",
+  "plant-disease-identification-management": "/course-images/24-plant-disease-identification-and-management.png",
+  "organic-agriculture-practices": "/course-images/25-organic-agriculture-practices.png",
+  "smart-farming-data-driven-agriculture": "/course-images/26-smart-farming-and-data-driven-agriculture.png",
+  "seed-science-nursery-technology": "/course-images/27-seed-science-and-nursery-technology.png",
+  "sustainable-pest-management": "/course-images/28-sustainable-pest-management.png",
+  "agricultural-biotechnology-gmos": "/course-images/29-agricultural-biotechnology-and-gmos.png",
+  "iot-soil-sensing-smart-data-collection": "/course-images/30-iot-soil-sensing-and-smart-data-collection.png",
+  "ai-crop-recommendation-systems": "/course-images/31-ai-crop-recommendation-systems.png",
+  "plant-disease-detection-with-deep-learning": "/course-images/32-plant-disease-detection-with-deep-learning.png",
+  "smart-agriculture-system-architecture": "/course-images/33-smart-agriculture-system-architecture.png",
+  "machine-learning-pipeline-for-agriculture": "/course-images/34-machine-learning-pipeline-for-agriculture.png",
+  "ai-prompt-writing-for-agriculture": "/course-images/35-ai-prompt-writing-for-agriculture.png",
+  "drone-technology-in-agriculture": "/course-images/36-drone-technology-in-agriculture.png",
+  "agricultural-economics-market-analysis": "/course-images/37-agricultural-economics-and-market-analysis.png",
+  "livestock-nutrition-feed-science": "/course-images/38-livestock-nutrition-and-feed-science.png",
+  "climate-smart-agriculture": "/course-images/39-climate-smart-agriculture.png",
+  "urban-farming-hydroponics": "/course-images/40-urban-farming-and-hydroponics.png",
+  "irrigation-engineering-design": "/course-images/41-irrigation-engineering-and-design.png",
+  "black-soldier-fly-farming": "/course-images/42-black-soldier-fly-farming.png",
+  "tilapia-aquaculture": "/course-images/43-tilapia-aquaculture.png",
+  "aquaponics-systems": "/course-images/44-aquaponics-systems.png",
+  "mushroom-cultivation-mycology": "/course-images/45-mushroom-cultivation-and-mycology.png",
+  "vertical-farming-controlled-environment-agriculture": "/course-images/46-vertical-farming-and-controlled-environment-agriculture.png",
+  "regenerative-agriculture": "/course-images/47-regenerative-agriculture.png",
+  "silvopasture-agroforestry": "/course-images/48-silvopasture-and-agroforestry.png",
+  "agrivoltaics-solar-farming": "/course-images/49-agrivoltaics-solar-farming.png",
+  "carbon-farming-climate-markets": "/course-images/50-carbon-farming-and-climate-markets.png",
+  "seaweed-algae-farming": "/course-images/51-seaweed-and-algae-farming.png",
+  "snail-farming-heliculture": "/course-images/52-snail-farming-heliculture.png",
+  "rabbit-farming-cuniculture": "/course-images/53-rabbit-farming-cuniculture.png",
+  "poultry-science-egg-production": "/course-images/54-poultry-science-and-egg-production.png",
+  "bee-products-apitherapy": "/course-images/55-bee-products-and-apitherapy.png",
+  "milk-dairy-processing": "/course-images/56-milk-and-dairy-processing.png",
+  "ai-powered-crop-monitoring": "/course-images/57-ai-powered-crop-monitoring.png",
+  "machine-learning-for-yield-prediction": "/course-images/58-machine-learning-for-yield-prediction.png",
+  "smart-irrigation-with-iot-ai": "/course-images/59-smart-irrigation-with-iot-and-ai.png",
+  "computer-vision-for-pest-disease-detection": "/course-images/60-computer-vision-for-pest-and-disease-detection.png",
+  "ai-based-soil-analysis": "/course-images/61-ai-based-soil-analysis.png",
+  "robotics-in-agriculture": "/course-images/62-robotics-in-agriculture.png",
+  "ai-for-supply-chain-post-harvest": "/course-images/63-ai-for-supply-chain-and-post-harvest.png",
+  "precision-agriculture-with-gis-ai": "/course-images/64-precision-agriculture-with-gis-and-ai.png",
+  "natural-language-processing-for-agriculture": "/course-images/65-natural-language-processing-for-agriculture.png",
+  "ai-driven-climate-adaptation-for-agriculture": "/course-images/66-ai-driven-climate-adaptation-for-agriculture.png",
+  "vertical-farming-systems-indoor-climate-engineering": "/course-images/67-vertical-farming-systems-and-indoor-climate-engineering.png",
+  "regenerative-agriculture-carbon-farming": "/course-images/68-regenerative-agriculture-and-carbon-farming.png",
+  "agricultural-blockchain-supply-chain-traceability": "/course-images/69-agricultural-blockchain-and-supply-chain-traceability.png",
+  "gourmet-medicinal-mushroom-farming": "/course-images/70-gourmet-and-medicinal-mushroom-farming.png",
+  "ai-powered-livestock-health-monitoring": "/course-images/71-ai-powered-livestock-health-monitoring.png",
+  "precision-viticulture-wine-production": "/course-images/72-precision-viticulture-and-wine-production.png",
+  "urban-agriculture-rooftop-farming": "/course-images/73-urban-agriculture-and-rooftop-farming.png",
+  "agricultural-robotics-automation": "/course-images/74-agricultural-robotics-and-automation.png",
+  "sustainable-aquaponics-systems": "/course-images/75-sustainable-aquaponics-systems.png",
+  "seed-technology-genetic-improvement": "/course-images/76-seed-technology-and-genetic-improvement.png",
+  "agricultural-economics-market-strategy": "/course-images/77-agricultural-economics-and-market-strategy.png",
+  "ai-for-agricultural-drone-fleet-management": "/course-images/78-ai-for-agricultural-drone-fleet-management.png",
+  "smart-greenhouse-management": "/course-images/79-smart-greenhouse-management.png",
+  "hydroponic-nutrient-solutions-water-chemistry": "/course-images/80-hydroponic-nutrient-solutions-and-water-chemistry.png",
+  "farm-machinery-operation-safety": "/course-images/81-farm-machinery-operation-and-safety.png",
+  "soil-testing-fertilizer-planning": "/course-images/82-soil-testing-and-fertilizer-planning.png",
+  "good-agricultural-practices-food-safety": "/course-images/83-good-agricultural-practices-and-food-safety.png",
+  "sheep-goat-production": "/course-images/84-sheep-and-goat-production.png",
+  "farm-record-keeping-digital-accounting": "/course-images/85-farm-record-keeping-and-digital-accounting.png",
+  "staple-crop-production-maize-rice-cereals": "/course-images/86-staple-crop-production-maize-rice-and-cereals.png",
+  "cattle-dairy-herd-management": "/course-images/87-cattle-and-dairy-herd-management.png",
+  "agrometeorology-weather-risk": "/course-images/88-agrometeorology-and-weather-risk.png",
+  "agroecology-permaculture-design": "/course-images/89-agroecology-and-permaculture-design.png",
+  "farmer-cooperatives-producer-organizations": "/course-images/90-farmer-cooperatives-and-producer-organizations.png",
+};
 
 export const courseImages: Record<string, string> = {
   // ── Core Foundations ────────────────────────────────────
@@ -79,8 +177,8 @@ export const categoryImages: Record<string, string> = {
 /** Default hero image when no specific match is found. */
 export const defaultCourseImage = `https://images.unsplash.com/photo-1500382017468-9049fed747ef?${W}`;
 
-/** Look up the Unsplash image for a course slug, falling back to category then default. */
-export function getCourseImage(
+/** Look up the fallback image: Unsplash course photo, then category, then default. */
+export function getFallbackCourseImage(
   slug: string,
   category?: string,
 ): string {
@@ -89,4 +187,12 @@ export function getCourseImage(
     (category ? categoryImages[category] : undefined) ??
     defaultCourseImage
   );
+}
+
+/** Look up a course cover: local file first, then the fallback chain. */
+export function getCourseImage(
+  slug: string,
+  category?: string,
+): string {
+  return localCourseImages[slug] ?? getFallbackCourseImage(slug, category);
 }

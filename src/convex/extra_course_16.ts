@@ -18,7 +18,7 @@ export const extraCourse16: ExtraCourse = {
   description:
     "Plan and build productive, beautiful gardens — from backyard beds to market-scale plots. Master spacing, companions, pathways, and seasonal layout strategies.",
   priceCents: 0,
-  durationMinutes: 2000,
+  durationMinutes: 28,
   order: 16,
   instructor: "Grace Njeri",
   instructorTitle: "Landscape & Permaculture Designer",

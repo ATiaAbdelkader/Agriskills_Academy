@@ -18,7 +18,7 @@ export const extraCourse21: ExtraCourse = {
   description:
     "Select, operate, and maintain the machinery that multiplies your labor. From hand tools to tractors — the right equipment at the right scale.",
   priceCents: 0,
-  durationMinutes: 2000,
+  durationMinutes: 31,
   order: 21,
   instructor: "James Mwangi",
   instructorTitle: "Agricultural Mechanization Specialist",

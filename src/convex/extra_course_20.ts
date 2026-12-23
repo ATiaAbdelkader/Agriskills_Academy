@@ -18,7 +18,7 @@ export const extraCourse20: ExtraCourse = {
   description:
     "What you do after harvest determines what you earn. Master cooling, curing, packaging, and storage systems that preserve quality and extend shelf life.",
   priceCents: 0,
-  durationMinutes: 2000,
+  durationMinutes: 30,
   order: 20,
   instructor: "Patricia Wanjiku",
   instructorTitle: "Post-Harvest Technologist",

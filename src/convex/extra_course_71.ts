@@ -17,7 +17,7 @@ export const extraCourse71: ExtraCourse = {
   description: "Deploy AI and IoT sensors to monitor animal health in real-time -- detecting disease early, tracking behavior patterns, and optimizing feed management for cattle, poultry, and swine operations.",
   category: "AgTech & AI",
   priceCents: 0,
-  durationMinutes: 1800,
+  durationMinutes: 43,
   instructor: "Dr. Priya Sharma",
   instructorTitle: "Veterinary AI Researcher",
   order: 71,

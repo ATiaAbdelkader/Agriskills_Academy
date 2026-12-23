@@ -18,7 +18,7 @@ export const extraCourse90: ExtraCourse = {
     "Organize for market power — understand the cooperative advantage, form and govern a group, manage its money and business, aggregate produce into gradeable volumes, and grow services that keep members loyal and the enterprise solvent.",
   category: "Agribusiness & Management",
   priceCents: 0,
-  durationMinutes: 900,
+  durationMinutes: 29,
   instructor: "Amara Koné",
   instructorTitle: "Agribusiness & Cooperative Development Instructor",
   order: 90,

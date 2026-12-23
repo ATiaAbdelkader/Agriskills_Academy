@@ -17,7 +17,7 @@ export const extraCourse65: ExtraCourse = {
   description: "Build AI chatbots, multilingual crop advisors, and document analysis systems that make agricultural knowledge accessible to farmers in their own language.",
   category: "AgTech & AI",
   priceCents: 0,
-  durationMinutes: 2400,
+  durationMinutes: 44,
   instructor: "Dr. Fatima Al-Hassan",
   instructorTitle: "NLP Researcher & AgTech Developer",
   order: 65,

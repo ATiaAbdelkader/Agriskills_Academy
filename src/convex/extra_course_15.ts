@@ -18,7 +18,7 @@ export const extraCourse15: ExtraCourse = {
   description:
     "Take an agri idea from scope to handover: goals, plans, budgets, tracking, risk, and the lessons that make the next project cheaper.",
   priceCents: 0,
-  durationMinutes: 2000,
+  durationMinutes: 30,
   order: 15,
   instructor: "Dr. Paulo Ferreira",
   instructorTitle: "Project Management Specialist",

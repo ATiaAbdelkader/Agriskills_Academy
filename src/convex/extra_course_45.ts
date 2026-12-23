@@ -22,7 +22,7 @@ export const extraCourse45: ExtraCourse = {
   duration: "6 weeks",
   difficulty: "Beginner",
   priceCents: 0,
-  durationMinutes: 2400,
+  durationMinutes: 38,
   order: 45,
   instructor: "Dr. Lena Kovacs",
   instructorTitle: "Academy Instructor",

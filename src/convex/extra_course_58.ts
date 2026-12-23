@@ -17,7 +17,7 @@ export const extraCourse58: ExtraCourse = {
   description: "Learn to build ML models that predict crop yields using weather data, soil sensors, satellite imagery, and historical records — enabling better planning and risk management.",
   category: "AgTech & AI",
   priceCents: 0,
-  durationMinutes: 2400,
+  durationMinutes: 46,
   instructor: "Dr. Marcus Chen",
   instructorTitle: "Agricultural Data Scientist",
   order: 58,

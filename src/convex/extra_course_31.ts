@@ -22,7 +22,7 @@ export const extraCourse31: ExtraCourse = {
   duration: "8 weeks",
   difficulty: "Advanced",
   priceCents: 0,
-  durationMinutes: 4800,
+  durationMinutes: 38,
   order: 31,
   instructor: "Dr. Aniket Asawale",
   instructorTitle: "ML & Precision Agriculture Researcher",

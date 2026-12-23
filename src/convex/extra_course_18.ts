@@ -18,7 +18,7 @@ export const extraCourse18: ExtraCourse = {
   description:
     "Turn waste into fertility. Master hot composting, vermicomposting, bokashi, and the science of soil amendments that rebuild degraded land.",
   priceCents: 0,
-  durationMinutes: 2000,
+  durationMinutes: 29,
   order: 18,
   instructor: "Amina Hassan",
   instructorTitle: "Soil Health Specialist",

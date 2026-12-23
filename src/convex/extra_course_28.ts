@@ -23,7 +23,7 @@ export const extraCourse28: ExtraCourse = {
     "Master integrated pest management using biological controls, cultural practices, and targeted treatments to minimize environmental impact.",
   category: "Crops & Plant Health",
   priceCents: 0,
-  durationMinutes: 3600,
+  durationMinutes: 35,
   order: 28,
   instructor: "Dr. Amara Osei",
   instructorTitle: "Senior Agronomist",

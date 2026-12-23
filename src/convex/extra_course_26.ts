@@ -23,7 +23,7 @@ export const extraCourse26: ExtraCourse = {
     "Master precision agriculture technologies including IoT sensors, GPS guidance, drone monitoring, data analytics, and decision support systems.",
   category: "AgTech & AI",
   priceCents: 0,
-  durationMinutes: 4000,
+  durationMinutes: 37,
   order: 26,
   instructor: "Rafael Mwangi",
   instructorTitle: "Application Technology Specialist",

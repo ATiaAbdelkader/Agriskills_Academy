@@ -18,7 +18,7 @@ export const extraCourse22: ExtraCourse = {
   description:
     "Capture, store, and deliver water efficiently. From rainwater harvesting to drip irrigation — reduce water use by 50% while boosting yields.",
   priceCents: 0,
-  durationMinutes: 2000,
+  durationMinutes: 30,
   order: 22,
   instructor: "Fatima Osman",
   instructorTitle: "Irrigation & Water Systems Engineer",

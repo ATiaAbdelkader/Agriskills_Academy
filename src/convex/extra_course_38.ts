@@ -22,7 +22,7 @@ export const extraCourse38: ExtraCourse = {
   duration: "6 weeks",
   difficulty: "Intermediate",
   priceCents: 0,
-  durationMinutes: 1800,
+  durationMinutes: 34,
   order: 38,
   instructor: "Dr. Feed Balance",
   instructorTitle: "Animal Nutritionist",

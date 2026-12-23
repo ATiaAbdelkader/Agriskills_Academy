@@ -22,7 +22,7 @@ export const extraCourse39: ExtraCourse = {
   duration: "6 weeks",
   difficulty: "Advanced",
   priceCents: 0,
-  durationMinutes: 1800,
+  durationMinutes: 32,
   order: 39,
   instructor: "Dr. Climate Harvest",
   instructorTitle: "Climate Agriculture Specialist",

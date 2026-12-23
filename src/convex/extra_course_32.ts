@@ -22,7 +22,7 @@ export const extraCourse32: ExtraCourse = {
   duration: "8 weeks",
   difficulty: "Advanced",
   priceCents: 0,
-  durationMinutes: 4800,
+  durationMinutes: 37,
   order: 32,
   instructor: "Dr. Aniket Asawale",
   instructorTitle: "Deep Learning & Computer Vision Researcher",

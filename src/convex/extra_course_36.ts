@@ -22,7 +22,7 @@ export const extraCourse36: ExtraCourse = {
   duration: "6 weeks",
   difficulty: "Intermediate",
   priceCents: 6900,
-  durationMinutes: 360,
+  durationMinutes: 30,
   order: 36,
   instructor: "Capt. David Okonkwo",
   instructorTitle: "UAV Operations & Precision Agriculture",

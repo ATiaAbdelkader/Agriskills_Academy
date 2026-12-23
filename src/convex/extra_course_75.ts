@@ -17,7 +17,7 @@ export const extraCourse75: ExtraCourse = {
   description: "Design and operate aquaponic systems that combine fish farming and hydroponic plant production in a closed-loop sustainable ecosystem producing both protein and vegetables.",
   category: "Livestock & Aquaculture",
   priceCents: 0,
-  durationMinutes: 1500,
+  durationMinutes: 36,
   instructor: "Dr. Michael Okafor",
   instructorTitle: "Aquaponics Systems Engineer",
   order: 75,

@@ -17,7 +17,7 @@ export const extraCourse57: ExtraCourse = {
   description: "Master the use of drones, satellite imagery, and computer vision to monitor crop health, detect stress early, and optimize field management using artificial intelligence.",
   category: "AgTech & AI",
   priceCents: 0,
-  durationMinutes: 2400,
+  durationMinutes: 45,
   instructor: "Dr. Priya Sharma",
   instructorTitle: "Remote Sensing & AI Specialist",
   order: 57,

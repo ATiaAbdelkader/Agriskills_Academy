@@ -18,7 +18,7 @@ export const extraCourse10: ExtraCourse = {
   description:
     "Calibrate before you spray: nozzles, speed, and the math that keep every application on target — and every operator out of the drift.",
   priceCents: 0,
-  durationMinutes: 2000,
+  durationMinutes: 32,
   order: 10,
   instructor: "Rafael Mwangi",
   instructorTitle: "Application Technology Specialist",

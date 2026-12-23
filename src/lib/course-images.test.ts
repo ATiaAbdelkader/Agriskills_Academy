@@ -1,7 +1,8 @@
 /**
- * Contract tests for the curated course image map. Every entry must be a
- * real Unsplash CDN URL in the canonical format; `getCourseImage` must fall
- * back slug → category → default so cards never render without an image.
+ * Contract tests for course cover images. Local covers listed in the
+ * manifest must cover every catalog course; when a slug has no local cover,
+ * `getCourseImage` falls back to the Unsplash photo -> category -> default
+ * chain so cards never render without an image.
  */
 import { describe, expect, it } from "vitest";
 import {
@@ -9,17 +10,40 @@ import {
   courseImages,
   defaultCourseImage,
   getCourseImage,
+  getFallbackCourseImage,
+  localCourseImages,
 } from "./course-images";
+import { fallbackCatalog } from "./seed-catalog";
 
 const UNSPLASH_URL =
   /^https:\/\/images\.unsplash\.com\/photo-[0-9a-z-]+\?(w=600&h=400&fit=crop&auto=format&q=80)$/;
+const LOCAL_COVER_URL = /^\/course-images\/\d{2}-[a-z0-9-]+\.png$/;
+
+describe("localCourseImages", () => {
+  it("lists a local cover for every course in the catalog", () => {
+    expect(Object.keys(localCourseImages)).toHaveLength(90);
+    const catalogSlugs = fallbackCatalog.map((c) => c.slug).sort();
+    expect(Object.keys(localCourseImages).sort()).toEqual(catalogSlugs);
+  });
+
+  it("maps each slug to a numbered local PNG path", () => {
+    for (const [slug, url] of Object.entries(localCourseImages)) {
+      expect(slug, `slug ${slug} must be kebab-case`).toMatch(
+        /^[a-z0-9]+(-[a-z0-9]+)*$/,
+      );
+      expect(url, `local cover for ${slug}`).toMatch(LOCAL_COVER_URL);
+    }
+  });
+});
 
 describe("courseImages", () => {
   it("maps every slug to a canonical Unsplash crop URL", () => {
-    // 44 curated course photos + category/default fallbacks for the rest.
+    // Fallback photos for local covers that are not present yet.
     expect(Object.keys(courseImages).length).toBeGreaterThan(40);
     for (const [slug, url] of Object.entries(courseImages)) {
-      expect(slug, `slug ${slug} must be kebab-case`).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
+      expect(slug, `slug ${slug} must be kebab-case`).toMatch(
+        /^[a-z0-9]+(-[a-z0-9]+)*$/,
+      );
       expect(url, `image URL for ${slug}`).toMatch(UNSPLASH_URL);
     }
   });
@@ -47,8 +71,16 @@ describe("categoryImages", () => {
 });
 
 describe("getCourseImage fallback chain", () => {
-  it("resolves a curated course slug directly", () => {
-    const slug = Object.keys(courseImages)[0];
+  it("prefers the local cover when one is listed", () => {
+    const slug = "welcome-to-agriskills-academy";
+    expect(getCourseImage(slug)).toBe(localCourseImages[slug]);
+    expect(getCourseImage(slug, "Foundations")).toBe(localCourseImages[slug]);
+  });
+
+  it("resolves a curated Unsplash slug when no local cover is listed", () => {
+    const slug = Object.keys(courseImages).find(
+      (key) => !(key in localCourseImages),
+    ) as string;
     expect(getCourseImage(slug)).toBe(courseImages[slug]);
   });
 
@@ -59,12 +91,20 @@ describe("getCourseImage fallback chain", () => {
   });
 
   it("ignores unknown categories in the chain", () => {
-    expect(getCourseImage("no-such-course", "Mystery Category")).toBe(defaultCourseImage);
+    expect(getCourseImage("no-such-course", "Mystery Category")).toBe(
+      defaultCourseImage,
+    );
   });
 
   it("never returns undefined for any input", () => {
     expect(getCourseImage("anything")).toBe(defaultCourseImage);
     expect(getCourseImage("")).toBe(defaultCourseImage);
     expect(getCourseImage("", undefined)).toBe(defaultCourseImage);
+  });
+
+  it("exposes the Unsplash fallback separately for missing local files", () => {
+    expect(
+      getFallbackCourseImage("welcome-to-agriskills-academy", "Foundations"),
+    ).toBe(categoryImages["Foundations"]);
   });
 });

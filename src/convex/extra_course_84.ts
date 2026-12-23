@@ -17,7 +17,7 @@ export const extraCourse84: ExtraCourse = {
   description: "Run profitable small ruminant operations — breeding, nutrition, parasite control, housing, and marketing meat, milk, and fiber from sheep and goats.",
   category: "Livestock & Aquaculture",
   priceCents: 0,
-  durationMinutes: 1500,
+  durationMinutes: 31,
   instructor: "Dr. Yusuf Al-Rashid",
   instructorTitle: "Small Ruminant Veterinarian",
   order: 84,

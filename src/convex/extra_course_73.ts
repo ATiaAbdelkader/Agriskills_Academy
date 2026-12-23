@@ -17,7 +17,7 @@ export const extraCourse73: ExtraCourse = {
   description: "Design and operate productive urban farms -- rooftop gardens, container farms, community plots, and hydroponic systems -- bringing fresh food production into cities.",
   category: "Innovative & Specialty Farming",
   priceCents: 0,
-  durationMinutes: 1500,
+  durationMinutes: 40,
   instructor: "Maria Gonzalez",
   instructorTitle: "Urban Agriculture Consultant",
   order: 73,

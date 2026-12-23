@@ -22,7 +22,7 @@ export const extraCourse37: ExtraCourse = {
   duration: "6 weeks",
   difficulty: "Intermediate",
   priceCents: 0,
-  durationMinutes: 1800,
+  durationMinutes: 33,
   order: 37,
   instructor: "Dr. Economic Fields",
   instructorTitle: "Agricultural Economist",

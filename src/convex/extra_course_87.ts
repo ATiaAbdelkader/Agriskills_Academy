@@ -18,7 +18,7 @@ export const extraCourse87: ExtraCourse = {
     "Run a profitable cattle herd — breed and system selection, rumen-first feeding, heat detection and breeding calendars, colostrum-to-weaning calf care, mastitis and biosecurity, and the records that turn milk into margin.",
   category: "Livestock & Aquaculture",
   priceCents: 0,
-  durationMinutes: 960,
+  durationMinutes: 28,
   instructor: "Sarah Nduati",
   instructorTitle: "Dairy & Livestock Systems Instructor",
   order: 87,

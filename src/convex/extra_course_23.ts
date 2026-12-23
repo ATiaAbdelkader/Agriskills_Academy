@@ -24,7 +24,7 @@ export const extraCourse23: ExtraCourse = {
     "Master the science of choosing the right crop varieties for your climate, soil, and goals. Based on USDA hardiness zone data covering 1,972 plant varieties with planting calendars, companion planting, and nutrition profiles.",
   category: "Crops & Plant Health",
   priceCents: 0,
-  durationMinutes: 4000,
+  durationMinutes: 34,
   order: 23,
   instructor: "Dr. Amara Osei",
   instructorTitle: "Senior Agronomist",

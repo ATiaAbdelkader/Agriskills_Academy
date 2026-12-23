@@ -22,7 +22,7 @@ export const extraCourse52: ExtraCourse = {
   duration: "6 weeks",
   difficulty: "Beginner",
   priceCents: 0,
-  durationMinutes: 2000,
+  durationMinutes: 37,
   order: 52,
   instructor: "Dr. Fatima Benali",
   instructorTitle: "Academy Instructor",

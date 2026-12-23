@@ -18,7 +18,7 @@ export const extraCourse19: ExtraCourse = {
   description:
     "Start a beekeeping operation and offer pollination services to neighboring farms. From hive setup to honey extraction and colony management.",
   priceCents: 0,
-  durationMinutes: 2000,
+  durationMinutes: 30,
   order: 19,
   instructor: "Samuel Otieno",
   instructorTitle: "Apiarist & Pollination Consultant",

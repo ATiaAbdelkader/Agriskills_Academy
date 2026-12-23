@@ -17,7 +17,7 @@ export const extraCourse61: ExtraCourse = {
   description: "Use AI and spectroscopic analysis to assess soil health, predict nutrient availability, and generate precision management recommendations without traditional lab testing.",
   category: "AgTech & AI",
   priceCents: 0,
-  durationMinutes: 2400,
+  durationMinutes: 41,
   instructor: "Dr. Sarah Kim",
   instructorTitle: "Soil Scientist & Spectroscopist",
   order: 61,

@@ -17,7 +17,7 @@ export const extraCourse62: ExtraCourse = {
   description: "Explore autonomous farming robots, from self-driving tractors to harvesting robots and weeding bots, learning the AI that powers them and how to integrate them into farm operations.",
   category: "AgTech & AI",
   priceCents: 0,
-  durationMinutes: 2400,
+  durationMinutes: 39,
   instructor: "Dr. Tomoko Tanaka",
   instructorTitle: "Agricultural Robotics Engineer",
   order: 62,

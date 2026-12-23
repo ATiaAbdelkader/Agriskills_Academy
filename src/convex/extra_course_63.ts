@@ -17,7 +17,7 @@ export const extraCourse63: ExtraCourse = {
   description: "Apply AI to reduce food waste, optimize supply chains, predict demand, and manage post-harvest quality—from farm gate to consumer table.",
   category: "AgTech & AI",
   priceCents: 0,
-  durationMinutes: 2400,
+  durationMinutes: 40,
   instructor: "Dr. Michael Oduor",
   instructorTitle: "Supply Chain Analytics Expert",
   order: 63,

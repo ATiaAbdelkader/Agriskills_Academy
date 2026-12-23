@@ -17,7 +17,7 @@ export const extraCourse81: ExtraCourse = {
   description: "Operate tractors, implements, and harvest equipment safely and efficiently — pre-start checks, PTO safety, rollover prevention, and maintenance fundamentals.",
   category: "Practical Skills & Safety",
   priceCents: 0,
-  durationMinutes: 1200,
+  durationMinutes: 30,
   instructor: "Marco Jensen",
   instructorTitle: "Agricultural Engineering Instructor",
   order: 81,

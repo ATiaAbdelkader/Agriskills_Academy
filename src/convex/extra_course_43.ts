@@ -22,7 +22,7 @@ export const extraCourse43: ExtraCourse = {
   duration: "8 weeks",
   difficulty: "Intermediate",
   priceCents: 0,
-  durationMinutes: 2800,
+  durationMinutes: 38,
   order: 43,
   instructor: "Dr. Amara Osei",
   instructorTitle: "Aquaculture Specialist",
