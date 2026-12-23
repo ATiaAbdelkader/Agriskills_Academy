@@ -8,16 +8,16 @@ export default function InstructorAnalytics() {
   const leaderboard = useQuery(api.gamification.leaderboard);
 
   const totalCourses = courses?.length ?? 0;
-  const publishedCourses = courses?.filter((c: any) => c.published).length ?? 0;
+  const publishedCourses = courses?.filter((c) => c.published).length ?? 0;
   const totalModules = courses?.reduce((sum: number, c: any) => sum + (c.moduleCount ?? 0), 0) ?? 0;
 
   // Aggregate quiz data from all courses
-  const categories = courses
-    ? Array.from(new Set(courses.map((c: any) => c.category))).sort()
+  const categories: string[] = courses
+    ? (Array.from(new Set(courses.map((c: { category?: string }) => String(c.category ?? "")))) as string[]).sort()
     : [];
 
   const categoryStats = categories.map((cat) => {
-    const catCourses = courses?.filter((c: any) => c.category === cat) ?? [];
+    const catCourses = courses?.filter((c) => c.category === cat) ?? [];
     const moduleCount = catCourses.reduce((sum: number, c: any) => sum + (c.moduleCount ?? 0), 0);
     return { category: cat, courseCount: catCourses.length, moduleCount };
   });

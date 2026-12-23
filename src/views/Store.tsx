@@ -24,8 +24,8 @@ export default function Store() {
     setPurchasing(itemId);
     try {
       await purchaseMutation({ itemId: itemId as any });
-    } catch (e: any) {
-      alert(e.message);
+    } catch (e) {
+      alert(e instanceof Error ? e.message : String(e));
     }
     setPurchasing(null);
   };
