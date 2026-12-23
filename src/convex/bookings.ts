@@ -10,6 +10,7 @@ import { api, internal } from "./_generated/api";
 import type { Id } from "./_generated/dataModel";
 import { POINTS, recordActivity } from "./gamification";
 import { notifyUser } from "./inapp";
+import { requireAdmin } from "./authz";
 
 // ---------------------------------------------------------------------------
 // Sessions
@@ -48,6 +49,7 @@ export const createSession = mutation({
     joinUrl: v.optional(v.string()),
   },
   handler: async (ctx, args) => {
+    const caller = await requireAdmin(ctx);
     const sessionId = await ctx.db.insert("sessions", {
       courseId: args.courseId,
       startsAt: args.startsAt,
@@ -56,7 +58,7 @@ export const createSession = mutation({
       venue: args.venue?.trim() || undefined,
       joinUrl: args.joinUrl?.trim() || undefined,
     });
-    const callerId = await getAuthUserId(ctx);
+    const callerId = caller._id;
     await ctx.db.insert("auditLogs", {
       actorId: callerId ?? undefined,
       action: "session.create",
@@ -72,7 +74,8 @@ export const createSession = mutation({
 export const removeSession = mutation({
   args: { id: v.id("sessions") },
   handler: async (ctx, { id }) => {
-    const callerId = await getAuthUserId(ctx);
+    const caller = await requireAdmin(ctx);
+    const callerId = caller._id;
     await ctx.db.delete(id);
     await ctx.db.insert("auditLogs", {
       actorId: callerId ?? undefined,
@@ -313,6 +316,7 @@ export const markAttended = mutation({
     attended: v.boolean(),
   },
   handler: async (ctx, { bookingId, attended }) => {
+    const caller = await requireAdmin(ctx);
     const booking = await ctx.db.get(bookingId);
     if (!booking) {
       throw new Error("Booking not found.");
@@ -330,7 +334,7 @@ export const markAttended = mutation({
         attended: true,
       });
     }
-    const callerId = await getAuthUserId(ctx);
+    const callerId = caller._id;
     await ctx.db.insert("auditLogs", {
       actorId: callerId ?? undefined,
       action: "booking.markAttended",
@@ -864,6 +868,7 @@ export const setBookingStatus = mutation({
     status: v.union(v.literal("confirmed"), v.literal("cancelled")),
   },
   handler: async (ctx, { bookingId, status }) => {
+    const caller = await requireAdmin(ctx);
     const booking = await ctx.db.get(bookingId);
     if (!booking) {
       throw new Error("Booking not found.");
@@ -886,7 +891,7 @@ export const setBookingStatus = mutation({
         link: `/booking/${bookingId}`,
       }).catch(() => {});
     }
-    const callerId = await getAuthUserId(ctx);
+    const callerId = caller._id;
     await ctx.db.insert("auditLogs", {
       actorId: callerId ?? undefined,
       action: "booking.setStatus",

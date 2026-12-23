@@ -1,6 +1,7 @@
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
 import { getAuthUserId } from "@convex-dev/auth/server";
+import { requireAdmin } from "./authz";
 
 /** Assessment types students can submit */
 export const ASSESSMENT_TYPES = [
@@ -123,7 +124,8 @@ export const grade = mutation({
     status: v.union(v.literal("under_review"), v.literal("graded")),
   },
   handler: async (ctx, args) => {
-    const callerId = await getAuthUserId(ctx);
+    const caller = await requireAdmin(ctx);
+    const callerId = caller._id;
     await ctx.db.patch(args.reviewId, {
       grade: args.grade,
       feedback: args.feedback,

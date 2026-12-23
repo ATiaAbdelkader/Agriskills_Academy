@@ -22,6 +22,10 @@ const modules = import.meta.glob([
   "../src/convex/_generated/**/*.ts",
   "../src/convex/challenges.ts",
   "../src/convex/courses.ts",
+  "../src/convex/assessments.ts",
+  "../src/convex/bookings.ts",
+  "../src/convex/comments.ts",
+  "../src/convex/reviews.ts",
   "../src/convex/referrals.ts",
   "../src/convex/store.ts",
   "../src/convex/wishlists.ts",
@@ -587,6 +591,193 @@ describe("draft course visibility", () => {
     expect(
       await asAdmin.query(api.courses.getById, { courseId: draftId }),
     ).not.toBeNull();
+  });
+});
+
+describe("admin auth on moderation and booking mutations", () => {
+  async function createComment(t: T, userId: AnyId, courseId: AnyId): Promise<AnyId> {
+    return (await t.run(async (ctx) =>
+      ctx.db.insert("comments" as never, {
+        courseId,
+        userId,
+        authorName: "Student",
+        text: "test comment",
+        visible: true,
+        createdAt: Date.now(),
+      } as never),
+    )) as AnyId;
+  }
+
+  async function createReview(t: T, userId: AnyId, courseId: AnyId): Promise<AnyId> {
+    return (await t.run(async (ctx) =>
+      ctx.db.insert("reviews" as never, {
+        courseId,
+        userId,
+        rating: 5,
+        comment: "test review",
+        createdAt: Date.now(),
+      } as never),
+    )) as AnyId;
+  }
+
+  async function createPeerReview(t: T, userId: AnyId, courseId: AnyId): Promise<AnyId> {
+    return (await t.run(async (ctx) =>
+      ctx.db.insert("peerReviews" as never, {
+        authorId: userId,
+        authorName: "Student",
+        courseId,
+        moduleId: 0,
+        title: "test",
+        content: "test",
+        status: "submitted",
+        createdAt: Date.now(),
+      } as never),
+    )) as AnyId;
+  }
+
+  async function createSession(t: T, courseId: AnyId): Promise<AnyId> {
+    return (await t.run(async (ctx) =>
+      ctx.db.insert("sessions" as never, {
+        courseId,
+        startsAt: Date.now() + 86_400_000,
+        durationMinutes: 60,
+        capacity: 10,
+      } as never),
+    )) as AnyId;
+  }
+
+  async function createBooking(
+    t: T,
+    userId: AnyId,
+    courseId: AnyId,
+    sessionId: AnyId,
+  ): Promise<AnyId> {
+    return (await t.run(async (ctx) =>
+      ctx.db.insert("bookings" as never, {
+        userId,
+        courseId,
+        sessionId,
+        amountCents: 0,
+        status: "pending",
+        paymentStatus: "unpaid",
+        createdAt: Date.now(),
+      } as never),
+    )) as AnyId;
+  }
+
+  it("assessments.grade rejects non-admins and signed-out callers", async () => {
+    const t = setup();
+    const member = await createUser(t, { name: "Member", role: "member" });
+    const courseId = await createCourse(t);
+    const reviewId = await createPeerReview(t, member, courseId);
+    const args = { reviewId, grade: 90, status: "graded" as const };
+
+    await expectReject(
+      t.withIdentity({ subject: member }).mutation(api.assessments.grade, args),
+      "Administrator access required",
+    );
+    await expectReject(t.mutation(api.assessments.grade, args), "Not signed in");
+  });
+
+  it("comments.setVisibility rejects non-admins and signed-out callers", async () => {
+    const t = setup();
+    const member = await createUser(t, { name: "Member", role: "member" });
+    const courseId = await createCourse(t);
+    const id = await createComment(t, member, courseId);
+    const args = { id, visible: false };
+
+    await expectReject(
+      t.withIdentity({ subject: member }).mutation(api.comments.setVisibility, args),
+      "Administrator access required",
+    );
+    await expectReject(t.mutation(api.comments.setVisibility, args), "Not signed in");
+  });
+
+  it("comments.remove rejects non-admins and signed-out callers", async () => {
+    const t = setup();
+    const member = await createUser(t, { name: "Member", role: "member" });
+    const courseId = await createCourse(t);
+    const id = await createComment(t, member, courseId);
+
+    await expectReject(
+      t.withIdentity({ subject: member }).mutation(api.comments.remove, { id }),
+      "Administrator access required",
+    );
+    await expectReject(t.mutation(api.comments.remove, { id }), "Not signed in");
+  });
+
+  it("reviews.remove rejects non-admins and signed-out callers", async () => {
+    const t = setup();
+    const member = await createUser(t, { name: "Member", role: "member" });
+    const courseId = await createCourse(t);
+    const id = await createReview(t, member, courseId);
+
+    await expectReject(
+      t.withIdentity({ subject: member }).mutation(api.reviews.remove, { id }),
+      "Administrator access required",
+    );
+    await expectReject(t.mutation(api.reviews.remove, { id }), "Not signed in");
+  });
+
+  it("bookings.createSession rejects non-admins and signed-out callers", async () => {
+    const t = setup();
+    const member = await createUser(t, { name: "Member", role: "member" });
+    const courseId = await createCourse(t);
+    const args = {
+      courseId,
+      startsAt: Date.now() + 86_400_000,
+      durationMinutes: 60,
+      capacity: 10,
+    };
+
+    await expectReject(
+      t.withIdentity({ subject: member }).mutation(api.bookings.createSession, args),
+      "Administrator access required",
+    );
+    await expectReject(t.mutation(api.bookings.createSession, args), "Not signed in");
+  });
+
+  it("bookings.removeSession rejects non-admins and signed-out callers", async () => {
+    const t = setup();
+    const member = await createUser(t, { name: "Member", role: "member" });
+    const courseId = await createCourse(t);
+    const id = await createSession(t, courseId);
+
+    await expectReject(
+      t.withIdentity({ subject: member }).mutation(api.bookings.removeSession, { id }),
+      "Administrator access required",
+    );
+    await expectReject(t.mutation(api.bookings.removeSession, { id }), "Not signed in");
+  });
+
+  it("bookings.markAttended rejects non-admins and signed-out callers", async () => {
+    const t = setup();
+    const member = await createUser(t, { name: "Member", role: "member" });
+    const courseId = await createCourse(t);
+    const sessionId = await createSession(t, courseId);
+    const bookingId = await createBooking(t, member, courseId, sessionId);
+    const args = { bookingId, attended: true };
+
+    await expectReject(
+      t.withIdentity({ subject: member }).mutation(api.bookings.markAttended, args),
+      "Administrator access required",
+    );
+    await expectReject(t.mutation(api.bookings.markAttended, args), "Not signed in");
+  });
+
+  it("bookings.setBookingStatus rejects non-admins and signed-out callers", async () => {
+    const t = setup();
+    const member = await createUser(t, { name: "Member", role: "member" });
+    const courseId = await createCourse(t);
+    const sessionId = await createSession(t, courseId);
+    const bookingId = await createBooking(t, member, courseId, sessionId);
+    const args = { bookingId, status: "confirmed" as const };
+
+    await expectReject(
+      t.withIdentity({ subject: member }).mutation(api.bookings.setBookingStatus, args),
+      "Administrator access required",
+    );
+    await expectReject(t.mutation(api.bookings.setBookingStatus, args), "Not signed in");
   });
 });
 

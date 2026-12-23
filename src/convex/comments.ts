@@ -1,6 +1,7 @@
 import { getAuthUserId } from "@convex-dev/auth/server";
 import { mutation, query } from "./_generated/server";
 import { v } from "convex/values";
+import { requireAdmin } from "./authz";
 
 /** Visible comments for a course, newest first. */
 export const listForCourse = query({
@@ -74,11 +75,12 @@ export const setVisibility = mutation({
     visible: v.boolean(),
   },
   handler: async (ctx, { id, visible }) => {
+    const caller = await requireAdmin(ctx);
     const comment = await ctx.db.get(id);
     if (!comment) {
       throw new Error("Comment not found.");
     }
-    const callerId = await getAuthUserId(ctx);
+    const callerId = caller._id;
     await ctx.db.patch(id, { visible });
     await ctx.db.insert("auditLogs", {
       actorId: callerId ?? undefined,
@@ -95,11 +97,12 @@ export const setVisibility = mutation({
 export const remove = mutation({
   args: { id: v.id("comments") },
   handler: async (ctx, { id }) => {
+    const caller = await requireAdmin(ctx);
     const comment = await ctx.db.get(id);
     if (!comment) {
       throw new Error("Comment not found.");
     }
-    const callerId = await getAuthUserId(ctx);
+    const callerId = caller._id;
     await ctx.db.delete(id);
     await ctx.db.insert("auditLogs", {
       actorId: callerId ?? undefined,

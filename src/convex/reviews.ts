@@ -2,6 +2,7 @@ import { getAuthUserId } from "@convex-dev/auth/server";
 import { mutation, query } from "./_generated/server";
 import { v } from "convex/values";
 import { POINTS, recordActivity } from "./gamification";
+import { requireAdmin } from "./authz";
 
 /** Rating aggregates for every course — one query for the whole catalog. */
 export const summaries = query({
@@ -184,11 +185,12 @@ export const adminList = query({
 export const remove = mutation({
   args: { id: v.id("reviews") },
   handler: async (ctx, { id }) => {
+    const caller = await requireAdmin(ctx);
     const review = await ctx.db.get(id);
     if (!review) {
       throw new Error("Review not found.");
     }
-    const callerId = await getAuthUserId(ctx);
+    const callerId = caller._id;
     await ctx.db.delete(id);
     await ctx.db.insert("auditLogs", {
       actorId: callerId ?? undefined,
