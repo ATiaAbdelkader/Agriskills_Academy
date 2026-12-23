@@ -64,6 +64,53 @@ export const extraCourse86: ExtraCourse = {
             },
           ],
         },
+        {
+          type: "quiz",
+          title: "Staple system check",
+          passPercent: 70,
+          questions: [
+            {
+              question: "Which staples carry crops in hot, dry, shallow-soil zones with 300–600 mm of rainfall?",
+              options: [
+                "Maize and wheat",
+                "Rice and barley",
+                "Sorghum and pearl millet",
+                "Rice and maize",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "Which cereal is a water-lover grown flooded or in rainfed lowland with 1,000–2,500 mm of rainfall?",
+              options: [
+                "Maize",
+                "Rice",
+                "Sorghum",
+                "Pearl millet",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "In the crop-suitability score, what should you do when a crop scores below 18 out of 30?",
+              options: [
+                "Fix the constraint before planting — water access, drainage, or a market you can reach",
+                "Plant anyway and hope for the best",
+                "Double the fertilizer rate",
+                "Add more area to the same crop",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "Cereal-after-legume rotation can cut the nitrogen bill by up to:",
+              options: [
+                "5%",
+                "10%",
+                "Nothing at all",
+                "Half",
+              ],
+              answerIndex: 3,
+            },
+          ],
+        },
       ],
     },
     {
@@ -103,6 +150,53 @@ export const extraCourse86: ExtraCourse = {
             {
               label: "FAO — Crop water needs (how water demand scales with the crop canopy)",
               url: "https://www.fao.org/4/s2022e/s2022e02.htm",
+            },
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Establishment check",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What is the target plant population for maize?",
+              options: [
+                "15,000–20,000 plants/ha",
+                "50,000–65,000 plants/ha",
+                "120,000–150,000 plants/ha",
+                "250,000 plants/ha",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What is the correct planting depth for maize?",
+              options: [
+                "1–2 cm",
+                "12–15 cm",
+                "5–8 cm",
+                "20 cm",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "When should a rainfed staple crop be planted?",
+              options: [
+                "Within two weeks of reliable rainfall onset",
+                "At the end of the rainy season",
+                "After the first dry spell",
+                "Only after flowering",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "Which sowing mistake does the module call the silent killer?",
+              options: [
+                "Sowing too shallow",
+                "Too much rain after sowing",
+                "Birds eating the seed",
+                "Sowing too deep",
+              ],
+              answerIndex: 3,
             },
           ],
         },
@@ -148,6 +242,53 @@ export const extraCourse86: ExtraCourse = {
             },
           ],
         },
+        {
+          type: "quiz",
+          title: "Nutrient check",
+          passPercent: 70,
+          questions: [
+            {
+              question: "A 6 t/ha maize crop removes roughly how much nitrogen per hectare?",
+              options: [
+                "20 kg N",
+                "60 kg N",
+                "120 kg N",
+                "300 kg N",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "How should phosphorus fertilizer be placed?",
+              options: [
+                "Broadcast on top of the soil",
+                "In a band 5 cm beside and below the seed",
+                "Sprayed on the leaves",
+                "Mixed with seed at high rates",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Why is nitrogen split into 3–4 applications?",
+              options: [
+                "To match crop demand and reduce losses",
+                "Because urea cannot be applied at planting",
+                "To avoid using fertilizer",
+                "Because plants only need nitrogen at harvest",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "Below which soil pH do aluminum and manganese toxicity stunt roots?",
+              options: [
+                "pH 7.5",
+                "pH 6.5",
+                "pH 5.8",
+                "pH 5.5",
+              ],
+              answerIndex: 3,
+            },
+          ],
+        },
       ],
     },
     {
@@ -190,6 +331,53 @@ export const extraCourse86: ExtraCourse = {
             },
           ],
         },
+        {
+          type: "quiz",
+          title: "Water timing",
+          passPercent: 70,
+          questions: [
+            {
+              question: "Which water-stress window cuts maize yield the most?",
+              options: [
+                "During land preparation",
+                "Around flowering (silking and tasseling)",
+                "After maturity",
+                "During storage",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "In alternate wetting and drying (AWD) for rice, water is allowed to drop how far below the soil surface?",
+              options: [
+                "1 m",
+                "0 cm",
+                "5 cm",
+                "15 cm",
+              ],
+              answerIndex: 3,
+            },
+            {
+              question: "When should you irrigate, according to the module?",
+              options: [
+                "When available soil water drops below 50%",
+                "Every day regardless of rain",
+                "Only at maturity",
+                "When the leaves turn white",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "An unleveled rice paddy wastes how much irrigation water?",
+              options: [
+                "1–2%",
+                "5%",
+                "20–40%",
+                "80%",
+              ],
+              answerIndex: 2,
+            },
+          ],
+        },
       ],
     },
     {
@@ -229,6 +417,53 @@ export const extraCourse86: ExtraCourse = {
             {
               label: "PlantVillage (Penn State) — Fall Armyworm decision guides",
               url: "https://plantvillage.psu.edu/diseases/fall-armyworm",
+            },
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Scouting check",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What is the critical weed-competition period in maize and rice?",
+              options: [
+                "The first 4–6 weeks",
+                "The last 2 weeks before harvest",
+                "Only during storage",
+                "The whole season equally",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "How do you recognise fall armyworm larvae?",
+              options: [
+                "Red legs and wings",
+                "A smooth green body with no marks",
+                "An inverted-Y mark on the head and ragged windows in whorl leaves",
+                "White cottony eggs on the soil",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "How is striga best controlled?",
+              options: [
+                "Broadcast spraying every week",
+                "Hand-pull before flowering and rotate to legumes or trap crops",
+                "Deep flooding only",
+                "Storage at 14% moisture",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "How often should fields be scouted from emergence to tasseling?",
+              options: [
+                "Once a season",
+                "Every month",
+                "Never after planting",
+                "At least weekly",
+              ],
+              answerIndex: 3,
             },
           ],
         },
@@ -275,6 +510,53 @@ export const extraCourse86: ExtraCourse = {
             {
               label: "FAO — Save and Grow in practice (maize, rice, wheat)",
               url: "https://openknowledge.fao.org/bitstreams/7e995fe6-73f6-4ea9-a0c3-2f29d2393983/download",
+            },
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Storage & market",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What is the target moisture content for storing shelled maize?",
+              options: [
+                "25%",
+                "13.5%",
+                "18%",
+                "8%",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What creates aflatoxin risk?",
+              options: [
+                "Drying grain in hermetic bags",
+                "Harvesting early in the morning",
+                "Molds in warm, humid storage",
+                "Selling at the market",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "Which storage protects maize from weevils for 3–4 months with no pesticide?",
+              options: [
+                "Open baskets",
+                "Woven bags",
+                "Paper sacks in sunlight",
+                "Hermetic bags (PICS) or sealed silos",
+              ],
+              answerIndex: 3,
+            },
+            {
+              question: "What do staple prices usually do after harvest?",
+              options: [
+                "Rise 20–60% over the following 6–9 months",
+                "Drop and stay low for years",
+                "Never change",
+                "Rise only if the grain is wet",
+              ],
+              answerIndex: 0,
             },
           ],
         },

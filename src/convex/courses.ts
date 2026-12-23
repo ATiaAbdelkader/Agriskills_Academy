@@ -245,7 +245,10 @@ type SeedCourse = {
 };
 
 // Bump when seed course content changes so existing deployments upgrade.
-const SEED_CONTENT_VERSION = 20;
+// v21: field-task blocks (practice surfaces embedded in lessons).
+// v22: module quizzes added to Staple Crop Production, Cattle & Dairy Herd
+// Management, and Agrometeorology & Weather Risk.
+const SEED_CONTENT_VERSION = 22;
 
 const seedCatalog: SeedCourse[] = [
   // Extended catalog — newest tracks first in source; canonical ordering is

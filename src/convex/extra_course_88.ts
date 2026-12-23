@@ -63,6 +63,53 @@ export const extraCourse88: ExtraCourse = {
             },
           ],
         },
+        {
+          type: "quiz",
+          title: "Weather vs climate",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What is weather?",
+              options: [
+                "What you can expect over decades",
+                "What happens this week",
+                "Only rainfall",
+                "The same thing as climate",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "How do you calculate growing degree days per day?",
+              options: [
+                "(Tmax + Tmin) / 2 − Tbase",
+                "Tmax × Tmin",
+                "Tmax − 100",
+                "Rainfall in mm divided by 10",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "Maize needs about how many growing degree days to reach silking?",
+              options: [
+                "50–100 GDD",
+                "300–400 GDD",
+                "800–1,100 GDD",
+                "2,000–3,000 GDD",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "Which is NOT one of the three weather variables the module says matter most?",
+              options: [
+                "Temperature",
+                "Rainfall",
+                "Solar radiation",
+                "Milk price",
+              ],
+              answerIndex: 3,
+            },
+          ],
+        },
       ],
     },
     {
@@ -102,6 +149,53 @@ export const extraCourse88: ExtraCourse = {
             {
               label: "WMO — Guide to Agricultural Meteorological Practices (WMO-No. 134)",
               url: "https://mgmtmo.ru/edumat/wmo/134_en.pdf",
+            },
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Reading forecasts",
+          passPercent: 70,
+          questions: [
+            {
+              question: "Which forecast window is reliable enough to plan spraying and irrigation?",
+              options: [
+                "0–3 days",
+                "30 days",
+                "6 months",
+                "10 years",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "How should you treat a 60% chance of rain?",
+              options: [
+                "Ignore it",
+                "Plan around rain, and back it up with a dry plan",
+                "As a guarantee of rain",
+                "As a guarantee of no rain",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What should you do when more than 10 mm of rain is expected in 24–48 hours?",
+              options: [
+                "Spray immediately",
+                "Irrigate at midday",
+                "Delay spray and cover drying grain",
+                "Harvest everything",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "What can the 1–3 month seasonal outlook tell you?",
+              options: [
+                "It is certain",
+                "It is useful only for tomorrow",
+                "It is never published",
+                "It is probabilistic — it shifts the odds, but never guarantees",
+              ],
+              answerIndex: 3,
             },
           ],
         },
@@ -152,6 +246,53 @@ export const extraCourse88: ExtraCourse = {
             },
           ],
         },
+        {
+          type: "quiz",
+          title: "Frost night check",
+          passPercent: 70,
+          questions: [
+            {
+              question: "On which nights does radiation frost usually happen?",
+              options: [
+                "Windy, cloudy nights",
+                "Calm, clear nights",
+                "Hot afternoons",
+                "Rainy days",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "When should you start sprinklers for frost protection?",
+              options: [
+                "At +1°C above the critical temperature, and run them until the ice melts",
+                "At noon the day before",
+                "Only after sunrise",
+                "When the leaves turn brown",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "Why must frost-protection sprinklers run continuously?",
+              options: [
+                "To save water",
+                "To wash the leaves",
+                "Because ice must stay wet; if it dries, temperature crashes",
+                "To keep the pump busy",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "When should you prune or strip damaged growth after a frost?",
+              options: [
+                "Immediately at sunrise",
+                "The same night",
+                "Never",
+                "Wait 3–7 days for the true damage line to show",
+              ],
+              answerIndex: 3,
+            },
+          ],
+        },
       ],
     },
     {
@@ -191,6 +332,53 @@ export const extraCourse88: ExtraCourse = {
             {
               label: "Drought.gov — U.S. Agricultural Commodities in Drought",
               url: "https://www.drought.gov/data-maps-tools/us-crops-and-livestock-drought",
+            },
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Heat & drought check",
+          passPercent: 70,
+          questions: [
+            {
+              question: "Above what temperature does maize pollination fail?",
+              options: [
+                "5°C",
+                "15°C",
+                "About 35°C",
+                "60°C",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "At what soil moisture level does the first step of the drought ladder start?",
+              options: [
+                "Below 50%",
+                "Below 1%",
+                "Below 95%",
+                "Below 80%",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "Every 1% of soil organic matter adds roughly how much water-holding capacity per hectare?",
+              options: [
+                "150 litres",
+                "150,000 litres",
+                "15 litres",
+                "1,500 litres",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What does the module recommend for irrigation in a D2 severe drought?",
+              options: [
+                "Flood every field",
+                "Stop all irrigation",
+                "Irrigate only at noon",
+                "Deficit-irrigate high-value crops at 60–70% of need",
+              ],
+              answerIndex: 3,
             },
           ],
         },
@@ -236,6 +424,53 @@ export const extraCourse88: ExtraCourse = {
             },
           ],
         },
+        {
+          type: "quiz",
+          title: "Storm readiness check",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What should you do with crops that are ready to harvest before a storm?",
+              options: [
+                "Leave them in the field",
+                "Harvest them now",
+                "Water them heavily",
+                "Spray them",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "When should you take photos of storm damage?",
+              options: [
+                "After the cleanup",
+                "Next season",
+                "Before the cleanup",
+                "Never",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "What is index-based insurance?",
+              options: [
+                "Payouts triggered by rainfall or temperature records, with no field inspection",
+                "Insurance only for tractors",
+                "A loan from neighbors",
+                "A government tax",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "After a storm, what should you do before writing off a crop?",
+              options: [
+                "Burn the field",
+                "Replant on day 1",
+                "Spray pesticide",
+                "Wait 3–7 days — many crops resprout",
+              ],
+              answerIndex: 3,
+            },
+          ],
+        },
       ],
     },
     {
@@ -275,6 +510,53 @@ export const extraCourse88: ExtraCourse = {
             {
               label: "WMO — Guide to Agricultural Meteorological Practices (WMO-No. 134)",
               url: "https://mgmtmo.ru/edumat/wmo/134_en.pdf",
+            },
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Resilience check",
+          passPercent: 70,
+          questions: [
+            {
+              question: "What does the module say climate resilience is?",
+              options: [
+                "A single trick",
+                "A portfolio: diversification, soil, water, early varieties, and a financial buffer",
+                "Only insurance",
+                "Only drought-tolerant seed",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "When the seasonal outlook is dry, what should the farm plan do?",
+              options: [
+                "Bet the farm on the forecast",
+                "Ignore the outlook",
+                "Plant more thirsty crops everywhere",
+                "Put more area to drought-tolerant seed",
+              ],
+              answerIndex: 3,
+            },
+            {
+              question: "What is the target climate risk score after mitigations?",
+              options: [
+                "Below 12",
+                "Above 20",
+                "Exactly 25",
+                "Always zero",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "How often should the resilient farm plan be reviewed?",
+              options: [
+                "Never",
+                "Once every 10 years",
+                "Twice a year — before the main planting season and before storm season",
+                "Every day",
+              ],
+              answerIndex: 2,
             },
           ],
         },

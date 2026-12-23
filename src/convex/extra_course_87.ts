@@ -63,6 +63,53 @@ export const extraCourse87: ExtraCourse = {
             },
           ],
         },
+        {
+          type: "quiz",
+          title: "Breeds & goals",
+          passPercent: 70,
+          questions: [
+            {
+              question: "Which breed sets the milk-yield standard at 8,000–12,000 kg per lactation?",
+              options: [
+                "Jersey",
+                "Holstein-Friesian",
+                "Boran",
+                "N'Dama",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "Which breed gives less milk but richer fat and protein, eats less, and handles hot, hard conditions?",
+              options: [
+                "Holstein-Friesian",
+                "Simmental",
+                "Jersey",
+                "Angus",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "What is the target calving interval?",
+              options: [
+                "180–200 days",
+                "240–280 days",
+                "500–600 days",
+                "365–400 days",
+              ],
+              answerIndex: 3,
+            },
+            {
+              question: "What is the target culling rate per year?",
+              options: [
+                "20–30%",
+                "50–60%",
+                "0%",
+                "80%",
+              ],
+              answerIndex: 0,
+            },
+          ],
+        },
       ],
     },
     {
@@ -102,6 +149,53 @@ export const extraCourse87: ExtraCourse = {
             {
               label: "USDA ARS — US Dairy Forage Research Center resources",
               url: "https://www.ars.usda.gov/midwest-area/madison-wi/us-dairy-forage-research-center/resources/general-resources/",
+            },
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Ration check",
+          passPercent: 70,
+          questions: [
+            {
+              question: "Fiber (forage) should never fall below what share of ration dry matter?",
+              options: [
+                "5%",
+                "10%",
+                "About 35%",
+                "90%",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "How much water does a lactating cow drink per day?",
+              options: [
+                "20–30 L",
+                "80–120 L",
+                "200–300 L",
+                "5–10 L",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "What body condition score (1–5 scale) is the target at mid-lactation?",
+              options: [
+                "1.0–1.5",
+                "2.0–2.5",
+                "4.5–5.0",
+                "3.0–3.5",
+              ],
+              answerIndex: 3,
+            },
+            {
+              question: "How long should a feed change take?",
+              options: [
+                "2–3 weeks",
+                "1 day",
+                "2 hours",
+                "Feeds should never change",
+              ],
+              answerIndex: 0,
             },
           ],
         },
@@ -152,6 +246,53 @@ export const extraCourse87: ExtraCourse = {
             },
           ],
         },
+        {
+          type: "quiz",
+          title: "Breeding check",
+          passPercent: 70,
+          questions: [
+            {
+              question: "Cows cycle about every how many days?",
+              options: [
+                "7 days",
+                "21 days",
+                "60 days",
+                "365 days",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "When is the best time to breed after standing heat starts?",
+              options: [
+                "Within 12–18 hours",
+                "3–4 days later",
+                "Immediately at calving",
+                "Never",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "Herds that check for heat twice daily get what detection rate?",
+              options: [
+                "5–10%",
+                "20–30%",
+                "60–80%",
+                "100% every time",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "How long before the due date should a cow be dried off?",
+              options: [
+                "1 day",
+                "7 days",
+                "120 days",
+                "60 days",
+              ],
+              answerIndex: 3,
+            },
+          ],
+        },
       ],
     },
     {
@@ -191,6 +332,53 @@ export const extraCourse87: ExtraCourse = {
             {
               label: "AHDB — Colostrum management for dairy calves",
               url: "https://ahdb.org.uk/knowledge-library/colostrum-management-for-dairy-calves",
+            },
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Calf check",
+          passPercent: 70,
+          questions: [
+            {
+              question: "How much colostrum should a calf get within 2 hours of birth?",
+              options: [
+                "0.5 L",
+                "3–4 L (10–12% of birth weight)",
+                "10 L",
+                "No colostrum is needed",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "A blood IgG level below what value means failed transfer of immunity?",
+              options: [
+                "10 g/L",
+                "50 g/L",
+                "100 g/L",
+                "1 g/L",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "When can a calf be weaned?",
+              options: [
+                "At birth",
+                "At 3 days old",
+                "When starter intake is at least 1 kg/day for 3 days",
+                "After 12 months",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "At what age should heifers calve?",
+              options: [
+                "12 months",
+                "15 months",
+                "36 months",
+                "22–24 months",
+              ],
+              answerIndex: 3,
             },
           ],
         },
@@ -236,6 +424,53 @@ export const extraCourse87: ExtraCourse = {
             },
           ],
         },
+        {
+          type: "quiz",
+          title: "Herd health check",
+          passPercent: 70,
+          questions: [
+            {
+              question: "A bulk-tank somatic cell count under what value signals a clean herd?",
+              options: [
+                "200,000 cells/mL",
+                "1,000 cells/mL",
+                "2,000,000 cells/mL",
+                "500,000 cells/mL",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "How long should new arrivals be quarantined before joining the herd?",
+              options: [
+                "0 days",
+                "3 days",
+                "30 days",
+                "1 year",
+              ],
+              answerIndex: 2,
+            },
+            {
+              question: "What does heat stress above 24–26°C with humidity cause?",
+              options: [
+                "Higher milk yield",
+                "Lower feed intake, lower milk, and collapsed fertility",
+                "Better reproduction",
+                "No effect on cows",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "How much milk does a lame cow lose per lactation?",
+              options: [
+                "0 kg",
+                "10 kg",
+                "50 kg",
+                "300–500 kg",
+              ],
+              answerIndex: 3,
+            },
+          ],
+        },
       ],
     },
     {
@@ -275,6 +510,53 @@ export const extraCourse87: ExtraCourse = {
             {
               label: "Penn State Extension — Dairy Cattle Health and Care",
               url: "https://extension.psu.edu/animals-and-livestock/dairy/health-and-care",
+            },
+          ],
+        },
+        {
+          type: "quiz",
+          title: "Records & margin",
+          passPercent: 70,
+          questions: [
+            {
+              question: "Which set of numbers is the herd KPI dashboard?",
+              options: [
+                "Feed price, diesel price, labor, weather, milk price",
+                "Milk per cow per year, calving interval, somatic cell count, culling rate, cost of production",
+                "Herd size, land area, workers, tractors, loans",
+                "Farmer age, breed, region, month, weather",
+              ],
+              answerIndex: 1,
+            },
+            {
+              question: "How do you calculate the breakeven milk price?",
+              options: [
+                "Milk price minus feed cost",
+                "Total annual cost minus litres sold",
+                "Cost per litre times herd size",
+                "Total annual cost divided by litres sold",
+              ],
+              answerIndex: 3,
+            },
+            {
+              question: "What should you do when a cow's somatic cell count stays above 400,000 for two months?",
+              options: [
+                "Culture, treat, then cull",
+                "Ignore it until next year",
+                "Raise the milk price",
+                "Add more concentrate",
+              ],
+              answerIndex: 0,
+            },
+            {
+              question: "How often should the cull list be written, and on what basis?",
+              options: [
+                "Daily, based on weather",
+                "Never written",
+                "Monthly: chronic mastitis, poor fertility, low production",
+                "Only when the bank asks",
+              ],
+              answerIndex: 2,
             },
           ],
         },
