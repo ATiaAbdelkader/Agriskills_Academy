@@ -21,6 +21,7 @@ export function ConvexClientProvider({ children }: { children: ReactNode }) {
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time mount flag (full auth provider only mounts on client)
     setMounted(true);
   }, []);
 

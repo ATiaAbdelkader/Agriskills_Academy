@@ -1,12 +1,10 @@
 import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
-import { useAuth } from "@/hooks/use-auth";
 import { Trophy, Target, CheckCircle, Gift } from "lucide-react";
 
 export default function Challenges() {
   const { t } = useTranslation();
-  const { user } = useAuth();
   const challenges = useQuery(api.challenges.activeChallenges, {});
   const myProgress = useQuery(api.challenges.myProgress, {});
   const joinChallenge = useMutation(api.challenges.join);
@@ -33,7 +31,9 @@ export default function Challenges() {
         ) : (
           <div className="space-y-4">
             {challenges.map((challenge) => {
-              const prog: any = progressMap.get(challenge._id);
+              const prog = progressMap.get(challenge._id) as
+                | { progress: number; completed?: boolean; claimed?: boolean; _id: string }
+                | undefined;
               const pct = prog ? Math.min(100, (prog.progress / challenge.targetValue) * 100) : 0;
               return (
                 <div key={challenge._id} className="border border-border rounded-lg p-6 bg-card">

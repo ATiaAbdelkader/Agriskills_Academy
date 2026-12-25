@@ -1,3 +1,4 @@
+import type { Id } from "@/convex/_generated/dataModel";
 import { useTranslation } from "@/lib/i18n/provider";
 import { useState } from "react";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
@@ -95,7 +96,7 @@ export default function FieldJournal() {
   const handleUpdate = async () => {
     if (!editingId || !form.title || !form.location || !form.notes) return;
     await updateEntry({
-      entryId: editingId as any,
+      entryId: editingId as Id<"fieldJournal">,
       title: form.title,
       location: form.location,
       date: form.date,
@@ -549,7 +550,7 @@ export default function FieldJournal() {
                     variant="ghost"
                     size="sm"
                     onClick={() =>
-                      deleteEntry({ entryId: entry._id as any })
+                      deleteEntry({ entryId: entry._id })
                     }
                     className="h-7 w-7 p-0 text-destructive hover:text-destructive"
                   >

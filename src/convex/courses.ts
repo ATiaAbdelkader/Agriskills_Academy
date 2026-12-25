@@ -506,7 +506,9 @@ type SeedCourse = {
 // v24: content-based course durations (reading time plus quiz time).
 // v25: corrected the image-based diagnosis quiz answer key.
 // v26: corrected wrong quiz answer keys across seeded courses.
-const SEED_CONTENT_VERSION = 26;
+// v27: corrected the Vf resistance quiz answer key in Plant Disease
+// Identification & Management.
+const SEED_CONTENT_VERSION = 27;
 
 const seedCatalog: SeedCourse[] = [
   // Extended catalog — newest tracks first in source; canonical ordering is

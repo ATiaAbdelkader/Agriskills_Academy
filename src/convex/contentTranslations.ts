@@ -1,5 +1,6 @@
-import { internalMutation, query } from "./_generated/server";
+import { internalMutation, internalQuery, query } from "./_generated/server";
 import { v } from "convex/values";
+import { sanitizeModulesForLearner } from "../lib/course-sanitize";
 
 /**
  * Cached AI course-content translations (gap #1 from PLATFORM_RATING.md).
@@ -11,13 +12,29 @@ import { v } from "convex/values";
 export const getForCourse = query({
   args: { courseId: v.id("courses"), locale: v.string() },
   handler: async (ctx, { courseId, locale }) => {
-    return ctx.db
+    const rows = await ctx.db
       .query("contentTranslations")
       .withIndex("by_course_locale", (q) =>
         q.eq("courseId", courseId).eq("locale", locale),
       )
       .collect();
+    // Cached modules are built from full course data, so strip quiz keys
+    // before returning them to clients just like the course queries do.
+    return rows.map((row) =>
+      row.module
+        ? {
+            ...row,
+            module: sanitizeModulesForLearner([row.module])?.[0] ?? row.module,
+          }
+        : row,
+    );
   },
+});
+
+/** Unsanitized course read for the translation action (keeps real quiz keys). */
+export const getCourseForTranslation = internalQuery({
+  args: { courseId: v.id("courses") },
+  handler: async (ctx, { courseId }) => ctx.db.get(courseId),
 });
 
 /** How much of a course is already translated (cache-coverage badge). */

@@ -1,3 +1,4 @@
+import type { Id } from "@/convex/_generated/dataModel";
 import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
@@ -22,7 +23,7 @@ export default function Buddies() {
 
   const messages = useQuery(
     api.buddies.getMessages,
-    chatGroupId ? { groupId: chatGroupId as any } : "skip"
+    chatGroupId ? { groupId: chatGroupId as Id<"studyGroups"> } : "skip"
   );
 
   const handleRequest = async () => {
@@ -37,7 +38,7 @@ export default function Buddies() {
 
   const handleSend = async () => {
     if (!chatGroupId || !chatMsg) return;
-    await sendMessage({ groupId: chatGroupId as any, message: chatMsg });
+    await sendMessage({ groupId: chatGroupId as Id<"studyGroups">, message: chatMsg });
     setChatMsg("");
   };
 

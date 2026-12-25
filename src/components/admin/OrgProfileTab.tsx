@@ -35,6 +35,7 @@ export function OrgProfileTab() {
   // Hydrate the form once the profile (or its defaults) arrives.
   useEffect(() => {
     if (!org) return;
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- hydrate form fields when profile data arrives
     setName(org.name);
     setDescription(org.description);
     setWebsiteUrl(org.websiteUrl ?? "");

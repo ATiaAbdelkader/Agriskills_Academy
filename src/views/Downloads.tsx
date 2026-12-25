@@ -150,7 +150,6 @@ function DownloadsCatalog() {
 }
 
 function DownloadDetail({ slug }: { slug: string }) {
-  const { t } = useTranslation();
   const download = useQuery(api.downloads.getBySlug, { slug });
   const myPurchases = useQuery(api.downloads.myPurchases);
   const purchase = useMutation(api.downloads.purchase);

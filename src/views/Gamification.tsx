@@ -118,7 +118,7 @@ export default function Gamification() {
           </div>
           <div className="divide-y divide-border">
             {leaderboard && leaderboard.rows && leaderboard.rows.length > 0 ? (
-              leaderboard.rows.slice(0, 15).map((entry: any, i: number) => (
+              leaderboard.rows.slice(0, 15).map((entry, i) => (
                 <div
                   key={i}
                   className={`px-4 py-3 flex items-center gap-3 ${entry.userId === user?._id ? "bg-agri-green/5" : ""}`}

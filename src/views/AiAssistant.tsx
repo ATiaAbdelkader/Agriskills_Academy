@@ -1,6 +1,5 @@
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
-import { useAuth } from "@/hooks/use-auth";
 import { useState, useRef, useEffect } from "react";
 import { Bot, Send, User, Lightbulb, History } from "lucide-react";
 
@@ -25,7 +24,6 @@ function getLocalReply(msg: string): string {
 }
 
 export default function AiAssistant() {
-  const { user } = useAuth();
   const [messages, setMessages] = useState<Array<{ role: "user" | "assistant"; content: string }>>([]);
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);

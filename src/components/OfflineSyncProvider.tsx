@@ -99,12 +99,14 @@ export function OfflineSyncProvider({ children }: { children: ReactNode }) {
 
   // Count whatever is queued as soon as we mount (client-only).
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time count read from the local queue on mount
     setPendingCount(queuedSubmissionCount());
   }, []);
 
   // Drain a previous session's queue once auth has resolved.
   useEffect(() => {
     if (isLoading || !isAuthenticated) return;
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- drain the offline queue once auth resolves
     void flushNow();
   }, [isAuthenticated, isLoading, flushNow]);
 

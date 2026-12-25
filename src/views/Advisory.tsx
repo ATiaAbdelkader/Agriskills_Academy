@@ -8,6 +8,13 @@ import { toast } from "sonner";
 
 const MONTHS = ["", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
+type CropInfo = {
+  plantMonths?: number[];
+  harvestMonths?: number[];
+  daysToHarvest: number;
+  waterNeeds: string;
+};
+
 export default function Advisory() {
   const { t } = useTranslation();
   const { user } = useAuth();
@@ -139,7 +146,7 @@ export default function Advisory() {
                   </tr>
                 </thead>
                 <tbody>
-                  {Object.entries(cropCalendar).map(([crop, info]: [string, any]) => (
+                  {Object.entries(cropCalendar as Record<string, CropInfo>).map(([crop, info]) => (
                     <tr key={crop} className="border-t border-border/50">
                       <td className="p-2 font-bold capitalize">{crop}</td>
                       <td className="p-2">{info.plantMonths?.map((m) => MONTHS[m]?.slice(0, 3)).join(", ")}</td>

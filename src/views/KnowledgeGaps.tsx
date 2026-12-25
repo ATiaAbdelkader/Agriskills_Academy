@@ -3,7 +3,6 @@ import Link from "next/link";
 import { useMemo } from "react";
 import { useQuery } from "@/lib/convex-react-safe";
 import { api } from "@/convex/_generated/api";
-import { useAuth } from "../hooks/use-auth";
 import {
   AlertTriangle, CheckCircle2, TrendingUp, BookOpen,
   Target, ArrowRight, Lightbulb, BarChart3
@@ -16,7 +15,6 @@ function courseHref(courseSlug: string, lastModule: number) {
 }
 
 export default function KnowledgeGaps() {
-  const { user } = useAuth();
   const myProgress = useQuery(api.progress.myProgress);
   const gamificationStats = useQuery(api.gamification.myStats);
   const courses = useQuery(api.courses.list);

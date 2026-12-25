@@ -1,5 +1,5 @@
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
-import { useMemo } from "react";
+import { useState } from "react";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
 import { Trophy, Users, Clock, Target, Flame, ChevronRight } from "lucide-react";
@@ -14,7 +14,7 @@ export default function CommunityChallenges() {
   const leaderboard = useQuery(api.gamification.leaderboard);
   const joinChallenge = useMutation(api.challenges.join);
   const claimReward = useMutation(api.challenges.claimReward);
-  const now = useMemo(() => Date.now(), [challenges]);
+  const [now] = useState(() => Date.now());
 
   const handleJoin = async (challengeId: string) => {
     if (!userId) return;

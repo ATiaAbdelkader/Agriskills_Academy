@@ -18,6 +18,7 @@ export function PwaInstallBanner() {
     // Check if already dismissed
     try {
       if (localStorage.getItem("agriskills-pwa-dismissed") === "true") {
+        // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time localStorage read on mount
         setDismissed(true);
         return;
       }

@@ -1,3 +1,4 @@
+import type { Id } from "@/convex/_generated/dataModel";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
@@ -12,7 +13,7 @@ export default function PeerTeachingPage() {
   const [selectedCourse, setSelectedCourse] = useState<string | null>(null);
   const answers = useQuery(
     api.peerTeaching.byCourse,
-    selectedCourse ? { courseId: selectedCourse as any } : "skip"
+    selectedCourse ? { courseId: selectedCourse as Id<"courses"> } : "skip"
   );
   const myAnswers = useQuery(
     api.peerTeaching.myAnswers,
@@ -33,7 +34,7 @@ export default function PeerTeachingPage() {
     const name = user?.name ?? "Student";
     await postAnswer({
       authorName: name,
-      courseId: selectedCourse as any,
+      courseId: selectedCourse as Id<"courses">,
       questionText: form.question,
       answerText: form.answer,
     });
@@ -43,7 +44,7 @@ export default function PeerTeachingPage() {
   };
 
   const handleUpvote = async (answerId: string) => {
-    await upvote({ answerId: answerId as any });
+    await upvote({ answerId: answerId as Id<"peerTeachingAnswers"> });
     toast.success("+1 upvote!");
   };
 

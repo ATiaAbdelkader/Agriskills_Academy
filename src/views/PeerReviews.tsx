@@ -1,3 +1,4 @@
+import type { Id } from "@/convex/_generated/dataModel";
 import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
@@ -22,13 +23,13 @@ export default function PeerReviews() {
 
   const handleSubmit = async () => {
     if (!userId || !title || !content) return;
-    await submit({ authorName: "Student", courseId: "any" as any, moduleId: 0, title, content });
+    await submit({ authorName: "Student", courseId: "any" as Id<"courses">, moduleId: 0, title, content });
     setTitle(""); setContent(""); setShowSubmit(false);
   };
 
   const handleGrade = async (reviewId: string) => {
     if (!userId) return;
-    await grade({ reviewId: reviewId as any, reviewerName: "Student", grade: reviewGrade, feedback: reviewText });
+    await grade({ reviewId: reviewId as Id<"peerReviews">, reviewerName: "Student", grade: reviewGrade, feedback: reviewText });
     setActiveReviewId(null); setReviewText(""); setReviewGrade(80);
   };
 

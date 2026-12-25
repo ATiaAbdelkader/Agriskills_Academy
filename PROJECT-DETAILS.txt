@@ -31,7 +31,8 @@ components live in src/views/. API routes live in src/app/api/.
 
 Theme:           Modern Light + Dark agricultural palette
 File:            src/app/globals.css (oklch color format)
-Typography:      Inter (loaded with next/font in src/app/layout.tsx);
+Typography:      Cairo (loaded with next/font in src/app/layout.tsx; covers
+                 Latin + Arabic, used app-wide incl. RTL);
                  monospace is used inside terminal-style components
 Color Palette (light mode):
   - Background:  oklch(0.985 0.002 120) — near-white warm paper
@@ -212,7 +213,7 @@ OTHER:
   ✓ Waitlist management
 
 TESTING:
-  ✓ Vitest suite: 18 test files / 184 tests, `bun run test` (vitest run)
+  ✓ Vitest suite: 22 test files / 210 tests, `bun run test` (vitest run)
   ✓ CI (GitHub Actions, .github/workflows/ci.yml): Bun pinned to 1.3.14;
     `test` job runs bun install --frozen-lockfile + `bun tsc -b --noEmit` +
     `bun run test`; `build` job runs bun install --frozen-lockfile +
@@ -360,7 +361,7 @@ src/convex/scheduled.ts        # Crons: content re-seed every 12h + reminders
       .glow-green, .glow-pulse, .shimmer, RTL helpers
 
   src/app/layout.tsx
-    - Inter font, theme provider (next-themes), metadata
+    - Cairo font, theme provider (next-themes), metadata
 
   src/views/Landing.tsx
     - Leaf icon brand mark

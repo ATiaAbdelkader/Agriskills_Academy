@@ -19,8 +19,8 @@ export function useAuth() {
     signIn = actions.signIn;
     signOut = actions.signOut;
   } else {
-    signIn = () => Promise.resolve({ signingIn: true } as any);
-    signOut = () => Promise.resolve({ signingIn: false } as any);
+    signIn = (() => Promise.resolve({ signingIn: true })) as unknown as ReturnType<typeof useAuthActions>["signIn"];
+    signOut = (() => Promise.resolve({ signingIn: false })) as unknown as ReturnType<typeof useAuthActions>["signOut"];
   }
 
   const isLoading = isAuthLoading || user === undefined;

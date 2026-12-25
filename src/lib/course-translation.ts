@@ -306,6 +306,142 @@ export function mergeModule(
   return { doc: { title, objectives, content }, fallbacks };
 }
 
+/**
+ * Overlay a cached translated module onto the current English source module
+ * for display. Source structure always wins: block types, counts, URLs,
+ * passPercent, open flags, modelAnswer and every quiz answerIndex are copied
+ * from `source`. Translated text is used only when the translated block has
+ * the same shape. This keeps readers safe from stale cached translations
+ * after seed edits and from translations built from sanitized courses.
+ */
+export function applyModuleTranslation(
+  source: CourseModule,
+  translated: CourseModule | undefined,
+): CourseModule {
+  if (!translated) return source;
+  const text = (value: string | undefined, fallback: string): string =>
+    isNonEmptyString(value) ? value.trim() : fallback;
+
+  const objectives =
+    source.objectives &&
+    translated.objectives &&
+    translated.objectives.length === source.objectives.length
+      ? source.objectives.map((objective, i) =>
+          text(translated.objectives?.[i], objective),
+        )
+      : source.objectives;
+
+  const content: ContentBlock[] = source.content.map(
+    (block, bi): ContentBlock => {
+      const tr = translated.content[bi];
+      if (!tr || tr.type !== block.type) return block;
+      switch (block.type) {
+        case "resources": {
+          if (tr.type !== "resources" || tr.items.length !== block.items.length) {
+            return block;
+          }
+          return {
+            type: "resources",
+            title:
+              block.title === undefined
+                ? undefined
+                : text(tr.title, block.title),
+            items: block.items.map((item, i) => ({
+              ...item,
+              label: text(tr.items[i]?.label, item.label),
+            })),
+          };
+        }
+        case "video": {
+          if (tr.type !== "video") return block;
+          return {
+            type: "video",
+            url: block.url,
+            caption:
+              block.caption === undefined
+                ? undefined
+                : text(tr.caption, block.caption),
+          };
+        }
+        case "quiz": {
+          if (
+            tr.type !== "quiz" ||
+            tr.questions.length !== block.questions.length
+          ) {
+            return block;
+          }
+          return {
+            type: "quiz",
+            title: text(tr.title, block.title),
+            instructions:
+              block.instructions === undefined
+                ? undefined
+                : text(tr.instructions, block.instructions),
+            passPercent: block.passPercent,
+            questions: block.questions.map((question, qi) => {
+              const tq = tr.questions[qi];
+              if (!tq) return question;
+              return {
+                ...question,
+                question: text(tq.question, question.question),
+                options:
+                  tq.options.length === question.options.length
+                    ? question.options.map((option, oi) =>
+                        text(tq.options[oi], option),
+                      )
+                    : question.options,
+              };
+            }),
+          };
+        }
+        case "list": {
+          if (tr.type !== "list" || tr.items.length !== block.items.length) {
+            return block;
+          }
+          return {
+            type: "list",
+            items: block.items.map((item, i) => text(tr.items[i], item)),
+          };
+        }
+        case "note": {
+          if (tr.type !== "note") return block;
+          return {
+            type: "note",
+            tone: block.tone,
+            text: text(tr.text, block.text),
+          };
+        }
+        case "code": {
+          if (tr.type !== "code") return block;
+          return {
+            type: "code",
+            prompt: block.prompt,
+            text: text(tr.text, block.text),
+          };
+        }
+        case "heading": {
+          if (tr.type !== "heading") return block;
+          return { type: "heading", text: text(tr.text, block.text) };
+        }
+        case "paragraph": {
+          if (tr.type !== "paragraph") return block;
+          return { type: "paragraph", text: text(tr.text, block.text) };
+        }
+        default: {
+          return block;
+        }
+      }
+    },
+  );
+
+  return {
+    ...source,
+    title: text(translated.title, source.title),
+    objectives,
+    content,
+  };
+}
+
 /** Number of translatable lines in a module (used to size AI requests). */
 export function moduleLineCount(module: CourseModule): number {
   return flattenModule(module).lines.length;

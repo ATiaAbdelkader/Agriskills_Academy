@@ -1,12 +1,11 @@
 import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
-import { useAuth } from "@/hooks/use-auth";
 import { Star, Users } from "lucide-react";
 
 export default function Mentorship() {
   const { t } = useTranslation();
-  const { user } = useAuth(); const userId = user?._id;
+ 
   const mentors = useQuery(api.mentorships.listMentors, {});
   const myData = useQuery(api.mentorships.myMentorships, {});
   const requestMentorship = useMutation(api.mentorships.requestMentorship);

@@ -65,6 +65,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { ContentBlock } from "@/convex/schema";
 import { toast } from "sonner";
 import { getCourseImage, handleCourseImageError } from "@/lib/course-images";
+import { applyModuleTranslation } from "@/lib/course-translation";
 
 function WindowDots() {
   return (
@@ -878,7 +879,11 @@ export default function Course() {
   const params = useParams<{ slug: string }>();
   const slug = params?.slug;
   const navigate = useRouter();
-  const searchParams = useSearchParams() ?? new URLSearchParams();
+  const rawSearchParams = useSearchParams();
+  const searchParams = useMemo(
+    () => rawSearchParams ?? new URLSearchParams(),
+    [rawSearchParams],
+  );
   const { isAuthenticated } = useAuth();
   const { dir } = useI18n();
   const contentLocale = locale === "en" ? null : locale; // null = read in English
@@ -1159,14 +1164,9 @@ export default function Course() {
     if (!contentLocale || showOriginal) return m;
     const translated = moduleTranslation(mi);
     if (!translated) return m;
-    return {
-      ...m,
-      title: translated.title || m.title,
-      objectives: translated.objectives ?? m.objectives,
-      content: translated.content.length === m.content.length
-        ? translated.content
-        : m.content,
-    } as typeof m;
+    // Always keep structure and quiz answer keys from the live English
+    // source; cached translations may predate seed answer-key fixes.
+    return applyModuleTranslation(m, translated) as typeof m;
   });
   // Flatten quiz blocks in reading order; each module's quiz ordinal is its
   // index among all quiz blocks (the backend grades against this ordering).

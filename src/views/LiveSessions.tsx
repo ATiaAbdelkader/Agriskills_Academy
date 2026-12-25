@@ -1,16 +1,15 @@
 "use client";
 import { useTranslation } from "@/lib/i18n/provider";
-import { useQuery, useMutation } from "@/lib/convex-react-safe";
+import { useQuery } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { Calendar, Clock, Users, Video, ExternalLink } from "lucide-react";
 
 export default function LiveSessions() {
   const { t } = useTranslation();
   const sessions = useQuery(api.liveSessions.list, {});
-  const rsvp = useMutation(api.liveSessions.rsvp);
   const [filter, setFilter] = useState<"all" | "upcoming" | "past">("all");
-  const now = useMemo(() => Date.now(), [sessions, filter]);
+  const [now] = useState(() => Date.now());
 
   const filtered = sessions?.filter((s) => {
     if (filter === "upcoming") return s.startsAt > now;

@@ -1,4 +1,5 @@
-import { query, mutation } from "./_generated/server";
+import { mutation, query, type MutationCtx, type QueryCtx } from "./_generated/server";
+import type { Doc } from "./_generated/dataModel";
 import { v } from "convex/values";
 import { getAuthUserId } from "@convex-dev/auth/server";
 
@@ -61,14 +62,14 @@ export const myRsvps = query({
   },
 });
 
-async function requireAdmin(ctx): Promise<any> {
+async function requireAdmin(ctx: MutationCtx | QueryCtx): Promise<Doc<"users">> {
   const callerId = await getAuthUserId(ctx);
   if (!callerId) throw new Error("Not signed in.");
   const caller = await ctx.db.get(callerId);
   if (caller?.role !== "admin") {
     throw new Error("Administrator access required.");
   }
-  return caller;
+  return caller as Doc<"users">;
 }
 
 export const create = mutation({
@@ -85,7 +86,7 @@ export const create = mutation({
   },
   handler: async (ctx, args) => {
     const caller = await requireAdmin(ctx);
-    const instructorId = caller._id as any;
+    const instructorId = caller._id;
     const instructorName = caller?.name?.trim() || args.instructorName || "Instructor";
 
     const sessionId = await ctx.db.insert("liveSessions", {

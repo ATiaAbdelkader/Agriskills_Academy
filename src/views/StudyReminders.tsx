@@ -1,26 +1,21 @@
 "use client";
 import Link from "next/link";
+import { useState } from "react";
 import { useQuery } from "@/lib/convex-react-safe";
-import { useMemo } from "react";
 import { api } from "../convex/_generated/api";
-import { useAuth } from "@/hooks/use-auth";
 import { Bell, Clock, CheckCircle, AlertCircle, BookOpen } from "lucide-react";
 
 export default function StudyReminders() {
-  const { user } = useAuth();
-  const userId = user?._id;
-
   const reviewCards = useQuery(api.flashcards.dueCards);
   const studyPlans = useQuery(api.studyplan.myPlans);
   const progress = useQuery(api.progress.myProgress);
 
-  const now = useMemo(() => Date.now(), [reviewCards]);
+  const [now] = useState(() => Date.now());
   const overdueCards = reviewCards?.filter((c) => c.due < now) || [];
   const dueSoon = reviewCards?.filter((c) => c.due >= now && c.due < now + 7 * 24 * 60 * 60 * 1000) || [];
   const upcomingCards = reviewCards?.filter((c) => c.due >= now + 7 * 24 * 60 * 60 * 1000) || [];
 
   const activePlans = studyPlans?.filter((p) => !p.completed) || [];
-  const completedPlans = studyPlans?.filter((p) => p.completed) || [];
 
   const activeCourseProgress = progress?.filter((p) => p.status === "started") || [];
 

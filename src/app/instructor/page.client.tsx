@@ -394,7 +394,6 @@ function MyCourses({ courses }: { courses: Workspace["courses"] }) {
 
 function InstructorConsole() {
   const { user } = useAuth();
-  const role = user?.role;
   const workspace = useQuery(api.instructors.workspace);
   const application = useQuery(api.instructors.myApplication);
 

@@ -1,5 +1,5 @@
 import { useQuery } from "@/lib/convex-react-safe";
-import { useMemo } from "react";
+import { useState } from "react";
 import { api } from "../convex/_generated/api";
 import { useAuth } from "@/hooks/use-auth";
 import { Award, TrendingUp, Target, BookOpen, Zap } from "lucide-react";
@@ -22,7 +22,7 @@ export default function SkillsTranscript() {
   const avgScore = myAttempts?.summary?.overallAvgScore ?? 0;
 
   // Learning velocity
-  const now = useMemo(() => Date.now(), [matrix]);
+  const [now] = useState(() => Date.now());
   const firstAttempt = matrix && matrix.length > 0
     ? Math.min(...matrix.map((m) => m.lastPracticedAt))
     : now;

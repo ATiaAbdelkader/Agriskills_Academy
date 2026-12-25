@@ -12,7 +12,6 @@ export default function Competencies() {
   const matrix = useQuery(api.competencies.myMatrix, {});
   const allComps = useQuery(api.competencies.allCompetencies, {});
   const seedComps = useMutation(api.competencies.seedCompetencies);
-  const checkCreds = useMutation(api.microCredentials.checkAndAward);
 
   // Seed once, only when the competency catalog is genuinely empty (the
   // scheduled seeder owns this long-term; this covers pre-cron deployments).
@@ -55,12 +54,14 @@ export default function Competencies() {
           ))}
         </div>
 
-        {allComps && Object.entries(allComps as any).map(([category, comps]: [string, any]) => (
+        {allComps && Object.entries(allComps as Record<string, Array<{ _id: string; name: string; description?: string }>>).map(([category, comps]) => (
           <div key={category} className="mb-6">
             <h2 className="text-sm font-semibold text-muted-foreground uppercase tracking-wider mb-3">{category}</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               {comps.map((comp) => {
-                const userComp: any = compMap.get(comp._id);
+                const userComp = compMap.get(comp._id) as
+                  | { level: number; score: number }
+                  | undefined;
                 const level = userComp?.level ?? 0;
                 const score = userComp?.score ?? 0;
                 return (

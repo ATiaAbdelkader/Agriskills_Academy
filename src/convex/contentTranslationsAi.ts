@@ -192,7 +192,12 @@ export const translateModule = action({
     if (!identity) {
       return { ok: false as const, error: "Sign in to translate a module." };
     }
-    const course = await ctx.runQuery(api.courses.getById, { courseId });
+    // Read the raw course, not the learner query: learner payloads carry a
+    // -1 answerIndex sentinel, which must not leak into cached translations.
+    const course = await ctx.runQuery(
+      internal.contentTranslations.getCourseForTranslation,
+      { courseId },
+    );
     if (!course) {
       return { ok: false as const, error: "Course not found." };
     }

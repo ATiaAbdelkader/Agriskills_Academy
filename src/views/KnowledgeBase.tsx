@@ -38,7 +38,7 @@ function itemsFromCourse(course): ContentItem[] {
     course.modules && course.modules.length > 0
       ? course.modules
       : [{ title: "Course content", content: course.content ?? [] }];
-  modules.forEach((mod: any, mi: number) => {
+  modules.forEach((mod, mi) => {
     for (const block of mod.content ?? []) {
       if (block.type === "paragraph" && block.text) {
         items.push({
@@ -268,11 +268,11 @@ export default function KnowledgeBase() {
   const stats = useMemo(() => {
     const courseCount = listedCourses.length;
     const moduleCount = listedCourses.reduce(
-      (sum: number, c: any) => sum + (c.moduleCount ?? 0),
+      (sum, c) => sum + (c.moduleCount ?? 0),
       0,
     );
     const paragraphCount = listedCourses.reduce(
-      (sum: number, c: any) => sum + (c.paragraphCount ?? 0),
+      (sum, c) => sum + (c.paragraphCount ?? 0),
       0,
     );
     return { courseCount, moduleCount, paragraphCount };

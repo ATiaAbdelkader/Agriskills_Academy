@@ -64,13 +64,11 @@ function fsrsNext(state: {
     newStability = stability * (1 + FSRS.w[0] * (4 - grade + 1));
   } else {
     // Subsequent reviews
-    const successFactor = FSRS.w[1] * (11 - difficulty);
     newStability = stability * (1 + Math.exp(FSRS.w[2]) * (11 - difficulty) * Math.pow(stability, -FSRS.w[3]) * (Math.exp(FSRS.w[4] * (1 - grade)) - 1));
     newStability = Math.max(stability, newStability);
   }
 
   // Calculate interval based on stability and retention
-  const retrievability = Math.exp(-Math.log(FSRS.requestRetention) / newStability);
   let scheduledDays = Math.round(newStability * (Math.exp(FSRS.w[5] * (grade - 3)) - 1) * FSRS.w[6]);
   scheduledDays = Math.max(1, Math.min(scheduledDays, FSRS.maximumInterval));
 

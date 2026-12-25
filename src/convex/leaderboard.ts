@@ -1,3 +1,4 @@
+import type { Id } from "./_generated/dataModel";
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
 
@@ -28,7 +29,7 @@ export const myRank = query({
   handler: async (ctx) => {
     const user = await ctx.auth.getUserIdentity();
     if (!user) return null;
-    const userId = user.subject as any;
+    const userId = user.subject as Id<"users">;
     const entry = await ctx.db
       .query("leaderboard")
       .filter((q) => q.eq(q.field("userId"), userId))
@@ -67,7 +68,7 @@ export const upsert = mutation({
   handler: async (ctx, args) => {
     const user = await ctx.auth.getUserIdentity();
     if (!user) throw new Error("Must be signed in");
-    const userId = user.subject as any;
+    const userId = user.subject as Id<"users">;
     const existing = await ctx.db
       .query("leaderboard")
       .filter((q) => q.eq(q.field("userId"), userId))

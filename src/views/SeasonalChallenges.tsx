@@ -1,3 +1,4 @@
+import type { Id } from "@/convex/_generated/dataModel";
 import { useState, useMemo } from "react";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "@/convex/_generated/api";
@@ -22,7 +23,7 @@ export default function SeasonalChallenges() {
   const submitMutation = useMutation(api.seasonalChallenges.submit);
   const [selectedSeason, setSelectedSeason] = useState<string | null>(null);
   const [expandedChallenge, setExpandedChallenge] = useState<string | null>(null);
-  const [answers, setAnswers] = useState<Record<string, string>>({});
+  const [answers] = useState<Record<string, string>>({});
   const [submitted, setSubmitted] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
 
@@ -64,7 +65,7 @@ export default function SeasonalChallenges() {
         .map(([k, v]) => ({ questionIndex: parseInt(k.replace("text_", "")), textAnswer: v }));
 
       await submitMutation({
-        challengeId: challengeId as any,
+        challengeId: challengeId as Id<"weeklyChallenges">,
         answers: [...mcAnswers, ...textAnswers],
       });
       setSubmitted(challengeId);

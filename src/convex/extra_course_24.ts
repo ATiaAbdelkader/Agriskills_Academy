@@ -683,14 +683,14 @@ export const extraCourse24: ExtraCourse = {
               answerIndex: 1,
             },
             {
-              question: "A farmer plants a tomato variety with the Vf resistance gene. Which disease will it protect against?",
+              question: "A farmer plants an apple variety with the Vf resistance gene. Which disease will it protect against?",
               options: [
                 "Late blight in potatoes",
                 "Apple scab",
                 "Tobacco mosaic virus",
                 "Bacterial speck",
               ],
-              answerIndex: 2,
+              answerIndex: 1,
             },
           ],
         },

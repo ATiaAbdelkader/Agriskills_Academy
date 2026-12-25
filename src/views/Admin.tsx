@@ -53,7 +53,7 @@ import {
   Trash2,
   UserRound,
 } from "lucide-react";
-import { Fragment, useEffect, useMemo, useRef, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import { toast } from "sonner";
 
 type CourseDoc = Doc<"courses">;
@@ -690,7 +690,7 @@ function RosterTab({
     }
   };
 
-  const now = useMemo(() => Date.now(), [rosters]);
+  const [now] = useState(() => Date.now());
   const sorted = [...(rosters ?? [])].sort((a, b) => b.startsAt - a.startsAt);
   const upcoming = sorted.filter((r) => r.startsAt >= now);
   const past = sorted.filter((r) => r.startsAt < now);
@@ -799,7 +799,7 @@ function RosterRow({
   onOpenStudent: (userId: Id<"users">) => void;
 }) {
   const attendedCount = roster.roster.filter((b) => b.attendedAt).length;
-  const now = useMemo(() => Date.now(), [roster]);
+  const [now] = useState(() => Date.now());
   const past = roster.startsAt < now;
   return (
     <div className="border-b border-border last:border-b-0">

@@ -1,3 +1,4 @@
+import type { Id } from "./_generated/dataModel";
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
 import { getAuthUserId } from "@convex-dev/auth/server";
@@ -6,7 +7,6 @@ import { getAuthUserId } from "@convex-dev/auth/server";
 export const listActive = query({
   args: {},
   handler: async (ctx) => {
-    const now = Date.now();
     const challenges = await ctx.db.query("weeklyChallenges").collect();
     return challenges.filter((c) => c.active).sort((a, b) => a.startDate - b.startDate);
   },
@@ -18,7 +18,7 @@ export const myAttempts = query({
   handler: async (ctx) => {
     const identity = await ctx.auth.getUserIdentity();
     if (!identity) return [];
-    const userId = identity.subject as any;
+    const userId = identity.subject as Id<"users">;
     const participations = await ctx.db
       .query("challengeParticipations")
       .filter((q) => q.eq(q.field("userId"), userId))
@@ -42,7 +42,7 @@ export const submit = mutation({
   handler: async (ctx, args) => {
     const identity = await ctx.auth.getUserIdentity();
     if (!identity) throw new Error("Not authenticated");
-    const userId = identity.subject as any;
+    const userId = identity.subject as Id<"users">;
 
     const challenge = await ctx.db.get(args.challengeId);
     if (!challenge) throw new Error("Challenge not found");

@@ -1,4 +1,5 @@
-import { query, mutation } from "./_generated/server";
+import { mutation, query, type MutationCtx, type QueryCtx } from "./_generated/server";
+import type { Id } from "./_generated/dataModel";
 import { v } from "convex/values";
 import { getAuthUserId } from "@convex-dev/auth/server";
 
@@ -15,7 +16,7 @@ export const list = query({
   },
 });
 
-async function isMember(ctx: any, groupId: any, userId: any): Promise<boolean> {
+async function isMember(ctx: MutationCtx | QueryCtx, groupId: Id<"studyGroups">, userId: Id<"users">): Promise<boolean> {
   const membership = await ctx.db
     .query("studyGroupMembers")
     .withIndex("by_group", (q) => q.eq("groupId", groupId))

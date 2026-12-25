@@ -3,7 +3,6 @@ import { useTranslation } from "@/lib/i18n/provider";
 import { useState, useMemo } from "react";
 import { AppHeader } from "@/components/AppHeader";
 import { Button } from "@/components/ui/button";
-import { useAuth } from "@/hooks/use-auth";
 import {
   MessageSquare,
   ThumbsUp,
@@ -194,7 +193,6 @@ const SAMPLE_POSTS: ForumPost[] = [
 /* ── Component ──────────────────────────────────────────────── */
 export default function CommunityForum() {
   const { t } = useTranslation();
-  const { user } = useAuth();
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState("");
   const [sortBy, setSortBy] = useState<"recent" | "popular" | "solved">("recent");

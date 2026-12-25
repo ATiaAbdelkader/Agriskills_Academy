@@ -1,3 +1,4 @@
+import type { Id } from "@/convex/_generated/dataModel";
 import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
@@ -23,7 +24,7 @@ export default function Store() {
     if (!userId) return;
     setPurchasing(itemId);
     try {
-      await purchaseMutation({ itemId: itemId as any });
+      await purchaseMutation({ itemId: itemId as Id<"storeItems"> });
     } catch (e) {
       alert(e instanceof Error ? e.message : String(e));
     }

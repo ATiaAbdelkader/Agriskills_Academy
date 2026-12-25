@@ -85,12 +85,14 @@ export default function CaseStudies() {
           </div>
         ) : (
           <div className="space-y-6">
-            {(categories as any[]).map((cat) => (
+            {(categories as string[]).map((cat) => (
               <div key={cat}>
                 <h2 className="text-sm font-semibold text-muted-foreground uppercase tracking-wider mb-3">{cat}</h2>
                 <div className="space-y-3">
                   {studies?.filter((s) => s.category === cat).map((cs) => {
-                    const attempt = attemptMap.get(cs._id);
+                    const attempt = attemptMap.get(cs._id) as
+  | { passed: boolean; score: number }
+  | undefined;
                     return (
                       <button key={cs._id} onClick={() => setSelected(cs._id)} className="w-full text-left border border-border bg-card p-4 hover:bg-accent/30 transition-colors">
                         <div className="flex items-start justify-between">
@@ -108,8 +110,8 @@ export default function CaseStudies() {
                             </div>
                           </div>
                           {attempt ? (
-                            <span className={`text-[10px] font-mono px-2 py-0.5 ${(attempt as any).passed ? "bg-term-green/10 text-term-green" : "bg-term-amber/10 text-term-amber"}`}>
-                              {(attempt as any).passed ? "PASSED" : `${(attempt as any).score}%`}
+                            <span className={`text-[10px] font-mono px-2 py-0.5 ${attempt.passed ? "bg-term-green/10 text-term-green" : "bg-term-amber/10 text-term-amber"}`}>
+                              {attempt.passed ? "PASSED" : `${attempt.score}%`}
                             </span>
                           ) : (
                             <ChevronRight className="w-4 h-4 text-muted-foreground" />

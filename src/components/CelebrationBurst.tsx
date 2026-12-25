@@ -25,21 +25,27 @@ export function CelebrationBurst({
   pieces?: number;
 }) {
   const reduceMotion = useReducedMotion();
+  // Deterministic pseudo-random per particle index (pure for render; varies
+  // across particles without calling Math.random() during render).
+  const rand = (seed: number) => {
+    const x = Math.sin(seed * 127.1 + 311.7) * 43758.5453;
+    return x - Math.floor(x);
+  };
   const particles = useMemo(
     () =>
       Array.from({ length: pieces }, (_, i) => {
-        const angle = (Math.PI * 2 * i) / pieces + Math.random() * 0.5;
+        const angle = (Math.PI * 2 * i) / pieces + rand(i * 4 + 1) * 0.5;
         return {
           id: i,
-          x: Math.cos(angle) * (50 + Math.random() * 90),
-          y: Math.sin(angle) * (40 + Math.random() * 70) + 30,
-          rotate: Math.random() * 360,
+          x: Math.cos(angle) * (50 + rand(i * 4 + 2) * 90),
+          y: Math.sin(angle) * (40 + rand(i * 4 + 3) * 70) + 30,
+          rotate: rand(i * 4 + 4) * 360,
           color: COLORS[i % COLORS.length],
-          delay: Math.random() * 0.08,
-          size: 4 + Math.random() * 5,
+          delay: rand(i * 13 + 7) * 0.08,
+          size: 4 + rand(i * 7 + 3) * 5,
         };
       }),
-    [pieces, show],
+    [pieces],
   );
 
   if (reduceMotion) return null;

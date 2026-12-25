@@ -30,7 +30,6 @@ const unitConversions = [
 
 function PhCalculator() {
   const [ph, setPh] = useState(7);
-  const [soilType, setSoilType] = useState("loam");
   const getRecommendation = () => {
     if (ph < 5.5) return { status: "Very Acidic", action: "Apply agricultural lime (2-4 tons/acre). Test annually.", color: "text-red-500" };
     if (ph < 6.0) return { status: "Acidic", action: "Apply lime (1-2 tons/acre). Good for blueberries, potatoes.", color: "text-orange-500" };

@@ -1,3 +1,4 @@
+import type { Doc, Id } from "./_generated/dataModel";
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
 import { getAuthUserId } from "@convex-dev/auth/server";
@@ -37,7 +38,7 @@ export const requestBuddy = mutation({
 
     // Find a waiting buddy group (single member)
     const allGroups = await ctx.db.query("studyGroups").collect();
-    const waitingGroups: any[] = [];
+    const waitingGroups: Doc<"studyGroups">[] = [];
 
     for (const group of allGroups) {
       if (group.memberCount === 1 && group.tags.includes("buddy") && group.creatorId !== userId) {
@@ -102,7 +103,7 @@ export const myBuddies = query({
       .withIndex("by_user", (q) => q.eq("userId", userId))
       .collect();
 
-    const buddyPairs: any[] = [];
+    const buddyPairs: Array<{ _id: Id<"studyGroups">; name: string; description: string; buddyName: string; buddyUserId: Id<"users">; memberCount: number; createdAt: number }> = [];
 
     for (const membership of myMemberships) {
       const group = await ctx.db.get(membership.groupId);

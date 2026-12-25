@@ -7,7 +7,6 @@ import { Sprout, BookOpen, Trophy, TrendingUp, Calendar, Tractor, Stethoscope, M
 
 export default function FarmDashboard() {
   const { user } = useAuth();
-  const userId = user?._id;
 
   const progress = useQuery(api.progress.myProgress);
   const stats = useQuery(api.gamification.myStats);

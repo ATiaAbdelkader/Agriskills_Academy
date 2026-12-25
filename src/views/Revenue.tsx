@@ -5,7 +5,6 @@ import { DollarSign, TrendingUp, Users, BookOpen, BarChart3 } from "lucide-react
 export default function Revenue() {
   const dashboard = useQuery(api.revenue.dashboard, {});
   const monthly = useQuery(api.revenue.monthlyTrend, {});
-  const daily = useQuery(api.revenue.dailyTrend, { days: 30 });
 
   const maxMonthly = Math.max(...(monthly?.map((m) => m.revenue) ?? [1]));
 

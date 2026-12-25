@@ -63,7 +63,7 @@ export default function Dashboard() {
   const insights = useQuery(api.insights.myQuizInsights);
   const nudges = useQuery(api.nudges.myNudges);
   const dueCards = useQuery(api.flashcards.dueCards);
-  const progress = progressQuery ?? [];
+  const progress = useMemo(() => progressQuery ?? [], [progressQuery]);
   const courses = useCatalog();
   const resumeEntries = (progress ?? [])
     .filter((p) => p.status !== "completed" && p.lastModuleIndex != null)

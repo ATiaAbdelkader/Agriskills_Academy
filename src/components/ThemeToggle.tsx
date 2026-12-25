@@ -13,6 +13,7 @@ export function ThemeToggle() {
     // Initialize from localStorage or system preference
     const stored = localStorage.getItem("theme");
     if (stored === "dark") {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time persisted-theme read on mount
       setIsDark(true);
       document.documentElement.classList.add("dark");
     } else if (stored === "light") {

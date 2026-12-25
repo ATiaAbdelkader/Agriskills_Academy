@@ -218,7 +218,7 @@ export function AppHeader({ path }: { path?: string }) {
     api.inapp.myNotifications,
     isAuthenticated ? {} : "skip",
   );
-  const unread = (notifications as any)?.unread ?? 0;
+  const unread = notifications?.unread ?? 0;
   const [mobileOpen, setMobileOpen] = useState(false);
   const isAdmin = user?.role === "admin";
   const pathname = usePathname();

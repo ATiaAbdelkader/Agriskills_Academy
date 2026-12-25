@@ -1,3 +1,4 @@
+import type { Id } from "./_generated/dataModel";
 import { query } from "./_generated/server";
 import { v } from "convex/values";
 
@@ -30,9 +31,9 @@ export const dashboard = query({
 
     const topCourseDetails = await Promise.all(
       topCourses.map(async ([courseId, count]) => {
-        const course = await ctx.db.get(courseId as any as any);
+        const course = await ctx.db.get(courseId as Id<"courses">);
         return {
-          title: (course as any)?.title ?? "Unknown",
+          title: course?.title ?? "Unknown",
           enrollments: count,
           revenue: paidBookings
             .filter((b) => (b.courseId as string) === courseId)

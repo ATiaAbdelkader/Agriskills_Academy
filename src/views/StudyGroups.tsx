@@ -1,3 +1,4 @@
+import type { Id } from "@/convex/_generated/dataModel";
 import { useTranslation } from "@/lib/i18n/provider";
 import { useQuery, useMutation } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
@@ -9,9 +10,7 @@ export default function StudyGroups() {
   const { t } = useTranslation();
   const { user } = useAuth(); const userId = user?._id;
   const groups = useQuery(api.studyGroups.list, {});
-  const myGroups = useQuery(api.studyGroups.myGroups, {});
   const createGroup = useMutation(api.studyGroups.create);
-  const joinGroup = useMutation(api.studyGroups.join);
   const sendMessage = useMutation(api.studyGroups.sendMessage);
   const [selectedGroup, setSelectedGroup] = useState<string | null>(null);
   const [messages, setMessages] = useState<string>("");
@@ -21,7 +20,7 @@ export default function StudyGroups() {
 
   const groupMessages = useQuery(
     api.studyGroups.getMessages,
-    selectedGroup ? { groupId: selectedGroup as any } : "skip"
+    selectedGroup ? { groupId: selectedGroup as Id<"studyGroups"> } : "skip"
   );
 
   const handleCreate = async () => {
@@ -39,7 +38,7 @@ export default function StudyGroups() {
 
   const handleSend = async () => {
     if (!userId || !selectedGroup || !messages) return;
-    await sendMessage({ groupId: selectedGroup as any, authorName: "Student", text: messages });
+    await sendMessage({ groupId: selectedGroup as Id<"studyGroups">, authorName: "Student", text: messages });
     setMessages("");
   };
 

@@ -2,7 +2,6 @@
 import { useState, useMemo } from "react";
 import Link from "next/link";
 import { AppHeader } from "@/components/AppHeader";
-import { useAuth } from "@/hooks/use-auth";
 import { getCourseDownloadSlugs } from "@/lib/course-downloads";
 import { useCatalog } from "@/hooks/use-catalog";
 import { useQuery } from "@/lib/convex-react-safe";
@@ -40,7 +39,6 @@ import {
 } from "lucide-react";
 
 export default function CompetenciesPage() {
-  const { user } = useAuth();
   const courses = useCatalog();
   const progress = useQuery(api.progress.myProgress);
   const allDownloads = useQuery(api.downloads.list);

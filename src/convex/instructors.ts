@@ -1,5 +1,5 @@
 import { getAuthUserId } from "@convex-dev/auth/server";
-import { mutation, query } from "./_generated/server";
+import { mutation, query, type MutationCtx, type QueryCtx } from "./_generated/server";
 import { v } from "convex/values";
 import type { Doc } from "./_generated/dataModel";
 import { POINTS, recordActivity } from "./gamification";
@@ -17,18 +17,10 @@ function displayName(user: {
 }
 
 /** The signed-in account, or null. */
-async function callerOf(ctx: { db: any }) {
-  const userId = await getAuthUserId(ctx as any);
+async function callerOf(ctx: MutationCtx | QueryCtx) {
+  const userId = await getAuthUserId(ctx);
   if (!userId) return null;
   return ctx.db.get(userId) as Promise<Doc<"users"> | null>;
-}
-
-/** True when the caller is an admin or a user with the instructor role. */
-async function isStaff(ctx: { db: any }) {
-  const caller = await callerOf(ctx);
-  return caller?.role === "admin" || caller?.role === ROLES.INSTRUCTOR
-    ? (caller as Doc<"users">)
-    : null;
 }
 
 // ---------------------------------------------------------------------------

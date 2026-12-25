@@ -13,7 +13,6 @@ export default function InstructorAnalytics() {
   const quizInsights = useQuery(api.insights.myQuizInsights);
   const leaderboard = useQuery(api.gamification.leaderboard);
 
-  const totalCourses = courses?.length ?? 0;
   const publishedCourses = courses?.filter((c) => c.published).length ?? 0;
   const totalModules = courses?.reduce((sum, c) => sum + c.moduleCount, 0) ?? 0;
 
@@ -90,7 +89,7 @@ export default function InstructorAnalytics() {
               <h2 className="font-bold text-sm uppercase tracking-wider">Quiz Performance Insights</h2>
             </div>
             <div className="divide-y divide-border">
-              {quizInsights.map((insight: any, i: number) => (
+              {quizInsights.map((insight, i) => (
                 <div key={i} className="px-4 py-3 flex items-center gap-3">
                   <CheckCircle2 className="w-4 h-4 text-agri-green shrink-0" />
                   <div className="flex-1 min-w-0">
@@ -115,7 +114,7 @@ export default function InstructorAnalytics() {
           </div>
           <div className="divide-y divide-border">
             {leaderboard && leaderboard.rows && leaderboard.rows.length > 0 ? (
-              leaderboard.rows.slice(0, 10).map((entry: any, i: number) => (
+              leaderboard.rows.slice(0, 10).map((entry, i) => (
                 <div key={i} className="px-4 py-3 flex items-center gap-3">
                   <div className="w-8 h-8 rounded-full bg-agri-green/10 flex items-center justify-center text-sm font-bold text-agri-green">
                     {i + 1}

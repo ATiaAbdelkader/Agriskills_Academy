@@ -3,13 +3,11 @@ import Link from "next/link";
 import { useMemo } from "react";
 import { useQuery } from "@/lib/convex-react-safe";
 import { api } from "@/convex/_generated/api";
-import { useAuth } from "../hooks/use-auth";
 import {
   Trophy, Star, Flame, BookOpen, Award, Target, ExternalLink, Zap
 } from "lucide-react";
 
 export default function ShowcaseWall() {
-  const { user } = useAuth();
   const myProgress = useQuery(api.progress.myProgress);
   const gamStats = useQuery(api.gamification.myStats);
   const myMicroCreds = useQuery(api.microCredentials.myCredentials, {});
@@ -82,7 +80,7 @@ export default function ShowcaseWall() {
               Micro-Credentials ({myMicroCreds.length})
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-              {myMicroCreds.map((cred: any, i: number) => (
+              {myMicroCreds.map((cred, i) => (
                 <div key={i} className="flex items-center gap-3 bg-[var(--color-background)] border border-[var(--color-border)] rounded-lg p-3">
                   <div className="w-10 h-10 rounded-full bg-agri-green/10 flex items-center justify-center text-agri-green font-bold font-mono text-sm">
                     {cred.credential?.icon ?? "C"}

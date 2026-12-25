@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useQuery } from "@/lib/convex-react-safe";
 import { Award, BadgeCheck, FileJson, Loader2, Search, XCircle } from "lucide-react";
-import { useMemo, useState } from "react";
+import { useState } from "react";
 
 export default function Verify() {
   const searchParams = useSearchParams() ?? new URLSearchParams();
@@ -33,10 +33,8 @@ export default function Verify() {
     accreditation: org?.accreditation,
     partnerships: org?.partnerships,
   };
-  const expired = useMemo(
-    () => (result?.valid ? result.expiresAt <= Date.now() : false),
-    [result],
-  );
+  const [now] = useState(() => Date.now());
+  const expired = result?.valid ? result.expiresAt <= now : false;
 
   const handleSubmit = (event: React.FormEvent) => {
     event.preventDefault();

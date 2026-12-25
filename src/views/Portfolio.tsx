@@ -3,12 +3,11 @@ import { useTranslation } from "@/lib/i18n/provider";
 import Link from "next/link";
 import { useQuery } from "@/lib/convex-react-safe";
 import { api } from "../convex/_generated/api";
-import { useAuth } from "@/hooks/use-auth";
 import { Award, BookOpen, Star, Flame } from "lucide-react";
 
 export default function Portfolio() {
   const { t } = useTranslation();
-  const { user } = useAuth(); const userId = user?._id;
+ 
   const stats = useQuery(api.gamification.myStats);
   const progress = useQuery(api.progress.myProgress);
   const courses = useQuery(api.courses.list, {});

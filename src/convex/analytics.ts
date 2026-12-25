@@ -1,23 +1,6 @@
 import { getAuthUserId } from "@convex-dev/auth/server";
 import { query } from "./_generated/server";
-import type { ContentBlock, CourseModule } from "./schema";
 import type { Doc, Id } from "./_generated/dataModel";
-
-/** Helper: extract quiz blocks from a course in reading order. */
-function quizBlocksOf(
-  course: Doc<"courses">,
-): Extract<ContentBlock, { type: "quiz" }>[] {
-  const modules: CourseModule[] =
-    course.modules && course.modules.length > 0
-      ? course.modules
-      : [{ title: "Course content", content: course.content }];
-  return modules
-    .flatMap((m) => m.content)
-    .filter(
-      (block): block is Extract<ContentBlock, { type: "quiz" }> =>
-        block.type === "quiz",
-    );
-}
 
 /**
  * Full analytics payload for the signed-in student's dashboard.

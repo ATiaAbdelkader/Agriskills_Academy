@@ -1,4 +1,5 @@
 "use client";
+import type { Id } from "@/convex/_generated/dataModel";
 import { useTranslation } from "@/lib/i18n/provider";
 import Link from "next/link";
 import { api } from "@/convex/_generated/api";
@@ -60,7 +61,7 @@ export default function Flashcards() {
     if (!currentCard) return;
     setIsReviewing(true);
     try {
-      await reviewCard({ cardId: currentCard._id as any, grade });
+      await reviewCard({ cardId: currentCard._id as Id<"reviewCards">, grade });
       toast.success(
         grade >= 3 ? "Nice! Card scheduled for later." : "Card will appear again soon."
       );
@@ -81,12 +82,12 @@ export default function Flashcards() {
 
   const handleDelete = async (cardId: string) => {
     try {
-      await deleteCard({ cardId: cardId as any });
+      await deleteCard({ cardId: cardId as Id<"reviewCards"> });
       toast.success("Card removed.");
       if (currentIndex >= cards.length - 1 && currentIndex > 0) {
         setCurrentIndex(currentIndex - 1);
       }
-    } catch (err) {
+    } catch {
       toast.error("Failed to delete card.");
     }
   };

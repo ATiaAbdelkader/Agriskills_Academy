@@ -1,3 +1,4 @@
+import type { Doc, Id } from "./_generated/dataModel";
 import { query, mutation } from "./_generated/server";
 import { v } from "convex/values";
 
@@ -7,7 +8,7 @@ export const myEntries = query({
   handler: async (ctx) => {
     const user = await ctx.auth.getUserIdentity();
     if (!user) return [];
-    const userId = user.subject as any;
+    const userId = user.subject as Id<"users">;
     return await ctx.db
       .query("fieldJournal")
       .withIndex("by_user_date", (q) => q.eq("userId", userId))
@@ -48,7 +49,7 @@ export const create = mutation({
   handler: async (ctx, args) => {
     const user = await ctx.auth.getUserIdentity();
     if (!user) throw new Error("Must be signed in");
-    const userId = user.subject as any;
+    const userId = user.subject as Id<"users">;
     if (args.clientRef) {
       const existing = await ctx.db
         .query("fieldJournal")
@@ -88,15 +89,15 @@ export const update = mutation({
     const { entryId, ...updates } = args;
     const entry = await ctx.db.get(entryId);
     if (!entry) throw new Error("Entry not found");
-    if (entry.userId !== (user.subject as any))
+    if (entry.userId !== (user.subject as Id<"users">))
       throw new Error("Not authorized");
     // Filter out undefined values
-    const patch: Record<string, any> = {};
+    const patch: Record<string, unknown> = {};
     for (const [k, v] of Object.entries(updates)) {
       if (v !== undefined) patch[k] = v;
     }
     if (Object.keys(patch).length > 0) {
-      await ctx.db.patch(entryId, patch);
+      await ctx.db.patch(entryId, patch as Partial<Doc<"fieldJournal">>);
     }
     return entryId;
   },
@@ -110,7 +111,7 @@ export const remove = mutation({
     if (!user) throw new Error("Must be signed in");
     const entry = await ctx.db.get(entryId);
     if (!entry) throw new Error("Entry not found");
-    if (entry.userId !== (user.subject as any))
+    if (entry.userId !== (user.subject as Id<"users">))
       throw new Error("Not authorized");
     await ctx.db.delete(entryId);
   },

@@ -37,7 +37,7 @@ interface EvidenceUploadProps {
  * - Text: written reflection on what they learned
  */
 export function EvidenceUpload({
-  courseTitle,
+  courseTitle: _courseTitle,
   competencyTitle,
   onSubmit,
 }: EvidenceUploadProps) {
