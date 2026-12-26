@@ -56,8 +56,8 @@ export const extraCourse19: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=jJmyfiyNv04",
-          caption: "Plant disease detection web app tutorial.",
+          url: "https://www.youtube.com/watch?v=S-nLvEjyApA",
+          caption: "Beekeeping for beginners — what to look for in a healthy colony.",
         },
         {
           type: "note",
@@ -172,8 +172,8 @@ export const extraCourse19: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=LEnjAR6AwOo",
-          caption: "Building pest detection systems with ML.",
+          url: "https://www.youtube.com/watch?v=9d-cHpalNsg",
+          caption: "How to set up your first beehive — components and equipment.",
         },
         {
           type: "note",
@@ -278,8 +278,8 @@ export const extraCourse19: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=skFJkB8n_C0",
-          caption: "Machine learning for pest pattern analysis.",
+          url: "https://www.youtube.com/watch?v=tZ25DNvsLCM",
+          caption: "Installing a package of bees into the hive.",
         },
         {
           type: "note",
@@ -389,8 +389,8 @@ export const extraCourse19: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=6NX7k5H2Ong",
-          caption: "Drone-based pest monitoring in fields.",
+          url: "https://www.youtube.com/watch?v=yvQsI076MHs",
+          caption: "How to prevent swarming — step by step.",
         },
         {
           type: "resources",
@@ -490,8 +490,8 @@ export const extraCourse19: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=NkY2ch1LAac",
-          caption: "YOLOv12 for crop disease detection.",
+          url: "https://www.youtube.com/watch?v=Gojj3WviPbE",
+          caption: "Honey harvesting with a hand-crank extractor.",
         },
         {
           type: "note",
@@ -606,8 +606,8 @@ export const extraCourse19: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=BWYZChKHTkg",
-          caption: "Using AI to identify plant diseases and pests.",
+          url: "https://www.youtube.com/watch?v=QbgJNFXr8Rw",
+          caption: "Pollination services — moving hives to farm crops.",
         },
         {
           type: "resources",

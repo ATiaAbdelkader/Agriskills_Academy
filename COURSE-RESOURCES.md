@@ -464,7 +464,7 @@ Update this file each time new resources are found or integrated.
 | M5 Smart Irrigation & Automation ✅ | — | [UF/IFAS AE442 — Smart Irrigation Controllers](https://ask.ifas.ufl.edu/publication/AE442) + [EPA WaterSense — Soil Moisture Controllers](https://www.epa.gov/watersense/soil-moisture-based-irrigation-controllers) |
 | M6 Pumping, Energy & Performance ✅ | — | [Nebraska CropWatch — Pumping Plant Efficiency](https://cropwatch.unl.edu/your-pumping-plant-doing-all-it-can/) + [K-State MF2360 — Comparing Irrigation Energy Costs](https://bookstore.ksre.ksu.edu/download/comparing-irrigation-energy-costs_MF2360) |
 
-## Course 42 — Black Soldier Fly (✅ 6/6 modules)
+## Course 42 — Black Soldier Fly Farming (✅ 6/6 modules)
 
 | Module | GitHub repo | Website |
 |---|---|---|
@@ -475,7 +475,7 @@ Update this file each time new resources are found or integrated.
 | M5 Harvesting & Processing ✅ | — | [BSF Larvae & Frass review (open access)](https://www.mdpi.com/2077-0472/16/3/309) + [ECHO — BSF Larvae Production](https://www.echocommunity.org/en/resources/86a8212a-a048-41c6-ab31-536c111e75ac) |
 | M6 Business & Marketing ✅ | — | [Munthali 2023 — Economic CBA of BSF](https://ageconsearch.umn.edu/record/338590/?ln=en) + [Wageningen UR — Profitability Potential](https://edepot.wur.nl/549892) |
 
-## Course 43 — Tilapia Farming (✅ 6/6 modules)
+## Course 43 — Tilapia Aquaculture (✅ 6/6 modules)
 
 | Module | GitHub repo | Website |
 |---|---|---|
@@ -486,7 +486,7 @@ Update this file each time new resources are found or integrated.
 | M5 Water Quality & Disease ✅ | — | [Boyd — Farm-Level Issues: Tilapia (PDF)](https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/Farm-Level-Issues-in-Aquaculture-Certification-Tilapia.pdf) + [The Fish Site — Water quality for tilapia](https://thefishsite.com/articles/how-to-maintain-good-water-quality-on-your-tilapia-farm) |
 | M6 Harvesting & Marketing ✅ | — | [FAO — Handling, processing & marketing of tilapia](https://www.fao.org/4/s4863e/s4863e09.htm) + [SEAFDEC — Farming Tilapia manual](https://www.seafdec.org.ph/tilapia/) |
 
-## Course 44 — Aquaponics (✅ 6/6 modules)
+## Course 44 — Aquaponics Systems (✅ 6/6 modules)
 
 | Module | GitHub repo | Website |
 |---|---|---|
@@ -497,7 +497,7 @@ Update this file each time new resources are found or integrated.
 | M5 Troubleshooting ✅ | — | [NMSU CR680 — Troubleshooting](https://pubs.nmsu.edu/_circulars/CR680/) + [pH dynamics in aquaponic systems (open access)](https://www.mdpi.com/2071-1050/15/9/7137) |
 | M6 Commercial & Business ✅ | — | [Oklahoma State — Economics of Aquaponics](https://extension.okstate.edu/fact-sheets/economics-of-aquaponics) + [SARE GS13-125 — Commercial Aquaponic Economics](https://projects.sare.org/sare_project/gs13-125/) |
 
-## Course 45 — Mushroom Cultivation (✅ 6/6 modules)
+## Course 45 — Mushroom Cultivation & Mycology (✅ 6/6 modules)
 
 | Module | GitHub repo | Website |
 |---|---|---|
@@ -508,7 +508,7 @@ Update this file each time new resources are found or integrated.
 | M5 Harvest & Postharvest ✅ | — | [UC Davis Postharvest — Mushroom facts](https://postharvest.ucdavis.edu/produce-facts-sheets/mushroom) + [Fresh Mushroom Preservation (open access)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8465629/) |
 | M6 Business & Marketing ✅ | — | [Cornell — Three Sectors of Specialty Mushroom Industry](https://smallfarms.cornell.edu/resources/specialty-mushroom-cultivation/3-sectors-of-the-specialty-mushroom-industry/) + [NE SARE — Oyster Mushroom Cultivation](https://northeast.sare.org/resources/oyster-mushroom-cultivation/) |
 
-## Course 46 — Vertical Farming (✅ 6/6 modules)
+## Course 46 — Vertical Farming & Controlled Environment Agriculture (✅ 6/6 modules)
 
 | Module | GitHub repo | Website |
 |---|---|---|
@@ -530,7 +530,7 @@ Update this file each time new resources are found or integrated.
 | M5 Holistic Grazing ✅ | — | [Johnson 2022 — AMP grazing & soil food webs](https://pmc.ncbi.nlm.nih.gov/articles/PMC9306548/) + [USDA ARS — AMP rotational grazing foraging](https://www.ars.usda.gov/ARSUserFiles/30123025/Publications/2023/Augustine%20et%20al.%202023%20AEE_AMP%20alters%20foraging%20behavior%20and%20grazing%20distribution.pdf) |
 | M6 Economics & Transition ✅ | — | [Rodale Institute — Farming Systems Trial](https://rodaleinstitute.org/science/farming-systems-trial/) + [Rodale — Regenerative Organic & Soil Carbon Solution](https://rodaleinstitute.org/education/resources/regenerative-agriculture-and-the-soil-carbon-solution/) |
 
-## Course 48 — Agroforestry (✅ 6/6 modules)
+## Course 48 — Silvopasture & Agroforestry (✅ 6/6 modules)
 
 | Module | GitHub repo | Website |
 |---|---|---|
@@ -541,7 +541,7 @@ Update this file each time new resources are found or integrated.
 | M5 Design & Implementation ✅ | — | [USDA NAC — Agroforestry Practices](https://www.fs.usda.gov/nac/practices/) + [USDA NAC — Publications library](https://www.fs.usda.gov/nac/resources/publications/index.php) |
 | M6 Management ✅ | — | [Agroforestry.org — Overstory #190: Silvopasture](https://agroforestry.org/the-overstory/80-overstory-190-silvopasture-an-agroforestry-practice) + [UNL — Silvopastures on Wooded Sites](https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1029&context=agroforestnotes) |
 
-## Course 49 — Agrivoltaics (✅ 6/6 modules)
+## Course 49 — Agrivoltaics (Solar Farming) (✅ 6/6 modules)
 
 | Module | GitHub repo | Website |
 |---|---|---|
@@ -552,7 +552,7 @@ Update this file each time new resources are found or integrated.
 | M5 Policy & Incentives ✅ | — | [USDA RD — REAP grants](https://www.rd.usda.gov/programs-services/energy-programs/rural-energy-america-program-renewable-energy-systems-energy-efficiency-improvement-guaranteed-loans) + [USDA ERS — Common Ground for Ag & Solar](https://www.ers.usda.gov/amber-waves/2024/april/common-ground-for-agriculture-and-solar-energy-federal-funding-supports-research-and-development-in-agrivoltaics) |
 | M6 Future Trends ✅ | — | [IEA PVPS — Dual Land Use](https://iea-pvps.org/key-topics/dual-land-use-agriculture-solar-power-production/) + [Dutta 2026 — Agrivoltaics progress & prospects](https://www.sciencedirect.com/science/article/pii/S2950409026000316) |
 
-## Course 50 — Carbon Farming & Markets (✅ 6/6 modules)
+## Course 50 — Carbon Farming & Climate Markets (✅ 6/6 modules)
 
 | Module | GitHub repo | Website |
 |---|---|---|
@@ -564,7 +564,7 @@ Update this file each time new resources are found or integrated.
 | M6 Future of Carbon Markets ✅ | — | [GAO-25-107128 — Voluntary Carbon Markets](https://www.gao.gov/products/gao-25-107128) + [CRS — Carbon Credit Markets & Commodity Exchange Act](https://www.congress.gov/crs-product/R48095) |
 
 
-## Course 51 — Seaweed Farming (✅ 6/6 modules)
+## Course 51 — Seaweed & Algae Farming (✅ 6/6 modules)
 
 | Module | GitHub repo | Website |
 |---|---|---|
@@ -575,7 +575,7 @@ Update this file each time new resources are found or integrated.
 | M5 Business & Marketing ✅ | — | [Webb 2023 — Seaweed & Food Security](https://www.sciencedirect.com/science/article/pii/S2211912423000160) + [NOAA — Seaweed Economic & Environmental Value](https://www.fisheries.noaa.gov/podcast/seaweed-miracle-macroalgae-major-economic-and-environmental-value) |
 | M6 Environmental Impact ✅ | — | [Pessarrodona 2024 — Carbon Removal by Seaweed](https://www.sciencedirect.com/science/article/pii/S0048969724006624) + [TNC — Seaweed as Climate Solution](https://www.nature.org/en-us/what-we-do/our-insights/perspectives/blue-carbon-seaweed-nature-based-climate-solution/) |
 
-## Course 52 — Heliculture / Snail Farming (✅ 6/6 modules)
+## Course 52 — Snail Farming (Heliculture) (✅ 6/6 modules)
 
 | Module | GitHub repo | Website |
 |---|---|---|
@@ -586,7 +586,7 @@ Update this file each time new resources are found or integrated.
 | M5 Harvesting & Processing ✅ | — | [HobbyFarms — Escargot Farming](https://www.hobbyfarms.com/escargot-farming-or-heliciculture/) + [Starting Snail Farming in the USA](https://www.efinancialmodels.com/starting-snail-farming-in-the-usa/) |
 | M6 Business & Marketing ✅ | — | [HobbyFarms — Escargot Farming (business)](https://www.hobbyfarms.com/escargot-farming-or-heliciculture/) + [Wikibooks — Heliciculture Economics](https://en.wikibooks.org/wiki/Heliciculture/Farming_Snails) |
 
-## Course 53 — Rabbit Farming (✅ 6/6 modules)
+## Course 53 — Rabbit Farming (Cuniculture) (✅ 6/6 modules)
 
 | Module | GitHub repo | Website |
 |---|---|---|
@@ -597,7 +597,7 @@ Update this file each time new resources are found or integrated.
 | M5 Health & Disease ✅ | — | [Szendrő 2012 — Reproduction Management on Rabbit Farms](https://pmc.ncbi.nlm.nih.gov/articles/PMC4093116/) + [ProAgrimedia — Breeding & Herd Management](https://www.proagrimedia.com/livestock/rabbit-farming-part-5-breeding-and-herd-management/) |
 | M6 Harvesting & Marketing ✅ | — | [ProAgrimedia — Rabbit Farming (marketing)](https://www.proagrimedia.com/livestock/rabbit-farming-part-5-breeding-and-herd-management/) + [NCAT — Rabbit Production (business)](https://www.ncat.org/publication/small-scale-sustainable-rabbit-production/) |
 
-## Course 54 — Poultry Farming (✅ 6/6 modules)
+## Course 54 — Poultry Science & Egg Production (✅ 6/6 modules)
 
 | Module | GitHub repo | Website |
 |---|---|---|
@@ -608,7 +608,7 @@ Update this file each time new resources are found or integrated.
 | M5 Health & Disease ✅ | — | [UNH — Poultry Health & Management](https://extension.unh.edu/resource/poultry-health-management-small-flock) + [USDA APHIS — Defend the Flock](https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock) |
 | M6 Business & Marketing ✅ | — | [Texas A&M — Backyard Chickens for Beginners](https://agrilifetoday.tamu.edu/2020/04/01/backyard-chicken-flocks-for-beginners/) + [UF/IFAS AN239 — Raising Backyard Chickens for Eggs](https://ask.ifas.ufl.edu/publication/AN239) |
 
-## Course 55 — Beekeeping Advanced (✅ 6/6 modules)
+## Course 55 — Bee Products & Apitherapy (✅ 6/6 modules)
 
 | Module | GitHub repo | Website |
 |---|---|---|
@@ -619,7 +619,7 @@ Update this file each time new resources are found or integrated.
 | M5 Pollination Services ✅ | — | [UNH — Rented Colony Expectations](https://extension.unh.edu/resource/what-grower-should-expect-colonies-rented-pollination) + [SARE — Pollination Costs: Almonds](https://www.sare.org/publications/managing-alternative-pollinators/chapter-one-the-business-of-pollination/pollination-costs-and-benefits-almonds/) |
 | M6 Business & Marketing ✅ | — | [Oklahoma State — Honey Business (breakeven)](https://extension.okstate.edu/fact-sheets/beekeeping-honey-harvest-methods-costs-and-breakeven-calculations) + [Honeybee Health Coalition — BMPs (productivity)](https://honeybeehealthcoalition.org/resources/hive-health-best-management-practices/) |
 
-## Course 56 — Dairy Processing (✅ 7/7 modules)
+## Course 56 — Milk & Dairy Processing (✅ 7/7 modules)
 
 | Module | GitHub repo | Website |
 |---|---|---|
@@ -631,7 +631,7 @@ Update this file each time new resources are found or integrated.
 | M6 Quality Control & Food Safety ✅ | — | [Wisconsin Cheese Makers — Food Safety](https://www.wischeesemakersassn.org/food-safety) + [USDA NAL — Safety & Quality of Milk and Cheese](https://www.nal.usda.gov/research-tools/food-safety-research-projects/safety-and-quality-improvement-milk-and-cheese) |
 | M7 Dairy Business & Marketing ✅ | — | [Penn State — Value-added Dairy (business)](https://extension.psu.edu/thinking-about-value-added-dairy-we-can-help/) + [Dairy Network — Big Rewards in Small-Scale Processing](https://www.dairynetwork.com/doc/big-rewards-in-small-scale-dairy-processing-0001) |
 
-## Course 57 — Crop Monitoring Technologies (✅ 6/6 modules)
+## Course 57 — AI-Powered Crop Monitoring (✅ 6/6 modules)
 
 | Module | GitHub repo | Website |
 |---|---|---|
@@ -642,7 +642,7 @@ Update this file each time new resources are found or integrated.
 | M5 Time-Series Analytics ✅ | — | [Wei 2025 — DL Anomaly Detection for Fields](https://pmc.ncbi.nlm.nih.gov/articles/PMC12116526/) + [Cheng 2022 — IoT Anomaly Detection in Ag](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.890563/full) |
 | M6 Decision Support ✅ | — | [DSSAT.net](https://dssat.net/) + [APSIM](https://www.apsim.info/) |
 
-## Course 58 — Yield Prediction (✅ 6/6 modules)
+## Course 58 — Machine Learning for Yield Prediction (✅ 6/6 modules)
 
 | Module | GitHub repo | Website |
 |---|---|---|
@@ -653,7 +653,7 @@ Update this file each time new resources are found or integrated.
 | M5 Building ML Models ✅ | — | [UF/IFAS AE571 — AI Approaches](https://ask.ifas.ufl.edu/publication/AE571) + [GitHub — Crop Yield Prediction Pipeline](https://github.com/abhiwagh95/Crop-yield-prediction-using-weather-data-and-NDVI-time-series) |
 | M6 Advanced Techniques ✅ | — | [Hybrid DL Model for Crop Yield (open access)](https://www.mdpi.com/2071-1050/18/8/3806) + [Knowledge-Guided ML for Corn Yield](https://arxiv.org/html/2503.16328v1) |
 
-## Course 59 — AI Irrigation (✅ 6/6 modules)
+## Course 59 — Smart Irrigation with IoT & AI (✅ 6/6 modules)
 
 | Module | GitHub repo | Website |
 |---|---|---|
@@ -664,7 +664,7 @@ Update this file each time new resources are found or integrated.
 | M5 Water Quality ✅ | — | [NMSU CR680 — Aquaponics Water Quality](https://pubs.nmsu.edu/_circulars/CR680/) + [Cheng 2022 — IoT Anomaly Detection](https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2022.890563/full) |
 | M6 System Integration ✅ | — | [Moustafa 2026 — Smart Irrigation Architecture](https://www.sciencedirect.com/science/article/pii/S0378377426004968) + [OĞUZTÜRK 2025 — Conservation Outcomes](https://www.sciencedirect.com/science/article/pii/S2772375525002151) |
 
-## Course 60 — Plant Disease & Pest ID with AI (✅ 6/6 modules)
+## Course 60 — Computer Vision for Pest & Disease Detection (✅ 6/6 modules)
 
 | Module | GitHub repo | Website |
 |---|---|---|
@@ -735,8 +735,8 @@ Update this file each time new resources are found or integrated.
 | [62](src/convex/extra_course_62.ts) | Robotics in Agriculture | M1: Intro to ag robotics, M2: Navigation & path planning, M3: Manipulation & harvesting, M4: Weeding robots & precision application, M5: Livestock & dairy automation, M6: Future of ag robotics | ✅ Complete |
 | [63](src/convex/extra_course_63.ts) | AI for Supply Chain & Post-Harvest | M1: Agricultural supply chain, M2: Post-harvest quality monitoring, M3: Demand forecasting & inventory, M4: Logistics optimization, M5: Food safety & traceability, M6: Reducing food waste | ✅ Complete |
 | [64](src/convex/extra_course_64.ts) | Precision Agriculture with GIS & AI | M1: GIS fundamentals, M2: Yield mapping & variability, M3: Management zone delineation, M4: Variable rate technology, M5: Spatial data integration, M6: AI decision support | ✅ Complete |
-| [65](src/convex/extra_course_65.ts) | NLP for Agriculture | M1: NLP fundamentals, M2: Ag chatbots, M3: Multilingual & voice interfaces, M4: Document analysis & knowledge extraction, M5: Sentiment analysis, M6: LLMs in agriculture | ✅ Complete |
-| [66](src/convex/extra_course_66.ts) | AI-Driven Climate Adaptation | M1: Climate change & ag impact, M2: AI weather prediction, M3: Drought prediction & water, M4: Flood risk assessment, M5: Heat stress management, M6: Climate-resilient systems, M7: Satellite monitoring | ✅ Complete |
+| [65](src/convex/extra_course_65.ts) | Natural Language Processing for Agriculture | M1: NLP fundamentals, M2: Ag chatbots, M3: Multilingual & voice interfaces, M4: Document analysis & knowledge extraction, M5: Sentiment analysis, M6: LLMs in agriculture | ✅ Complete |
+| [66](src/convex/extra_course_66.ts) | AI-Driven Climate Adaptation for Agriculture | M1: Climate change & ag impact, M2: AI weather prediction, M3: Drought prediction & water, M4: Flood risk assessment, M5: Heat stress management, M6: Climate-resilient systems, M7: Satellite monitoring | ✅ Complete |
 | [67](src/convex/extra_course_67.ts) | Vertical Farming Systems & Indoor Climate Engineering | M1: Intro to vertical farming, M2: Growing systems (hydroponics/aeroponics/aquaponics), M3: Lighting, climate & automation, M4: Crop selection & business models, M5: Nutrient solution & water quality, M6: Pest & disease control | ✅ Complete |
 | [68](src/convex/extra_course_68.ts) | Regenerative Agriculture & Carbon Farming | M1: Principles, M2: Cover crops & soil health, M3: No-till & carbon sequestration, M4: Livestock integration & economics, M5: Soil carbon measurement & MRV, M6: Carbon markets & transition economics | ✅ Complete |
 | [69](src/convex/extra_course_69.ts) | Agricultural Blockchain & Supply Chain Traceability | M1: Blockchain fundamentals, M2: Implementing traceability systems, M3: Smart contracts & certifications, M4: Platforms & tools, M5: IoT oracles & data integrity, M6: Implementation roadmap & cost-benefit | ✅ Complete |
@@ -748,7 +748,7 @@ Update this file each time new resources are found or integrated.
 | [75](src/convex/extra_course_75.ts) | Sustainable Aquaponics Systems | M1: Aquaponics fundamentals, M2: System design & components, M3: Operations & business, M4: Water chemistry & nitrogen cycle, M5: Fish selection & welfare, M6: Plant nutrition & deficiencies | ✅ Complete |
 | [76](src/convex/extra_course_76.ts) | Seed Technology & Genetic Improvement | M1: Traditional breeding & seed science, M2: Molecular breeding & biotech, M3: Climate-resilient seeds, M4: Seed testing & certification, M5: Hybrid seed production, M6: Seed storage & germplasm | ✅ Complete |
 | [77](src/convex/extra_course_77.ts) | Agricultural Economics & Market Strategy | M1: Farm financial management, M2: Market analysis & pricing, M3: Risk management & insurance, M4: Financial statements & credit, M5: Value chains & export, M6: Policy & subsidies | ✅ Complete |
-| [78](src/convex/extra_course_78.ts) | AI for Ag Drone Fleet Management | M1: Drone types & sensors, M2: Flight planning & autonomy, M3: AI image processing, M4: Multispectral & NDVI, M5: Fleet maintenance & batteries, M6: Regulations | ✅ Complete |
+| [78](src/convex/extra_course_78.ts) | AI for Agricultural Drone Fleet Management | M1: Drone types & sensors, M2: Flight planning & autonomy, M3: AI image processing, M4: Multispectral & NDVI, M5: Fleet maintenance & batteries, M6: Regulations | ✅ Complete |
 | [79](src/convex/extra_course_79.ts) | Smart Greenhouse Management | M1: Design & climate systems, M2: IoT sensors & control, M3: Precision fertigation, M4: Climate algorithms & energy, M5: Crop recipes & scheduling, M6: Economics & ROI | ✅ Complete |
 | [80](src/convex/extra_course_80.ts) | Hydroponic Nutrient Solutions & Water Chemistry | M1: Water quality, M2: Elements & recipe design, M3: pH/EC monitoring, M4: System types, M5: Deficiency diagnosis, M6: Commercial production | ✅ Complete |
 | [81](src/convex/extra_course_81.ts) | Farm Machinery Operation & Safety | M1: Tractor pre-start checks, M2: PTO safety, M3: Rollover prevention, M4: Field ops & calibration, M5: Hydraulics & 3-point hitch, M6: Maintenance & storage | ✅ Complete |
