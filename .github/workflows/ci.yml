@@ -21,6 +21,9 @@ jobs:
       - name: Typecheck
         run: bun tsc -b --noEmit
 
+      - name: Lint
+        run: bun run lint
+
       - name: Run test suite
         run: bun run test
 
