@@ -80,7 +80,7 @@ export const courseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Develop mushroom business strategy", description: "Can identify market opportunities, price products, and create a viable mushroom business", category: "practical", methods: ["portfolio"], targetLevel: 3 },
   ],
 
-  // ── Course 46: Beekeeping ──
+  // ── Course 19: Beekeeping & Pollination Services ──
   "beekeeping-pollination-services": [
     { title: "Understand bee biology", description: "Can explain the colony structure, lifecycle of bees, and roles of queen, worker, and drone", category: "knowledge", methods: ["quiz", "teaching"], targetLevel: 3 },
     { title: "Set up and manage hives", description: "Can assemble equipment, install colonies, and perform routine hive inspections", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
@@ -90,7 +90,7 @@ export const courseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Diagnose and treat bee diseases", description: "Can identify common pests (Varroa, small hive beetle) and apply treatments", category: "skill", methods: ["demonstration", "peer_review"], targetLevel: 3 },
   ],
 
-  // ── Course 47: Composting ──
+  // ── Course 18: Composting & Soil Amendments ──
   "composting-soil-amendments": [
     { title: "Balance C:N ratios", description: "Can calculate and achieve optimal carbon-to-nitrogen ratios for composting", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 4 },
     { title: "Build and manage compost systems", description: "Can construct compost piles/bins, manage moisture, aeration, and temperature", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
@@ -100,7 +100,7 @@ export const courseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Test and quality-check compost", description: "Can perform maturity tests, pH checks, and assess compost quality", category: "skill", methods: ["demonstration", "quiz"], targetLevel: 3 },
   ],
 
-  // ── Course 48: Farm Equipment ──
+  // ── Course 21: Farm Equipment & Machinery Basics ──
   "farm-equipment-machinery-basics": [
     { title: "Operate a tractor safely", description: "Can perform pre-operation checks, start/stop, attach implements, and follow safety protocols", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 4 },
     { title: "Identify and use major implements", description: "Can identify disc harrow, plow, seed drill, mower, and their proper applications", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 3 },
@@ -110,7 +110,7 @@ export const courseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Troubleshoot common breakdowns", description: "Can diagnose and fix common mechanical and hydraulic issues in the field", category: "skill", methods: ["demonstration", "peer_review"], targetLevel: 3 },
   ],
 
-  // ── Course 49: Water Harvesting & Irrigation ──
+  // ── Course 22: Water Harvesting & Irrigation Systems ──
   "water-harvesting-irrigation-systems": [
     { title: "Calculate crop water requirements", description: "Can use ET data and crop coefficients to determine irrigation needs", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 4 },
     { title: "Design drip irrigation systems", description: "Can layout drip tape/lines, calculate flow rates, and size filters/pumps", category: "practical", methods: ["demonstration", "portfolio"], targetLevel: 4 },
@@ -120,7 +120,7 @@ export const courseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Apply water conservation practices", description: "Can implement mulching, deficit irrigation, and other water-saving strategies", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
   ],
 
-  // ── Course 50: Post-Harvest ──
+  // ── Course 20: Post-Harvest Handling & Storage ──
   "post-harvest-handling-storage": [
     { title: "Apply proper cooling techniques", description: "Can implement forced-air cooling, hydrocooling, or ice packing for different crops", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
     { title: "Manage cold chain logistics", description: "Can maintain temperature from harvest to consumer and monitor cold chain integrity", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 4 },
@@ -130,17 +130,17 @@ export const courseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Develop marketing channels", description: "Can identify and access appropriate market channels for post-harvest products", category: "practical", methods: ["portfolio", "peer_review"], targetLevel: 3 },
   ],
 
-  // ── Course 51: Organic Farming ──
+  // ── Course 47: Regenerative Agriculture ──
   "regenerative-agriculture": [
-    { title: "Explain organic farming principles", description: "Can articulate the core principles of organic farming and how they differ from conventional", category: "knowledge", methods: ["quiz", "teaching"], targetLevel: 4 },
-    { title: "Implement crop rotation plans", description: "Can design multi-year crop rotation sequences that improve soil health and break pest cycles", category: "practical", methods: ["demonstration", "portfolio"], targetLevel: 4 },
-    { title: "Manage cover crops", description: "Can select, plant, and terminate cover crops for soil building and weed suppression", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
-    { title: "Build and maintain compost systems", description: " can produce high-quality compost to replace synthetic fertilizers", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
-    { title: "Manage pests organically", description: "Can implement biological control, companion planting, and organic-approved sprays", category: "skill", methods: ["demonstration", "peer_review"], targetLevel: 3 },
-    { title: "Navigate organic certification", description: "Can explain certification requirements, transition periods, and documentation needs", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 3 },
+    { title: "Explain the 5 soil health principles", description: "Can state minimal disturbance, soil cover, diversity, living roots, and livestock integration, and explain how each rebuilds the farm ecosystem", category: "knowledge", methods: ["quiz", "teaching"], targetLevel: 4 },
+    { title: "Plan a no-till transition", description: "Can plan a field-by-field move to no-till, including residue management, equipment needs, and the expected yield dip", category: "practical", methods: ["demonstration", "portfolio"], targetLevel: 4 },
+    { title: "Design cover crop mixes", description: "Can select cover crop species and termination timing to fix nitrogen, suppress weeds, and feed soil biology", category: "practical", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
+    { title: "Apply compost and biochar", description: "Can charge and apply compost, biochar, and mineral amendments at correct rates to feed soil life", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 3 },
+    { title: "Plan holistic grazing", description: "Can set paddock size, stock density, grazing duration, and rest period to mimic natural herd movement", category: "practical", methods: ["demonstration", "simulation"], targetLevel: 3 },
+    { title: "Budget the regenerative transition", description: "Can build a 5-year transition budget that accounts for early yield dips, input savings, and carbon credit income", category: "practical", methods: ["portfolio", "quiz"], targetLevel: 4 },
   ],
 
-  // ── Course 52: IPM ──
+  // ── Course 6: Seasonal Scouting: Pests, Disease & Thresholds ──
   "seasonal-scouting-pests-disease-thresholds": [
     { title: "Identify common crop pests", description: "Can visually identify major insects, diseases, and weeds affecting crops", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 4 },
     { title: "Conduct pest scouting", description: "Can perform systematic field monitoring, count populations, and record data", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
@@ -150,7 +150,7 @@ export const courseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Apply targeted chemical control", description: "Can select appropriate pesticides, calibrate equipment, and apply safely as last resort", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 3 },
   ],
 
-  // ── Course 53: Soil Science ──
+  // ── Course 4: Soil Health Essentials ──
   "soil-health-essentials": [
     { title: "Analyze soil texture and structure", description: "Can perform texture tests, assess structure, and interpret soil survey data", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
     { title: "Interpret soil test results", description: "Can read lab reports, understand nutrient levels, pH, CEC, and organic matter percentages", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 4 },
@@ -160,7 +160,7 @@ export const courseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Understand the soil food web", description: "Can explain the role of microorganisms, earthworms, and mycorrhizae in soil health", category: "knowledge", methods: ["quiz", "teaching"], targetLevel: 3 },
   ],
 
-  // ── Course 54: Climate-Smart ──
+  // ── Course 39: Climate-Smart Agriculture ──
   "climate-smart-agriculture": [
     { title: "Assess climate risks", description: "Can evaluate how climate change impacts specific farming operations and identify vulnerabilities", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 3 },
     { title: "Implement carbon sequestration", description: "Can apply no-till, cover cropping, and agroforestry to store carbon in soil and biomass", category: "skill", methods: ["demonstration", "fieldwork"], targetLevel: 4 },
@@ -170,7 +170,7 @@ export const courseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Use climate-smart technologies", description: "Can deploy weather stations, soil sensors, and data-driven decision tools", category: "skill", methods: ["demonstration", "simulation"], targetLevel: 3 },
   ],
 
-  // ── Course 55: Farm Business ──
+  // ── Course 85: Farm Record Keeping & Digital Accounting ──
   "farm-record-keeping-digital-accounting": [
     { title: "Write a farm business plan", description: "Can create a complete business plan with mission, market analysis, operations, and financials", category: "practical", methods: ["portfolio", "peer_review"], targetLevel: 4 },
     { title: "Develop financial projections", description: "Can create cash flow projections, income statements, and break-even analyses", category: "knowledge", methods: ["quiz", "demonstration"], targetLevel: 4 },
@@ -180,7 +180,7 @@ export const courseCompetencies: Record<string, CompetencyDef[]> = {
     { title: "Plan farm succession", description: "Can develop a succession plan for transferring the farm to the next generation", category: "practical", methods: ["portfolio"], targetLevel: 2 },
   ],
 
-  // ── Course 56: Agricultural Marketing ──
+  // ── Course 69: Agricultural Blockchain & Supply Chain Traceability ──
   "agricultural-blockchain-supply-chain-traceability": [
     { title: "Identify market opportunities", description: "Can research markets, identify buyer needs, and find profitable channels", category: "knowledge", methods: ["quiz", "portfolio"], targetLevel: 3 },
     { title: "Build a brand identity", description: "Can create farm branding, packaging, and marketing materials", category: "practical", methods: ["portfolio", "peer_review"], targetLevel: 3 },
