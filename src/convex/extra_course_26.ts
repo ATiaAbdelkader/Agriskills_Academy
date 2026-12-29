@@ -47,8 +47,8 @@ export const extraCourse26: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=82ti-m7uHU4",
-          caption: "How technology is transforming modern agriculture.",
+          url: "https://www.youtube.com/watch?v=8Cda6QTnfbY",
+          caption: "What is smart agriculture? Sensors, data, and connected farms.",
         },
         {
           type: "paragraph",
@@ -158,8 +158,8 @@ export const extraCourse26: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=AQ_jQ8t3dRo",
-          caption: "IoT sensors for farm monitoring — affordable and effective.",
+          url: "https://www.youtube.com/watch?v=vK6FGJnasno",
+          caption: "Smart farming sensors \u2014 the types of sensors used in agriculture.",
         },
         {
           type: "paragraph",
@@ -269,8 +269,8 @@ export const extraCourse26: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=sDpm3zjRLFI",
-          caption: "GPS-guided precision farming and auto-steer systems.",
+          url: "https://www.youtube.com/watch?v=LIWkikY6CUE",
+          caption: "Autosteer and GPS \u2014 how guidance systems steer field machinery.",
         },
         {
           type: "paragraph",
@@ -380,8 +380,8 @@ export const extraCourse26: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=BggoEriIKLo",
-          caption: "Agricultural drones — mapping, scouting, and spraying.",
+          url: "https://www.youtube.com/watch?v=RBAXZlvC9AQ",
+          caption: "Using drones and AI for precision weed mapping and spraying.",
         },
         {
           type: "paragraph",
@@ -491,8 +491,8 @@ export const extraCourse26: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=h0uuIDtT2xU",
-          caption: "Turning farm data into actionable decisions.",
+          url: "https://www.youtube.com/watch?v=lcDzAq51DhI",
+          caption: "Decision support systems in agriculture \u2014 turning data into decisions.",
         },
         {
           type: "paragraph",
@@ -602,8 +602,8 @@ export const extraCourse26: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=LP2K7tVXzYg",
-          caption: "Planning and implementing smart farming technology on your operation.",
+          url: "https://www.youtube.com/watch?v=_tijHjup-gM",
+          caption: "Artificial intelligence in agriculture \u2014 smart farming with IoT.",
         },
         {
           type: "paragraph",

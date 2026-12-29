@@ -49,8 +49,8 @@ export const extraCourse24: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=aXY7UiiWVuY",
-          caption: "The disease triangle — host, pathogen, and environment.",
+          url: "https://www.youtube.com/watch?v=zdf1viBhw5k",
+          caption: "The disease triangle \u2014 host, pathogen, and environment.",
         },
         {
           type: "paragraph",
@@ -160,8 +160,8 @@ export const extraCourse24: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=7gHOOZcpXbs",
-          caption: "Visual diagnosis — recognizing symptom patterns in the field.",
+          url: "https://www.youtube.com/watch?v=7HnLVYhvars",
+          caption: "Guidelines for diagnosing plant problems from visual symptoms.",
         },
         {
           type: "paragraph",
@@ -271,8 +271,8 @@ export const extraCourse24: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=xJrGeLd-iy8",
-          caption: "Fungal disease life cycles and organic control methods.",
+          url: "https://www.youtube.com/watch?v=Z9cEkin1q84",
+          caption: "Managing fungal plant diseases \u2014 common mistakes and control options.",
         },
         {
           type: "paragraph",
@@ -382,8 +382,8 @@ export const extraCourse24: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=Z-zNHHpXoMM",
-          caption: "Identifying and managing bacterial and viral plant diseases.",
+          url: "https://www.youtube.com/watch?v=rIT0WnQBdAY",
+          caption: "Fungal, bacterial, and viral plant diseases explained.",
         },
         {
           type: "paragraph",
@@ -493,8 +493,8 @@ export const extraCourse24: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=eVajQPuRmk8",
-          caption: "Integrated Pest Management — a holistic approach to crop protection.",
+          url: "https://www.youtube.com/watch?v=GkteUqsxAWw",
+          caption: "What integrated pest management (IPM) is and why it works.",
         },
         {
           type: "paragraph",
@@ -604,8 +604,8 @@ export const extraCourse24: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=BggoEriIKLo",
-          caption: "Using disease resistance data to select the best varieties for your farm.",
+          url: "https://www.youtube.com/watch?v=YZkrTA4hhyM",
+          caption: "Variety selection for disease resistance \u2014 choosing resistant crops.",
         },
         {
           type: "paragraph",

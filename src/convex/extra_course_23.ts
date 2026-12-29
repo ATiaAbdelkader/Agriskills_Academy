@@ -48,8 +48,8 @@ export const extraCourse23: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=6l4JPsCUWug",
-          caption: "Understanding plant varieties — species, cultivars, and hybrids.",
+          url: "https://www.youtube.com/watch?v=05qkedU2n04",
+          caption: "Understanding plant varieties \u2014 species, cultivars, hybrids, and how they are named.",
         },
         {
           type: "paragraph",
@@ -162,8 +162,8 @@ export const extraCourse23: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=E7CwqNHn_Ns",
-          caption: "USDA hardiness zones — how climate data guides variety selection.",
+          url: "https://www.youtube.com/watch?v=fudIGZKibpY",
+          caption: "USDA hardiness zones \u2014 how climate maps guide variety selection.",
         },
         {
           type: "code",
@@ -273,8 +273,8 @@ export const extraCourse23: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=tGBcrGHJjLc",
-          caption: "Companion planting science — which plants help each other.",
+          url: "https://www.youtube.com/watch?v=r5sNQe6dEt4",
+          caption: "Why companion planting works \u2014 the science of plants that help each other.",
         },
         {
           type: "paragraph",
@@ -384,8 +384,8 @@ export const extraCourse23: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=7gHOOZcpXbs",
-          caption: "Plant nutrition — essential nutrients and soil requirements.",
+          url: "https://www.youtube.com/watch?v=QALxEt6OFpc",
+          caption: "Plant nutrition \u2014 essential nutrients and how soil supplies them.",
         },
         {
           type: "paragraph",
@@ -495,8 +495,8 @@ export const extraCourse23: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=Z-zNHHpXoMM",
-          caption: "Container gardening — selecting and growing varieties in small spaces.",
+          url: "https://www.youtube.com/watch?v=y1eXnlzXdBE",
+          caption: "Container gardening \u2014 simple steps for growing food in small spaces.",
         },
         {
           type: "code",
@@ -602,8 +602,8 @@ export const extraCourse23: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=eVajQPuRmk8",
-          caption: "Season extension techniques — cold frames, row covers, and microclimates.",
+          url: "https://www.youtube.com/watch?v=6n9rhz1RxzY",
+          caption: "Season extension \u2014 using row covers, cold frames, and cloches to protect crops.",
         },
         {
           type: "paragraph",

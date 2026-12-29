@@ -48,8 +48,8 @@ export const extraCourse25: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=6l4JPsCUWug",
-          caption: "The history and philosophy of organic farming movements.",
+          url: "https://www.youtube.com/watch?v=YIgrS7vZR_I",
+          caption: "The history of organic farming \u2014 how the organic movement developed.",
         },
         {
           type: "paragraph",
@@ -159,8 +159,8 @@ export const extraCourse25: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=aXY7UiiWVuY",
-          caption: "Building soil fertility through composting, cover cropping, and biological methods.",
+          url: "https://www.youtube.com/watch?v=SxJoOh4a0wM",
+          caption: "Soil amending simplified \u2014 building soil fertility with organic methods.",
         },
         {
           type: "paragraph",
@@ -270,8 +270,8 @@ export const extraCourse25: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=E7CwqNHn_Ns",
-          caption: "Seed saving techniques for organic farms — dry seeds, wet seeds, and storage.",
+          url: "https://www.youtube.com/watch?v=iMErBLSyxBk",
+          caption: "Seed saving techniques explained \u2014 how to save seeds from your garden.",
         },
         {
           type: "paragraph",
@@ -381,8 +381,8 @@ export const extraCourse25: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=tGBcrGHJjLc",
-          caption: "Organic pest control — biological, cultural, and botanical methods.",
+          url: "https://www.youtube.com/watch?v=_1BdRzoN-50",
+          caption: "Organic pest control methods \u2014 cultural, biological, and botanical options.",
         },
         {
           type: "paragraph",
@@ -492,8 +492,8 @@ export const extraCourse25: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=Z-zNHHpXoMM",
-          caption: "Marketing organic products — direct-to-consumer channels and brand building.",
+          url: "https://www.youtube.com/watch?v=XWu9N12ddAM",
+          caption: "Finding a market for direct-to-consumer farm products.",
         },
         {
           type: "paragraph",
@@ -603,8 +603,8 @@ export const extraCourse25: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=eVajQPuRmk8",
-          caption: "Navigating the organic certification process — from application to approval.",
+          url: "https://www.youtube.com/watch?v=0IJX1rCgSYg",
+          caption: "Steps to organic certification \u2014 from application to approval.",
         },
         {
           type: "paragraph",

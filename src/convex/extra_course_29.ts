@@ -43,8 +43,8 @@ export const extraCourse29: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=6l4JPsCUWug",
-          caption: "From Mendel to CRISPR — the evolution of agricultural genetics.",
+          url: "https://www.youtube.com/watch?v=Q18B3Cg5cGY",
+          caption: "Agricultural biotechnology \u2014 genetics and the path to sustainable farming.",
         },
         {
           type: "paragraph",
@@ -153,8 +153,8 @@ export const extraCourse29: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=E7CwqNHn_Ns",
-          caption: "How GMO crops are developed — from gene isolation to commercial release.",
+          url: "https://www.youtube.com/watch?v=JtkhHIG3nx4",
+          caption: "How to make a genetically modified plant \u2014 the science behind GMO crops.",
         },
         {
           type: "paragraph",
@@ -263,8 +263,8 @@ export const extraCourse29: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=Z-zNHHpXoMM",
-          caption: "Evidence-based benefits and legitimate concerns about GMO technology.",
+          url: "https://www.youtube.com/watch?v=7TmcXYp8xu4",
+          caption: "Are GMOs good or bad? Benefits and risks of genetic engineering in food.",
         },
         {
           type: "paragraph",
@@ -373,8 +373,8 @@ export const extraCourse29: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=eVajQPuRmk8",
-          caption: "CRISPR-Cas9 explained — how gene editing is revolutionizing agriculture.",
+          url: "https://www.youtube.com/watch?v=5Ylk9-zAeyE",
+          caption: "CRISPR gene editing \u2014 what it is and how it works in agriculture.",
         },
         {
           type: "paragraph",
@@ -483,8 +483,8 @@ export const extraCourse29: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=BggoEriIKLo",
-          caption: "The future of agricultural biotechnology — from synthetic biology to speed breeding.",
+          url: "https://www.youtube.com/watch?v=JVG6KTrAmk4",
+          caption: "Biotechnology and the future of agriculture.",
         },
         {
           type: "paragraph",

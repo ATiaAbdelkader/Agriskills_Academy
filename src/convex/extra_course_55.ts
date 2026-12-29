@@ -43,8 +43,8 @@ export const extraCourse55: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
-          caption: "Introduction to beekeeping — hive types, equipment, and getting started.",
+          url: "https://www.youtube.com/watch?v=S-nLvEjyApA",
+          caption: "Beekeeping for beginners \u2014 hive types, equipment, and getting started.",
         },
         {
           type: "paragraph",
@@ -181,8 +181,8 @@ Beekeeping Calendar (Temperate Climate):
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
-          caption: "Seasonal hive management demonstration and inspection technique.",
+          url: "https://www.youtube.com/watch?v=yvQsI076MHs",
+          caption: "How to prevent swarming \u2014 step-by-step colony management.",
         },
         {
           type: "paragraph",
@@ -308,8 +308,8 @@ Swarm Prevention Signs:
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=NEFGxu2sVYc",
-          caption: "Honey extraction and bottling demonstration.",
+          url: "https://www.youtube.com/watch?v=Gojj3WviPbE",
+          caption: "Honey harvesting \u2014 how to use a hand-crank extractor.",
         },
         {
           type: "paragraph",
@@ -436,8 +436,8 @@ Quality Checkpoints:
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
-          caption: "Bee product harvesting and apitherapy applications.",
+          url: "https://www.youtube.com/watch?v=uAF5ge0LcU4",
+          caption: "5 valuable bee products besides honey \u2014 pollen, propolis, royal jelly, and wax.",
         },
         {
           type: "paragraph",
@@ -563,8 +563,8 @@ Diversified Bee Revenue (50 hives):
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Commercial pollination logistics and hive placement.",
+          url: "https://www.youtube.com/watch?v=QbgJNFXr8Rw",
+          caption: "Pollination services \u2014 hives, crops, and the pollination business.",
         },
         {
           type: "paragraph",
@@ -696,8 +696,8 @@ Hive Placement Guide:
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
-          caption: "Building a diversified bee business and marketing strategy.",
+          url: "https://www.youtube.com/watch?v=OPLCdIa-_CQ",
+          caption: "How I went from hobby beekeeper to self-employed beekeeper \u2014 building a bee business.",
         },
         {
           type: "paragraph",

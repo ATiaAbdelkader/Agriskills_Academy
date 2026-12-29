@@ -43,8 +43,8 @@ export const extraCourse27: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=aXY7UiiWVuY",
-          caption: "Seed anatomy and the science of germination.",
+          url: "https://www.youtube.com/watch?v=taaiH3XdSxw",
+          caption: "Seeds and germination explained.",
         },
         {
           type: "paragraph",
@@ -153,8 +153,8 @@ export const extraCourse27: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=E7CwqNHn_Ns",
-          caption: "Seed treatment methods — scarification, stratification, and priming.",
+          url: "https://www.youtube.com/watch?v=Dl9taMu-VG4",
+          caption: "Seed treatment \u2014 scarification, stratification, and soaking.",
         },
         {
           type: "paragraph",
@@ -263,8 +263,8 @@ export const extraCourse27: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=Z-zNHHpXoMM",
-          caption: "Setting up a professional nursery — infrastructure and growing media.",
+          url: "https://www.youtube.com/watch?v=41Inu1NLKRQ",
+          caption: "First steps to start a plant nursery \u2014 setup and planning.",
         },
         {
           type: "paragraph",
@@ -373,8 +373,8 @@ export const extraCourse27: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=eVajQPuRmk8",
-          caption: "Vegetative propagation — cuttings, division, and grafting basics.",
+          url: "https://www.youtube.com/watch?v=WHiv1OvXGcI",
+          caption: "How to propagate plants \u2014 cuttings, division, and other methods.",
         },
         {
           type: "paragraph",
@@ -483,8 +483,8 @@ export const extraCourse27: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=Z-zNHHpXoMM",
-          caption: "Hardening off, transplanting timing, and post-transplant care.",
+          url: "https://www.youtube.com/watch?v=snrL4MS8EX8",
+          caption: "How to harden off and transplant seedlings.",
         },
         {
           type: "paragraph",
@@ -593,8 +593,8 @@ export const extraCourse27: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=RLSwj690Tgc",
-          caption: "Starting and managing a profitable nursery business.",
+          url: "https://www.youtube.com/watch?v=MvA2NzVr9cU",
+          caption: "Starting a profitable plant nursery \u2014 what we learned.",
         },
         {
           type: "paragraph",

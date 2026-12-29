@@ -43,8 +43,8 @@ export const extraCourse28: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=aXY7UiiWVuY",
-          caption: "Pest identification and scouting techniques for integrated management.",
+          url: "https://www.youtube.com/watch?v=aGu-v_eAuhw",
+          caption: "Insect pest identification for integrated pest management.",
         },
         {
           type: "paragraph",
@@ -153,8 +153,8 @@ export const extraCourse28: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=tGBcrGHJjLc",
-          caption: "Biological control — predators, parasitoids, and microbial agents.",
+          url: "https://www.youtube.com/watch?v=qb-MMNh4DpI",
+          caption: "Biological pest control \u2014 predators, parasitoids, and pathogens.",
         },
         {
           type: "paragraph",
@@ -263,8 +263,8 @@ export const extraCourse28: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=eVajQPuRmk8",
-          caption: "Cultural control — rotation, sanitation, timing, and physical barriers.",
+          url: "https://www.youtube.com/watch?v=K3_xY5OCVrk",
+          caption: "Cultural methods of crop pest control.",
         },
         {
           type: "paragraph",
@@ -373,8 +373,8 @@ export const extraCourse28: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=Z-zNHHpXoMM",
-          caption: "Botanical and mineral-based organic pesticides — responsible use.",
+          url: "https://www.youtube.com/watch?v=EfkxQPnqabM",
+          caption: "Botanical pesticides \u2014 plant-based options for organic farming.",
         },
         {
           type: "paragraph",
@@ -483,8 +483,8 @@ export const extraCourse28: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=RLSwj690Tgc",
-          caption: "Preventing pest resistance through integrated strategies.",
+          url: "https://www.youtube.com/watch?v=xrX5MmS2vuo",
+          caption: "Insecticide resistance management \u2014 preventing pest resistance.",
         },
         {
           type: "paragraph",
@@ -593,8 +593,8 @@ export const extraCourse28: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=LP2K7tVXzYg",
-          caption: "Building a comprehensive IPM program for your farm.",
+          url: "https://www.youtube.com/watch?v=87VtpvnHSJ4",
+          caption: "Integrated pest management on the farm.",
         },
         {
           type: "paragraph",

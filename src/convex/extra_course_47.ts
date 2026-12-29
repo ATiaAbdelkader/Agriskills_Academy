@@ -56,8 +56,8 @@ export const extraCourse47: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
-          caption: "Introduction and overview.",
+          url: "https://www.youtube.com/watch?v=xbkII8RlaGA",
+          caption: "Principles of regenerative agriculture \u2014 building soil and ecosystem function.",
         },
         {
           type: "resources",
@@ -152,8 +152,8 @@ export const extraCourse47: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
-          caption: "Hands-on demonstration.",
+          url: "https://www.youtube.com/watch?v=5h9TknoaVsk",
+          caption: "The pros and cons of no-till farming.",
         },
         {
           type: "resources",
@@ -248,8 +248,8 @@ export const extraCourse47: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=NEFGxu2sVYc",
-          caption: "Advanced techniques.",
+          url: "https://www.youtube.com/watch?v=XQMJK9UYOF4",
+          caption: "Cover cropping for soil health \u2014 no-till and low-till strategies.",
         },
         {
           type: "resources",
@@ -344,8 +344,8 @@ export const extraCourse47: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
-          caption: "Practical field application.",
+          url: "https://www.youtube.com/watch?v=FcDUh1oS1Yo",
+          caption: "How to make and use compost \u2014 a full masterclass for gardeners.",
         },
         {
           type: "resources",
@@ -440,8 +440,8 @@ export const extraCourse47: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Tools and equipment.",
+          url: "https://www.youtube.com/watch?v=6-DiXTT1-zY",
+          caption: "Holistic planned grazing \u2014 climate solutions on the regenerative farm.",
         },
         {
           type: "resources",
@@ -536,8 +536,8 @@ export const extraCourse47: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
-          caption: "Troubleshooting and tips.",
+          url: "https://www.youtube.com/watch?v=cMR5hKTYsvg",
+          caption: "Is regenerative agriculture profitable? The economics of the transition.",
         },
         {
           type: "resources",

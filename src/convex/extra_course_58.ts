@@ -37,8 +37,8 @@ export const extraCourse58: ExtraCourse = {
         },
         {
           type: "video",
-          caption: "Why Yield Prediction Matters — The economic impact of accurate yield forecasting.",
-          url: "https://www.youtube.com/watch?v=BWYZChKHTkg",
+          caption: "Watch: How AI and Satellite Data Are Transforming Crop Yield Prediction \u2014 why accurate forecasting matters.",
+          url: "https://www.youtube.com/watch?v=aHbD7bnuGTk",
         },
         {
           type: "paragraph",
@@ -143,8 +143,8 @@ Metrics Interpretation Guide:
         },
         {
           type: "video",
-          caption: "Weather Feature Engineering for Yield Models — Transforming raw weather data into predictive features.",
-          url: "https://www.youtube.com/watch?v=NkY2ch1LAac",
+          caption: "Watch: Crop Yield Prediction Using Remote Sensing and Meteorological Data \u2014 turning weather data into model inputs.",
+          url: "https://www.youtube.com/watch?v=WBVl_Xlk1BI",
         },
         {
           type: "paragraph",
@@ -278,8 +278,8 @@ Feature Importance for Corn Yield Prediction:
         },
         {
           type: "video",
-          caption: "Integrating Soil Data into Yield Models — How soil properties interact with weather and management.",
-          url: "https://www.youtube.com/watch?v=L-Tqf1w5d0I",
+          caption: "Watch: Enhanced Crop Yield Prediction and Soil Data Analysis \u2014 how soil properties feed yield models.",
+          url: "https://www.youtube.com/watch?v=vqa3r7jRsAU",
         },
         {
           type: "paragraph",
@@ -402,8 +402,8 @@ EC Survey Cost-Benefit:
         },
         {
           type: "video",
-          caption: "Engineering Remote Sensing Features — Transforming satellite imagery into predictive variables for yield models.",
-          url: "https://www.youtube.com/watch?v=jJmyfiyNv04",
+          caption: "Watch: Crop Yield Prediction with Remote Sensing Data in Google Earth Engine \u2014 building remote-sensing features for yield models.",
+          url: "https://www.youtube.com/watch?v=ycCHcvHs2kw",
         },
         {
           type: "paragraph",
@@ -526,7 +526,7 @@ Remote Sensing Feature Engineering Pipeline:
         },
         {
           type: "video",
-          caption: "Building Your First Yield Prediction Model — End-to-end walkthrough from data to deployment.",
+          caption: "Watch: Project 23 \u2014 Crop Yield Prediction Using Machine Learning, an end-to-end walkthrough.",
           url: "https://www.youtube.com/watch?v=LEnjAR6AwOo",
         },
         {
@@ -666,7 +666,7 @@ Deployment Checklist:
         },
         {
           type: "video",
-          caption: "Production ML for Yield Prediction — Deploying, monitoring, and maintaining models at scale.",
+          caption: "Watch: Predict Crop Yield Using Google Earth Engine and Python \u2014 a complete machine learning tutorial.",
           url: "https://www.youtube.com/watch?v=kAXmDQ8zXfM",
         },
         {

@@ -57,7 +57,7 @@ export const extraCourse43: ExtraCourse = {
         {
           type: "video",
           url: "https://www.youtube.com/watch?v=jywBDrfO6LQ",
-          caption: "Backyard Tilapia Farming Tutorial.",
+          caption: "Backyard Tilapia Farming Tutorial (Episode 2).",
         },
         {
           type: "resources",
@@ -152,8 +152,8 @@ export const extraCourse43: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pmDkUM7eEtY",
-          caption: "Tilapia Farming Process: From Spawning to Harvest.",
+          url: "https://www.youtube.com/watch?v=M_MhuY588pA",
+          caption: "How to set up a tilapia farm and garden \u2014 tutorial (Episode 1).",
         },
         {
           type: "resources",
@@ -248,8 +248,8 @@ export const extraCourse43: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=m6h9qVV8SlQ",
-          caption: "How Millions of Tilapia Are Farmed & Processed.",
+          url: "https://www.youtube.com/watch?v=pmDkUM7eEtY",
+          caption: "Tilapia farming process \u2014 from spawning to harvest.",
         },
         {
           type: "resources",
@@ -344,8 +344,8 @@ export const extraCourse43: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=M_MhuY588pA",
-          caption: "How to Setup a Tilapia Farm and Garden.",
+          url: "https://www.youtube.com/watch?v=WLIDWtJMGBw",
+          caption: "Feeding tilapia in large intensive aquaculture ponds.",
         },
         {
           type: "resources",
@@ -440,8 +440,8 @@ export const extraCourse43: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=MrrbeSZmKCY",
-          caption: "Tilapia Fish Farming Step-by-Step Guide.",
+          url: "https://www.youtube.com/watch?v=pC78-RQMfkk",
+          caption: "Tilapia water and pond management \u2014 best practices for healthy fish growth.",
         },
         {
           type: "resources",
@@ -536,8 +536,8 @@ export const extraCourse43: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=WLIDWtJMGBw",
-          caption: "Feeding Tilapia in Large Intensive Aquaculture Ponds.",
+          url: "https://www.youtube.com/watch?v=m6h9qVV8SlQ",
+          caption: "How millions of tilapia are farmed and processed \u2014 inside the tilapia industry.",
         },
         {
           type: "resources",
