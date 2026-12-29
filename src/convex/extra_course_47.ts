@@ -344,8 +344,8 @@ export const extraCourse47: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=FcDUh1oS1Yo",
-          caption: "How to make and use compost \u2014 a full masterclass for gardeners.",
+          url: "https://www.youtube.com/watch?v=swLkA1cHJ4Y",
+          caption: "The art of lazy composting — how to make high-quality compost the simple way.",
         },
         {
           type: "resources",
@@ -536,8 +536,8 @@ export const extraCourse47: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=cMR5hKTYsvg",
-          caption: "Is regenerative agriculture profitable? The economics of the transition.",
+          url: "https://www.youtube.com/watch?v=-A0uNUN9UG0",
+          caption: "Is regenerative agriculture profitable? A look at return on investment.",
         },
         {
           type: "resources",

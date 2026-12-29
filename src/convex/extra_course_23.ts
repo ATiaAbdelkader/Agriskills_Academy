@@ -48,8 +48,8 @@ export const extraCourse23: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=05qkedU2n04",
-          caption: "Understanding plant varieties \u2014 species, cultivars, hybrids, and how they are named.",
+          url: "https://www.youtube.com/watch?v=8ATRfaiaOLg",
+          caption: "An introduction to plant breeding — how new crop varieties and cultivars are developed.",
         },
         {
           type: "paragraph",
@@ -162,8 +162,8 @@ export const extraCourse23: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=fudIGZKibpY",
-          caption: "USDA hardiness zones \u2014 how climate maps guide variety selection.",
+          url: "https://www.youtube.com/watch?v=O6AM0pNiUOs",
+          caption: "US plant hardiness zones explained — how zones guide what you can grow.",
         },
         {
           type: "code",

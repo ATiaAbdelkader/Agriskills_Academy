@@ -56,8 +56,8 @@ export const extraCourse21: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=bxasOHtn3r4",
-          caption: "FarmDroid autonomous seeding and weeding.",
+          url: "https://www.youtube.com/watch?v=tF8wc5tDBoM",
+          caption: "What equipment to buy first on a small farm or homestead.",
         },
         {
           type: "code",
@@ -167,8 +167,8 @@ export const extraCourse21: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=Qx_Rzk08YWU",
-          caption: "Next-generation farming robots.",
+          url: "https://www.youtube.com/watch?v=vMQiVsZL83M",
+          caption: "30 must-have tools for small regenerative farms and market gardens.",
         },
         {
           type: "note",
@@ -278,8 +278,8 @@ export const extraCourse21: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=A_j0rFi-gBY",
-          caption: "Robotic harvesting of fruits and vegetables.",
+          url: "https://www.youtube.com/watch?v=n3x5HAzrBak",
+          caption: "Can a BCS walk-behind tractor do it all on a small farm? A full year demo.",
         },
         {
           type: "code",
@@ -394,8 +394,8 @@ export const extraCourse21: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=t_vRkzAjt5Q",
-          caption: "AI-powered farming robots working 24/7.",
+          url: "https://www.youtube.com/watch?v=sGDBWiO4Nbo",
+          caption: "Five must-have implements — compact tractor buyers guide part 3.",
         },
         {
           type: "note",
@@ -510,8 +510,8 @@ export const extraCourse21: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=E6wqU-2i_Os",
-          caption: "Farm robotics revolutionizing agriculture.",
+          url: "https://www.youtube.com/watch?v=UMG5Wmskswc",
+          caption: "Tractor safety — 10 principles of safe tractor operation.",
         },
         {
           type: "resources",
@@ -621,8 +621,8 @@ export const extraCourse21: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=AApfdEQKiQs",
-          caption: "Amazing farm technology robots and machinery.",
+          url: "https://www.youtube.com/watch?v=WeDvNscRRPE",
+          caption: "DJI Mavic 3 Multispectral — a drone for precision agriculture.",
         },
         {
           type: "resources",

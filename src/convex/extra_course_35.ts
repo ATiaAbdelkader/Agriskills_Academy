@@ -42,8 +42,8 @@ export const extraCourse35: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=mHfMFzLJMQU",
-          caption: "Introduction and overview.",
+          url: "https://www.youtube.com/watch?v=jC4v5AS4RIM",
+          caption: "Master the perfect ChatGPT prompt formula in 8 minutes.",
         },
         {
           type: "paragraph",
@@ -154,8 +154,8 @@ export const extraCourse35: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=xFQVreJvaXs",
-          caption: "Hands-on demonstration.",
+          url: "https://www.youtube.com/watch?v=p09yRj47kNM",
+          caption: "Google's AI prompt engineering course in 20 minutes.",
         },
         {
           type: "paragraph",
@@ -266,8 +266,8 @@ export const extraCourse35: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=Qfz3j6QpXMQ",
-          caption: "Advanced techniques.",
+          url: "https://www.youtube.com/watch?v=vXE4g1FqTMU",
+          caption: "Top five AI tools you can use today for farming.",
         },
         {
           type: "paragraph",
@@ -374,8 +374,8 @@ export const extraCourse35: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=YQ8MvaGO-AE",
-          caption: "Practical field application.",
+          url: "https://www.youtube.com/watch?v=xo9Y4ugBKMQ",
+          caption: "Top plant disease diagnosis apps — how image recognition helps diagnose plant disease.",
         },
         {
           type: "paragraph",
@@ -482,8 +482,8 @@ export const extraCourse35: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Tools and equipment.",
+          url: "https://www.youtube.com/watch?v=__SLfLwDIW4",
+          caption: "Understanding your soil report — fertilizer recommendations.",
         },
         {
           type: "paragraph",
@@ -590,8 +590,8 @@ export const extraCourse35: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
-          caption: "Troubleshooting and tips.",
+          url: "https://www.youtube.com/watch?v=jnkrQZoPfDM",
+          caption: "Advanced prompt engineering techniques.",
         },
         {
           type: "paragraph",

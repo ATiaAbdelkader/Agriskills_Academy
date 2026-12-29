@@ -43,8 +43,8 @@ export const extraCourse41: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
-          caption: "Introduction and overview.",
+          url: "https://www.youtube.com/watch?v=e7pckUDQ9oI",
+          caption: "Lecture 8 — crop water requirement.",
         },
         {
           type: "paragraph",
@@ -159,8 +159,8 @@ export const extraCourse41: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Hands-on demonstration.",
+          url: "https://www.youtube.com/watch?v=U57oy5RXrz0",
+          caption: "Lecture 24 — drip irrigation design.",
         },
         {
           type: "paragraph",
@@ -275,8 +275,8 @@ export const extraCourse41: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=mHfMFzLJMQU",
-          caption: "Advanced techniques.",
+          url: "https://www.youtube.com/watch?v=B2JkLOrNrzw",
+          caption: "Micro-sprinkler irrigation for orchards.",
         },
         {
           type: "paragraph",
@@ -391,8 +391,8 @@ export const extraCourse41: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=xFQVreJvaXs",
-          caption: "Practical field application.",
+          url: "https://www.youtube.com/watch?v=Ya5ikTKZgIo",
+          caption: "Surface irrigation — how surface irrigation systems work.",
         },
         {
           type: "paragraph",
@@ -507,8 +507,8 @@ export const extraCourse41: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
-          caption: "Tools and equipment.",
+          url: "https://www.youtube.com/watch?v=Ulf8E1XnhgI",
+          caption: "Five smart irrigation systems for modern farming.",
         },
         {
           type: "paragraph",

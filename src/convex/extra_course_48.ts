@@ -152,8 +152,8 @@ export const extraCourse48: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
-          caption: "Hands-on demonstration.",
+          url: "https://www.youtube.com/watch?v=-k6j8lqQgTk",
+          caption: "How to plant a tree in five steps, from a tree growing expert.",
         },
         {
           type: "resources",
@@ -248,8 +248,8 @@ export const extraCourse48: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=NEFGxu2sVYc",
-          caption: "Advanced techniques.",
+          url: "https://www.youtube.com/watch?v=HX-UZi9974k",
+          caption: "Thinning the woods for silvopasture.",
         },
         {
           type: "resources",
@@ -344,8 +344,8 @@ export const extraCourse48: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
-          caption: "Practical field application.",
+          url: "https://www.youtube.com/watch?v=RQWXllbJRLY",
+          caption: "Africa's carbon wealth — who benefits from carbon markets?",
         },
         {
           type: "resources",
@@ -440,8 +440,8 @@ export const extraCourse48: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Tools and equipment.",
+          url: "https://www.youtube.com/watch?v=-DvNHhlTyHA",
+          caption: "How to design an agroforestry system, step by step.",
         },
         {
           type: "resources",
@@ -536,8 +536,8 @@ export const extraCourse48: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
-          caption: "Troubleshooting and tips.",
+          url: "https://www.youtube.com/watch?v=N3WHMpDxuOQ",
+          caption: "Silvopasture and riparian buffer systems in agroforestry.",
         },
         {
           type: "resources",

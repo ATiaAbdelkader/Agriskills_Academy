@@ -152,8 +152,8 @@ export const extraCourse45: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
-          caption: "Hands-on demonstration.",
+          url: "https://www.youtube.com/watch?v=YqxInyEsQF0",
+          caption: "Substrate preparation, inoculation and mushroom yielding.",
         },
         {
           type: "resources",
@@ -248,8 +248,8 @@ export const extraCourse45: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=NEFGxu2sVYc",
-          caption: "Advanced techniques.",
+          url: "https://www.youtube.com/watch?v=nQ1uDfsT4yI",
+          caption: "The easy way to make mushroom grain spawn at home.",
         },
         {
           type: "resources",
@@ -344,8 +344,8 @@ export const extraCourse45: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
-          caption: "Practical field application.",
+          url: "https://www.youtube.com/watch?v=rCssJhyvp0Q",
+          caption: "Fully colonized but no pins? What you are missing.",
         },
         {
           type: "resources",
@@ -440,8 +440,8 @@ export const extraCourse45: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Tools and equipment.",
+          url: "https://www.youtube.com/watch?v=uTjSPq2wzok",
+          caption: "How mushrooms are harvested and processed at scale.",
         },
         {
           type: "resources",
@@ -536,8 +536,8 @@ export const extraCourse45: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
-          caption: "Troubleshooting and tips.",
+          url: "https://www.youtube.com/watch?v=6WS5C9u-ak0",
+          caption: "How to start a mushroom business from home.",
         },
         {
           type: "resources",

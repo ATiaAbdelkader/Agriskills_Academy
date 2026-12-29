@@ -163,8 +163,8 @@ Revenue Projection (50 hens, pasture-raised):
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
-          caption: "Hands-on coop building demonstration and predator protection.",
+          url: "https://www.youtube.com/watch?v=5u3-PFh5H5M",
+          caption: "Free-range chicken housing design — a poultry coop design animation.",
         },
         {
           type: "paragraph",
@@ -294,8 +294,8 @@ Predator-Proofing Checklist:
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=NEFGxu2sVYc",
-          caption: "Poultry nutrition fundamentals and feed formulation.",
+          url: "https://www.youtube.com/watch?v=narwk4ohxFU",
+          caption: "Poultry feed formulation — how to make your own poultry feed.",
         },
         {
           type: "paragraph",
@@ -414,8 +414,8 @@ FCR Comparison:
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
-          caption: "Egg quality assessment and candling techniques.",
+          url: "https://www.youtube.com/watch?v=3IbPQsHgLkY",
+          caption: "Egg grading and candling — the quality protocol.",
         },
         {
           type: "paragraph",
@@ -542,8 +542,8 @@ Egg Economics (50 hens):
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Poultry health management tools and equipment demonstration.",
+          url: "https://www.youtube.com/watch?v=sQEHkhX-XIo",
+          caption: "Basics of poultry health and management.",
         },
         {
           type: "paragraph",
@@ -684,8 +684,8 @@ Emergency Kit Checklist:
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
-          caption: "Poultry business planning and marketing strategies.",
+          url: "https://www.youtube.com/watch?v=_xG5I-xPHsE",
+          caption: "How to make a poultry farm business plan.",
         },
         {
           type: "paragraph",

@@ -51,8 +51,8 @@ export const extraCourse44: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
-          caption: "Introduction and overview.",
+          url: "https://www.youtube.com/watch?v=zQugf-Va0Gg",
+          caption: "What is aquaponics? A beginner's guide to sustainable aquaponic farming.",
         },
         {
           type: "resources",
@@ -147,8 +147,8 @@ export const extraCourse44: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=NEFGxu2sVYc",
-          caption: "Hands-on demonstration.",
+          url: "https://www.youtube.com/watch?v=nPXuEpyCfMg",
+          caption: "Basic aquaponics systems for beginners — how they work and how to design them.",
         },
         {
           type: "resources",
@@ -243,8 +243,8 @@ export const extraCourse44: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
-          caption: "Advanced techniques.",
+          url: "https://www.youtube.com/watch?v=qDx_foP9HsM",
+          caption: "Nitrogen in aquaponics explained — the nitrogen cycle and system health.",
         },
         {
           type: "resources",
@@ -339,8 +339,8 @@ export const extraCourse44: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
-          caption: "Practical field application.",
+          url: "https://www.youtube.com/watch?v=iUdsG8NS8pA",
+          caption: "The best plants to grow in aquaponics.",
         },
         {
           type: "resources",
@@ -435,8 +435,8 @@ export const extraCourse44: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Tools and equipment.",
+          url: "https://www.youtube.com/watch?v=paEbCyNH2Ok",
+          caption: "Five common aquaponic mistakes and how to avoid them.",
         },
         {
           type: "resources",

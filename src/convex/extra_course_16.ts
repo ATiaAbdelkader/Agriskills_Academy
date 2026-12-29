@@ -56,8 +56,8 @@ export const extraCourse16: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=skFJkB8n_C0",
-          caption: "Monitoring crop health in garden environments.",
+          url: "https://www.youtube.com/watch?v=8PaJp8nkjQI",
+          caption: "12 principles of garden design — unity, balance, rhythm and focal point.",
         },
         {
           type: "note",
@@ -162,8 +162,8 @@ export const extraCourse16: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=PXjktKz9n3k",
-          caption: "Precision agriculture for garden-scale production.",
+          url: "https://www.youtube.com/watch?v=qDB5VOy7q1A",
+          caption: "How to find the best spot for plants by making a sun map of your garden.",
         },
         {
           type: "code",
@@ -278,8 +278,8 @@ export const extraCourse16: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=qBZG3leMZMY",
-          caption: "AI-assisted garden planning.",
+          url: "https://www.youtube.com/watch?v=v0YkkovCWNI",
+          caption: "How to build durable raised garden beds and planter boxes.",
         },
         {
           type: "note",
@@ -384,8 +384,8 @@ export const extraCourse16: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0eqkUqYmq5M",
-          caption: "Sustainable garden design practices.",
+          url: "https://www.youtube.com/watch?v=mhr3REshTss",
+          caption: "Science-based companion planting combinations that work.",
         },
         {
           type: "code",
@@ -505,8 +505,8 @@ export const extraCourse16: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=EWDGy0bMCL0",
-          caption: "3D soil nutrient mapping for garden planning.",
+          url: "https://www.youtube.com/watch?v=FJF49lb23b8",
+          caption: "How to design a drip irrigation system — a step-by-step beginner guide.",
         },
         {
           type: "resources",
@@ -616,8 +616,8 @@ export const extraCourse16: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=sU26o3IJn6o",
-          caption: "Soil testing and preparation for garden beds.",
+          url: "https://www.youtube.com/watch?v=tR08obFyK2U",
+          caption: "Succession planting — extend your cropping and increase your harvest.",
         },
         {
           type: "resources",

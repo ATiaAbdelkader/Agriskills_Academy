@@ -43,8 +43,8 @@ export const extraCourse34: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=YQ8MvaGO-AE",
-          caption: "ML pipeline architecture for agricultural AI — from raw sensor data to farmer recommendations.",
+          url: "https://www.youtube.com/watch?v=777Qb0gHuJU",
+          caption: "Machine learning pipelines in Python — a step-by-step guide with scikit-learn.",
         },
         {
           type: "paragraph",
@@ -154,8 +154,8 @@ export const extraCourse34: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=mHfMFzLJMQU",
-          caption: "Data preprocessing for agricultural ML — handling the noise that field sensors inevitably produce.",
+          url: "https://www.youtube.com/watch?v=HmneufrBDuY",
+          caption: "Data preprocessing in machine learning.",
         },
         {
           type: "paragraph",
@@ -265,8 +265,8 @@ export const extraCourse34: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=UWgK1JHiXUw",
-          caption: "Model selection and comparison for agricultural ML — choosing the right algorithm for the right problem.",
+          url: "https://www.youtube.com/watch?v=KcClHR3b1JA",
+          caption: "Which machine learning algorithm should you use for your data science project?",
         },
         {
           type: "paragraph",
@@ -376,8 +376,8 @@ export const extraCourse34: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=6kDvPgOkTXY",
-          caption: "Hyperparameter tuning with Optuna — Bayesian optimization for agricultural ML models.",
+          url: "https://www.youtube.com/watch?v=t-INgABWULw",
+          caption: "Mastering hyperparameter tuning with Optuna.",
         },
         {
           type: "paragraph",
@@ -487,8 +487,8 @@ export const extraCourse34: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Temporal and geographic validation for agricultural ML — preventing data leakage that inflates performance.",
+          url: "https://www.youtube.com/watch?v=1rZpbvSI26c",
+          caption: "Cross-validation for time series forecasting — Python tutorial.",
         },
         {
           type: "paragraph",
@@ -598,8 +598,8 @@ export const extraCourse34: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
-          caption: "Production inference and monitoring for agricultural ML — from model to farmer-facing service.",
+          url: "https://www.youtube.com/watch?v=eQoKK5KNGLY",
+          caption: "Machine learning monitoring in production with Grafana and Prometheus.",
         },
         {
           type: "paragraph",

@@ -42,8 +42,8 @@ export const extraCourse32: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
-          caption: "Introduction to plant disease detection — how deep learning is democratizing plant pathology expertise.",
+          url: "https://www.youtube.com/watch?v=zcq5aw9t-Ds",
+          caption: "Plant leaf disease detection using CNN in Python.",
         },
         {
           type: "paragraph",
@@ -152,8 +152,8 @@ export const extraCourse32: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=NEFGxu2sVYc",
-          caption: "CNN fundamentals for plant disease detection — convolution, pooling, and feature hierarchy.",
+          url: "https://www.youtube.com/watch?v=QzY57FaENXg",
+          caption: "What are convolutional neural networks (CNNs)?",
         },
         {
           type: "paragraph",
@@ -262,8 +262,8 @@ export const extraCourse32: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
-          caption: "Transfer learning with EfficientNet — compound scaling and fine-tuning for plant disease detection.",
+          url: "https://www.youtube.com/watch?v=BvfvNZohBA0",
+          caption: "Fine-tuning EfficientNet for image classification explained.",
         },
         {
           type: "paragraph",
@@ -372,8 +372,8 @@ export const extraCourse32: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
-          caption: "PyTorch training pipeline for plant disease detection — from data loading to model export.",
+          url: "https://www.youtube.com/watch?v=VVDHU_TWwUg",
+          caption: "PyTorch tutorial 06 — training pipeline: model, loss and optimizer.",
         },
         {
           type: "paragraph",
@@ -482,8 +482,8 @@ export const extraCourse32: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Model evaluation and deployment strategies for agricultural AI systems.",
+          url: "https://www.youtube.com/watch?v=LbX4X71-TFI",
+          caption: "How to evaluate machine learning models — evaluation metrics.",
         },
         {
           type: "paragraph",
@@ -596,8 +596,8 @@ export const extraCourse32: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
-          caption: "Grad-CAM visualization and advanced techniques for explainable plant disease diagnosis.",
+          url: "https://www.youtube.com/watch?v=_QiebC9WxOc",
+          caption: "Grad-CAM explained — gradient-weighted class activation mapping.",
         },
         {
           type: "paragraph",

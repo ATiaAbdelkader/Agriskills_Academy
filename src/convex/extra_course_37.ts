@@ -43,8 +43,8 @@ export const extraCourse37: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
-          caption: "Introduction and overview.",
+          url: "https://www.youtube.com/watch?v=lRF4AsYaiFE",
+          caption: "Lesson 1 — introduction to agricultural economics.",
         },
         {
           type: "paragraph",
@@ -158,8 +158,8 @@ export const extraCourse37: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
-          caption: "Hands-on demonstration.",
+          url: "https://www.youtube.com/watch?v=EtqVmE2U4Xo",
+          caption: "How commodity markets work.",
         },
         {
           type: "paragraph",
@@ -277,8 +277,8 @@ export const extraCourse37: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Advanced techniques.",
+          url: "https://www.youtube.com/watch?v=9ACrufWH8Io",
+          caption: "Introduction to farm business management and records.",
         },
         {
           type: "paragraph",
@@ -392,8 +392,8 @@ export const extraCourse37: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=mHfMFzLJMQU",
-          caption: "Practical field application.",
+          url: "https://www.youtube.com/watch?v=zBtnKPEo1mM",
+          caption: "How an agricultural value chain should work.",
         },
         {
           type: "paragraph",
@@ -508,8 +508,8 @@ export const extraCourse37: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=xFQVreJvaXs",
-          caption: "Policy analysis.",
+          url: "https://www.youtube.com/watch?v=fcaHIn3AKPk",
+          caption: "Agricultural subsidies — what is the Common Agricultural Policy?",
         },
         {
           type: "paragraph",

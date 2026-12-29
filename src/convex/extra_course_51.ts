@@ -89,8 +89,8 @@ export const extraCourse51: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
-          caption: "Seaweed cultivation techniques and farm setup.",
+          url: "https://www.youtube.com/watch?v=JdBKVO8yYPE",
+          caption: "Seaweed farming — benefits, cultivation methods and harvesting.",
         },
         {
           type: "paragraph",
@@ -135,8 +135,8 @@ export const extraCourse51: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=NEFGxu2sVYc",
-          caption: "Harvesting and processing seaweed at scale.",
+          url: "https://www.youtube.com/watch?v=ivaeyIEDCVE",
+          caption: "How seaweed is farmed and processed into snacks.",
         },
         {
           type: "paragraph",
@@ -181,8 +181,8 @@ export const extraCourse51: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
-          caption: "Microalgae cultivation systems and techniques.",
+          url: "https://www.youtube.com/watch?v=UfG8Cbpw2Po",
+          caption: "Modern spirulina farming — microalgae cultivation and harvest.",
         },
         {
           type: "paragraph",
@@ -227,8 +227,8 @@ export const extraCourse51: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Building and marketing a seaweed farming business.",
+          url: "https://www.youtube.com/watch?v=e7H7FCdq3-I",
+          caption: "Seaweed becomes a booming business in India's blue economy.",
         },
         {
           type: "paragraph",
@@ -273,8 +273,8 @@ export const extraCourse51: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
-          caption: "Environmental impact and regenerative ocean farming.",
+          url: "https://www.youtube.com/watch?v=6GchLfXTgII",
+          caption: "3D ocean farming — regenerative seaweed farming at sea.",
         },
         {
           type: "paragraph",

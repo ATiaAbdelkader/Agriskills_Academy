@@ -37,8 +37,8 @@ export const extraCourse58: ExtraCourse = {
         },
         {
           type: "video",
-          caption: "Watch: How AI and Satellite Data Are Transforming Crop Yield Prediction \u2014 why accurate forecasting matters.",
-          url: "https://www.youtube.com/watch?v=aHbD7bnuGTk",
+          caption: "Crop yield prediction using machine learning and remote sensing — foundations.",
+          url: "https://www.youtube.com/watch?v=ZE6AwBa7TNc",
         },
         {
           type: "paragraph",
@@ -143,8 +143,8 @@ Metrics Interpretation Guide:
         },
         {
           type: "video",
-          caption: "Watch: Crop Yield Prediction Using Remote Sensing and Meteorological Data \u2014 turning weather data into model inputs.",
-          url: "https://www.youtube.com/watch?v=WBVl_Xlk1BI",
+          caption: "Machine learning models for weather-based yield prediction.",
+          url: "https://www.youtube.com/watch?v=ujGxmYP9JXM",
         },
         {
           type: "paragraph",
@@ -278,8 +278,8 @@ Feature Importance for Corn Yield Prediction:
         },
         {
           type: "video",
-          caption: "Watch: Enhanced Crop Yield Prediction and Soil Data Analysis \u2014 how soil properties feed yield models.",
-          url: "https://www.youtube.com/watch?v=vqa3r7jRsAU",
+          caption: "Crop yield prediction with Python using crop, soil and weather data.",
+          url: "https://www.youtube.com/watch?v=IeRz9hfpd8Q",
         },
         {
           type: "paragraph",
@@ -666,8 +666,8 @@ Deployment Checklist:
         },
         {
           type: "video",
-          caption: "Watch: Predict Crop Yield Using Google Earth Engine and Python \u2014 a complete machine learning tutorial.",
-          url: "https://www.youtube.com/watch?v=kAXmDQ8zXfM",
+          caption: "Crop yield prediction with deep learning — from design to deployment.",
+          url: "https://www.youtube.com/watch?v=DFpJGZ3-rTs",
         },
         {
           type: "paragraph",

@@ -56,8 +56,8 @@ export const extraCourse17: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0eqkUqYmq5M",
-          caption: "Sustainable propagation practices.",
+          url: "https://www.youtube.com/watch?v=WHiv1OvXGcI",
+          caption: "How to propagate plants — four methods to master.",
         },
         {
           type: "note",
@@ -167,8 +167,8 @@ export const extraCourse17: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=NkY2ch1LAac",
-          caption: "Disease detection in nursery seedlings.",
+          url: "https://www.youtube.com/watch?v=Awtw0GAKb2c",
+          caption: "Tips on seed sowing and growing seedlings in trays.",
         },
         {
           type: "list",
@@ -278,8 +278,8 @@ export const extraCourse17: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=EWDGy0bMCL0",
-          caption: "Optimizing growing media with soil science.",
+          url: "https://www.youtube.com/watch?v=fkL-KHQvk8Y",
+          caption: "Why cuttings fail — practical propagation tips for cuttings.",
         },
         {
           type: "code",
@@ -389,8 +389,8 @@ export const extraCourse17: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=BWYZChKHTkg",
-          caption: "AI for identifying seedling health issues.",
+          url: "https://www.youtube.com/watch?v=4p_DKv9lM2A",
+          caption: "Grafting fruit trees — the three best spring grafting techniques.",
         },
         {
           type: "code",
@@ -510,8 +510,8 @@ export const extraCourse17: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=2YJHcGQnpAk",
-          caption: "IoT-based nursery environment monitoring.",
+          url: "https://www.youtube.com/watch?v=Iysgk9jh-mU",
+          caption: "Preparing growing media for a plant nursery — step by step.",
         },
         {
           type: "resources",
@@ -611,8 +611,8 @@ export const extraCourse17: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=sU26o3IJn6o",
-          caption: "Seed starting media preparation and testing.",
+          url: "https://www.youtube.com/watch?v=mPwcjJ33BjY",
+          caption: "Hardening off seedlings — the traditional way and the easier lazy way.",
         },
         {
           type: "code",

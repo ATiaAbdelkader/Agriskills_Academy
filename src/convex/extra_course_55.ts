@@ -436,8 +436,8 @@ Quality Checkpoints:
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=uAF5ge0LcU4",
-          caption: "5 valuable bee products besides honey \u2014 pollen, propolis, royal jelly, and wax.",
+          url: "https://www.youtube.com/watch?v=RJn_8fOQozg",
+          caption: "How propolis is harvested — one of the valuable bee products beyond honey.",
         },
         {
           type: "paragraph",

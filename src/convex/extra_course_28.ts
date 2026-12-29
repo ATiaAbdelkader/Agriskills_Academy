@@ -263,8 +263,8 @@ export const extraCourse28: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=K3_xY5OCVrk",
-          caption: "Cultural methods of crop pest control.",
+          url: "https://www.youtube.com/watch?v=XsW6_K90VkM",
+          caption: "Cultural pest control — crop rotation, sanitation and other simple techniques.",
         },
         {
           type: "paragraph",

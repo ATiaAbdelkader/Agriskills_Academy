@@ -152,8 +152,8 @@ export const extraCourse49: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
-          caption: "Hands-on demonstration.",
+          url: "https://www.youtube.com/watch?v=oil1Vn0GLjQ",
+          caption: "Agrivoltaics on orchards — an agri-PV installation by Insolight.",
         },
         {
           type: "resources",
@@ -248,8 +248,8 @@ export const extraCourse49: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=NEFGxu2sVYc",
-          caption: "Advanced techniques.",
+          url: "https://www.youtube.com/watch?v=z0UzArntMIY",
+          caption: "Agrivoltaics explained — growing crops and solar power on the same land.",
         },
         {
           type: "resources",
@@ -344,8 +344,8 @@ export const extraCourse49: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
-          caption: "Practical field application.",
+          url: "https://www.youtube.com/watch?v=nnz896lv34g",
+          caption: "The truth about grazing livestock under solar panels.",
         },
         {
           type: "resources",
@@ -440,8 +440,8 @@ export const extraCourse49: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Tools and equipment.",
+          url: "https://www.youtube.com/watch?v=pvKaSrJEsSM",
+          caption: "Agrivoltaics — an alliance between solar power and farming.",
         },
         {
           type: "resources",
@@ -536,8 +536,8 @@ export const extraCourse49: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
-          caption: "Troubleshooting and tips.",
+          url: "https://www.youtube.com/watch?v=vSQInWrUIQA",
+          caption: "Farming under solar panels — the future of agrivoltaics.",
         },
         {
           type: "resources",

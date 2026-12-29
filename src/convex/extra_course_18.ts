@@ -56,8 +56,8 @@ export const extraCourse18: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=2YJHcGQnpAk",
-          caption: "IoT sensors for compost temperature monitoring.",
+          url: "https://www.youtube.com/watch?v=yfE2o_5X-kI",
+          caption: "Compost and soil health — how compost builds healthy soil.",
         },
         {
           type: "note",
@@ -172,8 +172,8 @@ export const extraCourse18: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=PXjktKz9n3k",
-          caption: "Precision soil management technology.",
+          url: "https://www.youtube.com/watch?v=XOu60D6VGqc",
+          caption: "How to make hot compost from start to finish.",
         },
         {
           type: "resources",
@@ -278,8 +278,8 @@ export const extraCourse18: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=qBZG3leMZMY",
-          caption: "AI-powered compost monitoring systems.",
+          url: "https://www.youtube.com/watch?v=g5Sag75OAXY",
+          caption: "How to start a worm bin — vermicomposting in a worm tower.",
         },
         {
           type: "note",
@@ -389,8 +389,8 @@ export const extraCourse18: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0eqkUqYmq5M",
-          caption: "Sustainable composting for soil health.",
+          url: "https://www.youtube.com/watch?v=np9RbtHX6mA",
+          caption: "Soil testing made easy — how to read a soil test report.",
         },
         {
           type: "note",
@@ -505,8 +505,8 @@ export const extraCourse18: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=sU26o3IJn6o",
-          caption: "Soil amendment optimization techniques.",
+          url: "https://www.youtube.com/watch?v=dIeANcCyMYY",
+          caption: "Soil additives — what gypsum and lime do for soil.",
         },
         {
           type: "resources",
@@ -611,8 +611,8 @@ export const extraCourse18: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=EWDGy0bMCL0",
-          caption: "Soil testing for compost quality assessment.",
+          url: "https://www.youtube.com/watch?v=s71f18ila1c",
+          caption: "Different composts explained — when to spread and how much to apply.",
         },
         {
           type: "note",

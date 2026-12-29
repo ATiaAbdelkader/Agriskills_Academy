@@ -89,8 +89,8 @@ export const extraCourse50: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
-          caption: "Understanding carbon credit protocols and markets.",
+          url: "https://www.youtube.com/watch?v=5ZsclML2zaQ",
+          caption: "Carbon markets 101 — agricultural carbon credit contracts and data.",
         },
         {
           type: "paragraph",
@@ -135,8 +135,8 @@ export const extraCourse50: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=NEFGxu2sVYc",
-          caption: "Carbon measurement techniques and field protocols.",
+          url: "https://www.youtube.com/watch?v=1NeEJ5BiT5g",
+          caption: "MRV explained — how to measure, report and verify carbon emissions.",
         },
         {
           type: "paragraph",
@@ -181,8 +181,8 @@ export const extraCourse50: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
-          caption: "Practical carbon farming field applications.",
+          url: "https://www.youtube.com/watch?v=nfvtosTygvE",
+          caption: "Seven ways to sequester carbon in regenerative agriculture.",
         },
         {
           type: "paragraph",
@@ -227,8 +227,8 @@ export const extraCourse50: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Building and marketing a carbon farming business.",
+          url: "https://www.youtube.com/watch?v=DsJnDrxy-eY",
+          caption: "Carbon farming explained — how carbon markets work for farmers.",
         },
         {
           type: "paragraph",
@@ -273,8 +273,8 @@ export const extraCourse50: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
-          caption: "Future trends and innovations in carbon markets.",
+          url: "https://www.youtube.com/watch?v=xkIOuYDrgEM",
+          caption: "The future of carbon markets for regeneration.",
         },
         {
           type: "paragraph",

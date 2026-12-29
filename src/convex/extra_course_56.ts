@@ -184,8 +184,8 @@ Startup Cost Scenarios:
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
-          caption: "Milk science fundamentals and pasteurization techniques.",
+          url: "https://www.youtube.com/watch?v=i0NeR7zBsJI",
+          caption: "Understanding pasteurization, sterilization and extended shelf life in milk processing.",
         },
         {
           type: "paragraph",
@@ -314,8 +314,8 @@ Batch Pasteurization Protocol:
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=NEFGxu2sVYc",
-          caption: "Cheese making techniques — from fresh to aged varieties.",
+          url: "https://www.youtube.com/watch?v=y9wLhRrj5Ug",
+          caption: "The cheese making process.",
         },
         {
           type: "paragraph",
@@ -438,8 +438,8 @@ Aging Room Requirements:
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
-          caption: "Yogurt and fermented dairy product making demonstration.",
+          url: "https://www.youtube.com/watch?v=c44fQ7WAl-0",
+          caption: "Yogurt production line equipment for liquid milk.",
         },
         {
           type: "paragraph",
@@ -576,8 +576,8 @@ Kefir vs Yogurt Comparison:
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Butter making and ice cream production demonstration.",
+          url: "https://www.youtube.com/watch?v=D8vDSp-fi6s",
+          caption: "How butter is made in a factory.",
         },
         {
           type: "paragraph",
@@ -699,8 +699,8 @@ Revenue per Product Line (50L cream/week):
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
-          caption: "Quality control procedures and food safety in dairy processing.",
+          url: "https://www.youtube.com/watch?v=Yv4PkYDQ_yE",
+          caption: "Food safety in milk and cheese processing.",
         },
         {
           type: "paragraph",
@@ -821,8 +821,8 @@ Disposal Decision Tree:
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
-          caption: "Building a dairy processing business and marketing strategy.",
+          url: "https://www.youtube.com/watch?v=7fMlFqU1tA8",
+          caption: "How to write a dairy farm business plan.",
         },
         {
           type: "paragraph",

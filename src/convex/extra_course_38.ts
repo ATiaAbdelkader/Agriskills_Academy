@@ -43,8 +43,8 @@ export const extraCourse38: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
-          caption: "Introduction and overview.",
+          url: "https://www.youtube.com/watch?v=59pTD4uAEAI",
+          caption: "Intro to animal nutrition.",
         },
         {
           type: "paragraph",
@@ -158,8 +158,8 @@ export const extraCourse38: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Hands-on demonstration.",
+          url: "https://www.youtube.com/watch?v=eGNyNJfJyaA",
+          caption: "Common feeds and their classification in animal nutrition.",
         },
         {
           type: "paragraph",
@@ -278,8 +278,8 @@ export const extraCourse38: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=mHfMFzLJMQU",
-          caption: "Advanced techniques.",
+          url: "https://www.youtube.com/watch?v=kDHabOJED9c",
+          caption: "Methods of feed formulation in animal nutrition.",
         },
         {
           type: "paragraph",
@@ -393,8 +393,8 @@ export const extraCourse38: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=xFQVreJvaXs",
-          caption: "Practical field application.",
+          url: "https://www.youtube.com/watch?v=hMUasS1O3t8",
+          caption: "Rotational grazing part 1 — concept and benefits.",
         },
         {
           type: "paragraph",

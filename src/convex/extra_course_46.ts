@@ -152,8 +152,8 @@ export const extraCourse46: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
-          caption: "Hands-on demonstration.",
+          url: "https://www.youtube.com/watch?v=1ldRnl647uU",
+          caption: "Choosing LED grow lights for tomatoes, lettuce and herbs.",
         },
         {
           type: "resources",
@@ -248,8 +248,8 @@ export const extraCourse46: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=NEFGxu2sVYc",
-          caption: "Advanced techniques.",
+          url: "https://www.youtube.com/watch?v=ROWdKKMeJ1I",
+          caption: "How to build a vertical hydroponic grow tower.",
         },
         {
           type: "resources",
@@ -344,8 +344,8 @@ export const extraCourse46: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
-          caption: "Practical field application.",
+          url: "https://www.youtube.com/watch?v=1YMZ6L4c1CQ",
+          caption: "Greenhouse climate control and process automation.",
         },
         {
           type: "resources",
@@ -440,8 +440,8 @@ export const extraCourse46: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Tools and equipment.",
+          url: "https://www.youtube.com/watch?v=lqoYH9YKpik",
+          caption: "Top hydroponic vegetables to grow for optimal growth.",
         },
         {
           type: "resources",
@@ -536,8 +536,8 @@ export const extraCourse46: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
-          caption: "Troubleshooting and tips.",
+          url: "https://www.youtube.com/watch?v=SsuiS_OcRAQ",
+          caption: "The economics of owning a vertical farming facility.",
         },
         {
           type: "resources",

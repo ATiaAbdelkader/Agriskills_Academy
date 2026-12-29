@@ -493,8 +493,8 @@ export const extraCourse24: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=GkteUqsxAWw",
-          caption: "What integrated pest management (IPM) is and why it works.",
+          url: "https://www.youtube.com/watch?v=7UlKUleJWeE",
+          caption: "Integrated pest management — how IPM controls pests with fewer chemicals.",
         },
         {
           type: "paragraph",

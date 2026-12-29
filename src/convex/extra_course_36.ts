@@ -42,8 +42,8 @@ export const extraCourse36: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
-          caption: "Introduction and overview.",
+          url: "https://www.youtube.com/watch?v=ubANrz13Ysg",
+          caption: "Top five benefits of drones in agriculture.",
         },
         {
           type: "paragraph",
@@ -150,8 +150,8 @@ export const extraCourse36: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=xFQVreJvaXs",
-          caption: "Hands-on demonstration.",
+          url: "https://www.youtube.com/watch?v=SI8FN3ur-9g",
+          caption: "Choosing the right drone for your farm.",
         },
         {
           type: "paragraph",
@@ -258,8 +258,8 @@ export const extraCourse36: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=Qfz3j6QpXMQ",
-          caption: "Advanced techniques.",
+          url: "https://www.youtube.com/watch?v=BF1gMs8X7KU",
+          caption: "Drone flight planning step by step — safety, airspace and weather.",
         },
         {
           type: "paragraph",
@@ -366,8 +366,8 @@ export const extraCourse36: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=mHfMFzLJMQU",
-          caption: "Practical field application.",
+          url: "https://www.youtube.com/watch?v=zz5s74Lcduw",
+          caption: "Multispectral drone analysis — agricultural mapping with NDVI.",
         },
         {
           type: "paragraph",
@@ -474,8 +474,8 @@ export const extraCourse36: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Tools and equipment.",
+          url: "https://www.youtube.com/watch?v=Dn7Q4oIrP3I",
+          caption: "DJI Agras T16 — an agricultural spraying drone.",
         },
         {
           type: "paragraph",
@@ -582,8 +582,8 @@ export const extraCourse36: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=YQ8MvaGO-AE",
-          caption: "Troubleshooting and tips.",
+          url: "https://www.youtube.com/watch?v=n3af0I_QYxA",
+          caption: "How to process RGB and multispectral drone imagery in Pix4D.",
         },
         {
           type: "paragraph",

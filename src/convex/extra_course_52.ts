@@ -89,8 +89,8 @@ export const extraCourse52: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
-          caption: "Snail housing design and environmental setup.",
+          url: "https://www.youtube.com/watch?v=jaAKDacmzMs",
+          caption: "Fixing a large snail farm with a concrete pen housing system.",
         },
         {
           type: "paragraph",
@@ -135,8 +135,8 @@ export const extraCourse52: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=NEFGxu2sVYc",
-          caption: "Snail breeding techniques and hatchery management.",
+          url: "https://www.youtube.com/watch?v=zbVHX2MjufQ",
+          caption: "Snail eggs — incubation and hatching made easy.",
         },
         {
           type: "paragraph",
@@ -181,8 +181,8 @@ export const extraCourse52: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
-          caption: "Snail feeding strategies and nutrition management.",
+          url: "https://www.youtube.com/watch?v=SD6w2qgliws",
+          caption: "The best food for snails for quick growth.",
         },
         {
           type: "paragraph",
@@ -227,8 +227,8 @@ export const extraCourse52: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Harvesting and processing snails for market.",
+          url: "https://www.youtube.com/watch?v=D9fS0IAQRok",
+          caption: "How snails are farmed, harvested and processed.",
         },
         {
           type: "paragraph",
@@ -273,8 +273,8 @@ export const extraCourse52: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
-          caption: "Building and marketing a snail farming business.",
+          url: "https://www.youtube.com/watch?v=QeUpwb8hQfk",
+          caption: "How a backyard snail farm makes R650,000 a year in South Africa.",
         },
         {
           type: "paragraph",

@@ -89,8 +89,8 @@ export const extraCourse53: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=BkV1HjY2NPg",
-          caption: "Rabbit housing design and facility setup.",
+          url: "https://www.youtube.com/watch?v=4loybrmTB04",
+          caption: "Best rabbit cage design for a 15-room rabbit farm.",
         },
         {
           type: "paragraph",
@@ -135,8 +135,8 @@ export const extraCourse53: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=NEFGxu2sVYc",
-          caption: "Rabbit breeding techniques and doe management.",
+          url: "https://www.youtube.com/watch?v=645hDHp8lKc",
+          caption: "How to breed rabbits.",
         },
         {
           type: "paragraph",
@@ -181,8 +181,8 @@ export const extraCourse53: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=9Rp5aUqMSyA",
-          caption: "Rabbit feeding management and nutrition.",
+          url: "https://www.youtube.com/watch?v=75eWYPu6Iow",
+          caption: "Feeding meat rabbits — an overview of rabbit feeds.",
         },
         {
           type: "paragraph",
@@ -227,8 +227,8 @@ export const extraCourse53: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Rabbit health management and disease prevention.",
+          url: "https://www.youtube.com/watch?v=YJp_1BLFmEk",
+          caption: "Top five common rabbit diseases with prevention tips.",
         },
         {
           type: "paragraph",
@@ -273,8 +273,8 @@ export const extraCourse53: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
-          caption: "Rabbit harvesting, processing, and marketing.",
+          url: "https://www.youtube.com/watch?v=qRbHw3NOjWg",
+          caption: "Marketing — how I run my rabbit farming business.",
         },
         {
           type: "paragraph",

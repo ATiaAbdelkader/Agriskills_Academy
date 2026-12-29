@@ -43,8 +43,8 @@ export const extraCourse39: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Introduction and overview.",
+          url: "https://www.youtube.com/watch?v=-NZIvvhGlR0",
+          caption: "Climate change could affect global agriculture within 10 years.",
         },
         {
           type: "paragraph",
@@ -163,8 +163,8 @@ export const extraCourse39: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
-          caption: "Hands-on demonstration.",
+          url: "https://www.youtube.com/watch?v=Xhea403uO3o",
+          caption: "Understanding carbon farming.",
         },
         {
           type: "paragraph",
@@ -279,8 +279,8 @@ export const extraCourse39: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=mHfMFzLJMQU",
-          caption: "Advanced techniques.",
+          url: "https://www.youtube.com/watch?v=zkYBXrthHvY",
+          caption: "Climate-resilient crops — drought, flood and heat tolerant crops for sustainable agriculture.",
         },
         {
           type: "paragraph",
@@ -395,8 +395,8 @@ export const extraCourse39: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=xFQVreJvaXs",
-          caption: "Practical field application.",
+          url: "https://www.youtube.com/watch?v=Kxnk-SNUPz0",
+          caption: "Agricultural water management — understanding our changing climate.",
         },
         {
           type: "paragraph",
@@ -511,8 +511,8 @@ export const extraCourse39: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
-          caption: "Tools and equipment.",
+          url: "https://www.youtube.com/watch?v=7RtMUJXqX6U",
+          caption: "Greenhouse gas emissions in agriculture.",
         },
         {
           type: "paragraph",

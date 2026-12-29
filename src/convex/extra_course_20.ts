@@ -56,8 +56,8 @@ export const extraCourse20: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=skFJkB8n_C0",
-          caption: "Water stress detection using machine learning.",
+          url: "https://www.youtube.com/watch?v=niYA0qrUJiE",
+          caption: "Postharvest handling to maintain the quality of fresh produce — part 1.",
         },
         {
           type: "note",
@@ -167,8 +167,8 @@ export const extraCourse20: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=qBZG3leMZMY",
-          caption: "AI-optimized water management in agriculture.",
+          url: "https://www.youtube.com/watch?v=azoGx5aegNc",
+          caption: "Precooling vegetables — how to remove field heat after harvest.",
         },
         {
           type: "note",
@@ -283,8 +283,8 @@ export const extraCourse20: ExtraCourse = {
         },
         {
           "type": "video",
-          url: "https://www.youtube.com/watch?v=6NX7k5H2Ong",
-          caption: "Drone monitoring for irrigation scheduling.",
+          url: "https://www.youtube.com/watch?v=DdZ46eOFrMs",
+          caption: "How to cure potatoes and onions so they stay fresh for months.",
         },
         {
           type: "resources",
@@ -389,8 +389,8 @@ export const extraCourse20: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=2YJHcGQnpAk",
-          caption: "IoT-based smart irrigation systems.",
+          url: "https://www.youtube.com/watch?v=C00m-iH68Z4",
+          caption: "Packaging operations — postharvest handling of fresh produce.",
         },
         {
           type: "note",
@@ -495,8 +495,8 @@ export const extraCourse20: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=EWDGy0bMCL0",
-          caption: "3D soil moisture mapping technology.",
+          url: "https://www.youtube.com/watch?v=5F2alCp-eE0",
+          caption: "Preventing stored grain pest infestations.",
         },
         {
           type: "note",
@@ -606,8 +606,8 @@ export const extraCourse20: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=PXjktKz9n3k",
-          caption: "Precision irrigation masterclass.",
+          url: "https://www.youtube.com/watch?v=xWu5Cpfsj7w",
+          caption: "What is value addition in agriculture? Examples and benefits.",
         },
         {
           type: "note",

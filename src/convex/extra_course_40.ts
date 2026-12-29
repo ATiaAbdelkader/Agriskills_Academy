@@ -43,8 +43,8 @@ export const extraCourse40: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
-          caption: "Introduction and overview.",
+          url: "https://www.youtube.com/watch?v=sDn3YDO69S8",
+          caption: "Urban farming — an introduction.",
         },
         {
           type: "paragraph",
@@ -163,8 +163,8 @@ export const extraCourse40: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Hands-on demonstration.",
+          url: "https://www.youtube.com/watch?v=0EklopLQqyk",
+          caption: "Hydroponics 101 — a beginner's guide to everything you need to know.",
         },
         {
           type: "paragraph",
@@ -283,8 +283,8 @@ export const extraCourse40: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=mHfMFzLJMQU",
-          caption: "Advanced techniques.",
+          url: "https://www.youtube.com/watch?v=pfVusG9whQg",
+          caption: "Container farming — the good, the bad and the ugly.",
         },
         {
           type: "paragraph",
@@ -399,8 +399,8 @@ export const extraCourse40: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=xFQVreJvaXs",
-          caption: "Practical field application.",
+          url: "https://www.youtube.com/watch?v=-ja-lWBqQns",
+          caption: "Aeroponics 101 — the best way to grow plants.",
         },
         {
           type: "paragraph",
@@ -515,8 +515,8 @@ export const extraCourse40: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pqVMBWhb2dY",
-          caption: "Tools and equipment.",
+          url: "https://www.youtube.com/watch?v=i6wG9GR_eg4",
+          caption: "The urban farming blueprint — building a profitable farm from $7,000.",
         },
         {
           type: "paragraph",

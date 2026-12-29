@@ -56,8 +56,8 @@ export const extraCourse22: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=EWDGy0bMCL0",
-          caption: "Smart storage monitoring technology.",
+          url: "https://www.youtube.com/watch?v=TJ3DUI7NvNk",
+          caption: "Seven ways this farm harvests free water.",
         },
         {
           type: "code",
@@ -172,8 +172,8 @@ export const extraCourse22: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=LEnjAR6AwOo",
-          caption: "Automated quality control systems.",
+          url: "https://www.youtube.com/watch?v=We-gMRrNwNY",
+          caption: "Farm water series — how to construct a farm dam.",
         },
         {
           type: "note",
@@ -283,8 +283,8 @@ export const extraCourse22: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=skFJkB8n_C0",
-          caption: "Machine learning for crop grading and sorting.",
+          url: "https://www.youtube.com/watch?v=yR-t7Kks0EM",
+          caption: "Drip irrigation installation — a practical field demonstration.",
         },
         {
           type: "note",
@@ -394,8 +394,8 @@ export const extraCourse22: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=qBZG3leMZMY",
-          caption: "AI-powered post-harvest quality monitoring.",
+          url: "https://www.youtube.com/watch?v=59_BmECmTZw",
+          caption: "Seven types of sprinkler systems — spray, nozzle, impact, rotor and bubbler.",
         },
         {
           type: "note",
@@ -505,8 +505,8 @@ export const extraCourse22: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=6NX7k5H2Ong",
-          caption: "Drone-based crop maturity assessment.",
+          url: "https://www.youtube.com/watch?v=jpvbfYXKHss",
+          caption: "Irrigation scheduling — how to apply the right amount of water.",
         },
         {
           type: "note",
@@ -616,8 +616,8 @@ export const extraCourse22: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=m6h9qVV8SlQ",
-          caption: "Large-scale food processing and handling.",
+          url: "https://www.youtube.com/watch?v=ql1vopqPPWg",
+          caption: "How to use greywater in the garden.",
         },
         {
           type: "note",

@@ -440,8 +440,8 @@ export const extraCourse43: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pC78-RQMfkk",
-          caption: "Tilapia water and pond management \u2014 best practices for healthy fish growth.",
+          url: "https://www.youtube.com/watch?v=Y1iWEgDjnl4",
+          caption: "How to check water quality in fish farming — simple tests and quick fixes.",
         },
         {
           type: "resources",

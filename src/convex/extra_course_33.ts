@@ -42,8 +42,8 @@ export const extraCourse33: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=4Q8QBiDJiYc",
-          caption: "Smart agriculture system architecture — how 8 microservices form an integrated farming platform.",
+          url: "https://www.youtube.com/watch?v=hXC7vCcg2xo",
+          caption: "Smart farming with IoT — enhancing soil health with IoT technology.",
         },
         {
           type: "paragraph",
@@ -152,8 +152,8 @@ export const extraCourse33: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=bD5tx8uLULQ",
-          caption: "Microservice design patterns for agricultural IoT systems — API Gateway, Circuit Breaker, and event-driven architecture.",
+          url: "https://www.youtube.com/watch?v=Ii4PJTkORcU",
+          caption: "Top seven microservices design patterns for better architecture.",
         },
         {
           type: "paragraph",
@@ -262,8 +262,8 @@ export const extraCourse33: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=uSt3dnHv_No",
-          caption: "JWT authentication and security best practices for agricultural IoT platforms.",
+          url: "https://www.youtube.com/watch?v=Y2H3DXDeS3Q",
+          caption: "JWT explained in under 10 minutes — JSON Web Tokens.",
         },
         {
           type: "paragraph",
@@ -372,8 +372,8 @@ export const extraCourse33: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=rGPu5vNfy5I",
-          caption: "Cloud deployment and DevOps practices for agricultural IoT platforms.",
+          url: "https://www.youtube.com/watch?v=E-YanBx38Cs",
+          caption: "Build a CI/CD pipeline with AWS CodePipeline — training and demo.",
         },
         {
           type: "paragraph",
@@ -482,8 +482,8 @@ export const extraCourse33: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=KkED3kFPvTc",
-          caption: "Flutter mobile development for agricultural applications — offline-first design and field-optimized UX.",
+          url: "https://www.youtube.com/watch?v=1xipg02Wu8s",
+          caption: "Flutter basic training — a 12-minute bootcamp.",
         },
         {
           type: "paragraph",
@@ -592,8 +592,8 @@ export const extraCourse33: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
-          caption: "Scaling production agricultural AI systems — from prototype to serving 10,000+ farmers.",
+          url: "https://www.youtube.com/watch?v=EWS_CIxttVw",
+          caption: "Scalability simply explained in 10 minutes.",
         },
         {
           type: "paragraph",

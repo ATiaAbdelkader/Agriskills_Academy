@@ -492,8 +492,8 @@ export const extraCourse25: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=XWu9N12ddAM",
-          caption: "Finding a market for direct-to-consumer farm products.",
+          url: "https://www.youtube.com/watch?v=bG6bXMhy0Ps",
+          caption: "Should organic food be so expensive? What drives the organic price premium.",
         },
         {
           type: "paragraph",

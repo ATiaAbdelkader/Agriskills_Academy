@@ -483,8 +483,8 @@ export const extraCourse29: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=JVG6KTrAmk4",
-          caption: "Biotechnology and the future of agriculture.",
+          url: "https://www.youtube.com/watch?v=vnAjbc_Hxjo",
+          caption: "Is gene editing the future of farming? CRISPR and the future of crop breeding.",
         },
         {
           type: "paragraph",

@@ -491,8 +491,8 @@ export const extraCourse26: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=lcDzAq51DhI",
-          caption: "Decision support systems in agriculture \u2014 turning data into decisions.",
+          url: "https://www.youtube.com/watch?v=hCy-7L-8pis",
+          caption: "Big data in agriculture — how data analytics lifts farm productivity.",
         },
         {
           type: "paragraph",
