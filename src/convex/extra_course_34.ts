@@ -709,8 +709,8 @@ export const extraCourse34: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0BL42NXimF4",
-          caption: "Plant disease recognition model using deep learning — a hands-on machine learning project.",
+          url: "https://www.youtube.com/watch?v=jJmyfiyNv04",
+          caption: "Plant disease detection with Python and Streamlit — a hands-on TensorFlow tutorial.",
         },
         {
           type: "paragraph",

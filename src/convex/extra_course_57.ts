@@ -37,7 +37,7 @@ export const extraCourse57: ExtraCourse = {
         },
         {
           type: "video",
-          caption: "The Evolution of Precision Crop Monitoring — From visual inspection to AI-powered systems.",
+          caption: "AI in Agriculture: How Artificial Intelligence is Feeding the Future — precision agriculture, autonomous machinery and crop monitoring.",
           url: "https://www.youtube.com/watch?v=qBZG3leMZMY",
         },
         {
@@ -147,8 +147,8 @@ ROI Calculator (500 acres):
         },
         {
           type: "video",
-          caption: "NDVI explained — monitoring crop health with satellite imagery.",
-          url: "https://www.youtube.com/watch?v=rq_twOaoHi8",
+          caption: "NDVI — the Normalized Difference Vegetation Index explained.",
+          url: "https://www.youtube.com/watch?v=rxOMhQwApMc",
         },
         {
           type: "paragraph",
@@ -279,7 +279,7 @@ Google Earth Engine Getting Started:
         },
         {
           type: "video",
-          caption: "Drone Mission Planning for Crop Surveys — Planning, flying, and processing drone data.",
+          caption: "Crop Health Monitoring using Machine Learning — remote sensing and satellite imagery for precision agriculture.",
           url: "https://www.youtube.com/watch?v=skFJkB8n_C0",
         },
         {
@@ -412,7 +412,7 @@ Regulatory Checklist (US — Part 107):
         },
         {
           type: "video",
-          caption: "Building a Crop Disease Detector — Training a CNN model for crop disease identification.",
+          caption: "AI in Ag: Course Overview — a beginner-friendly introduction to how AI is changing crop production, livestock and smart farming.",
           url: "https://www.youtube.com/watch?v=YLTZBnAUGGA",
         },
         {
@@ -538,7 +538,7 @@ Augmentation Impact:
         },
         {
           type: "video",
-          caption: "Building Crop Health Time Series — NDVI profiles, anomaly detection, and yield prediction.",
+          caption: "Drone-Based Crop Monitoring and Counting — a YOLO tutorial for precision agriculture.",
           url: "https://www.youtube.com/watch?v=6NX7k5H2Ong",
         },
         {
@@ -672,7 +672,7 @@ Time Investment by Method:
         },
         {
           type: "video",
-          caption: "From Data to Decision — Building a complete AI crop monitoring workflow.",
+          caption: "Crop Yield Prediction Using Machine Learning — a Remote Sensing & GIS tutorial.",
           url: "https://www.youtube.com/watch?v=BHofwN6lrFM",
         },
         {

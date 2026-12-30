@@ -43,8 +43,8 @@ export const extraCourse56: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=-KaQseyBYF4",
-          caption: "Inside the milk processing plant at McCarty Family Farms — setup and equipment.",
+          url: "https://www.youtube.com/watch?v=0-4PT4THy7k",
+          caption: "How milk is made — inside a modern dairy farm and food factory.",
         },
         {
           type: "paragraph",

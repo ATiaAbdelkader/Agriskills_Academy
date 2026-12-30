@@ -303,8 +303,8 @@ export const extraCourse90: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=P8YKYWaTodg",
-          caption: "The strategies agricultural cooperatives use to grow — growth models that add value for members.",
+          url: "https://www.youtube.com/watch?v=4nCJRrNTlus",
+          caption: "The case for co-ops, the invisible giant of the economy — Anu Puusa at TED.",
         },
         {
           type: "code",

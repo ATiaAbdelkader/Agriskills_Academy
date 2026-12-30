@@ -593,7 +593,7 @@ export const extraCourse30: ExtraCourse = {
         {
           type: "video",
           url: "https://www.youtube.com/watch?v=AuR45OUiO6U",
-          caption: "Watch: Building a Solar-Powered Field Node — antenna mounting, weatherproof enclosures, and battery sizing for off-grid sensors.",
+          caption: "Watch: Building a Solar-Powered Meshtastic Node — antenna mounting, weatherproof enclosures, and battery sizing for off-grid sensors.",
         },
         {
           type: "paragraph",

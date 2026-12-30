@@ -38,7 +38,7 @@ export const extraCourse66: ExtraCourse = {
         { type: "paragraph", text: "Climate Projections (IPCC AR6): By 2050: +1.5-2.5 degrees C global warming, 10-30% change in precipitation patterns, sea level rise threatening coastal farmland, more frequent El Nino/La Nina events. Regional impacts vary -- some areas gain, most lose." },
         { type: "paragraph", text: "Adaptation vs. Mitigation: Adaptation = adjusting farming to survive changed conditions (this course). Mitigation = reducing agriculture's greenhouse gas emissions (cover crops, reduced tillage, efficient inputs). Both are essential." },
         { type: "paragraph", text: "AI's Role: (1) Predict climate impacts at field scale, (2) Recommend adaptation strategies, (3) Optimize water and input use under stress, (4) Model crop-climate interactions, (5) Support climate-smart agriculture decision-making." },
-        { type: "video", caption: "How will climate change impact agriculture? Rutgers Climate Institute explains the effects on New Jersey farms.", url: "https://www.youtube.com/watch?v=t1gCsx5RmPs" },
+        { type: "video", caption: "How climate change could make our food less nutritious — Kristie Ebi at TED.", url: "https://www.youtube.com/watch?v=wzjVT07bcYA" },
         { type: "note", tone: "info", text: "Climate change is a multiplier of existing farm risk: every 1°C of warming cuts global wheat yields by ~6% and maize by ~7%. AI adaptation is not optional — it is the difference between a farm that anticipates change and one that reacts to disaster." },
         {
         type: "resources",

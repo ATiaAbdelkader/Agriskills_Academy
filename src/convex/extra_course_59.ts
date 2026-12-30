@@ -155,7 +155,7 @@ ET₀ Calculation (Simplified Penman-Monteith):
         },
         {
           type: "video",
-          caption: "Setting Up an IoT Irrigation Sensor Network — Sensor selection, placement, and communication architecture.",
+          caption: "Optimizing Nutrient Management, Episode 2: Soil Testing — which soil test you need for a nutrient management plan.",
           url: "https://www.youtube.com/watch?v=sU26o3IJn6o",
         },
         {
@@ -268,7 +268,7 @@ Power Budget (Solar Sensor Node):
         },
         {
           type: "video",
-          caption: "AI Irrigation Decision Algorithms — Comparing rule-based, ML, RL, and MPC approaches.",
+          caption: "Advancing Precision Agriculture For Sustainability — USDA-ARS on AI, robotics and machine learning for site-specific farming.",
           url: "https://www.youtube.com/watch?v=0eqkUqYmq5M",
         },
         {

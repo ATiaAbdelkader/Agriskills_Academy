@@ -635,8 +635,8 @@ export const extraCourse40: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=OR6giFrAspE",
-          caption: "Food Safety Modernization Act — produce safety rules for fruit and vegetable growers.",
+          url: "https://www.youtube.com/watch?v=Pt4G1AH7bhA",
+          caption: "FSMA Produce Safety Rule — how does it apply to my farm?",
         },
         {
           type: "paragraph",

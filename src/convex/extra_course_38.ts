@@ -513,8 +513,8 @@ export const extraCourse38: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=3wvIcSnIGk0",
-          caption: "Silage storage — how to reduce shrink, preserve quality and stay safe.",
+          url: "https://www.youtube.com/watch?v=hUug_KF6vQo",
+          caption: "How to succeed in making quality silage — storage and preservation tips.",
         },
         {
           type: "paragraph",

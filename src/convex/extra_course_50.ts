@@ -43,8 +43,8 @@ export const extraCourse50: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=UNSH_j_QNJA",
-          caption: "What is carbon farming? A short explainer on farming for soil carbon.",
+          url: "https://www.youtube.com/watch?v=Z91QsZA1l_w",
+          caption: "Carbon farming — harnessing the power of the soil.",
         },
         {
           type: "paragraph",

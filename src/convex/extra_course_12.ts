@@ -39,7 +39,7 @@ export const extraCourse12: ExtraCourse = {
         {
           type: "video",
           url: "https://www.youtube.com/watch?v=xJrGeLd-iy8",
-          caption: "Carbon is the fuel of soil biology.",
+          caption: "Carbon to the Rescue — Capturing manure and urine with carbon bedding to make fertilizer, with Joel Salatin.",
         },
         {
           type: "paragraph",

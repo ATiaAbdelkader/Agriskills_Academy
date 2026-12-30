@@ -153,7 +153,7 @@ export const extraCourse13: ExtraCourse = {
         {
           type: "video",
           url: "https://www.youtube.com/watch?v=3mx1574r6zs",
-          caption: "Why agricultural value chains create jobs — and where the margin sits.",
+          caption: "The power of agricultural economics — why it matters most today.",
         },
         {
           type: "note",

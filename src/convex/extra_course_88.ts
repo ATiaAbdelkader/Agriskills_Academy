@@ -414,8 +414,8 @@ export const extraCourse88: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=zRnDnUK0FCo",
-          caption: "Disaster-proofing your farm — how to prepare a farm disaster response plan.",
+          url: "https://www.youtube.com/watch?v=5M410bbwiK0",
+          caption: "Emergency planning on your farm — preparing for severe weather and other emergencies.",
         },
         {
           type: "code",
