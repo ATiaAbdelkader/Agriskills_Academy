@@ -155,8 +155,8 @@ ET₀ Calculation (Simplified Penman-Monteith):
         },
         {
           type: "video",
-          caption: "Optimizing Nutrient Management, Episode 2: Soil Testing — which soil test you need for a nutrient management plan.",
-          url: "https://www.youtube.com/watch?v=sU26o3IJn6o",
+          caption: "Smart irrigation system explained — soil moisture sensors and water use efficiency.",
+          url: "https://www.youtube.com/watch?v=zIesCWeTptc",
         },
         {
           type: "paragraph",

@@ -432,8 +432,8 @@ export const extraCourse10: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=nhdZF4lYAsI",
-          caption: "Optimizing applications — mixing and filling safely.",
+          url: "https://www.youtube.com/watch?v=wKTrNtlNK_g",
+          caption: "Farm safety: proper pesticide mixing and handling.",
         },
         {
           type: "paragraph",

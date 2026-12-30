@@ -389,8 +389,8 @@ export const extraCourse18: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=np9RbtHX6mA",
-          caption: "Soil testing made easy — how to read a soil test report.",
+          url: "https://www.youtube.com/watch?v=UK_L6xVAw_A",
+          caption: "How to understand soil test results — how to read the report and use it to monitor soil nutrient levels.",
         },
         {
           type: "note",
@@ -505,8 +505,8 @@ export const extraCourse18: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=dIeANcCyMYY",
-          caption: "Soil additives — what gypsum and lime do for soil.",
+          url: "https://www.youtube.com/watch?v=oD8zCenTOHA",
+          caption: "Understanding garden calcium — dolomitic lime, gypsum, and how they affect pH.",
         },
         {
           type: "resources",

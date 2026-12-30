@@ -606,8 +606,8 @@ export const extraCourse20: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=xWu5Cpfsj7w",
-          caption: "What is value addition in agriculture? Examples and benefits.",
+          url: "https://www.youtube.com/watch?v=vUpJtmOO2hY",
+          caption: "Farm value-adding masterclass with Joel Salatin — how to add value to farm products.",
         },
         {
           type: "note",

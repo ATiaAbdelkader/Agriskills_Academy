@@ -414,8 +414,8 @@ FCR Comparison:
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=3IbPQsHgLkY",
-          caption: "Egg grading and candling — the quality protocol.",
+          url: "https://www.youtube.com/watch?v=dWxjpM5fwac",
+          caption: "How eggs are graded — inside a grading station with BC Egg.",
         },
         {
           type: "paragraph",

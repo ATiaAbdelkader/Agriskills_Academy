@@ -262,8 +262,8 @@ export const extraCourse13: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=JD3iMr9N0rQ",
-          caption: "Marketing fundamentals for farm businesses — markets, customers, and pricing.",
+          url: "https://www.youtube.com/watch?v=Z0jpyAuQlA4",
+          caption: "Small Farm Marketing 101 — marketing strategies for a small farm.",
         },
         {
           type: "note",
@@ -373,8 +373,8 @@ export const extraCourse13: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=gONtCgANgAs",
-          caption: "Enterprise and crop budgets in real farm decision-making.",
+          url: "https://www.youtube.com/watch?v=ScbrLHV_Q64",
+          caption: "Enterprise budgets and operating expenses — how farm budgets work.",
         },
         {
           type: "code",
@@ -484,8 +484,8 @@ export const extraCourse13: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=pCtmKxp1JY8",
-          caption: "Navigating growth, risk, and accountability in agribusiness.",
+          url: "https://www.youtube.com/watch?v=eCiu0h8KvWY",
+          caption: "An introduction to agricultural risk — the main risks a farm business faces.",
         },
         {
           type: "code",

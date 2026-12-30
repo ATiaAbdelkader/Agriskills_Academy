@@ -227,8 +227,8 @@ export const extraCourse50: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=DsJnDrxy-eY",
-          caption: "Carbon farming explained — how carbon markets work for farmers.",
+          url: "https://www.youtube.com/watch?v=Vc_wBYKXqKs",
+          caption: "What is carbon farming and why is it important?",
         },
         {
           type: "paragraph",

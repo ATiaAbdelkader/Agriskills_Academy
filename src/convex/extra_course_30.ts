@@ -42,8 +42,8 @@ export const extraCourse30: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=bbmKgNuPZMs",
-          caption: "Watch: The Ultimate Guide to IoT Smart Farming — how sensor nodes, gateways, and cloud dashboards fit together end to end.",
+          url: "https://www.youtube.com/watch?v=vrcu2HgMwOw",
+          caption: "How IoT is revolutionising the agriculture industry.",
         },
         {
           type: "paragraph",
@@ -482,8 +482,8 @@ export const extraCourse30: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=izvZF8Ipqkg",
-          caption: "Watch: Agrology's Farm Dashboard — real farmers using Grafana, IoT sensors, and machine learning to fight climate risk.",
+          url: "https://www.youtube.com/watch?v=0mluq0oJk7o",
+          caption: "Build a real-time IoT dashboard — Node-RED, InfluxDB, Grafana and MQTT.",
         },
         {
           type: "paragraph",

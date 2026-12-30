@@ -436,8 +436,8 @@ export const extraCourse11: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=lIzh9ua1iVk",
-          caption: "IPM — how integrated pest management works under cover.",
+          url: "https://www.youtube.com/watch?v=vQGp9HPdTvU",
+          caption: "Greenhouse pest exclusion — scouting and insect monitoring to catch pests early.",
         },
         {
           type: "paragraph",

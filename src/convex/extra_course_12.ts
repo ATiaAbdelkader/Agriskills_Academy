@@ -38,8 +38,8 @@ export const extraCourse12: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=xJrGeLd-iy8",
-          caption: "Carbon to the Rescue — Capturing manure and urine with carbon bedding to make fertilizer, with Joel Salatin.",
+          url: "https://www.youtube.com/watch?v=uAMniWJm2vo",
+          caption: "What is the soil food web — the organisms and microbes that make it up, and how they feed plants.",
         },
         {
           type: "paragraph",

@@ -438,8 +438,8 @@ Aging Room Requirements:
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=c44fQ7WAl-0",
-          caption: "Yogurt production line equipment for liquid milk.",
+          url: "https://www.youtube.com/watch?v=V4MuECi05hc",
+          caption: "The fermentation process in yogurt — how milk becomes yogurt.",
         },
         {
           type: "paragraph",

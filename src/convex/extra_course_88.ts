@@ -508,8 +508,7 @@ export const extraCourse88: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=Ub2jovelmOU",
-          caption: "From climate risk to readiness — a TEDx talk on preparing for climate change.",
+          url: "https://www.youtube.com/watch?v=0wARk2RBetY", caption: "Climate-smart agriculture — options for practices and systems, with Sonja Vermeulen of CCAFS.",
         },
         {
           type: "code",

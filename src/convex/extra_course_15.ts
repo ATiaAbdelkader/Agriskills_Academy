@@ -369,8 +369,8 @@ export const extraCourse15: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=lGeXD34J1V8",
-          caption: "Keeping production records — the backbone of tracking.",
+          url: "https://www.youtube.com/watch?v=tSr0PKRgU0Y",
+          caption: "Farm recordkeeping tools — how records support tracking and budgets.",
         },
         {
           type: "code",

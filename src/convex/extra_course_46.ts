@@ -344,8 +344,8 @@ export const extraCourse46: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=1YMZ6L4c1CQ",
-          caption: "Greenhouse climate control and process automation.",
+          url: "https://www.youtube.com/watch?v=V0U3kIfurXc",
+          caption: "Smart greenhouse technology — how automation is transforming agriculture.",
         },
         {
           type: "resources",

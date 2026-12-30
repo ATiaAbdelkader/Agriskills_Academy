@@ -152,8 +152,8 @@ export const extraCourse49: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=oil1Vn0GLjQ",
-          caption: "Agrivoltaics on orchards — an agri-PV installation by Insolight.",
+          url: "https://www.youtube.com/watch?v=ww-_U7_oQbY",
+          caption: "How solar panels are changing agriculture — agrivoltaics revisited.",
         },
         {
           type: "resources",
