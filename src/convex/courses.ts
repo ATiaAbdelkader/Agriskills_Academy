@@ -566,8 +566,8 @@ const seedCatalog: SeedCourse[] = [
           },
           {
             type: "video",
-            url: "https://www.youtube.com/watch?v=vS3L4kemR6s",
-            caption: "How certificate courses work: lessons, quizzes, and your certificate.",
+            url: "https://www.youtube.com/watch?v=HsWYxfVzX_U",
+            caption: "Online classes: a survival guide — how to learn on your own schedule.",
           },
           {
             type: "list",
@@ -655,8 +655,8 @@ const seedCatalog: SeedCourse[] = [
           },
           {
             type: "video",
-            url: "https://www.youtube.com/watch?v=E7CwqNHn_Ns",
-            caption: "Set up your study toolkit — notes, review, and your progress tracker.",
+            url: "https://www.youtube.com/watch?v=SDfdEMTrbSk",
+            caption: "How to take notes using the Cornell note-taking method.",
           },
           {
             type: "list",
@@ -1183,8 +1183,8 @@ const seedCatalog: SeedCourse[] = [
           },
           {
             type: "video",
-            url: "https://www.youtube.com/watch?v=sDpm3zjRLFI",
-            caption: "The habit of logging as you go — before you leave the field.",
+            url: "https://www.youtube.com/watch?v=QijsZjlvxh4",
+            caption: "How to keep records on the farm — Utah State University Extension.",
           },
           {
             type: "note",
@@ -1261,8 +1261,8 @@ const seedCatalog: SeedCourse[] = [
           },
           {
             type: "video",
-            url: "https://www.youtube.com/watch?v=LP2K7tVXzYg",
-            caption: "Consistent records make clean exports.",
+            url: "https://www.youtube.com/watch?v=HUKr0MSBJXU",
+            caption: "Recordkeeping for the food or farm business — University of Wisconsin Extension.",
           },
           {
             type: "code",
@@ -1339,8 +1339,8 @@ const seedCatalog: SeedCourse[] = [
           },
           {
             type: "video",
-            url: "https://www.youtube.com/watch?v=aa9fTVCWR90",
-            caption: "Sync and export strategies that keep compliance easy.",
+            url: "https://www.youtube.com/watch?v=mVQxUxBmPlQ",
+            caption: "Digitizing farm records — moving from paper to digital.",
           },
           {
             type: "list",
@@ -1420,8 +1420,8 @@ const seedCatalog: SeedCourse[] = [
           },
           {
             type: "video",
-            url: "https://www.youtube.com/watch?v=h0uuIDtT2xU",
-            caption: "Turning logged data into decisions.",
+            url: "https://www.youtube.com/watch?v=pWTEM9bqaMU",
+            caption: "Tech spotlight: telematics — turning machine data into decisions.",
           },
           {
             type: "code",
@@ -1520,7 +1520,7 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "video",
             url: "https://www.youtube.com/watch?v=6l4JPsCUWug",
-            caption: "Two purposes, safety and maintenance — the manual is the map.",
+            caption: "Safety basics — a machine walkaround inspection.",
           },
           {
             type: "list",
@@ -1609,7 +1609,7 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "video",
             url: "https://www.youtube.com/watch?v=E7CwqNHn_Ns",
-            caption: "A note-taking method that works on any technical document.",
+            caption: "Taking notes — Crash Course Study Skills #1, applied to technical documents.",
           },
           {
             type: "code",
@@ -1695,7 +1695,7 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "video",
             url: "https://www.youtube.com/watch?v=6Y_VT14aYSE",
-            caption: "How manufacturers turn safety sections into checklists.",
+            caption: "Pre-operation safety and maintenance inspection — from the John Deere manual.",
           },
           {
             type: "note",
@@ -1781,7 +1781,7 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "video",
             url: "https://www.youtube.com/watch?v=BggoEriIKLo",
-            caption: "Reading spec tables: find your machine, trace the row.",
+            caption: "How to conduct a daily walkaround inspection on a medium wheel loader.",
           },
           {
             type: "code",
@@ -1867,7 +1867,7 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "video",
             url: "https://www.youtube.com/watch?v=V6MXP0NK9hA",
-            caption: "Build your own field manual from the parts that apply to your kit.",
+            caption: "How to note-take and remember more — building your own field reference notes.",
           },
           {
             type: "list",
@@ -1956,7 +1956,7 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "video",
             url: "https://www.youtube.com/watch?v=XIZcC_NRoOE",
-            caption: "The loop in action on real equipment.",
+            caption: "A safety walkaround on your machine — applying the scan-read-review loop on real equipment.",
           },
           {
             type: "note",
@@ -2054,8 +2054,8 @@ const seedCatalog: SeedCourse[] = [
           },
           {
             type: "video",
-            url: "https://www.youtube.com/watch?v=aXY7UiiWVuY",
-            caption: "Soil health principles — composition, organic matter, and structure.",
+            url: "https://www.youtube.com/watch?v=cGxr9N7FjkQ",
+            caption: "Bringing the science of soil health home — USDA NRCS.",
           },
           {
             type: "list",
@@ -2233,8 +2233,8 @@ const seedCatalog: SeedCourse[] = [
           },
           {
             type: "video",
-            url: "https://www.youtube.com/watch?v=xJrGeLd-iy8",
-            caption: "Carbon fuels the biology that builds structure.",
+            url: "https://www.youtube.com/watch?v=elEuxFzbTO0",
+            caption: "Soil organic matter — everything you need to know about organic matter on your farm.",
           },
           {
             type: "code",
@@ -2320,7 +2320,7 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "video",
             url: "https://www.youtube.com/watch?v=qcH9aYIbgF4",
-            caption: "Home chemistry checks: pH and nutrients in practice.",
+            caption: "How to test your garden soil for pH and nutrients with a soil testing kit.",
           },
           {
             type: "note",
@@ -2405,8 +2405,8 @@ const seedCatalog: SeedCourse[] = [
           },
           {
             type: "video",
-            url: "https://www.youtube.com/watch?v=np9RbtHX6mA",
-            caption: "Sampling technique — the same way, every time.",
+            url: "https://www.youtube.com/watch?v=eo2pS9mSZi8",
+            caption: "How to collect a soil sample for lab analysis.",
           },
           {
             type: "list",
@@ -2494,8 +2494,8 @@ const seedCatalog: SeedCourse[] = [
           },
           {
             type: "video",
-            url: "https://www.youtube.com/watch?v=HYrkcfE62Pg",
-            caption: "Interpreting the report so the trend guides the decision.",
+            url: "https://www.youtube.com/watch?v=Jt0cxctzNEo",
+            caption: "Reading your soil test — Ag PhD.",
           },
           {
             type: "code",
@@ -2594,7 +2594,7 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "video",
             url: "https://www.youtube.com/watch?v=np9RbtHX6mA",
-            caption: "What a soil test measures — and what the report means.",
+            caption: "Soil testing made easy — the report explained.",
           },
           {
             type: "list",
@@ -2682,8 +2682,8 @@ const seedCatalog: SeedCourse[] = [
           },
           {
             type: "video",
-            url: "https://www.youtube.com/watch?v=qcH9aYIbgF4",
-            caption: "Testing pH — the master switch in practice.",
+            url: "https://www.youtube.com/watch?v=PPzsBKnxj3g",
+            caption: "How to test and measure your soil pH at home.",
           },
           {
             type: "note",
@@ -2855,7 +2855,7 @@ const seedCatalog: SeedCourse[] = [
           {
             type: "video",
             url: "https://www.youtube.com/watch?v=HYrkcfE62Pg",
-            caption: "Interpreting your soil test results line by line.",
+            caption: "How to interpret your soil test results — UMN Extension.",
           },
           {
             type: "list",
@@ -2943,8 +2943,8 @@ const seedCatalog: SeedCourse[] = [
           },
           {
             type: "video",
-            url: "https://www.youtube.com/watch?v=aa9fTVCWR90",
-            caption: "Recordkeeping strategies for defensible fertility decisions.",
+            url: "https://www.youtube.com/watch?v=xsSmpgx8ncY",
+            caption: "Building a comprehensive nutrient management plan.",
           },
           {
             type: "list",
@@ -3032,8 +3032,8 @@ const seedCatalog: SeedCourse[] = [
           },
           {
             type: "video",
-            url: "https://www.youtube.com/watch?v=LP2K7tVXzYg",
-            caption: "The application log that makes your decisions defensible.",
+            url: "https://www.youtube.com/watch?v=51c5IJwFHFA",
+            caption: "How to keep records at the farm — the format for taking records.",
           },
           {
             type: "code",
@@ -3220,8 +3220,8 @@ const seedCatalog: SeedCourse[] = [
           },
           {
             type: "video",
-            url: "https://www.youtube.com/watch?v=mY80cEx15H0",
-            caption: "Scouting as the foundation of your weekly IPM loop.",
+            url: "https://www.youtube.com/watch?v=QOALTFgOoxM",
+            caption: "Crop scouting — what crop scouting is and why we do it.",
           },
           {
             type: "code",
@@ -3385,8 +3385,8 @@ const seedCatalog: SeedCourse[] = [
           },
           {
             type: "video",
-            url: "https://www.youtube.com/watch?v=vPjViVjHAgA",
-            caption: "Scouting and management that reduce pesticide dependence.",
+            url: "https://www.youtube.com/watch?v=TFuEhRsxDOs",
+            caption: "How to effectively scout for pest problems.",
           },
           {
             type: "note",
