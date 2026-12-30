@@ -373,8 +373,8 @@ export const extraCourse27: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=WHiv1OvXGcI",
-          caption: "How to propagate plants \u2014 cuttings, division, and other methods.",
+          url: "https://www.youtube.com/watch?v=_taBmwyRSyc",
+          caption: "How to propagate any plant — multiply your plants for free.",
         },
         {
           type: "paragraph",

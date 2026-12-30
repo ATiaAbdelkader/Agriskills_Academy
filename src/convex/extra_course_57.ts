@@ -147,8 +147,8 @@ ROI Calculator (500 acres):
         },
         {
           type: "video",
-          caption: "Reading Satellite Imagery for Crop Health — Interpreting multispectral data and vegetation indices.",
-          url: "https://www.youtube.com/watch?v=PXjktKz9n3k",
+          caption: "NDVI explained — monitoring crop health with satellite imagery.",
+          url: "https://www.youtube.com/watch?v=rq_twOaoHi8",
         },
         {
           type: "paragraph",

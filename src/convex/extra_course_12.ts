@@ -450,8 +450,8 @@ export const extraCourse12: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=XQMJK9UYOF4",
-          caption: "Cover cropping for soil health — no-till and low-till strategies.",
+          url: "https://www.youtube.com/watch?v=H-AmHEKVdHE",
+          caption: "What is crop rotation? A Gardening Australia guide.",
         },
         {
           type: "paragraph",

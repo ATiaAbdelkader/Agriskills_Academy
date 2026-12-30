@@ -303,8 +303,8 @@ export const extraCourse90: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=LROi-FTpGwU",
-          caption: "What is a co-op and how does a cooperative business work?",
+          url: "https://www.youtube.com/watch?v=P8YKYWaTodg",
+          caption: "The strategies agricultural cooperatives use to grow — growth models that add value for members.",
         },
         {
           type: "code",

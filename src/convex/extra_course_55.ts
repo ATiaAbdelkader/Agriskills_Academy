@@ -181,8 +181,8 @@ Beekeeping Calendar (Temperate Climate):
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=yvQsI076MHs",
-          caption: "How to prevent swarming \u2014 step-by-step colony management.",
+          url: "https://www.youtube.com/watch?v=cJZ1wc6Zwh0",
+          caption: "Proper hive inspection techniques — a University of Florida beekeeping guide.",
         },
         {
           type: "paragraph",
@@ -308,8 +308,8 @@ Swarm Prevention Signs:
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=Gojj3WviPbE",
-          caption: "Honey harvesting \u2014 how to use a hand-crank extractor.",
+          url: "https://www.youtube.com/watch?v=liUwbNw2XIg",
+          caption: "Harvesting honey — the crushing and straining method.",
         },
         {
           type: "paragraph",
@@ -563,8 +563,8 @@ Diversified Bee Revenue (50 hives):
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=QbgJNFXr8Rw",
-          caption: "Pollination services \u2014 hives, crops, and the pollination business.",
+          url: "https://www.youtube.com/watch?v=JEyIihp9DX4",
+          caption: "Providing a pollination service — a how-to guide from AgriFutures Australia.",
         },
         {
           type: "paragraph",

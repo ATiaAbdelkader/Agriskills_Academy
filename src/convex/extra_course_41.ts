@@ -623,8 +623,8 @@ export const extraCourse41: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=uP1ZiZ4khDM",
-          caption: "The pump characteristic curve — how pump head, flow and efficiency relate.",
+          url: "https://www.youtube.com/watch?v=S80ob2j41RA",
+          caption: "How to calculate total dynamic head for a pump — lift, friction and pressure.",
         },
         {
           type: "paragraph",

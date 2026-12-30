@@ -56,8 +56,8 @@ export const extraCourse19: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=S-nLvEjyApA",
-          caption: "Beekeeping for beginners — what to look for in a healthy colony.",
+          url: "https://www.youtube.com/watch?v=9ePic3dtykk",
+          caption: "How honeybees get their jobs — the roles of queen, workers and drones.",
         },
         {
           type: "note",

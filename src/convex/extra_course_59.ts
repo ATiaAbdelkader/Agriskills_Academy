@@ -37,8 +37,8 @@ export const extraCourse59: ExtraCourse = {
         },
         {
           type: "video",
-          caption: "The Science of Crop Water Needs — Understanding evapotranspiration and water balance.",
-          url: "https://www.youtube.com/watch?v=EWDGy0bMCL0",
+          caption: "Irrigation systems in agriculture — drip, sprinkler and centre pivot explained.",
+          url: "https://www.youtube.com/watch?v=Z9HAy9EYKKs",
         },
         {
           type: "paragraph",
@@ -397,8 +397,8 @@ Performance Comparison (100-acre corn, 5-year average):
         },
         {
           type: "video",
-          caption: "Variable Rate Irrigation in Practice — From soil mapping to prescription maps to calibration.",
-          url: "https://www.youtube.com/watch?v=BHofwN6lrFM",
+          caption: "What is variable rate irrigation — a University of Nebraska explainer.",
+          url: "https://www.youtube.com/watch?v=qfuMtWioS6A",
         },
         {
           type: "paragraph",
@@ -520,8 +520,8 @@ Catch Can Test Protocol:
         },
         {
           type: "video",
-          caption: "AI Water Quality Monitoring — Sensors and ML for irrigation water quality and fertigation optimization.",
-          url: "https://www.youtube.com/watch?v=skFJkB8n_C0",
+          caption: "Five tips for testing the chemical quality of irrigation water.",
+          url: "https://www.youtube.com/watch?v=lkSiSmDwIqw",
         },
         {
           type: "paragraph",
@@ -627,8 +627,8 @@ Water Quality Sensor Budget:
         },
         {
           type: "video",
-          caption: "Building a Complete Smart Irrigation System — End-to-end integration from sensors to automated water application.",
-          url: "https://www.youtube.com/watch?v=qBZG3leMZMY",
+          caption: "Irrigation controller with soil moisture sensor — how sensors drive automatic watering.",
+          url: "https://www.youtube.com/watch?v=Z9Lyp6PdbcE",
         },
         {
           type: "paragraph",

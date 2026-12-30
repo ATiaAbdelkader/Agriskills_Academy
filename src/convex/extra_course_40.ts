@@ -635,8 +635,8 @@ export const extraCourse40: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=_c8L0E-HZ-M",
-          caption: "How urban farming can strengthen a community.",
+          url: "https://www.youtube.com/watch?v=OR6giFrAspE",
+          caption: "Food Safety Modernization Act — produce safety rules for fruit and vegetable growers.",
         },
         {
           type: "paragraph",
