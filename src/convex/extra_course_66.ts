@@ -38,7 +38,7 @@ export const extraCourse66: ExtraCourse = {
         { type: "paragraph", text: "Climate Projections (IPCC AR6): By 2050: +1.5-2.5 degrees C global warming, 10-30% change in precipitation patterns, sea level rise threatening coastal farmland, more frequent El Nino/La Nina events. Regional impacts vary -- some areas gain, most lose." },
         { type: "paragraph", text: "Adaptation vs. Mitigation: Adaptation = adjusting farming to survive changed conditions (this course). Mitigation = reducing agriculture's greenhouse gas emissions (cover crops, reduced tillage, efficient inputs). Both are essential." },
         { type: "paragraph", text: "AI's Role: (1) Predict climate impacts at field scale, (2) Recommend adaptation strategies, (3) Optimize water and input use under stress, (4) Model crop-climate interactions, (5) Support climate-smart agriculture decision-making." },
-        { type: "video", caption: "How climate change will impact agriculture — a Rutgers Climate Institute brief.", url: "https://www.youtube.com/watch?v=t1gCsx5RmPs" },
+        { type: "video", caption: "How will climate change impact agriculture? Rutgers Climate Institute explains the effects on New Jersey farms.", url: "https://www.youtube.com/watch?v=t1gCsx5RmPs" },
         { type: "note", tone: "info", text: "Climate change is a multiplier of existing farm risk: every 1°C of warming cuts global wheat yields by ~6% and maize by ~7%. AI adaptation is not optional — it is the difference between a farm that anticipates change and one that reacts to disaster." },
         {
         type: "resources",
@@ -80,7 +80,7 @@ export const extraCourse66: ExtraCourse = {
         { type: "paragraph", text: "Downscaling: Global models (10-25km resolution) to regional models (1-5km) to field-scale estimates (100m-1km). AI statistical downscaling uses terrain, land use, and local station data to create hyper-local forecasts. Critical for field-specific decisions." },
         { type: "paragraph", text: "Seasonal Forecasting: Extended outlooks (1-6 months) using climate models, ocean temperatures (ENSO, IOD), and ML pattern recognition. Seasonal forecasts guide: crop selection, planting timing, water allocation, and input purchasing decisions months in advance." },
         { type: "paragraph", text: "Frost Prediction: AI models combining temperature, humidity, wind, cloud cover, and terrain data predict frost probability at field level. Alert systems with 6-12 hour lead time enable protective measures: irrigation, covers, smudge pots, wind machines." },
-        { type: "video", caption: "Weather forecasting for farmers — how forecasts are made and used.", url: "https://www.youtube.com/watch?v=cMiSgXrThd0" },
+        { type: "video", caption: "Weather forecasting — how farmers manage and make decisions around weather conditions.", url: "https://www.youtube.com/watch?v=cMiSgXrThd0" },
         { type: "note", tone: "info", text: "AI weather models shine at the scales farmers need — field-level, 1–15 day outlooks. A 12-hour head start on a frost or spray-window event is worth more than a perfect 30-day forecast. Treat AI forecasts as decision support, not certainty: always pair them with on-farm sensors." },
         {
         type: "resources",
@@ -122,7 +122,7 @@ export const extraCourse66: ExtraCourse = {
         { type: "paragraph", text: "Drought-Resilient Crop Selection: AI recommends crop varieties with specific drought tolerance traits based on: expected drought severity, timing, soil water-holding capacity, and available irrigation. Dynamic variety recommendations that change with seasonal forecasts." },
         { type: "paragraph", text: "Deficit Irrigation Strategy: During drought, AI optimizes limited water allocation: prioritize highest-value crops, target critical growth stages, schedule irrigation for minimum evaporation loss (night/early morning), and implement regulated deficit irrigation." },
         { type: "paragraph", text: "Water Banking: AI identifies opportunities for underground water storage during wet periods (managed aquifer recharge) and optimal extraction timing during dry periods. Models balance current needs with long-term aquifer sustainability." },
-        { type: "video", caption: "How farmers reshaped a region and solved drought — water management at landscape scale.", url: "https://www.youtube.com/watch?v=79VUAFq2rbg" },
+        { type: "video", caption: "How farmers reshaped a region and solved drought — a 45-year water harvesting project in Rajasthan.", url: "https://www.youtube.com/watch?v=79VUAFq2rbg" },
         { type: "note", tone: "warn", text: "Drought is a slow emergency — by the time leaves wilt, yield loss is already locked in. Trigger irrigation decisions from soil-moisture thresholds and seasonal outlooks instead of visual symptoms, and you cut water use 20–40% while protecting yield." },
         {
         type: "resources",
@@ -206,7 +206,7 @@ export const extraCourse66: ExtraCourse = {
         { type: "paragraph", text: "Protective Strategies: (1) Overhead irrigation for evaporative cooling (5-8 degrees C reduction), (2) Kaolin particle film application (reflects sunlight), (3) Shade structures for high-value crops, (4) Adjusted planting dates to avoid peak heat, (5) Heat-tolerant variety selection." },
         { type: "paragraph", text: "Livestock Heat Stress: Temperature-Humidity Index (THI) above 72 causes stress in dairy cattle. AI monitors barn conditions, recommends ventilation adjustments, and triggers cooling systems (fans, misters). Reduces heat-related mortality and maintains milk production." },
         { type: "paragraph", text: "Night Temperature Importance: High nighttime temperatures (above 20 degrees C for rice, 25 degrees C for corn) increase respiration, reducing grain fill. AI models that predict nighttime temperature minima help farmers optimize irrigation timing for evaporative cooling during critical nights." },
-        { type: "video", caption: "How heat stress affects your plants — signs, effects and protective steps.", url: "https://www.youtube.com/watch?v=D7U6NWo7Qqg" },
+        { type: "video", caption: "How heat stress affects your plants and more.", url: "https://www.youtube.com/watch?v=D7U6NWo7Qqg" },
         { type: "note", tone: "info", text: "Heat stress costs are invisible until the invoice arrives: 30°C+ at flowering can cut yields 10–25%. Shade, timed irrigation, and heat-tolerant varieties are cheap insurance once AI flags an event 5–7 days out." },
         {
         type: "resources",
@@ -249,7 +249,7 @@ export const extraCourse66: ExtraCourse = {
         { type: "paragraph", text: "Climate-Smart Variety Selection: AI matches crop varieties to projected future conditions. Models consider: heat tolerance, drought resistance, flood tolerance, disease resistance under warmer conditions, and yield stability across variable weather." },
         { type: "paragraph", text: "Financial Resilience: AI optimizes farm financial planning under climate uncertainty: insurance product selection, forward contracting strategies, diversified income streams, and contingency fund management. Monte Carlo simulations model 1000+ weather scenarios." },
         { type: "paragraph", text: "Community Resilience: AI-powered early warning systems serve farming communities, not just individual farms. Shared infrastructure (community weather stations, cooperative water management), knowledge sharing networks, and collective insurance schemes all benefit from AI coordination." },
-        { type: "video", caption: "Climate-resilient agriculture — technologies that help farms adapt.", url: "https://www.youtube.com/watch?v=g0wkT3mf80U" },
+        { type: "video", caption: "Climate-resilient agriculture technology — also known as climate-smart agriculture technology.", url: "https://www.youtube.com/watch?v=g0wkT3mf80U" },
         { type: "paragraph", text: "The Path Forward: AI alone won't solve climate change in agriculture. It must be combined with policy support (subsidies for adaptation, climate insurance), infrastructure investment (irrigation, storage, connectivity), farmer training, and equitable technology access. AI is a tool -- people make the difference." },
         { type: "note", tone: "info", text: "Resilience is a portfolio, not a single fix: diversification, soil organic matter, water storage, and early-warning tools compound. Each 1% of soil organic matter stores roughly 20,000 gallons of plant-available water per acre — your first line of defense against both drought and flood." },
         {

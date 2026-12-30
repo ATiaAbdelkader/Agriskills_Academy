@@ -627,7 +627,7 @@ Water Quality Sensor Budget:
         },
         {
           type: "video",
-          caption: "Irrigation controller with soil moisture sensor — how sensors drive automatic watering.",
+          caption: "NODE-BT irrigation controller with SC-PROBE soil moisture sensor — install, set up and program it.",
           url: "https://www.youtube.com/watch?v=Z9Lyp6PdbcE",
         },
         {
