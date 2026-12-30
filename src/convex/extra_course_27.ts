@@ -154,7 +154,7 @@ export const extraCourse27: ExtraCourse = {
         {
           type: "video",
           url: "https://www.youtube.com/watch?v=Dl9taMu-VG4",
-          caption: "Seed treatment \u2014 scarification, stratification, and soaking.",
+          caption: "Seed germination — scarification, stratification, and soaking.",
         },
         {
           type: "paragraph",

@@ -264,7 +264,7 @@ export const extraCourse15: ExtraCourse = {
         {
           type: "video",
           url: "https://www.youtube.com/watch?v=_FRIhI28OpU",
-          caption: "How to create a farm business plan — University of Maine Cooperative Extension.",
+          caption: "How to create a farm business plan — from the University of Maine.",
         },
         {
           type: "code",

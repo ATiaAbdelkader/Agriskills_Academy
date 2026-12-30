@@ -46,8 +46,8 @@ export const extraCourse13: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=LpY8Ttez6AQ",
-          caption: "What agribusiness actually covers — inputs, production, and distribution.",
+          url: "https://www.youtube.com/watch?v=xZx5u8LDMvA",
+          caption: "Everything you need to know about agribusiness — the Corporate Finance Institute explains.",
         },
         {
           type: "note",
@@ -152,8 +152,8 @@ export const extraCourse13: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=3mx1574r6zs",
-          caption: "The power of agricultural economics — why it matters most today.",
+          url: "https://www.youtube.com/watch?v=1ctigfy15Hw",
+          caption: "Understanding the food supply chain — from the farm to the consumer.",
         },
         {
           type: "note",
@@ -596,7 +596,7 @@ export const extraCourse13: ExtraCourse = {
         {
           type: "video",
           url: "https://www.youtube.com/watch?v=heTxEsrPVdQ",
-          caption: "From start to scale — a step-by-step farm business guide.",
+          caption: "How to start a small farm — a step-by-step guide.",
         },
         {
           type: "code",

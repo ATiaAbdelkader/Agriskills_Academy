@@ -537,7 +537,7 @@ export const extraCourse11: ExtraCourse = {
         {
           type: "video",
           url: "https://www.youtube.com/watch?v=NtnV_gviDfY",
-          caption: "Know your structures: the components of a smart greenhouse.",
+          caption: "DIY smart greenhouse control unit — the essential components explained.",
         },
         {
           type: "paragraph",

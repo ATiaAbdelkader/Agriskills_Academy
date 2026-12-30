@@ -262,8 +262,8 @@ export const extraCourse32: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=BvfvNZohBA0",
-          caption: "Fine-tuning EfficientNet for image classification explained.",
+          url: "https://www.youtube.com/watch?v=3svIm5UC94I",
+          caption: "EfficientNet explained — how compound scaling balances network depth, width and resolution.",
         },
         {
           type: "paragraph",

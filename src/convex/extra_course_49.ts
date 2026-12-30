@@ -344,8 +344,8 @@ export const extraCourse49: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=nnz896lv34g",
-          caption: "The truth about grazing livestock under solar panels.",
+          url: "https://www.youtube.com/watch?v=MiWXCfzelxw",
+          caption: "Can solar panels and cows coexist — agrivoltaics research in Minnesota.",
         },
         {
           type: "resources",

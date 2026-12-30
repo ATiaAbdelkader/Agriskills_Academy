@@ -279,8 +279,8 @@ Google Earth Engine Getting Started:
         },
         {
           type: "video",
-          caption: "Crop Health Monitoring using Machine Learning — remote sensing and satellite imagery for precision agriculture.",
-          url: "https://www.youtube.com/watch?v=skFJkB8n_C0",
+          caption: "Mapping a field with a multispectral drone — DJI Mavic 3M in the field.",
+          url: "https://www.youtube.com/watch?v=J1rnlL0C6wA",
         },
         {
           type: "paragraph",
@@ -412,8 +412,8 @@ Regulatory Checklist (US — Part 107):
         },
         {
           type: "video",
-          caption: "AI in Ag: Course Overview — a beginner-friendly introduction to how AI is changing crop production, livestock and smart farming.",
-          url: "https://www.youtube.com/watch?v=YLTZBnAUGGA",
+          caption: "Counting plants with a drone, AI and computer vision — does it really work?",
+          url: "https://www.youtube.com/watch?v=jTgc87HeAcw",
         },
         {
           type: "paragraph",

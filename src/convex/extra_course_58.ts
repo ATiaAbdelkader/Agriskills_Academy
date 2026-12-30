@@ -37,8 +37,8 @@ export const extraCourse58: ExtraCourse = {
         },
         {
           type: "video",
-          caption: "Crop yield prediction using machine learning and remote sensing — foundations.",
-          url: "https://www.youtube.com/watch?v=ZE6AwBa7TNc",
+          caption: "Crop yield prediction with satellite data and linear regression in Google Earth Engine.",
+          url: "https://www.youtube.com/watch?v=2aUz0mRYEEA",
         },
         {
           type: "paragraph",

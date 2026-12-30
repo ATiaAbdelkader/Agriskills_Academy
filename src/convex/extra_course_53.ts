@@ -273,8 +273,8 @@ export const extraCourse53: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=qRbHw3NOjWg",
-          caption: "Marketing — how I run my rabbit farming business.",
+          url: "https://www.youtube.com/watch?v=0xco7EHMWE4",
+          caption: "Five ways to make money with rabbits — selling and marketing your herd.",
         },
         {
           type: "paragraph",

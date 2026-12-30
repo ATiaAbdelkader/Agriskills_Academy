@@ -153,7 +153,7 @@ export const extraCourse31: ExtraCourse = {
         {
           type: "video",
           url: "https://www.youtube.com/watch?v=DkLQtGqQedo",
-          caption: "Watch: Introduction to Feature Engineering — turning raw soil and weather readings into model-ready inputs.",
+          caption: "Introduction to feature engineering in machine learning — turning raw data into model-ready inputs.",
         },
         {
           type: "paragraph",
