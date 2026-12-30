@@ -616,8 +616,8 @@ export const extraCourse22: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=ql1vopqPPWg",
-          caption: "How to use greywater in the garden.",
+          url: "https://www.youtube.com/watch?v=f-sRcVkZ9yg",
+          caption: "How to Recycle Waste Water Using Plants",
         },
         {
           type: "note",

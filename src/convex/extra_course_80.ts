@@ -34,8 +34,8 @@ export const extraCourse80: ExtraCourse = {
         { type: "paragraph", text: "In hydroponics, water IS the growing medium. Source water chemistry determines everything downstream: which nutrients you can dose, pH stability, and clogging risk. Start every system design with a full water analysis covering alkalinity, hardness, EC, chloride, sodium, boron, iron, and bicarbonates. A $30 lab test saves thousands in troubleshooting." },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=1usCvL-Tn2M",
-          caption: "How to measure and adjust pH, EC, and water quality in hydroponics.",
+          url: "https://www.youtube.com/watch?v=SvksjH9gedQ",
+          caption: "What are pH, EC, TDS, and PPM and How Are They Connected?",
         },
         { type: "paragraph", text: "Water Source Comparison: Municipal water (0.5-1.0 EC, chlorinated, 50-200 alkalinity) requires dechlorination and pH adjustment. Well water varies wildly (0.3-3.0 EC) and needs full lab analysis. Rainwater (0.0-0.1 EC) is ideal but needs collection infrastructure and calcium supplementation. RO water (0.0-0.05 EC) gives total control but wastes 25-50% as reject water and strips all minerals." },
         { type: "paragraph", text: "Alkalinity Deep Dive: Alkalinity measures bicarbonate (HCO3-) and carbonate (CO3--) ions that resist pH change. Water at 200 ppm alkalinity requires roughly 1 mL of 10% phosphoric acid per gallon to reach pH 5.8, compared to 0.1 mL for water at 20 ppm alkalinity. The relationship is linear — every 50 ppm alkalinity adds approximately $15-25/year in acid costs per 100 gallons of system volume. This is why commercial growers invest $500-2,000 in RO systems for their source water." },

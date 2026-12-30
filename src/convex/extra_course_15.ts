@@ -475,8 +475,8 @@ export const extraCourse15: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=Nwl7PquhU5U",
-          caption: "An introduction to project risk management.",
+          url: "https://www.youtube.com/watch?v=x7A9idByPA4",
+          caption: "What Is Risk Management In Projects?",
         },
         {
           type: "code",

@@ -450,8 +450,8 @@ export const extraCourse12: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=H-AmHEKVdHE",
-          caption: "What is crop rotation? A Gardening Australia guide.",
+          url: "https://www.youtube.com/watch?v=XeNA6XdMoF8",
+          caption: "Crop Rotation Made Simple - Rotate Your Vegetable Beds for Healthier Produce",
         },
         {
           type: "paragraph",

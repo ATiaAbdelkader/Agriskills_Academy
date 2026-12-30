@@ -277,8 +277,8 @@ export const extraCourse42: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=SbzedftrQJw",
-          caption: "How to set up a black soldier fly farm — a step-by-step guide.",
+          url: "https://www.youtube.com/watch?v=qc7xCVuJJCs",
+          caption: "Black Soldier Fly Farming at Home: How to Set Up a BSF Composting Bin",
         },
         {
           type: "paragraph",
