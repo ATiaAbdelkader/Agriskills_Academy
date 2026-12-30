@@ -43,8 +43,8 @@ export const extraCourse53: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
-          caption: "Introduction to rabbit farming and breed selection.",
+          url: "https://www.youtube.com/watch?v=3CNwxQ_BISU",
+          caption: "Rabbit farming — everything you need to know about raising rabbits.",
         },
         {
           type: "paragraph",

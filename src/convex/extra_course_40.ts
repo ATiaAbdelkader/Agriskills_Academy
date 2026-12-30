@@ -634,6 +634,11 @@ export const extraCourse40: ExtraCourse = {
           text: "An urban farm lives closer to its neighbours and its regulators than a rural one, so compliance comes first. The common permit areas are: zoning and land use (is growing and selling allowed on the site?), water (is the supply potable or tested to a standard fit for food crops?), food safety (if you sell to restaurants or a farmers market you will need documented hygiene and traceability), structures (hoop houses and stands need building and electrical checks), and waste (compost operations and wash water have rules in built-up areas). Visit your local planning office before you build, not after — one conversation prevents months of rework.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=_c8L0E-HZ-M",
+          caption: "How urban farming can strengthen a community.",
+        },
+        {
           type: "paragraph",
           text: "The weekly operating rhythm of an urban farm is tight because space and time are expensive. The essentials are: a crop plan that tracks every bed or tray from seeding to harvest, a water and fertility schedule tuned to the system (soil beds, containers, or hydroponics each differ), harvest windows set by market days, and a hygiene routine — clean harvest containers, washed and chilled produce, and records of what left the farm and where it went. Because urban farms often sell direct, quality mistakes reach the customer immediately: one bad batch can cost a restaurant account that took a year to win.",
         },

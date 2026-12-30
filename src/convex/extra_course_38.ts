@@ -512,6 +512,11 @@ export const extraCourse38: ExtraCourse = {
           text: "Feed is at its highest quality the moment it is harvested; everything after that is loss prevention. Grain must be dry before storage — corn below 14% moisture, soybeans below 12% — because moisture above these levels lets moulds and insects multiply and heat the bin. Hay should be baled at 15-18% moisture; wetter hay heats in the stack and can reach spontaneous-combustion temperatures. Silage is the opposite: it must be wet enough (30-35% dry matter) to pack and ferment anaerobically. Getting moisture right at storage time is the single highest-leverage act in feed management.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=3wvIcSnIGk0",
+          caption: "Silage storage — how to reduce shrink, preserve quality and stay safe.",
+        },
+        {
           type: "paragraph",
           text: "Silage quality is decided in the first 48 hours after chopping. The crop must be cut at the right stage, chopped to the right length (about 1-2 cm), packed to exclude air (at least 240 kg of dry matter per cubic metre), and sealed immediately. Lactic-acid bacteria then ferment the sugars, driving pH down to 3.8-4.2, which preserves the feed. Errors show up as losses: slow or poor packing leaves air pockets that allow yeasts and moulds to burn feed (visible as heating and a sweet, mouldy smell); a torn cover lets oxygen back in at the face. Feed out at least 15-30 cm per day across the face and reseal after every removal to keep the exposed surface small.",
         },
@@ -616,6 +621,11 @@ export const extraCourse38: ExtraCourse = {
         {
           type: "paragraph",
           text: "Body condition scoring (BCS) turns a visual judgement into a repeatable measurement. Dairy and beef cattle are scored 1-9 (1 emaciated, 9 obese), sheep and goats 1-5, and pigs 1-5. You assess fat cover over the loin, ribs, and tail head by feel, not just sight. Condition at key moments drives the whole production cycle: cows that calve at BCS 3.0-3.5 (on the 1-9 scale) cycle sooner and conceive better; ewes that lamb at 3.0 (on 1-5) rear stronger lambs. Animals that calve too thin take months to recover fertility; animals that calve too fat are prone to metabolic disease and difficult births.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=wASXNn_CTCU",
+          caption: "How to score body condition in dairy cows — a Penn State Extension guide.",
         },
         {
           type: "paragraph",

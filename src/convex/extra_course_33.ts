@@ -701,6 +701,11 @@ export const extraCourse33: ExtraCourse = {
           text: "Integrating satellite and remote sensing data transforms smart agriculture systems from field-level monitoring to regional intelligence. NASA, ESA, and commercial providers offer petabytes of free and low-cost satellite imagery that, when processed through cloud-based pipelines, provide crop health maps, soil moisture estimates, and yield predictions at scales impossible with ground sensors alone. This module covers the satellite data ecosystem, processing pipelines, and how to integrate remote sensing into your smart agriculture architecture."
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=E1otyRtbV38",
+          caption: "Downloading Sentinel-2 satellite images and calculating NDVI in QGIS.",
+        },
+        {
           type: "paragraph",
           text: "Key Satellite Data Sources: (1) Sentinel-2 (ESA, free) — 10m resolution, 5-day revisit, 13 spectral bands including red-edge for vegetation health; (2) Landsat 8/9 (NASA/USGS, free) — 30m resolution, 16-day revisit, thermal band for surface temperature; (3) MODIS (NASA, free) — 250m-1km resolution, daily revisit, 20+ years of continuous data; (4) Planet Labs ($100-500/mo) — 3-5m resolution, daily revisit, commercial high-res; (5) Sentinel-1 SAR (ESA, free) — radar imagery that works through clouds and at night, critical for tropical regions with persistent cloud cover."
         },
@@ -811,6 +816,11 @@ export const extraCourse33: ExtraCourse = {
         {
           type: "paragraph",
           text: "The open-source agriculture ecosystem provides hundreds of tools, datasets, and frameworks that dramatically accelerate smart agriculture development. Knowing which tools exist — and when to use them — saves months of redundant work. This module surveys the most impactful open-source resources organized by smart agriculture layer: data collection, processing, modeling, and application."
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=PXk6YkGv8H0",
+          caption: "How farmers use open-source data to manage and benefit from their soil.",
         },
         {
           type: "paragraph",

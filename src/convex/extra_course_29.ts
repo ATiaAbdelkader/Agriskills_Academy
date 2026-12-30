@@ -592,6 +592,11 @@ export const extraCourse29: ExtraCourse = {
           text: "Regulatory routes differ sharply by country and by technology. In the United States, three agencies share oversight: USDA-APHIS regulates field trials and environmental release, EPA regulates pesticidal traits (such as Bt) and sets refuge requirements, and FDA handles food and feed safety. The European Union applies a single strict regime: every GMO must pass an EFSA risk assessment and receive Commission authorisation, valid for 10 years and renewable, with mandatory labeling for food containing more than 0.9% approved GMO ingredients. Japan, Brazil, Argentina, and Australia each authorise specific events through their own systems. The practical consequence for a farmer is that a trait approved in one market may be unapproved in another — variety choice must follow the destination market, not just agronomy.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=-RW5aRphVFw",
+          caption: "GMOs and food safety — a guide from the U.S. Food and Drug Administration.",
+        },
+        {
           type: "paragraph",
           text: "Labeling and segregation define market access. Non-GMO and organic buyers require documented separation through identity-preservation (IP) contracts that specify testing, tolerance levels, and audit trails. Organic standards prohibit GMO seed entirely and require growers to show measures that prevent contamination: buffers, dedicated or cleaned equipment, and harvest records. A farmer supplying a premium non-GMO chain therefore forgoes GM traits completely, and the premium must exceed the yield or cost advantage the GM variety would bring. Meanwhile, conventional commodity buyers rarely care which event is planted as long as it is approved for their market — which is why commodity-scale farms and export-oriented growers face very different decisions.",
         },

@@ -627,6 +627,11 @@ export const extraCourse37: ExtraCourse = {
           text: "Price risk is the second great risk of farming after production risk. Because food demand is inelastic, a small surplus or shortage can swing prices 30-50%, and the Cobweb cycle means the market price at your harvest may have little to do with the price when you planted. The goal of a marketing plan is not to predict prices but to remove the gamble: decide in advance what prices are acceptable and use the tools available to lock them in.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=W6NfmAulzBI",
+          caption: "Understanding commodity futures and options for farm price risk management.",
+        },
+        {
           type: "paragraph",
           text: "The price-risk ladder starts at the simplest tool. A cash sale at harvest pays today’s price with no obligation beyond delivery. A forward contract agrees a price and quantity with a buyer before harvest — you give up upside for certainty, and the buyer takes the risk of supply. Deferred pricing delivers the crop now but prices it later, useful when you believe prices will rise. Futures contracts standardise delivery at an exchange; hedging with futures locks a price by taking an opposite position. Options are the flexible tool: buying a put option sets a price floor while leaving the upside open — you pay a premium for that insurance.",
         },

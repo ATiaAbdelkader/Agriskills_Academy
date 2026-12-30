@@ -708,6 +708,11 @@ export const extraCourse34: ExtraCourse = {
           text: "This module provides hands-on exercises using real-world agricultural datasets from open-source repositories. Learning ML pipelines is most effective when applied to actual agricultural data — not toy datasets. These exercises progress from simple classification to production-grade pipelines, using datasets that the global agricultural AI community has validated and benchmarked against."
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=0BL42NXimF4",
+          caption: "Plant disease recognition model using deep learning — a hands-on machine learning project.",
+        },
+        {
           type: "paragraph",
           text: "Dataset 1: PlantVillage (54,306 images, 38 classes). The most widely-used crop disease dataset in agricultural ML research. Contains high-resolution images of healthy and diseased leaves across 14 crop species: apple, blueberry, cherry, corn, grape, orange, peach, pepper, potato, raspberry, soybean, squash, strawberry, and tomato. Each image is labeled by crop species, disease type, and severity. Available on Kaggle and GitHub. Use cases: disease detection model training, transfer learning benchmarking, data augmentation testing."
         },

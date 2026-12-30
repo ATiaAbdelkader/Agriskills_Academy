@@ -626,6 +626,11 @@ export const extraCourse39: ExtraCourse = {
           text: "Climate-smart planning turns general concern into a ranked, costed list of actions. The sequence is: (1) assess — identify which climate hazards (heat, drought, flood, storm, shifting seasons) actually threaten your enterprises, using local records and the projections for your region; (2) prioritise — score each hazard by likelihood and impact on your specific crops and livestock; (3) respond — choose actions that cut the biggest risks first; and (4) review — revisit the plan every year as weather records and projections update.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=q7JnJ0oBa94",
+          caption: "Climate-smart agriculture in action — how farmers adapt to a changing climate.",
+        },
+        {
           type: "paragraph",
           text: "The organising principle is no-regret: prefer actions that pay for themselves even if the climate changes less than feared. Building soil organic matter, capturing and storing water, diversifying enterprises, and choosing resilient varieties all improve the farm in normal years and protect it in bad ones. Regret actions — big irrigation dams, expensive structures built for one extreme scenario — wait until the risk is demonstrated. Insurance and safety nets sit alongside physical measures: index insurance and diversified contracts do not stop a drought, but they keep a bad year from becoming a farm-ending year.",
         },

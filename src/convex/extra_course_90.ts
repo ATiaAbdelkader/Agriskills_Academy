@@ -37,6 +37,11 @@ export const extraCourse90: ExtraCourse = {
           text: "A lone farmer selling two tons of maize takes the price the buyer offers; a group selling two hundred tons negotiates the grade, the timing and the terms. That is the entire cooperative advantage in one sentence — aggregation converts smallholder weakness into market power. The benefits stack: inputs bought in bulk cost 10–30% less; produce sold in volume earns better grades and prices; services (credit, insurance, transport, storage) become affordable only at group scale; and risk spreads — a failed season for one member does not end the group. Organization is not an act of faith; it is an economic calculation, and the calculation is what this module teaches you to run before you recruit a single member.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=M6HEU-01Diw",
+          caption: "Co-op 101 — the economic benefits of farmer cooperatives.",
+        },
+        {
           type: "code",
           text: "THE AGGREGATION MATH (fill in your numbers)\n\nProduct: ____________  Volume per member: ______ kg\n\nALONE:\n  Price at farm gate          ______ /kg\n  minus transport & losses    ______ /kg\n  = net per kg                ______\n\nORGANIZED (volume + grading + timing):\n  Wholesale price             ______ /kg\n  minus pooled transport      ______ /kg\n  minus storage/processing    ______ /kg\n  minus management levy       ______ /kg\n  = net per kg                ______\n\nGap per kg: ______  × volume = extra income\n\nBreak-even membership: number of members needed\n  to fill one truck/container: ______ members\n\nIf the gap is positive, the case writes itself.\nIf it is zero, organize for services (credit,\ninsurance, training) instead of price.",
         },
@@ -83,6 +88,11 @@ export const extraCourse90: ExtraCourse = {
         {
           type: "paragraph",
           text: "Not every farmer group is a cooperative, and not every cooperative is the same kind. The main types: marketing cooperatives (pool, grade and sell members' produce — the classic and usually the first), supply cooperatives (bulk-buy inputs: seed, fertilizer, feed, fuel), service cooperatives (shared machinery, storage, transport, processing), and credit/savings cooperatives (member savings and loans — often the financial engine that makes the others work). A common progression is: start as an informal group (a marketing club), formalize into a registered cooperative, then add services one at a time. The seven cooperative principles — voluntary and open membership, democratic member control (one member, one vote), member economic participation, autonomy and independence, education/training/information, cooperation among cooperatives, and concern for community — are what make the structure different from an investor-owned company: the members own it, control it, and benefit from it.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=KJTf4PuTy64",
+          caption: "The seven principles of co-operation explained.",
         },
         {
           type: "code",
@@ -133,6 +143,11 @@ export const extraCourse90: ExtraCourse = {
           text: "Forming a cooperative is a project with steps, not a meeting that happens by itself. The path: (1) a core group of 5–15 committed farmers — not the whole village, just the believers; (2) a feasibility check using the aggregation math from Module 1; (3) drafting bylaws — the constitution that fixes membership, voting, capital, board powers and profit sharing; (4) registration with the government cooperative authority (and any sector regulator); (5) raising initial capital (registration fees, share capital, small member levies); and (6) launching with one pilot activity. Most countries have a cooperative act, registration support and, often, subsidized technical assistance — find the office and use it; the paperwork is standard and the officials are paid to help.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=CkNWx6WS4Pc",
+          caption: "Steps to starting a cooperative — from the first meeting to registration.",
+        },
+        {
           type: "code",
           text: "FORMATION CHECKLIST (6-month timeline)\n\nMonth 1  Core group of 5–15 committed farmers;\n         run the aggregation math\nMonth 2  Draft bylaws (use the national cooperative\n         act template); agree mission & membership\nMonth 3  Feasibility: one buyer interview, one price\n         quotation, one transport quote\nMonth 4  Register; open a bank account in the\n         cooperative's name (two signatories,\n         never one)\nMonth 5  Raise share capital; recruit founding members;\n         elect provisional board\nMonth 6  First general assembly; adopt bylaws;\n         launch pilot activity\n\nGOVERNANCE STRUCTURE (who does what):\n  General assembly — all members, meets yearly,\n     decides big things (bylaws, board, profit share)\n  Board of directors — elected members, meets\n     monthly, oversees strategy and the manager\n  Manager / committee — hired or elected, runs\n     day-to-day business, reports to the board\n\nGOLDEN RULE: the manager manages, the board\n  governs, the assembly decides — never merge\n  the three hats in one person.",
         },
@@ -179,6 +194,11 @@ export const extraCourse90: ExtraCourse = {
         {
           type: "paragraph",
           text: "A cooperative is a business owned by its members, and the discipline is the same as any business: competent management, honest books, and separation of roles. The manager (elected or hired) handles daily operations — collecting produce, dealing with buyers, running the store or the aggregation point — while the board governs: approves budgets, hires and supervises the manager, and reports to the assembly. The treasurer keeps the books, but the board reviews them monthly and an independent audit (or at least an external review) happens yearly. The single most fragile asset is trust, and trust is built in one way: the numbers are public, the money moves through the bank, and every member can see what happened to their produce and their fees.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=acUAUHGyn-U",
+          caption: "Co-op 101 — ownership and governance in a cooperative.",
         },
         {
           type: "code",
@@ -229,6 +249,11 @@ export const extraCourse90: ExtraCourse = {
           text: "Aggregation is logistics plus trust: members deliver to a collection point, the cooperative cleans, grades, bulks, stores and transports the produce, and sells it as one gradeable lot. The market power comes from the lot: a buyer who needs 10 tonnes of grade-A maize in March cannot buy it from two-ton farmers, but can from your cooperative — and pays for the convenience. Grading is the lever: the same coffee or grain sells at 10–40% more graded and certified than farm-mixed. Standards are set by the buyer or the market (moisture, size, defects, purity), and the cooperative's job is to make the standard predictable — which is exactly what turns a one-off sale into a contract.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=xcH8_AlHW_U",
+          caption: "Aggregation centres connect farmers to markets — how collective marketing works.",
+        },
+        {
           type: "code",
           text: "COLLECTION POINT DESIGN\n\nLocation: on a road, near the most members\nSchedules: fixed days per week (posted)\nScale: calibrated and checked\nShelter: dry, ventilated, off the ground\nLedger: member deliveries recorded on the spot\nPayment: within a written period (e.g. 7 days)\n\nGRADING STANDARD (write for YOUR product):\n  Product: ______________\n  Moisture max: ______   Foreign matter max: ______\n  Size/grade classes: ______________________\n  Defect limits: __________________________\n  Bag/container spec: ______________________\n  Test method: ____________________________\n\nBUYER-READINESS SHEET:\n  [ ] Volume we can deliver: ______ tonnes by ______\n  [ ] Grade we can guarantee: ______________\n  [ ] Packaging: __________________________\n  [ ] Documents: cooperative registration,\n      certificates, invoices\n  [ ] Payment terms we will accept: ________\n  [ ] Backup buyer (never negotiate with one\n      buyer only)",
         },
@@ -275,6 +300,11 @@ export const extraCourse90: ExtraCourse = {
         {
           type: "paragraph",
           text: "A mature cooperative grows in services, not just volume: savings and credit (the SACCO model) gives members working capital and breaks the loan-shark cycle; group insurance (including index-based weather products) spreads the risks this academy teaches elsewhere; bulk inputs cut costs; and processing — drying, milling, roasting, grading — captures the margin that raw sales leave on the table. Each service is a new business with its own capital, its own risk and its own management skill, and the order matters: credit usually comes first (it funds everything else), then inputs and insurance, then processing as volumes justify it. The growth test is never 'can we borrow the money' but 'can we manage this service without breaking the trust that runs the core business'.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=LROi-FTpGwU",
+          caption: "What is a co-op and how does a cooperative business work?",
         },
         {
           type: "code",

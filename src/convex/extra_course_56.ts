@@ -43,8 +43,8 @@ export const extraCourse56: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
-          caption: "Introduction to dairy processing — equipment, setup, and getting started.",
+          url: "https://www.youtube.com/watch?v=-KaQseyBYF4",
+          caption: "Inside the milk processing plant at McCarty Family Farms — setup and equipment.",
         },
         {
           type: "paragraph",

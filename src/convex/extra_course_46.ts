@@ -56,8 +56,8 @@ export const extraCourse46: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
-          caption: "Introduction and overview.",
+          url: "https://www.youtube.com/watch?v=suYcri3FzcI",
+          caption: "Vertical farming 2024 — three different types of vertical farms explained.",
         },
         {
           type: "resources",

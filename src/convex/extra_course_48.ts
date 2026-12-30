@@ -56,8 +56,8 @@ export const extraCourse48: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
-          caption: "Introduction and overview.",
+          url: "https://www.youtube.com/watch?v=jLZ0KtNx354",
+          caption: "Basics of agroforestry — what agroforestry is and how it works.",
         },
         {
           type: "resources",

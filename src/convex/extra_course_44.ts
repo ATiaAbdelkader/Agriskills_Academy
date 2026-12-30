@@ -531,8 +531,8 @@ export const extraCourse44: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
-          caption: "Troubleshooting and tips.",
+          url: "https://www.youtube.com/watch?v=cfJ6sKKOCR8",
+          caption: "How profitable is aquaponics? The business case for commercial aquaponics.",
         },
         {
           type: "resources",

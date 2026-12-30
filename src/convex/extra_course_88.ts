@@ -37,6 +37,11 @@ export const extraCourse88: ExtraCourse = {
           text: "Weather is what happens this week; climate is what you can expect over decades. Farmers lose money when they manage one as if it were the other: planting to last year's rains (climate memory) when this year's forecast says otherwise, or making a 10-year infrastructure investment because of one wet season. Every on-farm decision — when to plant, spray, irrigate, harvest, dry, store — is a weather decision with a climate context. The three variables that matter most are temperature (growth speed and stress thresholds), rainfall (water supply timing), and solar radiation (yield ceiling). Learn the thresholds for your crops and livestock, then build the calendar around them.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=vH298zSCQzY",
+          caption: "What is the difference between weather and climate? A NASA explainer.",
+        },
+        {
           type: "code",
           text: "GROWING-DEGREE-DAYS (GDD) CALCULATOR\n\nGDD/day = (Tmax + Tmin)/2 − Tbase   (if > 0)\n\nExample — maize (Tbase 10°C):\n  Day: Tmax 28°C, Tmin 14°C\n  GDD = (28 + 14)/2 − 10 = 21 − 10 = 11 GDD\n\nTypical heat requirements:\n  Maize to silking     ≈ 800–1,100 GDD\n  Maize to maturity    ≈ 1,400–1,600 GDD\n  Wheat to maturity    ≈ 1,100–1,500 GDD\n  Tomato to maturity   ≈ 1,200–1,500 GDD\n\nUse GDD to time sprays, irrigation and harvest —\nplants grow by heat, not by calendar date.",
         },
@@ -124,6 +129,11 @@ export const extraCourse88: ExtraCourse = {
         {
           type: "paragraph",
           text: "Forecasts are only useful if you know what they are good at: the 0–3 day window is reliable enough to plan spraying and irrigation; the 4–10 day window guides planting and harvest timing; the seasonal outlook (1–3 months) is probabilistic — it shifts odds, it never guarantees. National meteorological services and agrometeorological bulletins (10-day advisories during the season) are the backbone for smallholders everywhere; phone apps add convenience but are only as good as the station data and warnings behind them. Learn your service's bulletin format and check it on a fixed day — Monday's bulletin becomes your weekly farm meeting.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=GkE3F5AuWBQ",
+          caption: "How to read a weather map — a University of Illinois Extension guide.",
         },
         {
           type: "code",
@@ -309,6 +319,11 @@ export const extraCourse88: ExtraCourse = {
           text: "Heat and drought are twins but not the same: heat stress is a temperature event (maize pollination fails above ~35°C; dairy cows eat less and milk less above ~24–26°C with humidity), while drought is a water-accounting event — demand exceeding supply over weeks. Both hit hardest at the same critical windows this course keeps returning to: flowering for crops, peak lactation for dairy. The farmers who survive dry years do not react to drought; they run a ladder of pre-planned responses, each triggered by an observable signal: soil moisture at 50%, a D1 drought classification, a failed planting rain.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=Zk7C5vFB3iw",
+          caption: "Seven regenerative ways to manage drought on the farm.",
+        },
+        {
           type: "code",
           text: "DROUGHT RESPONSE LADDER\n\nSignal                        Response (escalate as it worsens)\nSoil moisture < 50%           Irrigate at night; mulch rows;\n                              hold off nitrogen topdress\nD1 Moderate drought           Protect flowering window first;\n                              drop lowest-value crop areas\nD2 Severe drought             Deficit-irrigate (60–70% of need)\n                              on high-value crops only;\n                              destock weakest animals\nD3 Extreme                    Cut losses: salvage, protect\n                              breeding stock & seed plots\nD4 Exceptional                Stop spending on doomed crops;\n                              feed/water animals; claim\n                              insurance if held\n\nHEAT-STRESS QUICK ACTIONS:\n  Crops: irrigate before midday heat, not during;\n         shade cloth for nurseries; delay sensitive\n         operations to cooler hours\n  Livestock: shade + airflow, water intake up 50%,\n         feed at dawn/dusk, monitor respiration rate\n\nUS Drought Monitor classes: D0 abnormally dry →\nD1 moderate → D2 severe → D3 extreme → D4 exceptional",
         },
@@ -398,6 +413,11 @@ export const extraCourse88: ExtraCourse = {
           text: "Wind, hail, floods and fire are the events that turn a bad year into a lost one — and they are the ones where preparation pays the highest multiple. Wind lodges mature grain, strips orchards, and flips roofs; hail shreds fruit and vegetables in minutes; floods drown crops and contaminate stores; dry-season winds turn a small fire into a farm fire. The common thread is early warning: national services issue storm warnings precisely so you can act in the hours before the event. Treat every warning as a checklist, not a notice.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=0V6SHLz-y5o",
+          caption: "How to save your farm from a flood — preparing a farm for extreme weather.",
+        },
+        {
           type: "code",
           text: "PRE-STORM FARM CHECKLIST\n\nPEOPLE & ANIMALS:\n  [ ] Family safe-room / rally point agreed; phones charged\n  [ ] Livestock to shelter or high ground; calves/lambs inside\n  [ ] Water troughs full; extra feed accessible without power\n\nCROPS & STRUCTURES:\n  [ ] Harvest what is ready NOW (wind + hail = loss)\n  [ ] Secure greenhouses, shade nets, plastic tunnels\n  [ ] Tie/trellis high-value plants; brace young trees\n  [ ] Drainage channels clear for heavy rain\n  [ ] Fuel, chemicals and feed under cover, off the ground\n\nRECORDS & ASSETS:\n  [ ] Photos of buildings, equipment, key fields (insurance)\n  [ ] Back up farm records digitally or off-site\n  [ ] Emergency contact list: vet, insurer, extension,\n      neighbors (one page, on the wall)\n\nAFTER THE EVENT:\n  [ ] Safety first — check for fallen power lines,\n      unstable structures, flooded stores\n  [ ] Document damage with photos BEFORE cleanup\n  [ ] Report to insurer/relief agency within the window\n  [ ] Salvage what recovers: many crops resprout; wait\n      3–7 days before writing off",
         },
@@ -485,6 +505,11 @@ export const extraCourse88: ExtraCourse = {
         {
           type: "paragraph",
           text: "Climate resilience is not a single trick — it is a portfolio: diversified enterprises (a crop that fails in drought is balanced by one that loves it), a soil reservoir, water storage, early-maturing varieties, and a financial buffer (savings, insurance, credit line). The seasonal outlook tells you the odds for the coming season (El Niño/La Niña years shift rainfall across whole regions); the resilient plan bets accordingly — more drought-tolerant seed in a dry outlook, more area to cash crops in a favorable one — without betting the farm on any single forecast.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=Ub2jovelmOU",
+          caption: "From climate risk to readiness — a TEDx talk on preparing for climate change.",
         },
         {
           type: "code",

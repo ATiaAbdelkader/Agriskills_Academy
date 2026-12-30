@@ -42,6 +42,11 @@ export const extraCourse42: ExtraCourse = {
           text: "What is the Black Soldier Fly? The Black Soldier Fly (Hermetia illucens) is a non-pest fly species that has revolutionized sustainable agriculture. Unlike houseflies, BSF do not spread disease, do not bite, and do not carry pathogens. Their larvae are nature's most efficient decomposers, converting organic waste into high-quality protein and fat in just 14 days.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=-8vejnFgndk",
+          caption: "Introduction to the black soldier fly — why it is farmed and how it fits the circular economy.",
+        },
+        {
           type: "paragraph",
           text: "BSF farming is one of the most exciting innovations in agriculture because it solves two problems at once: organic waste management and animal feed production. A single BSF colony can process tons of waste while producing protein-rich larvae that replace expensive fishmeal and soy in animal diets. Fishmeal costs $1,200-$1,800/ton; BSF protein meal costs $800-$1,200/ton with comparable nutritional value.",
         },
@@ -150,6 +155,11 @@ export const extraCourse42: ExtraCourse = {
         {
           type: "paragraph",
           text: "The Complete BSF Lifecycle: Egg to harvest takes approximately 45 days total, but the active feeding/growing phase is only 14-18 days. Understanding each stage is critical for maintaining continuous production.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=QkBUd4dOr7w",
+          caption: "The black soldier fly life cycle — egg, larva, prepupa, pupa and adult.",
         },
         {
           type: "paragraph",
@@ -266,6 +276,11 @@ export const extraCourse42: ExtraCourse = {
           text: "Small-Scale BSF Farm Setup: Starting a BSF farm requires minimal investment compared to traditional livestock. The basic equipment is simple and can be sourced locally in most regions.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=SbzedftrQJw",
+          caption: "How to set up a black soldier fly farm — a step-by-step guide.",
+        },
+        {
           type: "paragraph",
           text: "Equipment Needed: (1) Rearing bins: 100L plastic containers with drainage holes (start with 10-20 bins at $10-$20 each). (2) Breeding cage: Mesh enclosure (1m × 1m × 1.5m) for adult flies ($50-$100). (3) Egg collection stations: Corrugated cardboard strips in crevices ($5 materials). (4) Organic waste source: Partner with restaurants, markets, breweries. (5) Heating: Heat mats for cold climates ($50-$200). (6) Moisture management: Spray bottles, drainage trays.",
         },
@@ -374,6 +389,11 @@ export const extraCourse42: ExtraCourse = {
         {
           type: "paragraph",
           text: "Larval Rearing Systems: There are two main approaches. The Tray System (small-medium scale) uses stackable plastic trays filled with 5-10 kg prepared substrate and 1,000-5,000 larvae each. The Flow-Through System (commercial) uses conveyors or channels where fresh substrate enters at one end and mature larvae self-harvest at the other.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=M8vcd0fBMoU",
+          caption: "Feeding and rearing black soldier fly larvae.",
         },
         {
           type: "paragraph",
@@ -486,6 +506,11 @@ export const extraCourse42: ExtraCourse = {
           text: "Harvesting Methods: (1) Manual — dump trays, larvae migrate away from light, sieve through 2-3mm mesh. Best for small scale (<100 kg waste/day). (2) Self-Harvesting — install ramps at bin edges, pre-pupae climb out automatically into collection bins. Harvests 80-90% without manual labor. (3) Light-Based — shine bright light on one side, photophobic larvae migrate to dark side, remove frass from lit side.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=CaTPSdJRd6g",
+          caption: "Inside China's massive black soldier fly farms — turning organic waste into protein.",
+        },
+        {
           type: "paragraph",
           text: "Post-Harvest Processing: Rinse larvae in clean water → gut purge 24 hours without feed → kill by freezing (-18°C for 24 hours) or blanching (80°C for 3 minutes) → dry using dehydrator (70°C for 8-12 hours) → store dried larvae in airtight containers. Dried larvae are shelf-stable for 6-12 months.",
         },
@@ -594,6 +619,11 @@ export const extraCourse42: ExtraCourse = {
         {
           type: "paragraph",
           text: "Business Models for BSF Farming: (1) Waste Processing Service — charge businesses $50-$100/ton to collect organic waste, plus earn revenue from larvae and frass. Clients: restaurants, food processors, markets, breweries. (2) Animal Feed Production — produce dried larvae or protein meal for poultry, aquaculture, or pet food at $800-$1,200/ton. (3) Integrated Model (recommended) — combine all three revenue streams for maximum value.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=u34T06JOMp8",
+          caption: "The business of commercial black soldier fly larvae production.",
         },
         {
           type: "paragraph",

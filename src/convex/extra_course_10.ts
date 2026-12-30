@@ -633,6 +633,11 @@ export const extraCourse10: ExtraCourse = {
           text: "This module transforms theoretical calibration knowledge into practical skills through hands-on challenges. Inspired by AgriLearn's gamified approach, these exercises simulate real-world scenarios where you must make decisions under pressure, calculate quickly, and troubleshoot problems — the same skills needed in the field."
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=WOKNsyaZeO4",
+          caption: "Calibration disk and nozzle selection — how to calibrate a sprayer and pick the right nozzle.",
+        },
+        {
           type: "paragraph",
           text: "Challenge 1: The Nozzle Swap. Your sprayer develops an uneven pattern — the left third of the boom applies 30% more product than the right third. You have 20 minutes before the spray window closes. Diagnose the cause (clogged nozzle? worn nozzle? pressure drop?), select the replacement nozzle type, calculate the new flow rate, and verify the pattern is uniform before resuming. This challenge tests your ability to troubleshoot quickly under time pressure."
         },

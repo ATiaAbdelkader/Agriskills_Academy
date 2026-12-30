@@ -37,6 +37,11 @@ export const extraCourse87: ExtraCourse = {
           text: "The breed and system you choose is a business decision, not a fashion statement. Holstein-Friesians set the milk-yield standard (8,000–12,000 kg/lactation) but need high-quality feed and cooling; Jerseys give less milk but richer fat and protein, eat less, and thrive in hotter, harder conditions; crossbreds (e.g. Holstein × Jersey) trade peak yield for fertility, longevity and survival. For beef, continental breeds (Angus, Hereford, Simmental) grow faster on grain, while indigenous breeds (Boran, N'Dama, zebu types) survive drought, heat, and disease with minimal inputs — often the right choice where inputs are scarce. Match the system to what you can actually deliver every day of the year, not to the maximum the breed can do under perfect management.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=qO_3pnlWtmE",
+          caption: "Different cattle breeds every farmer should know — dairy and beef traits.",
+        },
+        {
           type: "code",
           text: "SYSTEM FIT SCORE (1–5, 5 = excellent)\n\n                    Grazing   Free-stall   Mixed (tied+pasture)\nLand availability       _          _            _\nClimate (heat/rain)     _          _            _\nFeed quality we can make _          _            _\nLabor available         _          _            _\nCapital for housing     _          _            _\nMilk market access      _          _            _\nTOTAL (/30)            __         __            __\n\nHERD GOAL SHEET (write yours):\n  Milk per cow per year:   ______ kg\n  Calving interval:        ______ days (target 365–400)\n  Somatic cell count:      ______ (target < 200,000)\n  Culling rate:            ______ %/year (target 20–30)\n  Cost of production:      ______ per litre",
         },
@@ -124,6 +129,11 @@ export const extraCourse87: ExtraCourse = {
         {
           type: "paragraph",
           text: "Cows are ruminants: a four-compartment stomach lets them turn grass and crop residues — things humans cannot digest — into milk and meat. The rumen is a fermentation vat run by microbes; feed the microbes well (steady forage, gradual changes, no starving) and they return energy, protein and B-vitamins. Every ration starts from forage: quality silage or hay provides the fiber that keeps the rumen healthy, and concentrates (maize, oilseed cakes, brans) fill the energy and protein gap. The golden rules: never change feeds abruptly (2–3 week transitions), keep dry matter intake steady around 3–4% of body weight, and let body condition tell you if energy is short before production drops.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=GedC1WjJEnM",
+          caption: "Ruminant nutrition — a symbiotic relationship between the cow and its microbes.",
         },
         {
           type: "code",
@@ -309,6 +319,11 @@ export const extraCourse87: ExtraCourse = {
           text: "Colostrum management is the single most important factor in calf health and survival — every extension program says the same thing for the same reason: calves are born with no immunity of their own, and the antibodies in first-milking colostrum are the only protection they get until their own system matures. The window is short: the gut can absorb antibodies for roughly the first 12–24 hours, and absorption is best in the first 2 hours. The standard: feed 3–4 litres (10–12% of birth weight) of good-quality colostrum within 2 hours of birth, a second feeding within 12 hours, and test transfer of immunity with a blood test at 24–48 hours — calves with serum IgG below 10 g/L have failed transfer and are the ones that die of scours and pneumonia.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=tiL1JAfjVRw",
+          caption: "Colostrum feeding for calves — why quantity, quality and speed matter.",
+        },
+        {
           type: "code",
           text: "COLOSTRUM PROTOCOL\n\nStep 1  Milk the dam within 1 hour of calving\n        (or use a tested frozen/colostrum-replacer bank)\nStep 2  QUALITY: golden, thick, ≥ 50 g/L IgG\n        — use a colostrometer or refractometer\nStep 3  Feed 3–4 L within 2 HOURS (stomach tube if\n        the calf won't suckle)\nStep 4  Feed another 2 L within 12 hours\nStep 5  Test: blood IgG ≥ 10 g/L at 24–48 h\n        (below = failed transfer, act on the calf NOW)\n\nCALF CARE TO WEANING:\n  [ ] Clean, dry, draft-free but ventilated hutch\n  [ ] Milk or milk replacer 2x daily, same times\n  [ ] Fresh calf starter + water from day 4\n  [ ] Wean when starter intake ≥ 1 kg/day for 3 days\n      (roughly when birth weight doubles)\n  [ ] Vaccinate per local vet schedule; deworm\n      only after checking burden",
         },
@@ -398,6 +413,11 @@ export const extraCourse87: ExtraCourse = {
           text: "Mastitis — inflammation of the udder — is the dairy farmer's biggest health bill, and it is almost entirely preventable with routine. It spreads mostly during milking: from cow to cow through contaminated liners, hands and towels. The five-point plan is proven worldwide: (1) teat dip after every milking, (2) dry all quarters at drying-off with dry-cow therapy, (3) treat clinical cases promptly and record them, (4) cull chronic carriers, and (5) monitor somatic cell count (SCC) monthly — milk from an infected quarter is high in white blood cells. Bulk-tank SCC under 200,000 cells/mL signals a clean herd; every doubling above that is lost production, lost milk price, and a rising bill.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=a9ZhUNU3hso",
+          caption: "Mastitis in dairy cows — prevention and treatment explained.",
+        },
+        {
           type: "code",
           text: "SCC ACTION TABLE (bulk tank, cells/mL)\n\n< 150,000   Excellent — keep the routine consistent\n150–200k    Watch — review milking routine & liners\n200–400k    Act — identify high-SCC cows, re-check routine\n> 400k      Emergency — full audit: liners, vacuum,\n            teat dips, dry-cow therapy, cull chronically\n            infected cows\n\nBULK-TANK CULTURE: sample monthly to know WHICH\nbacteria you are fighting (contagious vs environmental)\n— the fix is different for each.\n\nMILKING ROUTINE (every milking, every cow):\n  [ ] Pre-dip, 30 s contact, wipe dry with single-use towel\n  [ ] Check foremilk for flakes/clots (flag the cow)\n  [ ] Attach units straight and level; remove gently\n  [ ] Post-dip all teats; keep cows standing 30–60 min\n  [ ] Wash hands between suspect cows\n\nBIOSECURITY MINIMUM:\n  [ ] Quarantine new arrivals 30 days (test: TB, brucella,\n      mastitis pathogens) before joining the herd\n  [ ] One-way farm entry for visitors; clean boots/clothes\n  [ ] Rodents and birds under control (feed stores sealed)",
         },
@@ -485,6 +505,11 @@ export const extraCourse87: ExtraCourse = {
         {
           type: "paragraph",
           text: "You cannot manage what you do not measure: the farms that survive milk-price crashes are not the ones with the best price — they are the ones with the lowest cost per litre and the cleanest records. Five numbers tell the whole dairy story: milk per cow per year, calving interval, somatic cell count, culling rate, and cost of production. Track them monthly on one sheet; a single number drifting off-target is a diagnosis long before it is a loss. Milk recording (individual cow production, ideally monthly) turns bulk-tank averages into cow-level decisions: cull the chronic mastitis carrier, dry off the low producer early, feed the fresh cow that is milking above her ration.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=A4gzIL_hqfY",
+          caption: "A 1,700-litre-per-day dairy farm benchmark — what a profitable dairy farm needs.",
         },
         {
           type: "code",

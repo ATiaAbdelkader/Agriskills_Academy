@@ -37,6 +37,11 @@ export const extraCourse89: ExtraCourse = {
           text: "Agroecology is farming designed from ecology: instead of fighting nature with inputs, you arrange the farm so that natural processes do the work — nitrogen fixed by legumes instead of bought from a bag, pests regulated by predators instead of sprays, nutrients recycled through animals and compost instead of lost to runoff. FAO frames this through 10 elements: diversity, co-creation of knowledge, synergies, efficiency, recycling, resilience, human and social values, culture and food traditions, responsible governance, and circular economy. The practical test of an agroecological farm is not its label but its trend: inputs per hectare falling, soil organic matter rising, and yields holding or improving.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=6Reh7c2-ewI",
+          caption: "The 10 elements of agroecology — FAO's guide to sustainable agriculture and food systems.",
+        },
+        {
           type: "code",
           text: "AGROECOLOGY AUDIT (rate each element 1–5)\n\n1. Diversity — crops, animals, trees, markets       ___\n2. Co-creation of knowledge — learning with others ___\n3. Synergies — animals feeding crops, trees\n   sheltering animals                                 ___\n4. Efficiency — inputs per unit of output            ___\n5. Recycling — nutrients looped on-farm              ___\n6. Resilience — survives drought, pests, price dips  ___\n7. Human & social values — fair labor, community    ___\n8. Culture & food traditions                         ___\n9. Responsible governance — decisions you control   ___\n10. Circular economy — waste becomes resource        ___\n\nTotal (max 50): ____   — score again every season.\nTwo consecutive rising scores = you are transitioning;\nfalling scores = an element is leaking somewhere.",
         },
@@ -138,6 +143,11 @@ export const extraCourse89: ExtraCourse = {
           text: "A polyculture is several species in one space arranged to help each other; a guild is a designed team — the classic food-forest guild around a fruit tree includes a nitrogen fixer (a legume tree or shrub that feeds the soil), a dynamic accumulator (comfrey, with deep roots that mine minerals), a ground cover that smothers weeds, an insectary that flowers for pollinators and predators, and a climber or canopy partner. The layers stack: canopy, sub-canopy, shrub, herb, ground cover, root, and vine — each layer harvests a different slice of light, water and soil. The yield of a mature system is not one crop but many, spread across seasons, which is precisely what makes it resilient to the single-crop failures that wipe out monocultures.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=IhG1qS8kYOg",
+          caption: "Polycultures and guilds — succession design and dense food forests.",
+        },
+        {
           type: "code",
           text: "GUILD BUILDER (around one fruit tree)\n\nTree: mango / avocado / apple (pick one)\n\nLayer          Role        Species options\nCanopy         tree        (your choice)\nSub-canopy     shade/lite  banana, papaya (tropics)\nShrub          N-fixer     pigeon pea, leucaena,\n                           sea buckthorn (temperate)\nHerb           accumulator comfrey, tansy\nGround cover   smother     sweet potato, arachis\n                           peanut, clover\nRoot           mining      yams, cassava (edges)\nVine           extra yield passion fruit, yam bean\n\nChecklist before planting:\n  [ ] Each species has a role (not just 'pretty')\n  [ ] Spacing: mature crown of each species known\n  [ ] N-fixers = at least 10–15% of woody plants\n  [ ] Bloom calendar covers pollinators across seasons\n  [ ] Pest-attracting species balanced by predator\n      habitat (flowering herbs, perching posts)\n  [ ] Water needs compatible within each zone",
         },
@@ -184,6 +194,11 @@ export const extraCourse89: ExtraCourse = {
         {
           type: "paragraph",
           text: "Permaculture treats rain as a resource to catch, not a problem to drain: the goal is to slow it, spread it, and sink it — letting gravity move water into the soil where it becomes crop, tree and groundwater, instead of letting it run off the farm taking topsoil with it. The main tools: swales (contour trenches that catch runoff and let it soak), keyline design (plowing or planting along the keyline so water spreads evenly across the slope instead of channeling), ponds and dams in the right positions, and terraces where slopes are steep. Each liter caught above the field is a liter of irrigation saved below it — and a liter of erosion prevented.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=_X-BMbLBozA",
+          caption: "Permaculture keyline water systems — swales and water harvesting on the farm.",
         },
         {
           type: "code",
@@ -234,6 +249,11 @@ export const extraCourse89: ExtraCourse = {
           text: "In an agroecological system, fertility is a loop, not a purchase: crop residues feed animals, animal manure feeds compost, compost feeds the soil, the soil feeds the crops, and the deep-rooted accumulator pulls minerals up from below while the legume pulls nitrogen from the air. The design work is connecting the loops that are already on your farm but currently leaking — the kitchen waste that goes to the pit instead of the compost, the manure that sits in the yard instead of the field, the prunings that are burned instead of chipped. Every ton of organic matter you cycle on-farm is a ton you do not have to buy.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=NVhY4ssMtbI",
+          caption: "Nutrient cycling — how soil organisms cycle nutrients for plants.",
+        },
+        {
           type: "code",
           text: "ON-FARM NUTRIENT LOOP MAP (draw yours)\n\nSources → Path → Use\nKitchen/veg waste → compost bin → vegetable beds\nCrop residues → animal feed/bedding → manure →\n  compost → field\nPrunings/wood → chop-and-drop mulch → tree dripline\nLegume prunings → green manure → next crop\nAnimal bedding → deep litter → compost → field\n\nCOMPOST QUICK RULES:\n  [ ] C:N ≈ 25–30:1 (roughly 2 parts brown : 1 part green)\n  [ ] Moisture like a wrung sponge\n  [ ] Turn when hot (every 3–7 days) or use a static\n      system and wait longer\n  [ ] Ready when dark, crumbly, earthy — not stinky\n\nBIOCHAR (optional): char crop residues, charge with\n  compost/manure, apply — lasts centuries in soil\n  and holds both water and nutrients.",
         },
@@ -280,6 +300,11 @@ export const extraCourse89: ExtraCourse = {
         {
           type: "paragraph",
           text: "The final design move is integration: the farm becomes a single system where every part serves several functions and no waste leaves the gate. Chickens in movable pens scratch and fertilize ahead of planting; pigs (where suitable) till and clear; cattle and goats rotate through paddocks, grazing, manuring and cycling forage; trees shelter livestock (silvopasture), produce fruit, fodder and firewood, and fix nitrogen (agroforestry). Each animal species occupies a niche — different browse height, different grazing preference — so the system uses the landscape fully and the animals themselves stay healthier in the diversity.",
+        },
+        {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=Yg5mzpjmOrI",
+          caption: "An 8-acre permaculture farm that combines trees, livestock and productive crops.",
         },
         {
           type: "code",

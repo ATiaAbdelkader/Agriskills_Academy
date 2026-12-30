@@ -622,6 +622,11 @@ export const extraCourse41: ExtraCourse = {
           text: "After labour, energy is usually the largest operating cost of a pumped irrigation scheme — and it is the cost most farmers never measure. Two numbers decide it. Flow is the volume the system must deliver in the peak week, which comes straight from your crop water requirement work. Total dynamic head (TDH) is the total resistance the pump must overcome: the vertical lift from water source to the highest point, plus friction losses in pipes, fittings, and filters, plus the operating pressure required at the emitters. Power needed in kilowatts is roughly flow (litres/second) × TDH (metres) divided by 102 × pump efficiency.",
         },
         {
+          type: "video",
+          url: "https://www.youtube.com/watch?v=uP1ZiZ4khDM",
+          caption: "The pump characteristic curve — how pump head, flow and efficiency relate.",
+        },
+        {
           type: "paragraph",
           text: "Friction is the hidden tax. Losses grow with pipe length and with the square of the flow velocity — double the velocity and the friction loss quadruples. That makes undersized pipes the most common silent energy waste in irrigation: a 50 mm pipe pushing 3 L/s loses far more head per metre than a 63 mm pipe doing the same job. Practical rules: keep velocity below about 1.5 m/s in suction lines and 1.8-2.0 m/s in delivery mains, and count filter losses (screen 2-5 m, disc 3-7 m, media 5-10 m) in the head calculation. Match the pump to the system: a pump that runs far from its best-efficiency point wastes 10-30% of the energy it draws, and a single big pump idling to serve a small flow is the classic example.",
         },
