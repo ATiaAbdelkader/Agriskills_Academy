@@ -45,6 +45,7 @@ export const extraCourse34: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=777Qb0gHuJU",
           caption: "Machine learning pipelines in Python — a step-by-step guide with scikit-learn.",
+          summary: "A step-by-step guide to machine learning pipelines in Python with scikit-learn. It shows how to chain preprocessing and model steps in one workflow.",
         },
         {
           type: "paragraph",
@@ -156,6 +157,7 @@ export const extraCourse34: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=HmneufrBDuY",
           caption: "Data preprocessing in machine learning.",
+          summary: "A video on data preprocessing in machine learning. It covers the cleaning and preparation steps that make data ready for a model.",
         },
         {
           type: "paragraph",
@@ -267,6 +269,7 @@ export const extraCourse34: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=KcClHR3b1JA",
           caption: "Which machine learning algorithm should you use for your data science project?",
+          summary: "A guide to choosing a machine learning algorithm for a data project. It compares common algorithms and the kinds of problems they suit.",
         },
         {
           type: "paragraph",
@@ -378,6 +381,7 @@ export const extraCourse34: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=t-INgABWULw",
           caption: "Mastering hyperparameter tuning with Optuna.",
+          summary: "A tutorial on hyperparameter tuning with Optuna. It shows how to set up a search and find better model settings.",
         },
         {
           type: "paragraph",
@@ -489,6 +493,7 @@ export const extraCourse34: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=1rZpbvSI26c",
           caption: "Cross-validation for time series forecasting — Python tutorial.",
+          summary: "A Python tutorial on cross-validation for time series forecasting. It shows how to test a forecast model without using future data.",
         },
         {
           type: "paragraph",
@@ -600,6 +605,7 @@ export const extraCourse34: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=eQoKK5KNGLY",
           caption: "Machine learning monitoring in production with Grafana and Prometheus.",
+          summary: "A guide to monitoring machine learning models in production with Grafana and Prometheus. It shows how to track model health and spot problems.",
         },
         {
           type: "paragraph",
@@ -711,6 +717,7 @@ export const extraCourse34: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=jJmyfiyNv04",
           caption: "Plant disease detection with Python and Streamlit — a hands-on TensorFlow tutorial.",
+          summary: "A hands-on TensorFlow tutorial that builds a plant disease detection app with Python and Streamlit. It shows how to load leaf images, train a model, and display the result.",
         },
         {
           type: "paragraph",

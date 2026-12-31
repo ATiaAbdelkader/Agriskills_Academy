@@ -53,6 +53,7 @@ export const extraCourse44: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=zQugf-Va0Gg",
           caption: "What is aquaponics? A beginner's guide to sustainable aquaponic farming.",
+          summary: "A beginner's guide to aquaponics. It explains how fish and plants work together in a recirculating system.",
         },
         {
           type: "resources",
@@ -149,6 +150,7 @@ export const extraCourse44: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=nPXuEpyCfMg",
           caption: "Basic aquaponics systems for beginners — how they work and how to design them.",
+          summary: "An introduction to basic aquaponic systems for beginners. It shows how they work and gives design ideas.",
         },
         {
           type: "resources",
@@ -245,6 +247,7 @@ export const extraCourse44: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=qDx_foP9HsM",
           caption: "Nitrogen in aquaponics explained — the nitrogen cycle and system health.",
+          summary: "An explainer on nitrogen in aquaponics and the nitrogen cycle. It shows how waste becomes nutrients that keep the system healthy.",
         },
         {
           type: "resources",
@@ -341,6 +344,7 @@ export const extraCourse44: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=iUdsG8NS8pA",
           caption: "The best plants to grow in aquaponics.",
+          summary: "A video on the best plants to grow in aquaponics. It shows which crops grow well in an aquaponic system.",
         },
         {
           type: "resources",
@@ -437,6 +441,7 @@ export const extraCourse44: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=paEbCyNH2Ok",
           caption: "Five common aquaponic mistakes and how to avoid them.",
+          summary: "A video on five common aquaponic mistakes. It shows how to avoid mistakes that harm fish or plants.",
         },
         {
           type: "resources",
@@ -533,6 +538,7 @@ export const extraCourse44: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=cfJ6sKKOCR8",
           caption: "How profitable is aquaponics? The business case for commercial aquaponics.",
+          summary: "A look at the business case for commercial aquaponics. It examines costs and potential profits for an aquaponic farm.",
         },
         {
           type: "resources",

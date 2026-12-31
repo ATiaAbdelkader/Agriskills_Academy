@@ -38,6 +38,7 @@ export const extraCourse58: ExtraCourse = {
         {
           type: "video",
           caption: "Crop yield prediction with satellite data and linear regression in Google Earth Engine.",
+          summary: "A tutorial on crop yield prediction with satellite data and linear regression in Google Earth Engine. It shows how to build a yield prediction map.",
           url: "https://www.youtube.com/watch?v=2aUz0mRYEEA",
         },
         {
@@ -144,6 +145,7 @@ Metrics Interpretation Guide:
         {
           type: "video",
           caption: "Machine learning models for weather-based yield prediction.",
+          summary: "A lesson on machine learning models for weather-based yield prediction. It shows which weather features matter and how models use them.",
           url: "https://www.youtube.com/watch?v=ujGxmYP9JXM",
         },
         {
@@ -279,6 +281,7 @@ Feature Importance for Corn Yield Prediction:
         {
           type: "video",
           caption: "Crop yield prediction with Python using crop, soil and weather data.",
+          summary: "Part two of a crop yield prediction tutorial with Python. It combines crop, soil, and weather data with AquaCrop, Google Earth Engine, and machine learning.",
           url: "https://www.youtube.com/watch?v=IeRz9hfpd8Q",
         },
         {
@@ -403,6 +406,7 @@ EC Survey Cost-Benefit:
         {
           type: "video",
           caption: "Watch: Crop Yield Prediction with Remote Sensing Data in Google Earth Engine \u2014 building remote-sensing features for yield models.",
+          summary: "A Google Earth Engine tutorial on building remote-sensing features for yield models. It shows how satellite data is turned into model inputs.",
           url: "https://www.youtube.com/watch?v=ycCHcvHs2kw",
         },
         {
@@ -527,6 +531,7 @@ Remote Sensing Feature Engineering Pipeline:
         {
           type: "video",
           caption: "Watch: Project 23 \u2014 Crop Yield Prediction Using Machine Learning, an end-to-end walkthrough.",
+          summary: "An end-to-end walkthrough of a crop yield prediction project using machine learning. It covers data, model building, and results.",
           url: "https://www.youtube.com/watch?v=LEnjAR6AwOo",
         },
         {
@@ -667,6 +672,7 @@ Deployment Checklist:
         {
           type: "video",
           caption: "Crop yield prediction with deep learning — from design to deployment.",
+          summary: "A video on crop yield prediction with deep learning, from design to deployment. It shows how to build and deploy a yield model.",
           url: "https://www.youtube.com/watch?v=DFpJGZ3-rTs",
         },
         {

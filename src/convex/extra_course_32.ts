@@ -44,6 +44,7 @@ export const extraCourse32: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=zcq5aw9t-Ds",
           caption: "Plant leaf disease detection using CNN in Python.",
+          summary: "A Python project that detects plant leaf disease with a CNN. It shows how to train and test a model on leaf images.",
         },
         {
           type: "paragraph",
@@ -154,6 +155,7 @@ export const extraCourse32: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=QzY57FaENXg",
           caption: "What are convolutional neural networks (CNNs)?",
+          summary: "An explainer on convolutional neural networks for images. It shows how CNN layers find patterns in pictures.",
         },
         {
           type: "paragraph",
@@ -264,6 +266,7 @@ export const extraCourse32: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=3svIm5UC94I",
           caption: "EfficientNet explained — how compound scaling balances network depth, width and resolution.",
+          summary: "An explainer on EfficientNet. It covers compound scaling and how the model balances depth, width, and input resolution.",
         },
         {
           type: "paragraph",
@@ -374,6 +377,7 @@ export const extraCourse32: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=VVDHU_TWwUg",
           caption: "PyTorch tutorial 06 — training pipeline: model, loss and optimizer.",
+          summary: "A PyTorch tutorial on the training pipeline. It covers the model, loss function, and optimizer and how they fit together.",
         },
         {
           type: "paragraph",
@@ -484,6 +488,7 @@ export const extraCourse32: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=LbX4X71-TFI",
           caption: "How to evaluate machine learning models — evaluation metrics.",
+          summary: "A video on evaluating machine learning models. It explains common metrics and how to choose the right one.",
         },
         {
           type: "paragraph",
@@ -598,6 +603,7 @@ export const extraCourse32: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=_QiebC9WxOc",
           caption: "Grad-CAM explained — gradient-weighted class activation mapping.",
+          summary: "A lesson on Grad-CAM, or gradient-weighted class activation mapping. It explains how Grad-CAM shows which parts of an image a model used.",
         },
         {
           type: "paragraph",

@@ -40,6 +40,7 @@ export const extraCourse89: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=6Reh7c2-ewI",
           caption: "The 10 elements of agroecology — FAO's guide to sustainable agriculture and food systems.",
+          summary: "An FAO video on the 10 elements of agroecology. It explains the elements that guide a transition to sustainable agriculture.",
         },
         {
           type: "code",
@@ -93,6 +94,7 @@ export const extraCourse89: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=0mwRAf3z9ag",
           caption: "The 12 permaculture design principles explained.",
+          summary: "A video on the 12 permaculture design principles. It explains each principle and how it guides a permaculture design.",
         },
         {
           type: "code",
@@ -146,6 +148,7 @@ export const extraCourse89: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=IhG1qS8kYOg",
           caption: "Polycultures and guilds — succession design and dense food forests.",
+          summary: "A video on polycultures and guilds in permaculture. It covers succession design and dense food forests.",
         },
         {
           type: "code",
@@ -199,6 +202,7 @@ export const extraCourse89: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=_X-BMbLBozA",
           caption: "Permaculture keyline water systems — swales and water harvesting on the farm.",
+          summary: "Don Tipping of Seven Seeds Farm explains permaculture keyline water systems. It shows how swales and water harvesting work on a farm.",
         },
         {
           type: "code",
@@ -252,6 +256,7 @@ export const extraCourse89: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=NVhY4ssMtbI",
           caption: "Nutrient cycling — how soil organisms cycle nutrients for plants.",
+          summary: "A Soil Food Web School video on nutrient cycling. It explains how soil organisms cycle nutrients for plants.",
         },
         {
           type: "code",
@@ -305,6 +310,7 @@ export const extraCourse89: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Yg5mzpjmOrI",
           caption: "An 8-acre permaculture farm that combines trees, livestock and productive crops.",
+          summary: "A tour of an 8-acre permaculture farm. It shows how trees, livestock, and a productive market garden work together.",
         },
         {
           type: "code",

@@ -45,6 +45,7 @@ export const extraCourse39: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=-NZIvvhGlR0",
           caption: "Climate change could affect global agriculture within 10 years.",
+          summary: "A NASA video on how climate change could affect global agriculture within 10 years. It shows the risks to crops and food supply.",
         },
         {
           type: "paragraph",
@@ -165,6 +166,7 @@ export const extraCourse39: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Xhea403uO3o",
           caption: "Understanding carbon farming.",
+          summary: "An explainer on carbon farming. It covers what carbon farming is and how farms can store carbon in soil.",
         },
         {
           type: "paragraph",
@@ -281,6 +283,7 @@ export const extraCourse39: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=zkYBXrthHvY",
           caption: "Climate-resilient crops — drought, flood and heat tolerant crops for sustainable agriculture.",
+          summary: "A video on climate-resilient crops. It covers crop types and traits that tolerate drought, flood, and heat.",
         },
         {
           type: "paragraph",
@@ -397,6 +400,7 @@ export const extraCourse39: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Kxnk-SNUPz0",
           caption: "Agricultural water management — understanding our changing climate.",
+          summary: "A video on agricultural water management in a changing climate. It covers how climate change affects water supply and how farms can adapt.",
         },
         {
           type: "paragraph",
@@ -513,6 +517,7 @@ export const extraCourse39: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=7RtMUJXqX6U",
           caption: "Greenhouse gas emissions in agriculture.",
+          summary: "A video on greenhouse gas emissions in agriculture. It explains the main farm sources of emissions and why they matter.",
         },
         {
           type: "paragraph",
@@ -629,6 +634,7 @@ export const extraCourse39: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=q7JnJ0oBa94",
           caption: "Climate-smart agriculture in action — how farmers adapt to a changing climate.",
+          summary: "A look at climate-smart agriculture in action. It shows how farmers adapt their practices to a changing climate.",
         },
         {
           type: "paragraph",

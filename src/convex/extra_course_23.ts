@@ -50,6 +50,7 @@ export const extraCourse23: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=q02g_OKTByM",
           caption: "How seed breeding works — how new crop varieties and cultivars are developed.",
+          summary: "The Oregonian explains how seed breeding works. It shows how breeders develop new crop varieties and cultivars with useful traits.",
         },
         {
           type: "paragraph",
@@ -164,6 +165,7 @@ export const extraCourse23: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=O6AM0pNiUOs",
           caption: "US plant hardiness zones explained — how zones guide what you can grow.",
+          summary: "Garden Answer explains US plant hardiness zones. It shows how the zone map guides which perennial plants can survive in your area.",
         },
         {
           type: "code",
@@ -275,6 +277,7 @@ export const extraCourse23: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=r5sNQe6dEt4",
           caption: "Why companion planting works \u2014 the science of plants that help each other.",
+          summary: "Epic Gardening explains the science behind companion planting. It shows why some plants help each other and how to use those pairings.",
         },
         {
           type: "paragraph",
@@ -386,6 +389,7 @@ export const extraCourse23: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=QALxEt6OFpc",
           caption: "Plant nutrition \u2014 essential nutrients and how soil supplies them.",
+          summary: "Epic Gardening gives a plant nutrition 101 lesson. It covers the essential nutrients plants need and how to recognize deficiencies.",
         },
         {
           type: "paragraph",
@@ -497,6 +501,7 @@ export const extraCourse23: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=y1eXnlzXdBE",
           caption: "Container gardening \u2014 simple steps for growing food in small spaces.",
+          summary: "Growing In The Garden shares 10 simple steps for container gardening. It shows how to grow food in small spaces with pots and the right soil.",
         },
         {
           type: "code",
@@ -604,6 +609,7 @@ export const extraCourse23: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=6n9rhz1RxzY",
           caption: "Season extension \u2014 using row covers, cold frames, and cloches to protect crops.",
+          summary: "GrowVeg shows how to extend the growing season. It covers row covers, cold frames, and cloches that protect crops from cold.",
         },
         {
           type: "paragraph",

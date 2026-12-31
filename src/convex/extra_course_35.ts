@@ -44,6 +44,7 @@ export const extraCourse35: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=jC4v5AS4RIM",
           caption: "Master the perfect ChatGPT prompt formula in 8 minutes.",
+          summary: "An 8-minute guide to writing better ChatGPT prompts. It presents a prompt formula and shows how to give clear instructions, context, and format.",
         },
         {
           type: "paragraph",
@@ -156,6 +157,7 @@ export const extraCourse35: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=p09yRj47kNM",
           caption: "Google's AI prompt engineering course in 20 minutes.",
+          summary: "A summary of Google's AI prompt engineering course. It covers core prompting ideas such as roles, context, examples, and output format.",
         },
         {
           type: "paragraph",
@@ -268,6 +270,7 @@ export const extraCourse35: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=vXE4g1FqTMU",
           caption: "Top five AI tools you can use today for farming.",
+          summary: "A roundup of five AI tools for farming. It shows what each tool does and how farmers can use it.",
         },
         {
           type: "paragraph",
@@ -376,6 +379,7 @@ export const extraCourse35: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=xo9Y4ugBKMQ",
           caption: "Top plant disease diagnosis apps — how image recognition helps diagnose plant disease.",
+          summary: "A look at plant disease diagnosis apps and how image recognition helps identify plant disease. It shows how farmers can take a photo and get a diagnosis.",
         },
         {
           type: "paragraph",
@@ -484,6 +488,7 @@ export const extraCourse35: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=__SLfLwDIW4",
           caption: "Understanding your soil report — fertilizer recommendations.",
+          summary: "A video on understanding a soil report and its fertilizer recommendations. It explains what the report numbers mean and how they guide fertilizer choices.",
         },
         {
           type: "paragraph",
@@ -592,6 +597,7 @@ export const extraCourse35: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=jnkrQZoPfDM",
           caption: "Advanced prompt engineering techniques.",
+          summary: "A video on advanced prompt engineering techniques. It covers methods to improve AI answers by refining instructions and reasoning steps.",
         },
         {
           type: "paragraph",

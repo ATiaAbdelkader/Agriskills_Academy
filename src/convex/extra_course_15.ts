@@ -48,6 +48,7 @@ export const extraCourse15: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=bw-NvGvLHtM",
           caption: "What project management is — explained in ten minutes.",
+          summary: "An explainer on what project management is and how a project differs from routine operations. It covers the main stages of a project.",
         },
         {
           type: "note",
@@ -159,6 +160,7 @@ export const extraCourse15: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=UTSKQe8aJXQ",
           caption: "The essential steps every project beginner needs.",
+          summary: "A project management training video for beginners. It covers the essential steps to define a project and set clear goals.",
         },
         {
           type: "code",
@@ -265,6 +267,7 @@ export const extraCourse15: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=_FRIhI28OpU",
           caption: "How to create a farm business plan — from the University of Maine.",
+          summary: "The University of Maine explains how to create a farm business plan. It covers market analysis, operations, and the financial plan.",
         },
         {
           type: "code",
@@ -371,6 +374,7 @@ export const extraCourse15: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=tSr0PKRgU0Y",
           caption: "Farm recordkeeping tools — how records support tracking and budgets.",
+          summary: "Ohio State AgEcon looks at farm recordkeeping tools. It shows how records help you track farm operations and budgets.",
         },
         {
           type: "code",
@@ -477,6 +481,7 @@ export const extraCourse15: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=x7A9idByPA4",
           caption: "What Is Risk Management In Projects?",
+          summary: "A ProjectManager explainer on risk management in projects. It covers how to identify risks and plan responses.",
         },
         {
           type: "code",
@@ -588,6 +593,7 @@ export const extraCourse15: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=OyrKGopOGpQ",
           caption: "Project management basics, terminology, and the full lifecycle.",
+          summary: "A Coursera video on project management basics and terminology. It covers the phases of the project lifecycle from start to close.",
         },
         {
           type: "code",

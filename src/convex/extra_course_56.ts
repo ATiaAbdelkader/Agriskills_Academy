@@ -45,6 +45,7 @@ export const extraCourse56: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=0-4PT4THy7k",
           caption: "How milk is made — inside a modern dairy farm and food factory.",
+          summary: "A look inside a modern dairy farm and milk factory. It shows how milk is produced and processed.",
         },
         {
           type: "paragraph",
@@ -186,6 +187,7 @@ Startup Cost Scenarios:
           type: "video",
           url: "https://www.youtube.com/watch?v=i0NeR7zBsJI",
           caption: "Understanding pasteurization, sterilization and extended shelf life in milk processing.",
+          summary: "A video on pasteurization, sterilization, and extended shelf life in milk processing. It explains how heat treatment makes milk safe and lasts longer.",
         },
         {
           type: "paragraph",
@@ -316,6 +318,7 @@ Batch Pasteurization Protocol:
           type: "video",
           url: "https://www.youtube.com/watch?v=y9wLhRrj5Ug",
           caption: "The cheese making process.",
+          summary: "A video on the cheese making process. It shows how milk is turned into cheese step by step.",
         },
         {
           type: "paragraph",
@@ -440,6 +443,7 @@ Aging Room Requirements:
           type: "video",
           url: "https://www.youtube.com/watch?v=V4MuECi05hc",
           caption: "The fermentation process in yogurt — how milk becomes yogurt.",
+          summary: "A video on the fermentation process in yogurt. It explains how milk becomes yogurt and what the cultures do.",
         },
         {
           type: "paragraph",
@@ -578,6 +582,7 @@ Kefir vs Yogurt Comparison:
           type: "video",
           url: "https://www.youtube.com/watch?v=D8vDSp-fi6s",
           caption: "How butter is made in a factory.",
+          summary: "A look inside a butter factory. It shows how butter is made from cream and packed for sale.",
         },
         {
           type: "paragraph",
@@ -701,6 +706,7 @@ Revenue per Product Line (50L cream/week):
           type: "video",
           url: "https://www.youtube.com/watch?v=Yv4PkYDQ_yE",
           caption: "Food safety in milk and cheese processing.",
+          summary: "A video on food safety in milk and cheese processing. It covers the hygiene rules and controls that keep dairy products safe.",
         },
         {
           type: "paragraph",
@@ -823,6 +829,7 @@ Disposal Decision Tree:
           type: "video",
           url: "https://www.youtube.com/watch?v=7fMlFqU1tA8",
           caption: "How to write a dairy farm business plan.",
+          summary: "A video on how to write a dairy farm business plan. It covers the main parts needed to start a dairy farm business.",
         },
         {
           type: "paragraph",

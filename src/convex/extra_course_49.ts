@@ -58,6 +58,7 @@ export const extraCourse49: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=lgZBlD-TCFE",
           caption: "Solar panels plus farming? Agrivoltaics explained.",
+          summary: "An explainer on agrivoltaics: growing crops and making solar power on the same land. It shows how panels and plants can share a field.",
         },
         {
           type: "resources",
@@ -154,6 +155,7 @@ export const extraCourse49: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=ww-_U7_oQbY",
           caption: "How solar panels are changing agriculture — agrivoltaics revisited.",
+          summary: "A video on how solar panels are changing agriculture. It looks at agrivoltaic farms and what the research shows so far.",
         },
         {
           type: "resources",
@@ -250,6 +252,7 @@ export const extraCourse49: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=z0UzArntMIY",
           caption: "Agrivoltaics explained — growing crops and solar power on the same land.",
+          summary: "An explainer on agrivoltaics in India. It asks whether crops and solar power can share the same land and what that means for farmers.",
         },
         {
           type: "resources",
@@ -346,6 +349,7 @@ export const extraCourse49: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=MiWXCfzelxw",
           caption: "Can solar panels and cows coexist — agrivoltaics research in Minnesota.",
+          summary: "A look at agrivoltaics research in Minnesota with cows under solar panels. It shows how cattle and panels can share pasture.",
         },
         {
           type: "resources",
@@ -442,6 +446,7 @@ export const extraCourse49: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=pvKaSrJEsSM",
           caption: "Agrivoltaics — an alliance between solar power and farming.",
+          summary: "A video on agrivoltaics as an alliance between solar power and farming. It covers policy and incentives that support these projects.",
         },
         {
           type: "resources",
@@ -538,6 +543,7 @@ export const extraCourse49: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=vSQInWrUIQA",
           caption: "Farming under solar panels — the future of agrivoltaics.",
+          summary: "A look at the future of agrivoltaics and farming under solar panels. It shows new ideas for combining crops and solar energy.",
         },
         {
           type: "resources",

@@ -45,6 +45,7 @@ export const extraCourse42: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=-8vejnFgndk",
           caption: "Introduction to the black soldier fly — why it is farmed and how it fits the circular economy.",
+          summary: "Episode one of a series on the black soldier fly. It explains why the fly is farmed and how it fits into a circular economy.",
         },
         {
           type: "paragraph",
@@ -160,6 +161,7 @@ export const extraCourse42: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=QkBUd4dOr7w",
           caption: "The black soldier fly life cycle — egg, larva, prepupa, pupa and adult.",
+          summary: "A video on the black soldier fly life cycle. It shows each stage from egg and larva to prepupa, pupa, and adult.",
         },
         {
           type: "paragraph",
@@ -279,6 +281,7 @@ export const extraCourse42: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=qc7xCVuJJCs",
           caption: "Black Soldier Fly Farming at Home: How to Set Up a BSF Composting Bin",
+          summary: "A guide to setting up a black soldier fly composting bin at home. It shows how to start a home BSF farm.",
         },
         {
           type: "paragraph",
@@ -394,6 +397,7 @@ export const extraCourse42: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=M8vcd0fBMoU",
           caption: "Feeding and rearing black soldier fly larvae.",
+          summary: "Episode four of a series on feeding and rearing black soldier fly larvae. It shows how to feed larvae and manage their growth.",
         },
         {
           type: "paragraph",
@@ -509,6 +513,7 @@ export const extraCourse42: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=CaTPSdJRd6g",
           caption: "Inside China's massive black soldier fly farms — turning organic waste into protein.",
+          summary: "A look inside large black soldier fly farms in China. It shows how organic waste is turned into protein at industrial scale.",
         },
         {
           type: "paragraph",
@@ -624,6 +629,7 @@ export const extraCourse42: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=u34T06JOMp8",
           caption: "The business of commercial black soldier fly larvae production.",
+          summary: "A video on the business of commercial black soldier fly larvae production. It covers production, markets, and selling BSF products.",
         },
         {
           type: "paragraph",

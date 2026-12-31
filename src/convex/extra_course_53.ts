@@ -45,6 +45,7 @@ export const extraCourse53: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=mu7mlOOYkr0",
           caption: "Everything you need to know about rabbit farming.",
+          summary: "A guide to rabbit farming. It covers the basics of raising rabbits and what you need to know to start.",
         },
         {
           type: "paragraph",
@@ -91,6 +92,7 @@ export const extraCourse53: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=4loybrmTB04",
           caption: "Best rabbit cage design for a 15-room rabbit farm.",
+          summary: "A video on rabbit cage design for a 15-room rabbit farm. It shows a cage layout that can house and manage rabbits.",
         },
         {
           type: "paragraph",
@@ -137,6 +139,7 @@ export const extraCourse53: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=645hDHp8lKc",
           caption: "How to breed rabbits.",
+          summary: "A step-by-step video on how to breed rabbits. It covers pairing, mating, and caring for pregnant does.",
         },
         {
           type: "paragraph",
@@ -183,6 +186,7 @@ export const extraCourse53: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=75eWYPu6Iow",
           caption: "Feeding meat rabbits — an overview of rabbit feeds.",
+          summary: "Part one of a series on feeding meat rabbits. It gives an overview of rabbit feeds and how to feed pellets.",
         },
         {
           type: "paragraph",
@@ -229,6 +233,7 @@ export const extraCourse53: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=YJp_1BLFmEk",
           caption: "Top five common rabbit diseases with prevention tips.",
+          summary: "A video on five common rabbit diseases and how to prevent them. It covers signs to watch for and basic prevention.",
         },
         {
           type: "paragraph",
@@ -275,6 +280,7 @@ export const extraCourse53: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=0xco7EHMWE4",
           caption: "Five ways to make money with rabbits — selling and marketing your herd.",
+          summary: "A video on five ways to make money with rabbits. It covers selling rabbits and marketing your herd.",
         },
         {
           type: "paragraph",

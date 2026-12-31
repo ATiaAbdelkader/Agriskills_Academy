@@ -49,6 +49,7 @@ export const extraCourse26: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=8Cda6QTnfbY",
           caption: "What is smart agriculture? Sensors, data, and connected farms.",
+          summary: "An introduction to smart agriculture and connected farms. It explains how sensors and data support better farm decisions.",
         },
         {
           type: "paragraph",
@@ -160,6 +161,7 @@ export const extraCourse26: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=vK6FGJnasno",
           caption: "Smart farming sensors \u2014 the types of sensors used in agriculture.",
+          summary: "A guide to the types of sensors used in smart farming. It explains what each sensor measures and how it helps on a farm.",
         },
         {
           type: "paragraph",
@@ -271,6 +273,7 @@ export const extraCourse26: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=LIWkikY6CUE",
           caption: "Autosteer and GPS \u2014 how guidance systems steer field machinery.",
+          summary: "A short explainer on autosteer and GPS guidance for farm machinery. It shows how guidance systems steer equipment across a field.",
         },
         {
           type: "paragraph",
@@ -382,6 +385,7 @@ export const extraCourse26: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=RBAXZlvC9AQ",
           caption: "Using drones and AI for precision weed mapping and spraying.",
+          summary: "A Western Australian wheat farm uses drones and AI for weed mapping and spraying. It shows how the system finds weeds and targets spray.",
         },
         {
           type: "paragraph",
@@ -493,6 +497,7 @@ export const extraCourse26: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=hCy-7L-8pis",
           caption: "Big data in agriculture — how data analytics lifts farm productivity.",
+          summary: "A discussion of big data in agriculture and how data analytics can raise farm productivity. It covers the sources and uses of farm data.",
         },
         {
           type: "paragraph",
@@ -604,6 +609,7 @@ export const extraCourse26: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=_tijHjup-gM",
           caption: "Artificial intelligence in agriculture \u2014 smart farming with IoT.",
+          summary: "An overview of artificial intelligence and IoT in agriculture. It shows how smart farming tools work and what they can do on a farm.",
         },
         {
           type: "paragraph",

@@ -38,6 +38,7 @@ export const extraCourse57: ExtraCourse = {
         {
           type: "video",
           caption: "AI in Agriculture: How Artificial Intelligence is Feeding the Future — precision agriculture, autonomous machinery and crop monitoring.",
+          summary: "A video on how AI is changing agriculture. It covers precision agriculture, autonomous machinery, and crop monitoring.",
           url: "https://www.youtube.com/watch?v=qBZG3leMZMY",
         },
         {
@@ -148,6 +149,7 @@ ROI Calculator (500 acres):
         {
           type: "video",
           caption: "NDVI — the Normalized Difference Vegetation Index explained.",
+          summary: "An explainer on NDVI, the Normalized Difference Vegetation Index. It shows how NDVI is calculated and how it indicates plant health.",
           url: "https://www.youtube.com/watch?v=rxOMhQwApMc",
         },
         {
@@ -280,6 +282,7 @@ Google Earth Engine Getting Started:
         {
           type: "video",
           caption: "Mapping a field with a multispectral drone — DJI Mavic 3M in the field.",
+          summary: "A field demonstration of mapping with a DJI Mavic 3M multispectral drone. It shows how a drone survey creates a field map.",
           url: "https://www.youtube.com/watch?v=J1rnlL0C6wA",
         },
         {
@@ -413,6 +416,7 @@ Regulatory Checklist (US — Part 107):
         {
           type: "video",
           caption: "Counting plants with a drone, AI and computer vision — does it really work?",
+          summary: "A test of counting plants with a drone, AI, and computer vision. It shows how the method works and whether the count is accurate.",
           url: "https://www.youtube.com/watch?v=jTgc87HeAcw",
         },
         {
@@ -539,6 +543,7 @@ Augmentation Impact:
         {
           type: "video",
           caption: "Drone-Based Crop Monitoring and Counting — a YOLO tutorial for precision agriculture.",
+          summary: "A YOLO tutorial for drone-based crop monitoring and counting. It shows how to train a model to detect and count plants in drone images.",
           url: "https://www.youtube.com/watch?v=6NX7k5H2Ong",
         },
         {
@@ -673,6 +678,7 @@ Time Investment by Method:
         {
           type: "video",
           caption: "Crop Yield Prediction Using Machine Learning — a Remote Sensing & GIS tutorial.",
+          summary: "A remote sensing and GIS tutorial on crop yield prediction with machine learning. It walks through the steps to build a yield map.",
           url: "https://www.youtube.com/watch?v=BHofwN6lrFM",
         },
         {

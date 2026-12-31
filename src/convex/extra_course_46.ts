@@ -58,6 +58,7 @@ export const extraCourse46: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=suYcri3FzcI",
           caption: "Vertical farming 2024 — three different types of vertical farms explained.",
+          summary: "An explainer on three types of vertical farms. It shows how each type is built and what crops it suits.",
         },
         {
           type: "resources",
@@ -154,6 +155,7 @@ export const extraCourse46: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=1ldRnl647uU",
           caption: "Choosing LED grow lights for tomatoes, lettuce and herbs.",
+          summary: "A guide to choosing LED grow lights for tomatoes, lettuce, and herbs. It explains what to look for in light spectrum and intensity.",
         },
         {
           type: "resources",
@@ -250,6 +252,7 @@ export const extraCourse46: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=ROWdKKMeJ1I",
           caption: "How to build a vertical hydroponic grow tower.",
+          summary: "A build guide for a vertical hydroponic grow tower using PVC pipe. It shows the parts and steps to assemble the tower.",
         },
         {
           type: "resources",
@@ -346,6 +349,7 @@ export const extraCourse46: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=V0U3kIfurXc",
           caption: "Smart greenhouse technology — how automation is transforming agriculture.",
+          summary: "A video on smart greenhouse technology and automation. It shows how sensors and controls manage the growing environment.",
         },
         {
           type: "resources",
@@ -442,6 +446,7 @@ export const extraCourse46: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=lqoYH9YKpik",
           caption: "Top hydroponic vegetables to grow for optimal growth.",
+          summary: "A video on the top vegetables to grow in hydroponics. It shows which crops grow well and how to keep them healthy.",
         },
         {
           type: "resources",
@@ -538,6 +543,7 @@ export const extraCourse46: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=SsuiS_OcRAQ",
           caption: "The economics of owning a vertical farming facility.",
+          summary: "A look at the economics of owning a vertical farming facility. It covers costs and returns for a vertical farm business.",
         },
         {
           type: "resources",

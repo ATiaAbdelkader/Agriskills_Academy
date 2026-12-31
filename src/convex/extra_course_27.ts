@@ -45,6 +45,7 @@ export const extraCourse27: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=taaiH3XdSxw",
           caption: "Seeds and germination explained.",
+          summary: "An explainer on seeds and germination. It shows the parts of a seed and the conditions it needs to sprout.",
         },
         {
           type: "paragraph",
@@ -155,6 +156,7 @@ export const extraCourse27: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Dl9taMu-VG4",
           caption: "Seed germination — scarification, stratification, and soaking.",
+          summary: "A guide to seed treatments that help germination. It explains scarification, stratification, and soaking and when to use each.",
         },
         {
           type: "paragraph",
@@ -265,6 +267,7 @@ export const extraCourse27: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=41Inu1NLKRQ",
           caption: "First steps to start a plant nursery \u2014 setup and planning.",
+          summary: "A video on the first steps to start a plant nursery. It covers the setup and planning needed before you begin growing plants for sale.",
         },
         {
           type: "paragraph",
@@ -375,6 +378,7 @@ export const extraCourse27: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=_taBmwyRSyc",
           caption: "How to propagate any plant — multiply your plants for free.",
+          summary: "A demonstration of how to propagate many kinds of plants. It shows simple methods to multiply your plants for free.",
         },
         {
           type: "paragraph",
@@ -485,6 +489,7 @@ export const extraCourse27: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=snrL4MS8EX8",
           caption: "How to harden off and transplant seedlings.",
+          summary: "A practical guide to hardening off and transplanting seedlings. It shows how to prepare young plants for the garden and move them into the soil.",
         },
         {
           type: "paragraph",
@@ -595,6 +600,7 @@ export const extraCourse27: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=MvA2NzVr9cU",
           caption: "Starting a profitable plant nursery \u2014 what we learned.",
+          summary: "A look at starting a profitable plant nursery and what the growers learned. It shares lessons on planning, costs, and sales.",
         },
         {
           type: "paragraph",

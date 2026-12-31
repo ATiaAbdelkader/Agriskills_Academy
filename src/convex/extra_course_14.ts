@@ -48,6 +48,7 @@ export const extraCourse14: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=QoAOzMTLP5s",
           caption: "The Business Model Canvas explained in two minutes — Strategyzer.",
+          summary: "Strategyzer explains the Business Model Canvas in two minutes. It introduces the nine building blocks and how they fit together.",
         },
         {
           type: "note",
@@ -154,6 +155,7 @@ export const extraCourse14: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=I8nwNcCfyig",
           caption: "Introduction to the Business Model Canvas.",
+          summary: "An introduction to the Business Model Canvas from Optima Training. It explains the blocks and how they help you describe a business model.",
         },
         {
           type: "code",
@@ -265,6 +267,7 @@ export const extraCourse14: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=CakUeC1sCSs",
           caption: "The nine blocks explained with real business examples.",
+          summary: "A walkthrough of the Business Model Canvas with real examples. It explains the nine blocks and shows how to fill them in with a business case.",
         },
         {
           type: "note",
@@ -376,6 +379,7 @@ export const extraCourse14: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=AChUEMWAeh8",
           caption: "How revenue streams and costs show up on a real canvas (Uber).",
+          summary: "A tutorial that uses Uber to explain revenue streams and costs on a canvas. It shows how a real business fills in those two blocks.",
         },
         {
           type: "list",
@@ -486,6 +490,7 @@ export const extraCourse14: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=wlKP-BaC0jA",
           caption: "Visualizing your business model with the canvas.",
+          summary: "Strategyzer shows how to visualize a business model with the canvas. It covers key resources, activities, and partners and how they connect.",
         },
         {
           type: "code",
@@ -592,6 +597,7 @@ export const extraCourse14: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=IP0cUBWTgpY",
           caption: "Nine steps to creating a successful business model.",
+          summary: "A guide to building a business model in nine steps. It walks through each step and explains how to complete your own canvas.",
         },
         {
           type: "note",

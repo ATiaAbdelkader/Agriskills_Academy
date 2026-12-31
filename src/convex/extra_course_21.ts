@@ -58,6 +58,7 @@ export const extraCourse21: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=tF8wc5tDBoM",
           caption: "What equipment to buy first on a small farm or homestead.",
+          summary: "A guide to choosing the first equipment for a small farm or homestead. It covers how to match tools to your scale and needs.",
         },
         {
           type: "code",
@@ -169,6 +170,7 @@ export const extraCourse21: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=vMQiVsZL83M",
           caption: "30 must-have tools for small regenerative farms and market gardens.",
+          summary: "A list of 30 must-have tools for small regenerative farms and market gardens. It shows what each tool does and where it helps.",
         },
         {
           type: "note",
@@ -280,6 +282,7 @@ export const extraCourse21: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=n3x5HAzrBak",
           caption: "Can a BCS walk-behind tractor do it all on a small farm? A full year demo.",
+          summary: "A year-long demonstration of a BCS walk-behind tractor on a small farm. It shows which tasks the machine can do and where it has limits.",
         },
         {
           type: "code",
@@ -396,6 +399,7 @@ export const extraCourse21: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=sGDBWiO4Nbo",
           caption: "Five must-have implements — compact tractor buyers guide part 3.",
+          summary: "Part three of a compact tractor buyer guide. It covers five must-have implements and what each one is used for.",
         },
         {
           type: "note",
@@ -512,6 +516,7 @@ export const extraCourse21: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=UMG5Wmskswc",
           caption: "Tractor safety — 10 principles of safe tractor operation.",
+          summary: "University of Maine Extension gives 10 principles of safe tractor operation. It covers the habits that reduce accidents and injury.",
         },
         {
           type: "resources",
@@ -623,6 +628,7 @@ export const extraCourse21: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=WeDvNscRRPE",
           caption: "DJI Mavic 3 Multispectral — a drone for precision agriculture.",
+          summary: "A look at the DJI Mavic 3 Multispectral drone for precision agriculture. It shows how the drone and its sensors support field scouting and mapping.",
         },
         {
           type: "resources",

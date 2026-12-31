@@ -45,6 +45,7 @@ export const extraCourse40: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=sDn3YDO69S8",
           caption: "Urban farming — an introduction.",
+          summary: "An introduction to urban farming. It explains what urban farming is and how food is grown in cities.",
         },
         {
           type: "paragraph",
@@ -165,6 +166,7 @@ export const extraCourse40: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=0EklopLQqyk",
           caption: "Hydroponics 101 — a beginner's guide to everything you need to know.",
+          summary: "A beginner's guide to hydroponics. It covers the basic system and what plants need to grow in water.",
         },
         {
           type: "paragraph",
@@ -285,6 +287,7 @@ export const extraCourse40: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=pfVusG9whQg",
           caption: "Container farming — the good, the bad and the ugly.",
+          summary: "A look at container farming, including its good and bad sides. It covers how container farms work and the challenges they face.",
         },
         {
           type: "paragraph",
@@ -401,6 +404,7 @@ export const extraCourse40: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=-ja-lWBqQns",
           caption: "Aeroponics 101 — the best way to grow plants.",
+          summary: "An introduction to aeroponics. It shows how plants grow with roots suspended in air and a nutrient mist.",
         },
         {
           type: "paragraph",
@@ -517,6 +521,7 @@ export const extraCourse40: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=i6wG9GR_eg4",
           caption: "The urban farming blueprint — building a profitable farm from $7,000.",
+          summary: "A video on the urban farming blueprint and building a profitable farm. It shares how the grower started with 7,000 dollars and grew the business.",
         },
         {
           type: "paragraph",
@@ -637,6 +642,7 @@ export const extraCourse40: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Pt4G1AH7bhA",
           caption: "FSMA Produce Safety Rule — how does it apply to my farm?",
+          summary: "A guide to the FSMA Produce Safety Rule and how it applies to a farm. It explains the food safety requirements for produce growers.",
         },
         {
           type: "paragraph",

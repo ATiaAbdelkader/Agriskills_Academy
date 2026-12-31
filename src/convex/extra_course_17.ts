@@ -58,6 +58,7 @@ export const extraCourse17: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=WHiv1OvXGcI",
           caption: "How to propagate plants — four methods to master.",
+          summary: "An overview of four methods for propagating plants. It shows how to start new plants from seed, cuttings, division, and other techniques.",
         },
         {
           type: "note",
@@ -169,6 +170,7 @@ export const extraCourse17: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Awtw0GAKb2c",
           caption: "Tips on seed sowing and growing seedlings in trays.",
+          summary: "Five tips for sowing seeds and growing seedlings in trays. It covers seed depth, moisture, light, and care for young plants.",
         },
         {
           type: "list",
@@ -280,6 +282,7 @@ export const extraCourse17: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=fkL-KHQvk8Y",
           caption: "Why cuttings fail — practical propagation tips for cuttings.",
+          summary: "A practical look at why plant cuttings fail. It explains common mistakes and how to give cuttings a better chance to root.",
         },
         {
           type: "code",
@@ -391,6 +394,7 @@ export const extraCourse17: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=4p_DKv9lM2A",
           caption: "Grafting fruit trees — the three best spring grafting techniques.",
+          summary: "A guide to three grafting techniques for fruit trees in spring. It shows the cuts and wrapping used to join scion and rootstock.",
         },
         {
           type: "code",
@@ -512,6 +516,7 @@ export const extraCourse17: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Iysgk9jh-mU",
           caption: "Preparing growing media for a plant nursery — step by step.",
+          summary: "A OneMillionTrees nursery tutorial on preparing growing media. It shows how to mix the materials used to raise healthy seedlings.",
         },
         {
           type: "resources",
@@ -613,6 +618,7 @@ export const extraCourse17: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=mPwcjJ33BjY",
           caption: "Hardening off seedlings — the traditional way and the easier lazy way.",
+          summary: "A video on hardening off seedlings before transplanting. It shows the traditional gradual method and a simpler lazy method.",
         },
         {
           type: "code",

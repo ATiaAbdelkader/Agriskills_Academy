@@ -44,6 +44,7 @@ export const extraCourse33: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=hXC7vCcg2xo",
           caption: "Smart farming with IoT — enhancing soil health with IoT technology.",
+          summary: "A look at smart farming with IoT and how it supports soil health. It shows how connected sensors collect soil data to guide farm decisions.",
         },
         {
           type: "paragraph",
@@ -154,6 +155,7 @@ export const extraCourse33: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Ii4PJTkORcU",
           caption: "Top seven microservices design patterns for better architecture.",
+          summary: "An overview of seven common microservice design patterns. It explains each pattern and when it helps make a system easier to build and scale.",
         },
         {
           type: "paragraph",
@@ -264,6 +266,7 @@ export const extraCourse33: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Y2H3DXDeS3Q",
           caption: "JWT explained in under 10 minutes — JSON Web Tokens.",
+          summary: "A short explainer on JSON Web Tokens (JWT). It explains how a JWT carries identity data and how tokens are used for authentication.",
         },
         {
           type: "paragraph",
@@ -374,6 +377,7 @@ export const extraCourse33: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=E-YanBx38Cs",
           caption: "Build a CI/CD pipeline with AWS CodePipeline — training and demo.",
+          summary: "A training and demo on building a CI/CD pipeline with AWS CodePipeline. It shows how code changes move through build and deploy steps.",
         },
         {
           type: "paragraph",
@@ -484,6 +488,7 @@ export const extraCourse33: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=1xipg02Wu8s",
           caption: "Flutter basic training — a 12-minute bootcamp.",
+          summary: "A 12-minute Flutter bootcamp for beginners. It shows how to build a simple mobile app with Flutter.",
         },
         {
           type: "paragraph",
@@ -594,6 +599,7 @@ export const extraCourse33: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=EWS_CIxttVw",
           caption: "Scalability simply explained in 10 minutes.",
+          summary: "A 10-minute explainer on scalability. It covers what it means for a system to scale and the main ways to handle more users or data.",
         },
         {
           type: "paragraph",
@@ -704,6 +710,7 @@ export const extraCourse33: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=E1otyRtbV38",
           caption: "Downloading Sentinel-2 satellite images and calculating NDVI in QGIS.",
+          summary: "A QGIS tutorial on downloading Sentinel-2 satellite images and calculating NDVI. It shows how to find images and map vegetation health for a field.",
         },
         {
           type: "paragraph",
@@ -821,6 +828,7 @@ export const extraCourse33: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=PXk6YkGv8H0",
           caption: "How farmers use open-source data to manage and benefit from their soil.",
+          summary: "An FT Food Revolution video on farmers using open-source data. It shows how shared data helps farmers manage soil and improve their operations.",
         },
         {
           type: "paragraph",

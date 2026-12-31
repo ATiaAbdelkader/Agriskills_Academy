@@ -40,6 +40,7 @@ export const extraCourse12: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=uAMniWJm2vo",
           caption: "What is the soil food web — the organisms and microbes that make it up, and how they feed plants.",
+          summary: "An introduction to the soil food web from the Soil Food Web School. It explains the organisms and microbes in soil and how they feed plants.",
         },
         {
           type: "paragraph",
@@ -146,6 +147,7 @@ export const extraCourse12: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Bg0CXHT6kQk",
           caption: "How great compost gets made at scale.",
+          summary: "A No-Till Growers visit to Earth Care Farm to show how great compost is made at scale. It covers the mixing, turning, and timing that produce quality compost.",
         },
         {
           type: "paragraph",
@@ -241,6 +243,7 @@ export const extraCourse12: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=FcDUh1oS1Yo",
           caption: "How to make and use compost — full masterclass.",
+          summary: "Huw Richards gives a full masterclass on making and using compost. It covers the steps to build a heap and how to apply compost to garden beds.",
         },
         {
           type: "paragraph",
@@ -341,6 +344,7 @@ export const extraCourse12: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=-j7uBM6MsJg",
           caption: "Cover crops and minimal tillage: the secret to healthy soil.",
+          summary: "Oklahoma Gardening explains how cover crops and minimal tillage build healthy soil. It shows how to plant cover crops and manage the residue.",
         },
         {
           type: "paragraph",
@@ -452,6 +456,7 @@ export const extraCourse12: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=XeNA6XdMoF8",
           caption: "Crop Rotation Made Simple - Rotate Your Vegetable Beds for Healthier Produce",
+          summary: "GrowVeg explains simple crop rotation for vegetable beds. It shows how moving crops between beds reduces pests and keeps produce healthier.",
         },
         {
           type: "paragraph",
@@ -552,6 +557,7 @@ export const extraCourse12: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=OgFQp8HvEso",
           caption: "A real farm's soil health progress with cover crops and no-till.",
+          summary: "An Iowa NRCS profile of farmer Robert Harvey and his soil health progress. It shows how cover crops and no-till improve soil over time.",
         },
         {
           type: "paragraph",

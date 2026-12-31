@@ -58,6 +58,7 @@ export const extraCourse47: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=xbkII8RlaGA",
           caption: "Principles of regenerative agriculture \u2014 building soil and ecosystem function.",
+          summary: "An overview of the principles of regenerative agriculture. It explains how these practices build soil and ecosystem health.",
         },
         {
           type: "resources",
@@ -154,6 +155,7 @@ export const extraCourse47: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=5h9TknoaVsk",
           caption: "The pros and cons of no-till farming.",
+          summary: "An Ag PhD farm basics segment on no-till farming. It covers the pros and cons of growing crops without tillage.",
         },
         {
           type: "resources",
@@ -250,6 +252,7 @@ export const extraCourse47: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=XQMJK9UYOF4",
           caption: "Cover cropping for soil health \u2014 no-till and low-till strategies.",
+          summary: "A video on cover cropping for soil health. It shows no-till and low-till strategies for planting and managing cover crops.",
         },
         {
           type: "resources",
@@ -346,6 +349,7 @@ export const extraCourse47: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=swLkA1cHJ4Y",
           caption: "The art of lazy composting — how to make high-quality compost the simple way.",
+          summary: "A video on lazy composting. It shows a simple way to make high-quality compost with less effort.",
         },
         {
           type: "resources",
@@ -442,6 +446,7 @@ export const extraCourse47: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=6-DiXTT1-zY",
           caption: "Holistic planned grazing \u2014 climate solutions on the regenerative farm.",
+          summary: "A video on holistic planned grazing as a climate solution. It explains how planned movement of livestock can improve grassland and soil.",
         },
         {
           type: "resources",
@@ -538,6 +543,7 @@ export const extraCourse47: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=-A0uNUN9UG0",
           caption: "Is regenerative agriculture profitable? A look at return on investment.",
+          summary: "A video that asks whether regenerative agriculture is profitable. It looks at return on investment for farms that make the change.",
         },
         {
           type: "resources",

@@ -38,6 +38,7 @@ export const extraCourse59: ExtraCourse = {
         {
           type: "video",
           caption: "Irrigation systems in agriculture — drip, sprinkler and centre pivot explained.",
+          summary: "An overview of irrigation systems used in agriculture. It explains drip, gun sprinkler, and center pivot irrigation and where each fits.",
           url: "https://www.youtube.com/watch?v=Z9HAy9EYKKs",
         },
         {
@@ -156,6 +157,7 @@ ET₀ Calculation (Simplified Penman-Monteith):
         {
           type: "video",
           caption: "Smart irrigation system explained — soil moisture sensors and water use efficiency.",
+          summary: "An explainer on smart irrigation with soil moisture sensors. It shows how sensors guide watering and improve water use efficiency.",
           url: "https://www.youtube.com/watch?v=zIesCWeTptc",
         },
         {
@@ -269,6 +271,7 @@ Power Budget (Solar Sensor Node):
         {
           type: "video",
           caption: "Advancing Precision Agriculture For Sustainability — USDA-ARS on AI, robotics and machine learning for site-specific farming.",
+          summary: "A USDA-ARS video on advancing precision agriculture for sustainability. It covers AI, robotics, and machine learning for site-specific farming.",
           url: "https://www.youtube.com/watch?v=0eqkUqYmq5M",
         },
         {
@@ -398,6 +401,7 @@ Performance Comparison (100-acre corn, 5-year average):
         {
           type: "video",
           caption: "What is variable rate irrigation — a University of Nebraska explainer.",
+          summary: "A University of Nebraska explainer on variable rate irrigation. It explains what it is and how it varies water across a field.",
           url: "https://www.youtube.com/watch?v=qfuMtWioS6A",
         },
         {
@@ -521,6 +525,7 @@ Catch Can Test Protocol:
         {
           type: "video",
           caption: "Five tips for testing the chemical quality of irrigation water.",
+          summary: "Five tips for testing the chemical quality of irrigation water. It covers what to test and why water quality matters for crops and equipment.",
           url: "https://www.youtube.com/watch?v=lkSiSmDwIqw",
         },
         {
@@ -628,6 +633,7 @@ Water Quality Sensor Budget:
         {
           type: "video",
           caption: "NODE-BT irrigation controller with SC-PROBE soil moisture sensor — install, set up and program it.",
+          summary: "A setup video for the NODE-BT irrigation controller with an SC-PROBE soil moisture sensor. It shows how to install, set up, and program the controller.",
           url: "https://www.youtube.com/watch?v=Z9Lyp6PdbcE",
         },
         {

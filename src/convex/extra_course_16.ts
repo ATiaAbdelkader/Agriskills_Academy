@@ -58,6 +58,7 @@ export const extraCourse16: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=8PaJp8nkjQI",
           caption: "12 principles of garden design — unity, balance, rhythm and focal point.",
+          summary: "Garden Home walks through 12 principles of garden design. It covers unity, balance, rhythm, focal point, and other ideas for laying out a garden.",
         },
         {
           type: "note",
@@ -164,6 +165,7 @@ export const extraCourse16: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=qDB5VOy7q1A",
           caption: "How to find the best spot for plants by making a sun map of your garden.",
+          summary: "A guide to finding the best spot for plants by making a sun map. It shows how to track sunlight across your garden before choosing where to plant.",
         },
         {
           type: "code",
@@ -280,6 +282,7 @@ export const extraCourse16: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=v0YkkovCWNI",
           caption: "How to build durable raised garden beds and planter boxes.",
+          summary: "A guide to building strong raised garden beds and planter boxes. It covers bed sizes, materials, and construction steps.",
         },
         {
           type: "note",
@@ -386,6 +389,7 @@ export const extraCourse16: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=mhr3REshTss",
           caption: "Science-based companion planting combinations that work.",
+          summary: "A look at companion planting combinations that work, based on science. It explains which plants grow well together and how to plan their spacing.",
         },
         {
           type: "code",
@@ -507,6 +511,7 @@ export const extraCourse16: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=FJF49lb23b8",
           caption: "How to design a drip irrigation system — a step-by-step beginner guide.",
+          summary: "A beginner guide to designing a drip irrigation system. It shows how to plan lines, emitters, and layout for a garden.",
         },
         {
           type: "resources",
@@ -618,6 +623,7 @@ export const extraCourse16: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=tR08obFyK2U",
           caption: "Succession planting — extend your cropping and increase your harvest.",
+          summary: "A video on succession planting to extend your harvest. It shows how to schedule plantings so crops follow one another through the season.",
         },
         {
           type: "resources",

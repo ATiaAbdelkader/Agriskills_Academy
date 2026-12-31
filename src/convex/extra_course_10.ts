@@ -40,6 +40,7 @@ export const extraCourse10: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=0N8hZBa0vGo",
           caption: "Field sprayer calibration — why it matters and how to do it.",
+          summary: "A University of Wisconsin guide to field sprayer calibration. It explains why calibration matters and how to check that a sprayer applies the correct rate.",
         },
         {
           type: "paragraph",
@@ -146,6 +147,7 @@ export const extraCourse10: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=S1gkpo33U20",
           caption: "Calibrating a tractor-pulled sprayer, step by step.",
+          summary: "A step-by-step demonstration of calibrating a tractor-pulled sprayer. It shows how to measure output and work out the right settings for your sprayer.",
         },
         {
           type: "paragraph",
@@ -242,6 +244,7 @@ export const extraCourse10: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=uspCrwiysGA",
           caption: "Nozzle selection and droplet size for coverage vs. drift.",
+          summary: "A guide to choosing spray nozzles and droplet sizes. It explains the trade-off between good coverage and spray drift.",
         },
         {
           type: "paragraph",
@@ -343,6 +346,7 @@ export const extraCourse10: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=TGfgMP3iBnM",
           caption: "Spraying decisions that reduce drift.",
+          summary: "RealAgriculture looks at spraying decisions that reduce spray drift. It shows how weather conditions and timing affect where spray lands.",
         },
         {
           type: "paragraph",
@@ -434,6 +438,7 @@ export const extraCourse10: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=wKTrNtlNK_g",
           caption: "Farm safety: proper pesticide mixing and handling.",
+          summary: "An NDSU Extension farm safety video on mixing and handling pesticides. It shows the protective gear to wear and safe steps for mixing chemicals.",
         },
         {
           type: "paragraph",
@@ -540,6 +545,7 @@ export const extraCourse10: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=TXjCXBV1Jik",
           caption: "How to calibrate a boom sprayer — then verify with the record.",
+          summary: "A guide to calibrating a boom sprayer and checking the result. It shows how to confirm the application rate and keep a record of the calibration.",
         },
         {
           type: "paragraph",
@@ -636,6 +642,7 @@ export const extraCourse10: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=WOKNsyaZeO4",
           caption: "Calibration disk and nozzle selection — how to calibrate a sprayer and pick the right nozzle.",
+          summary: "A short tutorial on using a calibration disk and nozzle selector. It shows how to calibrate a sprayer and pick the right nozzle for the job.",
         },
         {
           type: "paragraph",

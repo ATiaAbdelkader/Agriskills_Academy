@@ -45,6 +45,7 @@ export const extraCourse55: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=S-nLvEjyApA",
           caption: "Beekeeping for beginners \u2014 hive types, equipment, and getting started.",
+          summary: "A beginner's guide to beekeeping. It covers hive types, the equipment you need, and how to get started.",
         },
         {
           type: "paragraph",
@@ -183,6 +184,7 @@ Beekeeping Calendar (Temperate Climate):
           type: "video",
           url: "https://www.youtube.com/watch?v=cJZ1wc6Zwh0",
           caption: "Proper hive inspection techniques — a University of Florida beekeeping guide.",
+          summary: "A University of Florida beekeeping lesson on hive inspection. It shows how to open a hive and inspect frames without harming the colony.",
         },
         {
           type: "paragraph",
@@ -310,6 +312,7 @@ Swarm Prevention Signs:
           type: "video",
           url: "https://www.youtube.com/watch?v=liUwbNw2XIg",
           caption: "Harvesting honey — the crushing and straining method.",
+          summary: "A demonstration of harvesting honey by crushing and straining. It shows how to extract honey without an extractor.",
         },
         {
           type: "paragraph",
@@ -438,6 +441,7 @@ Quality Checkpoints:
           type: "video",
           url: "https://www.youtube.com/watch?v=RJn_8fOQozg",
           caption: "How propolis is harvested — one of the valuable bee products beyond honey.",
+          summary: "Beekeeper Tim Durham shows how propolis is harvested. It introduces propolis as a valuable bee product beyond honey.",
         },
         {
           type: "paragraph",
@@ -565,6 +569,7 @@ Diversified Bee Revenue (50 hives):
           type: "video",
           url: "https://www.youtube.com/watch?v=JEyIihp9DX4",
           caption: "Providing a pollination service — a how-to guide from AgriFutures Australia.",
+          summary: "An AgriFutures Australia guide to providing a pollination service. It shows how beekeepers work with farmers and manage hives for pollination.",
         },
         {
           type: "paragraph",
@@ -698,6 +703,7 @@ Hive Placement Guide:
           type: "video",
           url: "https://www.youtube.com/watch?v=OPLCdIa-_CQ",
           caption: "How I went from hobby beekeeper to self-employed beekeeper \u2014 building a bee business.",
+          summary: "A beekeeper explains how he went from hobby beekeeping to self-employment. It covers the steps to build a beekeeping business.",
         },
         {
           type: "paragraph",

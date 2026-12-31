@@ -45,6 +45,7 @@ export const extraCourse52: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Tn4DLCRxFCQ",
           caption: "Snail farming — a beginner's guide to success in heliculture.",
+          summary: "A beginner's guide to snail farming, also called heliculture. It covers what you need to start and how to succeed.",
         },
         {
           type: "paragraph",
@@ -91,6 +92,7 @@ export const extraCourse52: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=jaAKDacmzMs",
           caption: "Fixing a large snail farm with a concrete pen housing system.",
+          summary: "A visit to a large snail farm to fix a concrete pen housing system. It shows how to correct a badly built snail pen.",
         },
         {
           type: "paragraph",
@@ -137,6 +139,7 @@ export const extraCourse52: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=zbVHX2MjufQ",
           caption: "Snail eggs — incubation and hatching made easy.",
+          summary: "A guide to incubating and hatching snail eggs. It shows how to care for eggs until they hatch.",
         },
         {
           type: "paragraph",
@@ -183,6 +186,7 @@ export const extraCourse52: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=SD6w2qgliws",
           caption: "The best food for snails for quick growth.",
+          summary: "A video on the best food for snails and quick growth. It covers feeds for snail farming.",
         },
         {
           type: "paragraph",
@@ -229,6 +233,7 @@ export const extraCourse52: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=D9fS0IAQRok",
           caption: "How snails are farmed, harvested and processed.",
+          summary: "A look at how snails are farmed, harvested, and processed. It shows the steps from farm to product.",
         },
         {
           type: "paragraph",
@@ -275,6 +280,7 @@ export const extraCourse52: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=QeUpwb8hQfk",
           caption: "How a backyard snail farm makes R650,000 a year in South Africa.",
+          summary: "A video about a backyard snail farm in South Africa that makes R650,000 a year. It shows how the small farm is run and sold.",
         },
         {
           type: "paragraph",

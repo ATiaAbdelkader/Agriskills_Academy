@@ -45,6 +45,7 @@ export const extraCourse28: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=aGu-v_eAuhw",
           caption: "Insect pest identification for integrated pest management.",
+          summary: "An introduction to insect pest identification for integrated pest management. It shows how to tell common pests apart.",
         },
         {
           type: "paragraph",
@@ -155,6 +156,7 @@ export const extraCourse28: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=qb-MMNh4DpI",
           caption: "Biological pest control \u2014 predators, parasitoids, and pathogens.",
+          summary: "A complete guide to biological pest control. It explains how predators, parasitoids, and pathogens help manage garden pests.",
         },
         {
           type: "paragraph",
@@ -265,6 +267,7 @@ export const extraCourse28: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=XsW6_K90VkM",
           caption: "Cultural pest control — crop rotation, sanitation and other simple techniques.",
+          summary: "A video on simple cultural pest control techniques. It covers crop rotation, sanitation, and other practices that reduce pests.",
         },
         {
           type: "paragraph",
@@ -375,6 +378,7 @@ export const extraCourse28: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=EfkxQPnqabM",
           caption: "Botanical pesticides \u2014 plant-based options for organic farming.",
+          summary: "A look at botanical pesticides and plant-based pest control options. It explains what they are made from and how they are used in organic farming.",
         },
         {
           type: "paragraph",
@@ -485,6 +489,7 @@ export const extraCourse28: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=xrX5MmS2vuo",
           caption: "Insecticide resistance management \u2014 preventing pest resistance.",
+          summary: "IRAC explains insecticide resistance management. It covers how pests develop resistance and how to prevent it.",
         },
         {
           type: "paragraph",
@@ -595,6 +600,7 @@ export const extraCourse28: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=87VtpvnHSJ4",
           caption: "Integrated pest management on the farm.",
+          summary: "An overview of integrated pest management on the farm. It shows how IPM combines scouting, thresholds, and control methods.",
         },
         {
           type: "paragraph",

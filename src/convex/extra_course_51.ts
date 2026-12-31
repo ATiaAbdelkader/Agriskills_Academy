@@ -45,6 +45,7 @@ export const extraCourse51: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=kmmjbGRlReA",
           caption: "Seaweed farming — an economic and sustainable opportunity.",
+          summary: "A video on seaweed farming as an economic and sustainable opportunity for Europe. It shows why seaweed is being farmed.",
         },
         {
           type: "paragraph",
@@ -91,6 +92,7 @@ export const extraCourse51: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=JdBKVO8yYPE",
           caption: "Seaweed farming — benefits, cultivation methods and harvesting.",
+          summary: "A guide to seaweed farming. It covers the benefits, cultivation methods, and how seaweed is harvested.",
         },
         {
           type: "paragraph",
@@ -137,6 +139,7 @@ export const extraCourse51: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=ivaeyIEDCVE",
           caption: "How seaweed is farmed and processed into snacks.",
+          summary: "A look at how seaweed is farmed and processed into snacks. It shows the steps from ocean farm to finished product.",
         },
         {
           type: "paragraph",
@@ -183,6 +186,7 @@ export const extraCourse51: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=UfG8Cbpw2Po",
           caption: "Modern spirulina farming — microalgae cultivation and harvest.",
+          summary: "A video on modern spirulina farming. It shows how microalgae are cultivated and harvested in a greenhouse.",
         },
         {
           type: "paragraph",
@@ -229,6 +233,7 @@ export const extraCourse51: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=e7H7FCdq3-I",
           caption: "Seaweed becomes a booming business in India's blue economy.",
+          summary: "A France 24 report on seaweed becoming a growing business in India's blue economy. It shows how farmers and firms use seaweed.",
         },
         {
           type: "paragraph",
@@ -275,6 +280,7 @@ export const extraCourse51: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=6GchLfXTgII",
           caption: "3D ocean farming — regenerative seaweed farming at sea.",
+          summary: "A video on 3D ocean farming. It shows how regenerative seaweed farming works at sea.",
         },
         {
           type: "paragraph",

@@ -40,6 +40,7 @@ export const extraCourse88: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=vH298zSCQzY",
           caption: "What is the difference between weather and climate? A NASA explainer.",
+          summary: "A NASA explainer on the difference between weather and climate. It shows how weather differs from long-term climate.",
         },
         {
           type: "code",
@@ -134,6 +135,7 @@ export const extraCourse88: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=GkE3F5AuWBQ",
           caption: "How to read a weather map — a University of Illinois Extension guide.",
+          summary: "A University of Illinois Extension guide on how to read a weather map. It shows how to read fronts, pressure, and other symbols.",
         },
         {
           type: "code",
@@ -228,6 +230,7 @@ export const extraCourse88: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=kN2jeKLy8aQ",
           caption: "How overhead frost protection works — sprinklers, thresholds and timing.",
+          summary: "A video on how overhead frost protection works. It covers sprinklers, thresholds, and timing for protecting crops from frost.",
         },
         {
           type: "code",
@@ -322,6 +325,7 @@ export const extraCourse88: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Zk7C5vFB3iw",
           caption: "Seven regenerative ways to manage drought on the farm.",
+          summary: "A video on seven regenerative ways to manage drought on a farm. It shows practices that help farms cope with dry conditions.",
         },
         {
           type: "code",
@@ -416,6 +420,7 @@ export const extraCourse88: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=5M410bbwiK0",
           caption: "Emergency planning on your farm — preparing for severe weather and other emergencies.",
+          summary: "A video on emergency planning for a farm. It shows how to prepare for severe weather and other emergencies.",
         },
         {
           type: "code",
@@ -509,6 +514,7 @@ export const extraCourse88: ExtraCourse = {
         {
           type: "video",
           url: "https://www.youtube.com/watch?v=0wARk2RBetY", caption: "Climate-smart agriculture — options for practices and systems, with Sonja Vermeulen of CCAFS.",
+          summary: "Part one of a video on climate-smart agriculture with Sonja Vermeulen of CCAFS. It covers options for practices and systems that adapt farms to climate change.",
         },
         {
           type: "code",

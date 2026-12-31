@@ -58,6 +58,7 @@ export const extraCourse43: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=jywBDrfO6LQ",
           caption: "Backyard Tilapia Farming Tutorial (Episode 2).",
+          summary: "Episode two of a backyard tilapia farming tutorial. It shows how to care for tilapia in a backyard system.",
         },
         {
           type: "resources",
@@ -154,6 +155,7 @@ export const extraCourse43: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=M_MhuY588pA",
           caption: "How to set up a tilapia farm and garden \u2014 tutorial (Episode 1).",
+          summary: "Episode one of a tutorial on setting up a tilapia farm and garden. It covers building the pond and preparing the system.",
         },
         {
           type: "resources",
@@ -250,6 +252,7 @@ export const extraCourse43: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=pmDkUM7eEtY",
           caption: "Tilapia farming process \u2014 from spawning to harvest.",
+          summary: "A KSU Aquaculture video on the tilapia farming process. It follows tilapia from spawning through to harvest.",
         },
         {
           type: "resources",
@@ -346,6 +349,7 @@ export const extraCourse43: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=WLIDWtJMGBw",
           caption: "Feeding tilapia in large intensive aquaculture ponds.",
+          summary: "A video on feeding tilapia in large intensive aquaculture ponds. It shows feeding methods and ration management.",
         },
         {
           type: "resources",
@@ -442,6 +446,7 @@ export const extraCourse43: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Y1iWEgDjnl4",
           caption: "How to check water quality in fish farming — simple tests and quick fixes.",
+          summary: "A guide to checking water quality in fish farming. It covers simple tests for common water problems and quick fixes.",
         },
         {
           type: "resources",
@@ -538,6 +543,7 @@ export const extraCourse43: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=m6h9qVV8SlQ",
           caption: "How millions of tilapia are farmed and processed \u2014 inside the tilapia industry.",
+          summary: "A look inside a large tilapia farming and processing operation. It shows how millions of tilapia are farmed and processed.",
         },
         {
           type: "resources",

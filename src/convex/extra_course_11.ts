@@ -40,6 +40,7 @@ export const extraCourse11: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=peKuQovaL2E",
           caption: "Why greenhouse growers automate climate — JM Fortier.",
+          summary: "A market gardener explains why greenhouse growers automate climate control. It shows how a controlled environment protects crops and improves quality.",
         },
         {
           type: "paragraph",
@@ -146,6 +147,7 @@ export const extraCourse11: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=mjuNOhciJ1Q",
           caption: "Greenhouse climate controls: temperature and humidity.",
+          summary: "An overview of greenhouse climate controls for temperature and humidity. It shows how sensors and vents work together to keep conditions stable.",
         },
         {
           type: "paragraph",
@@ -241,6 +243,7 @@ export const extraCourse11: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=9515Gge54qg",
           caption: "Automating the environment — the control loop behind watering and feeding.",
+          summary: "A look at how a grower automates the greenhouse environment. It explains the control loop behind watering and feeding plants.",
         },
         {
           type: "paragraph",
@@ -337,6 +340,7 @@ export const extraCourse11: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=y_INtqeIRtc",
           caption: "Walking through a full greenhouse climate setup.",
+          summary: "A walkthrough of a full greenhouse climate control setup. It shows the equipment and settings used to manage temperature, humidity, and light.",
         },
         {
           type: "paragraph",
@@ -438,6 +442,7 @@ export const extraCourse11: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=vQGp9HPdTvU",
           caption: "Greenhouse pest exclusion — scouting and insect monitoring to catch pests early.",
+          summary: "A University of Florida IFAS video on greenhouse pest exclusion. It shows how scouting and insect monitoring catch pests early.",
         },
         {
           type: "paragraph",
@@ -538,6 +543,7 @@ export const extraCourse11: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=NtnV_gviDfY",
           caption: "DIY smart greenhouse control unit — the essential components explained.",
+          summary: "A DIY guide to building a smart greenhouse control unit. It explains the main components and what each one does.",
         },
         {
           type: "paragraph",

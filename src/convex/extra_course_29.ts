@@ -45,6 +45,7 @@ export const extraCourse29: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Q18B3Cg5cGY",
           caption: "Agricultural biotechnology \u2014 genetics and the path to sustainable farming.",
+          summary: "An introduction to agricultural biotechnology and genetics. It shows how biotech tools can support more sustainable farming.",
         },
         {
           type: "paragraph",
@@ -155,6 +156,7 @@ export const extraCourse29: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=JtkhHIG3nx4",
           caption: "How to make a genetically modified plant \u2014 the science behind GMO crops.",
+          summary: "An explainer on how a genetically modified plant is made. It covers the steps scientists use to add a new trait to a crop.",
         },
         {
           type: "paragraph",
@@ -265,6 +267,7 @@ export const extraCourse29: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=7TmcXYp8xu4",
           caption: "Are GMOs good or bad? Benefits and risks of genetic engineering in food.",
+          summary: "A video that asks whether GMOs are good or bad. It explains the benefits and risks of genetic engineering in food.",
         },
         {
           type: "paragraph",
@@ -375,6 +378,7 @@ export const extraCourse29: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=5Ylk9-zAeyE",
           caption: "CRISPR gene editing \u2014 what it is and how it works in agriculture.",
+          summary: "A short explainer on CRISPR gene editing. It explains what CRISPR is and how it can be used in agriculture.",
         },
         {
           type: "paragraph",
@@ -485,6 +489,7 @@ export const extraCourse29: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=vnAjbc_Hxjo",
           caption: "Is gene editing the future of farming? CRISPR and the future of crop breeding.",
+          summary: "A look at whether gene editing is the future of farming. It covers how CRISPR and new breeding tools could change crop breeding.",
         },
         {
           type: "paragraph",
@@ -595,6 +600,7 @@ export const extraCourse29: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=-RW5aRphVFw",
           caption: "GMOs and food safety — a guide from the U.S. Food and Drug Administration.",
+          summary: "A U.S. FDA guide to GMOs and food safety for health educators. It explains how GM foods are regulated and assessed.",
         },
         {
           type: "paragraph",

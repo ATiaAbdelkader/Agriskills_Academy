@@ -50,6 +50,7 @@ export const extraCourse25: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=YIgrS7vZR_I",
           caption: "The history of organic farming \u2014 how the organic movement developed.",
+          summary: "A look at the history of organic farming and how the organic movement developed. It covers the people and ideas that shaped organic agriculture.",
         },
         {
           type: "paragraph",
@@ -161,6 +162,7 @@ export const extraCourse25: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=SxJoOh4a0wM",
           caption: "Soil amending simplified \u2014 building soil fertility with organic methods.",
+          summary: "A simple guide to building soil fertility with organic methods. It shows how to amend soil with organic matter and natural inputs.",
         },
         {
           type: "paragraph",
@@ -272,6 +274,7 @@ export const extraCourse25: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=iMErBLSyxBk",
           caption: "Seed saving techniques explained \u2014 how to save seeds from your garden.",
+          summary: "A guide to saving seeds from your garden. It explains which seeds to save and the techniques for collecting and storing them.",
         },
         {
           type: "paragraph",
@@ -383,6 +386,7 @@ export const extraCourse25: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=_1BdRzoN-50",
           caption: "Organic pest control methods \u2014 cultural, biological, and botanical options.",
+          summary: "Part five of a series on organic farming, focused on pest control. It covers cultural, biological, and botanical options for managing pests.",
         },
         {
           type: "paragraph",
@@ -494,6 +498,7 @@ export const extraCourse25: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=bG6bXMhy0Ps",
           caption: "Should organic food be so expensive? What drives the organic price premium.",
+          summary: "A video that asks why organic food costs more. It explains what drives the organic price premium and how the market sets prices.",
         },
         {
           type: "paragraph",
@@ -605,6 +610,7 @@ export const extraCourse25: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=0IJX1rCgSYg",
           caption: "Steps to organic certification \u2014 from application to approval.",
+          summary: "A guide to the steps for organic certification. It follows the process from the first application to approval.",
         },
         {
           type: "paragraph",

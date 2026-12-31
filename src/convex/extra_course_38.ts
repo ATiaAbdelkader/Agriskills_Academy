@@ -45,6 +45,7 @@ export const extraCourse38: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=59pTD4uAEAI",
           caption: "Intro to animal nutrition.",
+          summary: "An introduction to animal nutrition. It covers what animals need in their diet and how feed meets those needs.",
         },
         {
           type: "paragraph",
@@ -160,6 +161,7 @@ export const extraCourse38: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=eGNyNJfJyaA",
           caption: "Common feeds and their classification in animal nutrition.",
+          summary: "A lesson on common animal feeds and how they are classified. It covers the main feed types and what each provides.",
         },
         {
           type: "paragraph",
@@ -280,6 +282,7 @@ export const extraCourse38: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=kDHabOJED9c",
           caption: "Methods of feed formulation in animal nutrition.",
+          summary: "A lecture on methods of feed formulation. It shows how to balance a ration to meet an animal's nutrient needs.",
         },
         {
           type: "paragraph",
@@ -395,6 +398,7 @@ export const extraCourse38: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=hMUasS1O3t8",
           caption: "Rotational grazing part 1 — concept and benefits.",
+          summary: "Part one of a series on rotational grazing. It explains the concept and the benefits of moving animals between paddocks.",
         },
         {
           type: "paragraph",
@@ -515,6 +519,7 @@ export const extraCourse38: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=hUug_KF6vQo",
           caption: "How to succeed in making quality silage — storage and preservation tips.",
+          summary: "A guide to making quality silage. It covers harvest timing, storage, and preservation so the silage keeps well.",
         },
         {
           type: "paragraph",
@@ -626,6 +631,7 @@ export const extraCourse38: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=wASXNn_CTCU",
           caption: "How to score body condition in dairy cows — a Penn State Extension guide.",
+          summary: "A Penn State Extension guide to body condition scoring for dairy cows. It shows how to score cows to judge their nutrition and health.",
         },
         {
           type: "paragraph",

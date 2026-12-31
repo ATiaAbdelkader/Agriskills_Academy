@@ -58,6 +58,7 @@ export const extraCourse20: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=niYA0qrUJiE",
           caption: "Postharvest handling to maintain the quality of fresh produce — part 1.",
+          summary: "Part one of a lesson on postharvest handling of fresh produce. It covers the steps that keep produce quality high after harvest.",
         },
         {
           type: "note",
@@ -169,6 +170,7 @@ export const extraCourse20: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=azoGx5aegNc",
           caption: "Precooling vegetables — how to remove field heat after harvest.",
+          summary: "A video on precooling vegetables after harvest. It explains how to remove field heat quickly to keep produce fresh.",
         },
         {
           type: "note",
@@ -285,6 +287,7 @@ export const extraCourse20: ExtraCourse = {
           "type": "video",
           url: "https://www.youtube.com/watch?v=DdZ46eOFrMs",
           caption: "How to cure potatoes and onions so they stay fresh for months.",
+          summary: "MIgardener shows how to cure potatoes and onions for long storage. It explains the drying and resting steps that help them last for months.",
         },
         {
           type: "resources",
@@ -391,6 +394,7 @@ export const extraCourse20: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=C00m-iH68Z4",
           caption: "Packaging operations — postharvest handling of fresh produce.",
+          summary: "A postharvest handling lesson on packaging operations. It shows how packing protects produce and prepares it for market.",
         },
         {
           type: "note",
@@ -497,6 +501,7 @@ export const extraCourse20: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=5F2alCp-eE0",
           caption: "Preventing stored grain pest infestations.",
+          summary: "A guide to preventing pests in stored grain. It covers storage hygiene and conditions that keep insects out of grain.",
         },
         {
           type: "note",
@@ -608,6 +613,7 @@ export const extraCourse20: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=vUpJtmOO2hY",
           caption: "Farm value-adding masterclass with Joel Salatin — how to add value to farm products.",
+          summary: "Joel Salatin gives a masterclass on adding value to farm products. It covers ways to turn raw farm goods into higher-value products.",
         },
         {
           type: "note",

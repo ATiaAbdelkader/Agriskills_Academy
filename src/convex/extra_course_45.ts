@@ -58,6 +58,7 @@ export const extraCourse45: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=CDjuk07E6rI",
           caption: "The seven basic steps of mushroom cultivation — how most mushrooms are grown.",
+          summary: "A video on the seven basic steps of mushroom cultivation. It explains how most mushrooms are grown from start to finish.",
         },
         {
           type: "resources",
@@ -154,6 +155,7 @@ export const extraCourse45: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=YqxInyEsQF0",
           caption: "Substrate preparation, inoculation and mushroom yielding.",
+          summary: "Part four of a series on mushroom cultivation, covering substrate preparation. It shows how to prepare and inoculate substrate and harvest the yield.",
         },
         {
           type: "resources",
@@ -250,6 +252,7 @@ export const extraCourse45: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=nQ1uDfsT4yI",
           caption: "The easy way to make mushroom grain spawn at home.",
+          summary: "A guide to making mushroom grain spawn at home. It shows the easy way to prepare grain spawn for growing mushrooms.",
         },
         {
           type: "resources",
@@ -346,6 +349,7 @@ export const extraCourse45: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=rCssJhyvp0Q",
           caption: "Fully colonized but no pins? What you are missing.",
+          summary: "A troubleshooting video on why fully colonized mushroom blocks produce no pins. It explains what to change to start fruiting.",
         },
         {
           type: "resources",
@@ -442,6 +446,7 @@ export const extraCourse45: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=uTjSPq2wzok",
           caption: "How mushrooms are harvested and processed at scale.",
+          summary: "A look at how mushrooms are harvested and processed at scale. It shows the steps in a large mushroom production facility.",
         },
         {
           type: "resources",
@@ -538,6 +543,7 @@ export const extraCourse45: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=6WS5C9u-ak0",
           caption: "How to start a mushroom business from home.",
+          summary: "A video on starting a mushroom business from home. It covers how a home grower can turn mushroom growing into income.",
         },
         {
           type: "resources",

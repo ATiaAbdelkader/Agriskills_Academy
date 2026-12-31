@@ -45,6 +45,7 @@ export const extraCourse50: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Z91QsZA1l_w",
           caption: "Carbon farming — harnessing the power of the soil.",
+          summary: "An introduction to carbon farming and how soil can store carbon. It explains why soil carbon matters for the climate.",
         },
         {
           type: "paragraph",
@@ -91,6 +92,7 @@ export const extraCourse50: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=5ZsclML2zaQ",
           caption: "Carbon markets 101 — agricultural carbon credit contracts and data.",
+          summary: "Carbon Markets 101 on agricultural carbon credit contracts and data. It explains how carbon credits work and what data a farm needs.",
         },
         {
           type: "paragraph",
@@ -137,6 +139,7 @@ export const extraCourse50: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=1NeEJ5BiT5g",
           caption: "MRV explained — how to measure, report and verify carbon emissions.",
+          summary: "An explainer on MRV: measure, report, and verify. It shows how carbon emissions and removals are measured and checked.",
         },
         {
           type: "paragraph",
@@ -183,6 +186,7 @@ export const extraCourse50: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=nfvtosTygvE",
           caption: "Seven ways to sequester carbon in regenerative agriculture.",
+          summary: "A video about seven ways to sequester carbon in regenerative agriculture. It explains the practices and how they compare.",
         },
         {
           type: "paragraph",
@@ -229,6 +233,7 @@ export const extraCourse50: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Vc_wBYKXqKs",
           caption: "What is carbon farming and why is it important?",
+          summary: "An explainer on what carbon farming is and why it matters. It covers the basic ideas behind farming for carbon.",
         },
         {
           type: "paragraph",
@@ -275,6 +280,7 @@ export const extraCourse50: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=xkIOuYDrgEM",
           caption: "The future of carbon markets for regeneration.",
+          summary: "A Food Tank panel at SXSW on the future of carbon markets for regeneration. It discusses where carbon markets are heading.",
         },
         {
           type: "paragraph",

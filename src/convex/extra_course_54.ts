@@ -45,6 +45,7 @@ export const extraCourse54: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=rDRtDRv5NQ0",
           caption: "Types of poultry farming — the main poultry systems and how to rear them.",
+          summary: "A video on the main types of poultry farming. It explains six poultry systems and how birds are reared in each.",
         },
         {
           type: "paragraph",
@@ -165,6 +166,7 @@ Revenue Projection (50 hens, pasture-raised):
           type: "video",
           url: "https://www.youtube.com/watch?v=5u3-PFh5H5M",
           caption: "Free-range chicken housing design — a poultry coop design animation.",
+          summary: "A poultry coop design animation. It shows the layout and features of free-range chicken housing.",
         },
         {
           type: "paragraph",
@@ -296,6 +298,7 @@ Predator-Proofing Checklist:
           type: "video",
           url: "https://www.youtube.com/watch?v=narwk4ohxFU",
           caption: "Poultry feed formulation — how to make your own poultry feed.",
+          summary: "A video on poultry feed formulation. It shows how to make your own poultry feed by mixing the right ingredients.",
         },
         {
           type: "paragraph",
@@ -416,6 +419,7 @@ FCR Comparison:
           type: "video",
           url: "https://www.youtube.com/watch?v=dWxjpM5fwac",
           caption: "How eggs are graded — inside a grading station with BC Egg.",
+          summary: "A look inside a BC Egg grading station. It shows how eggs are checked, graded, and packed for sale.",
         },
         {
           type: "paragraph",
@@ -544,6 +548,7 @@ Egg Economics (50 hens):
           type: "video",
           url: "https://www.youtube.com/watch?v=sQEHkhX-XIo",
           caption: "Basics of poultry health and management.",
+          summary: "A video on the basics of poultry health and management. It covers daily care and common health concerns.",
         },
         {
           type: "paragraph",
@@ -686,6 +691,7 @@ Emergency Kit Checklist:
           type: "video",
           url: "https://www.youtube.com/watch?v=_xG5I-xPHsE",
           caption: "How to make a poultry farm business plan.",
+          summary: "A video on how to write a poultry farm business plan. It covers the main sections needed to plan and start a poultry farm.",
         },
         {
           type: "paragraph",

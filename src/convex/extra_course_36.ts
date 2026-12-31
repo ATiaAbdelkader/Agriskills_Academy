@@ -44,6 +44,7 @@ export const extraCourse36: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=ubANrz13Ysg",
           caption: "Top five benefits of drones in agriculture.",
+          summary: "An overview of five benefits of drones in agriculture. It shows how drones support scouting, mapping, and spraying on a farm.",
         },
         {
           type: "paragraph",
@@ -152,6 +153,7 @@ export const extraCourse36: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=SI8FN3ur-9g",
           caption: "Choosing the right drone for your farm.",
+          summary: "A guide to choosing the right drone for your farm. It covers drone types, sensors, and what to consider for farm work.",
         },
         {
           type: "paragraph",
@@ -260,6 +262,7 @@ export const extraCourse36: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=BF1gMs8X7KU",
           caption: "Drone flight planning step by step — safety, airspace and weather.",
+          summary: "A step-by-step video on drone flight planning. It covers safety checks, airspace rules, and weather before a flight.",
         },
         {
           type: "paragraph",
@@ -368,6 +371,7 @@ export const extraCourse36: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=zz5s74Lcduw",
           caption: "Multispectral drone analysis — agricultural mapping with NDVI.",
+          summary: "A video on multispectral drone analysis and NDVI mapping for agriculture. It shows how to turn drone images into maps of crop health.",
         },
         {
           type: "paragraph",
@@ -476,6 +480,7 @@ export const extraCourse36: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Dn7Q4oIrP3I",
           caption: "DJI Agras T16 — an agricultural spraying drone.",
+          summary: "A look at the DJI Agras T16 agricultural spraying drone. It shows the aircraft and how it is used to spray crops.",
         },
         {
           type: "paragraph",
@@ -584,6 +589,7 @@ export const extraCourse36: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=n3af0I_QYxA",
           caption: "How to process RGB and multispectral drone imagery in Pix4D.",
+          summary: "A tutorial on processing RGB and multispectral drone imagery in Pix4D. It shows the steps to turn drone photos into maps and measurements.",
         },
         {
           type: "paragraph",

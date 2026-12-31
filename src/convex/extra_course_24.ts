@@ -51,6 +51,7 @@ export const extraCourse24: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=zdf1viBhw5k",
           caption: "The disease triangle \u2014 host, pathogen, and environment.",
+          summary: "A UW Plant Disease Diagnostics Clinic lesson on the disease triangle. It explains how host, pathogen, and environment interact to cause plant disease.",
         },
         {
           type: "paragraph",
@@ -162,6 +163,7 @@ export const extraCourse24: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=7HnLVYhvars",
           caption: "Guidelines for diagnosing plant problems from visual symptoms.",
+          summary: "UNH Extension gives guidelines for diagnosing plant problems from visual symptoms. It shows what to look for in leaves, stems, and roots.",
         },
         {
           type: "paragraph",
@@ -273,6 +275,7 @@ export const extraCourse24: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Z9cEkin1q84",
           caption: "Managing fungal plant diseases \u2014 common mistakes and control options.",
+          summary: "The Rusted Garden covers common mistakes in managing fungal plant diseases. It also reviews six basic fungicides and how to use them.",
         },
         {
           type: "paragraph",
@@ -384,6 +387,7 @@ export const extraCourse24: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=rIT0WnQBdAY",
           caption: "Fungal, bacterial, and viral plant diseases explained.",
+          summary: "An Agricultural Microbiology lesson on fungal, bacterial, and viral plant diseases. It explains the differences between them and how they spread.",
         },
         {
           type: "paragraph",
@@ -495,6 +499,7 @@ export const extraCourse24: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=7UlKUleJWeE",
           caption: "Integrated pest management — how IPM controls pests with fewer chemicals.",
+          summary: "The Ontario Pesticide Education Program explains integrated pest management. It shows how IPM controls pests with fewer chemicals.",
         },
         {
           type: "paragraph",
@@ -606,6 +611,7 @@ export const extraCourse24: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=YZkrTA4hhyM",
           caption: "Variety selection for disease resistance \u2014 choosing resistant crops.",
+          summary: "Alabama Extension explains variety selection for disease resistance. It covers how to choose crop varieties that resist common diseases.",
         },
         {
           type: "paragraph",

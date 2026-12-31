@@ -45,6 +45,7 @@ export const extraCourse37: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=STLMbzI3g48",
           caption: "Introduction to agricultural economics and its core concepts — Agri Eco lecture 1.",
+          summary: "Lecture 1 of an agricultural economics course. It introduces the core concepts of agricultural economics and how they apply to farming.",
         },
         {
           type: "paragraph",
@@ -160,6 +161,7 @@ export const extraCourse37: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=EtqVmE2U4Xo",
           caption: "How commodity markets work.",
+          summary: "A Wall Street Journal explainer on how commodity markets work. It covers how prices are set and how traders buy and sell commodities.",
         },
         {
           type: "paragraph",
@@ -279,6 +281,7 @@ export const extraCourse37: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=9ACrufWH8Io",
           caption: "Introduction to farm business management and records.",
+          summary: "An introduction to farm business management and records. It covers the records a farm needs and how they support business decisions.",
         },
         {
           type: "paragraph",
@@ -394,6 +397,7 @@ export const extraCourse37: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=zBtnKPEo1mM",
           caption: "How an agricultural value chain should work.",
+          summary: "A video on how an agricultural value chain should work. It explains the stages from production to the final consumer and where value is added.",
         },
         {
           type: "paragraph",
@@ -510,6 +514,7 @@ export const extraCourse37: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=fcaHIn3AKPk",
           caption: "Agricultural subsidies — what is the Common Agricultural Policy?",
+          summary: "A video that explains agricultural subsidies through the Common Agricultural Policy. It covers what subsidies are and how the policy supports farmers.",
         },
         {
           type: "paragraph",
@@ -630,6 +635,7 @@ export const extraCourse37: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=W6NfmAulzBI",
           caption: "Understanding commodity futures and options for farm price risk management.",
+          summary: "A Farms.com Market School lesson on commodity futures and options. It explains how these tools help farms manage price risk.",
         },
         {
           type: "paragraph",

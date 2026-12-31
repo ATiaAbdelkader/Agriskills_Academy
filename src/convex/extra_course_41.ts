@@ -45,6 +45,7 @@ export const extraCourse41: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=e7pckUDQ9oI",
           caption: "Lecture 8 — crop water requirement.",
+          summary: "Lecture 8 on crop water requirements. It explains how to estimate how much water a crop needs at different growth stages.",
         },
         {
           type: "paragraph",
@@ -161,6 +162,7 @@ export const extraCourse41: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=U57oy5RXrz0",
           caption: "Lecture 24 — drip irrigation design.",
+          summary: "Lecture 24 on drip irrigation design. It covers how to plan a drip system, including emitters, laterals, and flow rates.",
         },
         {
           type: "paragraph",
@@ -277,6 +279,7 @@ export const extraCourse41: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=B2JkLOrNrzw",
           caption: "Micro-sprinkler irrigation for orchards.",
+          summary: "A video on micro-sprinkler irrigation for orchards. It shows how micro-sprinklers are set up and used to water fruit trees.",
         },
         {
           type: "paragraph",
@@ -393,6 +396,7 @@ export const extraCourse41: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Ya5ikTKZgIo",
           caption: "Surface irrigation — how surface irrigation systems work.",
+          summary: "A lesson on surface irrigation and how these systems work. It covers how water moves across a field and how to manage it.",
         },
         {
           type: "paragraph",
@@ -509,6 +513,7 @@ export const extraCourse41: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Ulf8E1XnhgI",
           caption: "Five smart irrigation systems for modern farming.",
+          summary: "A roundup of five smart irrigation systems for modern farming. It shows the tools used to schedule and control irrigation automatically.",
         },
         {
           type: "paragraph",
@@ -625,6 +630,7 @@ export const extraCourse41: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=S80ob2j41RA",
           caption: "How to calculate total dynamic head for a pump — lift, friction and pressure.",
+          summary: "A tutorial on calculating total dynamic head for a pump. It explains lift, friction loss, and pressure and how they add up for a pumping system.",
         },
         {
           type: "paragraph",

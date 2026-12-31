@@ -58,6 +58,7 @@ export const extraCourse18: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=yfE2o_5X-kI",
           caption: "Compost and soil health — how compost builds healthy soil.",
+          summary: "An explanation of compost and soil health. It shows how compost feeds soil life and improves the structure of the soil.",
         },
         {
           type: "note",
@@ -174,6 +175,7 @@ export const extraCourse18: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=XOu60D6VGqc",
           caption: "How to make hot compost from start to finish.",
+          summary: "A start-to-finish guide to making hot compost. It covers building the pile, turning it, and judging when the compost is ready.",
         },
         {
           type: "resources",
@@ -280,6 +282,7 @@ export const extraCourse18: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=g5Sag75OAXY",
           caption: "How to start a worm bin — vermicomposting in a worm tower.",
+          summary: "A guide to starting a worm bin in a worm tower. It shows how to set up the bin, add worms, and harvest the castings.",
         },
         {
           type: "note",
@@ -391,6 +394,7 @@ export const extraCourse18: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=UK_L6xVAw_A",
           caption: "How to understand soil test results — how to read the report and use it to monitor soil nutrient levels.",
+          summary: "A guide to reading a soil test report. It shows what the results mean and how to use them to track nutrient levels in your soil.",
         },
         {
           type: "note",
@@ -507,6 +511,7 @@ export const extraCourse18: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=oD8zCenTOHA",
           caption: "Understanding garden calcium — dolomitic lime, gypsum, and how they affect pH.",
+          summary: "An explanation of calcium sources for gardens, including dolomitic lime, gypsum, and rock minerals. It covers how each one affects soil pH and supply of calcium.",
         },
         {
           type: "resources",
@@ -613,6 +618,7 @@ export const extraCourse18: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=s71f18ila1c",
           caption: "Different composts explained — when to spread and how much to apply.",
+          summary: "A guide to different types of compost and how to use them. It covers when to spread compost and how much to apply.",
         },
         {
           type: "note",

@@ -48,6 +48,7 @@ export const extraCourse13: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=xZx5u8LDMvA",
           caption: "Everything you need to know about agribusiness — the Corporate Finance Institute explains.",
+          summary: "The Corporate Finance Institute explains what agribusiness is. It covers the sectors and activities that bring farm products to market.",
         },
         {
           type: "note",
@@ -154,6 +155,7 @@ export const extraCourse13: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=1ctigfy15Hw",
           caption: "Understanding the food supply chain — from the farm to the consumer.",
+          summary: "Farm Traveler explains how the food supply chain works. It follows food from the farm through processing and transport to the consumer.",
         },
         {
           type: "note",
@@ -264,6 +266,7 @@ export const extraCourse13: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Z0jpyAuQlA4",
           caption: "Small Farm Marketing 101 — marketing strategies for a small farm.",
+          summary: "Just a Few Acres Farm shares small farm marketing advice. It covers how to find customers, set prices, and sell farm products.",
         },
         {
           type: "note",
@@ -375,6 +378,7 @@ export const extraCourse13: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=ScbrLHV_Q64",
           caption: "Enterprise budgets and operating expenses — how farm budgets work.",
+          summary: "A lesson on enterprise budgets and operating expenses. It shows how to build a farm budget and track the costs of a farm enterprise.",
         },
         {
           type: "code",
@@ -486,6 +490,7 @@ export const extraCourse13: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=eCiu0h8KvWY",
           caption: "An introduction to agricultural risk — the main risks a farm business faces.",
+          summary: "An introduction to agricultural risk and the main risks a farm faces. It explains the types of risk and why a farm business must plan for them.",
         },
         {
           type: "code",
@@ -597,6 +602,7 @@ export const extraCourse13: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=heTxEsrPVdQ",
           caption: "How to start a small farm — a step-by-step guide.",
+          summary: "A No-Till Growers step-by-step guide to starting a small farm. It covers planning, land, equipment, and finances for a new farm.",
         },
         {
           type: "code",

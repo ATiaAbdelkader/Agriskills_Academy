@@ -58,6 +58,7 @@ export const extraCourse19: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=9ePic3dtykk",
           caption: "How honeybees get their jobs — the roles of queen, workers and drones.",
+          summary: "A National Geographic video on how honeybees get their jobs. It explains the roles of the queen, worker bees, and drones in the hive.",
         },
         {
           type: "note",
@@ -174,6 +175,7 @@ export const extraCourse19: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=zDZDYgBkCx0",
           caption: "Beekeeping for beginners — hive set up.",
+          summary: "A beginner guide to setting up a beehive. It explains the parts of a hive and the equipment you need to start beekeeping.",
         },
         {
           type: "note",
@@ -280,6 +282,7 @@ export const extraCourse19: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=tZ25DNvsLCM",
           caption: "Installing a package of bees into the hive.",
+          summary: "A step-by-step guide to installing a package of bees in a hive. It shows how to shake the bees into the hive and let the colony settle.",
         },
         {
           type: "note",
@@ -391,6 +394,7 @@ export const extraCourse19: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=yvQsI076MHs",
           caption: "How to prevent swarming — step by step.",
+          summary: "Bruce White explains how to prevent bees from swarming. It shows the steps to manage hive space and reduce swarm risk through the season.",
         },
         {
           type: "resources",
@@ -492,6 +496,7 @@ export const extraCourse19: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=Gojj3WviPbE",
           caption: "Honey harvesting with a hand-crank extractor.",
+          summary: "A demonstration of honey harvesting with a hand-crank extractor. It shows how to uncap frames, spin out honey, and filter it.",
         },
         {
           type: "note",
@@ -608,6 +613,7 @@ export const extraCourse19: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=QbgJNFXr8Rw",
           caption: "Pollination services — moving hives to farm crops.",
+          summary: "A Volunteer Gardener look at pollination services. It shows how beekeepers move hives to farm crops and work with growers.",
         },
         {
           type: "resources",

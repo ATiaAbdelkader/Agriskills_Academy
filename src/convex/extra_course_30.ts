@@ -44,6 +44,7 @@ export const extraCourse30: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=vrcu2HgMwOw",
           caption: "How IoT is revolutionising the agriculture industry.",
+          summary: "An overview of how IoT is changing agriculture. It shows how connected devices and farm data work together.",
         },
         {
           type: "paragraph",
@@ -154,6 +155,7 @@ export const extraCourse30: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=UkJ1cks4ueA",
           caption: "Watch: Capacitive Soil Moisture Sensor Explained — how dielectric sensing works, with a live demo and calibration notes.",
+          summary: "A demonstration and explanation of a capacitive soil moisture sensor. It shows how the sensor works and how to calibrate it.",
         },
         {
           type: "paragraph",
@@ -264,6 +266,7 @@ export const extraCourse30: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=WtBi7-IF9Fg",
           caption: "Watch: Beginner's Guide to Modbus RS-485 — master-slave polling, register maps, and wiring for long field runs.",
+          summary: "A beginner guide to the Modbus RS-485 protocol. It covers master-slave polling, register maps, and wiring for long field runs.",
         },
         {
           type: "paragraph",
@@ -374,6 +377,7 @@ export const extraCourse30: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=himpHeVBmP0",
           caption: "Watch: Designing a Time-Series Data Pipeline — from raw temperature-sensor readings to a queryable database.",
+          summary: "A tutorial on designing a time-series data pipeline. It follows raw temperature readings from a sensor into a database you can query.",
         },
         {
           type: "paragraph",
@@ -484,6 +488,7 @@ export const extraCourse30: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=0mluq0oJk7o",
           caption: "Build a real-time IoT dashboard — Node-RED, InfluxDB, Grafana and MQTT.",
+          summary: "A tutorial on building a real-time IoT dashboard. It connects Node-RED, InfluxDB, Grafana, and MQTT to show live sensor data.",
         },
         {
           type: "paragraph",
@@ -594,6 +599,7 @@ export const extraCourse30: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=AuR45OUiO6U",
           caption: "Watch: Building a Solar-Powered Meshtastic Node — antenna mounting, weatherproof enclosures, and battery sizing for off-grid sensors.",
+          summary: "A guide to building a solar-powered Meshtastic node. It covers antenna mounting, weatherproof enclosures, and battery sizing for off-grid sensors.",
         },
         {
           type: "paragraph",

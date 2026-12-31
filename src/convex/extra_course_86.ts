@@ -40,6 +40,7 @@ export const extraCourse86: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=nfMLKP1nXK0",
           caption: "Step-by-step overview of maize cultivation from land prep to harvest.",
+          summary: "A step-by-step guide to maize cultivation from land preparation to harvest. It covers the full season of growing maize.",
         },
         {
           type: "code",
@@ -130,6 +131,7 @@ export const extraCourse86: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=YrAOthMyD3k",
           caption: "Maize land preparation techniques — from soil tillage to planting.",
+          summary: "A video on maize land preparation techniques. It covers soil tillage and planting steps for maize.",
         },
         {
           type: "code",
@@ -224,6 +226,7 @@ export const extraCourse86: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=pf9KPNLNatE",
           caption: "Important nutrients for rice plants — the ABCs of proper crop nutrition.",
+          summary: "A video on the important nutrients for rice plants. It explains what nutrients rice needs and why each matters.",
         },
         {
           type: "code",
@@ -318,6 +321,7 @@ export const extraCourse86: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=gVMQKBy9gCc",
           caption: "Corn water optimization — managing water and irrigation scheduling.",
+          summary: "A video on corn water optimization. It covers how to manage water and schedule irrigation for corn.",
         },
         {
           type: "code",
@@ -412,6 +416,7 @@ export const extraCourse86: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=3sTTCzev97I",
           caption: "How to control fall armyworm on maize.",
+          summary: "A video on how to control fall armyworm on maize. It shows how to identify the pest and apply control methods.",
         },
         {
           type: "code",
@@ -506,6 +511,7 @@ export const extraCourse86: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=LC3siNirhmA",
           caption: "Corn drying and handling tips — how to dry and store maize safely.",
+          summary: "A corn school video on drying and handling tips. It shows how to dry and store maize safely.",
         },
         {
           type: "code",

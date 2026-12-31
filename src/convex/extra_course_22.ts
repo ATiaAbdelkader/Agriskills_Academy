@@ -58,6 +58,7 @@ export const extraCourse22: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=TJ3DUI7NvNk",
           caption: "Seven ways this farm harvests free water.",
+          summary: "A farm tour of seven ways to harvest free water. It shows how the farm catches and stores rainwater for later use.",
         },
         {
           type: "code",
@@ -174,6 +175,7 @@ export const extraCourse22: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=We-gMRrNwNY",
           caption: "Farm water series — how to construct a farm dam.",
+          summary: "An episode of the Farm Water Series on dam construction. It shows the steps to build a farm dam for water storage.",
         },
         {
           type: "note",
@@ -285,6 +287,7 @@ export const extraCourse22: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=8AveE6-OHL8",
           caption: "How to install a large farm drip irrigation system — complete DIY guide.",
+          summary: "Drip Depot gives a complete guide to installing a large farm drip irrigation system. It covers layout, mainlines, filters, and drip tape for a farm field.",
         },
         {
           type: "note",
@@ -396,6 +399,7 @@ export const extraCourse22: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=59_BmECmTZw",
           caption: "Seven types of sprinkler systems — spray, nozzle, impact, rotor and bubbler.",
+          summary: "A Smart Farming Inside guide to seven types of sprinkler systems. It covers spray, nozzle, impact, rotor, and bubbler designs and where each works best.",
         },
         {
           type: "note",
@@ -507,6 +511,7 @@ export const extraCourse22: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=jpvbfYXKHss",
           caption: "Irrigation scheduling — how to apply the right amount of water.",
+          summary: "Netafim explains irrigation scheduling. It shows how to decide how much water to apply and when, to use water efficiently.",
         },
         {
           type: "note",
@@ -618,6 +623,7 @@ export const extraCourse22: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=f-sRcVkZ9yg",
           caption: "How to Recycle Waste Water Using Plants",
+          summary: "Andrew Millison shows how to recycle waste water using plants. It explains a planted system that filters greywater for reuse.",
         },
         {
           type: "note",

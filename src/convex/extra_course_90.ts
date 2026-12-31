@@ -40,6 +40,7 @@ export const extraCourse90: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=M6HEU-01Diw",
           caption: "Co-op 101 — the economic benefits of farmer cooperatives.",
+          summary: "A Co-op 101 video on the economic benefits of farmer cooperatives. It explains why farmers organize into co-ops.",
         },
         {
           type: "code",
@@ -93,6 +94,7 @@ export const extraCourse90: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=KJTf4PuTy64",
           caption: "The seven principles of co-operation explained.",
+          summary: "A video on the seven principles of cooperation. It explains each principle and how it applies to cooperatives.",
         },
         {
           type: "code",
@@ -146,6 +148,7 @@ export const extraCourse90: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=CkNWx6WS4Pc",
           caption: "Steps to starting a cooperative — from the first meeting to registration.",
+          summary: "A video on the steps to starting a cooperative. It covers the process from the first meeting to registration.",
         },
         {
           type: "code",
@@ -199,6 +202,7 @@ export const extraCourse90: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=acUAUHGyn-U",
           caption: "Co-op 101 — ownership and governance in a cooperative.",
+          summary: "A Co-op 101 video on ownership and governance in a cooperative. It explains who owns a co-op and how it is governed.",
         },
         {
           type: "code",
@@ -252,6 +256,7 @@ export const extraCourse90: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=xcH8_AlHW_U",
           caption: "Aggregation centres connect farmers to markets — how collective marketing works.",
+          summary: "A video on aggregation centres in Cox's Bazar, Bangladesh. It shows how collective marketing connects farmers to markets.",
         },
         {
           type: "code",
@@ -305,6 +310,7 @@ export const extraCourse90: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=4nCJRrNTlus",
           caption: "The case for co-ops, the invisible giant of the economy — Anu Puusa at TED.",
+          summary: "A TED talk by Anu Puusa on the case for co-ops. She explains why cooperatives are a major part of the economy.",
         },
         {
           type: "code",

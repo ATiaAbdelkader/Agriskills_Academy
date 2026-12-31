@@ -40,6 +40,7 @@ export const extraCourse87: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=qO_3pnlWtmE",
           caption: "Different cattle breeds every farmer should know — dairy and beef traits.",
+          summary: "A video on cattle breeds every farmer should know. It covers dairy and beef breeds and their traits.",
         },
         {
           type: "code",
@@ -134,6 +135,7 @@ export const extraCourse87: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=GedC1WjJEnM",
           caption: "Ruminant nutrition — a symbiotic relationship between the cow and its microbes.",
+          summary: "A video on ruminant nutrition. It explains the relationship between the cow and its rumen microbes and how they digest feed.",
         },
         {
           type: "code",
@@ -228,6 +230,7 @@ export const extraCourse87: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=vDIghmEiVW4",
           caption: "Step-by-step artificial insemination of cattle — what happens inside the animal.",
+          summary: "A Mizzou Repro video on artificial insemination of cattle, step by step. It shows what happens inside the animal during the procedure.",
         },
         {
           type: "code",
@@ -322,6 +325,7 @@ export const extraCourse87: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=tiL1JAfjVRw",
           caption: "Colostrum feeding for calves — why quantity, quality and speed matter.",
+          summary: "An AHDB Dairy video on colostrum feeding for calves. It explains why quantity, quality, and speed matter for newborn calves.",
         },
         {
           type: "code",
@@ -416,6 +420,7 @@ export const extraCourse87: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=a9ZhUNU3hso",
           caption: "Mastitis in dairy cows — prevention and treatment explained.",
+          summary: "A video on mastitis in dairy cows. It covers how to prevent mastitis and how to treat it.",
         },
         {
           type: "code",
@@ -510,6 +515,7 @@ export const extraCourse87: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=A4gzIL_hqfY",
           caption: "A 1,700-litre-per-day dairy farm benchmark — what a profitable dairy farm needs.",
+          summary: "A video on a 1,700-litre-per-day dairy farm benchmark. It shows what it takes to run a profitable dairy farm.",
         },
         {
           type: "code",

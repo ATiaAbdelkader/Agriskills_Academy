@@ -58,6 +58,7 @@ export const extraCourse48: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=jLZ0KtNx354",
           caption: "Basics of agroforestry — what agroforestry is and how it works.",
+          summary: "An introduction to agroforestry. It explains what agroforestry is and how trees and crops or livestock can share a farm.",
         },
         {
           type: "resources",
@@ -154,6 +155,7 @@ export const extraCourse48: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=-k6j8lqQgTk",
           caption: "How to plant a tree in five steps, from a tree growing expert.",
+          summary: "A tree planting expert shows how to plant a tree in five steps. It covers hole size, root care, and watering after planting.",
         },
         {
           type: "resources",
@@ -250,6 +252,7 @@ export const extraCourse48: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=HX-UZi9974k",
           caption: "Thinning the woods for silvopasture.",
+          summary: "Episode four of a silvopasture series about thinning the woods. It shows how thinning lets more light reach forage for grazing.",
         },
         {
           type: "resources",
@@ -346,6 +349,7 @@ export const extraCourse48: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=RQWXllbJRLY",
           caption: "Africa's carbon wealth — who benefits from carbon markets?",
+          summary: "A video that asks who benefits from carbon markets in Africa. It examines how carbon projects work and who earns from them.",
         },
         {
           type: "resources",
@@ -442,6 +446,7 @@ export const extraCourse48: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=-DvNHhlTyHA",
           caption: "How to design an agroforestry system, step by step.",
+          summary: "A step-by-step guide to designing an agroforestry system. It covers site assessment, species choice, and layout.",
         },
         {
           type: "resources",
@@ -538,6 +543,7 @@ export const extraCourse48: ExtraCourse = {
           type: "video",
           url: "https://www.youtube.com/watch?v=N3WHMpDxuOQ",
           caption: "Silvopasture and riparian buffer systems in agroforestry.",
+          summary: "An episode on silvopasture and riparian buffer systems. It shows how trees, livestock, and waterways can be managed together.",
         },
         {
           type: "resources",
