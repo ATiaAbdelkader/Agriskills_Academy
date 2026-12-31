@@ -43,8 +43,8 @@ export const extraCourse37: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=lRF4AsYaiFE",
-          caption: "Lesson 1 — introduction to agricultural economics.",
+          url: "https://www.youtube.com/watch?v=STLMbzI3g48",
+          caption: "Introduction to agricultural economics and its core concepts — Agri Eco lecture 1.",
         },
         {
           type: "paragraph",

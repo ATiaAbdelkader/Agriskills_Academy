@@ -568,6 +568,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=HsWYxfVzX_U",
             caption: "Online classes: a survival guide — how to learn on your own schedule.",
+            summary: "A practical guide to learning online at your own pace. It covers planning your week, setting up a study space, and keeping up with lessons without a fixed class schedule.",
           },
           {
             type: "list",
@@ -657,6 +658,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=SDfdEMTrbSk",
             caption: "How to take notes using the Cornell note-taking method.",
+            summary: "An introduction to the Cornell note-taking method: a page split into notes, cues, and a summary. It shows how to set up the page and review your notes after class.",
           },
           {
             type: "list",
@@ -722,6 +724,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=Z-zNHHpXoMM",
             caption: "Schedule your sessions like you schedule your studying: at regular intervals.",
+            summary: "Ali Abdaal explains spaced repetition and why reviewing material at set intervals beats cramming. He gives simple steps to plan revision sessions and keep them on a regular schedule.",
           },
           {
             type: "code",
@@ -784,6 +787,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=eVajQPuRmk8",
             caption: "Active recall — the technique behind our module quizzes.",
+            summary: "Thomas Frank explains active recall: trying to remember an answer before looking it up. He shows how short self-tests and practice questions make learning stick.",
           },
           {
             type: "note",
@@ -862,6 +866,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=RLSwj690Tgc",
             caption: "When to revisit material — and when to ask for help.",
+            summary: "A short guide to spaced practice and how it helps you remember what you learn. It shows when to revisit a topic and how to plan review sessions over time.",
           },
           {
             type: "list",
@@ -925,8 +930,9 @@ const seedCatalog: SeedCourse[] = [
           },
           {
             type: "video",
-            url: "https://www.youtube.com/watch?v=cVf38y07cfk",
-            caption: "How review schedules build your learning record — and your certificate.",
+            url: "https://www.youtube.com/watch?v=-uMMRjrzPmE",
+            caption: "Spaced repetition — the most powerful study technique.",
+            summary: "A short explanation of spaced repetition and why it is one of the most effective study methods. It shows how to review material at growing intervals and track your learning over time.",
           },
           {
             type: "list",
@@ -1026,6 +1032,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=AQ_jQ8t3dRo",
             caption: "Start with structure: operations, fields, and units in one place.",
+            summary: "A walkthrough of a farm records tool and how to move through it. It shows where to set up operations, fields, and units in one place.",
           },
           {
             type: "code",
@@ -1104,6 +1111,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=82ti-m7uHU4",
             caption: "Digital tools that connect your machines to your records.",
+            summary: "A look at the FarmLogs farm management app and the data it brings together. It shows how machines and field records connect to one farm account.",
           },
           {
             type: "list",
@@ -1185,6 +1193,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=QijsZjlvxh4",
             caption: "How to keep records on the farm — Utah State University Extension.",
+            summary: "An extension guide to keeping farm records that support daily decisions. It covers what to write down, when to do it, and how records help at tax time.",
           },
           {
             type: "note",
@@ -1263,6 +1272,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=HUKr0MSBJXU",
             caption: "Recordkeeping for the food or farm business — University of Wisconsin Extension.",
+            summary: "A University of Wisconsin Extension video on recordkeeping for a farm or food business. It explains which records to keep and how to organize them so the data stays clean.",
           },
           {
             type: "code",
@@ -1341,6 +1351,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=mVQxUxBmPlQ",
             caption: "Digitizing farm records — moving from paper to digital.",
+            summary: "A short look at moving farm records from paper to digital tools. It covers the benefits of digital records and what to prepare before you switch.",
           },
           {
             type: "list",
@@ -1422,6 +1433,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=pWTEM9bqaMU",
             caption: "Tech spotlight: telematics — turning machine data into decisions.",
+            summary: "Successful Farming looks at telematics and the machine data it collects. It shows how that data becomes reports that help farmers make decisions.",
           },
           {
             type: "code",
@@ -1521,6 +1533,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=6l4JPsCUWug",
             caption: "Safety basics — a machine walkaround inspection.",
+            summary: "A Caterpillar safety video on the machine walkaround inspection. It shows the key points to check before operating equipment.",
           },
           {
             type: "list",
@@ -1610,6 +1623,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=E7CwqNHn_Ns",
             caption: "Taking notes — Crash Course Study Skills #1, applied to technical documents.",
+            summary: "Crash Course explains how to take useful notes from a lesson or text. It covers preparing before you read and choosing what to write down.",
           },
           {
             type: "code",
@@ -1696,6 +1710,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=6Y_VT14aYSE",
             caption: "Pre-operation safety and maintenance inspection — from the John Deere manual.",
+            summary: "A John Deere guide to the pre-operation safety and maintenance checks. It shows how to read the manual and inspect the machine before work begins.",
           },
           {
             type: "note",
@@ -1782,6 +1797,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=BggoEriIKLo",
             caption: "How to conduct a daily walkaround inspection on a medium wheel loader.",
+            summary: "A step-by-step daily walkaround inspection for a medium wheel loader. It shows how to check the machine and report any defects.",
           },
           {
             type: "code",
@@ -1868,6 +1884,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=V6MXP0NK9hA",
             caption: "How to note-take and remember more — building your own field reference notes.",
+            summary: "iCanStudy explains a note-taking method that helps you remember more from each session. It shows how to build notes you can review and reuse as a field reference.",
           },
           {
             type: "list",
@@ -1957,6 +1974,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=XIZcC_NRoOE",
             caption: "A safety walkaround on your machine — applying the scan-read-review loop on real equipment.",
+            summary: "A Caterpillar safety walkaround on a real machine. It shows how to scan, read, and review equipment checks before you start work.",
           },
           {
             type: "note",
@@ -2056,6 +2074,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=cGxr9N7FjkQ",
             caption: "Bringing the science of soil health home — USDA NRCS.",
+            summary: "USDA NRCS explains why soil health matters for farms and how soil works. It introduces the soil health principles and what healthy soil does for crops.",
           },
           {
             type: "list",
@@ -2145,6 +2164,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=7gHOOZcpXbs",
             caption: "Moisture, the fourth indicator, managed properly.",
+            summary: "Utah State University Extension explains how soil moisture affects yield and crop quality. It covers the role of water in soil and how to manage it.",
           },
           {
             type: "list",
@@ -2235,6 +2255,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=elEuxFzbTO0",
             caption: "Soil organic matter — everything you need to know about organic matter on your farm.",
+            summary: "A guide to soil organic matter and why it matters on a farm. It explains what organic matter is, how it builds soil structure, and how to manage it.",
           },
           {
             type: "code",
@@ -2321,6 +2342,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=qcH9aYIbgF4",
             caption: "How to test your garden soil for pH and nutrients with a soil testing kit.",
+            summary: "A demonstration of a soil testing kit for pH and nutrients. It shows how to take a sample, run the tests, and read the results.",
           },
           {
             type: "note",
@@ -2407,6 +2429,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=eo2pS9mSZi8",
             caption: "How to collect a soil sample for lab analysis.",
+            summary: "A practical guide to collecting soil samples for lab analysis. It shows how to sample a field the same way each time so results can be compared.",
           },
           {
             type: "list",
@@ -2496,6 +2519,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=Jt0cxctzNEo",
             caption: "Reading your soil test — Ag PhD.",
+            summary: "Ag PhD walks through how to read a soil test report. It explains the numbers and what they mean for fertilizer decisions.",
           },
           {
             type: "code",
@@ -2595,6 +2619,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=np9RbtHX6mA",
             caption: "Soil testing made easy — the report explained.",
+            summary: "Heifer USA explains a soil test report in plain language. It shows what each section measures and how a test guides your fertility plan.",
           },
           {
             type: "list",
@@ -2684,6 +2709,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=PPzsBKnxj3g",
             caption: "How to test and measure your soil pH at home.",
+            summary: "A home method for testing and measuring soil pH. It shows how to prepare the sample, run the test, and interpret the result.",
           },
           {
             type: "note",
@@ -2770,6 +2796,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=vgLJ_u4GtpY",
             caption: "CEC, organic matter, pH, and buffer index on a real report.",
+            summary: "Midwest Laboratories explains the main parts of a soil test report: CEC, organic matter, pH, and buffer index. It shows how these values relate to how well a soil can hold nutrients.",
           },
           {
             type: "code",
@@ -2856,6 +2883,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=HYrkcfE62Pg",
             caption: "How to interpret your soil test results — UMN Extension.",
+            summary: "University of Minnesota Extension shows how to read your soil test results. It explains the nutrient levels and what they mean for crop needs.",
           },
           {
             type: "list",
@@ -2945,6 +2973,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=xsSmpgx8ncY",
             caption: "Building a comprehensive nutrient management plan.",
+            summary: "A walkthrough of building a comprehensive nutrient management plan. It covers how to use soil tests and crop needs to plan nutrient applications.",
           },
           {
             type: "list",
@@ -3034,6 +3063,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=51c5IJwFHFA",
             caption: "How to keep records at the farm — the format for taking records.",
+            summary: "A look at a simple format for farm recordkeeping. It shows what to record and how to keep the log useful for later decisions.",
           },
           {
             type: "code",
@@ -3133,6 +3163,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=lIzh9ua1iVk",
             caption: "IPM is a routine, not a response — the foundations.",
+            summary: "Utah State University Extension introduces integrated pest management. It explains why IPM is a routine of prevention, monitoring, and treated action, not just a response to a pest outbreak.",
           },
           {
             type: "list",
@@ -3222,6 +3253,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=QOALTFgOoxM",
             caption: "Crop scouting — what crop scouting is and why we do it.",
+            summary: "An introduction to crop scouting and its purpose. It explains what scouts look for and why regular field checks protect yield.",
           },
           {
             type: "code",
@@ -3303,6 +3335,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=F_MAHfhBf60",
             caption: "Where to look and how to sample for pests.",
+            summary: "Utah State University Extension shows where to look for pests in a garden. It covers how to sample plants and record what you find.",
           },
           {
             type: "list",
@@ -3387,6 +3420,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=TFuEhRsxDOs",
             caption: "How to effectively scout for pest problems.",
+            summary: "An e-GRO webinar on effective pest scouting. It shows how to count and record pests so you can judge whether a treatment is needed.",
           },
           {
             type: "note",
@@ -3468,6 +3502,7 @@ const seedCatalog: SeedCourse[] = [
             type: "video",
             url: "https://www.youtube.com/watch?v=stX3_9ou91c",
             caption: "Economic injury levels and thresholds, explained by an entomologist.",
+            summary: "A farmdoc video on economic decision making in pest management. It explains economic injury levels and thresholds and how they guide treatment choices.",
           },
           {
             type: "note",

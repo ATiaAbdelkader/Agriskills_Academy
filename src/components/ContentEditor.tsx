@@ -59,7 +59,7 @@ function blankBlock(type: ContentBlock["type"]): ContentBlock {
     case "note":
       return { type: "note", text: "", tone: "info" };
     case "video":
-      return { type: "video", url: "", caption: "" };
+      return { type: "video", url: "", caption: "", summary: "" };
     case "fieldTask":
       return { type: "fieldTask", title: "", text: "", action: "simulator" };
     case "quiz":
@@ -132,6 +132,7 @@ function convertBlock(
         type: "video",
         url: text,
         caption: block.type === "video" ? block.caption : "",
+        summary: block.type === "video" ? block.summary : undefined,
       };
     case "fieldTask":
       return {
@@ -513,6 +514,16 @@ function BlockFields({
             placeholder="Field demonstration — watch how it plays out"
           />
         </div>
+        <div className="space-y-1.5">
+          <Label>summary (optional, shown beside the video)</Label>
+          <Textarea
+            value={block.summary ?? ""}
+            onChange={(e) => onChange({ ...block, summary: e.target.value })}
+            rows={3}
+            placeholder="A short 2-3 sentence summary for learners who cannot watch."
+            className="resize-y"
+          />
+        </div>
         <p className="text-[11px] text-muted-foreground">
           YouTube and Vimeo links embed as players; direct .mp4 / .webm files
           play inline.
@@ -669,6 +680,7 @@ function cleanBlocks(blocks: ContentBlock[]): ContentBlock[] {
           type: "video",
           url,
           caption: block.caption?.trim() || undefined,
+          summary: block.summary?.trim() || undefined,
         });
       }
     } else if (block.type === "quiz") {

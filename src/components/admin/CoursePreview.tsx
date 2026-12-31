@@ -207,6 +207,11 @@ function PreviewBlock({ block }: { block: ContentBlock }) {
               {block.caption}
             </p>
           )}
+          {block.summary && (
+            <p className="mt-1 text-[11px] text-muted-foreground">
+              {block.summary}
+            </p>
+          )}
         </div>
       );
     case "quiz":

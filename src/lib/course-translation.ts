@@ -143,6 +143,9 @@ export function flattenModule(module: CourseModule): FlatLines {
       if (block.caption !== undefined) {
         lines.push({ path: `block:${bi}:caption`, text: block.caption });
       }
+      if (block.summary !== undefined) {
+        lines.push({ path: `block:${bi}:summary`, text: block.summary });
+      }
       return;
     }
     if (block.type === "quiz") {
@@ -227,6 +230,12 @@ export function mergeModule(
               map,
               `block:${bi}:caption`,
               block.caption,
+              fallbacks,
+            ),
+            summary: mergeOptionalText(
+              map,
+              `block:${bi}:summary`,
+              block.summary,
               fallbacks,
             ),
           };
@@ -361,6 +370,10 @@ export function applyModuleTranslation(
               block.caption === undefined
                 ? undefined
                 : text(tr.caption, block.caption),
+            summary:
+              block.summary === undefined
+                ? undefined
+                : text(tr.summary, block.summary),
           };
         }
         case "quiz": {

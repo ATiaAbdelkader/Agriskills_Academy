@@ -49,6 +49,7 @@ export const contentBlockValidator = v.union(
     type: v.literal("video"),
     url: v.string(),
     caption: v.optional(v.string()),
+    summary: v.optional(v.string()),
   }),
   // A hands-on task that embeds one of the practice surfaces (farm
   // simulator, virtual lab, crop doctor, field journal, flashcards) inside

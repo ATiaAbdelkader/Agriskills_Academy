@@ -172,8 +172,8 @@ export const extraCourse19: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=9d-cHpalNsg",
-          caption: "How to set up your first beehive — components and equipment.",
+          url: "https://www.youtube.com/watch?v=zDZDYgBkCx0",
+          caption: "Beekeeping for beginners — hive set up.",
         },
         {
           type: "note",

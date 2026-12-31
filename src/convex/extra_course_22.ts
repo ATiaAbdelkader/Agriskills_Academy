@@ -283,8 +283,8 @@ export const extraCourse22: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=yR-t7Kks0EM",
-          caption: "Drip irrigation installation — a practical field demonstration.",
+          url: "https://www.youtube.com/watch?v=8AveE6-OHL8",
+          caption: "How to install a large farm drip irrigation system — complete DIY guide.",
         },
         {
           type: "note",

@@ -48,8 +48,8 @@ export const extraCourse23: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=8ATRfaiaOLg",
-          caption: "An introduction to plant breeding — how new crop varieties and cultivars are developed.",
+          url: "https://www.youtube.com/watch?v=q02g_OKTByM",
+          caption: "How seed breeding works — how new crop varieties and cultivars are developed.",
         },
         {
           type: "paragraph",

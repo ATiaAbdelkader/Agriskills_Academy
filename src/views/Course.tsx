@@ -145,6 +145,11 @@ function VideoBlock({
           {block.caption}
         </figcaption>
       )}
+      {block.summary && (
+        <p className="mt-2 text-sm leading-6 text-foreground/80">
+          {block.summary}
+        </p>
+      )}
     </figure>
   );
 }

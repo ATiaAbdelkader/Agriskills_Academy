@@ -43,8 +43,8 @@ export const extraCourse53: ExtraCourse = {
         },
         {
           type: "video",
-          url: "https://www.youtube.com/watch?v=3CNwxQ_BISU",
-          caption: "Rabbit farming — everything you need to know about raising rabbits.",
+          url: "https://www.youtube.com/watch?v=mu7mlOOYkr0",
+          caption: "Everything you need to know about rabbit farming.",
         },
         {
           type: "paragraph",
